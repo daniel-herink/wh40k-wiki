@@ -3,7 +3,7 @@ title: "Watch Your Backs!"
 slug: watch-your-backs
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Humanity's Shield (5-6-17) | 84 | fan | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
 As a half action make a Challenging (+0) [Command](../skills/command-skill.md) Test, the Sergeant grants to a number of targets equal to his Fellowship Bonus a bonus to Dodge equal to 5+(5*Degrees of Success).
 

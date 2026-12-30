@@ -3,7 +3,7 @@ title: "Vehicle traits"
 slug: vehicle-traits
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [vehicle-rules, line-bc, line-ow, line-dh2]
 sources:
@@ -333,6 +333,8 @@ _Source: DH2 Enemies Without, p. 55_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile?
 

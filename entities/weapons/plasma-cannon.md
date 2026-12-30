@@ -3,7 +3,7 @@ title: "Plasma Cannon"
 slug: plasma-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -44,6 +44,8 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Heavy (Plasma)
 
 Most often seen on Imperial vehicles, a plasma cannon requires a large separate fuel container. It can also be fired in maximal mode, which consumes six shots worth of fuel but provides a blast of solar heat on impact, creating a fireball of stellar temperatures.
@@ -82,6 +84,8 @@ _Source: OW Core Rulebook, p. 181_
 
 ### Description
 
+#### Rogue Trader
+
 The largest portable plasma weapon is the plasma cannon or heavy plasma gun, which is also seen in service on some Imperial war machines. Rather than using attached flasks, the wielder wears a large backpack containing the weapon’s store of hydrogen fuel. This weapon has a much longer range and ammunition supply, and its violent discharges, hurled like miniature suns from the barrel, have a large impact area. It can also be fired in a special Maximal mode which exhausts even more fuel but provides an even larger blast of heat on impact, creating a fireball capable of destroying even armoured targets.
 
 _Source: RT Core Rulebook, p. 124_
@@ -106,9 +110,13 @@ _Source: DW Core Rulebook, p. 148_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The description of the Plasma Cannon on page 174 should have the line “…fired in maximal mode, which exhausts the fuel…”, changed to “…fired in maximal mode, which consumes 6 shots worth of fuel…”
 
 _Source: DH1 Errata v3.0, p. 15_
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

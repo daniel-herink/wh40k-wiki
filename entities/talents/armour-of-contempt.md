@@ -3,7 +3,7 @@ title: "Armour of Contempt"
 slug: armour-of-contempt
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Core Rulebook | 95 | official | Willpower 40 |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You drape yourself in the armour of scorn and hatred. Whenever you would gain Corruption Points, reduce the amount you would earn by 1. In addition, you may Test Willpower as a Free Action to ignore the effects of your accumulated Corruption for one Round.
 

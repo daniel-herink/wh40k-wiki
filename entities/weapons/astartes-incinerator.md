@@ -3,7 +3,7 @@ title: "Astartes Incinerator"
 slug: astartes-incinerator
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 Daemon Hunter | 133 | official | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 65 kg | 3 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more fierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating
 

@@ -3,7 +3,7 @@ title: "Astartes Psycannon"
 slug: astartes-psycannon
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 Daemon Hunter | 133 | official | Heavy | 120m | –/2/5 | 2d10+15 | 5 | 200 | 2 Full | [Proven](../qualities/proven-quality.md) (4) | 50 kg | 5 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 An ancient weapon whose manufacturing process has long been lost, the Psycannon was specially designed for the Grey Knights. Psycannons always use Psybolt ammunition (see page 75) and incorporate special suspensors which reduce their weight and make them easier to fire on the move. A Grey Knight wielding a Psycannon counts as having the Auto-stabilised Quality (see Dark Heresy page 329).
 

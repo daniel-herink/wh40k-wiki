@@ -3,7 +3,7 @@ title: "Magna-Lascannon"
 slug: magna-lascannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Knight"]
 | RT The Fringe is Yours | 95 | fan | – | Knight | 500m | S/2/- | 3d10+30E | 15 | [Blast](../qualities/blast-quality.md) (10), [Twin-Linked](../qualities/twin-linked-quality.md) | Near Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Imagine a lascannon. Now imagine it bigger and more powerful, with longer range and a big blast radius. You now have a Magna-Lascannon. Sometimes things are simple that way.
 

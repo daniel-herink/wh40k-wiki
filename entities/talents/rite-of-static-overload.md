@@ -3,7 +3,7 @@ title: "Rite of Static Overload"
 slug: rite-of-static-overload
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 104 | official | 2 | One or more Cybernetic limbs, Tech-Use +10 | Intelligence, Tech |
 
 ## Rules text
+
+### Only War
 
 Cybernetic limbs and mechadendrites are typically designed to be insulated against any loss of control over the energies within, thus protecting their users from the risks associated with powerful electric currents running through the body. However, some users of such cybernetic appendages learn to unleash the energies that control these limbs, in a more or less controlled fashion depending on whether or not the Omnissiah smiles upon their efforts.
 

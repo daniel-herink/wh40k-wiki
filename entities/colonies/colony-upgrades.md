@@ -3,7 +3,7 @@ title: "Colony Upgrades"
 slug: colony-upgrades
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, colonies, line-rt]
 sources:
@@ -60,6 +60,8 @@ Covering both internal and external communications, a Colony’s Communications 
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Infrastructure Upgrades (page 113): This section makes reference to “Hard Infrastructure” and “Hard Infrastructure Improvements.” These references should read “Infrastructure Upgrades” instead.
 

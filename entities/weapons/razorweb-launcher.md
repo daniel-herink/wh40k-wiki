@@ -3,7 +3,7 @@ title: "Razorweb Launcher"
 slug: razorweb-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -25,6 +25,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Rogue Trader
+
 This weapon fits onto the user’s forearm, with a wide thin barrel projecting beyond the fingers. Cylindrical canisters provide the ammunition, kilometers of hyper-condensed monofilament lengths held in a power field. When triggered, the filaments emerge in what appears to be gouts of smoke. Users attempting to pull away from the strands are cut into ribbons by the impossibly sharp threads. While the weapon itself is thought to be of human manufacture (though reminiscent of some alien devices), the filaments are believed to be of xenos origin and thus no reputable manufacturer will take credit for the gun’s production. Despite this, they are bought and traded throughout the Expanse and in the Port Wander system.
 
 _Source: RT Into the Storm, p. 119_
@@ -37,6 +39,8 @@ _Source: RT Into the Storm, p. 119_
 
 - Class: Heavy → Basic
 - Special: Blast (1), Tearing → Blast (1), Inaccurate, Tearing
+
+### Rogue Trader – Living Errata v1.4
 
 Table 3-3: Exotic Ranged Weapons (page 120): The Razorweb Launcher has the class “Basic,” not “Heavy.” In addition, it has the [Inaccurate](../qualities/inaccurate-quality.md) Quality.
 

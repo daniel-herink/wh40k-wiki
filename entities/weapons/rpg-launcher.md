@@ -3,7 +3,7 @@ title: "RPG Launcher"
 slug: rpg-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 Core Rulebook | 132 | official | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 More powerful than a standard grenade launcher, an RPG launcher is capable of accurately hitting a target hundreds of metres away.
 

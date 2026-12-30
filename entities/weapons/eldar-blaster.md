@@ -3,7 +3,7 @@ title: "Eldar Blaster"
 slug: eldar-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Eldar Character Guide | 54 | fan | Basic | 30m | S/–/– | 2d10+5 E | 8 | 24 | Full | — | 1.2 kg | Unique |
 
 ## Description
+
+### Rogue Trader
 
 Some Eldar corsairs favour this small, pistol-like weapon for devastating short range attacks against armoured targets. It fires a stream of mysterious dark energy, still under investigation by the Adeptus Mechanicus and the Ordo Xenos. This energy is similar to laser emissions in some respects, but rather than punching holes through armor and flesh it instead rips apart targets in explosive blasts—leading to its common Imperial designation as a “Blaster.” Such is the potency of this energy that even the thickest armour can be compromised with ease.
 

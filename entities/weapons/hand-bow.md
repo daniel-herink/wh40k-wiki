@@ -3,7 +3,7 @@ title: "Hand Bow"
 slug: hand-bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -24,6 +24,8 @@ class: ["Pistol"]
 | OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md) (5) | 1 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 This weapon offers the hitting power of a crossbow but in a pistol grip, suitable for one-handed operation but at shorter ranges. The ease at which they can be broken down and concealed, as well as their silent operation, makes them a favoured weapon of assassins.
 

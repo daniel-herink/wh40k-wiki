@@ -3,7 +3,7 @@ title: "Unruly"
 slug: unruly
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, mount-trait, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: mounts.
 | BC Tome of Blood | 49 | official |
 
 ## Rules text
+
+### Black Crusade – Tome of Excess
 
 Whenever the mount suffers Damage, its rider must make a Challenging (+0) Riding Test or be thrown. Once it has unseated its rider, the mount either flees, or tries to repay the harm that it suffered in the most violent way possible, depending on its personality. Riders suffer an additional –10 penalty to all Riding Tests when riding a mount with this Trait. A mount with this Trait cannot have the Loyal Trait.
 

@@ -3,7 +3,7 @@ title: "Aegis-Redback"
 slug: aegis-redback
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 The Inquisitor's Handbook | 121 | official | Heavy | 80m | S/–/– | — | 0 | 4 | 3 Full | [Blast](../qualities/blast-quality.md) (6), [Snare](../qualities/snare-quality.md) | 17 kg | 2,000 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Heavy Webber)
 

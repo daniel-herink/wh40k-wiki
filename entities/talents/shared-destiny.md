@@ -3,7 +3,7 @@ title: "Shared Destiny"
 slug: shared-destiny
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 90 | official | 1 | Willpower 40 | Fellowship, Leadership |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Those who fight at the side of an Inquisitor know each battle can be their last, but a good Inquisitor watches over his own. With one eye on his Acolytes and another on their enemies, he ensures his people live to fight another day.
 

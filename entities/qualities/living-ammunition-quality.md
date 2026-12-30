@@ -3,7 +3,7 @@ title: "Living Ammunition"
 slug: living-ammunition-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [quality, weapon-quality, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ Quality of: weapons.
 | OW Salvaging Solace | 16 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
 

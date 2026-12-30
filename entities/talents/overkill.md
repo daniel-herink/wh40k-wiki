@@ -3,7 +3,7 @@ title: "Overkill"
 slug: overkill
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 102 | official | 3 | Perception 45, Bulging Biceps | Perception, Offence |
 
 ## Rules text
+
+### Only War
 
 The character has spent enough time fighting the enemies of the Imperium to know that some creatures do not die when all sense says that they should expire, and that it is better to be safe than sorry when dealing with the unknown.
 

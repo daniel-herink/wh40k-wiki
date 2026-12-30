@@ -3,7 +3,7 @@ title: "Webber"
 slug: webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | DH2 Core Rulebook | 154 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | [Blast](../qualities/blast-quality.md) (5), [Snare](../qualities/snare-quality.md) (1) | 8 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The most commonly used web weapon, it is often called into play to subdue those violating the Emperor’s Law. They have a longer range and each shot can cover a small group of people, incapacitating entire crowds when used in large numbers. The webbing breaks down on its own and flakes away after 1d5 hours.
 

@@ -3,7 +3,7 @@ title: "Arterial Strike"
 slug: arterial-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 9 | official | WS 40, Passing Slash |
 
 ## Rules text
+
+### Rogue Trader
 
 There is more to slaying the lesser creatures than raw velocity and power, and this character has mastered not just the brute technique but the delicate art of killing this way.
 

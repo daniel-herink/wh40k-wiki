@@ -3,7 +3,7 @@ title: "Solid Projectile Weapon Mastery"
 slug: solid-projectile-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 104 | official | 3 | Ballistic Skill 45, Solid Projectile Weapon Expertise | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Only War
 
 Some troopers hone their skills with solid projectile weapons despite their apparently primitive construction, becoming as well-versed in their use as their most adept lasgun-wielding counterparts are with their own firearms.
 

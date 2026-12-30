@@ -3,7 +3,7 @@ title: "Electro-Flail"
 slug: electro-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -26,6 +26,8 @@ class: ["Melee"]
 | DH2 Enemies Within | 47 | official | Melee | — | 1d10+2 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4.5 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Electro-flails are groups of tendril-like lashes, attached to a short staff or handle. These flails have a short reach, but as they strike in devastating masses of hits they can be extraordinarily effective at incapacitating a foe.
 

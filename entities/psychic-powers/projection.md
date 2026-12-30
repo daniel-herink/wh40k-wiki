@@ -3,7 +3,7 @@ title: "Projection"
 slug: projection
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [psychic-power, telepathy, line-dh1]
 sources:
@@ -38,6 +38,8 @@ _Source: DH1 Core Rulebook, p. 181_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Projection power on page 180 should include the addition: “A Projected Psyker may use any other Telepathy Discipline powers he possesses.”
 

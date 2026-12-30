@@ -3,7 +3,7 @@ title: "Power Fist"
 slug: power-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -34,6 +34,8 @@ aliases: ["Power Fist (Mezoa)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Melee (Power)
 
 Rather than encasing an edged weapon with a power field, the energy field here is instead used to disrupt material in a more violent fashion. Worn as a hugely oversized glove, when the mechanically augmented fist strikes or clenches its target it can tear open the heaviest armour. Unprotected enemies simply erupt in a shower of ruined flesh, as if a grenade had exploded inside them. Power fists are more common as part of power armour suits where the massive power requirements can be met by integral energy packs, but some elite Imperial forces and high-ranking officers also use them with the aid of backpack power sources.
@@ -63,6 +65,8 @@ _Source: DH2 Core Rulebook, p. 162_
 | RT Core Rulebook | 132 | official | Melee | — | 2d10E† | 9 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 13 kg | Very Rare |
 
 ### Description
+
+#### Rogue Trader
 
 Rather than encasing an edged weapon with a power field, a power fist uses the energy to disrupt material in a more violent fashion. Worn as a huge glove, when the mechanically augmented fist strikes its target it can tear open even the heaviest armour and burst flesh into a shower of blood and tissue. Unless worn as part of power armour, they normally require heavy backpack-mounted power sources connected to the fist via heavy cables. The Mezoa-pattern specialises in an oversized mantle to increase punching power, and suitably braced the user can knock through the strongest bulkheads. Most are ancient relics, with the mantle inscribed with family heraldry or iconography indicating impressive victories.
 

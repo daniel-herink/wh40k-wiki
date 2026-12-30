@@ -3,7 +3,7 @@ title: "Electrocorrosive Whip"
 slug: electrocorrosive-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT The Soul Reaver | 113 | official | Melee | 3m | 1d10+4 R | 8 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 2 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 An electrocorrosive whip is a lashing tongue of venom-soaked polymer with a high-yield neuroelectric generator in its handle. The merest touch is painful in the extreme, and leaves foes debilitated and enfeebled by both toxin and electrical shock. Any creature that suffers one or more Damage from an electrocorrosive whip, after reduction from Armour and Toughness Bonus, also suffers 1d10 Strength Damage.
 

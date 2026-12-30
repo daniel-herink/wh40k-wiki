@@ -3,7 +3,7 @@ title: "Touched by the Fates"
 slug: touched-by-the-fates-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Some books print this as a talent: [Touched by the Fates](../talents/touched-by-
 
 ## Rules text
 
+### Deathwatch, Only War
+
 The NPC has a number of [Fate Points](../rules/fate-points.md) shown in parentheses after the trait. He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The rules for [Righteous Fury](../rules/attacks.md) also apply to this NPC.
 
 _Source: DW Core Rulebook, p. 136_
@@ -52,6 +54,8 @@ _Source: DH2 Core Rulebook, p. 140_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Touched By the Fates (X) (page 143): Add the following sentence to the end of this section: “See page 363 for more information on NPCs and Fate Points.”
 

@@ -3,7 +3,7 @@ title: "Eternal Decay"
 slug: eternal-decay
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 54 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Armoured panels fall away to reveal the constantly regenerating toxic mess within the Daemon Engine’s shell.
 

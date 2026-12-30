@@ -3,7 +3,7 @@ title: "Rune sword"
 slug: rune-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -19,6 +19,8 @@ sources:
 | BC Tome of Blood | 39 | official | – | 1d10 R | 2 | [Balanced](../qualities/balanced-quality.md), [Tainted](../qualities/tainted-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Near Unique |
 
 ## Description
+
+### Black Crusade
 
 Rune swords are basic blades once said to have been the prison for mighty daemonic entities. How they survived the violent expulsion of their former inhabitant is unknown, but each weapon retains something of the Daemon that once gave it its power. Even these small fragments of daemonic essence though are enough to make each sword a weapon worthy of the mighty warlords of the Screaming Vortex.
 

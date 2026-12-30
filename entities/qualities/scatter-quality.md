@@ -3,7 +3,7 @@ title: "Scatter"
 slug: scatter-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Only War
+
 The standard ammunition of these weapons spreads out when fired, hitting more of the target. If fired at a foe within Point Blank range, each two degrees of success the firer scores indicates another hit (use Table 7-6: Multiple Hits on page 190). However, at longer ranges this spread of small projectiles reduces its effectiveness. All Armour Points are doubled against hits from scatter weapons at Long or Extreme Range.
 
 _Source: DH1 Core Rulebook, p. 130_
@@ -62,6 +64,8 @@ _Source: DH2 Core Rulebook, p. 149_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 Scatter Quality (page 173): Instead of the current entry for this weapon Quality, text for the Scatter Quality should read as follows: “At Point Blank Range, this weapon gains +10 to hit and deals +3 Damage. At Short Range, this weapon gains +10 to hit. At any longer ranges, this weapon suffers –3 Damage.”
 

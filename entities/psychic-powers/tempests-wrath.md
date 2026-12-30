@@ -3,7 +3,7 @@ title: "Tempest's Wrath"
 slug: tempests-wrath
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, space-wolves-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 199_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Tempest’s Wrath (page 198): Add the following sentence to the description of the power: “The effect of this power does not move with the Rune Priest and remains centred on the point where the Rune Priest originally used the power; however, the Rune Priest does not need to remain within the radius of Tempest’s Wrath in order to sustain it. Only one Tempest’s Wrath power can be sustained by a Rune Priest.”
 

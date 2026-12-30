@@ -3,7 +3,7 @@ title: "Hand Cannon"
 slug: hand-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Pistol"]
 | DH2 Core Rulebook | 154 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 A variant of the stub revolver, the huge hand cannon fires enormous rounds designed to not only take down a target but make a loud and intimidating noise when doing so. These weapons produce ferocious recoil, and unless fired two-handed, impose a –10 penalty to Ballistic Skill Tests.
 

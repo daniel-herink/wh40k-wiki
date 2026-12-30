@@ -3,7 +3,7 @@ title: "Injury and Healing"
 slug: injury-and-healing
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -60,6 +60,8 @@ In addition to Wound loss and other sorts of Damage, characters may also become 
 
 #### Errata and FAQ
 
+##### Dark Heresy (1st ed.) – Errata v3.0
+
 The Becoming Stunned section on page 200 should include the addition: “Anyone who was in melee combat with the stunned character is no longer considered to be engaged in melee combat with the stunned character. While the stunned character can make no actions, he is not considered to be helpless or unaware.”
 
 _Source: DH1 Errata v3.0, p. 11_
@@ -103,6 +105,8 @@ On Mordechai’s next Turn, he spends a Fate Point to recover from being Stunned
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 The example on page 201 omits an important detail. In that example, the character Mordechai suffers critical damage that includes him being Stunned. Then, Mordechai makes an attack next round, which violates the definition of being Stunned. The example should have included a line about Mordechai spending a Fate Point to remove the stun effect.
 
@@ -260,6 +264,8 @@ Whenever a character’s total Damage exceeds his Wounds, he begins to take Crit
 
 ##### Errata and FAQ
 
+###### Rogue Trader – Living Errata v1.4
+
 Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -364,6 +370,8 @@ Characters can fall off things for all manner of reasons, though the results are
 
 ##### Errata and FAQ
 
+###### Rogue Trader – Living Errata v1.4
+
 Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -439,6 +447,8 @@ Damage is physical trauma dealt to a character. Characters can suffer Damage a n
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Damage (page 250): The sentence “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his arms, body, and legs” should change to “He is also wearing Adeptus Astartes power armour that provides 10 Armour Points of protection to his body and 8 Armour Points of protection to his arms and legs.”
 
@@ -549,6 +559,8 @@ Gravity is an ever-present danger to characters who have a nasty habit of fallin
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Falling (page 261): The sentence “To work out Damage from falling, simply roll 1d10+1 for every meter the character fell.” should be changed to “To work out Damage from falling, simply roll 1d10 and add +1 for every meter the character fell.” Add the following sentence at the end of the section: “The character ends prone at the end of falling, but can roll Challenging (+0) Agility Test to avoid landing prone.”
 
@@ -978,6 +990,8 @@ Not all injuries in DARK HERESY are lethal. Exhaustion, combat trauma, or swappi
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue level, it counts as half value and tasks using it take twice as long. When his Fatigue level is higher than TB+WPB, he falls unconscious for 10–TB minutes and revives with Fatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB. Each hour of complete rest removes 1 level of Fatigue; after 6 hours all Fatigue is removed.”
 
 _Source: DH2 Errata and FAQ v1.2, p. 5_
@@ -997,6 +1011,8 @@ A character’s Fatigue threshold is equal to his Toughness bonus and Willpower 
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Fatigue Threshold (page 233): Replace this paragraph with the following “A character’s Fatigue threshold is equal to his Toughness bonus and Willpower bonus added together. If a character’s levels of Fatigue ever exceeds this threshold, the character passes out and is Unconscious for 10–TB minutes. At the end of that time, he awakens with his levels of Fatigue lowered by a number equal to his Toughness bonus. If this result would still exceed his Fatigue Threshold, he awakens instead with his levels of Fatigue equal to a value one less than his Fatigue Threshold. If a character’s Fatigue ever exceeds double the amount of his Fatigue threshold, the character dies.”
 
@@ -1087,6 +1103,8 @@ A character can be set on fire in several different ways (none of them pleasant)
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can the damage roll as a result of Fire (page 243) result in Righteous Fury?
 

@@ -3,7 +3,7 @@ title: "Orthoproxy"
 slug: orthoproxy
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have learnt to draw mental fortitude from a liturgical circuit buried deep within your skull. You may “tune out” mind control attempts by concentrating on the prayers recited by the proxy unit. This grants you a +20 bonus to Willpower Tests made to resist mind control or interrogation.
 
 _Source: DH1 Core Rulebook, p. 120_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 A liturgical circuit has been implanted within the Explorer’s skull, allowing him to focus on the prayers recited by the proxy unit when his mental fortitude is in peril. He receives a +20 bonus to Willpower Tests made to resist mind control or interrogation.
 
@@ -40,7 +42,7 @@ _Source: RT Core Rulebook, p. 104_
 
 Same text in: DW Core Rulebook, p. 124.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Either part of the character’s brain has been removed or an inhibitor such as a reason inhibitor circuit has been implanted within the character’s skull, allowing him ignore mental strain that would affect a more “complete” person. The character receives a +20 bonus to Willpower Tests made to resist mind control or interrogation. He tends not to get jokes, however.
 

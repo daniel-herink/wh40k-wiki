@@ -3,7 +3,7 @@ title: "Miraculous Recovery"
 slug: miraculous-recovery
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 108 | official | Pure Faith, Divine Ministrations |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Potent is the power of the God-Emperor that even the greatest of injuries and the most grievous of wounds are as nothing when bathed in his divine light. This Talent allows the faithful to perform a miraculous healing and mend broken limbs, torn flesh, and missing ears. Only the faithful may benefit from this miracle however and they seldom survive completely intact.
 

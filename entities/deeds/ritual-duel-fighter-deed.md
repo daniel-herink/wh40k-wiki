@@ -3,7 +3,7 @@ title: "Ritual Duel Fighter"
 slug: ritual-duel-fighter-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -52,6 +52,8 @@ _Source: DW Rites of Battle, p. 78_
 **What changes:**
 
 - Result 5: Lightning Attack instead of Swift Attack for a character who already has Swift Attack
+
+### Deathwatch – Living Errata v1.1
 
 Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to: “When the duel began, you charged your opponent and overwhelmed him in a matter of moments. You gain Rival (Dark Angels or Space Wolves) and Swift Attack Talents. If you already possess the Swift Attack Talent, you gain Lightning Attack Talent instead.”
 

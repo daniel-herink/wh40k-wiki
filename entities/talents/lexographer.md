@@ -3,7 +3,7 @@ title: "Lexographer"
 slug: lexographer
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Without | 65 | official | 2 | Rank 3 in Linguistics (Any) | Intelligence, Knowledge |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 From years poring over dusty tomes and examining ancient ruins on forgotten worlds—and perhaps even speaking face-toface with inhuman beings—the Acolyte has become an expert in deciphering lost human languages as well as those of xenos.
 

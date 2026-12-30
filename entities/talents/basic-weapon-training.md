@@ -3,7 +3,7 @@ title: "Basic Weapon Training"
 slug: basic-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -29,6 +29,8 @@ sources:
 - **DW Core Rulebook:** Bolt, Las, Launcher, Melta, Plasma, Primitive, SP and Universal
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You have received Basic Weapon Training in a group of weapons, and can use them without penalty.
 

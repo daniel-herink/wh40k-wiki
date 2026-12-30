@@ -3,7 +3,7 @@ title: "Splinter Cannon"
 slug: splinter-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Heavy"]
 | DH2 Enemies Without | 48 | official | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) (4) | 5 kg | Extremely Rare |
 
 ## Description
+
+### Rogue Trader
 
 Surprisingly light given their size, Splinter Cannons are potent support weapons capable of unleashing lethal hails of toxic, razor-sharp crystalline barbs that tear through flesh and light armour. While their light weight comes partially from their alien construction, there is other trickery at work, manipulating gravity to make these weapons easier to wield on the move.
 

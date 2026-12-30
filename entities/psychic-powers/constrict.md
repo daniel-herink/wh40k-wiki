@@ -3,7 +3,7 @@ title: "Constrict"
 slug: constrict
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -51,6 +51,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 12_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Constrict on page 170 should read: “With a word, thought, or gesture, you can command the flesh of your target to sharply constrict. The target’s windpipe closes, choking them and cutting off their breath. They begin to suffocate (See Suffocation on page 210). Each Round, the target must spend a Free Action to test Willpower. On a success, the target may act normally (however, the target is still subject to the suffocating effect). On a failure, the target must spend a Full Action to test Toughness. On a success, he regains control over his body and clears his windpipe. On a failure, he continues to suffocate. The target is considered to be engaged in strenous physical activity.”
 

@@ -3,7 +3,7 @@ title: "Warp Banisher"
 slug: warp-banisher
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Enemies of the Imperium | 139 | official | 3 | Willpower 40, Resistance (Psychic Powers) | Psyker, Willpower |
 
 ## Rules text
+
+### Only War
 
 Battlefield Requirement: If a character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power by four or more Degrees of Success while on a mission, he gains the ability to purchase the Warp Banisher Talent. Description: This character’s mind is extraordinarily resilient against the power of the witch, allowing him to throw off foul sorceries and other attempts to pry into his mental realm and subvert him from within.
 

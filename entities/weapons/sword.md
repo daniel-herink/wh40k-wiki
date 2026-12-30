@@ -3,7 +3,7 @@ title: "Sword"
 slug: sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader, Only War
 
 Swords can range from short dagger-like models to longer elaborate duelling blades. The nature of the blade (single or double-edged, curved or straight, flexible or stiff, cutting or stabbing, and so on) varies with the intent of the sword and the taste of its user.
 

@@ -3,7 +3,7 @@ title: "Ork Choppa"
 slug: ork-choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | official | Melee | — | 1d10+1 R | 2 | [Unbalanced](../qualities/unbalanced-quality.md) | 8 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Orks prefer these huge and heavy bladed, oversized weapons, sometimes edged with jagged teeth to make them even more deadly. Anyone strong enough to lift one will find their crude design effective for cutting tough armour.
 

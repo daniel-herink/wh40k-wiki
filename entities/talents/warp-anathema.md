@@ -3,7 +3,7 @@ title: "Warp Anathema"
 slug: warp-anathema
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 93 | official | 3 | Warp Disruption, Willpower 55 | Intelligence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Some Untouchables darken the Immaterium so strongly that psykers reel from them in pain. Those who draw their powers from the Warp can even be reduced to normal mortals, cut off from access to the Sea of Souls by a being without a soul.
 

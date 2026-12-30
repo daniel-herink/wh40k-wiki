@@ -3,7 +3,7 @@ title: "Starship Upgrades"
 slug: starship-upgrades
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -173,6 +173,8 @@ _Source: RT Into the Storm, p. 165_
 
 ### Errata and FAQ
 
+#### Rogue Trader – Living Errata v1.4
+
 Table 3–6: Upgrades (page 164): The “Staravar Laser Macrobattery” entry should instead be the “Storm Trooper Detachment” entry. The Rarity remains unchanged.
 
 _Source: RT Living Errata v1.4, p. 9_
@@ -246,6 +248,8 @@ _Source: RT Hostile Acquisitions, p. 78_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Overload Shield Generators (page 77): The third paragraph in this item’s entry contains the sentence “[Best Craftsmanship](../qualities/craftsmanship.md) overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1.” It should instead read: “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1 at all times.”
 

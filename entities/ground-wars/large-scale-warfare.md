@@ -3,7 +3,7 @@ title: "Large-Scale Warfare"
 slug: large-scale-warfare
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, ground-wars, line-rt]
 sources:
@@ -158,6 +158,8 @@ Ground units not designated as dedicated anti-aircraft units deal half damage wh
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Small Units and Attack Dice (page 125): This page should contain the following sidebar:
 

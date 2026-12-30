@@ -3,7 +3,7 @@ title: "Pugilist"
 slug: pugilist
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 103 | official | 1 | Strength 30 | Offense, Strength |
 
 ## Rules text
+
+### Only War
 
 When facing down the terrible foes of the Imperium, most soldiers prefer to be standing behind the largest guns available. Though this is perhaps wise, it is rarely the case for the vast majority of Guardsmen. As such, many Guardsmen become adept at fighting with other weapons, including their bare hands.
 

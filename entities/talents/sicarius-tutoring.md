@@ -3,7 +3,7 @@ title: "Sicarius Tutoring"
 slug: sicarius-tutoring
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Daemon Hunter | 56 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Each Acolyte receives different training from their Ordo Sicarius contacts before returning to the service of the Ordo Malleus. When this Talent is purchased the Acolyte gains a different benefit depending upon his career, as follows:
 

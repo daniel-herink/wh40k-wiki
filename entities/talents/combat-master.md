@@ -3,7 +3,7 @@ title: "Combat Master"
 slug: combat-master
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Through a combination of reflex and perception you are able to keep many more opponents at bay in melee than a lesser skilled Acolyte might. Opponents fighting you in hand-to-hand gain no bonuses for outnumbering you.
 
 _Source: DH1 Core Rulebook, p. 115_
@@ -43,7 +45,7 @@ The Explorer’s weapon seems to be everywhere at once, keeping many more oppone
 
 _Source: RT Core Rulebook, p. 97_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for outnumbering him.
 
@@ -60,6 +62,8 @@ _Source: DH2 Core Rulebook, p. 125_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Does the Combat Master talent (page 124) negate the bonus multiple opponent’s with the Double Team talent (page 126) would gain?
 

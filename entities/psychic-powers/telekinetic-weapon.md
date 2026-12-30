@@ -3,7 +3,7 @@ title: "Telekinetic Weapon"
 slug: telekinetic-weapon
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [psychic-power, telekinesis, line-rt, line-bc]
 sources:
@@ -62,6 +62,8 @@ _Source: BC Core Rulebook, p. 227_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Telekinetic Weapon (page 171): This Technique deals an additional +3 Damage per point of effective Psy Rating, not +1.
 

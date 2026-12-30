@@ -3,7 +3,7 @@ title: "Will of the Inquisitor"
 slug: will-of-the-inquisitor
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 90 | official | 3 | Fated, Intelligence 50, Perception 50, Willpower 55 | Knowledge, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug off lethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible.
 

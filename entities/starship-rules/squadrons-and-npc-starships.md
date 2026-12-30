@@ -3,7 +3,7 @@ title: "Squadrons and NPC Starships"
 slug: squadrons-and-npc-starships
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -106,6 +106,8 @@ NPC starships are able to sustain an amount of Crew Population or Morale damage 
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Crew Population and Morale (page 115): The first sentence of the third paragraph of this section reads: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating.” It should instead read: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating Bonus (the tens digit of their Crew Rating).”
 

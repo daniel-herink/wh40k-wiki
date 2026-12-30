@@ -3,7 +3,7 @@ title: "Devastating"
 slug: devastating-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [quality, weapon-quality, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ Quality of: weapons.
 | BC Core Rulebook | 150 | official |
 
 ## Rules text
+
+### Deathwatch
 
 Either because of an unnatural psychological property or pure destructive power, a Devastating weapon shakes the confidence of a Squad struck by it. If the weapon hits, it does one additional point of Cohesion Damage regardless of Damage to Wounds, in addition to secondary effects on Cohesion from the hit’s Damage and other results. If the target is a Horde, it reduces its magnitude by a number equal to the number in parenthesis every time it is hit by this weapon.
 

@@ -3,7 +3,7 @@ title: "Eldar Guardian"
 slug: eldar-guardian
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, eldar, line-dh2]
 sources:
@@ -70,6 +70,8 @@ _Source: DH2 Core Rulebook, p. 412–413_
 **What changes:**
 
 - Shuriken Catapult, Clip: 100 → 120
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Eldar Guardian, Dusk Viper Corsair (page 412): Replace the shuriken catapult weapon profile with the following:
 

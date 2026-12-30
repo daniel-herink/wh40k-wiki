@@ -3,7 +3,7 @@ title: "Gauss"
 slug: gauss-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, dw, bc]
 tags: [quality, weapon-quality, line-rt, line-dw, line-bc]
 sources:
@@ -29,6 +29,8 @@ Quality of: weapons.
 | RT Fear and Loathing 1.5.2 | 91 | fan |
 
 ## Rules text
+
+### Rogue Trader – Shedding Light
 
 Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts [Righteous Fury](../rules/attacks.md) (without making a second attack roll as normal).
 

@@ -3,7 +3,7 @@ title: "Mutations"
 slug: mutations
 type: rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -181,6 +181,8 @@ _Source: DH2 Core Rulebook, p. 292–293_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Table 12-4: Major Mutations on page 335 should have the following corrections:
 
 - The description for rolls 51-61, Clawed/Fanged, should include the [Primitive](../qualities/primitive-quality.md) special quality after the listed damage.
@@ -188,6 +190,8 @@ Table 12-4: Major Mutations on page 335 should have the following corrections:
 - The description for roll 00, Hellspawn, should say “…Frightening and Daemonic traits…” instead of “…Frightening and Daemonic Aura traits…”
 
 _Source: DH1 Errata v3.0, p. 2_
+
+### Rogue Trader – Living Errata v1.4
 
 Wyrdling Mutation (Page 369): In Table 14-3: Mutations the Wyrdling Mutation found at roll 51-55 should have the following appended to the end of its text: “The mutant still needs to meet the minimum requisites for their chosen Psychic Techniques and both Techniques must be from the same Discipline. They do not gain the Basic Technique of the Discipline.” Battle Servitor (Charron-Pattern) (page 374–375): This creature’s Traits list the “Armour Plated” Trait. This Trait should be removed, and the value of its Machine Trait should be 6 instead of 4.
 

@@ -3,7 +3,7 @@ title: "Daemonette"
 slug: daemonette
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature, daemons-of-slaanesh, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -240,6 +240,8 @@ _Source: DH2 Enemies Beyond, p. 123_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Daemonette on page 351 should have the following profile for its pincer claw: 1d10+5 R, Pen 3, Tearing.
 

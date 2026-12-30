@@ -3,7 +3,7 @@ title: "Wraithbone Calling"
 slug: wraithbone-calling
 type: talent
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Eldar Character Guide | 83 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 This talent allows the Bonesinger to call forth Wraithbone from the Warp, then shape it into the various arms and armaments utilized by the Eldar. An appropriate [Trade](../skills/trade-skill.md) skill test is still required, and the appropriate amount of time must be taken as per the crafting rules.
 

@@ -3,7 +3,7 @@ title: "Envoy of the Greater Good"
 slug: envoy-of-the-greater-good
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 10 | official | Fellowship 45, Charm +10 |
 
 ## Rules text
+
+### Rogue Trader
 
 From long practice, the Tau Empire has established first contact practices that have served them well in establishingpositive and productive relationships with new groups and species they encounter.
 

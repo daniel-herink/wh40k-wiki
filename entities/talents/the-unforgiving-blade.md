@@ -3,7 +3,7 @@ title: "The Unforgiving Blade"
 slug: the-unforgiving-blade
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -20,6 +20,8 @@ sources:
 | DH1 Blood of Martyrs | 111 | official | Pure Faith, Wrath of the Righteous |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Blessed are the blades that smite the daemon, the witch, and the psyker. With divine steel the children of the warp are cut deep, and their blood spilled as a sign of their betrayal of the purity of humanity. This ability allows the faithful to bless a blade to deal horrific damage to those who are either touched by the warp or call upon its powers as part of their cursed existence.
 

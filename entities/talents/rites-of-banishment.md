@@ -3,7 +3,7 @@ title: "Rites of Banishment"
 slug: rites-of-banishment
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 62 | official | 2 | Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology) | Offence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 In battle against the daemonic, the Acolyte ceaselessly intones sacred rites and invocations against the Daemon, calling on the Emperor to cast the abominations back into the Warp. These holy words disrupt the Daemon’s hold in the material universe, weakening its malefic form.
 

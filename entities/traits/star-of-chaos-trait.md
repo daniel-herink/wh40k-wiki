@@ -3,7 +3,7 @@ title: "Star of Chaos"
 slug: star-of-chaos-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Star of Chaos drenches the area with unnatural power, granting unholy vigour to followers of the Ruinous Powers whilst smashing foes apart like an enormous wrecking ball.
 

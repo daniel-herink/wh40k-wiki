@@ -3,7 +3,7 @@ title: "Guldaniri Bile Projector"
 slug: guldaniri-bile-projector
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 _※ DH2 Enemies Without p. 53: Range printed as “60”, corrected to “60m” (printing error)._
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 Although little evidence of their civilisation remains, the weapons of the Guldaniri continue to terrorise Low Worlds across Rubicon. Their bile projectors fire bursts of a concentrated caustic liquid powerful enough to melt flesh and armour alike. Popular with the Faceless Trade, these weapons are dangerously easy to find, something many Ordo Xenos Inquisitors find troubling.
 

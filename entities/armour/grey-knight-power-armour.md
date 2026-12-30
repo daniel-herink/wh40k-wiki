@@ -3,7 +3,7 @@ title: "Grey Knight Power Armour"
 slug: grey-knight-power-armour
 type: armour
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Daemon Hunter | 135 | official | All | 8 (Body 10) | 180 kg | 1 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The iconic symbol of the Space Marine, power armour is among the finest protection a warrior of the Imperium can ever hope to wear. The armour’s ceramite plating provides AP 10 to the Body and AP 8 to all other Locations. In addition to this ample protection power armour also grants the wearer the following effects:
 

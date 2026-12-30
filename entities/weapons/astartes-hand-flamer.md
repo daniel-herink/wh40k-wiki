@@ -3,7 +3,7 @@ title: "Astartes Hand Flamer"
 slug: astartes-hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Pistol"]
 
 ## Description
 
+### Deathwatch
+
 This hand-held flamer is still capable of unleashing large blasts of flame, but is good for only a few shots before the fuel canister must be switched out.
 
 _Source: DW Core Rulebook, p. 150_
@@ -43,6 +45,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

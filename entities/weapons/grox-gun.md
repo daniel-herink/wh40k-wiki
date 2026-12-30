@@ -3,7 +3,7 @@ title: "Grox Gun"
 slug: grox-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT Faith and Coin | 82 | official | Basic | 110m | S/–/– | 1d10+4 I | 4 | 5 | 2 Full | [Unreliable](../qualities/unreliable-quality.md) | 6 kg | Common |
 
 ## Description
+
+### Rogue Trader
 
 A catchall term for a wide variety of high-calibre rifles produced by thousands of manufactorums and forge worlds across the Calixis Sector, Grox guns are so called for their ability to drop a Grox with a single shot. Grox guns come in many shapes and sizes, though they tend to be longbarrelled rifles suitable for hunting. Though generally not finely-crafted or particularly reliable, Grox guns are cheap, functional weapons that are widely available across many worlds of the Koronus Expanse.
 

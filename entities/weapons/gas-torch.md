@@ -3,7 +3,7 @@ title: "Gas Torch"
 slug: gas-torch
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 121 | official | Basic | 5m | S/–/– | 1d10+1 E | 2 | 5 | 2 Full | [Flame](../qualities/flame-quality.md) | 20 kg | 150 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Flame)
 

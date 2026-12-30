@@ -3,7 +3,7 @@ title: "'Ard"
 slug: ard
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Navis Primer | 53 | official |
 
 ## Rules text
+
+### Rogue Trader
 
 Orks are extremely resilient, their bodies capable of withstanding and surviving injury that would kill humans, and recovering swiftly enough from even the most grievous wounds to get back into the fight within days. Orks gain the Unnatural Toughness (x2)
 

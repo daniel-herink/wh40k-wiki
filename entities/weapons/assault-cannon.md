@@ -3,7 +3,7 @@ title: "Assault Cannon"
 slug: assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dw]
 tags: [weapon, line-dh1, line-dw]
 sources:
@@ -21,6 +21,8 @@ aliases: ["Assault Cannon (Samech Pattern)"]
 | DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 60 kg | 7,000 | Very Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Heavy (SP)
 

@@ -3,7 +3,7 @@ title: "Pit of Despair"
 slug: pit-of-despair-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 54 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Daemon Engine’s mouth opens to reveal a gaping pit of nothingness. A moment later, anything unfastened races towards the Daemon Engine, vanishing into the darkened maw.
 

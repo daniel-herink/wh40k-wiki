@@ -3,7 +3,7 @@ title: "Not Quite Human"
 slug: not-quite-human
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Humanity's Shield (5-6-17) | 23 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
 While biologically divergent evolutions of humanity, Abhumans are still treated with a degree of distrust by the rest of Humanity.
 

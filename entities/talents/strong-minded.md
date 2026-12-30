@@ -3,7 +3,7 @@ title: "Strong Minded"
 slug: strong-minded
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Your mind is like a fortress guarded against psychic attack. You may reroll failed Willpower Tests to resist any Psychic Powers that affect your mind. Psychic Powers that have a physical effect, such as Telekinesis, are unaffected by this Talent.
 
 _Source: DH1 Core Rulebook, p. 123_
 
-### Rogue Trader
+### Rogue Trader, Only War
 
 The Explorer’s mind acts as a fortress against psychic attacks. He may re-roll failed Willpower Tests to resist any Psychic Techniques that affect his mind. Psychic Techniques that have a physical effect, such as Telekinesis, are unaffected by this Talent.
 

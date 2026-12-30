@@ -3,7 +3,7 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -25,6 +25,8 @@ class: ["Melee"]
 | RT Eldar Character Guide (as “Agonizer”) | 54 | fan | Melee | — | — | 1d10+3 E | 6 | — | — | [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 8 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.
 

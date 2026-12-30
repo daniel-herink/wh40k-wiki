@@ -3,7 +3,7 @@ title: "Assassin Strike"
 slug: assassin-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are like a serene dancer when engaged in combat, leaping and spiralling between dismembered corpses like some butcher ballerina. Whenever you engage an opponent and make a melee attack, you may make an [Acrobatics](../skills/acrobatics-skill.md) Test to move at your Half Move rate as a Free Action. Your opponent may not take the customary free attack.
 
 _Source: DH1 Core Rulebook, p. 114_
@@ -45,7 +47,7 @@ The Explorer’s natural agility and graceful martial forms turn him into a derv
 
 _Source: RT Core Rulebook, p. 95_
 
-### Deathwatch
+### Deathwatch, Black Crusade
 
 The character’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful [Acrobatics](../skills/acrobatics-skill.md) Test allows the character to move at half rate as a Free Action. Opponents do not receive free attacks resulting from this move. The character may only make this move once per Round.
 
@@ -68,6 +70,8 @@ _Source: DH2 Core Rulebook, p. 124_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Assassin’s Strike (page 123): Replace the second sentence with “After making a melee attack, the character may make a Challenging (+0) [Acrobatic](../skills/acrobatics-skill.md) test; if he succeeds, he may move up to his Half Move distance as a Free Action..”
 

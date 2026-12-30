@@ -3,7 +3,7 @@ title: "Unbalanced"
 slug: unbalanced-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 151 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
 Heavy and difficult to ready after an attack, these kinds of weapons impose a –10% penalty when used to Parry.
 

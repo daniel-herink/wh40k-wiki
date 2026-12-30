@@ -3,7 +3,7 @@ title: "Civitas"
 slug: civitas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 121 | official | Pistol | 25m | S/2/– | 1d10+1 E | 0 | 25 | Full | [Reliable](../qualities/reliable-quality.md) | 2 kg | 40 | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Las)
 

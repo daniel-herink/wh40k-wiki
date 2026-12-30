@@ -3,7 +3,7 @@ title: "Bred for War"
 slug: bred-for-war
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [trait, mount-trait, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ Applies to: mounts.
 | DH2 Core Rulebook | 188 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The mount ignores the downside of the Bestial Trait, and never has to take a Willpower Test when frightened, startled, or injured. A mount with this Trait cannot have the Skittish Trait.
 

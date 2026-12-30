@@ -3,7 +3,7 @@ title: "Right Gear for the Job"
 slug: right-gear-for-the-job-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -43,6 +43,8 @@ _Source: DW Rites of Battle, p. 86_
 **What changes:**
 
 - Talents: [Best-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour → Master-craftsmanship Astartes Scout Armour
+
+### Deathwatch – Living Errata v1.1
 
 Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes Scout Armour” with “[Master-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour”.
 

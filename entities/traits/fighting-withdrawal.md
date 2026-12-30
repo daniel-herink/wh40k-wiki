@@ -3,7 +3,7 @@ title: "Fighting Withdrawal"
 slug: fighting-withdrawal
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [trait, horde-trait, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: Hordes.
 | BC Tome of Blood | 71 | official |
 
 ## Rules text
+
+### Deathwatch
 
 Though broken, the horde does not simply flee, but makes a fighting withdrawal that prevents its enemies from simply overwhelming it. When a Horde with this trait breaks, it does not flee moving at its Sprint rate of movement, but instead withdraws at any movement rate that is appropriate. The Horde will also continue to make ranged attacks as it withdraws.
 

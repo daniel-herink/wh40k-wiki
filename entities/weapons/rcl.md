@@ -3,7 +3,7 @@ title: "RCL"
 slug: rcl
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Missile"]
 | RT Fear and Loathing 1.5.2 | 103 | fan | Missile | 300m | -/-/12 | 2d10+12X | 8 | 60 | Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Multiple Rocket Pods, similar to those found on the Valkyrie, are good for strafing fixed ground targets.
 

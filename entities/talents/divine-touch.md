@@ -3,7 +3,7 @@ title: "Divine Touch"
 slug: divine-touch
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 112 | official | Pure Faith, The Passion, Divine Guidance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Even the lightest of touches by those blessed by the divine God-Emperor are as acid to the flesh of the corrupt, the pure light of the faithful’s soul burning into the vile darkness of the heretic’s mind and causing him to cry out in pain and despair. This Talent allows the faithful to bring terrible pain and crippling agony to those tainted by the warp, either diminishing their power (in the case of daemons) or causing them debilitating torment (in the case of psykers and others tainted by the warp).
 

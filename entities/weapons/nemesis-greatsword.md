@@ -3,7 +3,7 @@ title: "Nemesis Greatsword"
 slug: nemesis-greatsword
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 2d10+5 E | 6 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Balanced](../qualities/balanced-quality.md) | 1500 kg | 8 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Found only on the Dreadknight battle suit (see page 132) the Nemesis Greatsword is a massive blade of silver and iron so large that not even an Adeptus Astartes in power armour can lift it. Despite its immense size, it is perfectly balanced in the hands of a Dreadknight, and is a powerful tool against even a greater daemon.
 

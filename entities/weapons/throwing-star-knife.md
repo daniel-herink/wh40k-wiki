@@ -3,7 +3,7 @@ title: "Throwing Star/Knife"
 slug: throwing-star-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Thrown"]
 | DH1 Core Rulebook | 140 | official | Thrown | 5m | 1d5 R | 0 | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 5 | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Throwing knives and stars are designed purely to be thrown; carefully crafted, their sharp cutting edges can inflict serious wounds.
 

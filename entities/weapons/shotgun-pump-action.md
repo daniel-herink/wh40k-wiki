@@ -3,7 +3,7 @@ title: "Shotgun (Pump-Action)"
 slug: shotgun-pump-action
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | [Scatter](../qualities/scatter-quality.md) | 5 kg | Average |
 
 ## Description
+
+### Only War
 
 Common amongst enforcers, mercenaries, and raiders, these weapons are robust and practical, holding more shells than a regular shotgun. The distinctive sound of a new round being chambered into a pump shotgun has led to many a scummer fleeing or a colonist’s surrender before the shot can be fired.
 

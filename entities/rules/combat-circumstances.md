@@ -3,7 +3,7 @@ title: "Combat Circumstances"
 slug: combat-circumstances
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -59,6 +59,8 @@ Targets that are at a distance of three times the range of a character’s weapo
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (1st ed.) – Errata v3.0
 
 The entry for Range on page 127 should read “All weapons are given an effective range on the weapons tables. Short range is below half of this number, long range is above double, extreme range is above three times and maximum is above four times. Below 3 metres is point blank range. The lasgun for example, has a given range of 100. Short range is 3-50 (from point blank to half the given range), medium is 50-200 (from short to double the given range), long is 200-300 (from two to three times the given range) and extreme is 300-400 (from three to four times the given range).” Appendix II includes a table that summarises weapon range brackets.
 
@@ -123,6 +125,8 @@ Rolls to hit a target within three metres with a ranged weapon are Easy (+30). N
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (1st ed.) – Errata v3.0
 
 The entry for Class on page 127 should include an addition under the Pistols section: “Pistols with the [Scatter](../qualities/scatter-quality.md) quality fired in melee are considered to be firing at Point-Blank range. However, they do not gain the +30 BS bonus for being at Point-Blank range.”
 
@@ -705,6 +709,8 @@ Weapon Skill Tests made to hit a sleeping, unconscious, or otherwise helpless ta
 
 ##### Errata and FAQ
 
+###### Only War – Living Errata v1.0
+
 Helpless Targets (page 253): The first sentence reads: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed.” It should read: “Weapon Skill tests made to hit a sleeping, unconscious, or otherwise helpless target automatically succeed with a number of Degrees of Success equal to the attacker’s Weapon Skill Bonus.”
 
 _Source: OW Living Errata v1.0, p. 3_
@@ -833,6 +839,8 @@ If an attacking character is adjacent to his target, both the character and his 
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 **Question:** Are there any restrictions in the combat actions possible when using a pistol weapon to attack in melee combat (page 144)?
 
 **Answer:** No. The user can fire in any mode (single shot, semiauto, or full auto burst), and even fire at other targets outside of his own combat.
@@ -902,6 +910,8 @@ A character is considered Prone any time he is lying on the ground. Weapon Skill
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** What kind of movement (page 245) penalties or benefits should be applied to a character who wishes to stay on the ground but also carefully move forward, such as when advancing slowly under heavy fire?
 

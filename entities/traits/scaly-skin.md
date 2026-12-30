@@ -3,7 +3,7 @@ title: "Scaly Skin"
 slug: scaly-skin
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 18 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 All Old Slann begin with the Natural Armor trait. For Saurus Scar Veterans, the value of this trait is 4.
 

@@ -3,7 +3,7 @@ title: "Codex Solo and Squad Mode Abilities (DW)"
 slug: codex-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [solo-mode, squad-mode, codex, line-dw]
 sources:
@@ -209,6 +209,8 @@ _Source: DW Core Rulebook, p. 225_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
 

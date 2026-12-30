@@ -3,7 +3,7 @@ title: "Needle Pistol"
 slug: needle-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -26,6 +26,8 @@ class: ["Pistol"]
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (5) | 1.5 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 Needle pistols use a low-power laser beam to propel small slivers of crystalline coated in viral toxins. Enemies wounded by them are almost instantly paralysed or dead within moments. As they are virtually silent and have no muzzle flash, needle weapons are ideal for assassins.
 

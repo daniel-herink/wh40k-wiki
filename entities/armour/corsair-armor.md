@@ -3,7 +3,7 @@ title: "Corsair Armor"
 slug: corsair-armor
 type: armour
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 88 | fan | All | 4 | Very Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The standard armor of the Eldar Corsairs, it is most well known for its characteristic wings. Eldar Corsair armor is a sealed environment, and contains a long range vox, auspex, and grants Dark Sight. Void impellers within grant the Flyer (12) trait in zero gravity conditions, and the microjets grant a +10 to all [Pilot](../skills/pilot-skill.md) (Personal) tests.
 

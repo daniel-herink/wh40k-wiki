@@ -3,7 +3,7 @@ title: "Tower Shield (wood)"
 slug: tower-shield-wood
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d5+1 I | 0 | [Defensive](../qualities/defensive-quality.md), [Primitive](../qualities/primitive-quality.md) | 5 kg | 40 | Uncommon |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

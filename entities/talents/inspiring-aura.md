@@ -3,7 +3,7 @@ title: "Inspiring Aura"
 slug: inspiring-aura
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 62 | official | 2 | Halo of Command | Leadership, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte’s strength of will inspires those under his command and his comrades in equal measure. Looking to his faithful example, his allies can overcome their own fear in order to do the Emperor’s work.
 

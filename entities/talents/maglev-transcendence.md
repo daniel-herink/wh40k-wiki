@@ -3,7 +3,7 @@ title: "Maglev Transcendence"
 slug: maglev-transcendence
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Devotion to the Machine God has granted you greater knowledge of miracles. As a Half Action, you may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus your Toughness Bonus. You may move at your normal running speed and must employ a Half Action each Round to concentrate on maintaining your rite. You may activate this rite whilst falling to produce a controlled descent. Provided that this rite is active when you reach the ground, then you take no Damage from falling. You may enact this rite twice in every twelve hour period.
 
 _Source: DH1 Core Rulebook, p. 119_
@@ -49,7 +51,7 @@ The character has proven his devotion to the Machine God by lacing anti-grav coi
 
 _Source: DW Core Rulebook, p. 123_
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 The Heretic has learned how to better use his inbuilt maglev coils. He may hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He may move his Run speed when making a Half Move Action, and suffers no Damage from falling if the Coils are active. Each use expends half the power stored in the coils (therefore he may use the Coils twice before recharging them).
 
@@ -60,6 +62,8 @@ Same text in: OW Core Rulebook, p. 148; DH2 Core Rulebook, p. 130.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** How does Maglev Transcendence (page 129) work in higher or lower gravity?
 

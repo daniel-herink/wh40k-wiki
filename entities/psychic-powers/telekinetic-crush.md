@@ -3,7 +3,7 @@ title: "Telekinetic Crush"
 slug: telekinetic-crush
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, telekinesis, line-rt]
 sources:
@@ -38,6 +38,8 @@ _Source: RT Core Rulebook, p. 172_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Telekinetic Crush (page 171): This Technique deals an additional +2 Damage per point of effective Psy Rating. This entry should also include the sentence: “This Technique cannot be dodged.”
 

@@ -3,7 +3,7 @@ title: "Raising an Army"
 slug: raising-an-army
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, ground-wars, line-rt]
 sources:
@@ -166,6 +166,8 @@ The sacred God-Machines of the Adeptus Mechanicus are a rarity on the battlefiel
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 8 (Base Power x2).”
 

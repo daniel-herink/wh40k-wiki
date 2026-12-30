@@ -3,7 +3,7 @@ title: "Navigators: Overview"
 slug: navigator-overview
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -57,6 +57,8 @@ Unless otherwise noted, using a Navigator Power is a Standard Action. Note that 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Navigator Powers (page 179): On page 179, column 1, the sentence reading “unless otherwise noted, using a Navigator Power is a Standard Action” should be changed to “unless otherwise noted, using a Navigator Power is a Half Action. In starship combat, unless otherwise noted, a Navigator may use one Navigator Power per Strategic Turn (at the GM’s discretion, the Navigator may use more than one power if the powers do not effect the starship combat).”
 

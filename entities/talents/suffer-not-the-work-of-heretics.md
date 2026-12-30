@@ -3,7 +3,7 @@ title: "Suffer Not the Work of Heretics"
 slug: suffer-not-the-work-of-heretics
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 108 | official | 3 | Hatred (any one), Ministorum Priest or 20+ Insanity Points | Willpower, Offence |
 
 ## Rules text
+
+### Only War
 
 Some servants of the God-Emperor are satisfied by a heretic dead at their feet, but for many more, it is not enough until all that he has wrought is torn down. From the profane idols of his blasphemous devotion to his unsanctified machines of war, all that is crafted by the hand of the heretic is as surely doomed as the blasphemer himself. By devoting himself to this ideal, the character has learned to unmake the works of his most hated foes among the enemies of the Imperium.
 

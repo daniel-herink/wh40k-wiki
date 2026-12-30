@@ -3,7 +3,7 @@ title: "Battle Rage"
 slug: battle-rage
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Despite your frenzied nature, you remain in control when engaging in melee. You can spend reactions to Parry while Frenzied.
 
 _Source: DH1 Core Rulebook, p. 114_
@@ -46,7 +48,7 @@ Long experience and indomitable will have allowed the character to master the be
 
 _Source: DW Core Rulebook, p. 115_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Long experience and indomitable will have allowed the character to master the beast within; directing its rage while keeping his head despite the howling bloodlust in his mind. The character may Parry while frenzied. In addition such is the character’s control he may reroll a failed roll to snap out of Frenzy or resist entering Frenzy if he so chooses.
 

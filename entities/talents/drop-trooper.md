@@ -3,7 +3,7 @@ title: "Drop Trooper"
 slug: drop-trooper
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 99 | official | 1 | Operate (Aeronautica) | Agility, Tech |
 
 ## Rules text
+
+### Only War
 
 The character is a veteran of many low altitude combat drops, accomplishing the death-defying feat almost by rote.
 

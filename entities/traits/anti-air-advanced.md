@@ -3,7 +3,7 @@ title: "Anti-Air (Advanced)"
 slug: anti-air-advanced
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [trait, vehicle-trait, line-ow]
 sources:
@@ -21,6 +21,8 @@ Applies to: vehicles.
 | OW Shield of Humanity | 136 | official |
 
 ## Rules text
+
+### Only War
 
 The vehicle’s primary purpose is to eliminate enemy air assets. A vehicle with this Trait ignores the standard penalties for ground vehicles firing at aircraft.
 

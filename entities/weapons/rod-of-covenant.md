@@ -3,7 +3,7 @@ title: "Rod of Covenant"
 slug: rod-of-covenant
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic", "Melee", "\u2013"]
 | RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10+9E | 8 | — | — | [Concussive](../qualities/concussive-quality.md), [Power Field](../qualities/power-field-quality.md) | — | – |
 
 ## Description
+
+### Black Crusade
 
 These signature weapons of the Praetorians can be used to emit powerful blasts at their ranged foes as well as strike with powerful blows in melee combat.
 

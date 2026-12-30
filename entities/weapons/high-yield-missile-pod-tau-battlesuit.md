@@ -3,7 +3,7 @@ title: "High Yield Missile Pod (Tau Battlesuit)"
 slug: high-yield-missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -27,6 +27,8 @@ class: ["Heavy"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader
 
 Even more potent than their smaller counterparts, highyield missile pods are capable of shattering heavier armoured vehicles and tearing aircraft from the sky.
 

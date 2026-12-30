@@ -3,7 +3,7 @@ title: "Heroic Resilience"
 slug: heroic-resilience
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Enemies of the Imperium | 138 | official | 2 | Willpower 35 | Defence, Willpower |
 
 ## Rules text
+
+### Only War
 
 Battlefield Requirement: If a character suffers five or more points of [Critical Damage](../rules/critical-damage.md) in a single battle during a mission (and lives), he gains the ability to purchase the Heroic Resilience Talent. Description: The character can endure exertion that would fell a lesser fighter, pushing past safe limits to finish the fight.
 

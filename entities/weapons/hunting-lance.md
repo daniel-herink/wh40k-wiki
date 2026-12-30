@@ -3,7 +3,7 @@ title: "Hunting Lance"
 slug: hunting-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [weapon, line-ow, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10+3 X | 7 | [Concussive](../qualities/concussive-quality.md) (3) | 4 kg | Scarce |
 
 ## Description
+
+### Only War
 
 The lance, most commonly used by Imperial Rough Riders, is tipped with an explosive charge which blows apart on impact, shattering armour and flesh alike. While commonly used to hunt big game on their native worlds, these single-use weapons are spectacularly effective against even the most well-armoured infantry—especially when wielded by a soldier mounted on a frenzied war beast. This a one-handed, single-use melee weapon.
 

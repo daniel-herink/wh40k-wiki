@@ -3,7 +3,7 @@ title: "Vigilant"
 slug: vigilant
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -22,13 +22,15 @@ sources:
 
 ## Rules text
 
+### Only War
+
 This character has a keen eye, and can hold details in his vision without losing sight of the whole picture, even in tense situations. Thanks to this focus, he can prepare himself to strike at the slightest hint of movement and often catches more dexterous adversaries off guard.
 
 When using the [Overwatch](../rules/combat-actions.md) Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make.
 
 _Source: OW Hammer of the Emperor, p. 106_
 
-### Rogue Trader (fan)
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 When using the Overwatch Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make.
 

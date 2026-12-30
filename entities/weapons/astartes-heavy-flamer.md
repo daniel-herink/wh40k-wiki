@@ -3,7 +3,7 @@ title: "Astartes Heavy Flamer"
 slug: astartes-heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Heavy"]
 | BC Core Rulebook (as “Legion Heavy Flamer”) | 156 | official | Heavy | 30m | S/–/– | 1d10+12E | 6 | 15 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 25 kg | Very Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 While the size and weight of heavy flamers makes them an unpopular choice among many Imperial forces, these are hardly deterrents to a Space Marine in power armour. Terminator squads and many vehicles make frequent use of the large saturation area of heavy flamers. The twin nozzles produce huge gouts of fire, enough to purge the densest terrain of xenos.
 
@@ -64,6 +66,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

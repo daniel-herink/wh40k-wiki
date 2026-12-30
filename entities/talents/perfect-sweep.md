@@ -3,7 +3,7 @@ title: "Perfect Sweep"
 slug: perfect-sweep
 type: talent
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 37 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Vargard raises his weapon, waiting for the perfect moment to cause maximum damage. As a Full Action, the Vargard may perform one attack on every enemy adjacent to him.
 

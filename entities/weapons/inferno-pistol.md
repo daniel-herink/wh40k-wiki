@@ -3,7 +3,7 @@ title: "Inferno Pistol"
 slug: inferno-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,6 +44,8 @@ aliases: ["Astartes Infernus Pistol", "Inferno Pistol (Mars)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 The technology behind the inferno pistol is hard to reproduce, making these weapons exceptionally rare and expensive. Possessing an inferno pistol is a sign of status, and usually only powerful and influential individuals have the honour of owning one of these valuable relics.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -80,6 +82,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
+#### Rogue Trader
+
 The inferno pistol represents very specialised and ancient technology, almost impossible to recreate. Mere handfuls might exist in any sector, each jealously guarded.
 
 _Source: RT Core Rulebook, p. 123_
@@ -95,6 +99,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Melta Weapons (page 148): The sentence “Astartes melta weapons deal an extra 1d10 Damage to targets at Short Range or closer” should change to “Astartes melta weapons double their Penetration when firing at Short Range or closer.”
 

@@ -3,7 +3,7 @@ title: "Argent Globe"
 slug: argent-globe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -20,6 +20,8 @@ class: ["Thrown"]
 | DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | S/–/– | 2d10 X | 2 | 1 | – | [Blast](../qualities/blast-quality.md) (3), [Crippling](../qualities/crippling-quality.md) (3), [Sanctified](../qualities/sanctified-quality.md)† | 0.5 kg | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 Ordo Malleus agents often use these perfect spheres of gleaming silver against groups of daemonic foes. Against mortal targets the sudden blast of Truesilver filaments wounds like a frag grenade, but against Warpspawn the consecrated blast leaves even the mightiest Daemon smouldering in agony.
 

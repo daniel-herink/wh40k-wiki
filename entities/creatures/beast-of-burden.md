@@ -3,7 +3,7 @@ title: "Beast of Burden"
 slug: beast-of-burden
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -52,6 +52,8 @@ _Source: DH1 Core Rulebook, p. 350_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Beast of Burden on page 349 should have the Natural Weapon trait, and its bite or hoof damage should be 1d10+6 R or I.
 

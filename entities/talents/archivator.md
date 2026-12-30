@@ -3,7 +3,7 @@ title: "Archivator"
 slug: archivator
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Without | 64 | official | 2 | Int 40 | Knowledge, Perception |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Whether through years of experience or specialised training, the Acolyte is a master of mining information from the Imperium’s countless archives. From delving into deep info-crypts to searching mouldering librarium stacks and deciphering ancient tech-slabs, the Acolyte can uncover knowledge thought long lost.
 

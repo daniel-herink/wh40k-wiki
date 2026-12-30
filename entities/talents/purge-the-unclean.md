@@ -3,7 +3,7 @@ title: "Purge the Unclean"
 slug: purge-the-unclean
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Core Rulebook | 105 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You can focus your faith through words, gestures and force of will, such that a Daemon may be cowed or cast out by the power of the Emperor.
 

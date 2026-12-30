@@ -3,7 +3,7 @@ title: "Instrument of His Will"
 slug: instrument-of-his-will
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 62 | official | 3 | Willpower 50 | Offence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte strikes down daemonic foes with holy fury, his blows landing as if guided by the hand of the Emperor Himself. The keen edge of his faith and hatred presents the true threat to the Daemon, not his physical strength or the potency of his weapon.
 

@@ -3,7 +3,7 @@ title: "Precise Blow"
 slug: precise-blow
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -31,6 +31,8 @@ sources:
 - **BC Core Rulebook:** Weapon Skill 40, Sure Strike The character’s eye, hand, and weapon act seamlessly together, placing the characters blows where he intends. When making a [Called Shot](../rules/combat-actions.md) (see page 234) melee attack, the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Sure Strike, this reduces the penalty to 0
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are skilled at making difficult strikes. When making a Called Shot with a melee weapon, you do not incur the normal –20 penalty.
 

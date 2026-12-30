@@ -3,7 +3,7 @@ title: "Luminen Shock"
 slug: luminen-shock
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 | DH2 Core Rulebook | 130 | official | 2 | Luminen Capacitors, Mechanicus Implants | Weapon Skill, Tech |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 By focusing your bio-electrical energy through electoo inductors, you are able to damage your opponents. You must touch your enemy for this ability to work. In combat, you must either make a successful Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Shock deals 1d10+3 points of Energy Damage. Each time you use this Talent, you gain a level of [Fatigue](../rules/injury-and-healing.md).
 
@@ -72,9 +74,13 @@ _Source: DH2 Core Rulebook, p. 130_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
 
 _Source: DH1 Errata v3.0, p. 8_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Concerning the talents Luminen Blast and Luminen Shock (page 129):
 

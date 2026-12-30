@@ -3,7 +3,7 @@ title: "Truncheon"
 slug: truncheon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) (7) | 2 kg | Plentiful |
 
 ## Description
+
+### Rogue Trader, Dark Heresy (2nd ed.)
 
 Small and easily concealable, these short and heavy sticks of dense wood or metal are often used by press gangs to “sign up” new crewmen with a swift blow to the back of the head.
 

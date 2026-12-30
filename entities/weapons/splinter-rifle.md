@@ -3,7 +3,7 @@ title: "Splinter Rifle"
 slug: splinter-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -30,6 +30,8 @@ class: ["Basic", "Exotic"]
 | RT Eldar Character Guide | 54 | fan | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 2.5 kg | Extremely Rare |
 
 ## Description
+
+### Black Crusade
 
 A weapon used by the decadent and cruel Dark Eldar, the splinter rifle fires crystalline ammunition shattered and propelled by a powerful magno-electric pulse. These shards are covered in incredibly virulent and fast-acting toxins, the better to ensure a painful death.
 

@@ -3,7 +3,7 @@ title: "Meditation"
 slug: meditation
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,6 +28,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 By putting your mind at rest and entering a trance you can repair the hurts of your body. You must succeed on a Willpower Test. If so, for every ten minutes you remain in a trance, you remove one level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 119_
@@ -38,7 +40,7 @@ The Explorer has mastered his body and its reactions by prayer to the Emperor, s
 
 _Source: RT Core Rulebook, p. 104_
 
-### Deathwatch
+### Deathwatch, Black Crusade
 
 The character has mastered his body and its reactions by the practice of meditative techniques, shutting down unnecessary functions that enables him to refresh both body and mind. Success on a Willpower Test and 10 minutes without interruptions removes one level of Fatigue.
 

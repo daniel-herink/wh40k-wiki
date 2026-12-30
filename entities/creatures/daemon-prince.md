@@ -3,7 +3,7 @@ title: "Daemon Prince"
 slug: daemon-prince
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, ow, dh2]
 tags: [creature, daemons-unaligned, line-dw, line-ow, line-dh2]
 sources:
@@ -220,6 +220,8 @@ _Source: DH2 Enemies Beyond, p. 129_
 **What changes:**
 
 - Traits: Daemonic becomes Daemonic (TB 8)
+
+### Deathwatch – Living Errata v1.1
 
 Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8) as per Trait description (see page 130). Add the following sentence at the end of Aura of Despair and Death section: “Cohesion Damage caused by Aura of Despair and Death does not replace the Willpower Test caused by the Daemon Prince’s Fear rating, but is in addition to it.”
 

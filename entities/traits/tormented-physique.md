@@ -3,7 +3,7 @@ title: "Tormented Physique"
 slug: tormented-physique
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 11 | official | Dark Eldar, Corruption 30+ |
 
 ## Rules text
+
+### Rogue Trader
 
 This twisted creature has gone to lengths even others of its depraved kin deem mad, twisting its body through atrocious augmentations in pursuit of new pleasure and pain. Even the fleshcrafted horrors that this wretched and wracked terror has inflicted on itself, however, do not truly give form to the abomination of a soul that resides within, and so it ever seeks to create new and more monstrous things.
 

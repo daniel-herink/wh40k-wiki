@@ -3,7 +3,7 @@ title: "Knife"
 slug: knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -32,6 +32,8 @@ class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 | DH2 Core Rulebook | 160 | official | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 The knife is the ubiquitous back-up weapon for warriors all across the Imperium, be they lowly hive scum or the elite soldiers of a planetary governor. Some, such as the psykana mercy blade, are designed for a specific purpose, whilst others are more generic in nature.
 
@@ -72,6 +74,8 @@ _Source: DH2 Core Rulebook, p. 161_
 **What changes:**
 
 - Availability: Plentiful → Abundant
+
+### Rogue Trader – Living Errata v1.4
 
 Knife Availability (page 131): The Knife Availability in Table 5-8: Melee Weapons should be changed to Abundant. Overcharge Pack (134): This should be under Ammunition on page 135.
 

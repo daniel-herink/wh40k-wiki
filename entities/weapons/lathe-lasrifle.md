@@ -3,7 +3,7 @@ title: "Lathe-Lasrifle"
 slug: lathe-lasrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | OW Shield of Humanity | 127 | official | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | [Tearing](../qualities/tearing-quality.md) | 4.5 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Originally derived from an ancient archeotech design, the Integrated Lathe-Lasrifle packs a greater punch than regular Lasguns. The standard weapon of the Crimson Guard, Lathe-Lasrifles are fast becoming a more and more common sight throughout the Calixis Sector.
 

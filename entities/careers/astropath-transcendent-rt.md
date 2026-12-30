@@ -3,7 +3,7 @@ title: "Astropath Transcendent (RT)"
 slug: astropath-transcendent-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -290,6 +290,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Astropath Transcendent Advances (page 49-51): Psychic Technique (x2)—these Advances should cost 200 xp, rather than 100. Note: The Advances listed at Rank 1 are the two advances the Astropath receives free as starting Talents. When selecting these starting Psychic Techniques, all prerequisites apply, and neither Technique can cost more than 200 xp.
 

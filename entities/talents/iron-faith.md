@@ -3,7 +3,7 @@ title: "Iron Faith"
 slug: iron-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 62 | official | 3 | Iron Resolve | Defence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte’s faith is as unyielding as plasteel, and it protects him against the unnatural aura of the daemonic. With the strength of his conviction, he faces down the otherworldly terrors of the Warp the way a lesser man might look down the barrel of a lasgun.
 

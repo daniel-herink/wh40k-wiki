@@ -3,7 +3,7 @@ title: "Abiding Resilience"
 slug: abiding-resilience
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -22,13 +22,15 @@ sources:
 
 ## Rules text
 
+### Only War
+
 Whether driven by hatred for his enemies, loyalty to his allies, or sheer pride, the character refuses to die until a job is finished.
 
 When this character expends a [Fate Point](../rules/fate-points.md) to regain Wounds (see page 33 of the Only War Core Rulebook), he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: OW Hammer of the Emperor, p. 97_
 
-### Rogue Trader (fan)
+### Rogue Trader – The Fringe is Yours (fan)
 
 Very little can halt the Scar Veteran’s devotion to his allies and his duty, not even grievous wounds. When this character expends a Fate Point to regain Wounds, he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of Fatigue.
 

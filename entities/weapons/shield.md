@@ -3,7 +3,7 @@ title: "Shield"
 slug: shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d5 I | 0 | [Defensive](../qualities/defensive-quality.md) | 3 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Shields are a useful protective device, either in conjunction with armour or on their own. They can be made from a variety of materials, ranging from improvised wooden or plastic sheets to advanced metal or armourplas plates. Sizes can range from light bucklers to huge full-body shields as large as a man. As they are intended for defence, attacking with a shield imposes a –20 penalty.
 

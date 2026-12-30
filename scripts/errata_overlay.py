@@ -140,6 +140,11 @@ def strip(text):
 def block(es, level, first=()):
     out = list(first)
     for n, e in enumerate(es):
+        doc = re.match(r"_Source: \S+ (.*?), p\.", e["cite"])[1]                    # each document under a heading that names the line
+        if not n or (e["line"], doc) != before:
+            head = f"{LINES[e['line']]} – {doc}"
+            out += [f"{'#' * (level + 1)} {head}" if level < 6 else f"**{head}**", ""]
+        before = e["line"], doc
         out += [e["text"], ""]
         if n + 1 == len(es) or es[n + 1]["cite"] != e["cite"]:
             out += [e["cite"], ""]

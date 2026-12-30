@@ -3,7 +3,7 @@ title: "Twin-Linked Heavy Rail Rifle (Tau Battlesuit)"
 slug: twin-linked-heavy-rail-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -28,6 +28,8 @@ class: ["Heavy"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader
 
 The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Battlesuit can effectively fire such colossal weapons.
 

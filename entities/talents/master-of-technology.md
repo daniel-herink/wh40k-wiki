@@ -3,7 +3,7 @@ title: "Master of Technology"
 slug: master-of-technology
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 10 | official | Scholastic Lore (Tau Empire), Common Lore (War) |
 
 ## Rules text
+
+### Rogue Trader
 
 The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
 

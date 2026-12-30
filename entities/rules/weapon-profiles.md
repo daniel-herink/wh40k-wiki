@@ -3,7 +3,7 @@ title: "Weapon Classes and Profiles"
 slug: weapon-profiles
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -111,6 +111,8 @@ Weapons are divided into several groups covering a plethora of ranged weapons, d
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Weapon Classes (page 114): The Class heading at the bottom of the second paragraph reads: “Describes what class the weapon is, either an exotic, melee, thrown, pistol, basic, or heavy weapon.” It should instead read “Describes the weapon’s Class. Weapon Classes include Melee, Thrown, Pistol, Basic, and Heavy.”
 

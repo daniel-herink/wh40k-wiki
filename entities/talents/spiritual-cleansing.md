@@ -3,7 +3,7 @@ title: "Spiritual Cleansing"
 slug: spiritual-cleansing
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 108 | official | Pure Faith, Divine Endurance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Your body is a temple to the God-Emperor, your blood and bones your sacrament, your soul a symbol of your faith; let none foul your temple lest your faith be likewise fouled. This Talent allows the faithful to purge his soul of some of the taint of the warp, casting off a portion of its dark power before it has time to take root and begin a slow decay of spirit.
 

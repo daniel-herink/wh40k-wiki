@@ -3,7 +3,7 @@ title: "Phased Plasma Fusil"
 slug: phased-plasma-fusil
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT The Fringe is Yours | 95 | fan | – | Basic | 100m | S/2/4 | 2d10E | 6 | – | Very Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Phased Plasma Fusil is the “sidearm” of the Knight Magaera, that can actually do damage to something.
 

@@ -3,7 +3,7 @@ title: "Storm Wardens Solo and Squad Mode Abilities (DW)"
 slug: storm-wardens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -73,6 +73,8 @@ _Source: DW Core Rulebook, p. 226_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Lightning Strike (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
 

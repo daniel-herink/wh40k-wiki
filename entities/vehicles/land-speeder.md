@@ -3,7 +3,7 @@ title: "Land Speeder"
 slug: land-speeder
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [vehicle, space-marines, line-rt, line-dw]
 sources:
@@ -115,6 +115,8 @@ _Source: DW Rites of Battle, p. 175–176_
 **What changes:**
 
 - Heavy bolter, Damage: 3d10+1 X → 2d10+10 X
+
+### Deathwatch – Living Errata v1.1
 
 Land Speeder Weapons (page 174): The damage for the Gunner-operated heavy bolter should be 2d10+10 X.
 

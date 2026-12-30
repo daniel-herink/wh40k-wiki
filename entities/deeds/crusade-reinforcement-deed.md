@@ -3,7 +3,7 @@ title: "Crusade Reinforcement"
 slug: crusade-reinforcement-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -40,6 +40,8 @@ _Source: DW Rites of Battle, p. 80_
 **What changes:**
 
 - Talents: You gain the Talented (Forbidden Lore) Talent for Tau, Tyranids, or Daemons (player’s choice). → You gain the Talented (Forbidden Lore) for Xenos or Daemons (player’s choice).
+
+### Deathwatch – Living Errata v1.1
 
 Crusade Reinforcement (page 79): Change the Effects of the Deed to: “Talents: You gain the Talented (Forbidden Lore) for Xenos or Daemons (player’s choice).”
 

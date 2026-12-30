@@ -3,7 +3,7 @@ title: "Security"
 slug: security-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -164,6 +164,8 @@ _Source: DH2 Core Rulebook, p. 116_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of the Security skill on page 106 should have the first sentence changed to: “You can use the Security skill to bypass locks and other security systems. Using this skill without proper tools is extremely difficult.” There should also be an additional sentence that reads: “Any attempt to bypass a lock or other security system without using a mutlikey or other set of appropriate tools suffers from a –20 penalty.”
 

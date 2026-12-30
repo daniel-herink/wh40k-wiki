@@ -3,7 +3,7 @@ title: "Slugga"
 slug: slugga
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Pistol"]
 | DH2 Enemies Without | 49 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md)† | 2 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The most basic of Ork firearms, the slugga is a short, stubby solid–shot pistol that would be devastating up–close were it not for the inaccuracy of the Ork wielding it. Most sluggas inflict more wounds as crude clubs than they do as ranged weapons.
 

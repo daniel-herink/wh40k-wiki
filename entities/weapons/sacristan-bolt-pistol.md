@@ -3,7 +3,7 @@ title: "Sacristan Bolt Pistol"
 slug: sacristan-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ class: ["Pistol"]
 | RT Faith and Coin | 82 | official | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) | 3.5 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Bolt)
 

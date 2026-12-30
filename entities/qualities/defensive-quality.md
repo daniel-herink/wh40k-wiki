@@ -3,7 +3,7 @@ title: "Defensive"
 slug: defensive-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 146 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Black Crusade, Only War
 
 A Defensive weapon, such as a shield, is intended to be used to block attacks and is awkward when used for making attacks. Defensive weapons grant a +15 bonus to tests made when used to Parry, but take a –10 penalty when used to make attacks.
 

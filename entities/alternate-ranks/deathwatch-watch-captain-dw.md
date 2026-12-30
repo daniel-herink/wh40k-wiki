@@ -3,7 +3,7 @@ title: "Deathwatch Watch Captain (DW)"
 slug: deathwatch-watch-captain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -87,6 +87,8 @@ _Source: DW Rites of Battle, p. 127, 128, 129, 130_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Deathwatch Watch Captain Wargear (page 127): The entry should be: “Deathwatch Watch Captains gain a chainsword as standard issue wargear (see page 28 in the Deathwatch Rulebook). If he already has a chainsword as standard issue wargear, he gains an [Exceptional-craftsmanship](../qualities/craftsmanship.md) chainsword (that replaces their original chainsword) as standard issue wargear instead. Additionally, if the Watch Captain has earned the Iron Halo honour (see page 208), he also gains the Iron Halo wargear as a standard issue.”
 

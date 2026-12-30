@@ -3,7 +3,7 @@ title: "Cold Hearted"
 slug: cold-hearted
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [talent, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ sources:
 | OW Core Rulebook | 142 | official | 1 | None | Willpower, Defence |
 
 ## Rules text
+
+### Black Crusade – Core Rulebook
 
 The character is almost devoid of sentiment or physical lusts and is seldom swayed by the emotions of others, almost to an unnatural degree. Seduction attempts against him automatically fail, and he gains a +20 to his Willpower when making Opposed Tests against an opponent using the [Charm](../skills/charm-skill.md) Skill. Taking this Talent gives the character one Corruption Point.
 

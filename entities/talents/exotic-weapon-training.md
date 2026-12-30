@@ -3,7 +3,7 @@ title: "Exotic Weapon Training"
 slug: exotic-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -38,6 +38,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have received Exotic Weapon Training in a single exotic weapon, and can use it without penalty.
 
 _Source: DH1 Core Rulebook, p. 116_
@@ -54,7 +56,7 @@ The character is trained to use a particularly obscure type of weapon, allowing 
 
 _Source: DW Core Rulebook, p. 118_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Specialisations (each single exotic weapon) The character is trained to use a particularly obscure type of weapon, allowing him to use armaments few others have ever seen. Weapons requiring this unique talent are noted in their armoury descriptions. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. Unlike other kinds of weapons training this talent applies only to a single weapon and not a class of weapons.
 

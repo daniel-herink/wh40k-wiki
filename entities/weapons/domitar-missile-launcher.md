@@ -3,7 +3,7 @@ title: "Domitar Missile Launcher"
 slug: domitar-missile-launcher
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 124 | fan | Ignis Frag | Heavy | 300m | S/-/- | 2d10+3X | 2 | 20 | Half | [Blast](../qualities/blast-quality.md) (3), [Flame](../qualities/flame-quality.md), Ignores Cover | – |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Missile Launcher mounted upon a Domitar Battle Automata was designed by the Ordo Reductor to breach xenos dens and burn the occupants within.
 

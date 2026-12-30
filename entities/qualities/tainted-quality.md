@@ -3,7 +3,7 @@ title: "Tainted"
 slug: tainted-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, dh2]
 tags: [quality, weapon-quality, line-bc, line-dh2]
 sources:
@@ -23,6 +23,8 @@ Quality of: weapons.
 | DH2 Enemies Beyond | 41 | official |
 
 ## Rules text
+
+### Black Crusade
 
 These weapons are infused with the power of Chaos, and manifest the corruption in their bearer. Weapons with this Quality add their wielder’s Corruption Point Bonus (the 10s column of their Corruption Point total) to Damage dealt.
 

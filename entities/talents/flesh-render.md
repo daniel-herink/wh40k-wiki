@@ -3,7 +3,7 @@ title: "Flesh Render"
 slug: flesh-render
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc]
 tags: [talent, line-rt, line-dw, line-bc]
 sources:
@@ -24,6 +24,8 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 The Battle-Brother has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that rip apart the flesh of their enemies. When inflicting Damage with a melee weapon that has the [Tearing](../qualities/tearing-quality.md) quality, the character rolls a single additional die for Damage and picks the highest roll. For weapons that inflict several dice worth of Damage, only a single additional die is rolled.
 
 **Example:**
@@ -38,7 +40,7 @@ The character has a taste for the massive damage that can be inflicted with chai
 
 _Source: BC Core Rulebook, p. 125_
 
-### Rogue Trader (fan)
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 When inflicting damage with a melee weapon with the [Tearing](../qualities/tearing-quality.md) quality, the character rolls an additional die and picks the highest. Essentially, if a weapon rolls 1d10+X Tearing, roll 3d10 and pick the highest die result.
 

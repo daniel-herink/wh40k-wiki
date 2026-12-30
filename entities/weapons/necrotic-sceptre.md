@@ -3,7 +3,7 @@ title: "Necrotic Sceptre"
 slug: necrotic-sceptre
 type: weapon
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic", "Melee"]
 | DH1 Disciples of the Dark Gods | 79 | official | Melee | Melee | — | — | 1d10+15 E | 4 | — | — | Disintegrate† | 5 kg |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 This device, resembling a corroded copper sceptre, pulses with sickly light and unleashes arcs of eerie, moaning energy when fired. It may also be wielded in close combat like a mace with deadly effect.
 

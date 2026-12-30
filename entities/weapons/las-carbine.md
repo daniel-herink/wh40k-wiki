@@ -3,7 +3,7 @@ title: "Las Carbine"
 slug: las-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -38,6 +38,8 @@ aliases: ["Lascarbine", "Lascarbine (Locke)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 A lighter, cut down version of the lasgun, the las carbine has fewer shots and a shorter range but is easier to carry and aim, often coming with a folding stock. Las carbines can be fired in one hand with only a –10 penalty rather than the normal –20 for basic weapons.
 
 _Source: DH1 Core Rulebook, p. 132_
@@ -61,6 +63,8 @@ _Source: OW Core Rulebook, p. 176_
 | RT Core Rulebook | 119 | official | Basic | 60m | S/2/– | 1d10+3 E | 0 | 40 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 2.5 kg | Scarce |
 
 ### Description
+
+#### Rogue Trader
 
 A lighter, cut down version of the lasgun, the lascarbine has fewer shots and a shorter range but is easier to carry and aim, often coming with a folding stock. Lascarbines can be fired in one hand with only a –10 penalty rather than the normal –20 for basic weapons.
 

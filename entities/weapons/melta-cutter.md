@@ -3,7 +3,7 @@ title: "Melta-Cutter"
 slug: melta-cutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 | RT Hostile Acquisitions | 50 | official | Basic | 5m | S/–/– | 3d10+8 E | 13 | 5 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Scatter](../qualities/scatter-quality.md) | 8 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Melta)
 
@@ -49,6 +51,8 @@ _Source: RT Hostile Acquisitions, p. 52_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The second paragraph of the description for the Melta Cutter on page 113 should have its last sentence changed to: “Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.”
 

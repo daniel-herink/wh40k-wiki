@@ -3,7 +3,7 @@ title: "Melta Weapon Mastery"
 slug: melta-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 63 | fan | — | Fire Dragon Alternate Career | — |
 
 ## Rules text
+
+### Only War
 
 When engaging vehicles or war engines of flesh and blood, Imperial Guardsmen look to special weapons such as the meltagun to bring down these behemoths that their lasguns cannot fell. As such, mastering the use of the meltagun can be critical to the survival of not only the individual Guardsman assigned to wield it, but to his entire squad.
 

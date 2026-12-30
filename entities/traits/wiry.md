@@ -3,7 +3,7 @@ title: "Wiry"
 slug: wiry
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ Applies to: mounts.
 | OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Thin and sinewy, the mount is built for speed and manoeuvre. The mount does not ignore the weight of its rider (and the rider’s equipment) when calculating encumbrance. A mount with this Trait cannot have the Sumpter Trait.
 

@@ -3,7 +3,7 @@ title: "Terrain Master"
 slug: terrain-master
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -25,6 +25,8 @@ Applies to: mounts.
 | OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
+
+### Black Crusade – Tome of Excess
 
 The mount has large padded feet, widely splayed toes, double-jointed legs, or even a preternatural ability to sense uneven ground, and grants the rider +10 to all Environment Tests.
 

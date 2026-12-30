@@ -3,7 +3,7 @@ title: "Hull Down"
 slug: hull-down
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Without | 64 | official | 3 | Rank 2 in Survival or any Operate skill | Agility, Fieldcraft |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte remains aware of his foes at all times in combat, carefully angling his vehicle or steed at each moment to present a narrower silhouette to all attackers, as well as taking the best advantage of any intervening terrain to gain cover.
 

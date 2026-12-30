@@ -3,7 +3,7 @@ title: "Burna"
 slug: burna
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic", "Melee"]
 | DH2 Enemies Without | 49 | official | Ranged | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md), [Unreliable](../qualities/unreliable-quality.md)† | 8 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 Orks take savage delight in the pure destructive power of fire. To that end, the green menace has created a wide variety of flame weapons simply named burnas. While most burnas are little more than cans of fuel hooked up to a pump, they are devastating on the battlefield. Orks use burnas for more than just incinerating enemies. A successful Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test converts a burna into a powerful blowtorch capable of cutting through anything from personal armour to a voidship’s hull—treat this as a Burning Blade with the [Unwieldy](../qualities/unwieldy-quality.md) Quality (page 124) that requires two hands to use.
 

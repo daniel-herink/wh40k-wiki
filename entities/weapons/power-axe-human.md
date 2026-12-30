@@ -3,7 +3,7 @@ title: "Power Axe (human)"
 slug: power-axe-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+7 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 8 kg | Extremely Rare |
 
 ## Description
+
+### Black Crusade
 
 These weapons are a favourite of many elite assault squads, for while somewhat unwieldy to use they can hack apart most foes in a single strike. Even when not wreathed in their glowing power-field energies they make for a formidable weapon. Legion variants are as intimidating and deadly as their wielders, capable of slicing a foe in two with ease. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a one-handed melee weapon.
 

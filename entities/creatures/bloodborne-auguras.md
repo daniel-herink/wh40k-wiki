@@ -3,7 +3,7 @@ title: "Bloodborne Auguras"
 slug: bloodborne-auguras
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
@@ -72,6 +72,8 @@ _Source: DH2 Enemies Within, p. 89_
 
 - Imbedded Boneweed Whip, Damage: 1d10+5 (R) → 1d10+4 (R)
 - Imbedded Boneweed Whip, Pen: 0 → 1
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:
 

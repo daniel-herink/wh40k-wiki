@@ -3,7 +3,7 @@ title: "Master Chirurgeon"
 slug: master-chirurgeon
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -27,6 +27,8 @@ sources:
 | OW Core Rulebook | 149 | official | 3 | Medicae +10 | Intelligence, Fieldcraft |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are trained in the most advanced medical techniques known to man. You gain a +10 bonus on all [Medicae](../skills/medicae-skill.md) Tests. If you are treating a Heavily or Critically Wounded patient, a successful Test heals 2 Wounds instead of the normal 1. If this character is in danger of losing a limb from a Critical Hit (see Chapter VII: Playing the Game), you also provide the patient with a +20 bonus to the Toughness Test to resist limb loss.
 

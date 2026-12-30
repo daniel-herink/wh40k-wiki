@@ -3,7 +3,7 @@ title: "Sturdy"
 slug: sturdy
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 140 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 Sturdy creatures are hard to move and thus gain a +20 bonus to Tests made to resist Grappling and uses of the Takedown talent.
 

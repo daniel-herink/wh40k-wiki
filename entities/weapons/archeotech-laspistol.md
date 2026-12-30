@@ -3,7 +3,7 @@ title: "Archeotech Laspistol"
 slug: archeotech-laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Core Rulebook | 119 | official | Pistol | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 4 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 Sometimes known as lasrods and gelt guns, these ancient designs pack much greater range and power. It can be fired like a pistol, though many also can mount folding stocks and longer barrels allow the weapon to be braced two handed for a more accurate shot. It is also more efficient than most las weapons, getting more shots per charge. Rare and arcane, few outside of Rogue Traders or collectors would ever know of—let alone possess—one, but many regard these weapons as statements of rank and status in the Expanse.
 

@@ -3,7 +3,7 @@ title: "Astartes Assault Cannon"
 slug: astartes-assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Mounted"]
 
 ## Description
 
+### Deathwatch
+
 An assault cannon is a massive, brutal weapon with a ring of rotating barrels that spray explosive shells at terrifying speed and velocity. This weapon’s incredible firepower can shred troops or vehicles even more efficiently than a heavy bolter, although its size and weight somewhat preclude manportability. The Adeptus Astartes circumvent that limitation by commonly employing them on Terminators.
 
 _Source: DW Core Rulebook, p. 150_
@@ -43,6 +45,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

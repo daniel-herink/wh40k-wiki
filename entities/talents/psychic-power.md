@@ -3,7 +3,7 @@ title: "Psychic Power"
 slug: psychic-power
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, bc, ow]
 tags: [talent, talent-group, line-dh1, line-bc, line-ow]
 sources:
@@ -28,6 +28,8 @@ sources:
 - **OW Core Rulebook:** See Chapter VII: Psychic Powers
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You have acquired an additional Psychic Power. You gain one power of any Discipline you know.
 

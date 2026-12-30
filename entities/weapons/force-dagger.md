@@ -3,7 +3,7 @@ title: "Force Dagger"
 slug: force-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 118 | official | Melee | — | 1d5+2 R | 2 | [Force](../qualities/force-quality.md) | 1.5 kg | Extremely Rare |
 
 ## Description
+
+### Only War
 
 Force daggers operate on much the same principle as all force blades, but on a smaller scale. Though they lack the reach of a sword, axe, or spear, they are preferable for certain kinds of close-quarters encounters in which swinging weapons with wider arcs becomes difficult. Force daggers are also more concealable, thanks to their shorter blades. This is a onehanded melee weapon.
 

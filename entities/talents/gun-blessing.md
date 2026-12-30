@@ -3,7 +3,7 @@ title: "Gun Blessing"
 slug: gun-blessing
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 120 | official | Techmarine |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 With a wave you can unjam a number of guns equal to your Intelligence Bonus. You may bless any weapon in a 10 metre radius. To do so, make an Intelligence Test. A success indicates that you have rallied the spirits of the weapons. This blessing is a Full Action.
 

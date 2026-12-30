@@ -3,7 +3,7 @@ title: "Grace"
 slug: grace
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 107 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The child of the man holds within him the seed of the God-Emperor’s divinity, which may be nurtured and grown only through the power of true faith. With this Talent the faithful imparts a fragment of his divine connection to the God-Emperor onto his allies, blessing them with a powerful Grace to shape their destiny and protect them from harm.
 

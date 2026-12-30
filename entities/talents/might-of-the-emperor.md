@@ -3,7 +3,7 @@ title: "Might of the Emperor"
 slug: might-of-the-emperor
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 111 | official | Pure Faith, Hand of the Emperor, The Passion |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Blessed are the faithful, for they have within them the power of the God-Emperor and are transformed by it into His divine vessel and tool of vengeance. This Talent allows the faithful to become a vessel for the Emperor’s power increasing his strength and stamina but at the same time overcoming him with a religious mania which can blind him to reason and make his words unintelligible to the ears of common men.
 

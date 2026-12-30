@@ -3,7 +3,7 @@ title: "Missions"
 slug: missions
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw, ow]
 tags: [rules, line-dw, line-ow]
 sources:
@@ -99,6 +99,8 @@ The Adeptus Astartes hold their oaths to their Primarch, the Emperor, and their 
 
 #### Errata and FAQ
 
+##### Deathwatch – Living Errata v1.1
+
 Table 7-16: Oaths (page 229): The Tactical Advance Squad Mode Ability listed under Oath of the Astartes and Oath of Glory should be replaced with Squad Advance Squad Mode Ability instead. Oath of Knowledge should include Techmarine in the Prerequisite column.
 
 _Source: DW Living Errata v1.1, p. 5_
@@ -132,6 +134,8 @@ Prerequisite: Librarian or Apothecary Effect: Those who take the Oath of Knowled
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Oath of Knowledge (page 229): Prerequisite section should include Techmarine as one of the Prerequisite Specialities.
 
@@ -169,6 +173,8 @@ This is the final stage of preparation before the Mission begins and involves ea
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 **Question:** How much ammunition does each Space Marine receive for each mission?
 
@@ -387,6 +393,8 @@ The final part of creating a mission is to set its Requisition total. This is th
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition a Mission should have based on its Objectives and their difficulties” should change to “Table 9-4: Setting Requisition details the amount of Requisition each Battle-Brother should have for the Mission based on its Objectives and their difficulties.”
 

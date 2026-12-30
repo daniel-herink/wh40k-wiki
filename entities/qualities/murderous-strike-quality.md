@@ -3,7 +3,7 @@ title: "Murderous Strike"
 slug: murderous-strike-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [quality, weapon-quality, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Quality of: weapons.
 | RT The Fringe is Yours | 128 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 When triggering [Righteous Fury](../rules/attacks.md#righteous-fury-rt), the enemy must make a Challenging (+0) Toughness test or die like a bitch, unless they are immune to instant death in some way (Touched by the Fates, some sort of Eternal Warrior, etc).
 

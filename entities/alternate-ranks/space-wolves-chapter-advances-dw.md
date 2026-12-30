@@ -3,7 +3,7 @@ title: "Space Wolves Chapter Advances (DW)"
 slug: space-wolves-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -47,6 +47,8 @@ _Source: DW Core Rulebook, p. 68_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Space Wolves Characters (page 49): “Bonus Talent” should instead read “Bonus Talents.” Add the Counterattack Talent to the Bonus Talents section.
 

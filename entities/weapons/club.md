@@ -3,7 +3,7 @@ title: "Club"
 slug: club
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md) | 2 kg | 5 | Abundant |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Clubs, mauls and bludgeons are amongst the most primitive melee weapons, relying on weight and strength to cave in a foe’s skull.
 

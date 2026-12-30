@@ -3,7 +3,7 @@ title: "Brain Leaf"
 slug: brain-leaf
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -92,6 +92,8 @@ _Source: DH1 Core Rulebook, p. 347_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 A Brain Leaf Thrall, described on page 346, should have the same Strength as the thralled creature. Thus, the Strength entry of Brain Leaf Thrall’s stat block can be treated as “+0.”
 

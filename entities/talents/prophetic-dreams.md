@@ -3,7 +3,7 @@ title: "Prophetic Dreams"
 slug: prophetic-dreams
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Into the Storm | 52 | official | Shamanic Powers |
 
 ## Rules text
+
+### Rogue Trader
 
 Many Shapers seek guidance from their ancestors in visions and dreams. Often, these visions may grant the Shaper insight into the future, although such glimpses are quite difficult to interpret.
 

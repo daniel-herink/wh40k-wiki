@@ -3,7 +3,7 @@ title: "Havatian Ringblade"
 slug: havatian-ringblade
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee", "Thrown"]
 | DH2 Enemies Without | 53 | official | Ranged | Thrown | 3xSB | S/–/– | 1d10+6 X | 6 | 1 | – | [Blast](../qualities/blast-quality.md) (2), [Corrosive](../qualities/corrosive-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 A subterranean and secretive species that existed on but a few Thule Sub-Sector planets, the Havat only appeared a few times in Askellian history. Most know of the xenos from the ringblade, a strange chakram with a corrosive liquid core. Both a melee weapon and a grenade, some believe the Havat used the liquid within the ring to create and maintain their underground civilisation. A character may use a Havatian ringblade as a melee weapon or as a grenade. If used as a grenade, it explodes on impact and is destroyed.
 

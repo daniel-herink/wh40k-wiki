@@ -3,7 +3,7 @@ title: "The Bigger They Are"
 slug: the-bigger-they-are
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 109 | official | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Only War
 
 Many Ratling marksmen specialise in taking down larger foes, from xenos beasts to the war machines of traitors. With a practised eye, they can size up a target for any weak points or vulnerabilities and land an expertly placed shot just where they need it.
 

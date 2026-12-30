@@ -3,7 +3,7 @@ title: "Balanced"
 slug: balanced-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 146 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
 Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to Weapon Skill Tests made to Parry.
 

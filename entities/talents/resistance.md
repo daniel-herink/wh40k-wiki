@@ -3,7 +3,7 @@ title: "Resistance"
 slug: resistance
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -39,6 +39,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Whether through past exposure, gruelling physical training or luck of genetics, you are highly resistant to a particular thing. When you pick this Talent select a group to be resistant to. You gain a +10 bonus when making a test to resist or avoid the object of your resistance.
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -49,7 +51,7 @@ The Explorer’s background, experience, training, exposure, or plain stubbornne
 
 _Source: RT Core Rulebook, p. 106_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time the character selects this Talent, choose one area of resistance. The character gains a +10 bonus when making tests to resist the effects of this group. The character’s GM may wish to approve certain choices or have them justified by the character’s past.
 

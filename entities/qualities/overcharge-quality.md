@@ -3,7 +3,7 @@ title: "Overcharge"
 slug: overcharge-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [quality, weapon-quality, line-rt, line-bc]
 sources:
@@ -25,6 +25,8 @@ Quality of: weapons.
 | BC Tome of Excess | 37 | official |
 
 ## Rules text
+
+### Rogue Trader
 
 Weapons with the Overcharge Quality are typically safe for their users. However, their internal systems can be pushed past safe limits, allowing wielders to increase the potency of their shots at considerable personal risk. When using a weapon with the Overcharge Quality, an Explorer may choose to increase the weapon’s Damage by X. If he does so, the weapon gains the [Overheats](../qualities/overheats-quality.md) Quality for those shots.
 

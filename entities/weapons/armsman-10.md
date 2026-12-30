@@ -3,7 +3,7 @@ title: "Armsman-10"
 slug: armsman-10
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 122 | official | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — | 1.5 kg | 50 | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

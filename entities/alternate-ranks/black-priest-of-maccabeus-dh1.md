@@ -3,7 +3,7 @@ title: "Black Priest of Maccabeus (DH1)"
 slug: black-priest-of-maccabeus-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -82,6 +82,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 55, 56_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Black Priest of Maccabeus Advance Table on page 55 has Forbidden Lore (Cults) listed twice, once for 100 XP and once for 200 XP. The 200 XP option should be for Forbidden Lore (Cults) +10 and have Forbidden Lore (Cults) as a prerequsite.
 

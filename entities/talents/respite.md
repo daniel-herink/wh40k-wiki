@@ -3,7 +3,7 @@ title: "Respite"
 slug: respite
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 108 | official | Pure Faith, Divine Endurance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The strong are bolstered by the word of the God-Emperor and the prayers of the faithful. With an open heart and a vengeful mind the songs of the just will lift him up and allow him to soar like a holy warrior striking fear into the souls of the unclean. With this Talent the faithful may pray for one of his allies, granting them the strength and spirit to overcome their wounds, cast off their mortal shackles, and push on to the very edge of death itself.
 

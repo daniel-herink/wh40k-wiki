@@ -3,7 +3,7 @@ title: "Warp Awareness"
 slug: warp-awareness
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 38 | official | 2 | Warp Sense | Perception, Psyker |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark.
 

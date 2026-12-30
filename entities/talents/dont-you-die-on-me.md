@@ -3,7 +3,7 @@ title: "Don't You Die on Me!"
 slug: dont-you-die-on-me
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 99 | official | 3 | Master Chirurgeon, Methodical Care | Intelligence, Knowledge |
 
 ## Rules text
+
+### Only War
 
 The character is an accomplished medic, refusing to accept the loss of a comrade-in-arms even against his better judgment or the pessimistic words of his squad mates.
 

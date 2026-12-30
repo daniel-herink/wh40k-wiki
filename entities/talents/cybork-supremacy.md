@@ -3,7 +3,7 @@ title: "Cybork Supremacy"
 slug: cybork-supremacy
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 76 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Ork has become so used to his cybernetics that they are just as ‘ard as he is. Any location covered by a bionic replacement gains a PR35 “shield” that does not overload, representing hits deflecting from heavily armored surfaces and materials.
 

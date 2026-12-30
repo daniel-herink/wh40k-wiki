@@ -3,7 +3,7 @@ title: "Lascannon"
 slug: lascannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/-/- | 5d10+10E | 10 | — | — | [Proven](../qualities/proven-quality.md) (3) | — | — | Very Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The heavy weapon you know and love, this weapon is found on Acastus platforms that take a dedicated anti-vehicle role in combat.
 

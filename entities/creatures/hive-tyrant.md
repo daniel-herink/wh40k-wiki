@@ -3,7 +3,7 @@ title: "Hive Tyrant"
 slug: hive-tyrant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -73,6 +73,8 @@ _Source: DW Core Rulebook, p. 370–371_
 **What changes:**
 
 - Traits: adds Touched by the Fates (2)
+
+### Deathwatch – Living Errata v1.1
 
 Hive Tyrant (Master) (page 369-370): Add the Touched by the Fates (2) Trait to Hive Tyrant Traits on page 370.
 

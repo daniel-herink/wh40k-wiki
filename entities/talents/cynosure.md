@@ -3,7 +3,7 @@ title: "Cynosure"
 slug: cynosure
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 66 | fan | Shadow Spectre Alternate Career |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well.
 

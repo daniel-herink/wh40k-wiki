@@ -3,7 +3,7 @@ title: "Blessing of the Ethereals"
 slug: blessing-of-the-ethereals
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | WP 40 |
 
 ## Rules text
+
+### Rogue Trader
 
 At some point in life, this Explorer was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon this memory to find reserves of strength and determination to soldier on when others would falter and fail.
 

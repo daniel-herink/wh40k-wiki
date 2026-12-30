@@ -3,7 +3,7 @@ title: "Ears to the Ground"
 slug: ears-to-the-ground
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 105 | official | 1 | Commerce, Perception 30 | Perception, Social |
 
 ## Rules text
+
+### Only War
 
 Some in the Imperial Guard develop something of a black market over the course of long service, as errors in requisitions pile up and armaments or other items are shipped to the wrong front to be under-supplied or made overabundant. In some poorly-disciplined regiments, a few individuals make careers out of becoming unofficial quartermasters of such materiel, but the trade can be found even where there is greater scrutiny.
 

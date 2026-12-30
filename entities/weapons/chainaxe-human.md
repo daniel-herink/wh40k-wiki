@@ -3,7 +3,7 @@ title: "Chainaxe (human)"
 slug: chainaxe-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+4 R | 2 | [Tearing](../qualities/tearing-quality.md) | 13 kg | Average |
 
 ## Description
+
+### Black Crusade
 
 Combining the heft and fury of an axe with the terrible rending teeth of a chain weapon, the chainaxe is a favourite implement of many warriors. Heavy and brutal, they are the perfect messenger to inflict their user’s righteous hate on their foes. The Roth-pattern chainsword is one of the more common variants seen in the sector, used by both loyalists and heretics alike. The ancient Deimos-pattern Mark II Legion chainaxe is much more powerful, drawing on the additional support from the wearer’s power armour to drive the heavier chains at greater speeds. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a one-handed melee weapon.
 

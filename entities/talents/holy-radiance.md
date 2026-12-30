@@ -3,7 +3,7 @@ title: "Holy Radiance"
 slug: holy-radiance
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 104 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 To stand in the presence of a truly faithful disciple of the God-Emperor is to bath in their confidence and conviction. With this Talent the faithful emanates an aura of pure faith and devotion to the Emperor that others nearby can experience. This aura will banish fear and doubt as well as steeling hearts and minds against the evils of the warp, giving the followers of the Creed the strength to stand against the foulest of foes.
 

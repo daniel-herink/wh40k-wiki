@@ -3,7 +3,7 @@ title: "Bulging Biceps"
 slug: bulging-biceps
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Whereas a weaker man would be sent flying when using powerful weapons, your strong physique allows you to remain standing. You can fire a heavy weapon on semi- or autofire modes without first bracing.
 
 _Source: DH1 Core Rulebook, p. 114_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using [Semi-Auto Burst](../rules/combat-actions.md) or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
 
@@ -42,7 +44,7 @@ _Source: RT Core Rulebook, p. 96_
 
 Same text in: DW Core Rulebook, p. 115.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing. The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace. In addition whenever the character uses the Athletics Heft Special Skill Use (see page 96) he may add +20 to his [Athletics](../skills/athletics-skill.md) Skill Test to reflect his massive muscles.
 

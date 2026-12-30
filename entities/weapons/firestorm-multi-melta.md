@@ -3,7 +3,7 @@ title: "Firestorm Multi-melta"
 slug: firestorm-multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Deathwatch
+
 Created millennia ago by a forgotten Deathwatch Techmarine as a field modification of a damaged Maxima-pattern multimelta, firestorm multi-meltas trade higher energy consumption and shorter range for higher damage yield and the ability to fire short bursts. Although modifications of this kind are typically frowned upon by the Mechanicus, the Deathwatch Techmarines of Watch Station Erioch have received special dispensation to perform this operation on limited numbers of existing weapons. If an attack roll using a firestorm multimelta fails by five or more levels, the weapon flares out, dealing damage equal to the number of charges left in the fuel canister to an area equal to the weapon’s blast radius.
 
 _Source: DW Rites of Battle, p. 136_
@@ -35,6 +37,8 @@ _Source: DW Rites of Battle, p. 136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

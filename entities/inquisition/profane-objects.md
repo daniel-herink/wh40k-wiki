@@ -3,7 +3,7 @@ title: "Profane Objects"
 slug: profane-objects
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh2]
 tags: [rules, inquisition, line-dh2]
 sources:
@@ -84,6 +84,8 @@ Legends tell that some powers rejected Compliance when the Imperium discovered A
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Foundation Stone of House Dane (page 54): Under “Using the Object,” replace the third sentence with the following: “By the same token, cultists that believe they are either fighting for, or in defence of, the stone gain the Adamantium Faith talent and the Hatred talent for anyone—including rival cultists—attempting to take the stone (or what they think is the stone) away from them.”
 

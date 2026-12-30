@@ -3,7 +3,7 @@ title: "Concussive"
 slug: concussive-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,11 +31,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Deathwatch
+
 The weapon causes a barrage of sound and force upon impact. When you strike an opponent with a Concussive weapon, he must make a Toughness Test at a Difficulty of –10 per degree of success by which the attack succeeded or be [Stunned](../rules/injury-and-healing.md) for 1 Round. Auditory protection confers a +10 bonus to this Test, but does not negate the kinetic energy of the blast. Additionally, any target taking Damage greater than his Strength Bonus from a Concussive weapon is automatically knocked down.
 
 _Source: DW Core Rulebook, p. 143_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Some weapons create a deafening blast or shock wave when they hit. When target is struck by a Concussive weapon, must take a Toughness Test with a penalty equal to 10 times the number in parenthesis (X). For example a weapon with Concussive (2) would impose a –20 on Toughness Tests, and Concussive (0) would be a Test with no penalty. If he fails, target is stunned for 1 round per Degree of Failure. Additionally, if the target takes Damage greater than his Strength Bonus, the target is knocked Prone.
 
@@ -52,6 +54,8 @@ _Source: DH2 Core Rulebook, p. 146_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a weapon has the Concussive quality (page 145) and the user’s attack gains the Concussive quality, do the values from the quality add together?
 

@@ -3,7 +3,7 @@ title: "Charnel Daemon"
 slug: charnel-daemon
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, daemons-of-khorne, line-dh1]
 sources:
@@ -58,6 +58,8 @@ _Source: DH1 Core Rulebook, p. 351_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Charnel Daemon on page 350 should have the following profile for its teeth and claws: 1d10+10 R, Pen 3, Tearing.
 

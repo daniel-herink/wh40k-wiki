@@ -3,7 +3,7 @@ title: "Auxiliary Grenade Launcher"
 slug: auxiliary-grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["n/a"]
 
 ## Description
 
+### Deathwatch
+
 When a Space Marine’s enhanced strength is not adequate to propel his choice of grenades far enough, an auxiliary grenade launcher can be employed. These compact tubes hold a small row of pre-primed grenades. An auxiliary grenade launcher is most commonly mounted above or below the barrel of a basic weapon in a manner similar to a combi-weapon. However, models with standalone trigger mechanisms are also available. If attached to another weapon, the user must choose which one to fire; the launcher cannot be fired in the same Turn as the weapon it is attached to. This weapon may also be mounted on Terminator Armour. Doing so, however, doubles this weapon’s [Requisition](../rules/requisition.md#requisition-dw) cost.
 
 _Source: DW Core Rulebook, p. 153_
@@ -39,6 +41,8 @@ _Source: DW Core Rulebook, p. 153_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Unremarkable"
 slug: unremarkable
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow]
 tags: [talent, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -29,6 +29,8 @@ sources:
 | OW Core Rulebook | 154 | official | 1 | None | General, Social |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Core Rulebook
 
 You have a forgettable face and are able to blend in with a crowd. Attempts to notice you when amongst other people or anyone attempting to describe you or recall details about you incurs a –20 penalty.
 

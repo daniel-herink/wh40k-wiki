@@ -3,7 +3,7 @@ title: "Conflagration Meltagun"
 slug: conflagration-meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 Crafted in very limited numbers by Enthor Calibos, a Techmarine of the Salamanders Chapter garrisoned aboard Watch Station Erioch, these compact, high-output meltaguns have gained favour among those Battle-Brothers of the Deathwatch lucky enough to have wielded them. Reflecting the fine workmanship and deep love for cleansing flame of their creator, these powerful weapons have higher penetration and damage output at the expense of energy consumption.
 
 _Source: DW Rites of Battle, p. 136_
@@ -35,6 +37,8 @@ _Source: DW Rites of Battle, p. 136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Wrecker"
 slug: wrecker-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [quality, weapon-quality, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Quality of: weapons.
 | RT The Fringe is Yours | 99 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The weapon adds the Intelligence Bonus of the wielder to the Penetration of weapons used against stationary structures and fortifications. If the target fortification is destroyed, the area is considered clear terrain for allies.
 

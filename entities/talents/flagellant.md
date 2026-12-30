@@ -3,7 +3,7 @@ title: "Flagellant"
 slug: flagellant
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [talent, line-dh1, line-rt, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DH2 Enemies Within | 58 | official | 1 | Willpower 30 | Offence, Toughness |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 You have dedicated your pain to the service of the Emperor. Each day, you must spend twenty minutes praying and inflicting 1 point of Damage upon yourself. You may not treat this Damage or allow it to be healed. Once you have castigated your flesh, you gain a +10 bonus to Willpower Tests made to resist mind control or Malignancy. Additionally, if you have the Frenzy talent, you may enter a frenzied state as a Free Action. Should you fail to flagellate yourself on any given day, you take a –5 penalty to all Tests due to shame and guilt.
 

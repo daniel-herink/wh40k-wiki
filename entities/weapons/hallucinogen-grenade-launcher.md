@@ -3,7 +3,7 @@ title: "Hallucinogen Grenade Launcher"
 slug: hallucinogen-grenade-launcher
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT The Fringe is Yours | 133 | fan | Basic | 60m | S/-/- | – | – | 6 | Full | [Hallucinogenic](../qualities/hallucinogenic-quality.md) (2), [Blast](../qualities/blast-quality.md) (3) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Used by the Shadowseers to sow discord and confusion in enemy lines, the Hallucinogen Grenade Launcher fires airbursting containers of hallucinogenic gas that disrupts even the sT’aunchest of battle lines.
 

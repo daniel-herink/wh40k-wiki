@@ -3,7 +3,7 @@ title: "Bellow of the Battle Lord"
 slug: bellow-of-the-battle-lord
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Daemon vents its fury with an almighty roar that triggers the fear response in all living things.
 

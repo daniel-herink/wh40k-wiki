@@ -3,7 +3,7 @@ title: "Quick Draw"
 slug: quick-draw
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are quick to the draw, able to have a weapon in your hand and ready for combat in the blink of an eye. You can Ready as a Free Action.
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -43,7 +45,7 @@ The Explorer has practised so frequently with his weapons that they practically 
 
 _Source: RT Core Rulebook, p. 106_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character has practiced so frequently with his weapons that they practically leap into his hands in response to a simple thought. The character can Ready as a Free Action when armed with a pistol or basic ranged weapon, or a melee weapon that can be wielded in one hand.
 
@@ -60,6 +62,8 @@ _Source: DH2 Core Rulebook, p. 132_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Quick Draw on page 121 should have the final sentence expanded to: “You can Ready as a Free Action when you are armed with a Pistol or Basic class ranged weapon, or a melee weapon that can be wielded in one hand.”
 

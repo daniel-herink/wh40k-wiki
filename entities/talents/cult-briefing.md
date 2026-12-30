@@ -3,7 +3,7 @@ title: "Cult Briefing"
 slug: cult-briefing
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Daemon Hunter | 52 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The character has undergone indoctrination so that he may blend into a Chaos cult. Depending on the type of cult he has been tasked with infiltrating, he gains the following benefits:
 

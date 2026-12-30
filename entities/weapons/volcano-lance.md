@@ -3,7 +3,7 @@ title: "Volcano Lance"
 slug: volcano-lance
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Knight"]
 | RT The Fringe is Yours | 96 | fan | – | Knight | 900m | S/-/- | 8d10+10E | 20 | [Blast](../qualities/blast-quality.md) (5), [Felling](../qualities/felling-quality.md) (2), Destroyer | Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Slightly downsized from the Titan-class Volcano Cannon, the Volcano Lance nonetheless possesses the power of a Destroyer weapon in a compact frame.
 

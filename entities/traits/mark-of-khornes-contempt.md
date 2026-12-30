@@ -3,7 +3,7 @@ title: "Mark of Khorne's Contempt"
 slug: mark-of-khornes-contempt
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Khorne abhors psykers, and many engines of Khorne feature engraved or painted runes to ward off sorcerous attacks.
 

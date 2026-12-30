@@ -3,7 +3,7 @@ title: "Sling"
 slug: sling
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 | OW Core Rulebook | 176 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | [Primitive](../qualities/primitive-quality.md) (5) | 0.5 kg | — | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 Slings are a difficult weapon to master, but can be used to throw anything from rocks picked off the ground, to specialised metallic balls, to even grenades. When using a sling to throw grenades, replace the sling’s Damage with the effects of the grenade but retain the weapon’s Range.
 

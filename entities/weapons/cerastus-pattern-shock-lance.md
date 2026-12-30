@@ -3,7 +3,7 @@ title: "Cerastus-Pattern Shock Lance"
 slug: cerastus-pattern-shock-lance
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ class: ["Knight", "\u2013"]
 | RT The Fringe is Yours | 95 | fan | Melee | – | Melee | – | 7d10+5E | 20 | Swift Strike, [Power Field](../qualities/power-field-quality.md) | – |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 A magneto-hydraulic spear lined with a powerful disruptor field, the Lance may be wielded as a melee weapon, or fired as a fusillade of energy blasts. Swift Strike: Attacks made with a Shock Lance in Melee Mode suffer a -10 to dodge and parry tests.
 

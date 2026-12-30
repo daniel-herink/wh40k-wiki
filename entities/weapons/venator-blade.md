@@ -3,7 +3,7 @@ title: "Venator Blade"
 slug: venator-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee, Thrown", "Melee/ Thrown"]
 | OW Shield of Humanity | 129 | official | Melee/ Thrown | 6m | 1d5+2 R | 2 | [Balanced](../qualities/balanced-quality.md), [Felling](../qualities/felling-quality.md) (2), [Razor Sharp](../qualities/razor-sharp-quality.md) | 0.5 kg | — | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Only ever seen in the hands of the Crimson Guard, the Venator Blade is a long dagger of Lathe construction. Like other Lathe weapons, its exceptional craftsmanship makes it almost impossible to destroy, whilst dealing far more damage than normal. A Venator Blade grants its user a +15 to Weapon Skill Tests and cannot be destroyed by the effects of a Power Field. It counts as having an Armour value of 35 if directly attacked. Venator Blades are always considered [Best Craftsmanship](../qualities/craftsmanship.md), and these bonuses are already included in their rules.
 

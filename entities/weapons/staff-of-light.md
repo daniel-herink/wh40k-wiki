@@ -3,7 +3,7 @@ title: "Staff of Light"
 slug: staff-of-light
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic", "Melee", "\u2013"]
 | RT Fear and Loathing 1.5.2 | 92 | fan | Melee | – | – | – | 1d10+1I | 4 | — | — | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | – |
 
 ## Description
+
+### Black Crusade
 
 Often wielded by Necron Lords and Crypteks as a symbol of status, these long staves are in fact sophisticated weapons. The haft of a Staff of Light houses a powerful energy generator, and the decorative headpiece acts as a focussing emitter, launching devastating bolts of blinding energy.
 

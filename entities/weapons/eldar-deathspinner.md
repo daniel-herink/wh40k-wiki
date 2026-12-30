@@ -3,7 +3,7 @@ title: "Eldar Deathspinner"
 slug: eldar-deathspinner
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Eldar Character Guide | 54 | fan | Basic | 40m | S/–/– | 4d10+5 R | 2 | 30 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Blast](../qualities/blast-quality.md) 2, [Tearing](../qualities/tearing-quality.md) | 4 kg | Unique |
 
 ## Description
+
+### Rogue Trader
 
 A weapon favoured by Eldar Aspect Cults, the Deathspinner fires a shroud of monofilament thread in a deadly gossamer shroud. Able to fire more quickly and lethally than any Imperial version, they can also entangle small groups, as its wide arc is capable of blanketing several foes with a single shot.
 

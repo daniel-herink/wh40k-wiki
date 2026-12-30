@@ -3,7 +3,7 @@ title: "Astartes Power Spear"
 slug: astartes-power-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 This power weapon requires two hands to use and is rarely seen amongst the Space Marines of the Deathwatch. Some Battle-Brothers of the Iron Snakes Chapter have donated these proud weapons to the armoury of Watch Fortress Erioch.
 
 _Source: DW Rites of Battle, p. 140_
@@ -39,6 +41,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

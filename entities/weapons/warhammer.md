@@ -3,7 +3,7 @@ title: "Warhammer"
 slug: warhammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 1 | [Concussive](../qualities/concussive-quality.md) (1), [Primitive](../qualities/primitive-quality.md) (8) | 4.5 kg | Scarce |
 
 ## Description
+
+### Rogue Trader, Only War
 
 Mounted on a longer pole grip than a regular hammer, warhammers generally have a thinner striking head with a sharply pointed reverse. Both of these make it ideal for penetrating light armour and causing deeper wounds by concentrating the force of the blow into a smaller area.
 

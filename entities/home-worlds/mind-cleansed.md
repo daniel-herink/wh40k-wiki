@@ -3,7 +3,7 @@ title: "Mind Cleansed"
 slug: mind-cleansed
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [home-world, line-dh1]
 sources:
@@ -106,6 +106,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 12–15_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 In Table 1-3: Shards of Memory on page 14, “The Throne of Blood” should occur on a d100 roll of 62-71.
 

@@ -3,7 +3,7 @@ title: "Accurate"
 slug: accurate-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -34,6 +34,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 146 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Some weapons are designed with precision in mind and respond superbly in skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, this is in addition to the bonus granted from Aiming.
 
@@ -72,6 +74,8 @@ _Source: DH2 Core Rulebook, p. 146_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of the Accurate quality on page 128 should include the addition “When firing a single shot from a single Basic Weapon with the Accurate quality benefiting from the Aim action, the attack gains an extra d10 of damage for every two degrees of success to a maximum of two extra d10.”
 

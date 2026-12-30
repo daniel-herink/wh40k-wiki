@@ -3,7 +3,7 @@ title: "Compel"
 slug: compel
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -81,6 +81,8 @@ _Source: BC Core Rulebook, p. 224_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Compel on page 178 should have the bonus that is granted to resist commands that would result in a suicidal act increased to +30. The power’s description should also include the addition: “This power can only compel the target to perform physical actions. It cannot, for example, be used to force someone to tell the truth or use a psychic power on your behalf.”
 

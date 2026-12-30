@@ -3,7 +3,7 @@ title: "Target Selection"
 slug: target-selection
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,13 +28,15 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Deathwatch
+
 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty.
 
 _Source: DH1 Ascension, p. 123_
 
 Same text in: DW Core Rulebook, p. 128.
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets.
 

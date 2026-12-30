@@ -3,7 +3,7 @@ title: "Longbow"
 slug: longbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 96 | official | Basic | 50m | S/–/– | 1d10+2 R | 2 | 1 | Half | [Primitive](../qualities/primitive-quality.md) | 3 kg | 20 | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Primitive)
 

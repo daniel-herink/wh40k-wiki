@@ -3,7 +3,7 @@ title: "For the Greater Good!"
 slug: for-the-greater-good
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 112 | official |
 
 ## Rules text
+
+### Rogue Trader
 
 The Tau value the group over the self, and further trust their comrades and commanders to always choose the best course of action. This enables every Tau to follow orders without hesitation or doubt.
 

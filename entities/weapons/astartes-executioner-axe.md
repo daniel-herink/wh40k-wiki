@@ -3,7 +3,7 @@ title: "Astartes Executioner Axe"
 slug: astartes-executioner-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -26,6 +26,8 @@ _※ DW Rites of Battle p. 148: Class printed as “Malee”, corrected to “Me
 
 ## Description
 
+### Deathwatch
+
 The armouries of Watch Fortress Erioch contain a set of twelve of these large, heavy-bladed two-handed power axes. Each weapon is of master-crafted quality, and each has a long history of valour in the Jericho Reach. Only those who have earned the trust of the Watch Commander are granted the use of one of these axes to slay the enemies of the Emperor.
 
 _Source: DW Rites of Battle, p. 140_
@@ -41,6 +43,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

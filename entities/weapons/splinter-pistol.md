@@ -3,7 +3,7 @@ title: "Splinter Pistol"
 slug: splinter-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Exotic", "Pistol"]
 | RT Eldar Character Guide | 54 | fan | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 100 | 2 Full | [Toxic](../qualities/toxic-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.
 

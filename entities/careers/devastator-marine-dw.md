@@ -3,7 +3,7 @@ title: "Devastator Marine (DW)"
 slug: devastator-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -154,6 +154,8 @@ _Source: DW Core Rulebook, p. 78–79_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Unrelenting Devastation (page 77): The Unrelenting Devastation section should be replaced with the following text: “When the Devastator Marine successfully attacks and damages a Horde with a Heavy weapon, he deals an additional 1d5 damage to the Horde’s Magnitude. This additional damage stacks with any other additional damage dealt to the Horde, such as damage from a Blast weapon or a Flame weapon. This additional damage applies per attack, not per hit (so unless there are exceptional circumstances afoot, it will only apply once per Turn). If the attack deals damage to multiple Hordes, the Marine chooses which Horde takes the extra damage.”
 

@@ -3,7 +3,7 @@ title: "Great Weapon"
 slug: great-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 0 | [Unbalanced](../qualities/unbalanced-quality.md) | 7 kg | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader, Only War
 
 Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons of this kind (such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs) are massive, brutal weapons that can inflict serious damage with each blow.
 

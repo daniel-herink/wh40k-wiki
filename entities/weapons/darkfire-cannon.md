@@ -3,7 +3,7 @@ title: "Darkfire Cannon"
 slug: darkfire-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 129 | fan | – | Heavy | 375m | S/2/- | 2d10+14E | 5 | – | – | [Felling](../qualities/felling-quality.md) (1), [Proven](../qualities/proven-quality.md) (4), [Overheats](../qualities/overheats-quality.md), [Lance](../qualities/lance-quality.md), Integrated | Near Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Arcane beam weapons that fire needle-thin lances of black energy able to pierce the densest armor, and require careful maintenance lest the weapon consume the wielder in raging black flame, these weapons are rumored to be xenos in origin. Wait, RUMORED? Son, who else uses “beams of black energy” as an anti-tank weapon with the Lance special rule? You know the answer. Go on, say it. I’ll wait.
 

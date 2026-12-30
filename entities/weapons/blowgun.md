@@ -3,7 +3,7 @@ title: "Blowgun"
 slug: blowgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | OW Hammer of the Emperor | 114 | official | Basic | 10m | S/–/– | 1d5+2 I | 0 | 1 | Half | [Toxic](../qualities/toxic-quality.md) (0) | 0.5 kg | Common |
 
 ## Description
+
+### Rogue Trader
 
 Blowguns are simple tubes or pipes that fire darts powered by the user’s own breath. Typically made from carved hardwoods or cane shoots but sometimes cut from iron tubes found inside of a ship or even from hollowed bones, blowguns can be found among countless cultures throughout the galaxy, as well as in the hands of assassins who value the weapon’s silent efficiency when firing toxin-coated darts. Many missionaries have met their ends in the dark, unexplored regions of feral worlds, poisoned darts peppering their corpses.
 

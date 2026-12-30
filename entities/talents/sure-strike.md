@@ -3,7 +3,7 @@ title: "Sure Strike"
 slug: sure-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -31,6 +31,8 @@ sources:
 - **BC Core Rulebook:** Weapon Skill 30 The character’s eye, hand and weapon act seamlessly together, placing the characters blows where he intends. When making a [Called Shot](../rules/combat-actions.md) (see page 234) melee attack, the character reduces the penalty by 10 (so a – 20 becomes a –10 instead)
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You strike with precision, landing your blows wherever you intend them to hit. When determining where you hit an opponent with a melee attack, you may use the dice as you rolled them or reverse them, choosing the location you prefer. For example, Beam rolls a 37 to hit an Ork. Ordinarily, Beam would strike location 73—the right leg— but because he has the Sure Strike talent, he could choose to hit the alien in location 37—the body.
 

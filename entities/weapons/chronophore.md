@@ -3,7 +3,7 @@ title: "Chronophore"
 slug: chronophore
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 100 | fan | Basic | 100m | S/3/- | 2d10+8E | 8 | 36 | 2 Full | [Deharmonization](../qualities/deharmonization-quality.md), [Reliable](../qualities/reliable-quality.md) | Near Unique |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 A heavier version of the Wrist Jadgar, the golden long-barreled Chronophore’s heavier energy rays can pierce the thickest armor and deharmonize the most resilient of enemies. To disappear when out of harmony with time is a terrible thing to witness, and far worse to experience.
 

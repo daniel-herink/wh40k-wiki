@@ -3,7 +3,7 @@ title: "Salvation"
 slug: salvation
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 122 | official | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7 kg | 80 | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

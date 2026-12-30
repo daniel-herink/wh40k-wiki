@@ -3,7 +3,7 @@ title: "Mk.IX Ultra-Pattern Sharpshooter's Rifle"
 slug: mk-ix-ultra-pattern-sharpshooters-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -39,6 +39,8 @@ _No description in source._
 **What changes:**
 
 - Class: Heavy → Basic
+
+### Deathwatch – Living Errata v1.1
 
 Mk.IX Ultra Pattern Sharpshooter’s Rifle (page 141): Class should be “Basic” instead of “Heavy”.
 

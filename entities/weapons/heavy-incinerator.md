@@ -3,7 +3,7 @@ title: "Heavy Incinerator"
 slug: heavy-incinerator
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 Daemon Hunter | 135 | official | Heavy | 60m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 200 kg | 8 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.
 

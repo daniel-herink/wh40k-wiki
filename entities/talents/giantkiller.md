@@ -3,7 +3,7 @@ title: "Giantkiller"
 slug: giantkiller
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 105 | official | 3 | Ballistic Skill 50,The Bigger They Are | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Only War
 
 Ratling marksmen often boast that their smaller size makes them especially suited to taking down larger foes, as they can see details that would be missed by a larger observer. Human snipers claim that the Ratlings train at such tasks as a vindictive way of compensating for their short stature. Whichever claim is true, many a Guardsman owes his life to such expertly placed shots.
 

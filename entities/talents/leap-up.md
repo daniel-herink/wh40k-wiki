@@ -3,7 +3,7 @@ title: "Leap Up"
 slug: leap-up
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are hard to keep down. You may stand up as a Free Action.
 
 _Source: DH1 Core Rulebook, p. 118_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch, Black Crusade
 
 A combination of athletic ability and speed allow the Explorer to spring to his feet in virtually any circumstance. He may stand up as a Free Action.
 

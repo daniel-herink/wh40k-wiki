@@ -3,7 +3,7 @@ title: "Psyker"
 slug: psyker
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [trait, creature-trait, line-bc, line-ow, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DH2 Core Rulebook | 138 | official |
 
 ## Rules text
+
+### Black Crusade, Only War
 
 Whether due to unnatural influences, the study of forbidden lore, or simply sheer force of will, this individual is a Psyker, and can bend the Immaterium to his will. Though this Trait has no benefits on its own, it allows characters to purchase the [Psyniscience](../skills/psyniscience-skill.md) Skill and the Psy Rating and Psychic Power Talents.
 

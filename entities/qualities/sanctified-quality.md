@@ -3,7 +3,7 @@ title: "Sanctified"
 slug: sanctified-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -36,13 +36,15 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Daemon Hunter
+
 Any damage inflicted by a Sanctified weapon counts as Holy damage, which has certain effects on some Daemonic and Warp creatures (see page 329 of the DARK HERESY Rulebook).
 
 _Source: DH1 Daemon Hunter, p. 67_
 
 Same text in: DH1 Blood of Martyrs, p. 115.
 
-### Dark Heresy (1st ed.) – Ascension
+### Dark Heresy (1st ed.) – Ascension, Deathwatch
 
 Damage inflicted by a sanctified weapon counts as Holy Damage, which has certain effects on some Daemonic and warp creatures. All weapons with this special quality must be of either [Good Craftsmanship](../qualities/craftsmanship.md) or Best Craftsmanship.
 
@@ -56,7 +58,7 @@ Sanctified weapons are blessed by the mortal agents of the Emperor and empowered
 
 _Source: RT Faith and Coin, p. 81_
 
-### Black Crusade
+### Black Crusade, Only War
 
 These weapons are blessed against the forces of Chaos. Any Damage inflicted by a Sanctified weapon counts as Holy Damage. Holy damage does not have any integral effects, but works different against some Daemonic and Warp creatures (see page 140).
 

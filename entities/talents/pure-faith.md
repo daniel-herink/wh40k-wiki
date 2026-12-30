@@ -3,7 +3,7 @@ title: "Pure Faith"
 slug: pure-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ sources:
 | RT Core Rulebook | 105 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – The Inquisitor's Handbook
 
 Your faith in the God-Emperor of Mankind, His divine power and grace, is total and complete. This faith wraps around you and suffuses your soul, armouring you so the foul influences and weapons of the heretic cannot bear to touch you. Pure Faith provides all of the following benefits:
 

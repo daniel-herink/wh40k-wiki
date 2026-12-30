@@ -3,7 +3,7 @@ title: "Using Psychic Powers"
 slug: using-psychic-powers
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -675,6 +675,8 @@ _Source: DH2 Core Rulebook, p. 194–200_
 
 ## Errata and FAQ
 
+### Rogue Trader – Living Errata v1.4
+
 The revisions to the psychic rules in this errata are designed to streamline, simplify, and improve the current rules for Psychic Techniques. The corrections also fix several potential issues with how some of the Psychic Techniques work.
 
 _Source: RT Living Errata v1.4, p. 4_
@@ -693,6 +695,8 @@ _Source: RT Living Errata v1.4, p. 5_
 
 _Source: RT Living Errata v1.4, p. 12_
 
+### Deathwatch – Living Errata v1.1
+
 Power Format (page 189): Add the following sentence to the Action entry: “If the power targets an opponent or does damage to an opponent, the power gains the Attack Subtype (see page 237), and thus cannot be combined with other Attack Subtype actions (such as Full-Auto Burst or [Semi-Auto Burst](../rules/combat-actions.md), and so on).
 
 _Source: DW Living Errata v1.1, p. 4_
@@ -709,6 +713,8 @@ _Source: DW Living Errata v1.1, p. 8_
 
 _Source: DW Living Errata v1.1, p. 9_
 
+### Black Crusade – Errata
+
 Sacrifice (page 208): Replace the following sentence “A psyker with the Ritual Slaughterer Talent may...” with “A psyker with the Sacrifice Talent may...”
 
 _Source: BC Errata, p. 3_
@@ -718,6 +724,8 @@ _Source: BC Errata, p. 3_
 **Answer:** That Example references the Focus Power Test on page 208.
 
 _Source: BC Errata, p. 5_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can a psyker use psychic powers while in close combat?
 

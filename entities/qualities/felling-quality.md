@@ -3,7 +3,7 @@ title: "Felling"
 slug: felling-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -39,13 +39,15 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader – The Soul Reaver
+
 Designed to puncture and to mangle, this weapon is capable of toppling even the mightiest foes. If the weapon hits, it ignores a number of levels of Unnatural Toughness possessed by the target equal to the number in the parenthesis. For instance, a Felling (1) weapon ignores the benefits of Unnatural Toughness (x2) and would reduce the benefirts of unnatural Toughness (x3) by one multiplier.
 
 _Source: DH1 Daemon Hunter, p. 67_
 
 Same text in: RT The Soul Reaver, p. 109.
 
-### Rogue Trader
+### Rogue Trader – Tau Character Guide
 
 To kill powerful foes often requires fearsome weapons or special rounds with the ability to punch through even the toughest hides. When calculating Damage from Felling weapons, reduce the target’s Unnatural Toughness Bonus by one. Therefore Unnatural Toughness x3 would become x2, x2 would be removed completely, and so on. Felling only reduces Unnatural Toughness, not the target’s base Toughness Bonus. The reduction occurs for calculating Damage only and does not persist.
 
@@ -61,7 +63,7 @@ Designed to puncture and to mangle, this weapon is capable of toppling even the 
 
 _Source: DW Core Rulebook, p. 143_
 
-### Black Crusade
+### Black Crusade, Only War
 
 To kill powerful foes often requires fearsome weapons or special rounds with the ability to punch through even the toughest hides. When calculating damage from Felling weapons, reduce the target’s Unnatural Toughness Bonus by the number in parenthesis (X). Felling only reduces Unnatural Toughness, not the target’s base Toughness Bonus. The reduction occurs for calculating Damage only, and does not persist.
 
@@ -78,6 +80,8 @@ _Source: DH2 Core Rulebook, p. 146_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 **Question:** How does the Felling Weapon Quality (page 169 of the Only War Core Rulebook) interact with the True Grit Talent (page 152 of the Only War Core Rulebook)?
 

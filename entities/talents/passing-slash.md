@@ -3,7 +3,7 @@ title: "Passing Slash"
 slug: passing-slash
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 9 | official | WS 35, Pilot (Any One) |
 
 ## Rules text
+
+### Rogue Trader
 
 This warrior has studied the high-speed kill through exhaustive personal experience, and slows for nothing—least of all his hapless foes!
 

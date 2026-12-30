@@ -3,7 +3,7 @@ title: "Bloodletter"
 slug: bloodletter
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow, dh2]
 tags: [creature, daemons-of-khorne, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -268,9 +268,13 @@ _Source: DH2 Enemies Beyond, p. 106–107_
 
 Other corrected values are already in the printed tables above.
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The Bloodletter on page 351 should have the following profile for its great axe: 2d10+5 R, Pen 4, Unwieldy.
 
 _Source: DH1 Errata v3.0, p. 3_
+
+### Black Crusade – Errata
 
 Bloodletter (page 352): Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).”
 

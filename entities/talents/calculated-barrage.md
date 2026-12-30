@@ -3,7 +3,7 @@ title: "Calculated Barrage"
 slug: calculated-barrage
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 98 | official | 1 | Intelligence 35 | Ballistic Skill, Knowledge |
 
 ## Rules text
+
+### Only War
 
 This character is exceptionally good at conceptualizing the battlefield and picking just the right place to drop vast amounts of explosives to maximum effect—not just on the enemies bodies, but also on their morale.
 

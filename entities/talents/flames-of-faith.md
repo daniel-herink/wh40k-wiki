@@ -3,7 +3,7 @@ title: "Flames of Faith"
 slug: flames-of-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DH1 Blood of Martyrs | 111 | official | Pure Faith, Wrath of the Righteous |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Daemon Hunter
 
 The Acolyte’s faith in both the God-Emperor of Mankind and his trusted weapon causes Psyflame ammunition to burn even brighter. The acolyte is treated as having a Psy Rating of 3 when using weapons loaded with Psyflame Ammunition.
 

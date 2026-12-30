@@ -3,7 +3,7 @@ title: "Assassin (DH1)"
 slug: assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -406,6 +406,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 ASSASSIN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Awareness (Per) Dodge (Ag) Starting Talents: Ambidextrous or Unremarkable Melee Weapon Training (Primitive) Thrown Weapon Training or Pistol Training (Las) Basic Weapon Training (SP) Pistol Training (SP)
 

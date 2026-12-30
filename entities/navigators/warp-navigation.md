@@ -3,7 +3,7 @@ title: "Warp Navigation (Core Rulebook)"
 slug: warp-navigation
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -76,6 +76,8 @@ Once the Navigator has a point of reference, he must then use his extraordinary 
 
 #### Errata and FAQ
 
+##### Rogue Trader – Living Errata v1.4
+
 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Course” the first paragraph contains a sentence that reads: “This is another Ordinary (+10) Perception Test, whose results are kept secret by the GM.” This sentence should read: “This is accomplished by a Ordinary (+10) [Navigation](../skills/navigation-skill.md) (Warp) Test, whose results are kept secret by the GM.”
 
 _Source: RT Living Errata v1.4, p. 6_
@@ -137,6 +139,8 @@ Once the Navigator’s destination has been reached, he must make a Hard (–20)
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the first paragraph contains a sentence that reads: “Once the Navigator’s destination has been reached, he must make a Hard (–20) Perception Test to determine the accuracy of his entrance point in real space...” This sentence should read “Once the Navigator’s destination has been reached, he must make a Hard (–20) [Navigation](../skills/navigation-skill.md) (Warp) Test to determine the accuracy of his entrance point in real space...”
 

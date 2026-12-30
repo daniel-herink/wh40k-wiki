@@ -3,7 +3,7 @@ title: "Brute of Burden"
 slug: brute-of-burden
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 104 | official | 1 | Strength 45 | Strength, General |
 
 ## Rules text
+
+### Only War
 
 Moving equipment is one of a soldier’s most important jobs on the battlefield, but some soldiers are obviously more adept at such labour than others. Some regiments have even been known to train their Ogryn auxiliaries specifically for this purpose to ease logistical burdens, so that whole encampments can be moved on the backs of loyal soldiers.
 

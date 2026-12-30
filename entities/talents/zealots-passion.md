@@ -3,7 +3,7 @@ title: "Zealot's Passion"
 slug: zealots-passion
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 40 | official | 3 | Fellowship 35, Spirit of the Martyr | Fellowship, Offence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 As they are filled with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury.
 

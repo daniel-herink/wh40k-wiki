@@ -3,7 +3,7 @@ title: "Witch"
 slug: witch
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -65,6 +65,8 @@ _Source: DH1 Core Rulebook, p. 346_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Witch on page 345 should have Psy Rating 3.
 

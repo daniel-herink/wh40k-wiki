@@ -3,7 +3,7 @@ title: "Fleshborer"
 slug: fleshborer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 A Fleshborer is a nest for razor-fanged borer beetles which it ejects towards enemies.
 
 _Source: DW Core Rulebook, p. 373_
@@ -34,6 +36,8 @@ _Source: DW Core Rulebook, p. 373_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Deathwatch – Living Errata v1.1
 
 Table 13-3: Tyranid Weapons (page 373): Replace Pen 3 in the Fleshborer entry with 3.
 

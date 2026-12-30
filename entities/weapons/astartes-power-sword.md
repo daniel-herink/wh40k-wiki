@@ -3,7 +3,7 @@ title: "Astartes Power Sword"
 slug: astartes-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Melee"]
 | BC Core Rulebook (as “Power Sword (Legion)”) | 165 | official | Melee | — | 1d10+6 E | 6 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 5 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Power weapons require great investments of time and rare materials to produce. Therefore, power swords are typically reserved for ranking members of the Adeptus Astartes. Elegant but effective, they allow the user greater attack options and defensive responses than many other varieties of power weapon. This efficient design makes them popular with officers regardless of whether they specialise in close combat or not.
 
@@ -62,6 +64,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

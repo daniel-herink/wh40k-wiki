@@ -3,7 +3,7 @@ title: "Ship and Warrant Path"
 slug: ship-and-warrant-path
 type: index
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [ship-and-warrant-path, index, line-rt]
 sources:
@@ -98,6 +98,8 @@ _Source: RT Into the Storm, p. 44_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 The Warrant and Ship Origin Path (page 34): On the chart, “Ecclesiarchial Bequest” should be “Ministorum Bequest” and “Bribery” should be “Intrigue.”
 

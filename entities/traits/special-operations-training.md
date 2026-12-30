@@ -3,7 +3,7 @@ title: "Special Operations Training"
 slug: special-operations-training
 type: trait
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, ascended-trait, line-dh1]
 sources:
@@ -21,6 +21,8 @@ Ascended Trait of: [Storm Trooper](../careers/storm-trooper-dh1.md) (automatic).
 | DH1 Ascension | 87 | official | Storm Trooper |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Storm Troopers train to proficiency with almost every weapon and piece of military equipment used in the Imperium’s militant forces. However, they are especially proficient in their signature weapons and equipment; hellguns and carapace armour. When a Storm Trooper is firing a hellgun or hellpistol, these weapons gain the [Tearing](../qualities/tearing-quality.md) Quality as a result of constant practice with these guns. In addition, Storm Troopers wearing Imperial-issue carapace armour do not count that armour’s weight against their carry limits (see page 215 in the Dark Heresy Rulebook).
 

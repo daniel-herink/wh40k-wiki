@@ -3,7 +3,7 @@ title: "Laspistol"
 slug: laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -59,6 +59,8 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV �
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 The laspistol is a light, compact and reliable weapon, common throughout the Imperium. Designs vary widely and can range from elaborate heirloom devices inscribed with ornate carvings and gold filigree, to simplistic but brutally robust weapons used by gangs and criminals.
 
 _Source: DH1 Core Rulebook, p. 132_
@@ -101,6 +103,8 @@ _Source: DH2 Core Rulebook, p. 154_
 
 ### Description
 
+#### Only War
+
 Favoured by officers of the Elysian Drop Troop regiments, the Accatran MkII emits a more powerful discharge than other laspistol models. In order to meet the needs of the powerhungry sidearm, the MkII is designed to accept standard Departmento Munitorum lasgun power packs. As such, the weapon is heavier than most las pistols, but its destructive power can make all the difference in a close-quarters encounter. The Accatran MkII benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).
 
 _Source: OW Hammer of the Emperor, p. 112 (described under “Accatran-pattern Mk II Laspistol”)_
@@ -113,6 +117,8 @@ _Source: OW Hammer of the Emperor, p. 112 (described under “Accatran-pattern M
 
 ### Description
 
+#### Rogue Trader
+
 The Dervish laspistol was originally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.
 
 _Source: RT Into the Storm, p. 111 (described under “Mark Iv “Dervish” Laspistol”)_
@@ -124,6 +130,8 @@ _Source: RT Into the Storm, p. 111 (described under “Mark Iv “Dervish” Las
 | DH1 The Inquisitor's Handbook (as “Mark IV”) | 178 | official | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | [Accurate](../qualities/accurate-quality.md), Reliable1.75kg | 150 | Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Las)
 
@@ -139,6 +147,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Pistol (Las)
 
 This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
@@ -151,15 +161,21 @@ _Source: DH1 The Inquisitor's Handbook, p. 173 (described under “Triplex Patte
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The Mars Pattern Mark IV Command Laspistol on page 177 and 251 should have its range increased to 70 and should have the [Accurate](../qualities/accurate-quality.md) quality.
 
 _Source: DH1 Errata v3.0, p. 15_
+
+### Black Crusade – Errata
 
 **Question:** If the [Good Craftsmanship](../qualities/craftsmanship.md) laspistol is fired on Overload mode (see page 153), does it now count as Unreliable or does the second Reliable Trait from Good Craftsmanship (see page 147) cancel this out?
 
 **Answer:** No, the [Reliable](../qualities/reliable-quality.md) Quality doesn’t stack.
 
 _Source: BC Errata, p. 5_
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

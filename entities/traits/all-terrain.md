@@ -3,7 +3,7 @@ title: "All Terrain"
 slug: all-terrain
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, vehicle-trait, line-dh1, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Applies to: vehicles.
 | DH1 Dark Heresy Apocrypha Vehicles | 9 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Dark Heresy Apocrypha Vehicles (fan)
 
 All terrain vehicles are designed and equipped to scramble across difficult ground. All terrain vehicles ignore movement penalties for moving difficult terrain.
 

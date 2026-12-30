@@ -3,7 +3,7 @@ title: "Axe"
 slug: axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 120 | official | Melee | — | 1d10+1 R | 0 | [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 An axe sports a brutal blade, used both as a tool and weapon. While they generally do not have the reach of a sword and lack its ability to parry away blows, a strike from an axe will generally create a more lethal effect when it lands, ripping apart flesh and shattering bone with ease.
 

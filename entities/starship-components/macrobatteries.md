@@ -3,7 +3,7 @@ title: "Macrobatteries"
 slug: macrobatteries
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -125,6 +125,8 @@ _Source: RT Core Rulebook, p. 204_
 **What changes:**
 
 - Power: 7 → 8
+
+#### Rogue Trader – Living Errata v1.4
 
 Ryza Pattern Plasma Battery (page 202): In the table 8-4: Lances and Macrobatteries the Ryza Pattern Plasma Battery should have its Power changed to 8.
 
@@ -251,6 +253,8 @@ _Source: RT Battlefleet Koronus, p. 35_
 **What changes:**
 
 - SP in the table on p. 42: 2 → 3. The errata say “Space”, but the 2 they correct stands under SP; the Space printed there is 5.
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 1–10 (page 41): The Bombardment Cannons entry on this table should require a Space of 3 instead of 2.
 

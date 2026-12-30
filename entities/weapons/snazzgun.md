@@ -3,7 +3,7 @@ title: "Snazzgun"
 slug: snazzgun
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT The Koronus Bestiary | 71 | official | Basic | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Overheats](../qualities/overheats-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The shootiest of shootas are known as snazzguns, weapons favoured by the most ostentatious and obnoxious of Orks, known as Flash Gitz. Snazzguns vary as much in design as shootas, but all are lethal to the extreme. Many Flash Gitz hard–wire their snazzguns to their primitive bionics, incorporating a variety of barrels, scopes and targeting arrays into their gear—not that this necessarily makes them any better shots, but it does make them feel bigger and cleverer as they’re shooting. An individual snazzgun shoots either bolts of energy or shells, but not both. Snazzguns have a random penetration value, for the velocity of their shots varies with every shot. A Snazzgun, just like a Shoota, is inherently Inaccurate. However, when targeting equipment or bionics are used with the snazzgun, it loses the [Inaccurate](../qualities/inaccurate-quality.md) weapon quality instead of gaining any bonuses to hit.
 

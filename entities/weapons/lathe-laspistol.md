@@ -3,7 +3,7 @@ title: "Lathe-Laspistol"
 slug: lathe-laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Pistol"]
 | OW Shield of Humanity | 127 | official | Pistol | 40m | S/2/– | 1d10+6 E | 2 | N/A | N/A | [Tearing](../qualities/tearing-quality.md) | 2 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Despite being the smallest integrated weapon in standard use among the Crimson Guard, the Integrated Lathe-Laspistol is no less deadly than its larger cousin. It has a good rate of fire and decent penetrative abilities, but lacks the range of the rifle.
 

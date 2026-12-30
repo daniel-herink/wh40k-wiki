@@ -3,7 +3,7 @@ title: "Rogue Trader (RT)"
 slug: rogue-trader-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -290,6 +290,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Exceptional Leader (page 72): This sentence should be added to the Rogue Trader Special Ability section: “The Rogue Trader’s Exceptional Leader ability may be used once per Strategic Turn in Space Combat, provided that they can both see and hear the Rogue Trader. Typically, this means they must be in the same location aboard the ship (such as the bridge). “The Rogue Trader may not give himself the bonus from Exceptional Leader.”
 

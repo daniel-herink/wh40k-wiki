@@ -3,7 +3,7 @@ title: "Veteran Comrade"
 slug: veteran-comrade
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 106 | official | 3 | Character Speciality that includes a Comrade | General, Leadership |
 
 ## Rules text
+
+### Only War
 
 This character’s [Comrade](../rules/comrades.md#comrades-in-combat-ow) is particularly experienced or otherwise talented, and fights at a level above the average soldier in the regiment. This Comrade is also more capable of employing advanced tactical manoeuvres, and has trained to work smoothly with a partner, even in the chaos and confusion of the battlefield.
 

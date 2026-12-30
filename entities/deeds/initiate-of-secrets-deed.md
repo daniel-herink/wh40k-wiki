@@ -3,7 +3,7 @@ title: "Initiate of Secrets"
 slug: initiate-of-secrets-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -52,6 +52,8 @@ _Source: DW Rites of Battle, p. 76–77_
 **What changes:**
 
 - Skills: You gain the [Deceive](../skills/deceive-skill.md) and [Forbidden Lore](../skills/forbidden-lore-skill.md) (Dark Angels) Skills as Advanced Skills. → You gain the Deceive and Forbidden Lore (Adeptus Astartes) Skills as Advanced Skills.
+
+### Deathwatch – Living Errata v1.1
 
 Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Adeptus Astartes).
 

@@ -3,7 +3,7 @@ title: "Pravosian Adjudicator"
 slug: pravosian-adjudicator
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -70,6 +70,8 @@ _Source: DH2 Enemies Within, p. 118_
 
 - Poisoned Mono-Stiletto, Pen: 0 → 2
 - Poisoned Mono-Stiletto, Special: Toxic (3), Thrown → Toxic (2), Thrown
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:
 

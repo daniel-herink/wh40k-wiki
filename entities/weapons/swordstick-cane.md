@@ -3,7 +3,7 @@ title: "Swordstick Cane"
 slug: swordstick-cane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10 R | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) | 2 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Commonly carried by many of the Imperial gentry, these ornate canes or walking sticks conceal a thin, hidden blade which can be drawn and wielded like a rapier.
 

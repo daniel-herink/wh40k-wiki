@@ -27,6 +27,8 @@ class: ["Basic"]
 
 ## Description
 
+### Rogue Trader – Core Rulebook
+
 Shuriken catapults are the mainstay weapon for the Eldar— this alien race’s basic citizen-warrior “Guardians” use these weapons. They are lightweight and can be easily fired on the move. These weapons fire razor-sharp disks at high velocity to shred a target into pieces.
 
 _Source: RT Core Rulebook, p. 130_

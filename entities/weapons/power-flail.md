@@ -3,7 +3,7 @@ title: "Power Flail"
 slug: power-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 118 | official | Melee | — | 1d10+8 E | 3 | [Flexible](../qualities/flexible-quality.md), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 7 kg | Extremely Rare |
 
 ## Description
+
+### Only War
 
 Like all flails, the power flail is a blunt, jointed apparatus capable of inflicting significant harm upon anyone unfortunate enough to be within its arc even without its power field. With the seething power field activated, however, it is a true instrument of destruction, shattering armour and defences with a crushing, inexorable swing. This is a two-handed melee weapon.
 

@@ -3,7 +3,7 @@ title: "Rokkit Launcha"
 slug: rokkit-launcha
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc, dh2]
 tags: [weapon, line-rt, line-bc, line-dh2]
 sources:
@@ -29,11 +29,13 @@ _※ DH2 Enemies Without p. 49: Range printed as “150”, corrected to “150m
 
 ## Description
 
+### Rogue Trader – The Koronus Bestiary
+
 An Ork Rokkit Launcha is a crude stick with a simple trigger on it to fire off the missile attached to the end. The stick is usually (but not always) long enough for the rokkit to blast free without setting the Ork on fire.
 
 _Source: RT The Koronus Bestiary, p. 69_
 
-### Rogue Trader
+### Rogue Trader – Into the Storm
 
 Rokkit Launchas probably spawned from an Ork’s desire to make something explode that wasn’t within easy reach of a grenade. Resembling a crude bazooka or mortar, Rokkit Launchas fire missiles crammed full of high explosives on wildly inaccurate trajectories. Though the chances of hitting a target are fairly low, this does not bother the average Ork, who is satisfied as long as the warhead explodes.
 

@@ -3,7 +3,7 @@ title: "Thunder Hammer"
 slug: thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee"]
 | DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 16 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 A cousin to the famous Daemon Hammer, Thunder Hammers are designed to thoroughly incapacitate foes, smashing them to the ground with stunning force. It is a fearsome foe indeed that can absorb a blow from a Thunder Hammer and carry on the fight. This weapon requires two hands to use and doubles the users strength bonus when calculating damage (or increases the users Unnatural Strength multiplier by 1).
 
@@ -60,6 +62,8 @@ _Source: DH2 Enemies Beyond, p. 44_
 **What changes:**
 
 - Special: Power Field, Unwieldy → Power Field, Shocking, Unwieldy
+
+### Rogue Trader – Living Errata v1.4
 
 Table 3-4: Melee Weapons (page 123): The Mezoa Pattern Thunder Hammer should have the [Shocking](../qualities/shocking-quality.md) Quality.
 

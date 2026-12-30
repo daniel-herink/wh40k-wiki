@@ -3,7 +3,7 @@ title: "Fire Drill"
 slug: fire-drill
 type: trait
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [trait, horde-trait, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: Hordes.
 | BC Tome of Blood | 71 | official |
 
 ## Rules text
+
+### Deathwatch
 
 The horde is made up of troops that are trained and drilled to fire in a deadly rhythm that soaks its enemy in fire. The horde with this trait may always make one additional ranged attack in addition to those it could normally make.
 

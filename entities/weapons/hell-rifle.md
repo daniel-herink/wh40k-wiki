@@ -3,7 +3,7 @@ title: "Hell Rifle"
 slug: hell-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -23,6 +23,8 @@ class: ["Basic"]
 | DH2 Enemies Beyond (as “Hellrifle”) | 42 | official | Basic | 300m | S/–/– | 1d10+4 R | 4 | – | – | [Felling](../qualities/felling-quality.md) (2) | 10 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Hell Rifles are frowned upon by more puritanical elements within the Ordo Malleus as a sign of Radicalism. Their effectiveness, however, cannot be disputed. Intricate weapons that often appear ancient, Hell Rifles fire impossibly sharp shards of matter that may be Daemonic in origin. No Inquisitor of the Calixian Ordo Malleus has relinquished a specimen to the Adeptus Mechanicus, so the true function of the weapon may be lost forever.
 

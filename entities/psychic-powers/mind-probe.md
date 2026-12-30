@@ -3,7 +3,7 @@ title: "Mind Probe"
 slug: mind-probe
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc]
 tags: [psychic-power, telepathy, line-rt, line-dw, line-bc]
 sources:
@@ -91,6 +91,8 @@ _Source: BC Core Rulebook, p. 225_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Mind Probe (page 164): This sentence should be added to the entry: “Although a successful Mind Probe takes five Rounds to complete, it only requires a single Focus Power Test. Failing the Focus Power Test (or losing, as it is an Opposed Test) only takes one Round for the psyker manifesting the power.”
 

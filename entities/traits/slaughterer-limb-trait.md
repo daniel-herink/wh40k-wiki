@@ -3,7 +3,7 @@ title: "Slaughterer Limb"
 slug: slaughterer-limb-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 At the moment of binding, a long, flexible limb tipped with a deadly blade bursts outwards from the Daemon Engine’s shell.
 

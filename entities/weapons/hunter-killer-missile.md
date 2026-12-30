@@ -3,7 +3,7 @@ title: "Hunter-Killer Missile"
 slug: hunter-killer-missile
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Heavy", "Vehicle"]
 | OW Core Rulebook | 176 | official | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A Hunter-Killer Missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missiles may not be loaded with unusual ammo.
 

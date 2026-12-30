@@ -3,7 +3,7 @@ title: "The Flesh is Weak"
 slug: the-flesh-is-weak
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -38,7 +38,7 @@ The Acolyte’s body has undergone significant bionic replacement, to the point 
 
 _Source: DH1 The Lathe Worlds, p. 58_
 
-### Dark Heresy (1st ed.) – Ascension
+### Dark Heresy (1st ed.) – Ascension, Rogue Trader
 
 The Throne Agent’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the Throne Agent the Machine Trait (see page 365 of the Dark Heresy Rulebook) with Armour Points equal to the number of times this Talent has been taken. The Throne Agent may purchase this Talent multiple times in accordance with his Career Advances. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
 
@@ -63,6 +63,8 @@ _Source: OW Hammer of the Emperor, p. 105_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 The Flesh is Weak (page 128): Add the following sentence to the description of The Flesh is Weak Talent: “The Armour Points gained through this Talent stack with any Armour Points of the armour the character is wearing, and are considered to be Non-Primitive Armour.”
 

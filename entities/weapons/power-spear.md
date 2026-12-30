@@ -3,7 +3,7 @@ title: "Power Spear"
 slug: power-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 118 | official | Melee | — | 1d10+4 E | 8 | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (2) | 7 kg | Extremely Rare |
 
 ## Description
+
+### Only War
 
 Throughout history, the spear has consistently proven itself a deadly and efficient weapon, and the Imperium of Mankind honours its legacy of bloodshed through various creations such as the explosive-tipped hunting lance and the power spear. Officers in certain Rough Rider regiments prefer to wield power spears over weapons like cavalry sabres, or even wield them as a secondary weapon for use after a hunting lance charge. This is a one-handed melee weapon.
 

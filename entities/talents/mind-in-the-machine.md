@@ -3,7 +3,7 @@ title: "Mind in the Machine"
 slug: mind-in-the-machine
 type: talent
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 37 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Nemesor can shut down his enemies’ technological “superiority” with but a wave. As a half action, the Nemesor may make a Challenging (+0)
 

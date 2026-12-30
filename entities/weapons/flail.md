@@ -3,7 +3,7 @@ title: "Flail"
 slug: flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 _※ OW Hammer of the Emperor p. 120: Dam printed as “1d10 I+1”, corrected to “1d10+1 I” (printing error)._
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Flails consist of one or more heavy spiked balls attached to the weapon’s pole (with lengths of chain or metal rods), and while difficult to wield, they are capable of inflicting terrible wounds.
 

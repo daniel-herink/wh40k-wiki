@@ -3,7 +3,7 @@ title: "Specialities (OW)"
 slug: specialities
 type: index
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [speciality, index, line-ow]
 sources:
@@ -148,6 +148,8 @@ _Source: OW Shield of Humanity, p. 44_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 Ammunition and Specialist Equipment (page 33): Under Choose Speciality on page 75, the following sidebar should be included:
 

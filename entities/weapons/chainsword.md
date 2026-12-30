@@ -3,7 +3,7 @@ title: "Chainsword"
 slug: chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -37,6 +37,8 @@ aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Chainswords are roughly sword-like in shape as the name suggests, with a large flat housing containing the chain. Generally only the forward curved section is open, and is thrust at the enemy where the spinning chain teeth can bite into flesh and bone.
 
 _Source: DH1 Core Rulebook, p. 141_
@@ -61,6 +63,8 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ### Description
 
+#### Rogue Trader
+
 Chainswords generally have a large flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone. On Chaos and pirate vessels they are preferred over power weapons mostly due to the messy deaths they can bring, the better to intimidate both enemies and crew-scum alike.
 
 _Source: RT Core Rulebook, p. 130 (described under “Chainsword”)_
@@ -72,6 +76,8 @@ _Source: RT Core Rulebook, p. 130 (described under “Chainsword”)_
 | RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | [Tearing](../qualities/tearing-quality.md) | 9 kg | Scarce |
 
 ### Description
+
+#### Rogue Trader
 
 Sometimes called a chain-cutlass, these short-bladed, curved chainswords are favoured by armsmen crew chiefs for their brutality. Their shorter length makes them easier to wield in the close confines of a starship corridor, while their more compact design conceals two parallel rows of teeth, allowing it to deal greater damage than its size might otherwise suggest, at the cost of poorly-distributed balance.
 

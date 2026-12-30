@@ -3,7 +3,7 @@ title: "Shotgun Pistol"
 slug: shotgun-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Pistol"]
 | RT Core Rulebook | 119 | official | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) | 1 kg | — | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

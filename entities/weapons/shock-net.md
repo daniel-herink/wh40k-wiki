@@ -3,7 +3,7 @@ title: "Shock Net"
 slug: shock-net
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Thrown"]
 | RT Hostile Acquisitions | 56 | official | Thrown | 5m | – | – | [Shocking](../qualities/shocking-quality.md), [Snare](../qualities/snare-quality.md) | 1 kg | Average |
 
 ## Description
+
+### Rogue Trader
 
 A fairly basic shock weapon, a Shocknet consists of thin, flexible metal wires woven together and fitted with a shock generator. Designed to discharge a few seconds after being triggered, a shocknet can be thrown over a target, ensnaring and subduing it quickly. Shocknets are favoured by hunters of all kinds for their simplicity and ease of use. This weapon’s [Shocking](../qualities/shocking-quality.md) Quality takes effect even if it does not deal damage. If the target fails his Toughness Test, he is stunned for one Round, plus one Round for every Degree he fails the Toughness Test by.
 

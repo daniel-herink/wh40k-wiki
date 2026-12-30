@@ -3,7 +3,7 @@ title: "Librarian (DW)"
 slug: librarian-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -212,6 +212,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Librarian Advances (pages 81-83): Replace the Warp Conduit Talent Advance at Rank 3 with the Strong Minded Talent Advance for a cost of 800 xp. Replace the Strong Minded Talent Advance at Rank 4 with Warp Conduit Talent Advance for a cost of 1000 xp.
 

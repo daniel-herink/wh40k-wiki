@@ -3,7 +3,7 @@ title: "Additional Facilities"
 slug: additional-facilities
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -238,6 +238,8 @@ _Source: RT Battlefleet Koronus, p. 40_
 
 ### Errata and FAQ
 
+#### Rogue Trader – Living Errata v1.4
+
 Manufactorum (page 39): Under the Manufacturing and Additional Templates abilities, the text references “each Manufactorum.” These references should instead say “a Manufactorum,” as a vessel can normally only have a single Manufactorum Component.
 
 _Source: RT Living Errata v1.4, p. 10_
@@ -284,6 +286,8 @@ _Source: RT Battlefleet Koronus, p. 41_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Plasma Scoop (pages 39–40): The bonus to Achievement Points on Endeavour Objectives under the Fuel Gathering ability should be +25 instead of +5.
 
@@ -400,6 +404,8 @@ _Source: RT Faith and Coin, p. 108_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Additional Facilities (page 204): All additional facilities should be marked with †, as these Components may not be selected more than once per vessel.
 

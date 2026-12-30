@@ -3,7 +3,7 @@ title: "Long-Las"
 slug: long-las
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ class: ["Basic"]
 | DH1 Las Weapons | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md); uses 2 charges per shot | 7 kg | 450 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Solid Projectile Weapons Favoured by snipers, the long las is a specially modified version of the lasgun constructed for added range and accuracy. As its name implies, a long las also has a much longer barrel than a lasgun, sometimes being up to twice the length, making it unwieldy in close quarters.
 

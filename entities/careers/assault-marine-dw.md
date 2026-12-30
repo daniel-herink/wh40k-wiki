@@ -3,7 +3,7 @@ title: "Assault Marine (DW)"
 slug: assault-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -170,6 +170,8 @@ _Source: DW Core Rulebook, p. 74–75_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Wrathful Descent (page 73): The entry should now read: “When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude on his first successful attack. This ability only functions when in Squad Mode.
 

@@ -3,7 +3,7 @@ title: "Talented"
 slug: talented
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -29,6 +29,8 @@ sources:
 - **DW Core Rulebook:** Any Skill
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Choose any one of your Skills. You gain a +10 bonus to Tests when using this Skill.
 

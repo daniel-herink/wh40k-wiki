@@ -3,7 +3,7 @@ title: "Archetypes (BC)"
 slug: archetypes
 type: index
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [archetype, index, line-bc]
 sources:
@@ -103,6 +103,8 @@ _Source: BC Errata (errata), p. 2_
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 The Skills Interrogation and Survival should be added to the Skill list on the first page. The “Rank” entry at the top of the page should read “Tier” instead. The Chaos Space Marine Organs should instead read the following: Preomnor should read “You gain +10 to Toughness Tests against the effects of Poison.” Multi-lung should read “You gain the Amphibious Trait.” Oolitic Kidney and Neuroglottis should read “This implant contributes to the Resistance (Poison) Trait.” Mucranoid should read “This implant contributes to the Resistance (Heat, Cold) Trait.”
 

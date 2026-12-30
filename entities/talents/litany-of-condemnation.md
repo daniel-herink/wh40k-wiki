@@ -3,7 +3,7 @@ title: "Litany of Condemnation"
 slug: litany-of-condemnation
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 106 | official | 1 | Willpower 40, Scholastic Lore (Imperial Creed) +10 | Willpower, Social |
 
 ## Rules text
+
+### Only War
 
 When confronted by the otherworldly horrors of Daemons and the foul forms of mutants, even the redoubtable soldiers of the Imperial Guard often find their resolve wavering. For this reason, the Adeptus Ministorum trains its preachers to stoke the fires of hate against these unnatural foes, that they might bolster the courage of soldiers confronting them.
 

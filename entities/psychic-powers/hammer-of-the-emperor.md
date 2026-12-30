@@ -3,7 +3,7 @@ title: "Hammer of the Emperor"
 slug: hammer-of-the-emperor
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, storm-wardens-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 200_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Hammer of the Emperor (page 199): The sentence “The Librarian chooses a point within range and calls down the Hammer.” should change to “The Librarian chooses a point within range of the power and one that he has a line of sight to and calls down the Hammer.”
 

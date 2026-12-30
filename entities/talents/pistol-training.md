@@ -3,7 +3,7 @@ title: "Pistol Training"
 slug: pistol-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, talent-group, line-dh1]
 sources:
@@ -23,6 +23,8 @@ sources:
 - **DH1 Core Rulebook:** Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You have received training in a group of pistols and can use them without penalty.
 

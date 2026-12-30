@@ -3,7 +3,7 @@ title: "Master Duellist"
 slug: master-duellist
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 13 | official | WS 40, Wall of Steel |
 
 ## Rules text
+
+### Rogue Trader
 
 This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, finding victory in the spattered blood of the vanquished.
 

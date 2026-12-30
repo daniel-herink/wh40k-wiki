@@ -3,7 +3,7 @@ title: "Kroot Rifle"
 slug: kroot-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -29,6 +29,8 @@ class: ["Basic", "Melee", "\u2014"]
 | DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | [Accurate](../qualities/accurate-quality.md) | – | — |
 
 ## Description
+
+### Rogue Trader
 
 The basic Kroot Rifle is simple and reliable, firing a charged pulse round. Rumour says that these are an upgraded version of their primitive native weapon, but no one knows who may have accomplished this upgrade, as the technology is unfamiliar even to Calixian Ordo Xenos scholars. Kroot Rifles are balanced to fit deadly combat blades, allowing them to function as a halberd in close combat, especially in the hands of a Kroot Warrior.
 

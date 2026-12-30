@@ -3,7 +3,7 @@ title: "Big Choppa"
 slug: big-choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -25,11 +25,13 @@ class: ["Melee"]
 
 ## Description
 
+### Rogue Trader – The Koronus Bestiary
+
 “Choppa” is the term applied to a multitude of basic Ork closecombat weapons, and Big Choppas are the huge two-handed variant of this staple device. These can be whirring chainaxes, massive meat cleavers, oversized weighted pipes, or many other large kinds of crude but effective implements of death.
 
 _Source: RT The Koronus Bestiary, p. 70_
 
-### Rogue Trader
+### Rogue Trader – Into the Storm
 
 Larger and fiercer looking than the common Choppa, Big Choppas are brutal two-handed weapons.
 

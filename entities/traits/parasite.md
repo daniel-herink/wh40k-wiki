@@ -3,7 +3,7 @@ title: "Parasite"
 slug: parasite
 type: trait
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, minion-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: Minions.
 | BC Tome of Excess | 50 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Minion is able to attach itself to a host organism and influence its behaviour. This ability is evinced by certain xenos creatures for which it is a necessity of their life cycle, but it might also be evinced by bizarre cyber-constructs of Forge Castir, or even stranger entities. Usually, a parasitic creature is much smaller than potential host organisms, no more than Size (2). Depending on the nature and size of a particular Minion, the GM may deem it necessary to modify this Talent to better reflect the functions of a specific creature. In order to attach itself to, or enter the body of, a host, known as infection, the parasite must come into physical contact. Infecting the host organism takes 1d5 Rounds, +1 for each Armour Point on the location through which the parasite is attempting to enter, to represent either the Minion burrowing through armour or searching for a weak point or opening. If the intended host is aware of the parasite at any point during this process, he may attempt to stop it, most likely by either attacking it or pulling it off.
 

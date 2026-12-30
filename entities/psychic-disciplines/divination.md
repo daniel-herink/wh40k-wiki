@@ -3,7 +3,7 @@ title: "Divination"
 slug: divination
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -157,6 +157,8 @@ _Source: DH2 Core Rulebook, p. 205_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Divination Imperial Tarot Techniques (page 168): In Table 6-9: Divination Imperial Tarot Techniques, the Focus Power Tests should be listed as follows: Psycholocation: Psyniscience Foreshadow: Willpower In Harm’s Way: Willpower Augury: Psyniscience Psychometry: Psyniscience Divining the Future: Psyniscience Walking the Path: Psyniscience Blessed by the Emperor: Psyniscience
 

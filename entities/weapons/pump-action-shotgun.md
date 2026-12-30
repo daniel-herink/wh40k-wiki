@@ -3,7 +3,7 @@ title: "Pump-Action Shotgun"
 slug: pump-action-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Core Rulebook | 119 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md) | 5 kg | — | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Favoured by enforcers, the pump-action shotgun has all the strengths of its double-barrelled cousin with the added benefits of increased clip capacity. There are also few things as distinctive (and frightening) as the sound of a pump-action shotgun chambering a shell.
 

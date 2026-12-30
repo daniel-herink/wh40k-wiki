@@ -3,7 +3,7 @@ title: "Razor Sharp"
 slug: razor-sharp-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -37,6 +37,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 The edges of these claws or blades are honed to an unnatural degree and can slice through most armour with ease. When the Weapon Skill or Ballistic Skill Test for an attack with this weapon results in two or more Degrees of Success, double the weapon's Penetration Value for that attack.
 
 _Source: DH1 The Lathe Worlds, p. 62_
@@ -59,7 +61,7 @@ The shearing edge of this weapon can glide through the most advanced armour as t
 
 _Source: DW Core Rulebook, p. 144_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Certain weapons or ammunition have the ability to slice right through armour if they hit just right. If the wielder scores three or more Degrees of Success when rolling to hit with this weapon, double this weapon’s Pen when resolving the hit.
 
@@ -76,6 +78,8 @@ _Source: DH2 Core Rulebook, p. 149_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a weapon has the Razor Sharp quality (page 148), does this quality apply to all hits made with it (such as multiple hits from a full auto burst or the Swift Attack talent)?
 

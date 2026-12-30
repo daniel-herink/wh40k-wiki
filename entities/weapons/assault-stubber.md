@@ -3,7 +3,7 @@ title: "Assault Stubber"
 slug: assault-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 
 ## Description
 
+### Rogue Trader
+
 A more specialised and advanced variant of the heavy stubber, this weapon has two barrels that spew out stub ammunition to lay down a dense barrage of shells. It is often used by special operations forces in quelling armed uprisings. The Echon is designed to be used with a backpack ammo pack (see ROGUE TRADER page 135), weighing 25 kg and carrying 200 rounds of ammunition. This weapon may be equipped with any heavy stubber ammo.
 
 _Source: RT Into the Storm, p. 112 (described under “Echon Pattern Mark Iii Assault Stubber”)_
@@ -40,6 +42,8 @@ _Source: RT Into the Storm, p. 112 (described under “Echon Pattern Mark Iii As
 **What changes:**
 
 - Class: Basic → Heavy
+
+### Rogue Trader – Living Errata v1.4
 
 Table 3-1: Ranged Weapons (page 113): The Assault Stubber has the class “Heavy,” not “Basic.”
 

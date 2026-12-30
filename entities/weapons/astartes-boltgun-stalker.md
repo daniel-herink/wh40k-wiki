@@ -3,7 +3,7 @@ title: "Astartes Boltgun (Stalker)"
 slug: astartes-boltgun-stalker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 The Stalker-pattern boltgun is most impressive when used in conjunction with Stalker Rounds, but it is still an effective sniping weapon with any ammunition type. It significantly muffles the sound of any shell fired, and produces no muzzle flash. [Awareness](../skills/awareness-skill.md) Tests to hear shots made with a Stalker-pattern boltgun suffer an additional –30 penalty and can only be attempted at half the normal distance. See Stalker Rounds in the Ammunition section for more information on combining the two.
 
 _Source: DW Core Rulebook, p. 147 (described under “Astartes Boltgun (Stalker Pattern)”)_
@@ -43,6 +45,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Astartes Lascannon"
 slug: astartes-lascannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -31,6 +31,8 @@ aliases: ["Hell Hammer Lascannon"]
 
 ### Description
 
+#### Deathwatch
+
 Las technology is generally of little interest to the Adeptus Astartes, who have access to more powerful weapons and do not answer to the Departmento Munitorum for their ammunition costs. The Lascannon is the exception. These guns use huge power packs that provide enough energy to punch holes in the thickest armour even at extreme ranges. Lascannons require separate power packs, which the Space Marines usually affix to their backpack generators.
 
 _Source: DW Core Rulebook, p. 150_
@@ -42,6 +44,8 @@ _Source: DW Core Rulebook, p. 150_
 | BC Core Rulebook | 155 | official | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | [Proven](../qualities/proven-quality.md) (3) | 55 kg | Extremely Rare |
 
 ### Description
+
+#### Black Crusade
 
 A common variant of the man-portable lascannon used by the Imperial Guard, the Hell Hammer is a large bulky weapon that usually has a crew of two or three men, or one Traitor Legionnaire. Though it is awkward to wield, it can fire laser beams with enough force to punch through a battle tank.
 
@@ -58,6 +62,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Servant of the Sky Father/Starsworn Warrior"
 slug: servant-of-the-sky-father-starsworn-warrior
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -66,6 +66,8 @@ _Source: DH2 Enemies Within, p. 106_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:
 

@@ -3,7 +3,7 @@ title: "Gun Servitor"
 slug: gun-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -57,6 +57,8 @@ _Source: DH1 Core Rulebook, p. 341_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Gun Servitor on page 340 should have the following stats for its twin autoguns: 90m; –/4/20; 1d10+4 I; Pen 0; Tearing; Clip 30; Reload Full.
 

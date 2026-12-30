@@ -3,7 +3,7 @@ title: "Hand of the Emperor"
 slug: hand-of-the-emperor
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -20,6 +20,8 @@ sources:
 | DH1 Blood of Martyrs | 110 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 And lo, the hand of the God-Emperor came down upon the heretic, the mutant, and the alien, crushing them beneath its fury and revealing to them the folly of their ways. This ability charges the faithful with a potent strength, binding his frame in divine energies and strengthening bone and muscle so that he might better crush his foes with mighty blows and unforgiving brutality.
 

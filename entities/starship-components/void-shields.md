@@ -3,7 +3,7 @@ title: "Void Shields"
 slug: void-shields
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -82,6 +82,8 @@ _Source: RT Into the Storm, p. 158_
 **What changes:**
 
 - Space: 1 → 2
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. It should be named “Lathe-pattern Class 2b “Escort” Drive.” The Repulsor Shield Array takes up 2 Space, not 1.
 

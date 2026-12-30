@@ -3,7 +3,7 @@ title: "Multiple Arms"
 slug: multiple-arms
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader
+
 This creature has more than one pair of arms. It increases its Toughness Characteristic by +10 and gains a +10 bonus on Strength Tests involving movement such as Climb and Swim. Finally, the creature may use the Multiple Attack Action to gain two attacks on its Turn.
 
 _Source: DH1 Core Rulebook, p. 331_
@@ -45,7 +47,7 @@ This creature has more than one pair of arms. It increases its Toughness Charact
 
 _Source: DW Core Rulebook, p. 134_
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 This creature has more than one pair of arms. The exact number of arms is indicated in parenthesis (X), so a Genestealer with Multiple Arms (4) has four arms total. It gains a +10 bonus on [Athletics](../skills/athletics-skill.md) Tests involving climbing and swimming. In addition, for each pair of arms it has—the Multiple Arms value divided by 2—it may make an additional attack as if wielding multiple melee weapons (the creature must either have natural weapons or actual melee weapons to wield for this to take effect). Note, that a creature still requires Two Weapon Wielder (Melee) to make multiple attacks in the same turn.
 
@@ -56,6 +58,8 @@ Same text in: OW Core Rulebook, p. 157; DH2 Core Rulebook, p. 138.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 **Question:** How is Two-Weapon Fighting with the Multiple Arms Trait handled? Does every extra pair of limbs allow an additional Standard Attack, or an entirely new Attack roll that can be combined with Lightning Attack, etc.? Does the Tail Mutation’s additional attack work the same way?
 

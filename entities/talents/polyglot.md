@@ -3,7 +3,7 @@ title: "Polyglot"
 slug: polyglot
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -31,13 +31,15 @@ aliases: ["Polygot"]
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 The Throne Agent has an innate ability to derive meaning from unknown languages and make himself understood using this intuitive grasp. He treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
 
 _Source: DH1 Ascension, p. 123_
 
 Same text in: RT Core Rulebook, p. 105; DW Core Rulebook, p. 125.
 
-### Black Crusade – Core Rulebook
+### Black Crusade – Core Rulebook, Only War
 
 The character has an innate ability to derive meaning from unknown languages, and can make himself understood using this intuitive grasp. The character can make untrained Skill Tests with the [Linguistics](../skills/linguistics-skill.md) Skill even though it is a Specialist Skill. Being a Polyglot is not the same as having a true knowledge of a language, and characters must make a Linguistics Skill Test (along with the –20 modifier for being untrained) to have more than the most basic conversations or exchanges of ideas.
 

@@ -3,7 +3,7 @@ title: "Relic Bearer"
 slug: relic-bearer
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 108 | official | 3 | Logistics Rating 40+, Scholastic Lore (Imperial Creed) +20 | Fellowship, Social |
 
 ## Rules text
+
+### Only War
 
 Every regiment maintains a number of sacred relics central to its history and identity as a fighting unit. Foremost among them is the regimental standard flown at its founding, which holds a unique honour and is borne by the regimental standard bearer. However, the collection is typically vast, and also includes such items as the remains of revered leaders and warriors, fragments of their ancient wargear, or the spent casings of miraculous and decisive shots from the regiment’s weaponry. One of the duties of the chaplains and preachers seconded by the Adeptus Ministorum is to tend to these relics just as they tend to the spirits of soldiers, and the worthiest of them are often permitted to bear a relic from the regiment’s vaults into battle as a symbol of pride and victory.
 

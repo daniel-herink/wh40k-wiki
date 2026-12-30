@@ -3,7 +3,7 @@ title: "Burst Cannon (Tau Battlesuit)"
 slug: burst-cannon-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -42,6 +42,8 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 ## Description
 
+### Rogue Trader – Tau Character Guide
+
 Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multi-barrel assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.
 
 _Source: RT Tau Character Guide, p. 37_
@@ -61,6 +63,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

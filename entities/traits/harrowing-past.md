@@ -3,7 +3,7 @@ title: "Harrowing Past"
 slug: harrowing-past
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Something Other than Human | 5 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Something Other than Human (fan)
 
 The myriad Leagues and Strongholds of the Squats are destroyed, and not long ago. For most Squats, the destruction of their civilisation is still a recent and painful memory that haunts their nightmares.
 

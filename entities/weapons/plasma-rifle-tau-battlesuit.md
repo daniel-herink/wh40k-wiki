@@ -3,7 +3,7 @@ title: "Plasma Rifle (Tau Battlesuit)"
 slug: plasma-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -44,6 +44,8 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 ## Description
 
+### Rogue Trader – Tau Character Guide
+
 Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a concentrated burst of super-heated gas to destroy its target. Tau plasma weapons are, in general, safer than their Imperial equivalents, sacrificing a modicum of firepower by lowering the overall temperature of the gas. This has led to an elimination of the critical overheat problems that plague little-understood archeotech relics such as plasma weapons, but has also resulted in a weapon with slightly less damage output overall. These weapons are only ever mounted on Tau battlesuits, which can wield such bulky armaments with ease.
 
 _Source: RT Tau Character Guide, p. 37_
@@ -67,6 +69,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 **What changes:**
 
 - Special: Tearing, Mounted → Tearing, Arm Weapon Mounting
+
+### Deathwatch – Living Errata v1.1
 
 Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
 

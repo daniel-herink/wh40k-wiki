@@ -3,7 +3,7 @@ title: "Flying Creature"
 slug: flying-creature
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [creature, beasts-and-monsters, line-dh1, line-rt]
 sources:
@@ -96,6 +96,8 @@ _Source: RT The Navis Primer, p. 110_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Flying Creature and Walking Creature on page 349 should not include the word “Special” in their damage descriptions, and both should have the Natural Weapon trait.
 

@@ -3,7 +3,7 @@ title: "Insanity"
 slug: insanity
 type: rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -620,9 +620,13 @@ _Source: DH2 Core Rulebook, p. 287–290_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The Gaining Mental Disorders section on page 234 states that “A new disorder…is automatically gained each time the character has enough Insanity Points to increase his degree of madness by one stage…” It should say instead: “A new disorder… is automatically gained when the character reaches the Disturbed degree of madness, and each time the character has enough Insanity Points to increase his degree of madness by one more stage…”
 
 _Source: DH1 Errata v3.0, p. 11_
+
+### Rogue Trader – Living Errata v1.4
 
 Gaining Mental Disorders (page 296): In the Example, Rylar Mane actually has a bonus of +10 to his Trauma Test, not a penalty.
 

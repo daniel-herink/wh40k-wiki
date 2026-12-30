@@ -3,7 +3,7 @@ title: "Chimera"
 slug: chimera
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [vehicle, imperial-guard, line-ow, line-dh2]
 sources:
@@ -149,6 +149,8 @@ _Source: DH2 Core Rulebook, p. 192–193_
 
 - Heavy Flamer, Range: 90m → 30m
 - Heavy Flamer, RoF: S/2/4 → S/–/–
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Chimera tank (page 191): The heavy flamer weapon profiles should be replaced with the following:
 

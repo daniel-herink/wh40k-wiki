@@ -3,7 +3,7 @@ title: "Flintlock Pistol"
 slug: flintlock-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Pistol"]
 | DH2 Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) | 3 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader, Only War
 
 These primitive blackpowder weapons can take many forms, from finely crafted pistols constructed for the nobles of low-tech worlds, to simple pipe and powder affairs used by underhive scum.
 

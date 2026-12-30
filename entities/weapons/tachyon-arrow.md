@@ -3,7 +3,7 @@ title: "Tachyon Arrow"
 slug: tachyon-arrow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 300m | S/-/- | 10d10I | 20 | — | — | [Concussive](../qualities/concussive-quality.md), [Proven](../qualities/proven-quality.md) (3) | — | Unique |
 
 ## Description
+
+### Black Crusade
 
 Even by the standards of Necron weaponry, the Tachyon Arrow is astoundingly powerful. Small enough to be mounted on a Necron Lord’s wrist, a Tachyon Arrow transmutes a small sliver of inert metal into an energetically unstable projectile capable of collapsing a fortress. The only disadvantage to this astounding item is that its strange ammo supply is exhausted with a single shot, and is far too complex to be reloaded in the midst of combat. Although a weapon, Necron Lords may carry this item in addition to their normal weapon complement.
 

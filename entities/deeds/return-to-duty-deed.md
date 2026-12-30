@@ -3,7 +3,7 @@ title: "Return to Duty"
 slug: return-to-duty-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -45,6 +45,8 @@ _Source: DW Rites of Battle, p. 82_
 **What changes:**
 
 - Skills: You gain Forbidden Lore (Deathwatch), and Forbidden Lore (Inquisition) as Advanced Skills. → You gain Forbidden Lore (Deathwatch) +10, and Forbidden Lore (Inquisition) as Advanced Skills.
+
+### Deathwatch – Living Errata v1.1
 
 Return to Duty (page 81): Forbidden Lore (Deathwatch) should be changed to Forbidden Lore (Deathwatch) +10.
 

@@ -3,7 +3,7 @@ title: "Shock Stars"
 slug: shock-stars
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Thrown"]
 | RT Into the Storm | 124 | official | Thrown | SBx3 | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | .2 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 These tiny metal throwing discs contain small power cells as well as the usual sharpened blades, imbuing each with a powerful electrical charge. The damage they do from the lacerating strike is compounded by the incapacitating shock administered on contact.
 

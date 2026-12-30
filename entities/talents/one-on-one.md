@@ -3,7 +3,7 @@ title: "One-on-One"
 slug: one-on-one
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (2nd ed.)
+
 The Acolyte is a master of single combat. Without the distractions of multiple opponents, he fights at his best, taking every opening and leaving none.
 
 Effect: When fighting a single enemy in melee combat, the character scores extra degrees of success on successful Weapon Skill tests equal to half of his Weapon Skill bonus (rounded down).
@@ -32,6 +34,8 @@ _Source: DH2 Enemies Beyond, p. 62_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 One on One (page 61): Replace the last paragraph with the following: “Effect: When facing an enemy in single melee combat (i.e., no allies or other enemies are engaged in the melee and neither combatant has been the target of a ranged attack within the last round), the character scores extra degrees of success on successful Weapon Skill tests equal to half of his Weapon Skill bonus (rounded down).”
 

@@ -3,7 +3,7 @@ title: "Shock Maul"
 slug: shock-maul
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc, dh2]
 tags: [weapon, line-dh1, line-bc, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 0 | [Shocking](../qualities/shocking-quality.md) | 2.5 kg | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Shock mauls are mostly commonly found in the hands of the Adeptus Arbites and enforcer squads on countless worlds to enforce the Emperor’s Law. While they are intended for crowd control and riot suppression in the hands of an enthusiastic user they can also be deadly combat weapons.
 

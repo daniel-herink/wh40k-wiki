@@ -3,7 +3,7 @@ title: "Minions"
 slug: minions
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [rules, line-bc]
 sources:
@@ -44,6 +44,8 @@ When a Heretic takes a Minion Talent (either Greater Minion of Chaos, Minion of 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 **Question:** What is the Corruption and Infamy for a new Minion?
 
@@ -114,6 +116,8 @@ The Minion may select up to 3 Traits from the following list: Amphibious, Amorph
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Black Crusade – Errata
 
 Traits: Lesser (page 137): Under Lesser Minion Traits, the Unnatural Senses Trait should read “Unnatural Senses (1-3).” Under Normal Minions, this should read “Unnatural Senses (1-5)” and on Greater Minions “Unnatural Senses (1-10).” Under Greater Minion Traits, the Demonic Trait should read “Demonic (1-4).” Under Lesser Minion Traits, the Brutal Charge Trait should read “Brutal Charge (1-2).” Under Normal Minions, this should read “Brutal Charge (1-4).” Under Greater Minions, this should read “Brutal Charge (1-6).”
 

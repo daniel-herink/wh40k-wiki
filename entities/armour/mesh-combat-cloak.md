@@ -3,7 +3,7 @@ title: "Mesh Combat Cloak"
 slug: mesh-combat-cloak
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [armour, line-dh1, line-rt, line-bc, no-description]
 sources:
@@ -45,6 +45,8 @@ _No description in source._
 **What changes:**
 
 - Locations: Arms, Body → Head, Arms, Body, Legs
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Mesh Combat Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
 

@@ -3,7 +3,7 @@ title: "Heavy Weapon Training"
 slug: heavy-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -29,6 +29,8 @@ sources:
 - **DW Core Rulebook:** Bolt, Las, Launcher, Melta, Plasma, Primitive, and SP
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You know how to use one particular type of heavy weapon, and can use weapons of that type without penalty.
 

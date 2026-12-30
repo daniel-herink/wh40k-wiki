@@ -3,7 +3,7 @@ title: "Fear"
 slug: fear
 type: trait
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader
+
 A creature with this Trait has an unnerving appearance. Its Fear Rating (1–4) reflects just how awful the creature is to behold. The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on the following chart.
 
 When a character encounters a creature with this Trait, he must make a Willpower Test, modified by the severity of the creature’s Trait. On a success, the character may act as normal. On a failure, the character must roll on [Table 8-4: The Shock Table](../corruption-and-mutation/fear-tests.md#the-shock-table-dh1) on page 233, adding +10 to the roll for every degree of failure by which the Willpower Test failed. The results of this roll have variable effects, but generally leave the character a gibbering mess. For more details on the effects of Fear and Insanity, see Chapter VIII: The Game Master.
@@ -51,7 +53,7 @@ A creature with this trait has an unnerving appearance. The fear of it always ha
 
 _Source: DW Core Rulebook, p. 132_
 
-### Black Crusade
+### Black Crusade, Only War
 
 A creature with this trait has an unnerving appearance. The fear of it always has an associated rating (1–4) to reflect just how awful the creature is to behold and is indicated by the number in parenthesis (X). The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on Table 4-7: Fear Ratings. When a character encounters a creature with this Trait, they must make a Willpower Test, modified by the severity of the creature’s trait. On a success, the character may act as normal. On a failure, the character must roll on [Table 8-4: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-bc) (see page 277), adding +10 to the roll for every Degree of Failure by which the Willpower Test was failed.
 

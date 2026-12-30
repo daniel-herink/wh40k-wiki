@@ -3,7 +3,7 @@ title: "Sniper Rifle"
 slug: sniper-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 | DH2 Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 5 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Less advanced than the standard military needle sniper rifle, this solid projectile weapon is more easily obtainable and very effective against lightly armoured targets. Complete with a tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can quickly crush insurrections, put down rebellious natives, or quash labour revolts. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) Awareness Check. This weapon may be equipped with any autogun ammo.
 

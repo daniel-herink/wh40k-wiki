@@ -3,7 +3,7 @@ title: "Belasco Dueling Pistol"
 slug: belasco-dueling-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Core Rulebook | 119 | official | Pistol | 45m | S/–/– | 1d10+5 E | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md) | 1.5 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 While certainly lethal, Belasco dueling pistols more often serve as ostentatious displays of wealth and status than as field weapons. Most can only fire one powerful las-blast before needing a reload, but they are extremely accurate over longer ranges.
 

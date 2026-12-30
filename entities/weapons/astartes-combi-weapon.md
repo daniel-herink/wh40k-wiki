@@ -3,7 +3,7 @@ title: "Astartes Combi-Weapon"
 slug: astartes-combi-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | BC Tome of Blood (as “Legion Combi-Weapon”) | 38 | official | Basic | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 25 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Combi-weapons are actually two different weapons that have been combined into one firearm. The idea is to provide the user with the versatility of two different types of guns, without requiring him to switch between them (not to mention carry them both) on the battlefield. Astartes combi-weapons typically use a boltgun as the primary weapon with a one-shot secondary weapon slung under the barrel. The most popular variations found in the Deathwatch are the combi-flamer, combi-meltagun, and combi-plasma gun. The profile entry for each of these weapons details the primary boltgun. The secondary weapon on each firearm has a profile identical to a Flamer, Meltagun, and Plasma Gun respectively, except its Clip is reduced to 1. The wielder may fire either the primary or secondary weapon on his Turn; both weapons cannot fire at the same time.
 
@@ -64,6 +66,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

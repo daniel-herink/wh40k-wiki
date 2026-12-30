@@ -3,7 +3,7 @@ title: "Spray"
 slug: spray-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [quality, weapon-quality, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Black Crusade
+
 Spray weapons project a cone of missiles, liquid or fire out to the range of the weapon. Unlike other weapons, Spray weapons have just one range, and when fired, hit all those in their area of effect. The wielder does not need to Test Ballistic Skill; he simply fires the weapon. All creatures in the weapon’s path, a cone-shaped area extending in a 30-degree arc from the firer out to the weapon’s range, must make an Agility Test or be struck by the attack and take Damage normally. Cover does not protect characters from attacks made by Spray weapons unless it completely conceals them. Because Spray weapons make no roll to hit, they are always considered to hit targets in the body, and will Jam if the firer rolls a 9 on any of his Damage dice (before adding any bonuses).
 
 _Source: BC Core Rulebook, p. 152_
@@ -56,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 150_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** When a target fails his Agility test from being fired upon by a weapon with the Spray quality (page 149), can he still perform a Dodge action to possibly escape the attack?
 

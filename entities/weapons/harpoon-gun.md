@@ -3,7 +3,7 @@ title: "Harpoon Gun"
 slug: harpoon-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic", "Heavy"]
 | BC Core Rulebook | 155 | official | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | [Crippling](../qualities/crippling-quality.md) (5), [Primitive](../qualities/primitive-quality.md) (9), [Snare](../qualities/snare-quality.md) (1) | 18 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 A significantly larger and heavier version of the void speargun (InTo The SToRm, page 112), these weapons violently propel long, heavy, barbed spears that can easily puncture most voidsuits and leave deep wounds in their wearers. Harpoon guns may not use any special ammunition.
 

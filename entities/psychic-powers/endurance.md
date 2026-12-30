@@ -3,7 +3,7 @@ title: "Endurance"
 slug: endurance
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -49,6 +49,8 @@ _Source: DH2 Core Rulebook, p. 201_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can the Endurance power (page 200) be used to heal Critical damage, or only recover wounds?
 

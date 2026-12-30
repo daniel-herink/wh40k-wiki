@@ -3,7 +3,7 @@ title: "Hardy"
 slug: hardy
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 For the purposes of removing Damage, you are always considered to be Lightly Wounded.
 
 _Source: DH1 Core Rulebook, p. 117_
@@ -46,7 +48,7 @@ The character’s constitution rebounds quickly from shock or injury. When under
 
 _Source: DW Core Rulebook, p. 120_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures , the character always recovers Damage as if lightly wounded regardless of the level of Damage he has sustained.
 

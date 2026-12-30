@@ -3,7 +3,7 @@ title: "Shocking"
 slug: shocking-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 150 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
 Shocking weapons can Stun their opponents with a powerful surge of energy. A target that takes at least 1 point of Damage from a Shocking weapon, after Armour and Toughness Bonus, must make a Toughness Test, though they receive a +10 bonus for every Armour point they have on the location hit. If they fail, they are [Stunned](../rules/injury-and-healing.md) for a number of Rounds equal to half the Damage they suffered.
 

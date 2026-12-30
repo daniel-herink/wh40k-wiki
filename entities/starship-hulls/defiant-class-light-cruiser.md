@@ -3,7 +3,7 @@ title: "Defiant-class Light Cruiser"
 slug: defiant-class-light-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-hull, light-cruiser, line-rt]
 sources:
@@ -41,6 +41,8 @@ _Source: RT Battlefleet Koronus, p. 27_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Defiant-class Light Cruiser (page 26): The Carrier ability should specify that the Jovian-class Launch Bay Components are Escort Bays.
 

@@ -3,7 +3,7 @@ title: "Knight Questoris"
 slug: knight-questoris
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 105 | fan | Knight Apparent trait, one victory while piloting Knight Armor |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The character has become the fabled “Knight in Shining Armor,” and his presence on the battlefield prompts awe and respect. The character no longer suffers a penalty to his WS and BS while piloting a Knight, and his Ion Shield or Gauntlet Field (Directed component only) is resolved at the normal PR50.
 

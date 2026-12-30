@@ -3,7 +3,7 @@ title: "Foreboding"
 slug: foreboding
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -49,6 +49,8 @@ _Source: DH2 Core Rulebook, p. 204_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a psyker has the Foreboding power (page 204) as well as the Step Aside talent, could the character use the power twice a round?
 

@@ -3,7 +3,7 @@ title: "Bone Maul"
 slug: bone-maul
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 2d10 I | 2 | [Unbalanced](../qualities/unbalanced-quality.md), [Tainted](../qualities/tainted-quality.md) | 7 kg | Near Unique |
 
 ## Description
+
+### Black Crusade
 
 A common weapon of the feral tribes on The Writhing World, each dull grey bone maul is covered with runic etchings from the world’s biomancers and stains of ancient flesh and blood. Each is also much heavier and stronger than any normal bone. With each bloody impact the maul becomes cleaner and brighter than when the battle began, until its foe is dead and it appears as gleaming ivory. After the battle it slowly tarnishes again, until it returns to its original dull grey. This is a two-handed melee weapon.
 

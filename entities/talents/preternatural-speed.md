@@ -3,7 +3,7 @@ title: "Preternatural Speed"
 slug: preternatural-speed
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 The character is a swift moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. The character may use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the character may use the Swift Attack and Lightning Attack Talents during a Charge.
 
 _Source: DW Core Rulebook, p. 125_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character is a swift moving bringer of death; a living, bloody scythe before whom foes fall like corn before the reaper. When making a Charge Move the character doubles his normal charge movement (i.e. a character with an AB of 3 has a charge movement of 9 metres, which is then doubled to 18 metres by the Preternatural Speed Talent).
 
@@ -46,7 +48,7 @@ The Acolyte is a swift-moving bringer of death, a living, bloody scythe before w
 
 _Source: DH2 Core Rulebook, p. 131_
 
-### Rogue Trader (fan)
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Harlequin may use the Swift Attack and Lightning Attack actions as a Half Action, or as part of a Charge Action.
 

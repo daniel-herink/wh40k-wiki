@@ -3,7 +3,7 @@ title: "Firesight Controller"
 slug: firesight-controller
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 59 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Firesight Controller is a lesser form of the Drone Controller used by the Earth Caste Drone Combat Engineers, able to maintain control over the bearer’s drones, but with greater effort on the user required.
 

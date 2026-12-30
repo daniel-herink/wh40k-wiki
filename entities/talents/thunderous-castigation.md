@@ -3,7 +3,7 @@ title: "Thunderous Castigation"
 slug: thunderous-castigation
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 109 | official | 3 | Command +20, Scholastic Lore (Imperial Creed) +20 | Fellowship, Leadership |
 
 ## Rules text
+
+### Only War
 
 The most zealous warrior-priests of the Adeptus Ministorum never enter a fight silently, but let their scorn and hate for their enemies resound forth in fiery oration. Such is their fervour and their fury that foes have been defeated by condemnation alone, as they flee rather than face the wrath of the God-Emperor.
 

@@ -3,7 +3,7 @@ title: "Thought Sending"
 slug: thought-sending
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
@@ -57,6 +57,8 @@ _Source: BC Core Rulebook, p. 225_
 **What changes:**
 
 - Range: 1km x Psy Rating → 10 metres x Psy Rating
+
+### Rogue Trader – Living Errata v1.4
 
 **Telepathic Connection** Many of the powers in this section allow the psyker to establish a “telepathic connection” with a target. The telepathic connection is a variant on the “Thought Sending” technique. However, where Thought Sending only allows a psyker to broadcast, a telepathic connection allows the psyker to engage in back-and-forth communications, even if the target is a non-psyker. The abilities of this telepathic connection depend on the effective Psy Rating used to establish it (these levels are the same as those under Thought Sending):
 

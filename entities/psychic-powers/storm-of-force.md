@@ -3,7 +3,7 @@ title: "Storm of Force"
 slug: storm-of-force
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, telekinesis, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Storm of Force (page 172): The sentence saying “The psyker must make a Ballistic Skill Test to hit each of the targets” should change to “the psyker must make a Challenging (+0) Willpower Test to hit each of his targets.” In addition, the following sentence should be added to the end of the description: “This attack can be dodged in the same manner as any other ranged attack.” Further, this Technique deals +3 Damage per point of effective Psy Rating, not +2.
 

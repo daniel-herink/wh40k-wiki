@@ -3,7 +3,7 @@ title: "Blind Fighting"
 slug: blind-fighting
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Through years of practice and heightening your senses, you no longer need to be able to see your opponents to be able to hit them. You take half the usual penalties when fighting in environments that obscure your vision, such as fog, smoke and darkness.
 
 _Source: DH1 Core Rulebook, p. 114_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 Years of practice and development of the Explorer’s other senses allows him to fight in close combat without the benefit of sight. This Talent reduces all penalties for obscured vision by half, permitting the character to fight in fog, smoke, or darkness.
 
@@ -42,7 +44,7 @@ _Source: RT Core Rulebook, p. 96_
 
 Same text in: DW Core Rulebook, p. 115.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Years of practice and development of other senses allows the character to fight in close combat without the benefit of sight. This talent reduces all penalties for fighting with a melee weapon while suffering from obscured vision by half (rounded up), permitting the character to fight in fog, smoke or darkness more effectively. See page 245 for a full list of attack penalties based on lighting and vision. Note this talent only improves a character’s chances to hit with melee weapons and has not effect on ranged weapon attacks.
 

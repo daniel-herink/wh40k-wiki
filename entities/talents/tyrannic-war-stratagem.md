@@ -3,7 +3,7 @@ title: "Tyrannic War Stratagem"
 slug: tyrannic-war-stratagem
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [talent, talent-group, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 - **DW First Founding:** Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw
 
 ## Rules text
+
+### Deathwatch
 
 The Battle-Brother’s hard-won experience against the Tyranids has resulted in him mastering, or in some cases even devising, a variety of unusual strategies intended to combat the unique menace of the Great Devourer. The Battle-Brother gains a +10 bonus on all [Tactics](../skills/tactics-skill.md) Tests that relate specifically to combating the Tyranids, and gains a single one of the Stratagems described below. This Talent may be purchased multiple times, each time requiring that a different Stratagem be selected. The bonus to Tactics Tests remains at +10 no matter how many times the Talent is purchased.
 

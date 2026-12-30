@@ -3,7 +3,7 @@ title: "Wisdom of the Ancients"
 slug: wisdom-of-the-ancients
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [talent, line-dw, line-bc]
 sources:
@@ -21,6 +21,8 @@ sources:
 | BC Core Rulebook | 135 | official | 2 | Intelligence 40 |
 
 ## Rules text
+
+### Deathwatch
 
 The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle-Brother may spend a [Fate Point](../rules/fate-points.md) during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle-Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”
 

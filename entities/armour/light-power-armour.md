@@ -3,7 +3,7 @@ title: "Light Power Armour"
 slug: light-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Description
 
+### Only War
+
 Light power armour, whilst still incredibly rare, is more common than full suits of power armour. Each suit of light power armour offers similar protection to more complete suits, and has roughly half the strength enhancing and autosense equipment common to the larger suits. Light power armour follows the same rules as power armour for powering the suit. A character wearing light power armour gains the Unnatural Strength (1) and Unnatural Perception (1) Traits (or increases the value of these Traits by 1). Power armour is environmentally sealed as long as the helmet is worn.
 
 _Source: OW Shield of Humanity, p. 131_
@@ -61,9 +63,13 @@ _Source: OW Shield of Humanity, p. 131_
 
 - Availability: Very Rare → Extremely Rare
 
+### Rogue Trader – Living Errata v1.4
+
 Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
 
 _Source: RT Living Errata v1.4, p. 4_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Is the Max Ag (page 167) value for an armour set an absolute maximum for the wearer’s Agility, or can this be altered through modifiers? For example, a character with an Agility characteristic of 50 and three ranks in the [Dodge](../skills/dodge-skill.md) skill (+20 bonus) is wearing Light Power Armour has a Max Ag of 40 imposed from the armour. Would this mean he tries to Dodge an attack, the highest he can treat his Agility value is 40 and his ranks in Dodge do not help him?
 

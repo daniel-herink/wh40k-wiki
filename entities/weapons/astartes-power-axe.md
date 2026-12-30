@@ -3,7 +3,7 @@ title: "Astartes Power Axe"
 slug: astartes-power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Melee"]
 | BC Core Rulebook (as “Power Axe (Legion)”) | 165 | official | Melee | — | 1d10+8 E | 7 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 10 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Power axes allow for greater impact when striking than a power sword, but are less nimble in the hand. Their inferior defensive capabilities are often mitigated by pairing them with combat shields or even more sophisticated means of protection. Still, they have a reputation as a brutal and unsubtle weapon; the choice to employ one is often more personal than strategic.
 
@@ -62,6 +64,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

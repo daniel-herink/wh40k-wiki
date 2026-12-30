@@ -3,7 +3,7 @@ title: "Stutter-las"
 slug: stutter-las
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Hostile Acquisitions | 50 | official | Pistol | 35m | S/–/5 | 1d10+2 E | 0 | 25 | Full | [Inaccurate](../qualities/inaccurate-quality.md) | 2 kg | Average |
 
 ## Description
+
+### Rogue Trader
 
 Another common illegal modification, stutter-las pistols trade accuracy and reliability for rate of fire, charging quickly to unleash a hail of lasblasts. Though seldom as potent as the discharges of most las-weapons, the spray of light and heat is effective at close quarters.
 

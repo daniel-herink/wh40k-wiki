@@ -3,7 +3,7 @@ title: "Unencumbered Performance"
 slug: unencumbered-performance
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 8 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Harlequins rely on their agility, holo-suits, and flipbelts over heavy armor to provide defense. Harlequins may not equip any form of Armor. However, they are not restricted from using force fields, weapons, or cybernetics that grant armor (such as subskin or cyber-hearts, provided an Aeldari equivalent can be found or made).
 

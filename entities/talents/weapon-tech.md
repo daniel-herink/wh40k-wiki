@@ -3,7 +3,7 @@ title: "Weapon-Tech"
 slug: weapon-tech
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 It is in the nature of a Techmarine to become concerned with learning the blessed and secret intricacies of weaponry. Once per combat, the Techmarine can enhance his weapon or seek out the weak points in an opponent’s armour, increasing the Techmarine’s deadliness. The effects of this mean that for one Round per combat encounter, a weapon personally wielded by the Techmarine from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to the character’s Intelligence Bonus.
 
 _Source: DW Core Rulebook, p. 130_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum or click. Once per combat, the character can enhance his weapon increasing it firepower and deadliness. For one Round per combat Encounter, a weapon personally wielded by the character from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
 
@@ -46,7 +48,7 @@ The Acolyte calls upon the blessings of the Omnissiah, channelling his faith int
 
 _Source: DH2 Core Rulebook, p. 134_
 
-### Rogue Trader (fan)
+### Rogue Trader – The Fringe is Yours (fan)
 
 For one Round per combat encounter, a weapon personally wielded by the Flash Git from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
 

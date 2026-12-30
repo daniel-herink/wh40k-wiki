@@ -3,7 +3,7 @@ title: "Colony Characteristics and Types"
 slug: colony-characteristics-and-types
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, colonies, line-rt]
 sources:
@@ -40,6 +40,8 @@ Colony Size is an abstraction of the total population of the Colony, as well as 
 
 #### Errata and FAQ
 
+##### Rogue Trader – Living Errata v1.4
+
 Size (page 103): The second paragraph makes reference to “Hard Infrastructure.” These references should read “Infrastructure Upgrades.”
 
 _Source: RT Living Errata v1.4, p. 11_
@@ -53,6 +55,8 @@ Complacency reflects the general attitude and comfort of a Colony’s population
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Complacency (page 103): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.”
 
@@ -72,6 +76,8 @@ A Colony’s Productivity Characteristic reflects how hard and how efficiently i
 
 #### Errata and FAQ
 
+##### Rogue Trader – Living Errata v1.4
+
 Productivity (page 104): The final sentence of the first paragraph should read “Productivity can be improved by the addition of certain Infrastructure Upgrades and Support Upgrades (see page 112).”
 
 _Source: RT Living Errata v1.4, p. 11_
@@ -87,6 +93,8 @@ If a Colony’s Piety is greater than its Size, it is considered “Pious,” an
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Piety (page 104): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.” It also mentions “Cultural Districts.” This should read “Cultural Improvements.”
 
@@ -125,6 +133,8 @@ Additionally, Research Mission Colonies are particularly adept at taking advanta
 
 - Complacency: 2 → 3
 
+##### Rogue Trader – Living Errata v1.4
+
 Research Mission (page 104): The starting Complacency value of this Colony should be 3 instead of 2.
 
 _Source: RT Living Errata v1.4, p. 11_
@@ -147,6 +157,8 @@ Perhaps the most common type of Colony, Mining and Industry Colonies form the ec
 
 - Complacency: 1 → 2
 
+##### Rogue Trader – Living Errata v1.4
+
 Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Industrial Facility Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
 
 _Source: RT Living Errata v1.4, p. 11–12_
@@ -167,6 +179,8 @@ Additionally, Ecclesiastical Colonies are especially good at weathering hard tim
 
 - Complacency: 1 → 2
 
+##### Rogue Trader – Living Errata v1.4
+
 Ecclesiastical (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Ecclesiastical Colonies begin with a Cultural District Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Cultural Improvement Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
 
 _Source: RT Living Errata v1.4, p. 12_
@@ -184,6 +198,8 @@ Agricultural Colonies are founded on particularly verdant worlds, to provide bot
 **What changes:**
 
 - Complacency: 1 → 2
+
+##### Rogue Trader – Living Errata v1.4
 
 Agricultural (page 104): The starting Complacency value of this Colony should be 2 instead of 1.
 

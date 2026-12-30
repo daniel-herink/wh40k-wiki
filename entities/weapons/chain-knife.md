@@ -3,7 +3,7 @@ title: "Chain Knife"
 slug: chain-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+1 R | 2 | [Tearing](../qualities/tearing-quality.md) | 4 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Chain)
 

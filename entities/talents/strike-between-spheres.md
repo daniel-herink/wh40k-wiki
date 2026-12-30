@@ -3,7 +3,7 @@ title: "Strike Between Spheres"
 slug: strike-between-spheres
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 39 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 When piloting a starship, the character may choose to perform a Maneuver Action followed by Extended Actions, or perform Extended Actions followed by a Maneuver Action.
 

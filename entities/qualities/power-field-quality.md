@@ -3,7 +3,7 @@ title: "Power Field"
 slug: power-field-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,11 +32,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 A field of power wreathes weapons with this quality, increasing its Damage and Penetration. Such modifiers are already included in the weapon’s profile. When you successfully use this weapon to Parry an attack made with a weapon that lacks this quality, you have a 75% chance of destroying your attacker’s weapon.
 
 _Source: DH1 Core Rulebook, p. 130_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch, Only War
 
 A field of power wreathes weapons with this quality, increasing their Damage and Penetration. Such modifiers are already included in the weapon’s profile. When you successfully use this weapon to Parry an attack made with a weapon that lacks this quality, you have a 75% chance of destroying your attacker’s weapon. Weapons with the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality and Natural Weapons are immune to this effect.
 

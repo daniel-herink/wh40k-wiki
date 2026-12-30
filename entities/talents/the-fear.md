@@ -3,7 +3,7 @@ title: "The Fear"
 slug: the-fear
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 35 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Deathmark can make fear itself its weapon. The Deathmark may produce a single silver sphere, a Nightmare Globe. Tossing it into a crowd of enemies forces a Fear (3) test as their minds are wracked with visions of death and insanity. This is a Half Action.
 

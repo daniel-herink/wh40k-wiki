@@ -3,7 +3,7 @@ title: "Enhanced Motive Systems"
 slug: enhanced-motive-systems
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -23,6 +23,8 @@ Applies to: vehicles.
 | DH2 Core Rulebook | 189 | official |
 
 ## Rules text
+
+### Only War
 
 The vehicle has some way of gaining extra speed out of its engines, either via an enhanced form of promethium, ancient xeno-technology, or even a squig fuel injector! Vehicles with the Enhanced Motive Systems Vehicle Trait may move twice their Tactical Speed as a Half-Action rather than a Full Action, and may move three times their Tactical Speed as a Full Action. This applies to the Floor It! Action as well, where vehicles with the Enhanced Motive Systems Vehicle Trait move triple rather than double their Tactical Speed and the [Operate](../skills/operate-skill.md) Test for this Action is treated as Ordinary (+10) rather than Difficult (–10). If a vehicle has both the Enhanced Motive Systems Vehicle Trait and the Ponderous Vehicle Trait, then these two Traits cancel each other out and it may move as a regular vehicle.
 

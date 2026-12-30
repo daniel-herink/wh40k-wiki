@@ -3,7 +3,7 @@ title: "Ferric Summons"
 slug: ferric-summons
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,11 +33,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You can call an unsecured metal object that you can see to your hand. You may summon objects of up to 2 kilograms per point of your Willpower Bonus. The object must be within a 40 metre radius. You must make a Willpower Test and spend a Full Action to enact this rite.
 
 _Source: DH1 Core Rulebook, p. 117_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer can call an unsecured metal object to his hand as with Ferric Lure. But he may summon objects of up to 2 kilograms per point of his Willpower Bonus. The object may be up to 40 metres distant. The character must spend a Full Action and succeed on a Willpower Test to enact this rite.
 
@@ -45,7 +47,7 @@ _Source: RT Core Rulebook, p. 99_
 
 Same text in: DW Core Rulebook, p. 119.
 
-### Black Crusade
+### Black Crusade, Only War
 
 The Heretic can call an unsecured metal object to his hand as with Ferric Lure Implants, but may summon objects of up to 2 kilograms per point of his Willpower Bonus and may summon objects up to 40 metres distant.
 
@@ -62,6 +64,8 @@ _Source: DH2 Core Rulebook, p. 128_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Is the Ferric Summons talent (page 127) affected by gravity? Similarly, what about the Telekinetic Control psychic power (page 211)?
 

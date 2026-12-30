@@ -3,7 +3,7 @@ title: "Final Judgement"
 slug: final-judgement
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 100 | official | 3 | Fellowship 45, Air of Authority, Deadeye Shot | Ballistic Skill, Leadership |
 
 ## Rules text
+
+### Only War
 
 Discipline within the Imperial Guard is harsh and, often, terminal. The Imperial Infantryman’s Uplifting Primer lists 22 transgressions punishable by death, 14 of those by shooting. While field execution is most associated with the Commissars of the Departmento Munitorum, they are not the only officers to take such action—whether officially sanctioned or not. The commanders responsible for shepherding penal legions quite often must make the ultimate sanction against their men, often in large groups. It is not unheard of for the leaders of particularly savage— or disciplined—regiments to do the same. The character is experienced in meting out such terminal punishment, and has honed these skills for maximum effect on the battlefield, both to motivate his allies and dishearten the enemy.
 

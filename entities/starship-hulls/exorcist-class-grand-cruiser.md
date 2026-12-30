@@ -3,7 +3,7 @@ title: "Exorcist-class Grand Cruiser"
 slug: exorcist-class-grand-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-hull, grand-cruiser, line-rt]
 sources:
@@ -43,6 +43,8 @@ _Source: RT Battlefleet Koronus, p. 22_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Exorcist-class Grand Cruiser (page 21): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.
 

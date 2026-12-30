@@ -3,7 +3,7 @@ title: "Advancement (RT)"
 slug: advancement-rt
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, character-creation, line-rt]
 sources:
@@ -111,6 +111,8 @@ A Skill Advance teaches you a new Skill or improves an existing Skill to make it
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Duplicated Skills and Talents (page 39): The following box should be added to Chapter 2 between page 36 and 39:
 

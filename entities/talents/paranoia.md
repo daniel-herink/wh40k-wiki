@@ -3,7 +3,7 @@ title: "Paranoia"
 slug: paranoia
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are always on the look out for danger and secretly know that the galaxy is out to get you. You gain a +2 bonus on Initiative rolls. In addition, the GM may secretly Test your Perception to see if you notice hidden threats. Others, however, may find your constant muttering and twitchy looks unnerving.
 
 _Source: DH1 Core Rulebook, p. 120_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch, Only War
 
 The Explorer knows that danger lurks behind every corner and knows the galaxy will hit him as soon as he lets his guard down. The character gains a +2 bonus on Initiative rolls, and the GM may secretly Test his Perception to notice hidden threats. The price of his eternal vigilance is a twitchy disposition and the inability to relax.
 

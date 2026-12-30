@@ -3,7 +3,7 @@ title: "Lasblaster"
 slug: lasblaster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 120m | S/3/6 | 1d10+4E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) | Near Unique |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The main weapon of the Swooping Hawks and Eldar Corsairs, the Lasblaster functions like its Imperial counterparts, but packs far more power and efficiency behind every shot. The weapon comes with a sense of smug superiority as a bonus.
 

@@ -3,7 +3,7 @@ title: "Nemesis Doomfist"
 slug: nemesis-doomfist
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 2d10+5 E | 6 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 1500 kg | 8 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 A variants of the Astartes powerfists found on Dreadnoughts, the Nemesis Doomfist is a massive weapon easily able to crush a man in its grip. Nemesis Doomfists are only found as part of the Dreadknight battle suit (see page 132). The Nemesis Doomfist adds 1 to the user’s Unnatural Strength modifier for the purposes of calculating damage.
 

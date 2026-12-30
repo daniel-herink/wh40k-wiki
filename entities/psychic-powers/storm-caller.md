@@ -3,7 +3,7 @@ title: "Storm Caller"
 slug: storm-caller
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, space-wolves-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 199_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Storm Caller (page 198): Add the following sentence to the description of the power: “The power’s effect moves with the Rune Priest for the duration of the power.”
 

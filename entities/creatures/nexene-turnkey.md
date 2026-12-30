@@ -3,7 +3,7 @@ title: "Nexene Turnkey"
 slug: nexene-turnkey
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -63,6 +63,8 @@ _Source: DH2 Enemies Beyond, p. 88_
 **What changes:**
 
 - Hand Cannon Revolver, Damage: 1d10+e (I) → 1d5+4 (I)
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Nexene Turnkey (page 87): Replace the Hand Cannon Revolver profile with the following:.
 

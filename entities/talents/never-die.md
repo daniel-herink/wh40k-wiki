@@ -3,7 +3,7 @@ title: "Never Die"
 slug: never-die
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [talent, line-bc, line-ow, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DH2 Core Rulebook | 131 | official | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
 
 ## Rules text
+
+### Black Crusade, Only War
 
 The character’s will or devotion to the gods can sustain him when his flesh fails him. The character can spend one Infamy Point to ignore the effects of injury, [Fatigue](../rules/injury-and-healing.md), and Stunning for a single combat. This talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 

@@ -3,7 +3,7 @@ title: "Rabbit Punch"
 slug: rabbit-punch
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 107 | official | 1 | Agility 35, Weapon Skill 35 | Agility, Finesse |
 
 ## Rules text
+
+### Only War
 
 Although Ratlings are more commonly reviled for weakness or frailty than renowned for strength, veterans of the Imperial Guard rarely relish the notion of brawling with these small warriors. All too often, they carry the memories (and scars) from altercations with Ratlings they underestimated. Although small, such fighters possess the cunning and speed to become unsurpassed masters of dirty fighting.
 

@@ -3,7 +3,7 @@ title: "Hard Target"
 slug: hard-target
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,11 +33,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 The best way to stay alive is to keep on moving, no matter what might come your way. Whenever you Charge or Run, all opponents take a –20 penalty to Ballistic Skill Tests made to hit you with a ranged weapon. This penalty lasts until the start of your next Turn.
 
 _Source: DH1 Core Rulebook, p. 117_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch, Only War
 
 Light on his feet, the Explorer dodges and weaves as he moves, skills learned from long years in the line of fire. When he selects the Charge or Run Actions, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the Explorer’s next Turn.
 
@@ -60,6 +62,8 @@ _Source: DH2 Core Rulebook, p. 129_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a character with the Hard Target talent (page 128) makes a Run action, do the penalties for attempting to hit him with a ranged attack stack?
 

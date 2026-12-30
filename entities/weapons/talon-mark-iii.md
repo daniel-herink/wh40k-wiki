@@ -3,7 +3,7 @@ title: "Talon Mark III"
 slug: talon-mark-iii
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 122 | official | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3 kg | 70 | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

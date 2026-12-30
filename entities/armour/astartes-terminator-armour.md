@@ -3,7 +3,7 @@ title: "Astartes Terminator Armour"
 slug: astartes-terminator-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [armour, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ aliases: ["Legion Terminator Armour"]
 | BC Core Rulebook (as “Legion Terminator Armour”) | 175 | official | All | 14 | 450 kg | Near Unique | — | — |
 
 ## Description
+
+### Deathwatch
 
 Tactical Dreadnought armour, more commonly called Terminator armour, turns an Adeptus Astartes into a nighunstoppable force of destruction. These exceedingly rare suits are the superlative form of individual protection in Space Marine armouries, and enable a Battle-Brother to unleash firepower rivalling combat vehicles. Terminator Armour is only deployed on the most dangerous Missions and only to veterans who have proven themselves worthy of wearing the Crux Terminatus: the icon found on the left shoulder of every suit of Terminator armour. Each one of these honour badges is said to contain a fragment of the Emperor’s own armour from his final battle with the traitor Horus. Terminator Armour incorporates all the systems of standard Astartes power armour with several upgrades. Superior actuator and stabilisation systems allow for Heavy and Mounted weapons to be fired one-handed. This also provides the Auto-Stabilised Trait and grants +30 to Strength instead of +20. The auto-senses are part of a sensorium, which provides the same capabilities as an auspex. If two or more Battle-Brothers are in Terminator Armour, the input-link capabilities of a sensorium also increase the Squad’s effective Rank by 1 for the purposes of determining whether or not it is in Support Range. Terminator armour’s heavy layers of protective alloys can deflect even the heaviest bombardments. In addition, the Crux Terminatus on every Terminator’s shoulder plate serves as a ward capable of turning aside attacks from power weapons, melta fire, and even the baleful energies of the warp. This protection provides the same chance to emerge unscathed as a Force Field (see page 166) with a Protection Rating of 35. Since this is purely due to the chance of the hit glancing off the armour’s strongest surfaces, there is no possibility of Overload. Also roll once on Table 5–12: Power Armour History. The massive frame of a Terminator is not without limitations. A Terminator cannot Run, and the wearer suffers –20 to Agility, and cannot Dodge (but may still Parry). Furthermore, in order for the Terminator’s frame to properly support, aim, and interface with weapons, they must be affixed by special couplings. Arming Tactical Dreadnought units is a laborious and sacred ritual that may only be performed by high-ranking Techmarines with the proper ceremonial accoutrements and facilities. This prohibits the weapon configuration from being changed under other circumstances. Weapons typically available with the right couplings for Terminator armour are limited; when Requisitioning Terminator armour, the Battle-Brother pays the 60 Requisition Points for the armour itself and then must spend a minimum of 40 additional Requisition Points to arm it. Its weapons must come from the list below. (There is no restriction on Upgrades or Wargear.) Terminator-Compatible Weapons: Any combi-weapon, Power Weapon or Force Weapon, Storm Bolter, Storm Shield, Heavy Flamer, Assault Cannon, Cyclone Missile Launcher.
 
@@ -73,11 +75,15 @@ _Source: BC Core Rulebook, p. 167_
 
 ## Errata and FAQ
 
+### Deathwatch – Living Errata v1.1
+
 **Question:** Can a Battle-Brother take Terminator Armour with Signature Wargear (Hero)?
 
 **Answer:** No. Terminator Armour’s total cost includes the integrated systems, totalling over one hundred Requisition, making it out of the range of Signature Wargear (Hero)’s seventy Requisition limit.
 
 _Source: DW Living Errata v1.1, p. 9_
+
+### Black Crusade – Errata
 
 **Question:** Terminator Armour gives the wearer a –20 to Agility when worn. It is entirely possible that this might bring a character to 0 or less Agility. This, according to page 256, renders the character Paralysed and unable to act though. Is this correct?
 

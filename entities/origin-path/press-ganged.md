@@ -3,7 +3,7 @@ title: "Press-ganged"
 slug: press-ganged
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [origin-path, trials-and-travails, line-rt]
 sources:
@@ -53,6 +53,8 @@ _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 **Question:** When the “Unwilling Accomplice” ability of a Press-Ganged character (from page 28 of the Origin Path in the Rogue Trader Core Rulebook) says “You gain a single Skill (as long as it has no prerequisites),” does it mean “Talent” instead of “Skill?”
 

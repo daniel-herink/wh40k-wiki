@@ -3,7 +3,7 @@ title: "Armour Plating"
 slug: armour-plating
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, dw]
 tags: [trait, creature-trait, line-dh1, line-dw]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DW Core Rulebook | 131 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Deathwatch
 
 The creature is encased in armour plating, increasing its Armour Points by 2 to all locations.
 

@@ -3,7 +3,7 @@ title: "Witch Lance"
 slug: witch-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee or Thrown", "Melee/ Thrown"]
 | RT Faith and Coin | 90 | official | Melee/ Thrown | —/10m | 1d10+4 E | 6 | [Cleansing Fire](../qualities/cleansing-fire-quality.md), [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 5 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Power)
 

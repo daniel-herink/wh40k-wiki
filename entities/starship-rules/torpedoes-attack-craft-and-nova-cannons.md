@@ -3,7 +3,7 @@ title: "Torpedoes, Attack Craft and Nova Cannons"
 slug: torpedoes-attack-craft-and-nova-cannons
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -220,6 +220,8 @@ As an Extended Action, any number of assault boat squadrons currently ready with
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Assault Boat Operations (page 14): The first sentence of the third paragraph of this section makes reference to a Test “gaining a +5 bonus for every squadron of friendly bombers after the first.” This citation should instead read “gaining a +5 bonus for every squad of friendly assault boats after the first.”
 

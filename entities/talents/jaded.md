@@ -3,7 +3,7 @@ title: "Jaded"
 slug: jaded
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 129 | official | 1 | Willpower 40 | Willpower, Defence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You have seen the worst the galaxy has to throw at you to the point that you are acclimatised to the worst horrors. You never gain Insanity Points from the sight of blood, death or violence, or indeed any mundane horror. Supernatural terrors still affect you as normal, however.
 

@@ -3,7 +3,7 @@ title: "Character Creation (DH1)"
 slug: character-creation-dh1
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1]
 tags: [rules, character-creation, line-dh1]
 sources:
@@ -81,6 +81,8 @@ _Source: DH1 Core Rulebook, p. 14–23_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Dark Heresy (1st ed.) – Errata v3.0
 
 The example on page 22 includes an error in the line “He rolls percentile dice (d100) and gets a 06.” It should instead read “...gets a 60.”
 
@@ -207,6 +209,8 @@ _Source: DH1 Core Rulebook, p. 25–29_
 
 ### Errata and FAQ
 
+#### Dark Heresy (1st ed.) – Errata v3.0
+
 The Starting Skills and Starting Talents for each Career Path should be rewritten as follows: (note that the following re-writes of the Career starting Skills and Talents are simply to clarify the beginning choices for a character and do not represent any significant changes)
 
 _Source: DH1 Errata v3.0, p. 3_
@@ -233,6 +237,8 @@ Acolytes are unique individuals that are destined to do the Emperor’s work. Fa
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 Table 1-7: Fate Points on page 28 should list the dice roll results as 1-4, 5-8, 9-10.
 
@@ -299,6 +305,8 @@ With your basic information in place and recorded, it is time to spend your star
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 The paragraph about Starting Experience on page 29 should be expanded to include: “This means that if you spend the full 400 starting xp, the character only needs to earn and spend a further 100 xp in order to reach the required 500 xp to advance to the second rank in their Career Path.”
 

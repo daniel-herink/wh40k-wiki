@@ -3,7 +3,7 @@ title: "Lightning Reflexes"
 slug: lightning-reflexes
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,6 +28,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You react like a flash of lightning. When rolling for Initiative, you add twice your Agility Bonus to the roll of 1d10.
 
 _Source: DH1 Core Rulebook, p. 118_
@@ -44,7 +46,7 @@ The character always expects trouble, even in the most innocuous situations, all
 
 _Source: DW Core Rulebook, p. 122_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character always expects trouble, even in the most innocuous situations, allowing him to act quickly when needed. When making an Initiative Roll the character may roll twice and add the highest of the two dice result to his Agility Bonus.
 

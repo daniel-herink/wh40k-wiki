@@ -3,7 +3,7 @@ title: "Time Sphere"
 slug: time-sphere
 type: trait
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 56 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Often appearing as a looping gyroscope with an ever-moving liquid core, the Time Sphere channels the energy of the Vortex to shift the Daemon Engine back and forth in time, if only for a few seconds.
 

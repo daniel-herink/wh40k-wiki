@@ -3,7 +3,7 @@ title: "Grenadier"
 slug: grenadier
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Without | 64 | official | 1 | Ballistic Skill 35 | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte knows that grenades and other explosives are amongst the most effective ways to bring down marauding alien beasts, or to quickly thin out hordes of lesser xenos monstrosities.
 

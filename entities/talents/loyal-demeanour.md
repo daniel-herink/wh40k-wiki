@@ -3,7 +3,7 @@ title: "Loyal Demeanour"
 slug: loyal-demeanour
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 107 | official | 1 | Ogryn | Fellowship, Leadership |
 
 ## Rules text
+
+### Only War
 
 The officers and even common soldiery of the Imperial Guard rarely take the words of Ogryns seriously. Typically this matters very little, with not even Bone ’eads having much to contribute to discussions of any sort. The rare Ogryns entrusted with matters of importance either learn to impress listeners with an obvious display of stern devotion to duty.
 

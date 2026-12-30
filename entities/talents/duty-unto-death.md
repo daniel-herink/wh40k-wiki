@@ -3,7 +3,7 @@ title: "Duty Unto Death"
 slug: duty-unto-death
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -27,11 +27,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a [Fate Point](../rules/fate-points.md) to ignore the effects of injury (including critical hits that do not kill outright), [Fatigue](../rules/injury-and-healing.md) and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
 
 _Source: DH1 The Inquisitor's Handbook, p. 80_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer’s will or faith can sustain him when his flesh is weak. He ignores the effects of injury, Fatigue, and Stunning during combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 
@@ -44,6 +46,8 @@ Same text in: DW Core Rulebook, p. 117.
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Duty Unto Death Talent on page 79 should list a prerequisite of Pure Faith. In addition, the second sentence of the talent’s description should read: “You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter.”
 

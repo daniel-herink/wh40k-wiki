@@ -3,7 +3,7 @@ title: "Black Shield (DW)"
 slug: black-shield-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -87,6 +87,8 @@ _Source: DW Rites of Battle, p. 101, 102, 103, 104_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Table 2-2: Black Shield Advanced (page 101): The cost of Awareness should be 200xp.
 

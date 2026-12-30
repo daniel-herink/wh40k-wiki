@@ -3,7 +3,7 @@ title: "Treasure Generator"
 slug: treasure-generator
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, planetside-adventures, line-rt]
 sources:
@@ -136,6 +136,8 @@ Once the GM determines the Explorers have found a Component for a voidship, he c
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 **Question:** When creating a Ship Component with the Treasure Generator in Stars of Inequity (see pages 83– 92), what are the base profile for the Components on Table 2–29: Ship Components (see page 85)?
 

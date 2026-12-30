@@ -3,7 +3,7 @@ title: "Recharge"
 slug: recharge-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 149 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade, Only War
 
 Because of the volatile nature of the weapon’s ammunition or due to the way it fires, the weapon needs time between shots to Recharge. The weapon must spend the Round after firing building up a charge and cannot be fired—in effect you can only fire the weapon every other Round.
 

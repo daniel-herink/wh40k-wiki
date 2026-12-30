@@ -3,7 +3,7 @@ title: "Ion Accelerator (Tau Battlesuit)"
 slug: ion-accelerator-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -31,6 +31,8 @@ class: ["Heavy", "Riptide", "\u2013"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 Tau ion weapons shoot streams of high-energy particles that blast apart their targets, leaving smouldering holes in their wake. The ion accelerator’s blast, however, is more akin to a torrent, melting its targets entirely. This massive weapon rips through armoured fortifications with ease, and can amplify its killing power even further by drawing extra power from an XV104’s nova reactor. An ion accelerator is massive, and capable of turning entire squads of heavily armoured soldiers into molten slag in mere moments. It would be a fool’s errand to attempt to mount such a weapon on any frame or chassis smaller than an XV104 Riptide.
 

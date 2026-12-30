@@ -3,7 +3,7 @@ title: "No Price Too Steep"
 slug: no-price-too-steep
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 9 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 If the Harlequin is forced to burn fate to live, he may immediately make a single Melee Standard Attack with any weapon he is wielding before resolving the lost fate point. If the target of his attacks are touched by Chaos, they may add their Willpower Skill bonus to damage inflicted, and may perform an additional attack in melee combat, stacking with talents that grant additional attacks, before resolving the [Fate Point](../rules/fate-points.md#using-fate-points-rt).
 

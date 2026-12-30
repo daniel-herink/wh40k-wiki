@@ -3,7 +3,7 @@ title: "Brazen Myrmidon"
 slug: brazen-myrmidon
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -67,6 +67,8 @@ _Source: BC Core Rulebook, p. 353_
 
 - Hellblade, Pen: 0 → 10
 - S: 42 → 42 (7)
+
+### Black Crusade – Errata
 
 Brazen Myrmidon: Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).” The Brazen Myrmidon Characteristics line should also indicate a 7 for his Unnatural Strength (+3) Trait.
 

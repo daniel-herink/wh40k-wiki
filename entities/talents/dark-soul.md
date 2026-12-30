@@ -3,7 +3,7 @@ title: "Dark Soul"
 slug: dark-soul
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [talent, line-dh1, line-rt, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DH2 Enemies Beyond | 61 | official | 3 | Hardened Soul, 20 Corruption points | Toughness, Willpower |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Your soul is darkly stained, making you resilient to the effects of Corruption. Whenever you are called to make a Malignancy Test, you take half the normal penalty. See Chapter VIII: The Game Master, page 238 for details on Corruption.
 

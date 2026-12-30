@@ -3,7 +3,7 @@ title: "Aspire to Vengeance"
 slug: aspire-to-vengeance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 103 | official | 2 | Weapon Skill 40, Willpower 40 | Fellowship, Offence |
 
 ## Rules text
+
+### Only War
 
 Although death in service to the Imperium is no tragedy in the eyes of the Adeptus Ministorum, it is owed to every soldier martyred for the Imperium that his death shall be avenged. Some among the Imperium’s clergy hold this principle in particularly high regard, and their strikes are lent a terrible fervour when they witness a death among their flock.
 

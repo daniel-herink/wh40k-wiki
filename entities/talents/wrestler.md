@@ -3,7 +3,7 @@ title: "Wrestler"
 slug: wrestler
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 106 | official | 1 | Strength 30, Athletics | Strength, General |
 
 ## Rules text
+
+### Only War
 
 The character is a practiced grappler, adept at wrestling his foes to the ground and keeping them there. Regardless of how he acquired his skills, they give him a considerable advantage both in brutal melee combat and when having friendly competitions with squad mates between assignments.
 

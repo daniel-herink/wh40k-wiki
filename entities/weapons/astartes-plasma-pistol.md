@@ -3,7 +3,7 @@ title: "Astartes Plasma Pistol"
 slug: astartes-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Pistol"]
 | BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | official | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 4 kg | Very Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Few pistols are deadlier than the plasma pistol, and many ranking Adeptus Astartes find them worth the trouble of acquiring and the risk of using for their sheer efficiency in eliminating foes at close range.
 
@@ -72,6 +74,8 @@ _Source: DW Core Rulebook, p. 148_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

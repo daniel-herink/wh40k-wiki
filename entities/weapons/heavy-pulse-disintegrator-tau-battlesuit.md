@@ -3,7 +3,7 @@ title: "Heavy Pulse Disintegrator (Tau Battlesuit)"
 slug: heavy-pulse-disintegrator-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -31,6 +31,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Despite the failure of the XV-104 R’Sinda, the weapons designed for it continue to see use, especially the up scaled Heavy Pulse Disintegrator.
 

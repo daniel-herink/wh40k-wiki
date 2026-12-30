@@ -3,7 +3,7 @@ title: "Synaptic Flaying"
 slug: synaptic-flaying
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 35 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Deathmark’s attacks reduce his foe’s mind to a gibbering mess before the body. The Deathmark’s attacks to the head automatically confirm [Righteous Fury](../rules/attacks.md#righteous-fury-rt).
 

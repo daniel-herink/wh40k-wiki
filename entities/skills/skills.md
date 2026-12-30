@@ -3,7 +3,7 @@ title: Skills
 slug: skills
 type: index
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, index]
 sources:
@@ -89,6 +89,8 @@ Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earl
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The Skill Mastery paragraph on page 96 should read: “Sometimes you will have the opportunity to acquire Skill Mastery with a skill you already have, which represents additional training and experience to build upon normal skills. Skill Mastery is represented on the Career Rank Advance Schemes as the base skill with a +10 or +20 bonus. The base skill must be acquired first, then the +10 version, then the +20. As it is possible to buy advances from previous ranks, if you miss a base skill which is offered at Skill Mastery level on a later rank, you can still acquire the base skill from the lower rank’s advances in order to then take the Skill Mastery.”
 
 The Example after Skill Mastery on page 96 should read: “Mordechai acquires the [Interrogation](../skills/interrogation-skill.md) skill at the Regulator rank. When he reaches the Arbitrator rank he can acquire Interrogation +10, granting him a +10 bonus to any tests made with that skill. If Mordechai then advanced to the Intelligencer rank, he would have Interrogation +20 available, which would increase his bonus when using the skill to +20. If Mordechai did not acquire Interrogation as a Regulator, but decided he wanted it when he reached Arbitrator rank, he could still purchase Interrogation from the Regulator advances and the +10 version from Arbitrator.”
@@ -96,6 +98,8 @@ The Example after Skill Mastery on page 96 should read: “Mordechai acquires th
 Basic Skills on page 96 should include the addition: “The Characteristic gets halved before any situational modifiers get applied to the test. An Easy test against an untrained Basic Skill would be (Characteristic/2)+30, and not (Characteristic +30)/2.”
 
 _Source: DH1 Errata v3.0, p. 7_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** What happens when an Acolyte gains the same skill mutiple times during character creation, such as the Penal Colony homeworld and the Outcast background both granting the [Common Lore](../skills/common-lore-skill.md) (Underworld) skill?
 

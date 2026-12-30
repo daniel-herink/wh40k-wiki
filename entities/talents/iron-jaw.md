@@ -3,7 +3,7 @@ title: "Iron Jaw"
 slug: iron-jaw
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are made of sturdy stuff and can weather minor blows. When you become [Stunned](../rules/injury-and-healing.md) you may make a Toughness Test to shrug off its effects.
 
 _Source: DH1 Core Rulebook, p. 118_
@@ -40,7 +42,7 @@ The Explorer has taken blows from Orks and given back as good as he got. He can 
 
 _Source: RT Core Rulebook, p. 101_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character has taken blows from Orks and given back as good as he got. The character can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows the character to ignore the effects.
 

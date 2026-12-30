@@ -3,7 +3,7 @@ title: "Blessed Radiance"
 slug: blessed-radiance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Core Rulebook | 96 | official | Purge the Unclean, Divine Ministration, the Emperor Protects, or Wrath of the Righteous |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 Your holiness shines out, allowing all to see the truth of their own souls. Where you tread, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous.
 

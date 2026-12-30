@@ -3,7 +3,7 @@ title: "Flexible"
 slug: flexible-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Some weapons are made up from lots of loosely connected segments, such as chains or supple woven hides, such as whips. These kinds of weapons lash about when used to attack and cannot be Parried.
 
 _Source: DH1 Core Rulebook, p. 129_
 
-### Rogue Trader
+### Rogue Trader, Only War
 
 Some weapons, such as whips, are made up from lots of loosely connected segments, such as chains or supple woven hides. These kinds of weapons lash about when used to attack and cannot be Parried.
 

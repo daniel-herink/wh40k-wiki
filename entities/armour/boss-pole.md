@@ -3,7 +3,7 @@ title: "Boss Pole"
 slug: boss-pole
 type: armour
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Into the Storm | 146 | official | Head | — | 5 kg | Very Rare/Rare |
 
 ## Description
+
+### Rogue Trader
 
 Many nobz and warbosses wear a big pole strapped to their back adorned with skulls, sharp bits, and metal Ork glyphs, to show other Orks they’re not to be messed with. Boss poles grant a +10 Bonus to all [Command](../skills/command-skill.md) Tests made when interacting with other Orks.
 

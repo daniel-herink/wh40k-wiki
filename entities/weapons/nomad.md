@@ -3,7 +3,7 @@ title: "Nomad"
 slug: nomad
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 122 | official | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 10 kg | 2,000 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (SP)
 

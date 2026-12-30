@@ -3,7 +3,7 @@ title: "Daemonic Essence"
 slug: daemonic-essence
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 The Radical's Handbook | 69 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The daemon is bound to your flesh and being. When it rises to the surface, it suffuses your blood and bones, insinuates itself into your thoughts, and touches all around with the shadow of the warp. Once activated, this Talent has a number effects listed below that last for 10 Rounds of combat, or 1 minute of narrative time. At the end of this time the effects of this Talent end. While this Talent is active the character is subject to the following rules:
 

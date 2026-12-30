@@ -3,7 +3,7 @@ title: "Swift Attack"
 slug: swift-attack
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -34,6 +34,8 @@ sources:
 | DH2 Core Rulebook | 132 | official | 2 | Weapon Skill 30 | Weapon Skill, Finesse |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 As a Full Action, you may make two melee attacks on your Turn.
 
@@ -73,9 +75,13 @@ _Source: DH2 Core Rulebook, p. 132_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Swift Attack on page 122 should include the addition “If you have the Two-Weapon Wielder talent and are wielding two melee weapons, you get the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If you have the Two-Weapon Wielder talent and are wielding a melee weapon in one hand and a pistol in the other, you get the advantage of Swift Attack with the melee weapon and a single attack with the pistol.”
 
 _Source: DH1 Errata v3.0, p. 8_
+
+### Black Crusade – Errata
 
 Swift Attack (page 132): Replace the section beginning with “The character’s speed with weapons is legendary...” and ending with “...Melee weapons with the [Unwieldy](../qualities/unwieldy-quality.md) Special Quality cannot be used to make Lightning Attacks.” with the following: “The character can attack with furious speed, landing several attacks when others would only make one. A Heretic with this Talent may make the Swift Attack Combat Action (see page 239).”
 

@@ -3,7 +3,7 @@ title: "Feat of Strength"
 slug: feat-of-strength
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 99 | official | 3 | Strength 45, Bulging Biceps | Offence, Strength |
 
 ## Rules text
+
+### Only War
 
 The character’s prodigious strength has seen them through numerous encounters. Where another soldier might seek to formulate a plan or find a clever, indirect solution, this character simply redoubles his brute efforts and pushes himself beyond his limits in the hopes of solving the problem with raw strength.
 

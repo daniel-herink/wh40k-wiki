@@ -3,7 +3,7 @@ title: "Availability, Craftsmanship and Money"
 slug: availability
 type: rules
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [rules, line-dh1, line-rt, line-bc]
 sources:
@@ -136,6 +136,8 @@ _Difficulty by Population_
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 The example on page 126 includes an error in its last parenthetic statement. It should read “...gaining a +30 bonus...” instead of “...gaining a +20 bonus...”
 

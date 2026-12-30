@@ -3,7 +3,7 @@ title: "Deathwatch Epistolary (DW)"
 slug: deathwatch-epistolary-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -79,6 +79,8 @@ _Source: DW Rites of Battle, p. 115, 116, 117_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Epistolary Wargear (page 116): The entry should read: “Deathwatch Epistolaries gain a psychic hood and an Exceptionalcraftsmanship force weapon (that replaces the force weapon all Librarians start with) as standard issue wargear (see page 28 in the Deathwatch rulebook).”
 

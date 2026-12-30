@@ -3,7 +3,7 @@ title: "Martyr's Gift"
 slug: martyrs-gift
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 107 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Only through pain and blood is the body made pure, its fragile flesh made whole through the sacrifice of the faithful and the tears of the willing martyr. With this Talent the faithful can heal the injured, knitting together bloody flesh and mending splintered bones. Such a great gift comes with a heavy price however, and for every cut or rend the faithful restores he will himself suffer a similar wound.
 

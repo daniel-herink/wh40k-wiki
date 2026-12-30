@@ -3,7 +3,7 @@ title: "Snappa Gun"
 slug: snappa-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Tome of Blood | 84 | official | Melee | 3m | S/–/– | 1d10+6 R | 0 | — | — | Living Weapon††, [Tearing](../qualities/tearing-quality.md) | 7.5 kg | Scarce |
 
 ## Description
+
+### Black Crusade
 
 Equally simple and effective is the snappa gun. The Snappa Squig is a large ferocious breed notable for its massive, tooth-filled maw. Ork Boyz trap these creatures and chain them inside heavy cages with hinged doors and a quick release mechanism, which releases the Squig on activation. The enraged beast leaps out, quickly attacking anything in front of him in a burst of jagged teeth, leaving nothing but shreds of flesh behind before being dragged back into the cage to attack again.
 

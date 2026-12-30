@@ -3,7 +3,7 @@ title: "Bow"
 slug: bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Basic"]
 | DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | [Primitive](../qualities/primitive-quality.md) (6), [Reliable](../qualities/reliable-quality.md) | 2 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 Bows have changed little through their many countless centuries of usage, and can be found across the galaxy in a variety of designs and constructions. Even on high-tech worlds, these weapons, like hand bows, are a favourite amongst assassins and gangers for their silence and reliability.
 

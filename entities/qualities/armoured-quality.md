@@ -3,7 +3,7 @@ title: "Armoured"
 slug: armoured-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [quality, weapon-quality, line-dh1, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Quality of: weapons.
 | DH1 Bolters v2.2 | 14 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Bolters v2.2 (fan)
 
 Counts as 1AP to body (front only) when used. Weapon will take far more punishment and damage than a normal weapon.
 

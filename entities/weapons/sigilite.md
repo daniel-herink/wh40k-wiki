@@ -3,7 +3,7 @@ title: "Sigilite"
 slug: sigilite
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Dark Heresy (1st ed.)
+
 **Class:** Melee (Primitive)
 
 Named after a half-forgotten holy figure from a time long past, the Sigilite is a curious weapon wielded by the gelt-brokers of Landunder, (it is they who barter the price with crystal miners for the load yielded from the deepsea mineral chimneys). Traditionally a defensive weapon intended to protect the broker from robbery, the weapon is formed outlandishly from a set of intersecting steel crescents, sharpened along their edges, tapering-off to wicked points. The blade’s curious shape, combined with the twirls and circling passes of the gelt brokers knife-work, allows it to deflect incoming blows before delivering savage raking counter-attacks.
@@ -33,6 +35,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 125 (described under “Landrian “S
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 In Table 4-2 Hive World Melee Weapons on page 124, the Emperor’s Whisper does not have the [Primitive](../qualities/primitive-quality.md) quality. The Sigilite also does not have the [Primitive](../qualities/primitive-quality.md) quality.
 

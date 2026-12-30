@@ -3,7 +3,7 @@ title: "Nerves of Steel"
 slug: nerves-of-steel
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from [Pinning](../rules/combat-circumstances.md).
 
 _Source: DH1 Core Rulebook, p. 120_
@@ -46,7 +48,7 @@ Long years on the battlefield enable the character to remain calm as fire impact
 
 _Source: DW Core Rulebook, p. 124_
 
-### Black Crusade – Core Rulebook
+### Black Crusade – Core Rulebook, Only War
 
 Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy [Intimidation](../skills/intimidate-skill.md) Skill attempts.
 

@@ -3,7 +3,7 @@ title: "Takedown"
 slug: takedown
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are skilled at taking an opponent alive. As a Half Action you may declare that you are attempting to Takedown an opponent before Testing Weapon Skill. If you hit and do at least 1 point of Damage, this damage is ignored and your opponent must make a Toughness Test or be [Stunned](../rules/injury-and-healing.md) for one Round.
 
 _Source: DH1 Core Rulebook, p. 123_
@@ -46,7 +48,7 @@ As a Half Action, the character may declare that he is attempting a takedown bef
 
 _Source: DW Core Rulebook, p. 128_
 
-### Black Crusade
+### Black Crusade, Only War
 
 As a Half Action or when making a Charge Attack the character may declare that he is attempting a takedown against an opponent in melee combat. He then roll to hit (using his Weapon Skill) as normal; using any modifiers for weapons and talents (or the +20 bonus from Charging). If the character hits and would have done at least one point of Damage (after reduction for Armour and Toughness) it is ignored, but the character’s opponent must make a Challenging (+0) Toughness Test or be stunned for 1 round and knocked prone. In addition, when performing a Stun Action, the character does not suffer a –20 penalty to his Weapon Skill.
 

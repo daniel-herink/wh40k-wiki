@@ -3,7 +3,7 @@ title: "Toxic"
 slug: toxic
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,13 +33,15 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 A creature with this Trait is poisonous. The toxins might be delivered through the creature’s attacks, in which case a target hit by its natural weapons must make a Toughness Test. The toxins might instead be delivered by contact with the creature’s skin or by inhaling its stench, in which case a Toughness Test must be made upon coming into contact or proximity. A failed Toughness Test indicates that the victim has been poisoned. A typical poison deals 1d10 points of Damage, ignoring Armour Points. Variations, if present, are included in the creature’s description.
 
 _Source: DH1 Core Rulebook, p. 333_
 
 Same text in: RT Core Rulebook, p. 369; DW Core Rulebook, p. 136.
 
-### Black Crusade
+### Black Crusade, Only War
 
 A creature with this trait is poisonous Some weapons rely on toxins and poisons to do their damage. Anyone that successfully deals damage to a Toxic creature must make a Toughness Test with a penalty equal to 10 times the number in parenthesis (X) or suffer 1d10 points of Damage (of the same type as the weapon which inflicted the hit) not reduced by armour or Toughness. For example a creature with Toxic (4) would impose a –40 on Toughness Tests. Some creatures may carry additional effects with their toxins or inflict more Damage as indicated in their individual descriptions.
 
@@ -56,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 140_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 **Question:** Does the Toxic Trait (page 143) also apply if the creature is is dealt Damage from a Ranged Attack?
 

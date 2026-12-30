@@ -3,7 +3,7 @@ title: "Tau Commander"
 slug: tau-commander
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -73,6 +73,8 @@ _Source: DW Core Rulebook, p. 366–367_
 
 - Talents: Dual Shot is removed, Two-Weapon Wielder (Ranged) is added
 - Traits: adds Touched by the Fates (2)
+
+### Deathwatch – Living Errata v1.1
 
 Tau Commander (Master) (page 365-366): Add the Two-Weapon Wielder (ranged) Talent and the Touched by the Fates (2) Trait to the Tau Commander Talents and Traits on page 365-366. Remove the Dual Shot Talent from this section.
 

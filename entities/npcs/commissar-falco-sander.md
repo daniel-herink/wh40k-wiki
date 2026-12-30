@@ -3,7 +3,7 @@ title: "Commissar Falco Sander"
 slug: commissar-falco-sander
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -58,6 +58,8 @@ _Source: DW Core Rulebook, p. 393_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Sander’s Imperial Guardsmen (page 392): Change the first sentence to read “See page 376 for the game statistics for Imperial Guardsmen and their officers. The Guardsmen should comprise a [Horde](../rules/hordes.md#hordes-dw) of a Magnitude determined by the GM, but no less than 15.”
 

@@ -3,7 +3,7 @@ title: "Burrower"
 slug: burrower
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 135 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade, Only War
 
 A creature with this Trait can move through solid objects by burrowing through them. This Trait always includes a number to indicate speed. Such creatures can burrow through soil, rock, sand and so on, and some (expressed in the creature entry) can burrow through metal. When a creature burrows, it leaves behind a tunnel. Creatures of one size smaller than the creature that created the tunnel can enter these areas without impediment. There’s a 50% chance each Round that the tunnel collapses behind the creature.
 

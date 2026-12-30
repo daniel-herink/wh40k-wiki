@@ -3,7 +3,7 @@ title: "Fusion Blaster (Tau Battlesuit)"
 slug: fusion-blaster-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -33,6 +33,8 @@ class: ["Basic", "Crisis, Riptide Secondary"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 Similar in design and effect to the Imperium’s melta weaponry, the fusion blaster agitates the sub-atomic particles of the target, causing a massive build-up of heat. Living targets are often completely vaporised and non-living targets reduced to molten slag. These weapons are often deployed on Stealthsuits, allowing Tau pilots to strike at the exposed rear armours of enemy vehicles or conduct lightning raids to destroy important fortifications.
 

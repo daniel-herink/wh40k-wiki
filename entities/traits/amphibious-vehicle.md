@@ -3,7 +3,7 @@ title: "Amphibious (Vehicle)"
 slug: amphibious-vehicle
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, ow, dh2]
 tags: [trait, vehicle-trait, line-dh1, line-ow, line-dh2]
 sources:
@@ -28,13 +28,15 @@ Trait of the same name with other rules: [Amphibious](amphibious.md).
 
 ## Rules text
 
+### Only War, Dark Heresy (2nd ed.)
+
 The vehicle has additional waterproofing, sealed fuel lines, or is just simply resistant to water. Amphibious vehicles treat bodies of water as open ground.
 
 _Source: OW Core Rulebook, p. 213_
 
 Same text in: DH2 Core Rulebook, p. 188.
 
-### Dark Heresy (1st ed.) (fan)
+### Dark Heresy (1st ed.) – Dark Heresy Apocrypha Vehicles (fan)
 
 An amphibious vehicle can move over both land and water. When in water, the vehicle’s Narrative Speed and Combat Speed values are halved.
 

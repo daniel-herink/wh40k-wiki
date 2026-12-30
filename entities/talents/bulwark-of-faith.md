@@ -3,7 +3,7 @@ title: "Bulwark of Faith"
 slug: bulwark-of-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 61 | official | 2 | Willpower 45, Iron Faith | Defence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte’s faith is both a shield and a weapon. So filled with righteous fervour is he that Daemons recoil from the blinding light of his faith, their unholy forms sundered.
 

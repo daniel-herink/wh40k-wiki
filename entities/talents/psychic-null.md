@@ -3,7 +3,7 @@ title: "Psychic Null"
 slug: psychic-null
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 93 | official | 2 | Willpower 40 | Defence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Psykers rightly fear an Untouchable, for their vaunted powers can fade away against the spiritual abyss that he reflects in the Warp. Even the mightiest arcane blasts can dissipate when they strike a soulless one.
 

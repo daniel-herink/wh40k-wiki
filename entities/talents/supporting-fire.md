@@ -3,7 +3,7 @@ title: "Supporting Fire"
 slug: supporting-fire
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
+
+### Rogue Trader
 
 Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat.
 

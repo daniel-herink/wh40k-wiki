@@ -3,7 +3,7 @@ title: "Widower"
 slug: widower
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 121 | official | Pistol | 35m | S/–/– | 1d10+3 R | 4 | 1 | Full | [Accurate](../qualities/accurate-quality.md) | 2 kg | 1,000 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Widower)
 

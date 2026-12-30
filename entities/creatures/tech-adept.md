@@ -3,7 +3,7 @@ title: "Tech Adept"
 slug: tech-adept
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -55,6 +55,8 @@ _Source: DH1 Core Rulebook, p. 346_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The gear description for the Tech Adept on page 345 should list “Mechanicus Implants” in place of “25% chance of partial augmentation.”
 

@@ -3,7 +3,7 @@ title: "Staff"
 slug: staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md), [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader, Only War
 
 Longer basic weapons use a staff of wood or other material, with the longer reach useful for hitting an enemy before he can strike. The staff is just that, and is a common sight especially among pilgrims trekking throughout the galaxy to retrace the steps of the saints.
 

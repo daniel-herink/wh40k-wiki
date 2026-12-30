@@ -3,7 +3,7 @@ title: "Kursian Trident"
 slug: kursian-trident
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -19,6 +19,8 @@ sources:
 | BC Tome of Blood | 39 | official | 3m | 1d10+1 R | 1 | [Primitive](../qualities/primitive-quality.md) (8), [Balanced](../qualities/balanced-quality.md) | 7 kg | Very Rare |
 
 ## Description
+
+### Black Crusade
 
 Difficult to use but allowing the user to attack enemies farther away, the Kursian Trident is often paired with a slivernet in pit combats. By itself, the Kursian trident is an effective duelling weapon in the hands of an expert, and the best users can often fight multiple opponents at once. Best Quality Kursian tridents have small power generators that add extra punch to each hit and grant the [Shocking](../qualities/shocking-quality.md) Quality.
 

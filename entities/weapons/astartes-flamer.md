@@ -3,7 +3,7 @@ title: "Astartes Flamer"
 slug: astartes-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Flamer”) | 156 | official | Basic | 20m | S/–/– | 1d10+9E | 4 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 10 kg | Scarce | — | — |
 
 ## Description
+
+### Deathwatch
 
 The flamer is an ideal weapon for flushing out enemies in cover and cleansing areas with purifying flame. The typical Adeptus Astartes model accepts fuel through a pressure seal that can attach to a backpack feed for longer uninterrupted usage or a smaller canister for quick refuelling in bursts.
 
@@ -64,6 +66,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Force Sword"
 slug: force-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+1 R | 2 | [Balanced](../qualities/balanced-quality.md), [Force](../qualities/force-quality.md) | 5 kg | — | Near Unique | — | — |
 
 ## Description
+
+### Deathwatch
 
 A force sword’s blade glows with the pattern of embedded channelling circuitry, and flares brightly every time the wielder activates the sword. The composite adamantine alloys are honed to a monomolecular edge. Empowered by both the Battle-Brother’s superhuman strength and his powerful mind, a force sword in a Librarian’s hand can shear through flesh and armour with astonishing ease.
 
@@ -81,6 +83,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Force Weapons (page 155): The following sentence should be added to the description of Force Weapons section: “The Focus Power Test to channel psychic force through a Force Weapon can be made at any of the three psychic powers’ power levels (see page 185), and has the same chance to generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)/[Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 186-188). The additional damage dealt by channelling psychic force through a Force Weapon is Energy for the purposes of determining [Critical Damage](../rules/critical-damage.md).”
 

@@ -3,7 +3,7 @@ title: "Chainsword (Eldar)"
 slug: chainsword-eldar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,6 +23,8 @@ class: ["Melee"]
 | RT Eldar Character Guide (as “Eldar Chainsword”) | 54 | fan | Melee | — | 1d10+4 R | 3 | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) | 3 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 A seldom-seen weapon, Eldar chainswords bear only a superficial resemblance to the roaring, heavy blades of humans or Orks. Almost silent, they produce little more than a sibilant whisper as they tear through flesh and bone. Swiftly-cycling rows of mono-edged teeth cause considerable damage to any creature in their path.
 

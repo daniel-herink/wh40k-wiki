@@ -3,7 +3,7 @@ title: "Unnatural Aim"
 slug: unnatural-aim
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [psychic-power, minor-psychic-powers, line-dh1]
 sources:
@@ -38,6 +38,8 @@ _Source: DH1 Core Rulebook, p. 169_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of Unnatural Aim on page 168 should read: “…any ranged attacks you make count as being made at point blank range (+30 to hit).” changed to “…any ranged attacks you make get a +30 bonus.”
 

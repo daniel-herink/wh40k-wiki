@@ -3,7 +3,7 @@ title: "Blood-Soaked Tide"
 slug: blood-soaked-tide
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [trait, horde-trait, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: Hordes.
 | BC Tome of Blood | 71 | official |
 
 ## Rules text
+
+### Deathwatch
 
 The horde with this trait is teetering on the brink of madness. These bloodthirsty madmen thrive on the slaughter of battle. When the horde fails a Willpower test to avoid being broken, or would have broken automatically (see Breaking a Horde on page 360 in this chapter), it is not broken, but instead gains the Fearless and Frenzy Talents.
 

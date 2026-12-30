@@ -3,7 +3,7 @@ title: "Maximal"
 slug: maximal-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-bc, line-ow, line-dh2]
 sources:
@@ -28,11 +28,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Maximal weapons have two fire settings, allowing the wielder to either use the weapon at its lower setting to conserve ammo (and allow a higher rate of fire), or make single, powerful blasts requiring the weapon to recharge between shots. Before making an attack the user can choose to either fire the weapon normally, in which case it uses its regular listed profile, or to fire it on Maximal. When the weapon is fired on Maximal, it adds 10 to its range, adds 1d10 to its Damage, and +2 to its Penetration. If it has the [Blast](../qualities/blast-quality.md) Quality then this is improved by +2, i.e., a weapon with Blast (3) becomes Blast (5). The weapon also uses three times the normal amount of ammo per shot and adds the [Recharge](../qualities/recharge-quality.md) Quality.
 
 _Source: DH1 The Lathe Worlds, p. 62_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Maximal weapons have two fire settings allowing the wielder to either use the weapon at its lower setting to conserve ammo and allow a higher rate of fire, or make single powerful blasts requiring the weapon to recharge between shots. Before making an attack the user can choose to either fire the weapon normally, in which case it uses the profile detailed on Table 5-3: Ranged Weapons, or to fire it on Maximal. When the weapon is fired on Maximal it adds 10 to its range, adds 1d10 to its Damage and +2 to its Penetration. If it has the [Blast](../qualities/blast-quality.md) Quality then this is improved by +2, i.e., a weapon with Blast (3) become Blast (5).
 

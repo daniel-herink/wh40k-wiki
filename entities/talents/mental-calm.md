@@ -3,7 +3,7 @@ title: "Mental Calm"
 slug: mental-calm
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 108 | official | Pure Faith, Grace |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Clear your mind of fear, madness and decay; in the service of the God-Emperor no man need carry humanity’s burden alone—we are the teeming masses of humanity and rightful masters of the galaxy. This Talent allows the faithful to wash away recent horrors and reinforce a sense of purpose and might in his followers focusing their minds to the single task of service to the Emperor.
 

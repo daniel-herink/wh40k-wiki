@@ -3,7 +3,7 @@ title: "Medicae"
 slug: medicae-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -365,6 +365,8 @@ _Source: DH2 Core Rulebook, p. 109–110_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Question:** How does Medicae skill’s First Aid option work when multiple injuries are received and some are treated successfully and others are treated unsuccessfully?
 

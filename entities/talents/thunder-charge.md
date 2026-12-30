@@ -3,7 +3,7 @@ title: "Thunder Charge"
 slug: thunder-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,11 +29,13 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 The Battle-Brother charges into combat using his armoured body as an additional weapon. Driven by his armour and the Battle-Brother’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Battle-Brother makes a Charge Action, first make an unarmed attack (see page 245 for more details) against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Battle-Brother had used the Knock Down Action see page 241 for more details). Once this attack has been resolved, the Battle-Brother may make his normal Charge Attack as normal. If the Battle-Brother charges a Horde, he may make d5+1 unarmed attacks against the Horde.
 
 _Source: DW Core Rulebook, p. 129_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character charges into combat using his body as an additional weapon to push foes away or to the ground. Driven by rage and momentum, the impact of such a charge can knock a foe flying or bring them their knees. When the character makes a Charge Action he can barrel through foes to get to his target. Make an Opposed Strength Test between the character and each foe in his way (i.e., each foe his charge would take him past or through). Those that fail are knocked to the ground. Once the character has tested to knock down those in his way, he may complete his Charge and make his attacks against his intended target.
 
@@ -50,6 +52,8 @@ _Source: DH2 Core Rulebook, p. 133_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** What happens if a character who is using Thunder Charge (page 132) fails one of the Opposed Strength tests against the enemies he is attempting to charge through?
 

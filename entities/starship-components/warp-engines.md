@@ -81,6 +81,8 @@ _Source: RT Into the Storm, p. 157_
 
 ### Errata and FAQ
 
+#### Rogue Trader – Living Errata v1.4
+
 Markov 1 Warp Engine (page 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d10 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
 
 _Source: RT Living Errata v1.4, p. 9_
@@ -100,6 +102,8 @@ _Source: RT Into the Storm, p. 157_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Markov 2 Warp Engine (p. 156): The Overcharged ability should read as follows: “Reduce the base travel time for a journey through the Immaterium by 1d5 days per full week of travel. If the voyage is shorter than 1 week before this reduction, it has no tangible effect. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.”
 

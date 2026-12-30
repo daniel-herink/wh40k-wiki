@@ -3,7 +3,7 @@ title: "Pestilent Fog"
 slug: pestilent-fog
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 54 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Mists of putrescence surround and follow the engine in its wake, causing slow death to those who inhale the fumes.
 

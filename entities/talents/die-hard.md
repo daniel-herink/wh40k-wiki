@@ -3,7 +3,7 @@ title: "Die Hard"
 slug: die-hard
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 It takes more than most to finish you off. When you suffer from [Blood Loss](../rules/injury-and-healing.md), you may roll twice to avoid death.
 
 _Source: DH1 Core Rulebook, p. 115_
@@ -46,7 +48,7 @@ Through either willpower or sheer stubbornness, the character refuses to cross i
 
 _Source: DW Core Rulebook, p. 117_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Through either willpower or sheer stubbornness, the Heretic refuses to die. When he suffers from blood loss, he may roll twice to avoid death.
 

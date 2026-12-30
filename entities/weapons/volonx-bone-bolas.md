@@ -3,7 +3,7 @@ title: "Volonx Bone Bolas"
 slug: volonx-bone-bolas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Thrown"]
 | DH1 The Inquisitor's Handbook | 96 | official | Thrown | 8m | S/–/– | 1d5 I | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md), [Snare](../qualities/snare-quality.md), [Toxic](../qualities/toxic-quality.md) | 2 kg | 12 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Thrown (Primitive)
 

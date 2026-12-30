@@ -3,7 +3,7 @@ title: "Arch-militant (RT)"
 slug: arch-militant-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -290,6 +290,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Arch-militant Advances (pages 45-47): The Archmilitant has the option of starting with a Best Quality Hunting Rifle. This should be a Best Quality Long-Las.
 

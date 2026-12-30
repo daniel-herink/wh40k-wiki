@@ -3,7 +3,7 @@ title: "Duelist"
 slug: duelist
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -22,13 +22,15 @@ sources:
 
 ## Rules text
 
+### Only War
+
 Thanks to extensive practice in ritualised duels, years of fighting in impromptu rings, or other specific training, this character is particularly skilled at engaging single opponents on his own.
 
 While engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional two Degrees of Success on his successful Weapon Skill Tests.
 
 _Source: OW Hammer of the Emperor, p. 99_
 
-### Rogue Trader (fan)
+### Rogue Trader – The Fringe is Yours (fan)
 
 Single combat is honorable. Only one will walk away. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional two Degrees of Success on successful Weapon Skill tests.
 

@@ -3,7 +3,7 @@ title: "Secrets of the Seers"
 slug: secrets-of-the-seers-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Some books print this as a talent: [Secrets of the Seers](../talents/secrets-of-
 | RT Fear and Loathing 1.5.2 | 69 | fan | Void Dreamer or Warlock Alternate Career |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Allows access to [Witch Edge](../qualities/witch-edge-quality.md) Quality of weapons
 

@@ -3,7 +3,7 @@ title: "Warp Disruption"
 slug: warp-disruption
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 93 | official | 2 | Willpower 45 | Perception, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Often a Psyker can sense that an Untouchable is lurking nearby simply through the lessening of his own Warp-based powers. Feeling his psychic abilities drain away, he knows his own death is perhaps close as well.
 

@@ -3,7 +3,7 @@ title: "Might Makes Right"
 slug: might-makes-right
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -29,6 +29,8 @@ sources:
 | OW Core Rulebook | 365 | official |
 
 ## Rules text
+
+### Rogue Trader – The Navis Primer
 
 Amongst Orks, size and authority are synonymous. When dealing with other Greenskins (Gretchin, Snotlings, other Orks), an Ork may use the [Intimidate](../skills/intimidate-skill.md) Skill to perform all the normal functions of the [Command](../skills/command-skill.md) Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus. When dealing with non-Greenskins, the Ork does not get this bonus.
 

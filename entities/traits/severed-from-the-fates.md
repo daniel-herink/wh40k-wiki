@@ -3,7 +3,7 @@ title: "Severed from the Fates"
 slug: severed-from-the-fates
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 35 | fan |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Necrons do not possess [Fate Points](../rules/fate-points.md#using-fate-points-rt), since they are severed from the strands of fate at Biotransference. However, they may still inflict [Righteous Fury](../rules/attacks.md#righteous-fury-rt) as normal.
 

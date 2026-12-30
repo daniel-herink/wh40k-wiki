@@ -3,7 +3,7 @@ title: "Deathspitter"
 slug: deathspitter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 A Deathspitter is a complex weapon symbiote that shoots maggot-like organisms at targets with a spasm of agonised muscle. Upon striking the target, the squirming projectile disintegrates in a spray of corrosive slime.
 
 _Source: DW Core Rulebook, p. 373_
@@ -31,6 +33,8 @@ _Source: DW Core Rulebook, p. 373_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

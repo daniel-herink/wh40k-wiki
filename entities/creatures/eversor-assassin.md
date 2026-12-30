@@ -3,7 +3,7 @@ title: "Eversor Assassin"
 slug: eversor-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
@@ -153,6 +153,8 @@ _Source: DH2 Core Rulebook, p. 299_
 **What changes:**
 
 - Skills: adds Acrobatics (Ag) +10
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Eversor Assassin (page 298): Replace the Skills entry with “Acrobatics (Ag) +10, Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20”
 

@@ -3,7 +3,7 @@ title: "Rail Rifle"
 slug: rail-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic", "Heavy"]
 | RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 120m | S/-/- | 2d10+8I | 8 | 16 | Full | [Devastating](../qualities/devastating-quality.md)(1) [Razor Sharp](../qualities/razor-sharp-quality.md) | — | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Work by Earth Caste Engineers (and a new codex) has boosted the safety of the Rail Rifle considerably.
 

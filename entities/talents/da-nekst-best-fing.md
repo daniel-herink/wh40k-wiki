@@ -3,7 +3,7 @@ title: "Da Nekst Best Fing"
 slug: da-nekst-best-fing
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Into the Storm | 64 | official | Ork, Mob Rule |
 
 ## Rules text
+
+### Rogue Trader – The Navis Primer
 
 The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule Trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people, or be wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings, who don’t count either) within 10m as a single Ork.
 

@@ -3,7 +3,7 @@ title: "Vultarax Arc Blaster"
 slug: vultarax-arc-blaster
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/3 | 2d10+12E | 4 | 30 | 3 Full | [Haywire](../qualities/haywire-quality.md), [Tearing](../qualities/tearing-quality.md) | Near Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Vultarax Arc Blaster is an Arc Weapon similar to the Heavy Arc Rifles used by other Mechanicum ground troopers, but capable of higher rates of fire and more concentrated bursts of energy.
 

@@ -3,7 +3,7 @@ title: Craftsmanship
 slug: craftsmanship
 type: quality-rules
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -214,9 +214,13 @@ _Source: DH2 Core Rulebook, p. 143_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The entry for Good in the Weapon Craftmanship box on page 128 should include the addition “If a weapon normally has the [Unreliable](../qualities/unreliable-quality.md) quality, a good craftsmanship version of that weapon does not become Reliable; the two qualities cancel each other out and the weapon ends up having neither.”
 
 _Source: DH1 Errata v3.0, p. 8_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Armour Craftsmanship (page 142): Replace the Poor entry with “Badly fitted, designed, or damaged, Poor armour is difficult to wear. Its Maximum Agility (see page 167) is lowered by 10.”
 

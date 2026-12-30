@@ -3,7 +3,7 @@ title: "Fearless"
 slug: fearless
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Core Rulebook
+
 Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and [Pinning](../rules/combat-circumstances.md), but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
 
 _Source: DH1 Core Rulebook, p. 116_
@@ -40,7 +42,7 @@ Panic need not only apply to combat. If the player and GM agree when the Acolyte
 
 _Source: DH1 The Radical's Handbook, p. 147_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 Through hard experience with horrifying situations, fear no longer commands the Explorer’s actions. He is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight requires a successful Willpower Test.
 
@@ -48,7 +50,7 @@ _Source: RT Core Rulebook, p. 99_
 
 Same text in: DW Core Rulebook, p. 119.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Through hard experience with horrifying situations, fear no longer commands the character’s actions. The character is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight is difficult for him to stomach and as such requires a successful Willpower Test.
 

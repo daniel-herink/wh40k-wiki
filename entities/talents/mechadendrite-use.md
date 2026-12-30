@@ -3,7 +3,7 @@ title: "Mechadendrite Use"
 slug: mechadendrite-use
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -45,6 +45,8 @@ aliases: ["Mechadendrite Use (Techsorcist)"]
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Core Rulebook
+
 You have been given the appropriate training, initiation and hypnodoctrination to use a particular type of mechadendrite.
 
 _Source: DH1 Core Rulebook, p. 119_
@@ -67,7 +69,7 @@ Though there are many different types of Mechadendrite, this Talent divides them
 
 _Source: DW Core Rulebook, p. 124_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character is trained in the use of a particular kind of Mechendrite (extra mechanical arms often sprouting from a cyber mantle mounted on the character’s back) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of Mechadendrite, this talent divides them into two categories: Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
 
@@ -87,6 +89,8 @@ _Source: DH2 Core Rulebook, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 **Question:** How does a character gain the appropriate Weapon Training to use the above mechadendrites as melee weapons?
 

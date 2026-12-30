@@ -3,7 +3,7 @@ title: "Desperate Strength"
 slug: desperate-strength
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 105 | official | 3 | Toughness 50, Frenzy | Toughness, Defence |
 
 ## Rules text
+
+### Only War
 
 Many warriors are capable of calling upon seemingly unnatural power when death looms over them. The rage of a wounded Ogryn is particularly terrible to behold, and never more so when the fear of death manages to enter one’s thick skull. Once driven by such desperation, even the most dullminded warrior can draw on reserves of terrifying might.
 

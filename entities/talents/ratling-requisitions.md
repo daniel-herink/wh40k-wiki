@@ -3,7 +3,7 @@ title: "Ratling Requisitions"
 slug: ratling-requisitions
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 108 | official | 2 | Agility 45, Ratling | Agility, Social |
 
 ## Rules text
+
+### Only War
 
 The common reputation of Ratlings as thieves does much to keep the eyes of quartermasters on any Ratling in their vicinity. For some Ratlings, this deters them enough to try their luck elsewhere, or even to behave honestly and accept assigned ration limits. For others, it is taken as a challenge to master the art of purloining small items with a “five-fingered requisition”—something the small, quick folk excel at.
 

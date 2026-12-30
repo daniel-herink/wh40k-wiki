@@ -3,7 +3,7 @@ title: "Lasgun"
 slug: lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -55,6 +55,8 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 
 ### Description
 
+#### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium, where its robust design and dependability make it a favoured weapon of both the Emperor’s faithful and many of their foes.
 
 _Source: DH1 Core Rulebook, p. 132_
@@ -81,6 +83,8 @@ _Source: DH2 Core Rulebook, p. 154_
 
 ### Description
 
+#### Only War
+
 Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium. The M36 pattern is one of the most ubiquitous patterns. Lasgun Variable Setting: The M36 Lasgun has a variable setting option, allowing it to fire higher-powered bursts. It may be changed to overcharge mode, dealing +1 Damage, but using two shots worth of ammunition per shot fired. Further, the lasgun may be changed to overload mode, dealing +2 Damage and gaining +2 Penetration. In this case, the lasgun uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.
 
 _Source: OW Core Rulebook, p. 176_
@@ -92,6 +96,8 @@ _Source: OW Core Rulebook, p. 176_
 | OW Hammer of the Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | Average |
 
 ### Description
+
+#### Only War
 
 Often employed by Elysian Drop Troop regiments, the Accatran MkIV is a bullpup-style lasgun with an integrated lamp pack. The lamp pack is powered by the same power cell that provides the lasgun’s ammunition, but the power draw is so small as to be negligible. The compact design of the weapon is due in part to the power cell’s location in the stock. The smaller profile of the Accatran MkIV is perfectly suited to the drop missions Elysian regiments often undertake, easily manoeuvred at short range or fired from the hip. Further, its lighter design allows wielders to carry other equipment in place of the extra bulk, which can be particularly vital for regiments that favour grav-chutes as a means of deployment. When performing an attack with an Accatran MkIV Lasgun at the same time as another character due to the Delay or [Overwatch](../rules/combat-actions.md) Actions, a character using an Accatranpattern lasgun gains a +10 bonus to the Test to determine which character is able to act first. An Accatran MkIV Lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).
 
@@ -105,6 +111,8 @@ _Source: OW Hammer of the Emperor, p. 112_
 
 ### Description
 
+#### Only War
+
 The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the [Unreliable](../qualities/unreliable-quality.md) Quality. Further, it gains the [Overheats](../qualities/overheats-quality.md) and [Unreliable](../qualities/unreliable-quality.md) Qualities when fired in overload mode.
 
 _Source: OW Hammer of the Emperor, p. 112 (described under “Lucius-pattern No. 98 Lasgun”)_
@@ -116,6 +124,8 @@ _Source: OW Hammer of the Emperor, p. 112 (described under “Lucius-pattern No.
 | DH1 The Inquisitor's Handbook (as “Mark III”) | 178 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | 75 | Average |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Las)
 
@@ -130,6 +140,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 | DH1 The Inquisitor's Handbook (as “Roth Pattern”) | 178 | official | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | 175 | Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Las)
 
@@ -146,6 +158,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern 
 
 ### Description
 
+#### Only War
+
 A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the [Accurate](../qualities/accurate-quality.md) Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).
 
 _Source: OW Core Rulebook, p. 177 (described under “Triplex Pattern”)_
@@ -156,9 +170,13 @@ Same text in: DH1 Humanity's Shield (5-6-17) p. 59 (fan).
 
 ## Errata and FAQ
 
+### Only War – Living Errata v1.0
+
 Triplex Pattern Lasgun (page 176): The final sentence of this paragraph begins “When fired in burst mode...” This should instead read: “When fired in incineration mode...”
 
 _Source: OW Living Errata v1.0, p. 2_
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

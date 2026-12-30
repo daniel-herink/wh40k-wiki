@@ -3,7 +3,7 @@ title: "Hordes"
 slug: hordes
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [rules, line-dw, line-bc]
 sources:
@@ -66,6 +66,8 @@ A character can damage a Horde by shooting it with ranged weapons or attacking i
 
 #### Errata and FAQ
 
+##### Deathwatch – Living Errata v1.1
+
 Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dodge or Parry Attacks. At the GM’s discretion, a Horde can Dodge or Parry attacks just as a single creature does, representing the attacker still killing or wounding individual members of the Horde but not enough to affect overall Magnitude. A Horde’s melee weapons are immune to being shattered by a weapon with [Power Field](../qualities/power-field-quality.md) quality (see page 143) when Parried (this is an abstraction—in fact, the Horde’s weapons are being destroyed, but there are plenty more where those came from). Multiple enemies attacking the same Horde do not gain the benefits of Ganging Up (see page 248).”
 
 _Source: DW Living Errata v1.1, p. 6_
@@ -85,6 +87,8 @@ When fighting against a Horde in Melee, a Space Marine inflicts one hit for ever
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Damaging a Horde (page 359): The sentence “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit” should be changed to “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit per Attack after all other Hits have been applied.”
 
@@ -115,6 +119,8 @@ A flame weapon used on a Horde will hit it a number of times equal to one quarte
 
 ##### Errata and FAQ
 
+###### Deathwatch – Living Errata v1.1
+
 Flame Weapons (page 360): Add the following sentence at the end of the description: “A Horde cannot be set on fire and does not suffer the lingering effects of fire (see page 260); instead any damage and effects of fire are assumed to be included in the Magnitude damage.”
 
 _Source: DW Living Errata v1.1, p. 6_
@@ -140,6 +146,8 @@ Modifiers or range and sustained fire apply as normal, but a Horde can never aim
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 Hordes Attacking, Ranged (page 360): Add the following sentence at the end of the description: “Generally, the ranged attacks of a Horde may not be Dodged—this represents the Horde’s sheer volume of firepower. At the GM’s discretion, he may choose to allow certain ranged attacks from a Horde to be Dodged as normal. For example, a Horde of Chaos Heretics may possess a single missile launcher amongst their number. Since the entire horde is not firing missiles (they are instead firing autopistols), the missile launcher does not benefit from the Horde’s abilities regarding ranged attacks, and therefore receives no bonus damage and may be Dodged normally.”
 
@@ -310,6 +318,8 @@ When fighting against a Horde in Melee, a Space Marine inflicts one hit for ever
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Black Crusade – Errata
 
 Melee (page 349): Under the Melee section of Using a Horde, replace the first sentence with “When fighting against a Horde, a Heretic inflicts one hit for every two Degrees of Success on his Weapon Skill Test.”
 

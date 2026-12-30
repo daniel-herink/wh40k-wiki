@@ -3,7 +3,7 @@ title: "Serpentine"
 slug: serpentine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 125 | official | Melee | — | 1d10+2 E | 6 | [Fast](../qualities/fast-quality.md), [Power Field](../qualities/power-field-quality.md) | 1.5 kg | 2,500 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Power)
 

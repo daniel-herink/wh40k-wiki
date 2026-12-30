@@ -3,7 +3,7 @@ title: "Space Marine"
 slug: space-marine
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [creature, people-of-the-imperium, line-bc]
 sources:
@@ -70,6 +70,8 @@ _Source: BC Core Rulebook, p. 367–368_
 **What changes:**
 
 - Astartes Combat Knife, Damage: 1d10+8 R → 1d10+10 R
+
+### Black Crusade – Errata
 
 Space Marine (page 367): Replace profile for the Astartes Combat Knife with “(1d10+10 R; Pen 0).”
 

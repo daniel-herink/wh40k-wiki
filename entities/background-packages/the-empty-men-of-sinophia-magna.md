@@ -3,7 +3,7 @@ title: "The Empty Men of Sinophia Magna"
 slug: the-empty-men-of-sinophia-magna
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -39,6 +39,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 29_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Empty Men of Sinophia Magna background package on page 28 should not list a home world requirement.
 

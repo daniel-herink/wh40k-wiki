@@ -3,7 +3,7 @@ title: "Unnatural Speed"
 slug: unnatural-speed
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 137 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
 The creature moves with incredible speed. For the purposes of determining movement, the creature doubles its Agility Bonus (after modifying AB from other Traits and factors, specifically size).
 

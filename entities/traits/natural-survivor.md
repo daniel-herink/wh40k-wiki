@@ -3,7 +3,7 @@ title: "Natural Survivor"
 slug: natural-survivor
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Something Other than Human | 2 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Something Other than Human (fan)
 
 Ogryns survive with a natural ease quite at odds with their otherwise dull wits. Benefit: You may treat Survival as a Perception-based skill instead of an Intelligence-based skill.
 

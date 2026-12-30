@@ -3,7 +3,7 @@ title: "Scorpion Chainsword"
 slug: scorpion-chainsword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -29,6 +29,8 @@ class: ["Melee"]
 
 ## Description
 
+### Rogue Trader – Eldar Character Guide (fan)
+
 A deadly one-handed melee weapons whose vicious blade is comprised of diamond-toothed edges that mangle and tear flesh. First amongst the ritual weapons used by the Striking Scorpions Shrine, these distinctive chainswords bolster the strength of their users considerably.
 
 _Source: RT Eldar Character Guide, p. 49 (fan)_
@@ -42,6 +44,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Scorpion Chainsword (page 53): The Damage type for this weapon should be listed as “R” (Rending).
 

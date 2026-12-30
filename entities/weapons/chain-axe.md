@@ -3,7 +3,7 @@ title: "Chain Axe"
 slug: chain-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ class: ["Melee"]
 | DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | [Tearing](../qualities/tearing-quality.md) | 13 kg | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Chain axes are heavy, brutal weapons that deliver hideous damage with each blow. Like a regular axe, these can have one edge or be two-sided. Each open edge contains its own chain loop, meaning that the double-sided version can still operate if one side is fouled.
 

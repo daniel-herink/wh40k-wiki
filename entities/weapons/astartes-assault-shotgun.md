@@ -3,7 +3,7 @@ title: "Astartes Assault Shotgun"
 slug: astartes-assault-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 While not as iconic or widespread amongst Space Marines as the Astartes bolter, the Astartes assault shotgun is a powerful and versatile weapon used by their Scouts. These bulky, clipfed shotguns can fire in single shots and in both semi- and fully automatic modes, and can use an array of specialty ammunition ranging from armour-piercing penetrator rounds to the powerful manstopper rounds. Assault shotguns are best used in urban and close-quarters combat, as well as in boarding actions aboard voidships.
 
 _Source: DW Rites of Battle, p. 137_
@@ -43,6 +45,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

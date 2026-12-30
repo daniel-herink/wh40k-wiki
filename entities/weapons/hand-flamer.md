@@ -3,7 +3,7 @@ title: "Hand Flamer"
 slug: hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -43,6 +43,8 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Flame pistols or hand flamers are designed for personal combat at close range where their very short range and poor accuracy are not an issue.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -73,6 +75,8 @@ _Source: DH2 Core Rulebook, p. 153_
 
 ### Description
 
+#### Rogue Trader
+
 Flame pistols or hand flamers are small and good for only several shots, being designed for personal combat at close ranges. Each uses a canister mounted under the small barrel, making it a somewhat difficult to aim due to the heavy propellant case. Luckily the short ranged spray of flame it produces is enough to deal with most enemies.
 
 _Source: RT Core Rulebook, p. 125_
@@ -84,6 +88,8 @@ _Source: RT Core Rulebook, p. 125_
 | RT Faith and Coin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) | 4 kg | Very Rare |
 
 ### Description
+
+#### Rogue Trader
 
 Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard [Good Craftsmanship](../qualities/craftsmanship.md) Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their [Flame](../qualities/flame-quality.md) Quality.
 

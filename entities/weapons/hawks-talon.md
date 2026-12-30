@@ -3,7 +3,7 @@ title: "Hawk's Talon"
 slug: hawks-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -27,6 +27,8 @@ class: ["Basic", "Melee"]
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 90m | S/5/10 | 2d10+3E | 4 | 80 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) | — | Unique |
 
 ## Description
+
+### Rogue Trader – Hostile Acquisitions
 
 Capable of unleashing a withering torrent of powerful lasblasts, Hawk’s Talons are ancient and powerful precursors to the lasblasters used by a variety of Eldar warriors. Reserved for the deadliest combatants, these weapons are incredibly rare, and the Eldar will show no mercy to those they find bearing the relics of their kind. Many Hawk’s Talons mount a small powered blade in the stock or beneath the barrels, allowing the wielder to strike down his foes as easily in melee as he can at range.
 

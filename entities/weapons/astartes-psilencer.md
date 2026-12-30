@@ -3,7 +3,7 @@ title: "Astartes Psilencer"
 slug: astartes-psilencer
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 Daemon Hunter | 133 | official | Heavy | 100m | –/–/4 | 1d10+10 E | 0 | – | – | [Sanctified](../qualities/sanctified-quality.md) | 60 kg | 7 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Psilencer does not fire tradition ammunition. Rather, it focuses the psychic might of the wielder into an amplified energy pulse that is focused into a beam of unstoppable force. These arcane weapons harness the psychic potential of the user, who must unleash a bolt of psychic force into the containment core of the device. This burst of energy is then amplified and directed by the crystals in the weapon. The weapon fires two additional shots per Psy Rating of the user. In addition, it does not contain ammunition and does not need to be reloaded. It may not be fired by a wielder without Psy Rating 1 or greater.
 

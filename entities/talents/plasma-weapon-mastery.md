@@ -3,7 +3,7 @@ title: "Plasma Weapon Mastery"
 slug: plasma-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 103 | official | 3 | Ballistic Skill 50, Plasma Weapon Expertise | Ballistic Skill, Tech |
 
 ## Rules text
+
+### Only War
 
 This character has not only learned to minimise the risk to himself with a plasma gun, but has become exceptionally adept at directing its lethal fury while firing it on its optimal setting.
 

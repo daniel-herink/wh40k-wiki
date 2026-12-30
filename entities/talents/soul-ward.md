@@ -3,7 +3,7 @@ title: "Soul Ward"
 slug: soul-ward
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 37 | official | 3 | Strong Minded, Willpower 50 | Defence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Soul-bound to the Emperor, the Astropath’s mind and body are shielded against the Warp, even as he draws from it to fuel his own abilities. When the vagaries of the Warp and the assaults of its denizens threaten the Astropath, he relies on his mental and spiritual fortitude—and the Emperor’s Grace—to protect himself.
 

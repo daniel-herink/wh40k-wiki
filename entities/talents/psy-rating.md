@@ -3,7 +3,7 @@ title: "Psy Rating"
 slug: psy-rating
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -36,7 +36,7 @@ aliases: ["Psy Rating 1", "Psy Rating 2", "Psy Rating 3", "Psy Rating 4", "Psy R
 
 ## Rules text
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 1
+### Dark Heresy (1st ed.) – Core Rulebook, p. 121: Psy Rating 1
 
 You have unlocked your Psychic Powers. Select a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up) from those described in Chapter VI: Psychic Powers. You gain a Psy Rating of 1 and roll one dice and add your Willpower Bonus when manifesting Psychic Powers.
 
@@ -44,7 +44,7 @@ Special: If your Willpower Bonus later increases, you do not retroactively gain 
 
 _Source: DH1 Core Rulebook, p. 121_
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 2
+### Dark Heresy (1st ed.) – Core Rulebook, p. 121: Psy Rating 2
 
 You have advanced knowledge of Psychic Power. Select a number of Minor Psychic Powers equal to half your Willpower Bonus (round up). You now have a Psy Rating of 2 and may roll up to two dice and add your Willpower bonus when manifesting Psychic Powers.
 
@@ -52,7 +52,7 @@ Special: If your Willpower Bonus later increases, you do not retroactively gain 
 
 _Source: DH1 Core Rulebook, p. 121_
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 3
+### Dark Heresy (1st ed.) – Core Rulebook, p. 121: Psy Rating 3
 
 Your psychic abilities grow in power and proficiency. Select one Discipline. Gain one power from this Discipline. You also gain a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up). You now have a Psy Rating of 3 and may roll up to three dice and add your Willpower bonus when manifesting Psychic Powers.
 
@@ -60,7 +60,7 @@ Special: If your Willpower Bonus later increases, you do not retroactively gain 
 
 _Source: DH1 Core Rulebook, p. 121_
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 4
+### Dark Heresy (1st ed.) – Core Rulebook, p. 121: Psy Rating 4
 
 You have distinguished yourself by your skill with psychic energy and the breadth of your knowledge of Psychic Powers. Gain a number of Discipline Powers in any Discipline that you know equal to one-half your Willpower Bonus and the same number of Minor Psychic Powers (round up). Alternatively, instead select one new Discipline and gain one power from this Discipline. You now have a Psy Rating of 4 and may roll up to four dice and add your Willpower bonus when manifesting Psychic Powers.
 
@@ -68,7 +68,7 @@ Special: If your Willpower Bonus later increases, you do not retroactively gain 
 
 _Source: DH1 Core Rulebook, p. 121_
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 5
+### Dark Heresy (1st ed.) – Core Rulebook, p. 122: Psy Rating 5
 
 You are among the most powerful psykers in the Imperium. Gain a number of Discipline powers in any Discipline that you know equal to one-half your Willpower Bonus (round up). Alternatively, instead select one new Discipline and gain one power from this Discipline.You now have a Psy Rating of 5 and may roll up to five dice and add your Willpower bonus when manifesting Psychic Powers.
 
@@ -76,7 +76,7 @@ Special: If your Willpower Bonus later increases, you do not retroactively gain 
 
 _Source: DH1 Core Rulebook, p. 122_
 
-### Dark Heresy (1st ed.) – Core Rulebook: Psy Rating 6
+### Dark Heresy (1st ed.) – Core Rulebook, p. 122: Psy Rating 6
 
 You have reached perhaps the greatest human potential with psychic powers and few can compare with your mastery. Gain a number of Discipline Powers in any Discipline that you know equal to one-half your Willpower Bonus and the same number of Minor Psychic Powers (round up). Alternatively, instead select one new Discipline and gain one power from this Discipline. You now have a Psy Rating of 6 and may roll up to six dice and add your Willpower bonus when manifesting Psychic Powers.
 
@@ -105,6 +105,8 @@ _Source: BC Core Rulebook, p. 130_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Psy Rating 2 talent on page 120 should grant a character a number of Minor Psychic Powers equal to one-half his Willpower Bonus (round up).
 

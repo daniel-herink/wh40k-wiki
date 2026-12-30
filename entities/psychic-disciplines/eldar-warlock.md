@@ -3,7 +3,7 @@ title: "Eldar Warlock"
 slug: eldar-warlock
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [psychic-discipline, line-rt, line-dh2]
 sources:
@@ -60,6 +60,8 @@ _Source: RT The Navis Primer, p. 122_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Eldar Warlock (page 414): Replace the shuriken pistol profile with the following:
 

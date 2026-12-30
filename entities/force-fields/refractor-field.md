@@ -3,7 +3,7 @@ title: "Refractor Field"
 slug: refractor-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DH2 Core Rulebook | 170 | official | 30 | 2 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 Refractor field devices see service with highly ranked and trusted Imperial agents of all kinds. No smaller than a pistol ammunition clip, they disperse the energy of an attack throughout the total area of the field effect. They are noticeable when activated as they surround the user with a hazy glow of light, making them easily detectible in low lighting or at night. Many are fashioned in the shape of a gorget and worn around the neck. Protection Rating: 30
 

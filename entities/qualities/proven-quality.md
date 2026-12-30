@@ -3,7 +3,7 @@ title: "Proven"
 slug: proven-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,13 +44,15 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Heresy Begets Retribution (Ascension and Blood of Martyrs Companion)
+
 Weapons with a Proven rating treat any damage die roll lower than the Proven rating as if it were the Proven rating instead. Thusly a Proven 3 weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating damage.
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 7_
 
 Same text in: DH1 Daemon Hunter, p. 133.
 
-### Dark Heresy (1st ed.) – The Lathe Worlds
+### Dark Heresy (1st ed.) – The Lathe Worlds, Deathwatch – First Founding, Black Crusade, Only War
 
 Weapons with a Proven Quality always inflict massive trauma, and treat any die roll for Damage lower than the Proven rating (as indicated by the number in parenthesis) as if it were the Proven rating. For example, a Proven (3) weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating Damage.
 
@@ -78,7 +80,7 @@ These weapons always inflict massive trauma. When rolling for damage with these 
 
 _Source: DH2 Core Rulebook, p. 149_
 
-### Deathwatch (errata)
+### Deathwatch – Living Errata v1.1 (errata)
 
 Weapons with the Proven Quality have a minimum damage die result equal to the rating. Thus, a weapon with the Proven 3 Weapon Quality has a minimum result of 3 for all damage dice. These dice are not re-rolled; any result lower than the rating is considered to instead be equal to the rating.
 

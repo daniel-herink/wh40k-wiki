@@ -3,7 +3,7 @@ title: "The Black Reaver"
 slug: the-black-reaver
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [vehicle, civilian-and-utility-vehicles, line-dh2]
 sources:
@@ -71,6 +71,8 @@ _Source: DH2 Forgotten Gods, p. 51_
 - Shard Cannon, Pen: 3 → 1
 - Shard Cannon, Clip: 1 → 10
 - Shard Cannon, Special: Innacurate, Recharge, Tearing, Unreliable → Inaccurate, Recharge, Tearing, Unreliable
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 The Black Reaver (page 50): Replace the Shard Cannon profile with the following:
 

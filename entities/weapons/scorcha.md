@@ -3,7 +3,7 @@ title: "Scorcha"
 slug: scorcha
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT The Koronus Bestiary | 71 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | [Flame](../qualities/flame-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 8 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 The pyromaniac Orks known as Burnas have created a very dangerous weapon that is both a flamethrower and powerful close-combat weapon. The Scorcha’s long handle contains a nozzle at the end to distribute the highly combustible material in great gouts of flame. Conversely, it can be used as a shortrange cutting instrument in the Ork scrapyards by focusing the flame into a tight, torch-like end. Burnas often use this setting in close combat to slice apart their opponents.
 

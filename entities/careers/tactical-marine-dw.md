@@ -3,7 +3,7 @@ title: "Tactical Marine (DW)"
 slug: tactical-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -164,6 +164,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Tactical Expertise (page 85): The following should be added to the Tactical Marine Tactical Expertise section: “This [Command](../skills/command-skill.md) Test is rolled once when the Tactical Marine initiates the Squad Mode ability for the first time during the mission (for Sustained Squad Mode abilities) or during the combat encounter (for nonsustained Squad Mode abilities). If the Command Test is successful the Tactical Marine may then share the benefits of his Chapter’s Squad Mode ability freely for the full duration of the Squad Mode ability.”
 

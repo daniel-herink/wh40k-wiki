@@ -3,7 +3,7 @@ title: "Missionary (RT)"
 slug: missionary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -287,6 +287,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Missionary Advances (page 57-59): The Missionary should be able to take the Talent Swift Attack at Rank 4 for a cost of 500 xp.
 

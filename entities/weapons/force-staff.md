@@ -3,7 +3,7 @@ title: "Force Staff"
 slug: force-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 2 | [Force](../qualities/force-quality.md) | 2 kg | — | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 A force staff houses its core psi-lattice inside a sturdy casing made from polished metal, bone, exotic wood, or any number of other materials. Usually topping a force staff is an elaborate, circuitry-laced concentration icon whose imagery coincides with the weapon’s origin. A force staff acts as an exceptional Psy-Focus, granting +15 to [Invocation](../skills/invocation-skill.md) Tests. This bonus applies as long as the staff is held in at least one hand. However, striking with the weapon requires both hands.
 
@@ -86,6 +88,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Force Weapons (page 155): The following sentence should be added to the description of Force Weapons section: “The Focus Power Test to channel psychic force through a Force Weapon can be made at any of the three psychic powers’ power levels (see page 185), and has the same chance to generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)/[Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 186-188). The additional damage dealt by channelling psychic force through a Force Weapon is Energy for the purposes of determining [Critical Damage](../rules/critical-damage.md).”
 

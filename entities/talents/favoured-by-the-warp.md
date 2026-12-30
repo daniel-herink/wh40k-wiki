@@ -3,7 +3,7 @@ title: "Favoured by the Warp"
 slug: favoured-by-the-warp
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 128 | official | 3 | Willpower 35 | Willpower, Psyker |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Whenever a Power Roll triggers [Psychic Phenomena](../psychic-rules/psychic-phenomena.md), you may roll two dice on that table and take the more favourable result.
 

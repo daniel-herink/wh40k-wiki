@@ -3,7 +3,7 @@ title: "Urge the Penitent"
 slug: urge-the-penitent
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 110 | official | 1 | Command +10, Scholastic Lore (Imperial Creed) | Fellowship, Social |
 
 ## Rules text
+
+### Only War
 
 Failure in battle is a sin against the God-Emperor, with victory as the only absolution possible. His most devoted servants take any sign of weakness in their flesh or spirit as an inducement to redouble their efforts, and force open the jaws of the defeat that victory might be snatched from within.
 

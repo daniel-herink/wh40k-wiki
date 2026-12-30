@@ -3,7 +3,7 @@ title: "Fate Points"
 slug: fate-points
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -39,6 +39,8 @@ That said, you have a limited pool of Fate Points and whenever you spend a Fate 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 In the Using Fate Points section on page 185, the first listed use of Fate Points, “Re-roll any one failed Test,” should be changed to: “Re-roll any one Test.”
 
@@ -139,6 +141,8 @@ Fate Points allow a Battle-Brother to manipulate situations by mitigating bad re
 
 #### Errata and FAQ
 
+##### Deathwatch – Living Errata v1.1
+
 **Question:** Do Fate Points remove Damage treated by Medicae or only Damage untreated by Medicae?
 
 **Answer:** Fate Points remove any type of Damage (other than Critical Damage), regardless of whether or not the Damage has been treated by Medicae or not.
@@ -220,6 +224,8 @@ A Fate point can be used at any time, either on the character’s own turn or in
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can an ability that allows a result to be re-rolled ever be itself re-rolled (page 22)? What if this is the result of using two different abilities, such as a background special rule and a Fate point (page 293)?
 

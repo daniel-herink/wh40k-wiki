@@ -3,7 +3,7 @@ title: "Shardcarbine"
 slug: shardcarbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | DH2 Enemies Without | 48 | official | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 150 | 2 Full | [Storm](../qualities/storm-quality.md), [Toxic](../qualities/toxic-quality.md) (1) | 3 kg | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands that operate in Askellian space. Though it has a shorter range, the shard carbine makes up for this with greater firepower.
 

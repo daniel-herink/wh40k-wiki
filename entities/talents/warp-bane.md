@@ -3,7 +3,7 @@ title: "Warp Bane"
 slug: warp-bane
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, line-dh1, line-dh2]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DH2 Core Rulebook | 93 | official | 3 | Warp Disruption, Willpower 55 | Willpower |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Grey Knights have access to a series of new Talents during their psychic training.
 

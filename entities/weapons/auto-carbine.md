@@ -3,7 +3,7 @@ title: "Auto-carbine"
 slug: auto-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT Hostile Acquisitions | 50 | official | Basic | 35m | –/–/5 | 1d10+3 I | 0 | 20 | Full | [Inaccurate](../qualities/inaccurate-quality.md) | 3 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Auto-carbines are a fairly common version of solid projectile weapons, utilised by those who prefer a more easily concealable weapon than the bulky autoguns. Shorter barrels, removed stocks, and pistol grips make these weapons concealable under storm coats or flak cloaks, and easily used in confined spaces. However, most auto-carbines are less accurate and shorter ranged than their larger cousins. In the Expanse, a surprisingly large number of auto-carbines are produced on Zayth, where projectile weaponry is one of the only remaining industries. Zayth-pattern auto-carbines are given to landship inhabitants for boarding defence. The Zayth-pattern auto-carbine has an integrated pistol grip, allowing it to be fired one-handed without penalty (range modifiers are already included in the weapon). In addition, when concealed under bulky clothing or cloaks, the compact size imposes a –10 penalty on any Perception-based tests to notice it.
 

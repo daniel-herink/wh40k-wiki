@@ -3,7 +3,7 @@ title: "Master Sorcerer"
 slug: master-sorcerer
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ sources:
 | RT Edge of the Abyss | 86 | official | Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10 |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Disciples of the Dark Gods
 
 Your mastery of the dark arts is great, and you have learned to avoid the pitfalls that beset lesser practitioners of the craft, channeling far more raw power than most. You count as having an effective Psy Rating of 4 (roll 4d10, etc.), a +10 bonus to Daemonic Mastery Tests, and are immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, rarer perhaps even than alpha-level psykers, and with good reason, as few possess the dedication and strength of mind to enact their will on the warp in this way. Most are destroyed before they attain such skill. If a character with a normal Psy Rating gains this Talent, it works differently (see page 119).
 

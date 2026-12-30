@@ -3,7 +3,7 @@ title: "Scyllax Bolter"
 slug: scyllax-bolter
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT The Fringe is Yours | 124 | fan | – | Basic | 150m | S/3/- | 1d10+9X | 6 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Scyllax Bolter is a purpose built weapon built to interface with the Scyllax Guardian Automata, and exclusively use the superior Kraken Bolts for penetrating medium armor.
 

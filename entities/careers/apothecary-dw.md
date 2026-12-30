@@ -3,7 +3,7 @@ title: "Apothecary (DW)"
 slug: apothecary-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -172,6 +172,8 @@ _Source: DW Core Rulebook, p. 70–71_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Apothecary Advances (pages 69-70): The Hardy Talent advance in the Rank 1 Advances table should cost 100 xp.
 

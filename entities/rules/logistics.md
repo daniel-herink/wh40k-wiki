@@ -3,7 +3,7 @@ title: "Logistics"
 slug: logistics
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [ow]
 tags: [rules, line-ow]
 sources:
@@ -45,6 +45,8 @@ When an individual Guardsman, or the squad as a whole, wants to acquire an item 
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Only War – Living Errata v1.0
 
 The Logistics Test (page 162): The following sentence should be added at the end of this paragraph: “When a character acquires a weapon that uses ammunition via a successful Logistics Test, he receives one clip of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first. When a character acquires ammunition via a successful Logistics Test, he acquires 2 clips of ammunition for that weapon, plus one additional clip of ammunition per Degree of Success he scored on the Test beyond the first.”
 

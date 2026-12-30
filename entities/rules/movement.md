@@ -3,7 +3,7 @@ title: "Movement"
 slug: movement
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -261,6 +261,8 @@ If you’re throwing such an object as an improvised weapon you must make a Ball
 
 #### Errata and FAQ
 
+##### Dark Heresy (1st ed.) – Errata v3.0
+
 The Throwing rules on page 215 should include the addition: “These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons.”
 
 _Source: DH1 Errata v3.0, p. 11_
@@ -389,6 +391,8 @@ See Table 9-32: Agility Modifiers for Running Through Treacherous Environments f
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30.
 
@@ -1283,6 +1287,8 @@ Many surfaces are beyond the means of ordinary characters to climb, and often re
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Sheer Surfaces (page 246): Replace the second sentence with the following “A sheer cliff with overhands and no handholds, an icy crevasse, the walls of buildings, or the massive flying buttresses of a hive city of such technical climbs, and attempting a climb like this requires a Hard (–20) [Athletics](../skills/athletics-skill.md) test.”
 

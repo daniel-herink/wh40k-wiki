@@ -3,7 +3,7 @@ title: "Onager Gauntlet (Tau Battlesuit)"
 slug: onager-gauntlet-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -27,6 +27,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader
 
 An experimental technology created by the Earth caste in a moment of great need, the onager gauntlet is a melee weapon—one of only a few ever designed for use with a Crisis Suit. These devices were few in number to begin with, and almost all were lost on the battlefield in the wake of their use. An onager gauntlet cannot be used for a Swift Attack or Lightning Attack Action.
 

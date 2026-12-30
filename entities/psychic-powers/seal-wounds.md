@@ -3,7 +3,7 @@ title: "Seal Wounds"
 slug: seal-wounds
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Seal Wounds on page 170 should have a threshold of 20.
 

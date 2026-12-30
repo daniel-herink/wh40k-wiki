@@ -3,7 +3,7 @@ title: "Battle Focus"
 slug: battle-focus
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 26 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Eldar are widely known as fast and agile. The character may fire a Pistol or Basic weapon, with all normal bonuses, after performing the Run Action. This may not be performed for Heavy weapons unless the weapon is Auto-Stabilized. This talent has no effect when riding a vehicle.
 

@@ -3,7 +3,7 @@ title: "Flechette Rifle"
 slug: flechette-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 30m | S/2/- | 2d10+3R | 6 | 10 | 2Full | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Scatter](../qualities/scatter-quality.md), [Reliable](../qualities/reliable-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Developed as a deterrent to charges against field agents, the Flechette Launcher fires microshards that rend and tear at armor and flesh. Adapted from Battlesuit flechette systems, field testing has shown the need for stronger materials, increasing its reliability.
 

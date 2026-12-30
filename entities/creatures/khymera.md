@@ -3,7 +3,7 @@ title: "Khymera"
 slug: khymera
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -170,6 +170,8 @@ _Source: OW Core Rulebook, p. 359_
 **What changes:**
 
 - Traits: Multiple Arms becomes Multiple Arms (4)
+
+### Only War – Living Errata v1.0
 
 Khymera (page 358): The value of the Khymera’s Multiple Arms Trait should be 4.
 

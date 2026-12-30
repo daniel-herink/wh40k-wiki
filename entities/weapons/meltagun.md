@@ -3,7 +3,7 @@ title: "Meltagun"
 slug: meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -46,6 +46,8 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Meltaguns are the most common form of melta weapon, coveted by soldiers for their massive close-range destructive power. There are also few things as good at cutting through armour than a meltagun, and they are often pressed into service for breaching bulkheads. As an alternative to using a meltagun with attached canisters, you may instead have a backpack and feed line, which doubles the clip size, adds 6 kg to the weight and increases the cost by 100 Thrones.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -68,13 +70,13 @@ Meltaguns are a favourite weapon for anti-tank specialists, who use their close-
 
 _Source: DH2 Core Rulebook, p. 156_
 
-#### Rogue Trader – The Fringe is Yours (fan)
+#### Rogue Trader – The Fringe is Yours (fan), p. 97
 
 Firing superheated gases at short ranges, the Meltagun can melt heavy armor with no trouble whatsoever, and is often chosen by Knight Pilots who lack ranged anti-armor.
 
 _Source: RT The Fringe is Yours, p. 97 (fan)_
 
-#### Rogue Trader – The Fringe is Yours (fan)
+#### Rogue Trader – The Fringe is Yours (fan), p. 121
 
 Firing superheated gases at short ranges, the Meltagun is given to those brave or stupid enough to charge a tank headon.
 
@@ -89,6 +91,8 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ### Description
 
+#### Rogue Trader
+
 Meltaguns are the most common form of melta weapon and are found in many Imperial forces. As they are less prone to failure than plasma guns and work best at shorter ranges, they are also prized by raiders and corsairs where close-in fighting and boarding actions are often the norm. It is an ideal weapon for cutting through bulkheads or armour. Most use a builtin fuel canister like the Mars-pattern, but the Mezoa forgeworld version using a backpack is also common.
 
 _Source: RT Core Rulebook, p. 123 (described under “Meltagun (Mars- and Mezoa-pattern)”)_
@@ -102,6 +106,8 @@ _Source: RT Core Rulebook, p. 123 (described under “Meltagun (Mars- and Mezoa-
 
 ### Description
 
+#### Rogue Trader
+
 Same text as [Meltagun (Mars)](#meltagun-mars).
 
 ## Voss-pattern Mark III Ultimo Meltagun
@@ -111,6 +117,8 @@ Same text as [Meltagun (Mars)](#meltagun-mars).
 | DH1 The Inquisitor's Handbook (as “Ultimo”) | 178 | official | Basic | 40m | S/–/– | 2d10+2 E | 8 | 5 | 2 Full | — | 10 kg | 2,500 | Very Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Melta)
 
@@ -126,6 +134,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Voss Pattern 
 
 - Meltagun (Mars), Wt: 40 kg → 7.5 kg
 - Meltagun (Mezoa), Wt: 46 kg → 8.5 kg
+
+### Rogue Trader – Living Errata v1.4
 
 Mars Melta Gun (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Meltagun is listed as having a weight of 40 kilograms. This should be 7.5 kilograms.
 

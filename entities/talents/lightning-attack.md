@@ -3,7 +3,7 @@ title: "Lightning Attack"
 slug: lightning-attack
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -34,11 +34,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 As a Full Action, you may make three melee attacks on your Turn. This Talent replaces Swift Attack. You may not use the Dual Strike talent during a Lightning Attack Full Action.
 
 _Source: DH1 Core Rulebook, p. 118_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer’s speed with weapons is legendary, allowing him to launch flurries of attacks. As a Full Action, the character may make three melee attacks on his Turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the Explorer has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
 
@@ -68,9 +70,13 @@ _Source: DH2 Core Rulebook, p. 130_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Lightning Attack on page 117 should include the additions: “If you have the Two-Weapon Wielder talent and are wielding two melee weapons, you get the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If you have the Two-Weapon Wielder talent and are wielding a melee weapon in one hand and a pistol in the other, you get the advantage of Lightning Attack with the melee weapon and a single attack with the pistol.
 
 _Source: DH1 Errata v3.0, p. 8_
+
+### Black Crusade – Errata
 
 Lightning Attack (page 127): Add the following sentence to the end of the Lightning Attack entry: “Weapons with the [Unbalanced](../qualities/unbalanced-quality.md) or [Unwieldy](../qualities/unwieldy-quality.md) Quality cannot be used to make Lightning Attacks.”
 

@@ -3,7 +3,7 @@ title: "Avenger"
 slug: avenger
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, codex-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 195_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Avenger (page 194): The sentence “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire.” should read “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire, and affecting [Hordes](../rules/hordes.md#hordes-dw) as an Adeptus Astartes heavy flamer rather than as a psychic power normally would (see page 360).”
 

@@ -3,7 +3,7 @@ title: "Vivisector"
 slug: vivisector
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Exotic"]
 | DH1 The Inquisitor's Handbook | 136 | official | Exotic | — | 1d5+5 R | 0 | [Tearing](../qualities/tearing-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 1.5 kg | 650 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Vivisector)
 

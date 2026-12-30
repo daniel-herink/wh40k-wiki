@@ -3,7 +3,7 @@ title: "Sharpshooter"
 slug: sharpshooter
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,6 +28,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are skilled at making difficult shots. When making a [Called Shot](../rules/combat-actions.md) you do not incur the normal –20 penalty. This Talent replaces Deadeye Shot.
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -44,7 +46,7 @@ The character’s steady hand and eagle eye allow him to place shots exactly whe
 
 _Source: DW Core Rulebook, p. 127_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The Heretic’s steady hand and eagle eye allow him to place shots or strikes exactly where he wants. When making a Called Shot (see page 234), the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Deadeye shot, this reduces the penalty to 0.
 

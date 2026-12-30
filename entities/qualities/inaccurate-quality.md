@@ -3,7 +3,7 @@ title: "Inaccurate"
 slug: inaccurate-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 148 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 Weapons with this quality are either badly designed or simply woefully made, and regardless of the care taken when used, offer little better than a lucky chance to hit. No bonus is gained froom the use of the Aim Action with such weapons.
 

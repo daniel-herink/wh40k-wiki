@@ -141,6 +141,8 @@ _Source: RT Into the Storm, p. 157_
 
 ### Errata and FAQ
 
+#### Rogue Trader – Living Errata v1.4
+
 Table 4–1: Essential Components (page 157): The entry right below the “Lathe-pattern 2a Drive” is not named. It should be named “Lathe-pattern Class 2b “Escort” Drive.” The Repulsor Shield Array takes up 2 Space, not 1.
 
 _Source: RT Living Errata v1.4, p. 9_
@@ -205,6 +207,8 @@ _Source: RT Battlefleet Koronus, p. 32_
 - Power: – → 44
 - Space: – → 18
 - SP: – → +1
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 1-8: Essential Components (Page 33): This should include the following profile for the Mezoa-pattern Theta-7 Drive: Hull Type: Transport, Power: 44 Generated, Space: 18, SP +1
 

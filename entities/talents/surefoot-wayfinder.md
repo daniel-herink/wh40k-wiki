@@ -3,7 +3,7 @@ title: "Surefoot Wayfinder"
 slug: surefoot-wayfinder
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 109 | official | 2 | Survival +10 | Perception, Fieldcraft |
 
 ## Rules text
+
+### Only War
 
 Ratlings are no more inherently inclined towards the wilderness than normal humans, as they come from a wide variety of worlds with many different levels of habitation and biomes. However, they often display a practiced hand at outdoorsmanship on par with the best trackers. Ratlings who dedicate themselves to making the most of this advantage can slip through small spaces and easily spot details that would escape more distantly placed eyes.
 

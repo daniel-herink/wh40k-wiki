@@ -3,7 +3,7 @@ title: "Flamer"
 slug: flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -46,6 +46,8 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Flamers are terrifying and indiscriminate weapons ideal for attacking enemies in cover or confined spaces. As an alternative to using a flamer with an underslung canister, you may instead have a backpack and fuel hose, which doubles the clip size, adds 6 kg to the weight and adds 100 Thrones to the cost.
 
 _Source: DH1 Core Rulebook, p. 136_
@@ -82,6 +84,8 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ### Description
 
+#### Rogue Trader
+
 The flamer or flame gun is ideal for flushing out enemies in cover and cleansing areas with purifying flame. Many armsmen and pirates favour heavier Mezoa versions copied by heretek armourers in the Expanse. This version has a weaponmounted canister as it allows for faster refuelling and easier use while wearing a void suit if needed.
 
 _Source: RT Core Rulebook, p. 125_
@@ -94,6 +98,8 @@ _Source: RT Core Rulebook, p. 125_
 
 ### Description
 
+#### Only War
+
 The Hades-pattern features a long, narrow barrel and nozzle connected by a sturdy cable to a fuel canister worn on the user’s back. This design grants an increased fuel reserve, while keeping the weapon itself light. This makes the Hades a perfect choice for squads requiring high mobility. The Hades’ simple construction has earned it a reputation for reliability and efficiency, and it is a favourite of many light infantry regiments that prefer the speed it allows to raw killing power.
 
 _Source: OW Hammer of the Emperor, p. 114 (described under “Hades-pattern Mkiii Assault Flamer”)_
@@ -105,6 +111,8 @@ _Source: OW Hammer of the Emperor, p. 114 (described under “Hades-pattern Mkii
 | DH1 The Inquisitor's Handbook (as “Voss Pattern”) | 178 | official | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | [Flame](../qualities/flame-quality.md), [Toxic](../qualities/toxic-quality.md) | 6 kg | 400 | Very Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Flamer)
 

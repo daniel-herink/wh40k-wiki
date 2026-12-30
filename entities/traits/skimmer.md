@@ -3,7 +3,7 @@ title: "Skimmer"
 slug: skimmer
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -26,6 +26,8 @@ Applies to: vehicles.
 | DH2 Core Rulebook | 190 | official |
 
 ## Rules text
+
+### Only War
 
 The following rules apply to Skimmer Vehicles:
 
@@ -56,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 190_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile?
 

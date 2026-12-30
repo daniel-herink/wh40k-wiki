@@ -3,7 +3,7 @@ title: "Missile Launcher"
 slug: missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,6 +44,8 @@ aliases: ["Astartes Missile Launcher (Soundstrike)", "Missile Launcher (Locke)",
 | DH2 Core Rulebook | 153 | official | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Heavy (Launcher)
 
@@ -90,6 +92,8 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ### Description
 
+#### Rogue Trader
+
 Like the grenade launcher, missile launchers fire a variety of explosive rounds at long distances. A missile is fitted with stabilisation and guidance systems to aid in their accuracy, which is excellent at long ranges. Most launchers, like the Locke-pattern, are shoulder mounted tube-like weapons that fire a single round at great accuracy, while the ancient Retobi design holds a huge vertical clip of 5 rounds but is much more awkward to fire and has less precision.
 
 _Source: RT Core Rulebook, p. 126 (described under “Missile Launcher”)_
@@ -105,6 +109,8 @@ _Source: RT Core Rulebook, p. 126 (described under “Missile Launcher”)_
 | RT Core Rulebook | 120 | official | Heavy | 200m | S/–/– | † | † | 5 | 2 Full | † | 35 kg | Rare |
 
 ### Description
+
+#### Rogue Trader
 
 Same text as [Missile Launcher (Locke)](#missile-launcher-locke).
 
@@ -136,9 +142,13 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
 
 _Source: DH1 Errata v3.0, p. 14_
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

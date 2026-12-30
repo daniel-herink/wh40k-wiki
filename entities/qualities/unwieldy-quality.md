@@ -3,7 +3,7 @@ title: "Unwieldy"
 slug: unwieldy-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,6 +32,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 Huge and often top-heavy, Unwieldy weapons are too awkward to be used defensively. Unwieldy weapons cannot be used to Parry.
 
 _Source: DH1 Core Rulebook, p. 131_
@@ -44,7 +46,7 @@ Huge and often top-heavy, Unwieldy weapons are too awkward to be used defensivel
 
 _Source: BC Core Rulebook, p. 153_
 
-### Only War
+### Only War, Dark Heresy (2nd ed.)
 
 Huge and often top-heavy, Unwieldy weapons are too awkward to be used with finesse. Unwieldy weapons cannot be used to Parry or make Lightning Attack Actions.
 

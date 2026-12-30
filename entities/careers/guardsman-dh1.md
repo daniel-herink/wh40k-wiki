@@ -3,7 +3,7 @@ title: "Guardsman (DH1)"
 slug: guardsman-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -414,6 +414,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 GUARDSMAN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Drive (Ground Vehicle) (Ag) or Swim (S) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (Primitive) or Pistol Training (Las) Basic Weapon Training (Las) Basic Weapon Training (Primitive) or Basic Weapon Training (SP)
 

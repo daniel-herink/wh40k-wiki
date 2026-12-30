@@ -3,7 +3,7 @@ title: "Signature Wargear"
 slug: signature-wargear
 type: talent
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [talent, talent-group, line-dw]
 sources:
@@ -27,11 +27,13 @@ aliases: ["Signature Wargear (Hero)", "Signature Wargear (Master)"]
 
 ## Rules text
 
+### Deathwatch – Core Rulebook, p. 127
+
 A tool of war has served the Battle-Brother in countless victories, and is always at his side. Select one item from the Armoury (excluding unusual ammunition) with a [Requisition](../rules/requisition.md#requisition-dw) cost of 20 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. (For example, a Master-Crafted Flamer.) This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any [Renown](../rules/requisition.md#renown-dw) requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Master-Crafted Flamer).
 
 _Source: DW Core Rulebook, p. 127_
 
-### Deathwatch – Core Rulebook: Signature Wargear (Master)
+### Deathwatch – Core Rulebook, p. 127: Signature Wargear (Master)
 
 The Battle-Brother has forged a bond with his chosen tool of war, and can perform impressive feats with it. The maximum Requisition cost of his Signature Wargear increases to 40. (At the time this Talent is purchased, you may choose to apply additional Upgrades to your existing Signature Wargear, or replace the Signature Wargear item with a new item worth up to 40 Requisition.) Choose one applicable effect from the table below and apply it when equipped with the Signature Wargear.
 
@@ -46,7 +48,7 @@ The Battle-Brother has forged a bond with his chosen tool of war, and can perfor
 
 _Source: DW Core Rulebook, p. 127_
 
-### Deathwatch – Core Rulebook: Signature Wargear (Hero)
+### Deathwatch – Core Rulebook, p. 127: Signature Wargear (Hero)
 
 The Battle-Brother has been permanently entrusted with artificer armour, a Space Marine relic, master-crafted weapon, or some other prestigious and rare tool of the Adeptus Astartes. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 70 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Artificer Armour).
 

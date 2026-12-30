@@ -3,7 +3,7 @@ title: "Natural Armour"
 slug: natural-armour
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 This creature has a naturally tough hide or an exoskeleton, affording it some protection against attacks. This Trait always includes a numeric value to indicate how many Armour Points the creature gains to all locations.
 
 _Source: DH1 Core Rulebook, p. 331_
@@ -45,7 +47,7 @@ This creature has a naturally tough hide or an exoskeleton, affording it some pr
 
 _Source: BC Core Rulebook, p. 143_
 
-### Only War
+### Only War, Dark Heresy (2nd ed.)
 
 This creature has a naturally tough hide or an exoskeleton, affording it some protection against attacks. The number in parentheses (X) indicates how many Armour Points the creature gains to all locations. Natural armour stacks with worn armour, but not with the Machine Trait.
 
@@ -56,6 +58,8 @@ Same text in: DH2 Core Rulebook, p. 138.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Natural Armour (page 142): Remove the sentence “This trait does not stack with armour.”
 

@@ -3,7 +3,7 @@ title: "Astartes Lightning Claw"
 slug: astartes-lightning-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Melee"]
 | BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | [Power Field](../qualities/power-field-quality.md), [Proven](../qualities/proven-quality.md) (4), Special | 30 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Simply wearing lightning claws is a statement about the wielder’s expertise in battle. Constantly honed melee prowess and a willingness to sacrifice easy access to ranged weaponry is necessary to utilise these weapons to their full effect. For these reasons, lightning claws are usually seen in the hands of senior assault specialists. A lightning claw is a heavy gauntlet that replaces the normal glove on Astartes power armour. Its extra bulk contains the mechanisms that power four individual power blades, which extend like crackling talons from the back of the hand. While the lethal design of these weapons is enough to ensure they can shear through armour nearly as easily as flesh, when used as a pair by an accomplished close combatant, they become pure instruments of death. Lightning claws do an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of lightning claws, they instead do 2 additional points of Damage per degree of success. The blades on lightning claws may be sheathed or unsheathed as a Ready action, but their bulk makes it impossible to effectively use ranged weapons of any class other than Thrown in the applicable hand(s) even when the blades are retracted. In addition, the poor manual dexterity penalty increases to –20. When Requisitioning a pair of lightning claws for one character, the Requisition needed for the second claw is halved.
 
@@ -54,6 +56,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

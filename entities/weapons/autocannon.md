@@ -3,7 +3,7 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -42,13 +42,15 @@ aliases: ["M34 Autocannon"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Heavy (SP)
 
 An autocannon is a very brutal weapon, noisy and hard to control in action, and requires a team of two operators (firer and loader) for effective use. Autocannons use cased, explosive shells fired at a high rate to destroy their target. On the battlefield they provide excellent infantry support.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176_
 
-#### Rogue Trader
+#### Rogue Trader – Faith and Coin
 
 Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective antiinfantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
 
@@ -75,6 +77,8 @@ _Source: RT The Fringe is Yours, p. 98 (fan)_
 
 ### Description
 
+#### Black Crusade, Only War
+
 An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon that uses dense solid shells to punch through armour. Though unable to fully penetrate the ceramite of Space Marine power armour, they decimate light to medium vehicles and see widespread use in the Imperial Guard and many renegade armies. The M34 autocannon is an older version of a common Imperial Guard pattern in the Jericho Reach, and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move and set up.
 
 _Source: BC Core Rulebook, p. 157_
@@ -86,6 +90,8 @@ Same text in: OW Core Rulebook p. 179.
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
 

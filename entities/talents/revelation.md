@@ -3,7 +3,7 @@ title: "Revelation"
 slug: revelation
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 109 | official | Pure Faith, Mental Calm |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Free the mind from doubt, fear, and darkness! Look to the light of the God-Emperor and let his divine presence remind you of your purpose—you are the faithful of the Imperium and you cannot falter in the face of its foes. This Talent allows the faithful to free his mind, or that of his allies from the grip of fear or the insidious powers of the psyker, restoring them to clarity and control.
 

@@ -3,7 +3,7 @@ title: "Volkite Culverin"
 slug: volkite-culverin
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 129 | fan | – | Heavy | 280m | S/2/4 | 2d10+9E | 4 | 40 | 5 Full | [Deflagrate](../qualities/deflagrate-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Volkite Weapons are martian deathrays. They fire a red beam that, upon contact with an enemy, superheats them like a microwave, resulting in a wetsounding pop. Remember the Expander from Duke Nukem 3D?
 

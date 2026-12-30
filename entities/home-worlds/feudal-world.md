@@ -3,7 +3,7 @@ title: "Feudal World"
 slug: feudal-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:
@@ -230,6 +230,8 @@ _Source: DH2 Enemies Within, p. 81_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 Fealty (Feudal World) (page 38): The Fealty ability for Feudal World characters ends with the sentence “Feudal world characters gain the Champion or Double Team Talent.” This sentence should instead read “Feudal world characters gain the Double Team or Duelist Talent.” The Duelist Talent is found on page 98.
 

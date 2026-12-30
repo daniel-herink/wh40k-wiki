@@ -3,7 +3,7 @@ title: "Imperial Commander"
 slug: imperial-commander
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 105 | official | 3 | Fellowship 45, Willpower 40 | Fellowship, Leadership |
 
 ## Rules text
+
+### Only War
 
 Through long experience and service, some men become adopted as brothers-in-arms by every group they serve with, from abhumans to the Adeptus Terra. These paragons of duty are able to command unquestioning attention and obedience from any soldier in the Imperial war machine. They do not do so out of any greater authority than usual, but by their shared bonds of service.
 

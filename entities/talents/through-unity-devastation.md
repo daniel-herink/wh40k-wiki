@@ -3,7 +3,7 @@ title: "Through Unity, Devastation"
 slug: through-unity-devastation
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 11 | official | Ballistic Skill 45, Furious Fusillade, Command +20 |
 
 ## Rules text
+
+### Rogue Trader
 
 A wise Tau commander knows the value of directing all available fire on a single high-value target and can discern how to strategically rip apart even massive foes with concentrated volleys.
 

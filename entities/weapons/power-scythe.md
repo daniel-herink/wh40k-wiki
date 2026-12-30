@@ -3,7 +3,7 @@ title: "Power Scythe"
 slug: power-scythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Black Crusade
+
 An early weapon that seemed to disappear during the Crusades, the power scythe never established itself and was finally discontinued by Munitorum decree in M34. It still remains popular with the eternal legions and their human allies however, especially for those who follow Father Nurgle. It has a farther reach than many power weapons, and the long blade can cut a swath of deadly energy across several foes in one arc. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a two-handed melee weapon.
 
 _Source: BC Core Rulebook, p. 166 (described under “Power Scythe (Human and Legion)”)_
@@ -35,6 +37,8 @@ _Source: BC Core Rulebook, p. 166 (described under “Power Scythe (Human and Le
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Power Scythe (page 165): Both Humans and Chaos Space Marines can use this weapon. Remove “Human and Legion” from the weapon’s title and the sentence “The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons” from its description.
 

@@ -3,7 +3,7 @@ title: "Gift of Chaos"
 slug: gift-of-chaos
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
@@ -41,6 +41,8 @@ _Source: BC Core Rulebook, p. 215_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 **Question:** If the psychic power Gift of Chaos (which can make a target gain a Gift of the Gods mutation) or some other Psychic Power or effect is used on a fellow Heretic, can the Heretic then use [Infamy](../rules/infamy.md#infamy-bc) to adjust the roll for his new Gift should he gain one?
 

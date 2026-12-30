@@ -3,7 +3,7 @@ title: "Disintegrator (Tau Battlesuit)"
 slug: disintegrator-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -30,6 +30,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Dark Eldar have refined plasma weaponry to an art, and while the Disintegrator lacks the stopping power of other plasma weapons, its rate of fire and penetration make it a superb weapon. Adapting it for Battlesuit mounting proved no trouble at all.
 

@@ -3,7 +3,7 @@ title: "Signalling Device"
 slug: signalling-device
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | OW Hammer of the Emperor | 114 | official | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 1 | Full | [Flame](../qualities/flame-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Reliable](../qualities/reliable-quality.md) | 2 kg | Common |
 
 ## Description
+
+### Only War
 
 Designed to be easily operated without any specialised training, the MkII Emergency Signalling Device resembles a bulky, breach-loaded pistol with a wide, tube-like barrel. The only approved use of the device involves pointing it toward the sky and pulling the trigger, which fires a brightly coloured incandescent projectile. The projectile utilises a self-sustaining exothermic chymical compound provided by the Adeptus Mechanicus, producing a bright light source suspended in the air for many moments, easily visible at night or in similar conditions. The strange alchemy involved ensures that it burns in most environments, even when submerged under water. In a true emergency, many Guardsmen have found the signalling device to be an adequate, if inaccurate, weapon. While some regiments include the signalling device in their basic kit, many others have lost this privilege due to rampant misuse.
 

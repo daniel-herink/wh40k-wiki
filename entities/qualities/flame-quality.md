@@ -3,7 +3,7 @@ title: "Flame"
 slug: flame-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -34,6 +34,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 146 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Flame weapons project a cone of flame out to the range of the weapon. Unlike other weapons, flamers have just one range, and when fired, cast fiery death out to this distance. The wielder does not need to Test Ballistic Skill; he simply fires the weapon. All creatures in the flame’s path, a cone-shaped area extending in a 30 degree arc from the firer out to the weapon’s range, must make an Agility Test or be struck by the flames and take damage normally. If they take damage, they must succeed on a second Agility Test or be set on fire. Cover does not protect characters from attacks made by Flame weapons.
 
@@ -74,6 +76,8 @@ _Source: DH2 Core Rulebook, p. 146_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of the Flame quality on page 128 should include the addition: “Normally when a weapon is fired without the appropriate talent or a heavy weapon is fired without bracing, the wielder suffers a –20 or –30 BS penalty respectively. As Flame weapons do not use BS, instead of a –20/–30 to the attack roll, anyone in the area of effect of the flames gains a +20/+30 bonus to their Agility Test to avoid damage.”
 

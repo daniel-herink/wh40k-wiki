@@ -3,7 +3,7 @@ title: "Soul Decay"
 slug: soul-decay
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 105 | official | Pure Faith, Burden of Guilt |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The wicked and the corrupt will rot in the sight of the Emperor’s faithful, His divine light turning their dark hearts to acid in their chests and burning them with their sin. This Talent turns a creature’s corruption inwards, wracking its body with pain and burning its flesh as its evil is reflected back upon it by the blessed presence of the Emperor’s chosen.
 

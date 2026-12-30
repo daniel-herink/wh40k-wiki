@@ -3,7 +3,7 @@ title: "Astartes Bolt Pistol"
 slug: astartes-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -28,6 +28,8 @@ class: ["Pistol"]
 | BC Core Rulebook (as “Legion Bolt Pistol”) | 155 | official | Pistol | 30m | S/2/– | 1d10+9X | 4 | 8 | Full | [Tearing](../qualities/tearing-quality.md) | 5.5 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 As destructive as its full-size counterpart, a bolt pistol’s primary drawbacks are its smaller clip and slower rate of fire. However, they are ideal for Devastator units needing to take down an enemy at close quarters and for Assault specialists needing a vehicle for the Deathwatch’s many special bolt types.
 
@@ -72,6 +74,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Pity the Weak"
 slug: pity-the-weak
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [talent, line-rt, line-bc]
 sources:
@@ -23,6 +23,8 @@ sources:
 | BC Tome of Excess | 66 | official | 1 | Strength 35, Willpower 35 |
 
 ## Rules text
+
+### Rogue Trader
 
 Despised are the weak, for they cannot stand alone against the mighty. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and [Intimidation](../skills/intimidate-skill.md) Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than his own, or whose Profit Factor or apparent social status is beneath his own. Unfortunately, the character also has trouble hiding his contempt for such people, and suffers a –10 to [Charm](../skills/charm-skill.md) Skill Tests when dealing with these individuals.
 

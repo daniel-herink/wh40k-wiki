@@ -3,7 +3,7 @@ title: "Touch of Madness"
 slug: touch-of-madness
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Touch of Madness on page 168 should have the first sentence of its description replaced with: “You reach into the mind of a target within range and force the target to experience images of utter insanity.”
 

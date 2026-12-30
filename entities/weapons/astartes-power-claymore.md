@@ -3,7 +3,7 @@ title: "Astartes Power Claymore"
 slug: astartes-power-claymore
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 These massive, two-handed swords are nearly as long as an average Space Marine is tall, and are extremely devastating in the right hands. These weapons are fit more for open field combat and are woefully ineffective in tight quarters.
 
 _Source: DW Rites of Battle, p. 140_
@@ -39,6 +41,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

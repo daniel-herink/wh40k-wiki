@@ -3,7 +3,7 @@ title: "Lathe-class Monitor-Cruiser"
 slug: lathe-class-monitor-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-hull, light-cruiser, line-rt]
 sources:
@@ -45,6 +45,8 @@ _Source: RT Into the Storm, p. 153–154_
 **What changes:**
 
 - Weapon capacity: Dorsal 1, Prow 1, Port 1, Starboard 1 → Prow 1, Port 1, Starboard 1
+
+### Rogue Trader – Living Errata v1.4
 
 Lathe-class Monitor Cruiser (page 153): The Latheclass Monitor Cruiser is listed as having one Dorsal Weapon Capacity Slot. This is incorrect. The correct listing is “Prow 1, Port 1, Starboard 1.”
 

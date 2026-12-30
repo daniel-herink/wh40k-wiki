@@ -3,7 +3,7 @@ title: "Supreme Telepath"
 slug: supreme-telepath
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 37 | official | 3 | Fellowship 40, Willpower 50 | Fellowship |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Astropath is a potent psyker and master of mental powers. When turning his psychic gift to the art of telepathy, the Astropath can push his powers beyond their limits, saved from danger by his bond with the Emperor.
 

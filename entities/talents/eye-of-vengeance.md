@@ -3,7 +3,7 @@ title: "Eye of Vengeance"
 slug: eye-of-vengeance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -26,11 +26,13 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 The Battle-Brother can focus his intent on where it is likely to do most Damage to his enemy and then strike the target down with a single shot. The Battle-Brother may declare that he is using this Talent before he makes a single ranged attack. If the attack hits, it ignores an additional point of armour per Degree of Success. If a 10 is rolled for Damage, it automatically triggers [Righteous Fury](../rules/attacks.md) without the need for another Ballistic Skill Test (see Righteous Fury on page 245 in Chapter VIII: Combat). This Talent may not be used in conjunction with Blast weapons, Semi or Full-Auto Bursts, or Flame weapons. It may, however, be used in conjunction with accurate weapons and in conjunction with making Called Shots and taking Aim Actions.
 
 _Source: DW Core Rulebook, p. 118_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character can focus his intent on where it is likely to do most damage to his enemy and then strike them down with a single shot. Before making a Standard Attack ranged attack action, the character may spend an Infamy Point. If he does so, his attack deals +X Damage and gains +X Pen, where X equals the number of Degrees of Success scored on the attack roll.
 

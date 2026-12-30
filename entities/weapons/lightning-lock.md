@@ -3,7 +3,7 @@ title: "Lightning Lock"
 slug: lightning-lock
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Moirax"]
 | RT The Fringe is Yours | 96 | fan | – | Moirax | 250m | S/-/- | 2d10+10E | 4 | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Blast](../qualities/blast-quality.md) (5), [Devastating](../qualities/devastating-quality.md) (2), [Tesla](../qualities/tesla-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 A smaller version of the Lightning Cannon mounted on the Knight Magaera, the Lightning Lock saturates an area with electromagnetic blasts, the actinic energies of the Motive Force manifest arcing to targets nearby.
 

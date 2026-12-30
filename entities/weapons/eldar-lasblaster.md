@@ -3,7 +3,7 @@ title: "Eldar Lasblaster"
 slug: eldar-lasblaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Eldar Character Guide | 54 | fan | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | [Reliable](../qualities/reliable-quality.md) | 3.5 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 The Eldar are masters of laser weapons, and use a variety of elegant and lethal light-based devices. Their Lasblasters can release a fury of laser strikes at medium ranges, easily outperforming even the most advanced Imperial las weapons. Eldar take particular pride in their ability to use these powerful laser devices, signifying to all their control over light itself.
 

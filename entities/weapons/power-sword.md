@@ -3,7 +3,7 @@ title: "Power Sword"
 slug: power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -36,6 +36,8 @@ aliases: ["Power Sword (Mordian)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Power swords are rare and valuable weapons within the Imperium, often being passed down through generations as valued family heirlooms. In addition to being a potent status symbol, a power sword is also utterly deadly in the hands of a skilled swordsman.
 
 _Source: DH1 Core Rulebook, p. 141_
@@ -59,6 +61,8 @@ _Source: DH2 Core Rulebook, p. 162_
 | RT Core Rulebook | 132 | official | Melee | — | 1d10+5 E | 5 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Very Rare |
 
 ### Description
+
+#### Rogue Trader
 
 Power swords are elite weapons and a sure sign of high status in the Imperium; many captains favour them as a prestige item to impress crewmen and enemies alike. Like a common sword, they allow the user greater attack options and defensive responses than many weapons. Entire specialised styles of combat have been designed around the expansive number of variants found across the galaxy and beyond. The Mordian variant is designed to support a defensive parry, with a lighter weight and thinner, two sided blade. The Mordian-pattern’s distinctive styling adds an additional +5 bonus to parry for a total of +15.
 

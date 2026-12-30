@@ -3,7 +3,7 @@ title: "Force Shards"
 slug: force-shards
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, telekinesis, line-rt]
 sources:
@@ -38,6 +38,8 @@ _Source: RT Core Rulebook, p. 173_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Force Shards (page 172): The sentence saying “When activated, the psyker brings a number of force shards into existence equal to his Willpower Bonus” should change to “When activated, the psyker brings a number of force shards into existence equal to his effective Psy Rating.” Also, the sentence “The force shards can be launched singly or as a group at ranged targets. The psyker makes a Ballistic Skill Test to hit the target and deals 1d10 Rending Damage with a bonus of +1 per Psy Rating...” should change to “The force shards can be launched at targets as a ranged attack in subsequent turns. The psyker makes a Challenging (+0) Willpower Test to hit the target. On a success he hits with one force shard, plus one additional hit per degree of success, to a maximum number of hits equal to the number of force shards. Each shard deals 1d10 Rending Damage with a bonus of +2 Damage per Psy Rating and a Penetration equal to the Psy Rating used in the Technique. The shards may hit any number of targets within two metres of the primary target. This attack can be dodged in the same manner as any other ranged attack.”
 

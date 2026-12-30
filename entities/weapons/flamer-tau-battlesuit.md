@@ -3,7 +3,7 @@ title: "Flamer (Tau Battlesuit)"
 slug: flamer-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -32,6 +32,8 @@ class: ["Basic", "Crisis"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Twilight Crusade
 
 Whether by coincidence or the truth of its design, the flame-weapons used by the Tau Empire function similarly to the flame-weapons of the Imperium of Man. Essentially a simple mechanism for projecting an ignition fuel, this weapon is mostly used for close-order anti-personnel support.
 

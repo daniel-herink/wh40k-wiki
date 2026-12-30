@@ -3,7 +3,7 @@ title: "Feral World"
 slug: feral-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow, dh2]
 tags: [home-world, line-dh1, line-ow, line-dh2]
 sources:
@@ -369,6 +369,8 @@ _Source: DH2 Enemies Without, p. 87_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Would unarmed attacks, natural weapons that could result from mutations, or unpowered high-tech weapons (like a switched off chainsword) benefit from the Feral World The Old Ways bonus (page 32)? What about ranged weapons?
 

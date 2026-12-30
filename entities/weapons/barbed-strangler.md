@@ -3,7 +3,7 @@ title: "Barbed Strangler"
 slug: barbed-strangler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Deathwatch
+
 The Barbed Strangler shoots a seed pod the size of a man’s fist using muscle contraction along the fleshy barrel of the weapon. Upon impact, the strangler seed-pod grows to maturity in seconds, sending out hooked tendrils to bind and tear at its prey. The Stranglethorn Cannon is a more potent species of Barbed Strangler that shoots seed pods that spawn deadlier and more aggressive tendrils.
 
 _Source: DW Core Rulebook, p. 373 (described under “Barbed Strangler and Stranglethorn Cannon”)_
@@ -31,6 +33,8 @@ _Source: DW Core Rulebook, p. 373 (described under “Barbed Strangler and Stran
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

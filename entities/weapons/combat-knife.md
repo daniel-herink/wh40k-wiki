@@ -3,7 +3,7 @@ title: "Combat Knife"
 slug: combat-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 181 | official | Melee | — | 1d5+3 R | 0 | [Primitive](../qualities/primitive-quality.md) | 0.8 kg | 40 | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

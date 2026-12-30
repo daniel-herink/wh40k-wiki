@@ -3,7 +3,7 @@ title: "Xenos Hides"
 slug: xenos-hides
 type: armour
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc]
 sources:
@@ -22,6 +22,8 @@ aliases: ["Xeno Hides"]
 | BC Core Rulebook | 175 | official | Arms, Body | 6 | 9.5 kg | — | Rare |
 
 ## Description
+
+### Black Crusade
 
 The galaxy teems with beasts as-yet uncatalogued by mankind, who have surrendered their shells, pelts, and skins to create crude but effective protections. Chitin harder than steel, fur that can rip flesh, serrated quills, tanned leathers that resist the sharpest blade—all these and more can be found in a limitless galaxy once the mind is open enough to search beyond the shackles of Imperial life.
 

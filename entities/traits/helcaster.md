@@ -3,7 +3,7 @@ title: "Helcaster"
 slug: helcaster
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Flooding the mind with garbled promises of power, a Helcaster distracts and befuddles all around it.
 

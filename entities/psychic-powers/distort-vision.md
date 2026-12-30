@@ -3,7 +3,7 @@ title: "Distort Vision"
 slug: distort-vision
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 4_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Distort Vision on page 166 should have its description changed to: “With this power your physical form distorts and you almost fade from view. Your precise location becomes extremely difficult to discern, and until the start of your next turn all attacks against you suffer a –30 penalty to hit. Characters with the Blind Fighting Talent only suffer a –10 penalty. A successful Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) Test removes this penalty for the attacker. Sensory equipment based on standard optical sensors are fooled by this power; ones that read thermal patterns, use motion sensors, or rely on some other form of detection are not. Creatures and sensors that do not rely on sight are not affected by this power.”
 

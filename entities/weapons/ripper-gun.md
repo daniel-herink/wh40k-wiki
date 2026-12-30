@@ -3,7 +3,7 @@ title: "Ripper Gun"
 slug: ripper-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Exotic", "Heavy"]
 | DH1 Humanity's Shield (5-6-17) | 59 | fan | Exotic | 30m | S/-/6 | 1d10+8I | 0 | 48 | 2 Full | [Scatter](../qualities/scatter-quality.md) | 35 kg | 500 | Common |
 
 ## Description
+
+### Only War
 
 Designed to accommodate the primitive nature and vast strength of an Ogryn, the ripper gun is a massive combat shotgun. The substantial drum feed mechanism of these fully automatic shotguns is designed to provide enough ammunition to entertain the Ogryns as they charge towards their foes. Its firing mechanism is limited so that the user may not fire off the entire clip in a single burst—something that Ogryns are otherwise prone to due. Ripper guns are also designed to function effectively as Ogryn melee weapons. In close combat, a ripper gun counts as a warhammer (see page 187).
 

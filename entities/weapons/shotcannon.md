@@ -3,7 +3,7 @@ title: "Shotcannon"
 slug: shotcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -24,6 +24,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Dark Heresy (1st ed.)
+
 **Class:** Heavy (SP)
 
 Shotcannons can lay waste to hordes of attackers in the confined spaces of a shipboard action and a close-range hit from one can literally explode a man into a spray of shredded clothing and flesh. These huge weapons generate a fearsome recoil when fired and must be securely mounted or fired from a braced position to be effectively used (-30 to hit otherwise).
@@ -33,6 +35,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Naval Shotcan
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Shotcannon on page 161 has been renamed the Naval Shotcannon and now bears the following description: “Shotcannons can lay waste to hordes of attackers in the confined spaces of a shipboard action and a close-range hit from one can literally explode a man into a spray of shredded clothing and flesh. These huge weapons generate a fearsome recoil when fired and must be securely mounted or fired from a braced position to be effectively used (–30 to hit otherwise).”
 

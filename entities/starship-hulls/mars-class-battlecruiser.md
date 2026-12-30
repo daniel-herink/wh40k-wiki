@@ -3,7 +3,7 @@ title: "Mars-class Battlecruiser"
 slug: mars-class-battlecruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-hull, battlecruiser, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT Battlefleet Koronus, p. 23_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Mars-class Battlecruiser (page 22): The Carrier ability should specify that the Jovian-class Launch Bay Components are Landing Bays.
 

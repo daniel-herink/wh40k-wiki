@@ -3,7 +3,7 @@ title: "Heavy Aspect Armor"
 slug: heavy-aspect-armor
 type: armour
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 88 | fan | All | 8 | Near Unique |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 Heavier armor for heavier Aspect Warriors, this armor is equivalent to Imperial Power Armor, though not bulky or loud in the slightest. Made of reinforced psychoreactive wraithbone, Heavy Aspect Armor negates penalties to Silent Move and Concealment.
 

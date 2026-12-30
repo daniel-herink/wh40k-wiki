@@ -3,7 +3,7 @@ title: "Autopistol"
 slug: autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -49,6 +49,8 @@ aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Compact and rapid-firing, autopistols are favourites of gangers and outlaws.
 
 _Source: DH1 Core Rulebook, p. 133_
@@ -91,6 +93,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Pistol (SP)
 
 Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.
@@ -100,6 +104,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Orthlack Mark
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

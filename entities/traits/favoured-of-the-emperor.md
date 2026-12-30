@@ -3,7 +3,7 @@ title: "Favoured of the Emperor"
 slug: favoured-of-the-emperor
 type: trait
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, ascended-trait, line-dh1]
 sources:
@@ -23,6 +23,8 @@ Ascended Trait of: [Palatine](../careers/palatine-dh1.md) (automatic), [Hieropha
 | DH1 Ascension | 64 | official | Hierophant |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Heresy Begets Retribution (Ascension and Blood of Martyrs Companion)
 
 **Palatine:** Such is the power of her faith that a Palatine does not suffer the warp’s foul taint. She is immune to the effects of any Corruption Points she accumulates. In addition, she reduces any Corruption or Insanity Points she gains by her Willpower Bonus to a minimum of 1. When a Palatine reaches 100 Corruption Points, the character must be retired. It is up to the GM to decide how this process happens, but self-martyrdom is an option many Palatines seek.
 

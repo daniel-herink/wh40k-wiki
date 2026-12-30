@@ -3,7 +3,7 @@ title: "Non-Imperial"
 slug: non-imperial
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [trait, creature-trait, line-dh1, line-rt]
 sources:
@@ -27,6 +27,8 @@ sources:
 | RT The Fringe is Yours | 5 | fan |
 
 ## Rules text
+
+### Rogue Trader
 
 This character was not raised among humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of Mankind are unfamiliar and alien to characters with this trait.
 

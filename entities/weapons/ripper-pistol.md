@@ -3,7 +3,7 @@ title: "Ripper Pistol"
 slug: ripper-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Pistol"]
 | OW Hammer of the Emperor | 112 | official | Pistol | 30m | S/2/– | 1d10+3 I | 5 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) (2) | 4 kg | Extremely Rare |
 
 ## Description
+
+### Rogue Trader
 
 The favoured personal weapon of those who venture into hostile jungle planets and Death Worlds, this modified auto-pistol fires specially designed armour-piercing rounds containing a vicious cocktail of venomous chemicals. It is designed so that if the vicious impact of the bullet doesn’t kill the target, the poisons flooding into its bloodstream will, and thus can bring down the largest opponents in a single shot. Often, they are the final word in terminal close encounters. As this weapon is designed to be used with a specific type of ammunition, it may not be equipped with any unusual ammo.
 

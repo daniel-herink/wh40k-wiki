@@ -3,7 +3,7 @@ title: "Ceremonial Sword"
 slug: ceremonial-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 Dark Angels frequently carry swords with winged hilts in echo of their Chapter symbol. These weapons are used more in ceremony than in combat, but they are perfectly functional weapons should the Battle-Brother have reason to draw one. They are carried either in addition to, or in lieu of, a combat knife depending on the individual’s preferences. The statistics for this weapon can be found in Table 5–8.
 
 _Source: DW Core Rulebook, p. 171 (described under “Ceremonial Sword (Dark Angels)”)_
@@ -40,6 +42,8 @@ _Source: DW Core Rulebook, p. 171 (described under “Ceremonial Sword (Dark Ang
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

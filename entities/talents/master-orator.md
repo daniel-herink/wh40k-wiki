@@ -3,7 +3,7 @@ title: "Master Orator"
 slug: master-orator
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -25,6 +25,8 @@ sources:
 | OW Core Rulebook | 149 | official | 3 | Inspire Wrath | Fellowship, Leadership |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are skilled at speaking to large audiences. Your Fellowship Tests and Fellowship-based Skill Tests can affect 10 times the normal number of people.
 

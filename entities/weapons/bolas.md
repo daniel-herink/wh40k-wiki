@@ -3,7 +3,7 @@ title: "Bolas"
 slug: bolas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -26,6 +26,8 @@ class: ["Thrown"]
 | DH2 Core Rulebook | 153 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | [Inaccurate](../qualities/inaccurate-quality.md), [Snare](../qualities/snare-quality.md) (1) | 1.5 kg | — | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 Bolas are normally non-lethal and as such can be seen employed by bounty hunters or local law enforcement members, where the swirling balls (some styles use up to eight of these dense objects) can entangle a target with heavy cords or wire.
 

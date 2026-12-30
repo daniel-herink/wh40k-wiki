@@ -3,7 +3,7 @@ title: "Hefty"
 slug: hefty-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [quality, weapon-quality, line-dh1, fan-made]
 authority: fan
@@ -26,6 +26,8 @@ Quality of: weapons.
 | DH1 Bolters v2.2 | 14 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Las Weapons (fan)
 
 Firing the weapon imposes -10BS unless the wielder has SB4+, Bulging biceps, or is wearing recoil gloves or power armour, or the weapon is braced (p127).
 

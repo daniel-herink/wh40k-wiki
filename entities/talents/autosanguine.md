@@ -3,7 +3,7 @@ title: "Autosanguine"
 slug: autosanguine
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 114 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Ancient and blessed technology filters your blood. Handed down from generations past, your implants repair minor injuries. For the purposes of healing, you are always considered to be Lightly Wounded. In addition, you naturally heal at an increased rate, removing 2 points of Damage each day. Your autosanguinators also sooth the minor pains and sores caused by the blessed metal of your implants pressing upon your weak flesh. This has no game effect, but does make you slightly less irritable than before.
 

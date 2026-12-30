@@ -3,7 +3,7 @@ title: "Wal'ther PPK"
 slug: walther-ppk
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Pistol"]
 | RT Fear and Loathing 1.5.2 | 74 | fan | Pistol | 40m | S/2/- | 2d10+1E | 4 | 8 | Half | Compact, [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | Very Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 A more compact model of the common Pulse Pistol, refined for special operations Detachment usage.
 

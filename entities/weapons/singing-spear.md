@@ -3,7 +3,7 @@ title: "Singing Spear"
 slug: singing-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee", "Melee\u2020\u2020", "Thrown", "Thrown\u2020\u2020"]
 | RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | — | — | 1d10+5R | 5 | — | — | [Power Field](../qualities/power-field-quality.md), [Witch Edge](../qualities/witch-edge-quality.md) | — | – |
 
 ## Description
+
+### Rogue Trader – The Navis Primer
 
 Singing spears are weapons that are related to the witchblades wielded by Farseers and Warlocks that take the form of a long spear, thus providing greater striking range and penetrating power. They are also known for their odd property of returning to the user’s hands when called. This quality is particularly useful for Farseers and Warlocks who hurl their spears in battle, and often catches foes flat-footed. Once per Round, as a Free Action, the weapon’s user may recall it to himself from anywhere within a number of metres equal to five times his Psy Rating, at which point it flies back to him and comes to rest gently in his hand (if he does not have a Psy Rating, he simply cannot perform this action). The weapon will automatically dislodge itself from any objects or individuals in which it is embedded. A creature that is actively attempting to hold on to the weapon must make a Very Hard (–30) Strength Test; if it succeeds, then it, too, is dragged back to the psyker along with the Singing Spear.
 

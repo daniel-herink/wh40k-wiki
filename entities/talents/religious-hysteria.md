@@ -3,7 +3,7 @@ title: "Religious Hysteria"
 slug: religious-hysteria
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 112 | official | Pure Faith, Righteous Frenzy |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Together the faithful are unstoppable. We are the teeming billions of humanity, the God-Emperor’s faithful and his devoted servants. Our power lives on the lips of the devout and spreads like fire through the air on the strength of our words. This ability starts a chain of religious hysteria which spreads through the minds of citizens and can turn a crowd of sullen hab workers into a raging mob of religious zealots ready to tear the throats from the unrighteous.
 

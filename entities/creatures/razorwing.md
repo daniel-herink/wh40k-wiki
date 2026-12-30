@@ -3,7 +3,7 @@ title: "Razorwing"
 slug: razorwing
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -129,6 +129,8 @@ _Source: RT The Soul Reaver, p. 135–136_
 - Wings, Damage: 1d10+3 → 1d10+2
 - Wings, Pen: 0 → 3
 - Wings, Special: Razor Sharp, Tearing → Razor Sharp
+
+### Rogue Trader – Living Errata v1.4
 
 Razorwing (page 21): The Razorwing’s melee attack for its Wings should be listed as: “(1d10+2; Pen 3; Razor Sharp).”
 

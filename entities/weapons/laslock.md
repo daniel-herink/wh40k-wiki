@@ -3,7 +3,7 @@ title: "Laslock"
 slug: laslock
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | RT The Fringe is Yours | 129 | fan | – | Basic | 60m | S/-/- | 1d10+6E | 2 | – | – | Integrated | — | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Las)
 

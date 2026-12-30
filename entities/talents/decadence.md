@@ -3,7 +3,7 @@ title: "Decadence"
 slug: decadence
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Core Rulebook | 97 | official | Toughness 30 |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Either through mental and physical conditioning or long years of abuse, your body has built up a tolerance to chemicals. When drinking alcohol or similar beverages, you do not pass out until you have failed a number of Toughness Tests equal to twice your Toughness Bonus. You also gain a +10 bonus to tests made to continue using drugs within 24 hours.
 

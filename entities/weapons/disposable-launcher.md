@@ -3,7 +3,7 @@ title: "Disposable Launcher"
 slug: disposable-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -27,6 +27,8 @@ class: ["Heavy"]
 | RT Into the Storm | 114 | official | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Launcher)
 
@@ -55,6 +57,8 @@ _Source: RT Into the Storm, p. 116_
 **What changes:**
 
 - Class: Heavy → Basic
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Disposable Grenade Launcher on page 174 should have its entry replaced in full with the following:
 

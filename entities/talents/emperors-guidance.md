@@ -3,7 +3,7 @@ title: "Emperor's Guidance"
 slug: emperors-guidance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 40 | official | 2 | Insanity 25, Furious Zeal | Willpower, Offence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Battle Sister beseeches the Emperor to guide her strikes, finding the gap in even the strongest of armour. With a mighty blow, she lashes out to smite her enemy.
 

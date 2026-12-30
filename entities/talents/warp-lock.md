@@ -3,7 +3,7 @@ title: "Warp Lock"
 slug: warp-lock
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [talent, line-bc, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ sources:
 
 ## Rules text
 
+### Black Crusade
+
 The character has learned to swiftly cut himself off from the warp to protect himself from harm and cocoon his mind against the worst of its effects. Once per game session the character may ignore a [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md) result he has rolled (including a result which would indicate rolling on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md) Table) completely negating its effects. Such rapid dislocation from the warp is stressful and traumatic to the character’s mind, however, and he suffers 1d5 Damage (not reduced by armour or Toughness) as a result, and may not make any [Focus Power Tests](../psychic-rules/using-psychic-powers.md) or sustain other Psychic Powers until the beginning of his next Turn.
 
 _Source: BC Core Rulebook, p. 134_
@@ -46,6 +48,8 @@ _Source: DH2 Core Rulebook, p. 134_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** When a character uses the Warp Lock talent (page 133), does this negate the effects of the psychic power as well as allowing the user to ignore the result from rolling on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md)?
 

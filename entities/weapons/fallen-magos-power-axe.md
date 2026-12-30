@@ -3,7 +3,7 @@ title: "Fallen Magos Power Axe"
 slug: fallen-magos-power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 2d10+4 E | 6 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 9 kg | Extremely Rare |
 
 ## Description
+
+### Black Crusade
 
 Those Tech-priests who renounce the False Omnissiah sometimes keep their Cult Mechanicus Power Axes, but transform them into even more powerful weapons as a sign of their proper allegiance. These axes count as containing a combi-tool. The user may also attempt to corrupt Imperial technologies and their Machine Spirits while interfacing with them on a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test, rendering them damaged and unusable except by fellow Hereteks. This is a two-handed melee weapon.
 

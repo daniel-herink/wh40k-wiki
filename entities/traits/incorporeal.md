@@ -3,7 +3,7 @@ title: "Incorporeal"
 slug: incorporeal
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Deathwatch
+
 Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on [Concealment](../skills/concealment-skill.md) Tests when hiding inside something. If it so wishes, it may become completely silent, automatically passing any [Silent Move](../skills/silent-move-skill.md) Tests that it is required to make.
 
 An incorporeal creature is also immune to normal weapons— they simply pass through its body as if it wasn’t there. Daemons, Psychic Powers, warp creatures, other incorporeal creatures and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world and thus can’t damage nonincorporeal opponents unless it has a suitable special ability or Talent. Creatures with the Incorporeal trait can Damage other creatures with the Incorporeal trait normally.
@@ -46,7 +48,7 @@ Incorporeal creatures are insubstantial and weightless, able to pass through sol
 
 _Source: RT Core Rulebook, p. 365_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on [Stealth](../skills/stealth-skill.md) Tests due to their ability to merge with objects and the fact they make practically no sounds when they move. Incorporeal creatures gain the Hoverer (6) trait. An incorporeal creature is also immune to normal weapons—they simply pass through its body as if it wasn’t there. Daemons, psychic powers, warp creatures, other incorporeal creatures, and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world, and thus can’t Damage non-incorporeal opponents unless it has a suitable special ability or Talent. Creatures with the Incorporeal trait can Damage other creatures with the Incorporeal trait normally. Certain devices can keep an incorporeal creature at bay, most notably the Gellar Field of a spaceship. Creatures with this trait cannot pass through such a field.
 

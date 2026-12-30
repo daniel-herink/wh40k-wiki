@@ -3,7 +3,7 @@ title: "Penetrating Blade"
 slug: penetrating-blade
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 67 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 By exploiting the weaknesses her enemies show, the Succubus proves she was the correct one in the argument. The Succubus adds her Perception bonus to Melee Weapon Penetration. This bonus is factored in AFTER any Razor Sharp or other penetration-altering effects.
 

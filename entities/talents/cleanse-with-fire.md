@@ -3,7 +3,7 @@ title: "Cleanse with Fire"
 slug: cleanse-with-fire
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 39 | official | 2 | Ballistic Skill 40 | Willpower, Offence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 It is the charge of the Adepta Sororitas to scourge the wicked, and some take to this task with a terrifying efficacy, charring their heretical enemies with deadly flame weapons and scattering the ash underfoot.
 

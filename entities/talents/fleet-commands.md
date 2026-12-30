@@ -3,7 +3,7 @@ title: "Fleet Commands"
 slug: fleet-commands
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 58 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 By analyzing the situation of his fleet and the condition of the enemy, the Kor’o Supreme Admiral issues precise commands to his fleet, pushing them beyond their limits to victory. At the beginning of a Space Combat Round, the Kor’o Supreme Admiral may make a Challenging (+0) [Command](../skills/command-skill.md) Test. If he succeeds, he may apply a Fleet Command to all unit movement or combat that turn. Every time this talent is taken, select a new Fleet Command to learn and use. All Fleet Commands last until the start of the next Strategic Round unless otherwise noted.
 

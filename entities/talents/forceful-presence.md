@@ -3,7 +3,7 @@ title: "Forceful Presence"
 slug: forceful-presence
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 40 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 As a Full Action, the character makes a Challenging (+0) Intimidate or Difficult (-10) [Charm](../skills/charm-skill.md) test. If the character succeeds, enemies firing at the character suffer a penalty of 5x Degrees of Success to their Ballistic Skill tests. Weapon Skill tests are unaffected.
 

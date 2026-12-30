@@ -3,7 +3,7 @@ title: "Flintlock Musket"
 slug: flintlock-musket
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [weapon, line-bc, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | [Primitive](../qualities/primitive-quality.md) (8), [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | Common |
 
 ## Description
+
+### Black Crusade
 
 Flintlock weapons are precursors to modern firearms, muzzle-loading single-shot black powder weapons with limited accuracy and short range. Amongst the feral tribes that populate the savage worlds of the Vortex, such weapons may be considered a sign of status. However, against power armour (and even the flak armour of the Imperial Guard) such weapons are woefully ineffective.
 

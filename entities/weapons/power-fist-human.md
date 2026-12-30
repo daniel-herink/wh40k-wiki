@@ -3,7 +3,7 @@ title: "Power Fist (human)"
 slug: power-fist-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 2d10 E | 8 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 13 kg | Very Rare |
 
 ## Description
+
+### Black Crusade
 
 Power fists are the ultimate in crushing force, amplifying the user’s strength many times such that little can withstand their might. When activated, energy fields surround the oversized gauntlet and when the wearer punches or grips a target it results in showers of flesh and bone, ruptured armour, and holed hull plating. They are a standard weapon for Terminator-suited Chaos Space Marines, but others adopt backpack mounted power supplies to wear them in lesser armours. This weapon doubles the user’s Strength Bonus. This is a one-handed melee weapon.
 

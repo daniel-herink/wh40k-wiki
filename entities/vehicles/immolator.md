@@ -3,7 +3,7 @@ title: "Immolator"
 slug: immolator
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [vehicle, adepta-sororitas, line-dh2]
 sources:
@@ -69,6 +69,8 @@ _Source: DH2 Enemies Within, p. 51_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Adepta Sororitas Immolator (Page 50): Replace the vehicle’s characteristics block with the following:
 

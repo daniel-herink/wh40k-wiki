@@ -3,7 +3,7 @@ title: "Rad-Cleanser"
 slug: rad-cleanser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Exotic"]
 | DH1 The Inquisitor's Handbook | 135 | official | Exotic | 30m | S/–/– | 2d10+2 E | 7 | 20 | — | [Recharge](../qualities/recharge-quality.md), ToxicBlast (2), | 26 kg | 7,000 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Rad-Cleanser)
 

@@ -3,7 +3,7 @@ title: "Plasma Blaster"
 slug: plasma-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT The Fringe is Yours | 124 | fan | – | Basic | 60m | S/2/- | 2d10+8E | 12 | 6 | 2 Full | [Volatile](../qualities/volatile-quality.md), [Maximal](../qualities/maximal-quality.md) | — | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Plasma)
 

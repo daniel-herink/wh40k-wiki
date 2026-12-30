@@ -3,7 +3,7 @@ title: "Bladestorm"
 slug: bladestorm
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 26 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 When the Harlequin scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt) while wielding a Shuriken weapon of any kind, damage rolls are resolved at Pen 12 instead of the weapon’s normal Penetration value for that hit.
 

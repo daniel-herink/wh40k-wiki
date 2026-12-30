@@ -3,7 +3,7 @@ title: "Binary Chatter"
 slug: binary-chatter
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 115 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are adept at controlling servitors. Gain a +10 bonus to any attempt to instruct, program or question servitors.
 

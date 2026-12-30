@@ -3,7 +3,7 @@ title: "Nemesis Dreadknight"
 slug: nemesis-dreadknight
 type: armour
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Daemon Hunter | 135 | official | All | 15 | 2000 kg | 8 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Nemesis Dreadknight is a fearsome combination of some of the Imperium’s most powerful technology and the indomitable will of the Grey Knights to face the horrors of the Warp. Designed for use by a single terminator armoured Grey Knight, the Dreadknight is a massive exoskeleton, powered by a plasma reactor and mounting two massive nemesis doomfists. Such a fearsome battle suit allows a single Grey Knight the raw power and close combat strength to take on Daemon Princes or Greater Daemons in hand to hand with a chance of success. Against lesser foes the Dreadknight has also proven highly effective. A single such behemoth can tear its way through entire daemonic hordes in a rampage of destruction. A Grey Knight piloting a Nemesis Dreadknight need not make any special rolls to control it. Once he is strapped in, it will follow his movements and respond to his mental commands. However, it is massive and cumbersome. The Nemesis Dreadknight pilot has all the benefits of Grey Knight Power Armour. Additionally he gains the following effects:
 

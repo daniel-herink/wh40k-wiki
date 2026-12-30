@@ -3,7 +3,7 @@ title: "Storm Trooper Carapace"
 slug: storm-trooper-carapace
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [armour, line-dh1, line-rt, line-ow]
 sources:
@@ -23,6 +23,8 @@ sources:
 | OW Core Rulebook | 196 | official | All | 6 | 15 kg | — | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 Carapace Armour is generally a sign of status, and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. The Adeptus Arbites for example wear full body suits including a helmet, while many explorers favour a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.
 

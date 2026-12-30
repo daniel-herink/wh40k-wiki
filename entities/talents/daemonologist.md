@@ -3,7 +3,7 @@ title: "Daemonologist"
 slug: daemonologist
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 61 | official | 2 | Psy rating 3, Willpower 45, Forbidden Lore (Daemonology) | Psyker, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte is practiced in the dark arts, and knowledgeable in the strengths and vulnerabilities of Warp creatures. He is especially skilled at banishing Daemons—or harnessing them—through the use of his psychic abilities.
 

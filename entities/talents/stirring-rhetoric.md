@@ -3,7 +3,7 @@ title: "Stirring Rhetoric"
 slug: stirring-rhetoric
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 105 | official | 3 | Fellowship 45, Heroic Inspiration | Fellowship, Social |
 
 ## Rules text
+
+### Only War
 
 This character can make a direct and personal appeal to the squad to strive on, not merely ordering them to fight but calling upon the shared bonds of camaraderie that soldiers share and truly inspiring them.
 

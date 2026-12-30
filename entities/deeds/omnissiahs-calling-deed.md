@@ -3,7 +3,7 @@ title: "Omnissiah’s Calling"
 slug: omnissiahs-calling-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -46,6 +46,8 @@ _Source: DW Rites of Battle, p. 86_
 
 - Talents: You gain the Electro-Graft Use Talent. → You gain the Talented (Tech-Use) Talent.
 - Bionics: You gain one [Common-craftsmanship](../qualities/craftsmanship.md) bionic implant of choice. → You gain one Exceptional-craftsmanship bionic implant of choice.
+
+### Deathwatch – Living Errata v1.1
 
 Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Effects: Apply all of the following to your character: Talents: You gain the Talented (Tech-Use) Talent. Bionics: You gain one [Exceptional-craftsmanship](../qualities/craftsmanship.md) bionic implant of choice.”
 

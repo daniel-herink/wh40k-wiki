@@ -3,7 +3,7 @@ title: "Hatred"
 slug: hatred
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -48,6 +48,8 @@ aliases: ["Hatred (Imperial Organisations)"]
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Core Rulebook
+
 You have reason to hate one particular race or organisation, and your malice hones your melee attacks. Choose one race or group from those listed above. When fighting opponents that qualify as members of that group, you gain a +10 bonus to all Weapon Skill Tests made to attack them.
 
 _Source: DH1 Core Rulebook, p. 118_
@@ -58,7 +60,7 @@ This is another talent where the reversal of the standard groups can lead to int
 
 _Source: DH1 The Radical's Handbook, p. 148_
 
-### Rogue Trader – Core Rulebook
+### Rogue Trader – Core Rulebook, Deathwatch
 
 A group, organisation or race has wronged the Explorer in the past, fuelling this animosity. When fighting opponents of that group in close combat, he gains a +10 bonus to all Weapon Skill Tests made against them.
 
@@ -72,7 +74,7 @@ In this instance, Imperial Organisations is a catch-all term for the following g
 
 _Source: RT Hostile Acquisitions, p. 48_
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 A group, organisation or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the character gains a +10 bonus to all Weapon Skill Tests made against him. The character also finds it difficult to back down from a fight with his hated foe and must make a Willpower Test to retreat or surrender when fighting him unless massively outnumbered or outclassed.
 
@@ -84,11 +86,15 @@ Same text in: OW Core Rulebook, p. 146; DH2 Core Rulebook, p. 129.
 
 ## Errata and FAQ
 
+### Rogue Trader – Living Errata v1.4
+
 **Question:** Are the effects of the Hatred Talent ever cumulative?
 
 **Answer:** No, multiple iterations of the Hatred Talent never “stack.” This includes cases where Explorers somehow gain the Hatred Talent multiple times against the same group (having Hatred (Eldar) twice and attacking an Eldar) and when multiple distinct Hatred Talents apply to a single individual (having Hatred (Eldar) and Hatred (Pirates) and attacking an Eldar Corsair). The bonus to Weapon Skill Tests granted by the Hatred Talent never exceeds +10.
 
 _Source: RT Living Errata v1.4, p. 13_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Hatred (page 128): Replace the Specialisations entry with “Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), others including groups from The Powers of Askellon sidebar on page 126.”
 

@@ -3,7 +3,7 @@ title: "Weapon Jinx"
 slug: weapon-jinx
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [psychic-power, minor-psychic-powers, telekinesis, line-dh1, line-rt, line-dh2]
 sources:
@@ -60,6 +60,8 @@ _Source: DH2 Enemies Within, p. 62_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Weapon Jinx on page 168 should have the first three sentences of its description replaced with: “You reach into a nearby weapon with your mind to disrupt its function. Any one weapon within range that is not in the primitive weapon category instantly jams.”
 

@@ -3,7 +3,7 @@ title: "Astropath"
 slug: astropath
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
@@ -117,6 +117,8 @@ _Source: DH2 Core Rulebook, p. 392_
 **What changes:**
 
 - Traits: adds Blind
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Chapter XII: NPCs and Adversaries Astropath (page 391): Replace the list of traits with the following: “Blind, Psyker (PR 3), Soul Bound, Unnatural Senses (50)”
 

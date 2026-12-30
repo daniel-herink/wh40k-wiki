@@ -3,7 +3,7 @@ title: "Combat"
 slug: combat
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -303,6 +303,8 @@ During his Turn, a character may perform one Full Action or two different Half A
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Using Actions (page 237): Under the heading “Using Actions” add the sentence “An Explorer cannot perform more than one of the following during his Turn: an Action with the “Attack” subtype, using (not sustaining) a Psychic Technique, or using a Navigator Power. “The only exception to this is that a character may use a Psychic Technique or Navigator Power that only requires a Free Action during his turn and still perform an action with the “Attack” subtype on the same Turn. They may not use an additional Psychic Technique or Navigator Power during that Turn.”
 
@@ -724,6 +726,8 @@ When a combat begins, some of the characters involved might be unaware of their 
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gained from successful [Stealth](../skills/stealth-skill.md) tests to sneak up on the Acolytes, or other skills that were used to hide attackers from easy view).”
 
 _Source: DH2 Errata and FAQ v1.2, p. 4_
@@ -769,6 +773,8 @@ During his turn, a character may perform one Full Action or two different Half A
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can a user fire both weapons of a combi-weapon (page 151) at the same time using a single attack action?
 

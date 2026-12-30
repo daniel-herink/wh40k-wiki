@@ -3,7 +3,7 @@ title: "Force Bolt"
 slug: force-bolt
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -70,6 +70,8 @@ _Source: BC Core Rulebook, p. 226_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Force Bolt (page 171): The wording of this Technique should change to “The psyker can hurl a bolt of force at an opponent. If he activates the Technique, he hits the target with a psychic ranged attack that deals 1d10+2 Impact Damage, with a bonus of +2 Damage per point of effective Psy Rating. This attack can be dodged in the same manner as any other ranged attack, but if it hits and the psyker scores at least 3 Degrees of Success, the target is also pushed back 1d5 metres and knocked prone.”
 

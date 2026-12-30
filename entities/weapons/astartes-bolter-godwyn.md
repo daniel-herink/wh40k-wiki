@@ -3,7 +3,7 @@ title: "Astartes Bolter (Godwyn)"
 slug: astartes-bolter-godwyn
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -28,6 +28,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Bolter”) | 155 | official | Basic | 100m | S/3/– | 1d10+9X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 10 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 The bolter, or boltgun, is the backbone of every Space Marine arsenal. Bolters vary in age and pattern across the Space Marine Chapters, though nearly all Astartes bolt weapons accept the same ammunition. The Deathwatch-pattern bolter incorporates a shot selector, while Battle-Brothers who bring weapons from their home Chapter add attachments for the same functionality.
 
@@ -68,6 +70,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

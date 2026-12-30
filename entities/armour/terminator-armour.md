@@ -3,7 +3,7 @@ title: "Terminator Armour"
 slug: terminator-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [bc]
 tags: [armour, line-bc]
 sources:
@@ -19,6 +19,8 @@ sources:
 | BC Core Rulebook | 175 | official | All | 14 | 400 kg | Near Unique |
 
 ## Description
+
+### Black Crusade
 
 Tactical Dreadnought or Terminator armour is the ultimate in personal armour. Originally designed for close quarters combat on board space hulks and other tight areas, Terminator armour is much more resilient than the more traditional power armour worn by Chaos Space Marines. A single suit of Terminator armour can turn an already formidable combatant into an unstoppable juggernauts of destruction. Terminator armour, like power armour, can be designed for Humans and Chaos Space Marines. Like power armour, both variants have certain intrinsic benefits and penalties:
 

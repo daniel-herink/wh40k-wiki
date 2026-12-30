@@ -3,7 +3,7 @@ title: "Javelin"
 slug: javelin
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -24,6 +24,8 @@ class: ["Thrown"]
 | OW Hammer of the Emperor | 114 | official | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | [Primitive](../qualities/primitive-quality.md) (8) | 0.5 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Thrown (Primitive)
 

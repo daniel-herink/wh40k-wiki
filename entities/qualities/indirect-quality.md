@@ -3,7 +3,7 @@ title: "Indirect"
 slug: indirect-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [quality, weapon-quality, line-ow, line-dh2]
 sources:
@@ -23,6 +23,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 148 | official |
 
 ## Rules text
+
+### Only War
 
 Mortars and similar Launcher weapons are often fired in a suppression mode, where the actual enemy cannot be seen and only their rough location is known. In these cases, mortar shells and the like can be fired without any actual line of sight required. Often such weapons are fired in conjunction with a spotter who directs fire from the weapon. Any ally with an auspex or who can see the target can assist with indirect fire. When making any ranged attack Action (Standard Attack, [Semi-Auto Burst](../rules/combat-actions.md), or Full Auto Burst) with an Indirect weapon, the attack does not have to target a location in line of sight of the active player, but is made at a –10 penalty and requires a Full Action instead of the normal Half Action. The active character, however, must be aware of his intended target, either by using the target’s last known position, through the use of a spotter, or through other means. The GM makes the final determination on whether or not the character is aware of his target’s location and may add penalties to this ranged attack based on how aware the character is of his target. For each hit with the ranged attack, roll once on the Scatter Diagram (see page 255). The hit instead strikes the ground at a location a number of metres away from the intended target, in the direction rolled on the Scatter Diagram, equal to 1d10 minus the firer’s Ballistic Skill Bonus—to a minimum of zero.
 

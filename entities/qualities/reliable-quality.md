@@ -3,7 +3,7 @@ title: "Reliable"
 slug: reliable-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,13 +32,15 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 Based on tried and true technology, Reliable weapons seldom fail. If a Reliable weapon Jams, roll 1d10 and only on a roll of 10 has it in fact Jammed, otherwise it just misses as normal.
 
 _Source: DH1 Core Rulebook, p. 130_
 
 Same text in: RT Core Rulebook, p. 117; DW Core Rulebook, p. 145.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Patterned on tried-and-true technology, Reliable weapons seldom fail. Reliable weapons only Jam on an unmodified hit roll of 00. Reliable weapons with the [Spray](../qualities/spray-quality.md) Quality or which do not make hit rolls never Jam.
 

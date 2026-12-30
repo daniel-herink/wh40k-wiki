@@ -3,7 +3,7 @@ title: "Chimera Pistol Sword"
 slug: chimera-pistol-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10+1 R | 2 | [Primitive](../qualities/primitive-quality.md) | 3.5 kg | 130 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive) and Pistol (SP)
 

@@ -3,7 +3,7 @@ title: "Ambassador Imperialis"
 slug: ambassador-imperialis
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Without | 64 | official | 2 | Fellowship 35, Intelligence 35 | Perception, Social |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Whether from serving in the fleet of a Rogue Trader or dealing with xenos mercenaries on frontier worlds, the Acolyte is experienced in dealing with alien and the most divergent of non-Imperial cultures, able to avoid the subtle faux pas that can so easily cause a negotiation to deteriorate into bloodshed.
 

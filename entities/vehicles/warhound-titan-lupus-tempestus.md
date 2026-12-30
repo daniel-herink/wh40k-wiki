@@ -3,7 +3,7 @@ title: "Warhound Titan Lupus Tempestus"
 slug: warhound-titan-lupus-tempestus
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [vehicle, titans-and-imperial-knights, line-dw]
 sources:
@@ -88,6 +88,8 @@ _Source: DW Rites of Battle, p. 187_
 **What changes:**
 
 - Structural Integrity: 90 → 100
+
+### Deathwatch – Living Errata v1.1
 
 Warhound Titan Lupus Tempestus (page 186): The Structural Integrity should be 100.
 

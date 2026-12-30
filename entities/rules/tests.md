@@ -3,7 +3,7 @@ title: "Tests"
 slug: tests
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -128,6 +128,8 @@ Measuring degrees of success and failure is straightforward. Compare the result 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 The Degrees of Success and Failure section on page 184 should have the second paragraph changed to: “Measuring degrees of success and failure is straightforward. Compare the result of your test with your score. A result equal to or up to 9 lower than the score is a basic success. A result of 10 lower than the score gives one extra degree of success, and every further full 10 below the score is an another degree of success (20 below is two degrees of success, 30 below is three degrees etc…). Conversely, for each full 10 points by which you fail, you gain one degree of failure. Your GM will let you know if degrees of success or failure are important for a particular test.”
 
@@ -338,6 +340,8 @@ Sometimes a Battle-Brother needs to test himself against an opponent. This is kn
 
 ##### Errata and FAQ
 
+###### Deathwatch – Living Errata v1.1
+
 Opposed Tests (page 203): The sentence “If both participants succeed, the one with the most Degrees of Success wins.” should read “If both participants succeed, the one with the most Degrees of Success wins; the degrees of success from the defender cancel out the same number of degrees of success from the attacker.”
 
 _Source: DW Living Errata v1.1, p. 4_
@@ -408,6 +412,8 @@ To make a Test, follow these steps.
 
 #### Errata and FAQ
 
+##### Black Crusade – Errata
+
 Game Dice (page 34): Add the following sentence at the end of the “Game Dice” section: “Whenever fractions are generated, such as when dividing a result in half on a roll, the results should be rounded up.”
 
 _Source: BC Errata, p. 2_
@@ -437,6 +443,8 @@ There are times over the course of a BLACK CRUSADE game when no amount of educat
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 **Question:** If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests using that Characteristic?
 
@@ -594,6 +602,8 @@ There are times when a character needs to Test himself against a foe, and times 
 
 #### Errata and FAQ
 
+##### Only War – Living Errata v1.0
+
 **Question:** How does a character calculate his final Degrees of Success on an Opposed Test?
 
 **Answer:** A character’s final Degrees of Success are equal to the Degrees of Success he scored on the Test he made, regardless of how many Degrees of Success his opponent scored.
@@ -727,6 +737,8 @@ EXAMPLE A hidden cultist springs up from behind Rhia, and attempts to pull her a
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 **Question:** How are degrees of success calculated in an Opposed test (page 24) when both sides succeed on their test?
 
 **Answer:** The winner of the test uses the degrees of success from his test result as the DoS for the test. However, in special situations as determined by the GM, the DoS could instead be the difference between the two succeeding tests. For example, if one character had 3 DoS and the other 5, then the latter would win the test with 2 DoS.
@@ -762,6 +774,8 @@ EXAMPLE Rhia has dispatched the cultists, and now wishes to quickly search the d
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** What is and is not included in the definition of modifiers, which are limited to +/– 60 for any given test?
 

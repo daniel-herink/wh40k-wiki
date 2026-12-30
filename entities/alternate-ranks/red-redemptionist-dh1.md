@@ -3,7 +3,7 @@ title: "Red Redemptionist (DH1)"
 slug: red-redemptionist-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -65,6 +65,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 89, 90_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The table of Advances for the Cult of the Red Redemption elite advance package on page 88 should include Secret Tongue (the Redemption) for a cost of 100 xp and no prerequisite.
 

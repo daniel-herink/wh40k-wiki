@@ -3,7 +3,7 @@ title: "Ash Cloud"
 slug: ash-cloud
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 53 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Daemon Engine constantly emits clouds of ash, each speck of dust part of some vanquished foe.
 

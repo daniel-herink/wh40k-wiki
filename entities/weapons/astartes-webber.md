@@ -3,7 +3,7 @@ title: "Astartes Webber"
 slug: astartes-webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 When a battle-brother finds it necessary to take a target alive, or sometimes just incapacitate persistent but innocent civilians, the webber offers a quick and effective means of incapacitating a fleeing assassin or a small crowd of citizens. The weapon fires masses of filaments, which expand to form a sticky, nearunbreakable net. The filaments constrict as the target struggles, only further entrapping him if he attempts to escape. In addition to the normal effects of a Snare weapon, each time the ensnared character fails a Strength or Agility Test to escape, he imposes a cumulative –10 penalty on future tests. Should this exceed –30, the victim is hopelessly trapped with no further escape attempts possible. The webbing breaks down on its own and flakes away after 1d5 hours.
 
 _Source: DW Rites of Battle, p. 138_
@@ -43,6 +45,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

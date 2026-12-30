@@ -3,7 +3,7 @@ title: "Axe of Retribution"
 slug: axe-of-retribution
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | DH2 Enemies Within | 47 | official | Melee | – | 2d10 R | 6 | [Felling](../qualities/felling-quality.md) (2), [Sanctified](../qualities/sanctified-quality.md) | 8 kg | — | Near Unique |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Rumoured to be crafted in the image of Saint Jason of Huale’s double-headed weapon, this massive axe is studded with jewels that are cut to a deadly edge, making it as deadly as it is beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul.
 

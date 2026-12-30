@@ -3,7 +3,7 @@ title: "Setheno-Pattern Havoc Launchers"
 slug: setheno-pattern-havoc-launchers
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 124 | fan | – | Heavy | 100m | S/2/- | 2d10+3X | 4 | 20 | 3 Full | [Blast](../qualities/blast-quality.md) (4), [Devastating](../qualities/devastating-quality.md) (2), [Twin-Linked](../qualities/twin-linked-quality.md), Setheno-Djinn | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Precursor to the Cyclone Missile Launcher used by the Astartes, these cumbersome missile systems nonetheless contain bloodthirsty data-djinn that seek out and destroy enemies, no matter where they run.
 

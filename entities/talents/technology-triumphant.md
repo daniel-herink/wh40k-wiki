@@ -3,7 +3,7 @@ title: "Technology Triumphant"
 slug: technology-triumphant
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 11 | official | Scholastic Lore (Tau Empire) +10 , Tech-Use +20 |
 
 ## Rules text
+
+### Rogue Trader
 
 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
 

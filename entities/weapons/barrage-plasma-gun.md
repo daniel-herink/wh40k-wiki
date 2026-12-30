@@ -3,7 +3,7 @@ title: "Barrage Plasma Gun"
 slug: barrage-plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 These rare and venerated weapons are jealously guarded by the Techmarines of the Jericho Reach Deathwatch, and issued only to the most honoured Space Marines. Barrage plasma guns are highly tuned, rapid-fire weapons that can lay down incredible volumes of devastating plasma energy. While their ability to fire in semi-automatic and automatic modes make them both versatile and deadly, they use an immense amount of energy and are more prone to overheating than a typical plasma weapon. Deathwatch Space Marines see this as a small price to pay for the ability to spray volleys of plasma energy into charging bands of xenos.
 
 _Source: DW Rites of Battle, p. 136_
@@ -35,6 +37,8 @@ _Source: DW Rites of Battle, p. 136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

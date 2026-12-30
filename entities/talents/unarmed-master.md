@@ -3,7 +3,7 @@ title: "Unarmed Master"
 slug: unarmed-master
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -27,6 +27,8 @@ sources:
 | OW Core Rulebook | 153 | official | 2 | Weapon Skill 45, Agility 40, Unarmed Warrior | Strength, Offence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 The Throne Agent has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the [Primitive](../qualities/primitive-quality.md) quality.
 

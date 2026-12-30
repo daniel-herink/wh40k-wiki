@@ -3,7 +3,7 @@ title: "Lightning Cannon"
 slug: lightning-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic", "Knight"]
 | RT The Fringe is Yours | 95 | fan | – | Knight | 300m | S/-/- | 3d10+8E | 8 | — | — | [Tearing](../qualities/tearing-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Blast](../qualities/blast-quality.md) (10), [Devastating](../qualities/devastating-quality.md) (5), [Tesla](../qualities/tesla-quality.md) | — | Near Unique |
 
 ## Description
+
+### Rogue Trader – Into the Storm
 
 These weapons are believed to be of ancient human design, discovered in the deep data vaults of the Lathe Forge worlds in the Calixis Sector. Though not as powerful as many other devices, they are suitably impressive, especially to native populaces or xenos barbarians. Made of ceramics and glass, when triggered a micro-beam of ionizing energies is focused on the target to create a large electrostatic charge differential between the target and the gun’s spiked barrel tip. The longer the trigger is held , the larger the charge created. When the trigger is released, a powerful bolt of lightning leaps from the gun to the target, accompanied by a huge thunderclap. Add +2 Damage and +2 Pen for a every Half Action spent aiming the weapon before it was fired (to a maximum of +4 Damage and +4 Pen). Note: this still grants the aiming bonus as well.
 

@@ -3,7 +3,7 @@ title: "Hyperactive Nymune Organ"
 slug: hyperactive-nymune-organ-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, ow, dh2]
 tags: [trait, creature-trait, line-dw, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ Some books print this as a talent: [Hyperactive Nymune Organ](../talents/hyperac
 
 ## Rules text
 
+### Deathwatch – Mark of the Xenos
+
 The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of [Fatigue](../rules/injury-and-healing.md) if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
 
 _Source: DW Mark of the Xenos, p. 21_
@@ -38,7 +40,7 @@ The Kroot’s nymune organ releases incredible amounts of energy, improving his 
 
 _Source: DW Rising Tempest, p. 120_
 
-### Only War
+### Only War, Dark Heresy (2nd ed.)
 
 The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reactions.
 

@@ -3,7 +3,7 @@ title: "Guardian"
 slug: guardian
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [talent, line-dh1, line-rt, line-ow]
 sources:
@@ -23,6 +23,8 @@ sources:
 | OW Hammer of the Emperor | 100 | official | 2 | Agility 40 | Agility, Defence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 Years of serving as a bodyguard allows the Throne Agent to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character becomes the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
 

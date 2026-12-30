@@ -3,7 +3,7 @@ title: "Bodyguard"
 slug: bodyguard
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 61 | official | 1 | Agility 35 | Agility, Defence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte has trained to protect his allies or superiors, prepared to even throw himself in the way of a bolt shell or whirring chain blade if necessary.
 

@@ -3,7 +3,7 @@ title: "Neural Whip"
 slug: neural-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [weapon, line-dh1, line-rt, line-bc]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | 3m | 1d10+1 R | 0 | [Flexible](../qualities/flexible-quality.md), [Shocking](../qualities/shocking-quality.md) | 4 kg | — | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Shock)
 

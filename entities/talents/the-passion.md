@@ -3,7 +3,7 @@ title: "The Passion"
 slug: the-passion
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 110 | official | Pure Faith, Divine Guidance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Your love for the God-Emperor will know no bounds, his glory will fill your heart to bursting and you will run and scream with joy at the sound of His name; filled with his divine light you are a tireless soldier of the Imperium and a holy instrument of the faith. This ability infuses the faithful with a powerful passion and energy, allowing him and his allies to move in a frenzy of righteous speed so that they might better reach their foes and rend them to pieces.
 

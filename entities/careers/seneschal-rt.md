@@ -3,7 +3,7 @@ title: "Seneschal (RT)"
 slug: seneschal-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -289,6 +289,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Seneschal Advances (page 65-67): The Seneschal’s Rank 5 Advance of Common Lore (Administratum) should be changed to Common Lore (Administratum) +10 with a Prerequisite of Common Lore (Administratum).
 

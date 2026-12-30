@@ -3,7 +3,7 @@ title: "Blessed by the Emperor"
 slug: blessed-by-the-emperor
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Blessed by the Emperor (page 169): Replace the sentence “If successful, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty” with “If successful, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating, and Ballistic Skill Tests against him suffer the same value as a penalty.” In addition, the psyker’s ability to shout warnings takes a Half Action but affects all allies within range. Foreshadow (Page 169): Replace “gains a +30 bonus to one skill roll” with “gains a bonus to one Skill Test equal to 5 times his effective Psy Rating.” Using “Foreshadow” does not count as sustaining a Psychic Technique. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.”
 

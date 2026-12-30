@@ -3,7 +3,7 @@ title: "Anti-Air (Rudimentary)"
 slug: anti-air-rudimentary
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [trait, vehicle-trait, line-ow]
 sources:
@@ -21,6 +21,8 @@ Applies to: vehicles.
 | OW Shield of Humanity | 136 | official |
 
 ## Rules text
+
+### Only War
 
 The vehicle is sometimes used to shoot down enemy aircraft, although this is not its primary purpose. A vehicle with this Trait halves the standard penalties for ground vehicles firing at aircraft.
 

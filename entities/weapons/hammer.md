@@ -3,7 +3,7 @@ title: "Hammer"
 slug: hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10+1 I | 0 | [Primitive](../qualities/primitive-quality.md) (9), [Unbalanced](../qualities/unbalanced-quality.md) | 4 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Hammers are heavier versions of the regular hand tool, using a large weighted end to inflict a harder and deadlier blow. Many Imperial servants favour the hammer as an enduring symbol of the Emperor’s righteous justice.
 

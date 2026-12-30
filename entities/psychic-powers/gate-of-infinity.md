@@ -3,7 +3,7 @@ title: "Gate of Infinity"
 slug: gate-of-infinity
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw, ow, dh2]
 tags: [psychic-power, codex-powers, telekinesis, line-dw, line-ow, line-dh2]
 sources:
@@ -58,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 210_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Does the Gate of Infinity power (page 209) require a [Focus Power test](../psychic-rules/using-psychic-powers.md) for each of the three steps in manifestation?
 

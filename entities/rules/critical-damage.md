@@ -3,7 +3,7 @@ title: "Critical Damage"
 slug: critical-damage
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -1068,6 +1068,8 @@ _Source: DW Core Rulebook, p. 253–260_
 **What changes:**
 
 - Row 5: “or suffer 1d5 levels of Fatigue” added
+
+##### Black Crusade – Errata
 
 Table 7–16: Impact Critical Effects – Body (page 252): After “make an Ordinary (+10) Toughness Test” add “or suffer 1d5 levels of Fatigue.”
 

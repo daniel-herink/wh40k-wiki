@@ -3,7 +3,7 @@ title: "Influence and Subtlety"
 slug: influence-and-subtlety
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [rules, line-dh1, line-dh2]
 sources:
@@ -482,6 +482,8 @@ When the Acolytes gain Subtlety is at the GM’s discretion. Any time an Acolyte
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Using Inquisitorial Powers Sidebar (page 5): Replace the first sentence with the following: “The Acolytes might desire to take on covers to help raise their Subtlety.”
 

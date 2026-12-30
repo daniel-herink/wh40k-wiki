@@ -3,7 +3,7 @@ title: "Heavy Bolter"
 slug: heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -49,6 +49,8 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.), Only War
+
 A larger support version of the boltgun, the heavy bolter is seldom seen outside military organisations. It uses a much larger version of the standard bolt shell, with more propellant for greater distance and stopping power, which also makes it more deadly to armoured vehicles.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -81,6 +83,8 @@ _Source: RT The Fringe is Yours, p. 98 (fan)_
 
 ### Description
 
+#### Rogue Trader
+
 Heavy bolters are a common heavy weapon in the armed forces of the Imperium. Used for anti-infantry and support rolls, they can lay down impressive swathes of fire, able to slaughter enemy troopers and destroy light vehicles with their explosive armourpiercing rounds. Each uses much larger versions of the standard bolt shell with more propellant and greater range. Like all bolter weapons they require careful and regular maintenance, along with ancient litanies to appease the weapon’s spirit. Jamming is often a problem due to their high rate of fire, and when used in two-man teams the loader can expect to be clearing shells as well as loading new ammunition packs or feed belts.
 
 _Source: RT Core Rulebook, p. 123_
@@ -98,6 +102,8 @@ _Source: RT Core Rulebook, p. 123_
 **What changes:**
 
 - Special: — → Tearing
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
 

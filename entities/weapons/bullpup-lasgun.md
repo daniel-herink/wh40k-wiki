@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
+### Only War
+
 Units focused towards aerial or vehicular deployment often utilise lasgun variants that are designed to increase portability and minimise size. While many employ las carbines, many such units are unwilling to sacrifice the lasgun’s effective range. The bullpup design counters this by extending the barrel into the weapon’s stock, as well as mounting the power pack within the base of the stock behind the grip. In this way, the rifle achieves a balance between the compact design of a carbine while retaining most of the full capability of a standard lasgun. Bullpup lasguns benefit from the lasgun variable setting rule (see M36 lasgun).
 
 _Source: OW Core Rulebook, p. 177 (described under “Bullpup”)_

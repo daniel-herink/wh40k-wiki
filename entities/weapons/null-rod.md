@@ -3,7 +3,7 @@ title: "Null Rod"
 slug: null-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10+5 E | 4 | [Power Field](../qualities/power-field-quality.md) | 3 kg | — | Near Unique |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 These mysterious obsidian rods crackle and pop with Warpdisrupting energy, threatening daemons’ hold on reality and filling psykers’ heads with nausea and vertigo. A Null Rod emits a power field and has additional effects against daemons and psykers. All psychic powers used within or entering the field have a 70% chance of failure. This Test should be made before checking for any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md); if the Null Rod prevents the psychic power from working then no Psychic Phenomena are invoked. For every 10 continuous Rounds a psyker spends within the area of an activated Null Rod, he must make a Challenging (+0) Willpower Test or gain 1 Insanity Point.
 

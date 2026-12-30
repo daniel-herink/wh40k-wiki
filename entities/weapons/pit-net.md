@@ -3,7 +3,7 @@ title: "Pit Net"
 slug: pit-net
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -19,6 +19,8 @@ sources:
 | BC Tome of Blood | 39 | official | 3m | 1d5 R | 0 | [Flexible](../qualities/flexible-quality.md), [Snare](../qualities/snare-quality.md) (2)† | 3 kg | Common |
 
 ## Description
+
+### Black Crusade
 
 A simple weapon commonly used in gladiator fighting across the Vortex, the pit net uses a large web of heavy plasteel mesh to ensnare foes or entangle their weapons. It can be thrown or used in a whip-like fashion, and is often combined with a bladed weapon that is used to finish off the helpless enemy.
 

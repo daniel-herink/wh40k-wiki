@@ -3,7 +3,7 @@ title: "Integrated Weapon Mastery"
 slug: integrated-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 106 | official | 3 | Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise | Ballistic Skill, Defence |
 
 ## Rules text
+
+### Only War
 
 The character has learned to regulate the energy flows from his potentia coil with unusual discipline, and can draw upon his natural bioelectric reserves to supplement the power they grant to his weaponry.
 

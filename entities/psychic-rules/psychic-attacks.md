@@ -3,7 +3,7 @@ title: "Psychic Attacks"
 slug: psychic-attacks
 type: psychic-rules
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [psychic-rules, line-bc, line-ow, line-dh2]
 sources:
@@ -84,6 +84,8 @@ _Source: DH2 Core Rulebook, p. 199_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can a psychic bolt (page 198) be done using the [Called Shot](../rules/combat-actions.md) or Aim actions?
 

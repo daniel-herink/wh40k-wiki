@@ -3,7 +3,7 @@ title: "Thermal Lance"
 slug: thermal-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -26,6 +26,8 @@ aliases: ["Thermal Lance (Mars)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Heavy (Melta)
 
 A more refined melta weapon, a thermal lance uses additional magnetic containment beams to guide the superheated flow through an extended barrel, resulting in less dispersion and tighter control. It is often used for precise cutting, but doubles nicely as a weapon for slicing through armour and bulkheads in focused cuts.
@@ -39,6 +41,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 175_
 | RT Core Rulebook | 119 | official | Heavy | 10m | S/–/– | 2d10+10 E | 12 | 2 | 2 Full | [Accurate](../qualities/accurate-quality.md) | 40 kg | Rare |
 
 ### Description
+
+#### Rogue Trader
 
 The thermal lance is a rare weapon, nearly as large as a standard multi-melta. It fires a more accurate and directed heat beam using a much longer barrel with added directional containment beams to reduce dispersal, at the cost of lowered damage to the target.
 

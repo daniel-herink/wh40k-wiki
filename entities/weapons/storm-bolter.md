@@ -3,7 +3,7 @@ title: "Storm Bolter"
 slug: storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -39,6 +39,8 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 ### Description
 
+#### Only War
+
 Storm Bolters arose from experiments in combining weapons together to achieve greater rates of fire. Here, two linked bolters form a single weapon which can shred most foes in a single burst. Rarely seen outside of the elite Astartes, most Storm Bolters are relic-weapons covered with glyphs and purity seals that speak of their ancient origin.
 
 _Source: OW Core Rulebook, p. 180_
@@ -57,6 +59,8 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ### Description
 
+#### Rogue Trader
+
 Same text as [Storm Bolter](#storm-bolter).
 
 ## Godwyn-De'az Storm Bolter
@@ -67,6 +71,8 @@ Same text as [Storm Bolter](#storm-bolter).
 | DH2 Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 8 kg | — | Near Unique |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 The Storm Bolter used by servants of the Ecclesiarchy are not drastically unlike those used by throne agents. Firing bolt rounds at a greatly increased rate of fire, this weapon requires two hands to operate and is essentially two bolters firing in synchronised bursts. Its high rate of ammunition consumption makes the weapon impractical in many situations but few would argue with the results that such a powerful symbol of faith can have.
 
@@ -79,6 +85,8 @@ _Source: DH1 Blood of Martyrs, p. 115_
 | DH1 Ascension | 138 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 Storm weapons arose from experiments in combining weapons together to achieve greater rates of fire. The Ryza-pattern Storm Bolter links two bolters to form a single weapon that can shred most foes in a single burst. Rarely seen outside of the Adeptus Astartes, these relic-weapons are typically covered with scripture and purity seals that speak of their ancient origin.
 

@@ -3,7 +3,7 @@ title: "Gyges Siege Claw"
 slug: gyges-siege-claw
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Moirax"]
 | RT The Fringe is Yours | 96 | fan | – | Moirax | Melee | – | 4d10+5E | 12 | [Unwieldy](../qualities/unwieldy-quality.md), [Power Field](../qualities/power-field-quality.md), [Razor Sharp](../qualities/razor-sharp-quality.md), [Wrecker](../qualities/wrecker-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Hekaton Siege Claw miniaturized for the Moirax Frame, the Gyges Siege Claw loses none of its parent’s effectiveness against structures and fortifications.
 

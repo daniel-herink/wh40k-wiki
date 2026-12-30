@@ -3,7 +3,7 @@ title: "Sprint"
 slug: sprint
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are able to put on a burst of speed to get out of—or into—trouble fast. When taking the Full Move action, you may move an extra number of metres equal to your Agility Bonus. When taking the Run action, you may double your Movement for one Round. If you use this Talent two turns in a row, you gain one level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -43,7 +45,7 @@ The Explorer’s fleet feet can propel him faster than his comrades. When taking
 
 _Source: RT Core Rulebook, p. 107_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character can move at great speeds. When taking a Full Move Action, the character can move an extra number of metres equal to his Agility Bonus. When taking the Run Action, the character may double his movement for one Round. The character gains one level of Fatigue if he uses this Talent two Turns in a row.
 
@@ -60,6 +62,8 @@ _Source: DH2 Core Rulebook, p. 132_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** When using the Sprint talent (page 131), does the user gain Fatigue from either use, or just the latter?
 

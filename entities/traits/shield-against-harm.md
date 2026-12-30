@@ -3,7 +3,7 @@ title: "Shield Against Harm"
 slug: shield-against-harm
 type: trait
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, ascended-trait, line-dh1]
 sources:
@@ -21,6 +21,8 @@ Ascended Trait of: [Crusader](../careers/crusader-dh1.md) (automatic).
 | DH1 Ascension | 52 | official | Crusader |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side:
 

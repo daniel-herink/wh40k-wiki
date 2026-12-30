@@ -3,7 +3,7 @@ title: "Burning Blade"
 slug: burning-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10+5 E | 4 | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md) | 3 kg | Extremely Rare |
 
 ## Description
+
+### Rogue Trader
 
 What started as a series of malfunctioning power swords from the disreputable Clovis Munitorum became a new weapon type after users discovered the faulty field conduits raised the temperature of the blade to over 600 degrees. Loi Metalworks investigated and created what are now known as burning blades, power swords that deliberately create intense heat along their blade so as to burn flesh to the bone with each strike. Heavily insulated so that the user feels little of the inferno raging inches from their palm, these swords are nevertheless extremely dangerous to the wielder as well as their opponents. On a successful hit, the target must pass a Challenging (+0) Agility Test or be set on fire.
 

@@ -3,7 +3,7 @@ title: "Astral Spectre"
 slug: astral-spectre
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -54,6 +54,8 @@ _Source: DH1 Core Rulebook, p. 351_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Astral Spectre on page 350 should have the Touch of Madness and Weaken Veil psychic powers instead of Enhance Phenomena and Inflict Delusions.
 

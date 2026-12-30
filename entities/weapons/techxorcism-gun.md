@@ -3,7 +3,7 @@ title: "Techxorcism Gun"
 slug: techxorcism-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 Brutally effective against highly technological xenos races like the Tau, these weapons are unique among other Deathwatch weapons in their ability to directly attack machine-spirits. Known colloquially as techxorcism guns, they fire crackling, bright blue bolts of energy that not only damage a machine’s body but can harm or even drive out its machine-spirit. These weapons can even stun living creatures if they hit exposed flesh, and all techxorcism weapons have the [Shocking](../qualities/shocking-quality.md) quality. Whenever a player causes critical damage to a target with a techxorcism gun, roll on Table 5–4: Haywire Field Effects on page 143 of the DEATHWATCH Rulebook. It is unknown, even among the learned enginseers of the Deathwatch, whether these weapons are archeotech or of xenos origin. Whatever their provenance, they have proven to be a valuable anti-xenos tool, and are requisitioned by or assigned to kill-teams facing known technological threats. Techxorcism weapons affect the machine-spirits of nearly all known xenos races with one exception. Technology fielded by orks can be physically damaged by these weapons, but their machine-spirits seem to be immune to the special properties of the EP weapons. Research done by Deathwatch Techmarines has so far turned up no explanation for this phenomenon.
 
 _Source: DW Rites of Battle, p. 139_
@@ -35,6 +37,8 @@ _Source: DW Rites of Battle, p. 139_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

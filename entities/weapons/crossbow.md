@@ -3,7 +3,7 @@ title: "Crossbow"
 slug: crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Basic"]
 | DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md) (7) | 3 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.), Only War
 
 Crossbows are less common than bows as they require more advanced mechanical fittings, but they are equally as deadly.
 

@@ -3,7 +3,7 @@ title: "Archeotech Components"
 slug: archeotech-components
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, archeotech, line-rt]
 sources:
@@ -249,6 +249,8 @@ _Source: RT Battlefleet Koronus, p. 43_
 
 - Power: 5 → 6
 
+#### Rogue Trader – Living Errata v1.4
+
 Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of 5. The Plasma Accelerated Torpedo Tubes should require a Power of 2 instead of 1, a Space of 4 instead of 6, and a Ship Points of 2 instead of 4.
 
 _Source: RT Living Errata v1.4, p. 10_
@@ -280,6 +282,8 @@ _Source: RT Battlefleet Koronus, p. 43_
 - SP: 4 → 2
 - Space: 6 → 4
 
+#### Rogue Trader – Living Errata v1.4
+
 Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should require a Power of 6 instead of 5. The Plasma Accelerated Torpedo Tubes should require a Power of 2 instead of 1, a Space of 4 instead of 6, and a Ship Points of 2 instead of 4.
 
 _Source: RT Living Errata v1.4, p. 10_
@@ -304,6 +308,8 @@ _Source: RT Battlefleet Koronus, p. 43_
 **What changes:**
 
 - Space: 1 → 0
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 1–11: Archeotech Components (page 42): The Warp Antenna entry on this table should require a Space of 0 instead of 1.
 
@@ -364,6 +370,8 @@ _Source: RT Hostile Acquisitions, p. 74_
 - Power: – → 1
 - Space: – → 2
 - SP: – → 1
+
+#### Rogue Trader – Living Errata v1.4
 
 Null Bay (page 73): This Component should have the following profile in Table 2–23: Archeotech Components: Appropriate Hull Types: All Ships, Power: 1, Space: 2, SP: 1.
 

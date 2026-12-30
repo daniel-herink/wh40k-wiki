@@ -3,7 +3,7 @@ title: "Puppet Master"
 slug: puppet-master
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [psychic-power, telepathy, line-rt, line-ow, line-dh2]
 sources:
@@ -63,6 +63,8 @@ _Source: DH2 Core Rulebook, p. 215_
 **What changes:**
 
 - XP cost: 300 → 500
+
+### Rogue Trader – Living Errata v1.4
 
 Puppet Master (page 166): This Technique’s xp cost should be “500” not “300.” This should also be reflected in Table 6–7: Telepathic Domination Techniques.
 

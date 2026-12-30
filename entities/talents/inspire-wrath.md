@@ -3,7 +3,7 @@ title: "Inspire Wrath"
 slug: inspire-wrath
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Your words are capable of making individuals and crowds turn to violent anger. You gain +20 to Interaction Skill Tests when trying to inspire hate or anger against a particular object of your venomous words. Under these circumstances, you double the number of individuals you affect within a group. When combined with the Master Orator Talent, this results in you being able to affect 20 times the normal number of people.
 
 _Source: DH1 Salvation Demands Sacrifice (Radical's Handbook Supplement), p. 4_
@@ -46,7 +48,7 @@ The character knows just the turn of phrase that incites individuals or groups t
 
 _Source: DW Core Rulebook, p. 121_
 
-### Black Crusade – Core Rulebook
+### Black Crusade – Core Rulebook, Only War
 
 The character’s personal vitriol and bitter hatred is so ingrained in his being that the character can inspire the same hate in others. As a Full Action, the character can make a [Charm](../skills/charm-skill.md) Test to grant the effects of the Hatred Talent to any people in his immediate vicinity. Success on the test grants the Hatred Talent to the listeners (with the object of hate chosen by the character) for the duration of an encounter. Listeners can resist the effects of the characters speech (and therefore not be burdened with his chosen hatred) by passing an Opposed Willpower Test against the character’s Charm Skill Test. Inspire Wrath affects up to 10 times the character’s Fellowship, which can be increased with the use of the Demagogue Talent as normal. Both players and GMs should bear in mind, however, that once a crowd has been inspired to hatred or mindless anger the effects can be unpredictable...
 

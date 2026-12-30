@@ -3,7 +3,7 @@ title: "Fire Shield"
 slug: fire-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
@@ -55,6 +55,8 @@ _Source: DH2 Core Rulebook, p. 207_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Does the psychic power Fire Shield (page 206) give multiple retaliatory attacks when struck or just one? For example, if the psyker using that power is attacked with a full auto weapon and is hit four times, would his shield send back four attacks or just one for them all? And can the attacker evade the damage, since it happens during his own turn?
 

@@ -3,7 +3,7 @@ title: "Officer's Cutlass"
 slug: officers-cutlass
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | official | Melee | — | 1d10 R | 0 | [Shocking](../qualities/shocking-quality.md) | 3 kg | — | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Shock)
 

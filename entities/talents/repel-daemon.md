@@ -3,7 +3,7 @@ title: "Repel Daemon"
 slug: repel-daemon
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 105 | official | Pure Faith, Holy Radiance, Soul Decay |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Cast out the daemon, the unclean, and the spawn of the warp; from His holy graces you are delivered into the light and from the darkness of the pit your foes will return. This Talent allows the faithful to force a creature of the warp, such as a daemon, to retreat and can, with a suitable strength of will, keep it at bay, powerless to approach the favoured servant of the God-Emperor.
 

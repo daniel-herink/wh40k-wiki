@@ -3,7 +3,7 @@ title: "Damage Control"
 slug: damage-control
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -23,6 +23,8 @@ Applies to: vehicles.
 | DH2 Core Rulebook | 189 | official |
 
 ## Rules text
+
+### Only War
 
 The vehicle possesses some limited form of self-repair. This could be an ancient machine spirit, slaved servitors, quick-growing Wraithbone, or even a team of Grots scurrying across the hull hammering at loose armour plates and holding wires together. When a vehicle with the Damage Control Vehicle Trait suffers [Critical Damage](../rules/critical-damage.md) due to [Righteous Fury](../rules/attacks.md), the vehicle’s commander (or driver if there is no designated commander) may force the 1d5 to be re-rolled. The second result must be accepted even if it is worse than the first. Additionally, if a vehicle with the Damage Control Vehicle Trait ever catches fire, then attempting to put out that fire is a Free Action for whichever member of the crew or passengers makes the attempt.
 

@@ -3,7 +3,7 @@ title: "Metallican Gunslinger (DH1)"
 slug: metallican-gunslinger-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -64,6 +64,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 73, 74_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Under becoming a Metallican Gunslinger on page 73, the words “as well as benefits” should be removed from the last sentence of the first paragraph.
 

@@ -3,7 +3,7 @@ title: "High Techno-Arcana"
 slug: high-techno-arcana
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 84 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Archmagos has become a master of a specific field of scholarly or forbidden arts in the halls of the great data repositories, but his true expertise lies on the battlefield, where he augments his allies through control of data flows, small augmentations, or flat destruction. The Archmagos selects a SINGLE High Techno-Arcana. He may not switch this choice out later – choose wisely!
 

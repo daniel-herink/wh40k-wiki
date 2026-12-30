@@ -3,7 +3,7 @@ title: "Astartes Sniper Rifle"
 slug: astartes-sniper-rifle
 type: weapon
 created: 2026-12-21
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DW Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) | 4 kg | 20 | – |
 
 ## Description
+
+### Deathwatch
 
 The needle rifle offers the perfect combination of range, stealth, and deadliness. A low-power laser beam propels small slivers of crystallised toxin that, once lodged in flesh, dissolve into the bloodstream almost instantly. Many chemicals can be solidified into such rounds with the right equipment, and a variety are in use by the Deathwatch. The most common compound (and the standard ammunition for this weapon) is a viral toxin that leaves most enemies dead within moments of being wounded. As they have no muzzle flash, needle weapons are ideal for assassinations. The only argument against these exquisite weapons is that the brittle rounds have little penetrating power, making them next to useless against heavily armoured targets.
 

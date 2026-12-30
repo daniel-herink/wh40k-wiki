@@ -3,7 +3,7 @@ title: "Crawler"
 slug: crawler
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Deathwatch
+
 Worms, serpents and similar creatures crawl and slither rather than walk. The move for a creature with this Trait is half its Agility Bonus, but it does not take penalties for moving over Difficult Terrain.
 
 _Source: DH1 Core Rulebook, p. 330_
@@ -42,7 +44,7 @@ Worms, serpents, and similar creatures crawl and slither rather than walk. The b
 
 _Source: RT Core Rulebook, p. 365_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Worms, serpents, and similar creatures crawl and slither rather than walk. The base move for a creature with this trait is half their normal movement rate (round up) as determined by their Agility Bonus, but they do not take penalties for moving over difficult terrain.
 

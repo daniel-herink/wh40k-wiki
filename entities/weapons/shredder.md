@@ -3,7 +3,7 @@ title: "Shredder"
 slug: shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,11 +23,13 @@ class: ["Basic"]
 
 ## Description
 
+### Rogue Trader – Hostile Acquisitions
+
 Similar to the Deathspinner, but significantly smaller, the Shredder fires clusters of barbed monofilament wire that rapidly unfurl to envelop groups of enemies and eviscerate them. Their compact construction allows them to be wielded in one hand without the normal penalty.
 
 _Source: RT Hostile Acquisitions, p. 54 (described under “Dark Eldar Shredder”)_
 
-### Rogue Trader
+### Rogue Trader – The Soul Reaver
 
 The shredder unleashes an expanding mesh of monofilaments with miniscule barbs along their length. The mesh entangles the victim in an invisible net that slices apart the target as it struggles.
 

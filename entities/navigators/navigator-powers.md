@@ -3,7 +3,7 @@ title: "Navigator Powers"
 slug: navigator-powers
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -134,6 +134,8 @@ If a Navigator opens his warp eye fully, anyone gazing into its depths will witn
 
 #### Errata and FAQ
 
+##### Rogue Trader – Living Errata v1.4
+
 Navigator Powers (page 180): On page 180, the power The Lidless Stare should be changed to note that the power takes a Full Action.
 
 _Source: RT Living Errata v1.4, p. 6_
@@ -159,6 +161,8 @@ By examining the flow of the warp around him, the Navigator can anticipate near 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Navigator Powers (page 180): On page 180, the power Tides of Time and Space should be changed to note that the power takes a Free Action.
 
@@ -291,6 +295,8 @@ With this power, the Navigator is able to quickly snap open and close his Warp E
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Stripping the Husk (p. 191): The first sentence of the Novice level of this power reads “To use this power the Navigator makes an Opposed Willpower Test against the Target.” It should read “To use this power, the Navigator makes an Opposed Willpower Test against a Target in his direct line of sight within 100 metres.”
 

@@ -3,7 +3,7 @@ title: "Athletics"
 slug: athletics-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -125,6 +125,8 @@ _Source: DH2 Core Rulebook, p. 99–100_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 **Question:** Does Climbing a simple slope require an Athletics Test?
 

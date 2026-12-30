@@ -3,7 +3,7 @@ title: "Lances"
 slug: lances
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -93,6 +93,8 @@ _Source: RT Core Rulebook, p. 204_
 
 - Hull types: All Ships → Light Cruisers, Cruisers
 
+#### Rogue Trader – Living Errata v1.4
+
 Table 8-5: Supplemental Components (page 204): The Titanforge Lance Battery has an Appropriate Hull Types of “All ships.” This should be “Light Cruisers, Cruisers.”
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -134,6 +136,8 @@ _Source: RT Into the Storm, p. 159–160_
 
 - Hull types: All Ships → Light Cruisers, Cruisers
 - Space: 4 → 6
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 4–2: Lances and Macrobatteries (page 159): The entry Sunhammer Lance Battery should have an Appropriate Hull Type Entry of “Light Cruiser, Cruiser” instead of “All Ships.”
 
@@ -215,6 +219,8 @@ _Source: RT Battlefleet Koronus, p. 36_
 **What changes:**
 
 - Strength: 1 → 3
+
+#### Rogue Trader – Living Errata v1.4
 
 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery should have a listed Strength of 3, not 1.
 

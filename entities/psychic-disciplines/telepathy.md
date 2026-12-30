@@ -3,7 +3,7 @@ title: "Telepathy"
 slug: telepathy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -224,6 +224,8 @@ _Source: DH2 Core Rulebook, p. 213_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Closer Than Flesh box on page 179 ends with “… resulting in the loss of a further d10 Insanity or Corruption points.” This should be changed to “…resulting in the Psyker suffering a further d10 Insanity or Corruption points.”
 

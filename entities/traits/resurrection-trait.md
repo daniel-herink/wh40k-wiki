@@ -3,7 +3,7 @@ title: "Resurrection"
 slug: resurrection-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1]
 sources:
@@ -21,6 +21,8 @@ Some books print this as a talent: [Resurrection](../talents/resurrection.md).
 | DH1 Disciples of the Dark Gods | 102 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 If the Halo Device user is killed during this period and his body is not destroyed (burned to ash, dismembered, etc.) and if the Halo Device is not removed from his corpse, there is a percentage chance equal to one fourth of the user’s Willpower score that within several days his body will repair itself and re-animate. This resurrection drives him irrevocably insane, and he immediately progresses to the tertiary phase.
 

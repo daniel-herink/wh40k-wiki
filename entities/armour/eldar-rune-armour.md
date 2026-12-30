@@ -3,7 +3,7 @@ title: "Eldar Rune Armour"
 slug: eldar-rune-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -24,6 +24,8 @@ aliases: ["Eldar Rune Armor", "Rune Armor"]
 | RT Fear and Loathing 1.5.2 (as “Rune Armor”) | 88 | fan | All | 6 | — | Near Unique |
 
 ## Description
+
+### Rogue Trader – The Navis Primer
 
 The armour of a Farseer is etched with arcane runes of protection and provides innate defences to psychic wearers. Whenever an attack strikes the wearer, he may make a [Focus Power Test](../psychic-rules/using-psychic-powers.md) (Willpower) with a –30 Penalty as a Free Action. If he succeeds, reduce the Damage that would be dealt by the attack by an amount equal to his Psy Rating plus the Degrees of Success he scored on the Focus Power Test. If his Focus Power Test roll is lower than his effective Psy Rating, the attack is simply negated entirely instead.
 

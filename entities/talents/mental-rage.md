@@ -3,7 +3,7 @@ title: "Mental Rage"
 slug: mental-rage
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, dw]
 tags: [talent, line-dh1, line-dw]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DW Core Rulebook | 124 | official | Frenzy |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You channel your madness and hate into your Psychic Powers. You may use your Psychic Powers whilst in a Frenzied state,.
 

@@ -3,7 +3,7 @@ title: "Daemon Engine (Vehicle)"
 slug: daemon-engine-vehicle
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [trait, vehicle-trait, line-ow]
 sources:
@@ -23,6 +23,8 @@ Trait of the same name with other rules: [Daemon Engine](daemon-engine.md).
 | OW No Surrender | 140 | official |
 
 ## Rules text
+
+### Only War
 
 Daemon Engines are horrifying and unnatural unions of machine and Daemon, steel and Warp-spawned flesh, with steel cables that throb like veins and pistons housed in grotesque muscle. Daemon Engines are incredibly difficult to damage, and their plasteel and adamantine hulls rapidly heal, sealing wounds with ectoplasmic scabs.
 

@@ -3,7 +3,7 @@ title: "Veteran's Reflexes"
 slug: veterans-reflexes
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 26 | official | Agility 45, Talented (Pilot) |
 
 ## Rules text
+
+### Rogue Trader
 
 The greatest Tau battlesuit pilots can use their battlesuits in ways few others can even imagine. Their control of the suit’s motive systems is so precise and their reflexes so sharp that while piloting the massive armour they can actually transcend the limitations of their flesh-and-blood bodies, reacting to the whirling chaos of battle with a grace that they could never achieve outside their battlesuit.
 

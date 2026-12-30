@@ -3,7 +3,7 @@ title: "Skittish"
 slug: skittish
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ Applies to: mounts.
 | OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The mount is nervous and takes flight easily. If the mount is hit by a weapon with the [Concussive](../qualities/concussive-quality.md) or [Blast](../qualities/blast-quality.md) Qualities, or if an explosion occurs within 10 times the mount’s Perception Bonus in metres, the rider must take a Difficult (–10) Riding Test to maintain control. If the Test is failed, the mount moves as fast as it can directly away from the event that caused it to run, taking the rider with it. A mount with this Trait cannot have the Bred for War Trait.
 

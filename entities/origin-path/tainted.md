@@ -3,7 +3,7 @@ title: "Tainted"
 slug: tainted
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
@@ -53,6 +53,8 @@ _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Tainted (page 26): The mutant option for Tainted should only allow Explorers to select results of 74 or lower, not 76 or lower.
 

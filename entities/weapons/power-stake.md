@@ -3,7 +3,7 @@ title: "Power Stake"
 slug: power-stake
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | DH2 Enemies Within | 47 | official | Melee | – | 1d10+7 E | 5 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 1 kg | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Power Stake is another item in the Inquisitor’s arsenal that is designed to be as much a symbol as a weapon. It takes the form of a solid metre-long shaft of cold-forged iron, tapering to a wicked point on one end. The other end is fashioned into a handle, containing a power field generator. All along the shaft are thousands of etched runes, each a prayer against the psyker and an invocation against the warp. The power stakes of Witch Hunter Rykehuss were specially commissioned by that noted Inquisitor to be a bane against the witch and psyuser. He has actually commissioned several dozen, which by now have been scattered throughout the Sector with his blessing, to do the God-Emperor’s holy work. If this weapon strikes a target with a Psy Rating, it deals an additional 1d10 damage for every point of Psy Rating the target possesses (so a target with Psy Rating 3 would take an additional 3d10 damage). A Power Stake of Witch Hunter Rykehuss is always considered a [Best craftsmanship](../qualities/craftsmanship.md) weapon, granting the user +10 to Weapon Skill Tests and +1 damage, which has already been included in the profile.
 

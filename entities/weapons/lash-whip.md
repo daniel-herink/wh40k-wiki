@@ -3,7 +3,7 @@ title: "Lash Whip"
 slug: lash-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 A Lash Whip is a living scourge of muscle and sinew. Its tendrils snake around an opponent’s defences to strangle and ensnare those that are not sliced apart by the bony hooks at the tip of each tentacle.
 
 _Source: DW Core Rulebook, p. 374_
@@ -31,6 +33,8 @@ _Source: DW Core Rulebook, p. 374_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

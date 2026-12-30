@@ -3,7 +3,7 @@ title: "Groxwhip"
 slug: groxwhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | OW Core Rulebook | 186 | official | Melee | 3m | 1d10+3 R | 0 | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md), [Primitive](../qualities/primitive-quality.md) (6) | 4 kg | Scarce |
 
 ## Description
+
+### Rogue Trader, Only War
 
 “Groxwhip” may be an apocryphal name, as there is no strong evidence they were developed to help herd these massive beasts. It is more likely that most onlookers feel that a barbed steel whip covered with serrated edges could be used on nothing else. Unlike most whips, these are deliberately designed for lethal use as strikes will tear away chunks of flesh with each attack.
 

@@ -3,7 +3,7 @@ title: "Cybernetic Calibrations"
 slug: cybernetic-calibrations
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 98 | official | 3 | Two or more Cybernetics, Tech-Use +10, Cybernetic Boost | Intelligence, Tech |
 
 ## Rules text
+
+### Only War
 
 This character, either through initiation into the mysteries of the Omnissiah or tinkering that would certainly attract negative attention from such individuals, has fine-tuned his cybernetic implants to a point of optimization.
 

@@ -3,7 +3,7 @@ title: "Lasgun Volley"
 slug: lasgun-volley
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 101 | official | 1 | Ballistic Skill 30, Weapon Training (Las) | Ballistic Skill, General |
 
 ## Rules text
+
+### Only War
 
 The character has trained extensively with his trusty lasgun, including endless drills with his fellow soldiers, ensuring that their shots are perfectly timed to inflict maximum damage upon the enemy.
 

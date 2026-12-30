@@ -3,7 +3,7 @@ title: "Sacris Claymore"
 slug: sacris-claymore
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 The feral clansmen of Sacris are raised with giant claymores in their hands. After a warrior’s transfiguration into a Space Marine is complete, the sword of his youth is a light and simple thing, but the Storm Wardens have made a habit of forging improved versions of these primitive weapons of size and materials befitting an Adeptus Astartes. It is far from unheard of for an enraged Storm Warden to favour his simple claymore over a power sword, particularly when matters of honour are at stake. A Sacris claymore replaces the Astartes combat knife, and requires two hands to wield. The statistics for this weapon can be found in Table 5–8.
 
 _Source: DW Core Rulebook, p. 171 (described under “Sacris Claymore (Storm Wardens)”)_
@@ -40,6 +42,8 @@ _Source: DW Core Rulebook, p. 171 (described under “Sacris Claymore (Storm War
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

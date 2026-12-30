@@ -3,7 +3,7 @@ title: "Focus of the Justicar"
 slug: focus-of-the-justicar
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Daemon Hunter | 121 | official | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Grey Knights have access to a series of new Talents during their psychic training.
 

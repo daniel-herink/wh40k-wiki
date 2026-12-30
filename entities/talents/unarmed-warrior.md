@@ -3,7 +3,7 @@ title: "Unarmed Warrior"
 slug: unarmed-warrior
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -27,6 +27,8 @@ sources:
 | OW Core Rulebook | 154 | official | 1 | Weapon Skill 35, Agility 35 | Strength, Offence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the [Primitive](../qualities/primitive-quality.md) quality.
 

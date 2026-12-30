@@ -3,7 +3,7 @@ title: "Lord of Change"
 slug: lord-of-change
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc, dh2]
 tags: [creature, daemons-of-tzeentch, line-dw, line-bc, line-dh2]
 sources:
@@ -196,6 +196,8 @@ _Source: DH2 Enemies Beyond, p. 116_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Lord of Change (page 358): The NPC characteristics block title should instead read “Lord of Change (Master).”
 

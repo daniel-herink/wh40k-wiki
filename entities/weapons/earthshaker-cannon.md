@@ -3,7 +3,7 @@ title: "Earthshaker Cannon"
 slug: earthshaker-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Vehicle"]
 | OW Core Rulebook | 175 | official | Vehicle | 3,500m | S/–/– | 4d10+10 X | 8 | 1 | Full | [Blast](../qualities/blast-quality.md) (10+1d10), [Concussive](../qualities/concussive-quality.md) (5), [Indirect](../qualities/indirect-quality.md) (5) | 800 kg | Very Rare |
 
 ## Description
+
+### Only War
 
 This massive artillery gun is designed for long range bombardments, but it may also be used as a direct fire weapon when necessary. In either situation, it is ideal for levelling fortifications, destroying massive war machines, and obliterating any unsuspecting infantry. Earthshaker cannons are far larger than the indirect weapons carried by infantry, and fire over a much longer distance.
 

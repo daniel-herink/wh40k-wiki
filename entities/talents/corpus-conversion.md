@@ -3,7 +3,7 @@ title: "Corpus Conversion"
 slug: corpus-conversion
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [talent, line-dh1, line-bc]
 sources:
@@ -25,6 +25,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You can siphon the health of your physical body to fuel your powers. For every 2 points of Damage you voluntarily take, you may add your Willpower Bonus to your Power Roll. Using this Talent is a Free Action.
 
 _Source: DH1 Core Rulebook, p. 115_
@@ -38,6 +40,8 @@ _Source: BC Core Rulebook, p. 122_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Corpus Conversion on page 114 should read: “You can siphon the health of your phyical body to fuel your powers. The Psyker may suffer the loss of one permanent point of Toughness in order to gain a bonus 1d10 on his next Power roll. A Psyker may sacrifice up to his Willpower Bonus in Toughness points in this manner in a single round, gaining an additional 1d10 to the Power Roll for each point of Toughness sacrificed.”
 

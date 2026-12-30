@@ -3,7 +3,7 @@ title: "Unshakeable Faith"
 slug: unshakeable-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -26,6 +26,8 @@ aliases: ["Unshakable Faith"]
 | OW Core Rulebook | 154 | official | 2 | Willpower 35 | Willpower, Defence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Your faith that the Emperor will preserve you is so strong that you are unafraid of stepping into danger. You may re-roll any failed Willpower Tests to avoid the effects of Fear.
 

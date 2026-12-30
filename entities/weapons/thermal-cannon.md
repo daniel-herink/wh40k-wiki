@@ -3,7 +3,7 @@ title: "Thermal Cannon"
 slug: thermal-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Knight"]
 | RT The Fringe is Yours | 95 | fan | – | Knight | 200m | S/-/- | 3d10+10E | 15 | [Melta](../qualities/melta-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 A massive Melta weapon that can put the Knights on equal footing with enemy vehicles, only Titan Melta weapons are more powerful.
 

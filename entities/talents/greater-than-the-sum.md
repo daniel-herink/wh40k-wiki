@@ -3,7 +3,7 @@ title: "Greater Than the Sum"
 slug: greater-than-the-sum
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | Fel 45 |
 
 ## Rules text
+
+### Rogue Trader
 
 The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example.
 

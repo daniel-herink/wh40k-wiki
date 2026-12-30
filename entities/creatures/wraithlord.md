@@ -3,7 +3,7 @@ title: "Wraithlord"
 slug: wraithlord
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -71,6 +71,8 @@ _Source: RT The Koronus Bestiary, p. 58_
 
 - Traits: Unnatural Toughness (x3) becomes (x2)
 - T: 88 (18) → 88 (16)
+
+### Rogue Trader – Living Errata v1.4
 
 Wraithlord (page 57): The Wraithlord should possess the Unnatural Toughness (x2) Trait instead of the listed Unnatural Toughness (x3) Trait, and the Toughness Bonus listed with its Characteristics should be (16).
 

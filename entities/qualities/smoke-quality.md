@@ -3,7 +3,7 @@ title: "Smoke"
 slug: smoke-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,11 +32,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Rather than inflicting Damage, these weapons throw up dense clouds of smoke to create cover. When a hit is scored from a weapon with the Smoke quality, it creates a smokescreen 3d10 metres in diameter from the point of impact. This screen lasts for 2d10 Rounds, or less in adverse weather conditions (see the effects of Smoke on page 210).
 
 _Source: DH1 Core Rulebook, p. 130_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 These weapons throw up dense clouds of smoke to create cover. When a hit is scored from a weapon with the Smoke quality, it creates a smokescreen 3d10 metres in diameter from the point of impact. This screen lasts for 2d10 Rounds, or less in adverse weather conditions (see the effects of Smoke on page 248).
 
@@ -44,7 +46,7 @@ _Source: RT Core Rulebook, p. 117_
 
 Same text in: DW Core Rulebook, p. 145.
 
-### Black Crusade
+### Black Crusade, Only War
 
 Rather than inflicting Damage, these weapons throw up dense clouds of smoke to create cover. When a hit is scored from a weapon with the Smoke Quality, it creates a smokescreen a number of metres in diameter from the point of impact equal to the number in parenthesis (X). This screen lasts for 1d10+10 Rounds, or less in adverse weather conditions (see the effects of Smoke on page 243).
 

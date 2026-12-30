@@ -3,7 +3,7 @@ title: "Scythe"
 slug: scythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10+4 R | 3 | [Unbalanced](../qualities/unbalanced-quality.md), [Felling](../qualities/felling-quality.md) (1) | 6 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

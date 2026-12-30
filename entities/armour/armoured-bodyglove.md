@@ -3,7 +3,7 @@ title: "Armoured Bodyglove"
 slug: armoured-bodyglove
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [armour, line-rt, line-dh2]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 2 | 5 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 Armoured bodygloves are a favourite for assassins, as they offer full body protection with little or no reduction in mobility. Each bodysuit is normally tailored to the wearer, and can vary in effectiveness depending on the materials used from simple flak protection levels to degrees rivalling the finest carapace armour plating. Many are simply worn underneath normal clothing or robes so as to not reveal their nature.
 

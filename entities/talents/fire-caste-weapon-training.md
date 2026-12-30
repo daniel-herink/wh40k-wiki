@@ -3,7 +3,7 @@ title: "Fire Caste Weapon Training"
 slug: fire-caste-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
+
+### Rogue Trader
 
 This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
 

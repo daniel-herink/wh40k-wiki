@@ -3,7 +3,7 @@ title: "Righteous Blow"
 slug: righteous-blow
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 103 | official | 3 | Ballistic Skill 45 or Weapon Skill 45 or Willpower 45 | Offence, Willpower |
 
 ## Rules text
+
+### Only War
 
 The character is an instrument of divine wrath, bringing the Emperor’s judgment to the enemies of Mankind. He strikes without hesitation, crushing his foes utterly in the name of the God-Emperor. In battle, doubt has no place in his mind and mercy holds no sway over his heart, for those who have fallen from the light of the God-Emperor find redemption only in annihilation.
 

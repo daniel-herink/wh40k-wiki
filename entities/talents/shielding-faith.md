@@ -3,7 +3,7 @@ title: "Shielding Faith"
 slug: shielding-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 40 | official | 1 | Deny the Witch | Willpower, Defence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy fire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.
 

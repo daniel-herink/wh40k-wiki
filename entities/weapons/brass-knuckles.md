@@ -3,7 +3,7 @@ title: "Brass Knuckles"
 slug: brass-knuckles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d5–1 I | 0 | [Primitive](../qualities/primitive-quality.md) | 0.5 kg | 5 | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 In their most basic form, simple knuckle dusters worn around the foremost fingers can turn a simple punch into a powerful hit, enough to break bones.
 

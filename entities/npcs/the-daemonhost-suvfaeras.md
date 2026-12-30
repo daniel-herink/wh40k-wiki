@@ -3,7 +3,7 @@ title: "The Daemonhost Suvfaeras"
 slug: the-daemonhost-suvfaeras
 type: npc
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, daemons-unaligned, line-dh2]
 sources:
@@ -77,6 +77,8 @@ _Source: DH2 Core Rulebook, p. 438_
 - Claws, Damage: 1d10+10 (I) → 1d10+10 (R)
 - Talents: Furious Assault becomes Devastating Assault
 - Traits: Hover becomes Hover (1)
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:
 

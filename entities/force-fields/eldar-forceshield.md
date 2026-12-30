@@ -3,7 +3,7 @@ title: "Eldar Forceshield"
 slug: eldar-forceshield
 type: force-field
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [force-field, line-rt]
 sources:
@@ -22,6 +22,8 @@ aliases: ["Force Shield"]
 | RT Eldar Character Guide (as “Force Shield”) | 54 | fan | 75 | 0.2 kg | Unique |
 
 ## Description
+
+### Rogue Trader
 
 Rather than relying on cumbersome (by their standards) physical armour, many of the higher-ranking Eldar leaders instead turn to field protective devices. Forceshields are one such item, often worn on the arm or belt. These provide protection on par with the more powerful Imperial fields, but without the bulk or weight—indeed many resemble the ovoid jewels or other alien ornamentation favoured by this decadent race. Protection Rating: 75
 

@@ -3,7 +3,7 @@ title: "Scalptaker"
 slug: scalptaker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 122 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 2 kg | 40 | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

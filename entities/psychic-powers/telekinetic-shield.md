@@ -3,7 +3,7 @@ title: "Telekinetic Shield"
 slug: telekinetic-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -74,6 +74,8 @@ _Source: BC Core Rulebook, p. 227_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The threshold for the Telekinetic Shield described on page 177 should be 17.
 

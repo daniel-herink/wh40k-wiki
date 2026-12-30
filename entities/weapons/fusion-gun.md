@@ -3,7 +3,7 @@ title: "Fusion Gun"
 slug: fusion-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 20m | S/-/- | 2d10+9E | 13 | 6 | Full | [Reliable](../qualities/reliable-quality.md), [Melta](../qualities/melta-quality.md) | — | Near Unique |
 
 ## Description
+
+### Rogue Trader – Hostile Acquisitions
 
 Similar to meltaguns in effect and purpose, the fusion guns used by the Eldar are far more accurate and efficient, utilising technologies far more advanced than those of the Adeptus Mechanicus. In the hands of a skilled warrior, a fusion gun can sear through the weak points of an armoured vehicle, disabling or destroying it with almost surgical precision and contemptuous ease.
 

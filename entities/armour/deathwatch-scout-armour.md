@@ -3,7 +3,7 @@ title: "Deathwatch Scout Armour"
 slug: deathwatch-scout-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 
 ## Description
 
+### Deathwatch
+
 Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout armour is a lightweight, nonpowered suit of armour modified by Erioch Deathwatch armourers specifically to suit the needs of their unique mission. Similar to the armour worn by sniper Scouts of chapters like the Raven Guard, Deathwatch Scout armour is composed of a hardened ceramite chestplate that covers the Space Marine’s torso, shoulders and groin area worn over a reinforced body glove. Armoured, elbow-length gauntlets protect the wearer’s hands, while heavily reinforced, ceramite-toed grox-hide boots keep his feet safe and dry. Since Deathwatch Scout armour is essentially a half-suit over a form-fitted body glove, and is made of light materials, it doesn’t hinder the wearer’s movement and allows him to retain his natural agility and stealthiness while still providing excellent protection. This armour is often worn in conjunction with cameleoline cloaks. Although it’s not environmentally sealed like Astartes power armour, the composition of the body glove and numerous built-in systems keep the wearer relatively safe from hazardous conditions. The body glove is impregnated with special fibres coated with powerful unguents that provide limited protection from atomic, chemical, and biological threats. It is also woven with small, gel-filled passages that allow the Space Marine wearing it to better withstand heat and cold as it regulates his temperature. Mounted on the armour’s back is a heavy, hardened unit that contains, among other things, both drinking water and an oxygen supply. Water and air are delivered to the wearer through a dual-purpose rebreather/hydrator that acts as a gas mask and filters air from the surrounding atmosphere. He also wears an auto-injector glove beneath one of his gauntlets that functions much like the auto-injector system found in Astartes power armour. Along with the protective elements, there are a number of built-in systems designed to assist the Space Marine in his mission as the eyes and ears of his Deathwatch Battle-Brothers. In his back unit, the wearer carries an encrypted, long-range vox system that allows him to maintain contact with command, as well as communicate with airborne, armoured, and artillery units to act as a forward observer or fire-controller. The hard plates of the armour are painted with a special coating that makes it difficult to detect with autosense, auspex, and augur arrays. The combination of builtin systems and the inherent qualities of the armoured body glove and carapace make a Space Marine wearing this armour, while not as deadly as his power armoured Battle-Brothers, still an extremely formidable combatant. The different builtin systems and abilities of Infiltrator armour are as follows:
 
 - **Ceramite Plates:** The chestplate and gauntlets provide AP 7 to the body and arms.
@@ -39,6 +41,8 @@ _Source: DW Rites of Battle, p. 143_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Deathwatch Scout Armour (page 142): Add the following sentence to the end of the description: “Deathwatch Scout Armour does not inflict a penalty to [Silent Move](../skills/silent-move-skill.md) and [Concealment](../skills/concealment-skill.md) Skill Tests based on AP (see page 160 in the Deathwatch Rulebook).”
 

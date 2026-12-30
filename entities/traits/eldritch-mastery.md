@@ -3,7 +3,7 @@ title: "Eldritch Mastery"
 slug: eldritch-mastery
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -23,6 +23,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 68 | fan | Void Dreamer or Warlock Alternate Career |
 
 ## Rules text
+
+### Rogue Trader – The Navis Primer
 
 The Eldar are a race with immense psychic potential, and the finesse and subtlety with which they can manipulate the Warp surpasses believability and comprehension. Those who tread the harsh, ascetic Path of the Seer often do so for untold aeons, slowly but surely unlocking the secrets of each technique and mastering it to a degree impossible in short human lives. However, the Eldar do not rely on these slow and steady methods simply for tradition’s sake, or because their life-spans permit it; the maw of Slaanesh, the Doom of the Eldar, ever gapes open before them, and those who devote themselves to psychic Talents must be most careful of all, for She Who Thirsts can never truly be slaked nor definitively avoided. Consequently, Eldar psykers use psychic powers in a somewhat different—and usually much more guarded—way than reckless Renegade Psykers or even than cautious Astropaths. When making a [Focus Power Test](../psychic-rules/using-psychic-powers.md), an Eldar psyker chooses to use the Fettered, Unfettered, or Push level for the Test:
 

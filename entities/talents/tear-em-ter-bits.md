@@ -3,7 +3,7 @@ title: "Tear 'Em Ter Bits!"
 slug: tear-em-ter-bits
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 109 | official | 3 | Ogryn, Strength 50 | Strength, Offence |
 
 ## Rules text
+
+### Only War
 
 A truly enraged Ogryn is a terrible thing to behold, as childlike glee and enthusiasm gives way to something altogether fiercer and more primal. Enemies that provoke an Ogryn into such a state find only the small mercy that they do not have to endure such a terror for long, although their surviving comrades are likely to remember the grisly scene for the rest of their lives.
 

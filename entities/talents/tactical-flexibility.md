@@ -3,7 +3,7 @@ title: "Tactical Flexibility"
 slug: tactical-flexibility
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
+
+### Rogue Trader
 
 Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
 

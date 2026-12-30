@@ -3,7 +3,7 @@ title: "Combat Actions"
 slug: combat-actions
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -159,6 +159,8 @@ If you have a pistol in either hand you may fire them both (see Two-Weapon Fight
 
 ##### Errata and FAQ
 
+###### Dark Heresy (1st ed.) – Errata v3.0
+
 Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every two degrees of success. The maximum situational modifiers in combat should be +60/–60, instead of +30/–30 as described in the Combining Difficulties sidebar on page 197.
 
 _Source: DH1 Errata v3.0, p. 2_
@@ -215,6 +217,8 @@ If you have a pistol in either hand you may fire them both (see Two-Weapon Fight
 
 ##### Errata and FAQ
 
+###### Dark Heresy (1st ed.) – Errata v3.0
+
 The Actions section starting on page 190 should include a special note concerning combining semi-auto and full-auto fire with the [Scatter](../qualities/scatter-quality.md) quality, which reads “When firing a semi- or fullauto burst at point blank range with a weapon that has the [Scatter](../qualities/scatter-quality.md) quality, the extra hits for rate of fire and scatter are worked out separately and both applied. For example, Horatius Kane fires his combat shotgun at Heretic X. Kane is at point-blank range and fires a semi-automatic burst. Kane rolls 01 with his modified Ballistic Skill of 70 (30 BS, +30 for point-blank range, +10 for firing semi-auto) and hits by an amazing six degrees of success. He gets one hit at 70, one hit for semi-automatic at 50, and a third hit for semi-auto at 30 (he does not get a fourth hit at 10, because the combat shotgun’s rate of fire is 3). He would get additional hits for scatter at 50, 30 and 10, for a total of 6 hits on Heretic X, most likely shredding the cultist to bits in the Emperor’s name.”
 
 _Source: DH1 Errata v3.0, p. 10_
@@ -243,6 +247,8 @@ A result of 94 to 00 on your Ballistics Skill Test indicates that your weapon ha
 
 ##### Errata and FAQ
 
+###### Dark Heresy (1st ed.) – Errata v3.0
+
 Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Action from Full Auto Burst, and does not benefit from the normal +20 modifier for Full Auto.”
 
 _Source: DH1 Errata v3.0, p. 10_
@@ -268,6 +274,8 @@ Sometimes it is just best to get away from your opponent by any means you can. I
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (1st ed.) – Errata v3.0
 
 The Fleeing box on page 192 should have the line “…each opponent gets a free attack action against you…” changed to: “…each opponent gets a free Half Action melee attack against you…”
 
@@ -352,6 +360,8 @@ You can reload a missile weapon. See Chapter V: Armoury for the time it takes to
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (1st ed.) – Errata v3.0
 
 The Reload action on page 193 should include the extension: “For weapons that have a reload time of Full or longer, the reload action can be spread over two or more rounds. For example, if Garvel starts his turn by firing the last shot from his Laspistol, using a Half Action, he can use his second Half Action of the round to start reloading his Laspistol. As the Laspistol has a reload time of Full, his first Half Action of the next round is used to complete the Reload Action, and he can then fire a shot from his pistol as his second Half Action that round.”
 
@@ -465,6 +475,8 @@ The character rushes at his target and delivers a single melee attack. The targe
 
 ##### Errata and FAQ
 
+###### Rogue Trader – Living Errata v1.4
+
 Charge (page 238): The attacker’s Charge Move should refer to Table 9-30: Structured Time Movement (Metres/ Round), not Table 9-31.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -524,6 +536,8 @@ The character attempts to use guile and combat training to trick his opponent in
 - Feint, Subtype(s): Attack, Melee → Melee
 - Subtype of the action: Attack, Melee → Melee
 
+###### Rogue Trader – Living Errata v1.4
+
 Feint (page 237 and 239): In Table 9-4: Combat Actions and in its entry, Feint should not have the “Attack” subtype.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -560,6 +574,8 @@ If the weapon has the [Scatter](../qualities/scatter-quality.md) special quality
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Full Auto Burst (page 239): The total number of hits scored by a weapon cannot exceed the weapon’s Fully Automatic Rate of Fire.
 
@@ -637,6 +653,8 @@ By using superior footwork and aggression, the attacker can force his opponent t
 - Manoeuvre, Subtype(s): Attack, Melee, Movement → Melee, Movement
 - Subtype of the action: Attack, Melee, Movement → Melee, Movement
 
+###### Rogue Trader – Living Errata v1.4
+
 Manoeuvre (page 237 and 241): In Table 9-4: Combat Actions and in its entry, Manoeuvre should not have the “Attack” subtype.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -687,6 +705,8 @@ The active character runs, covering a distance equal to his Run Movement (see Ta
 
 ##### Errata and FAQ
 
+###### Rogue Trader – Living Errata v1.4
+
 Run (page 242): The character’s Run Movement should refer to Table 9-30: Structured Time Movement, not Table 9-31.
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -708,6 +728,8 @@ If the weapon has the [Scatter](../qualities/scatter-quality.md) special quality
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Semi-Auto Burst (page 242): The total number of hits scored by a weapon cannot exceed the weapon’s semiautomatic Rate of Fire.
 
@@ -866,6 +888,8 @@ Dodge is a Reaction that a character can perform when it is not his Turn. After 
 
 - Dodge, Subtype(s): Miscellaneous → Movement
 
+###### Deathwatch – Living Errata v1.1
+
 Dodge (page 237): In Table 8-1: Combat Actions, Dodge should have Movement subtype.
 
 _Source: DW Living Errata v1.1, p. 5_
@@ -900,6 +924,8 @@ The character attempts to use guile and combat training to trick his opponent in
 
 - Feint, Subtype(s): Attack, Melee → Melee
 - Subtype of the action: Attack, Melee → Melee
+
+###### Deathwatch – Living Errata v1.1
 
 Feint (page 237 and 239): In Table 8-1: Combat Actions and in its entry, Feint should not have the “Attack” subtype.
 
@@ -997,6 +1023,8 @@ By using superior footwork and aggression, the attacker can force his opponent t
 
 - Manoeuvre, Subtype(s): Attack, Melee, Movement → Melee, Movement
 - Subtype of the action: Attack, Melee, Movement → Melee, Movement
+
+###### Deathwatch – Living Errata v1.1
 
 Manoeuvre (page 237): In Table 8-1: Combat Actions and in its entry on page 241, Manoeuvre should not have the Attack subtype.
 
@@ -1165,6 +1193,8 @@ The active character takes extra time to make a more precise attack. Aiming as a
 
 - Aim, Description: +10 bonus to hit as a Half Action or +20 to hit as a Full Action on the character’s next attack, or target a specific body location. → +10 bonus to hit as a Half Action or +20 to hit as a Full Action on the character’s next attack.
 
+###### Black Crusade – Errata
+
 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.
 
 _Source: BC Errata, p. 3_
@@ -1199,6 +1229,8 @@ The character rushes at his target and delivers a single melee attack. The targe
 
 ##### Errata and FAQ
 
+###### Black Crusade – Errata
+
 Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. Once the attacker reaches his target, he may make a single Standard Attack at a +20 bonus (the +10 for Standard Attack is included). If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 237.”
 
 _Source: BC Errata, p. 3_
@@ -1220,6 +1252,8 @@ Instead of acting immediately, the character waits for an opportunity. When a ch
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Black Crusade – Errata
 
 **Question:** Does the Delay Action allow a character to use a second Attack Action if they have already attacked in that turn? And when an Attack is made as a delayed Action, does this allow the targeted character make a Dodge or Parry roll?
 
@@ -1277,6 +1311,8 @@ The attacker makes a Ballistic Skill Test with a –10 bonus to his attack. If h
 
 ##### Errata and FAQ
 
+###### Black Crusade – Errata
+
 Full Auto Burst (page 236): This Combat Action should include the following sentence at the end of the description: “A dice result of 94-00 indicates the weapon has Jammed (see Weapon Jams, page 246).”
 
 _Source: BC Errata, p. 4_
@@ -1333,6 +1369,8 @@ The character’s next actions are careful and guarded, making sure he remains w
 - Guarded Attack, Action: Guarded Attack → Guarded Action
 - Guarded Attack, Type: Full → Half
 - Guarded Attack, Subtype(s): Attack, Concentration, Melee → Concentration, Melee, Ranged
+
+###### Black Crusade – Errata
 
 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.
 
@@ -1721,6 +1759,8 @@ If the active character is unarmed or armed with a melee weapon, he can strike t
 
 ##### Errata and FAQ
 
+###### Only War – Living Errata v1.0
+
 Stun (page 248): The fifth sentence of this Action’s description begins: “If the attacker’s roll is equal or higher...” This should instead read “If the attacker’s roll is equal to or higher than this value...”
 
 _Source: OW Living Errata v1.0, p. 3_
@@ -1807,6 +1847,8 @@ The active character takes extra time to make a more precise attack. Aiming as a
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 **Question:** If a character makes two Aim Half Actions (page 218) in a row, would his next attack gain a +20 bonus?
 
 **Answer:** No, as the second Aim action negates the effects of the first (the Aim bonus only applies if the next action is an attack). So two Aim Half Actions only results in a +10 bonus. In the same manner, two back to back Aim Full Actions would only result in a +20 bonus on the following attack.
@@ -1878,6 +1920,8 @@ If the attack is a ranged attack, he must test his [Dodge](../skills/dodge-skill
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a pistol weapon is used in melee combat, can the defender make an Evasion reaction using Parry (page 220)?
 
@@ -1997,6 +2041,8 @@ The active character guards a specific area or target, poised to shoot at an opp
 
 ##### Errata and FAQ
 
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
+
 **Question:** Does the condition set for the Overwatch action (page 223) have to be a movement?
 
 **Answer:** It does not need to be a movement and can indeed be things such as an enemy firing. Note that it is triggered each time the condition is met, so if the condition is an enemy moving into the kill zone, the character will perform his set Overwatch response each time an enemy enters the zone. Depending on the condition, the GM might call for the Overwatching character to succeed on an [Awareness](../skills/awareness-skill.md) test to detect this, such as when an enemy carefully sneaking across the kill zone in heavy fog or darkness.
@@ -2020,6 +2066,8 @@ The active character can reload a ranged weapon. The amount of time the Reload a
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** What happens to any ammo in the current clip when a weapon is reloaded (page 223)?
 

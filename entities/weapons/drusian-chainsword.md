@@ -3,7 +3,7 @@ title: "Drusian Chainsword"
 slug: drusian-chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) | 7 kg | Average |
 
 ## Description
+
+### Rogue Trader
 
 Manufactured by a variety of forge worlds, these popular weapons are a familiar sight throughout the edges of the sector where memories of Saint Drusus burn brightly. On Drusus Day, many shrines are crowded with multitudes of followers, raising their chainswords (or mock replicas for the poor or young) in the air in honour of his works and sacrifice. For those who seek to continue the crusade in the Expanse, the common weapon pattern uses a curved cutlass-like blade. Most are a holy silver in colour, and favour a large spiked basket-guard to better smite the unclean xenos.
 

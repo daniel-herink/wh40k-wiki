@@ -3,7 +3,7 @@ title: "Banshee Power Sword"
 slug: banshee-power-sword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Melee"]
 | RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | 1d10+6E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | Near Unique |
 
 ## Description
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 A power sword utilized by the Howling Banshees Aspect Warriors.
 

@@ -3,7 +3,7 @@ title: "Aquatic"
 slug: aquatic
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 18 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The creature can breathe water as well as air, and can stay underwater indefinitely without the need to surface. Water is not treated as difficult terrain. As long as the creature is within water, WS and BS tests to attack him are at -10.
 

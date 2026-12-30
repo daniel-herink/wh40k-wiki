@@ -3,7 +3,7 @@ title: "Hidden Cultist"
 slug: hidden-cultist
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Ascension | 117 | official | — | Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The character is secretly a member of the inner circle of a cult. His identity concealed, the character can manipulate the workings and activities of the cult from within, using them as weapons against other enemies or as part of a wider and more subtle conspiracy. The cult in question may be a sect of the Imperial Creed, or a more sinister organisation that follows heretical beliefs, or even one that is engaged in the worship of daemons and the Dark Gods of Chaos. In these later cases, the character treads a dangerous path of radicalism, on one side of which is the wrath of the heretics they manipulate, and on the other discovery by and condemnation of their peers.
 

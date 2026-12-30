@@ -37,7 +37,7 @@ import json
 import re
 import shutil
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -404,6 +404,30 @@ def not_official(a, book_meta) -> str:
     return "" if auth == "official" else f" ({auth})"
 
 
+def source_headings(groups, book_meta) -> list[str]:
+    """One heading for each text of an entry, so that the headings alone say where the rules come from (user decision,
+    docs/PLAN.md). groups: [(appearance, [appearances with the same text])] -> "Dark Heresy (1st ed.), Rogue Trader".
+    The book stands behind the line if another text of the entry is from the same line, or if the book is not official."""
+    held = []
+    for a, same in groups:
+        one = {a["line"]: a}
+        for b in same:
+            if not not_official(b, book_meta):
+                one.setdefault(b["line"], b)
+        held.append(one)
+    count = Counter(line for one in held for line in one)
+    heads = []
+    for one in held:
+        parts = []
+        for line, a in one.items():
+            fan = not_official(a, book_meta)
+            book = f" – {source_label(a, book_meta).split(' ', 1)[1]}{fan}" if fan or count[line] > 1 else ""
+            parts.append(LINE_NAMES[line] + book)
+        heads.append(", ".join(parts))
+    twice = Counter(heads)
+    return [f"{h}, p. {a.get('desc_page') or a['page']}" if twice[h] > 1 else h for h, (a, _) in zip(heads, groups)]
+
+
 def fan_note(item, book_meta) -> list[str]:
     """Opening line of an item that only fan books have (user decision, docs/PLAN.md)."""
     if not item["appearances"] or any(a["authority"] != "fan" for a in item["appearances"]):
@@ -538,12 +562,13 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
         pass
     elif seen_text and all(a["desc"] in seen_text for a in with_text):
         first = seen_text[with_text[0]["desc"]]
-        out += [f"{level} Description", "", f"Same text as [{first}](#{heading_anchor(first)}).", ""]
+        out += [f"{level} Description", "", f"{level}# {source_headings([(with_text[0], with_text[1:])], book_meta)[0]}", "",
+                f"Same text as [{first}](#{heading_anchor(first)}).", ""]
     elif not with_text:
         out += [f"{level} Description", "", "_No description in source._", ""]
     else:
         base = with_text[0]
-        out += [f"{level} Description", ""] + desc_lines(base["desc"]) + ["",
+        own = ["",
                 f"_Source: {cite(base, book_meta, base['desc_page'])}"
                 + (f" (described under “{display_heading(base['desc_heading'])}”)"
                    if base["desc_match"] not in ("exact", "plural", "manual") else "")
@@ -557,14 +582,13 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
             seen.add((a["slug"], a["desc_page"]))
             sim = word_sim(base["desc"], a["desc"])
             (same if sim >= REPRINT else differs).append((a, sim))
+        heads = source_headings([(base, [a for a, _ in same]), *((a, []) for a, _ in differs)], book_meta)
+        out += [f"{level} Description", "", f"{level}# {heads[0]}", ""] + desc_lines(base["desc"]) + own
         if same:
             out += ["Same text in: " + "; ".join(f"{source_label(a, book_meta)} p. {a['desc_page']}{not_official(a, book_meta)}"
                                                  for a, _ in same) + ".", ""]
         sub = "#" * (len(level) + 1)
-        for a, sim in differs:
-            head = LINE_NAMES[a["line"]]
-            if not_official(a, book_meta):
-                head += f" – {source_label(a, book_meta).split(' ', 1)[1]}{not_official(a, book_meta)}"
+        for (a, sim), head in zip(differs, heads[1:]):
             out += [f"{sub} {head}", ""] + desc_lines(a["desc"]) + ["",
                     f"_Source: {cite(a, book_meta, a['desc_page'])}_", ""]
     cats = [] if grouped else category_notes(apps, book_meta)

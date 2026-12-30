@@ -3,7 +3,7 @@ title: "Grapplehawk"
 slug: grapplehawk
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [creature, cyber-and-psyber-animals, line-rt]
 sources:
@@ -58,6 +58,8 @@ _Source: RT Core Rulebook, p. 376_
 **What changes:**
 
 - Traits: Armour Plating is removed
+
+### Rogue Trader – Living Errata v1.4
 
 Grapplehawk (Falax-Pattern (page 375): This creature’s Traits list the “Armour Plating” Trait. This Trait should be removed.
 

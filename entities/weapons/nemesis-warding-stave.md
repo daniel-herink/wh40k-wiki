@@ -3,7 +3,7 @@ title: "Nemesis Warding Stave"
 slug: nemesis-warding-stave
 type: weapon
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 1d10+1 I | 0 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Defensive](../qualities/defensive-quality.md) | 5 kg | 6 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Designed as a defensive tool, the Nemesis Warding Stave can be used in melee combat to protect a bearer from attacks that would breach even the armour of a Terminator. When making a guarded attack with the stave, the character gains a +20 to [Dodge](../skills/dodge-skill.md) and [Parry](../skills/parry-skill.md) Tests. In addition, the weapon includes psychically activated refractor fields that add the users Psy Rating to his armour value against melee strikes and removes the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality from any melee weapon striking the user.
 

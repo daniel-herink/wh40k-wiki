@@ -3,7 +3,7 @@ title: "Heavy Mortar"
 slug: heavy-mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Vehicle"]
 | OW Shield of Humanity | 127 | official | Vehicle | 300m | S/–/– | †† | †† | 1 | Half | [Indirect](../qualities/indirect-quality.md) (3), [Reliable](../qualities/reliable-quality.md), †† | 400 kg | Rare |
 
 ## Description
+
+### Only War
 
 Despite its name, the heavy mortar is one of the smallest artillery weapons in service to the Imperial Guard. As the main armament of the Griffon artillery vehicle, the heavy mortar makes up for its lack of punch with a higher rate of fire and a broad suite of ammunition types, including the specially designed Siege Shell. In addition the specialist ammunition listed in this book, heavy mortars may also fire anti-plant rounds, smoke rounds, and starflare rounds, adding +2 to any Blast or Smoke Radiuses (or an extra minute of illumination for starflare rounds).
 

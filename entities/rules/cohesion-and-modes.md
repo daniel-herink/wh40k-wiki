@@ -3,7 +3,7 @@ title: "Cohesion, Solo Mode and Squad Mode"
 slug: cohesion-and-modes
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -63,6 +63,8 @@ Cohesion is a resource that must be used wisely by the Killteam during the cours
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Recovering Lost Cohesion (page 212): Add the following sentence to the description of this section: “Points of Cohesion recovered by the Kill-Team during a Mission can exceed the number of Cohesion Points generated at the start of the Mission (this may represent the Kill-team learning to work together to accomplish goals).”
 

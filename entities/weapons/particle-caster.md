@@ -3,7 +3,7 @@ title: "Particle Caster"
 slug: particle-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Pistol"]
 | RT Fear and Loathing 1.5.2 | 92 | fan | – | Pistol | 30m | S/3/- | 2d10+5X | 5 | — | — | [Concussive](../qualities/concussive-quality.md), [Reliable](../qualities/reliable-quality.md) | — | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Particle family of weapons fires miniscule streams of anti-matter at targets, which destroys them cleanly and efficiently. The weapons are noted for their reliability, only needing energy to contain the antimatter. Due to its small size, a Particle Caster is often paired with a melee weapon or another Particle Caster.
 

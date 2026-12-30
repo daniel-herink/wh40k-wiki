@@ -3,7 +3,7 @@ title: "Tooth Taker"
 slug: tooth-taker
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -71,6 +71,8 @@ _Source: DH2 Enemies Within, p. 84_
 **What changes:**
 
 - Heavy Hunting Dagger, Range: 5m → —
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Tooth Taker (page 83): Replace the Heavy Hunting Dagger profile with the following:
 

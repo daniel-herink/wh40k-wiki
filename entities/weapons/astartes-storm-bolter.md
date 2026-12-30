@@ -3,7 +3,7 @@ title: "Astartes Storm Bolter"
 slug: astartes-storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dw, bc]
 tags: [weapon, line-dh1, line-dw, line-bc]
 sources:
@@ -28,6 +28,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Combibolter”) | 155 | official | Basic | 80m | S/4/– | 1d10+9X | 4 | 32 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) | 15 kg | Extremely Rare | — | — | — |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Grey Knight bolt weapons function in much the same way as regular bolt weapons, albeit of a larger design and more robust manufacture. The advantages they gain from their size and superior ammunition quality is included in their profile. These weapons are common to the Grey Knights and often mounted on the wrist so that they might have a free hand to wield their force halberd two-handed. Essentially incorporating two boltguns side-by-side, these weapons are often issued with Psybolt Ammunition (see page 75). Grey Knights wear their Storm Bolters on a special wrist mount that allows them to fire the bolter while keeping their hands free.
 
@@ -72,6 +74,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

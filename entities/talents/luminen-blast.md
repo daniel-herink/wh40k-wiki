@@ -3,7 +3,7 @@ title: "Luminen Blast"
 slug: luminen-blast
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 | DH2 Core Rulebook | 130 | official | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | Ballistic Skill, Tech |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 With the proper prayer and projection of will, you are able to strike at the enemies of the Omnissiah. Using your electoo inductors, you may create a crackling ball of bio-electrical energy that you may fling at your foes. On a successful Ballistic Skill Test, you may direct this energy against a single target within 10 metres. The target takes Energy Damage equal to 1d10 plus your Willpower Bonus.
 
@@ -74,11 +76,15 @@ _Source: DH2 Core Rulebook, p. 130_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
 
 Luminen Blast (pages 117-118) and Luminen Charge (page 118) are both Standard Attacks, and thus take a Half Action to perform.
 
 _Source: DH1 Errata v3.0, p. 8_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Concerning the talents Luminen Blast and Luminen Shock (page 129):
 

@@ -3,7 +3,7 @@ title: "Storm of Iron"
 slug: storm-of-iron
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc, ow]
 tags: [talent, line-dw, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ sources:
 | OW Core Rulebook | 152 | official | 2 | Ballistic Skill 45, Weapon Training (any ranged) | Ballistic Skill, Offence |
 
 ## Rules text
+
+### Deathwatch
 
 When facing massed enemy, the Battle-Brother’s firepower is laid down in precise patterns and well trained rhythm, so that they create a storm of iron that kills and maims many. By such discipline, the Battle-Brother has faced enemies many times his number and emerged victorious. When using a flamer or firing a Semi or [Full Auto Burst](../rules/combat-actions.md) against an enemy with the Horde trait, the Battle-Brother doubles any Damage that he deals to the Horde’s Magnitude. For example, if the Battle-Brother’s attacks would reduce the Horde’s Magnitude by 5, this amount is doubled to 10.
 

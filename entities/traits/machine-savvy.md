@@ -3,7 +3,7 @@ title: "Machine-Savvy"
 slug: machine-savvy
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Something Other than Human | 5 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Something Other than Human (fan)
 
 Squat technology is quite advanced, often beyond anything the Adeptus Mechanicus can produce, and the Squats themselves do not treat it with the superstitious reverence common in the Imperium, but rather with a pragmatic and straightforward eye. All Squats are at familiar with a wide range of machines, and their irreverent understanding of them is often shocking to humans.
 

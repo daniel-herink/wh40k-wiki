@@ -3,7 +3,7 @@ title: "Naval Shotcannon"
 slug: naval-shotcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | RT Core Rulebook | 119 | official | Heavy | 40m | S/3/– | 2d10+4 I | 0 | 24 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 These much larger variants of a regular shotgun fire a huge shell (nearly twice the normal size) and can lay waste to large hordes of attackers. A close range hit from one can literally explode a man into a burst of shredded clothing and flesh. As imagined they generate tremendous recoil and must be mounted down or fired from a braced position to be effective.
 

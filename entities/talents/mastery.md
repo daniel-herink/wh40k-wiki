@@ -3,7 +3,7 @@ title: "Mastery"
 slug: mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [talent, talent-group, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 - **DH2 Core Rulebook:** Any skill
 
 ## Rules text
+
+### Black Crusade, Only War
 
 The character has become a consummate master of a single skill and can perform feats with it that would baffle lesser men. The character may spend an Infamy Point to automatically pass a Skill Test with his chosen skill provided the final modifier to his Skill Test is 0 or greater. In addition to simply passing the test the character passes it by a number of Degrees of Success equal to the Characteristic Bonus of its associated Characteristic. This Talent may be taken more than once, each time for a different Skill.
 

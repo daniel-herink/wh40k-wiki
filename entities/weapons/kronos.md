@@ -3,7 +3,7 @@ title: "Kronos"
 slug: kronos
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 135 | official | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | [Recharge](../qualities/recharge-quality.md) | 4 kg | 5,000 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Mk III Plasma Pistol Class: Pistol (Plasma) In addition to seeing military service, this sophisticated plasma pistol is offered for sale by the Mechanicus weaponsmiths of the Lathes at an exorbitant price for those who wish to purchase its sacred power. Just why this rare and potent device of the Omnissiah’s divine wrath is available for sale while other lesser weapons are not remains another inscrutable mystery of the Mechanicus. The Kronos has two settings: on the maximal setting it consumes three shots from the clip at once, and requires two Rounds after firing to recharge.
 

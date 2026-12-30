@@ -3,7 +3,7 @@ title: "Soulless Aura"
 slug: soulless-aura
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Core Rulebook | 93 | official | 1 | Willpower 30 | Finesse, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Many feel the Untouchable’s unnatural essence as a subconscious irritation. Those unused to this often find their emotional stability irritated to distraction from his mere presence.
 

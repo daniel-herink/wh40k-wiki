@@ -3,7 +3,7 @@ title: "Addictrix"
 slug: addictrix
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -19,6 +19,8 @@ sources:
 | BC Tome of Excess | 53 | official | 3 | Fellowship 50, Charm +10 | Slaanesh |
 
 ## Rules text
+
+### Black Crusade
 
 The Heretic is a master of seduction and manipulation, and has ways of securing power over those who succumb to his wiles. The Heretic may attempt to seduce an NPC into his service, and ensure continued service by making the NPC dependent on something only the Heretic can offer. First, the Heretic must defeat the chosen NPC in a social confrontation as described on page 60. Should the Heretic succeed, he can take advantage of his victim’s demoralised state and introduce him to whatever addicting substance the Heretic offers. The NPC becomes a Minion of the Heretic, retaining their profile and gear, and gaining a Loyalty value and the Monodevotant Trait.
 

@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -32,11 +32,13 @@ class: ["Melee"]
 
 ## Description
 
+### Dark Heresy (1st ed.) – Blood of Martyrs
+
 Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
 
 _Source: DH1 Blood of Martyrs, p. 117_
 
-### Dark Heresy (1st ed.)
+### Dark Heresy (1st ed.) – The Inquisitor's Handbook
 
 **Class:** Melee (Chain)
 
@@ -80,6 +82,8 @@ _Source: DH2 Core Rulebook, p. 160_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Eviscerator described on page 188 and in the Collected Melee Weapons table on page 250 should have a damage of 1d10+10 R and the [Tearing](../qualities/tearing-quality.md) quality.
 

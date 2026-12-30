@@ -3,7 +3,7 @@ title: "Whisper Line"
 slug: whisper-line
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Creatures Anathema | 88 | official | Melee | 1m | – | 1d10+1 R | 4 | – | – | [Flexible](../qualities/flexible-quality.md), [Tearing](../qualities/tearing-quality.md) | .5 kg | 4,500 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Another sign of the Enoulians’ advanced civilisation is their use of nearly monomolecular cords as lariats and garrottes. These lines are deadly in combat, but only the Enoulians seem able to use them without heavily reinforced gloves. The Whisper Line has a maximum range of 1 metre.
 

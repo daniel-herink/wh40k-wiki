@@ -3,7 +3,7 @@ title: "Boarding Pike"
 slug: boarding-pike
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10+3 X | 2 | [Primitive](../qualities/primitive-quality.md) | 4 kg | 30 | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

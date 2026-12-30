@@ -3,7 +3,7 @@ title: "QAAM"
 slug: qaam
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Missile"]
 | RT Fear and Loathing 1.5.2 | 103 | fan | Missile | 200m | 2/-/- | 3d10+10X | 10 | 12 | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Quick Maneuver Anti Air Missile hunts aircraft, tracking them in a limited flight path. This missile cannot target ground units, but reroll misses vs Aircraft. Up to two can be fired at a time.
 

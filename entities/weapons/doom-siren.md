@@ -3,7 +3,7 @@ title: "Doom Siren"
 slug: doom-siren
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Spray](../qualities/spray-quality.md) | 18 kg | Extremely Rare |
 
 ## Description
+
+### Deathwatch
 
 The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.
 

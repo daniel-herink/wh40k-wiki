@@ -3,7 +3,7 @@ title: "Rapid Reaction"
 slug: rapid-reaction
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have a hair trigger and react to a change in any situation in an instant. When Surprised or ambushed, you may make an Agility Test to act normally.
 
 _Source: DH1 Core Rulebook, p. 122_
 
-### Rogue Trader
+### Rogue Trader, Black Crusade, Only War
 
 The Explorer has honed his reactions to a razor’s edge, allowing him to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows him to act normally.
 

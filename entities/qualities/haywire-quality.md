@@ -3,7 +3,7 @@ title: "Haywire"
 slug: haywire-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 148 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Haywire weapons use blasts of electromagnetic radiation to destroy the inner workings of machines and technological devices. Everything within the field’s radius (in metres), indicated by the number in parenthesis, is affected. Roll 1d10 on the table below (adding any modifiers from the weapon) to determine the strength of the effect. As the field dissipates, the effect lessens one step each Round until it becomes Insignificant (i.e. a result of Major Disruption would become Minor Disruption the following round and then cease to have an effect the round after that). Additional Haywire attacks in the same area do not stack, but instead create a new effect that will either be ignored if lower than the current effect or replace it if higher.
 

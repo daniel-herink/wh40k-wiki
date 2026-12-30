@@ -3,7 +3,7 @@ title: "Tyranid Warrior"
 slug: tyranid-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc, ow]
 tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
@@ -225,6 +225,8 @@ _Source: OW Salvaging Solace, p. 17_
 **What changes:**
 
 - Devourer, RoF: –/–/10 → –/–/6
+
+### Deathwatch – Living Errata v1.1
 
 Tyranid Warrior (page 370-371): Change Devourer weapon entry to (30m; –/–/6; 1d10+6 R; Pen 0; Clip –; Reload –; Living Ammunition, Storm, Tearing).
 

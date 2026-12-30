@@ -3,7 +3,7 @@ title: "Navigator (RT)"
 slug: navigator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -290,6 +290,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Navigator Advances (page 61-63): The Navigator should be able to take the Skill Navigation (Warp) +20 at Rank 4 for 200 xp.
 

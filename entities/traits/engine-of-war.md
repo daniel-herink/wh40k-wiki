@@ -3,7 +3,7 @@ title: "Engine of War"
 slug: engine-of-war
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [trait, creature-trait, line-dw]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DW Rites of Battle | 113 | official |
 
 ## Rules text
+
+### Deathwatch
 
 When a Battle-Brother becomes a Dreadnought he is permanently changed and no longer human. In addition to the traits listed above, Dreadnoughts gain the following benefits and disadvantages:
 

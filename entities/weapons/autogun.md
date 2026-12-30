@@ -3,7 +3,7 @@ title: "Autogun"
 slug: autogun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -51,6 +51,8 @@ aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Cheap and easy to produce on even the lowest-tech planets, autoguns are a staple weapon across the Imperium. Durable, rugged and easily stocked with readily available ammunition, these weapons are a common sight especially in the rougher parts of the galaxy.
 
 _Source: DH1 Core Rulebook, p. 133_
@@ -93,6 +95,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Basic (SP)
 
 This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.
@@ -107,9 +111,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Alcher Mark I
 
 - Rld: 2 Full → Full
 
+### Rogue Trader – Living Errata v1.4
+
 Autogun (page 118): In Table 5-4: Ranged Weapons, the Autogun should have a reload time of “Full.”
 
 _Source: RT Living Errata v1.4, p. 3_
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

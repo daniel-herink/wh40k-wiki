@@ -3,7 +3,7 @@ title: "Third Eye"
 slug: third-eye
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 55 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Daemon Engine grows a large Warp-eye somewhere on its head or chest. The eye sees everything as it pulses with power and sends tendrils of psychic energy rippling across the Daemon Engine’s shell.
 

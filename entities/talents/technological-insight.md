@@ -3,7 +3,7 @@ title: "Technological Insight"
 slug: technological-insight
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 11 | official | Scholastic Lore (Tau Empire), Tech-Use +10 |
 
 ## Rules text
+
+### Rogue Trader
 
 Innovation and study of strange new technologies is second nature to the Tau, and in the Koronus Expanse there are many technological mysteries indeed. This character seeks to turn the weapons of the enemy to the Greater Good at every opportunity.
 

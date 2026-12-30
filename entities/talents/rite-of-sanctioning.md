@@ -3,7 +3,7 @@ title: "Rite of Sanctioning"
 slug: rite-of-sanctioning
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [talent, line-rt, line-dw]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DW Core Rulebook | 126 | official | Psy Rating |
 
 ## Rules text
+
+### Rogue Trader
 
 The Explorer has been brought before the Emperor and has received a miniscule fraction of His awesome strength, making the character far more resistant to the predations of the Warp. Choose one result on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) chart on page 160 (other than [Perils of the Warp](../psychic-rules/psychic-phenomena.md)). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp.
 

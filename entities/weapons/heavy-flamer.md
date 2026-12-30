@@ -3,7 +3,7 @@ title: "Heavy Flamer"
 slug: heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -43,6 +43,8 @@ aliases: ["Heavy Flamer (Locke)"]
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | 1d10+8E | 5 | — | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | — | — | Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 Large and heavy, these weapons typically require a crew of two men, one to aim and carry the barrel, and the other with the delightful job of having a large tank of promethium strapped to him. Characters in power armour or with a strength of 40 or more can carry the promethium and operate the weapon. Heavy Flamers are ideal for immolating entire swaths of enemy with each shot. If a Heavy Flamer has Sanctified Ammo it automatically succeeds on rolls to confirm any [Righteous Fury](../rules/attacks.md) against Daemons or Psykers.
 

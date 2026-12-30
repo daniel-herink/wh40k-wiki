@@ -3,7 +3,7 @@ title: "Missile Pod (Tau Battlesuit)"
 slug: missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -37,6 +37,8 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 ## Description
 
+### Rogue Trader – Tau Character Guide
+
 Mounted exclusively on Tau battlesuits, the missile pod weapon technology is used by the Tau to engage light vehicles. Although not as powerful as a krak warhead, and lacking the damage radius of frag missile, Tau missiles are nevertheless still very dangerous. Capable of rapid fire, they can shred infantry transports, skimmers, and other light vehicles with ease.
 
 _Source: RT Tau Character Guide, p. 37_
@@ -58,6 +60,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 **What changes:**
 
 - Special: Mounted → Arm Weapon Mounting
+
+### Deathwatch – Living Errata v1.1
 
 Table 13-2: Tau Weapons (page 366): Change “Mounted” Special ability of Plasma Rifle and Missile Pod to “Arm Weapon Mounting (see page 156)”.
 

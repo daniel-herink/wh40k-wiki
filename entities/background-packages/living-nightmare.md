@@ -3,7 +3,7 @@ title: "Living Nightmare"
 slug: living-nightmare
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -41,6 +41,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 36_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Living Nightmare background package on page 35 should impose 1d10 Insanity Points on a starting character.
 

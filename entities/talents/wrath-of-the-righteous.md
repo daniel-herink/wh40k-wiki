@@ -3,7 +3,7 @@ title: "Wrath of the Righteous"
 slug: wrath-of-the-righteous
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, dh2, rt]
 tags: [talent, faith-talent, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ sources:
 | RT Core Rulebook | 109 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – The Inquisitor's Handbook
 
 You are a killing angel and you visit the Emperor’s righteous fury on those who deny His dominion over the stars or those who profane that which is sacred.
 

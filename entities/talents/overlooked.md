@@ -3,7 +3,7 @@ title: "Overlooked"
 slug: overlooked
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 107 | official | 1 | Perception 35, Unremarkable | Perception, Defence |
 
 ## Rules text
+
+### Only War
 
 While the small stature of a Ratling limits the great deeds of might and valour that can be accomplished by his strength of arms, it goes a long way to ensuring his survival on a chaotic battlefield. Many a Ratling veteran has mastered the art of looking harmless, or at least less harmful than his brothers-in-arms.
 

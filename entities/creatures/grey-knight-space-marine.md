@@ -3,7 +3,7 @@ title: "Grey Knight Space Marine"
 slug: grey-knight-space-marine
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, people-of-the-imperium, line-dh2]
 sources:
@@ -86,6 +86,8 @@ _Source: DH2 Core Rulebook, p. 300_
 **What changes:**
 
 - Talents: Heightened Senses is removed
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Grey Knights Space Marine Reinforcement Character (page 299): Remove “Heightened Senses” from the talents list.
 

@@ -3,7 +3,7 @@ title: "Stub Revolver"
 slug: stub-revolver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ class: ["Pistol"]
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Based on an ancient and welltested design, the stub revolver is an ideal backup weapon.
 

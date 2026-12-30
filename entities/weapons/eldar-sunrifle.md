@@ -3,7 +3,7 @@ title: "Eldar Sunrifle"
 slug: eldar-sunrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 (as “Sunrifle”) | 86 | fan | – | Basic | 90m | S/4/8 | 1d10+6E | 7 | 60 | Full | [Reliable](../qualities/reliable-quality.md), [Storm](../qualities/storm-quality.md) | — | Unique |
 
 ## Description
+
+### Rogue Trader – Into the Storm
 
 A more advanced version of the Lasblaster, a Sunrifle sacrifices a longer range for even more firepower. Each discharge fires as many bolts of energy as a squad of Imperial guardsmen.
 

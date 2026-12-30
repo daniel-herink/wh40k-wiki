@@ -3,7 +3,7 @@ title: "Smart Missile System (Tau Battlesuit)"
 slug: smart-missile-system-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -31,6 +31,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 By equipping missiles with simple AIs based on those used in drones, the Earth caste has created a self-guiding weapon. A smart missile system lets a warrior engage foes that he cannot even see, provided he knows their rough location. This gives a pilot an incredible amount of tactical flexibility, helping him force entrenched foes out of cover and obliterating ambushes before the would-be attackers can even spring them. So long as an Explorer wielding a smart missile system knows his opponent’s location, he does not require line of sight to fire this weapon upon it. To hit a target out of his line of sight, he makes a Challenging (+0) Intelligence Test in lieu of any Ballistic Skill Tests he would make as part of the Attack Action.
 

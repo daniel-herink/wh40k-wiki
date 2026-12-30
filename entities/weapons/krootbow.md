@@ -3,7 +3,7 @@ title: "Krootbow"
 slug: krootbow
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, ow]
 tags: [weapon, line-rt, line-dw, line-ow]
 sources:
@@ -27,6 +27,8 @@ class: ["Basic", "\u2014", "\u2020"]
 | OW Enemies of the Imperium | 106 | official | — | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) | — | — |
 
 ## Description
+
+### Rogue Trader
 
 The Krootbow is an unusual weapon only rarely seen in Kindreds visiting the Koronus Expanse. At first glance, it appears to be nothing more than an unusual, if primitive, crossbow. Closer inspection reveals that considerable upgrades have been applied to this weapon, utilising unusual advanced magnetic technology of alien origin. It is suspected that some Tau artisan was involved in their construction, but whatever the truth, Krootbows possess a rotary firing system that allows the weapon to fire a flurry of quarrels with a single pull of the trigger. The quarrels possess mono-edged metallic heads and are often poisoned by the Kroot with various toxins.
 

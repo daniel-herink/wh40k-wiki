@@ -3,7 +3,7 @@ title: "Street Fighting"
 slug: street-fighting
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow]
 tags: [talent, line-dh1, line-dw, line-bc, line-ow]
 sources:
@@ -26,6 +26,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are a master of dirty tricks such as the low punch and the knife in the gut. When dealing [Critical Damage](../rules/critical-damage.md) with an unarmed attack or knife, you deal +2 points of Damage.
 
 _Source: DH1 Core Rulebook, p. 123_
@@ -36,7 +38,7 @@ The character is an experienced survivor of the kind of murderous fights that oc
 
 _Source: DW Core Rulebook, p. 128_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character is adept at close and dirty fighting, favouring small weapons or even his bare hands to take down his foes. When armed with a knife (powered, chain or otherwise), similar small weapon, or simply armed with his bare hands, he adds his Weapon Skill Bonus to any Critical Damage he inflicts.
 

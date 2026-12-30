@@ -3,7 +3,7 @@ title: "Rite of Awe"
 slug: rite-of-awe
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DW Core Rulebook | 126 | official | Mechanicus or Techmarine Implants |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Core Rulebook
 
 You may recite an infrasonic liturgy that causes awe and fear. All humans within a 50 metre radius regardless of their ability to hear, feel a sense of dread and religious guilt. Alongside these emotional effects, all humans take a –10 penalty to their next Skill Test. Characters may make a Willpower Test to shake off these effects. Whilst incanting the rite, you may not talk on any additional frequency. The rite is two minutes long, and it is considered very bad form to break off incantations at any point within the liturgy. Note that humans without auditory implants cannot hear infrasonic sound, and thus will assume you are not speaking.
 

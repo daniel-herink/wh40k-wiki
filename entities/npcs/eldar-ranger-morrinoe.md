@@ -3,7 +3,7 @@ title: "Eldar Ranger Morrinoe"
 slug: eldar-ranger-morrinoe
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, eldar, line-dh2]
 sources:
@@ -72,6 +72,8 @@ _Source: DH2 Forgotten Gods, p. 106_
 **What changes:**
 
 - Shuriken Pistol, Clip: 50 → 60
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Morrinoe, Eldar Ranger (page 105): Replace the shuriken pistol profile with the following:
 

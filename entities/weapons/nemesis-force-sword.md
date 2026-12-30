@@ -3,7 +3,7 @@ title: "Nemesis Force Sword"
 slug: nemesis-force-sword
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 1d10+2 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Balanced](../qualities/balanced-quality.md) | 6 kg | 1 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 A lighter version, of the force halberd, a force sword can take many forms. Force swords are crafted using arcane magicks and complex scientific formulae and incorporates a powerfield like all Nemesis Force Weapons. Their balanced grips and nearly indestructible construction makes them perfect for parrying even the attacks of even the most powerful daemonic foe. If the bearer has a Force Field, the Nemesis Force Sword adds +10 to the Field Rating.
 

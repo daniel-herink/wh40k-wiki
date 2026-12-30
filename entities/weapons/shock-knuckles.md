@@ -3,7 +3,7 @@ title: "Shock Knuckles"
 slug: shock-knuckles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 1 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Worn like regular knuckle-dusters, each resembles a thick band of insulating leather with large metal knobs above each finger. On impact it administers a violent electrical shock to the target.
 

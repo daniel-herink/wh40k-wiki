@@ -3,7 +3,7 @@ title: "Mimic"
 slug: mimic
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have an extraordinary ability to copy another person’s voice patterns. This may be due to implanted vox synthesisers, training or natural Talent. You must have listened to your target for at least one hour in order to study their voice properly. You must also understand their language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) [Scrutiny](../skills/scrutiny-skill.md) Test to realise that you are not the person you are mimicking. If you have based your voice patterns on anything other than “live” conversations where you are in the same room as your target (for example vox recordings, or commlink conversations), the Difficulty of this Scrutiny Test is reduced to Challenging (+0). Note this does not make you look like your target; you merely sound like them. If a listener can clearly see you are not the person you are copying, your deception automatically fails.
 
 _Source: DH1 Core Rulebook, p. 120_
@@ -46,7 +48,7 @@ Vox synthesisers, training, or innate abilities allow the character to accuratel
 
 _Source: DW Core Rulebook, p. 124_
 
-### Black Crusade – Core Rulebook
+### Black Crusade – Core Rulebook, Only War
 
 Vox synthesisers, training, or innate abilities allow the character to accurately mimic the voice of another. The character must study the voice patterns of his intended target for at least one hour for proper imitation, and speak the same language. The character cannot accurately copy the voice of a xenos due to the difference in physiology and the subtle complexities of most alien languages. Listeners must pass a [Scrutiny](../skills/scrutiny-skill.md) Skill Test with a –10 penalty to penetrate the deception. If the character’s study relied on vox recordings, or comm-link conversations rather than in-person observation, then there is no penalty to the Scrutiny Skill Test to see through it. The character’s deception automatically fails if the listener can clearly see him.
 

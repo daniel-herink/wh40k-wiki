@@ -3,7 +3,7 @@ title: "Disciplines of the Old Ones"
 slug: disciplines-of-the-old-ones
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 26 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Skink Oracle meditates on the wisdom of his enlightened forebears, enhancing body and mind to better fight the ancient enemy featured in the last book. Select a single discipline from the list below when this talent is taken. No discipline may be taken twice. Note that in all cases, only the character is affected, not any mounts or allies.
 

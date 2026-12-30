@@ -3,7 +3,7 @@ title: "Mauler"
 slug: mauler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 121 | official | Pistol | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | [Reliable](../qualities/reliable-quality.md) | 2.75 kg | 375 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Bolt)
 

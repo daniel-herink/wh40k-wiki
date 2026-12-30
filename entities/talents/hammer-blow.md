@@ -3,7 +3,7 @@ title: "Hammer Blow"
 slug: hammer-blow
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 
 ## Rules text
 
+### Deathwatch, Black Crusade
+
 The Battle-Brother strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the Battle-Brother makes an [All Out Attack](../rules/combat-actions.md) manoeuvre to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the [Shocking](../qualities/shocking-quality.md) quality to represent the concussive force of the blow’s impact.
 
 _Source: DW Core Rulebook, p. 120_
@@ -50,6 +52,8 @@ _Source: DH2 Core Rulebook, p. 129_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Is the Hammer Blow talent (page 128) valid for unarmed combat?
 

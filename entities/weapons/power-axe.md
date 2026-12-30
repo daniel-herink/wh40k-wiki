@@ -3,7 +3,7 @@ title: "Power Axe"
 slug: power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ aliases: ["Loi Pattern Power Axe", "Power Axe (Mezoa)"]
 
 ### Description
 
+#### Only War
+
 Power axes allow for greater impact when striking than a power sword, but are clumsier to use. They are viewed as a brutal and unsubtle weapon, more suited for crude assault work against rebellious underhive scum or foul xenos races. The huge arc needed to properly attack with one makes use difficult when fighting within enclosed spaces. To compensate for this, some feature shorter handles, while others ignore this detriment to maximise swing length. This a onehanded melee weapon.
 
 _Source: OW Core Rulebook, p. 187_
@@ -57,6 +59,8 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ### Description
 
+#### Rogue Trader
+
 Power axes allow for greater impact when striking than a power sword, but are clumsier to use. They are viewed as a brutal and unsubtle weapon, more suited for crude assault work against rebellious underhive scum or foul xenos races. The huge arc needed to properly attack with one makes use difficult in most ships, so the Mezoa-pattern features a shorter handle but larger and crescent blade.
 
 _Source: RT Core Rulebook, p. 131_
@@ -68,6 +72,8 @@ _Source: RT Core Rulebook, p. 131_
 | RT Into the Storm | 124 | official | Melee | — | 1d10+7 E | 9 | [Power Field](../qualities/power-field-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 9 kg | Extremely Rare |
 
 ### Description
+
+#### Rogue Trader
 
 Unlike the more common Mezoa power axe with its broad blade, the Loi model sacrifices some cutting edge length for a longer haft, thus keeping the weight roughly the same. As it can be swung in a longer arc, it can strike with greater penetration. Each is almost a 1.5 meters in length, and some users modify the top of the axe in order to fashion a very intimidating walking stick. This weapon requires two hands to use.
 

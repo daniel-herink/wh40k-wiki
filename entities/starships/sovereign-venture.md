@@ -67,6 +67,8 @@ _Source: RT Into the Storm, p. 169_
 - Weapon Capacity: Dorsal 1, Prow 1 → Prow 1, Port 2, Starboard 2
 - Total cost: 31 → 70
 
+### Rogue Trader – Living Errata v1.4
+
 Sovereign Venture (page 168): The Weapon Capacity Slots for the Sovereign Venture should be “Prow 1, Port 2, Starboard 2,” and the SP Total Cost should be “70.”
 
 _Source: RT Living Errata v1.4, p. 9_

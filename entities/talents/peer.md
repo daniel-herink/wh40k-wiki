@@ -3,7 +3,7 @@ title: "Peer"
 slug: peer
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -57,6 +57,8 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 - **DH2 Core Rulebook:** Any listed in the sidebar The Powers of Askellon (see page 126), others at GM’s discretion
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Core Rulebook
 
 You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group.
 
@@ -127,6 +129,8 @@ _Source: DH2 Core Rulebook, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Peer (page 130): Replace the second to the last sentence in the last paragraph with “In game terms, the bonus to Fellowship and Influence tests increases to +10 times X.”
 

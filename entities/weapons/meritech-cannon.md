@@ -3,7 +3,7 @@ title: "Meritech cannon"
 slug: meritech-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Into the Storm | 121 | official | Pistol | 15m | S/–/– | 2d10+4 X | 4 | 6 | 3 Full | [Blast](../qualities/blast-quality.md) (1) | 0.5 kg | Unique |
 
 ## Description
+
+### Rogue Trader
 
 Created reportedly by the persecuted Meritech Clans, renegade humans who warred against the Calixis Sector centuries ago, this weapon fires tiny marble-like devices that explode with a blast similar to a krak missile round. Sometimes this weapon is built into specialised bracers, but it is far more often encountered as a thin tube studded with black crystalline controls.
 

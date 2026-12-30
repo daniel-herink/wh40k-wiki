@@ -3,7 +3,7 @@ title: "Stub Automatic"
 slug: stub-automatic
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -42,6 +42,8 @@ aliases: ["Dorcas Pattern", "Dorcas-pattern Trophy Stub Automatic"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Just as common as the revolver variant, the stub automatic allows for a greater rate of fire and clip capacity, though at the cost of reliability.
 
 _Source: DH1 Core Rulebook, p. 133_
@@ -77,6 +79,8 @@ _Source: DH2 Core Rulebook, p. 157_
 | DH1 The Inquisitor's Handbook (as “Dorcas Pattern”) | 178 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — | 1.5 kg | 150 | Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

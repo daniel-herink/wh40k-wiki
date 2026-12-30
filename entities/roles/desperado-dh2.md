@@ -3,7 +3,7 @@ title: "Desperado (DH2)"
 slug: desperado-dh2
 type: dh2-role
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh2]
 tags: [role, line-dh2]
 sources:
@@ -86,6 +86,8 @@ _Source: DH2 Core Rulebook, p. 67–68_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Could a Desperado use this ability with a pistol weapon that has no single shot RoF value, and could only be fired in semiautomatic or full auto burst?
 

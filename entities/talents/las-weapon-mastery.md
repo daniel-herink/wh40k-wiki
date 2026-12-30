@@ -3,7 +3,7 @@ title: "Las Weapon Mastery"
 slug: las-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 67 | fan | — | Swooping Hawk Alternate Career | — |
 
 ## Rules text
+
+### Only War
 
 The character’s time spent training with las weapons is perhaps only exceeded by his time spent using them to kill the enemies of the God-Emperor in the fields of war. The character is an expert with las weapons, attuned as much to the weapon’s machine spirit as to its physical characteristics.
 

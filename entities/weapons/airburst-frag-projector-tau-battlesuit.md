@@ -3,7 +3,7 @@ title: "Airburst Frag Projector (Tau Battlesuit)"
 slug: airburst-frag-projector-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -30,6 +30,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Airbursting Fragmentation Projector fires an explosive with an onboard drone intelligence that calculates the best trajectory and dispersal pattern for maximum casualties.
 

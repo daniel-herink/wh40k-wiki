@@ -3,7 +3,7 @@ title: "Cynis-Pattern Plasma Ejectors"
 slug: cynis-pattern-plasma-ejectors
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 124 | fan | – | Heavy | 60m | -/2/- | 2d10+12E | 10 | 16 | 6 Full | [Overheats](../qualities/overheats-quality.md), [Maximal](../qualities/maximal-quality.md), [Blast](../qualities/blast-quality.md) (3), [Plasma Wave](../qualities/plasma-wave-quality.md) | Near Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The last sad legacy of the traitor forge world of Estaban III, the Cynis-Pattern Plasma Ejector trades the reliability, range, and blast of the Hellex Plasma Mortar for rate of fire and volatility. One can reduce a battlefield to ash with this weapon, though there is a high chance of the Thanatar bearing it being reduced to slag as well.
 

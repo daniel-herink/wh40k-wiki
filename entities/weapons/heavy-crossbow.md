@@ -3,7 +3,7 @@ title: "Heavy Crossbow"
 slug: heavy-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook (as “Crossbow, Heavy”) | 96 | official | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | [Primitive](../qualities/primitive-quality.md) | 5 kg | 75 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Primitive)
 

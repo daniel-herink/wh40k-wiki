@@ -3,7 +3,7 @@ title: "Master Enginseer"
 slug: master-enginseer
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc, ow]
 tags: [talent, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,6 +28,8 @@ sources:
 | OW Core Rulebook | 149 | official | 3 | Tech Use +20, Mechanicus Implants | Intelligence, Tech |
 
 ## Rules text
+
+### Rogue Trader
 
 The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a [Fate Point](../rules/fate-points.md) for automatic success on a [Tech-Use](../skills/tech-use-skill.md) Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
 
@@ -56,6 +58,8 @@ _Source: OW Core Rulebook, p. 149_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Rogue Trader – Living Errata v1.4
 
 Master Enginseer (page 92): The Tech Use Prerequisite for Master Enginseer in is +10. It should be +20.
 

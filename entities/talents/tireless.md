@@ -3,7 +3,7 @@ title: "Tireless"
 slug: tireless
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 105 | official | 2 | Toughness 40, Willpower 35 | Defence, Willpower |
 
 ## Rules text
+
+### Only War
 
 Through brute force of will or extreme physical resilience, this character is capable of carrying on through extreme adversity and exhaustion without losing significant efficiency.
 

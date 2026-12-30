@@ -3,7 +3,7 @@ title: "Moirax Conversion Beam Cannon"
 slug: moirax-conversion-beam-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Moirax"]
 | RT The Fringe is Yours | 96 | fan | 200m < Target | Moirax | 200m < Target | S/-/- | 3d10+20E | 8 | [Blast](../qualities/blast-quality.md) (10) | – |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Heavier than most conversion beamers, but much smaller than the Conversion Beam Cannon mounted on the Acastus Knight Asterius, the Moirax Conversion Beam Cannon provides atom-breaking power on a (relative) budget and scale.
 

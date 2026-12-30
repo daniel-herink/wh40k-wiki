@@ -3,7 +3,7 @@ title: "Fieldcraft"
 slug: fieldcraft-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [trait, creature-trait, line-rt, line-dw]
 sources:
@@ -25,6 +25,8 @@ Some books print this as a talent: [Fieldcraft](../talents/fieldcraft.md).
 | DW Rising Tempest | 120 | official |
 
 ## Rules text
+
+### Rogue Trader, Deathwatch
 
 Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
 

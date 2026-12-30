@@ -3,7 +3,7 @@ title: "Chainblade"
 slug: chainblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+1 R | 1 | [Tearing](../qualities/tearing-quality.md) | 2 kg | Scarce |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 Chainblades are one of the smallest chain weapons, little more than a knife with a tiny chain around its edge. The size is deceptive, for the extra tearing the chain provides makes it much more effective than any ordinary dagger.
 

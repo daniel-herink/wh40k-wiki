@@ -3,7 +3,7 @@ title: "Glassteed"
 slug: glassteed
 type: creature
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, beasts-and-monsters, line-dh2]
 sources:
@@ -58,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 191_
 **What changes:**
 
 - Traits: adds Size (6)
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Glassteed (page 190): Replace the Traits entry with: “Natural Weapons (Dagger Teeth), Quadruped, Resistance (Poisons, Radiation), Size (6)
 

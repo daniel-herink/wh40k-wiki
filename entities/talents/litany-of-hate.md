@@ -3,7 +3,7 @@ title: "Litany of Hate"
 slug: litany-of-hate
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 122 | official | Hatred (any) |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are so impassioned in your hatred that you can rouse others to similar heights of emotion. As a Full Action, you may make a [Charm](../skills/charm-skill.md) Test to extend the effects of your Hatred talent to those around you. A successful Test grants a +10 bonus to Weapon Skill Tests to one target per point of your Fellowship Bonus when fighting your hated foes. The effects last for the duration of the encounter.
 

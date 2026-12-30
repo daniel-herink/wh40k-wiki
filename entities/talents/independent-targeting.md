@@ -3,7 +3,7 @@ title: "Independent Targeting"
 slug: independent-targeting
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,11 +30,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are skilled enough with firearms that you can fire in two directions at once. When firing two weapons at once, you may attack targets that are more than 10 metres apart.
 
 _Source: DH1 Core Rulebook, p. 118_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch, Black Crusade
 
 The Explorer has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action, the targets need not be less than 10 metres apart.
 

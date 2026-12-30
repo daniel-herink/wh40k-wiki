@@ -3,7 +3,7 @@ title: "Rite of Fear"
 slug: rite-of-fear
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DW Core Rulebook | 126 | official | Mechanicus or Techmarine Implants |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Core Rulebook
 
 You may recite an infrasonic dirge, which causes terror within the weak.
 

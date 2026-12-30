@@ -3,7 +3,7 @@ title: "Dark Lance (Tau Battlesuit)"
 slug: dark-lance-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -30,6 +30,8 @@ _Not in any suit's recommended loadout._
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The explosive energies of the Dark Lance make it the preferred weapon of the Dark Eldar Kabalites lucky enough to own one. The weapon’s ability to pierce armor also makes it a favorite of Battlesuit operators who wish to maintain distance against their foes while still retaining killing potential.
 

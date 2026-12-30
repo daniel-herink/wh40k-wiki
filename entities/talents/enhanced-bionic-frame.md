@@ -3,7 +3,7 @@ title: "Enhanced Bionic Frame"
 slug: enhanced-bionic-frame
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 118 | official | Machinator Array |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The Throne Agent’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The Throne Agent gains the Auto-stabilised Trait (see Dark Heresy page 329).
 

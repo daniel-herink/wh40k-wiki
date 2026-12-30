@@ -3,7 +3,7 @@ title: "Imperial Psyker (DH1)"
 slug: imperial-psyker-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -567,6 +567,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 IMPERIAL PSYKER (Page 26) Starting Skills: Speak Language (Low Gothic) (Int) Psyniscience (Per) Invocation (WP) Trade (Merchant) (Fel) or Trade (Soothsayer) (Fel) Literacy (Int) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) or Pistol Training (Las) Psy Rating 1
 

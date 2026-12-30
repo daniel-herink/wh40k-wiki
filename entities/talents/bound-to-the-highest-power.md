@@ -3,7 +3,7 @@ title: "Bound to the Highest Power"
 slug: bound-to-the-highest-power
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 37 | official | 3 | Warp Lock | Willpower, Defence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Astropath’s connection to the Emperor protects him from the dangers of the Warp and the predations of its unholy denizens. Imbued with only a minuscule fraction of the Emperor’s power, it is enough to safeguard the Astropath’s soul and protect his allies.
 

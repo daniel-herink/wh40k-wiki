@@ -3,7 +3,7 @@ title: "Fusion Cascade (Tau Battlesuit)"
 slug: fusion-cascade-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -29,6 +29,8 @@ class: ["Hazard", "Heavy"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 A modified version of the standard fusion blaster that trades raw power for a vastly improved rate of fire, this weapon was designed for use with the larger XV9 Hazard Suits. A fusion cascade unleashes a blistering torrent of energy that punches holes in armour with ease and transforms everything else in its path to swirling ash.
 

@@ -3,7 +3,7 @@ title: "Tormentor's Inspiration"
 slug: tormentors-inspiration
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 11 | official | Power Through Pain, Surgical Precision |
 
 ## Rules text
+
+### Rogue Trader
 
 Madness has entirely consumed this Dark Eldar’s mind, and of this insanity comes a brilliance unparalleled in its acuity and depravity.
 

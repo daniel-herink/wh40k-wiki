@@ -3,7 +3,7 @@ title: "Size"
 slug: size
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ aliases: ["Hulking", "Scrawny"]
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Core Rulebook, Rogue Trader, Deathwatch
+
 Creatures come in one of seven different size categories, as shown on the following chart. Size affects movement and how easy or hard it is to strike that creature in combat. (When calculating movement, apply the size modifier first, and then other modifiers from other Traits or Talents.) For the purposes of comparison, a human is an average-sized creature.
 
 | Size | Modifier to hit | Concealment / Stealth | Base movement |
@@ -51,7 +53,7 @@ _Source: DH1 Core Rulebook, p. 333_
 
 Same text in: RT Core Rulebook, p. 368; DW Core Rulebook, p. 135.
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 Creatures come in one of ten different size categories, as shown on Table 4-8: Size. Size affects movement, how well the creature can hide and move undetected and how easy or hard it is to strike in combat. When calculating movement, apply the size modifier first, and then other modifiers from other Traits or Talents (such as Quadruped). For the purposes of comparison, a human is a Size (4) creature. Note, a creature’s movement cannot be reduced to less than 1.
 
@@ -72,13 +74,13 @@ _Source: BC Core Rulebook, p. 144_
 
 Same text in: OW Core Rulebook, p. 158; DH2 Core Rulebook, p. 139.
 
-### Dark Heresy (1st ed.) – Something Other than Human: Hulking (fan)
+### Dark Heresy (1st ed.) – Something Other than Human (fan), p. 2: Hulking
 
 Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines. Benefit: You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
 
 _Source: DH1 Something Other than Human, p. 2 (fan)_
 
-### Dark Heresy (1st ed.) – Something Other than Human: Scrawny (fan)
+### Dark Heresy (1st ed.) – Something Other than Human (fan), p. 3: Scrawny
 
 Ratlings are only about half the size of human beings, making them harder to hit and easier to hide. Benefit: You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to [Concealment](../skills/concealment-skill.md) tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion.
 

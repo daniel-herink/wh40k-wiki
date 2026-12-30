@@ -3,7 +3,7 @@ title: "Scum"
 slug: scum
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -53,6 +53,8 @@ _Source: DH1 Core Rulebook, p. 345_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Scum on page 344 should have an Intelligence of 20.
 

@@ -3,7 +3,7 @@ title: "Star of Chaos"
 slug: star-of-chaos
 type: weapon
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Heavy", "Melee"]
 | BC Tome of Decay | 56 | official | Ranged | Heavy | 20m | S/–/– | 2d10 I | 4 | [Blast](../qualities/blast-quality.md) (6), [Felling](../qualities/felling-quality.md) (4), [Shocking](../qualities/shocking-quality.md) |
 
 ## Description
+
+### Black Crusade
 
 The Star of Chaos drenches the area with unnatural power, granting unholy vigour to followers of the Ruinous Powers whilst smashing foes apart like an enormous wrecking ball. The [Daemon Engine](../dark-arts/daemon-engines.md) gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). All Chaos followers within a number of metres equal to the Daemon Engine’s Characteristic count as having the Fearless Talent (see page 124 of the Black Crusade Core Rulebook).
 

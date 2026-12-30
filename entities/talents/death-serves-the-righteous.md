@@ -3,7 +3,7 @@ title: "Death Serves the Righteous"
 slug: death-serves-the-righteous
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 99 | official | 3 | Ballistic Skill 50, Deadeye Shot, Sharpshooter | Ballistic Skill, Offence |
 
 ## Rules text
+
+### Only War
 
 The character is a consummate killer, with focus such that time seems to slow down when he holds a target in his sights and the battlefield fades away except for his target. With a pull of the trigger, he delivers the Emperor’s redemption, devastating his foe with a precision attack.
 

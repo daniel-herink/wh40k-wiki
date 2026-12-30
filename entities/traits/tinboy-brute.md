@@ -3,7 +3,7 @@ title: "Tinboy Brute"
 slug: tinboy-brute
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 76 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Ork is beginning to come to grips with his new body. The Ork suffers a -30 penalty to [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) tests as if he was wearing Armor with 7+ AP. “Delicate” tasks are at a -20. However, the Ork may be healed with Tech Use in the same method as Medicae, and the additional Toughness Bonus from relevant cybernetics to a location are improved by 1 (For example, a bionic arm that grants 2 additional Toughness Bonus now grants 3).
 

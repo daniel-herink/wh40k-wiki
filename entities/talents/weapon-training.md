@@ -3,7 +3,7 @@ title: "Weapon Training"
 slug: weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [talent, talent-group, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Black Crusade
+
 The character can employ some of the most devastating weapons of the battlefield. The character can use all weapons with Class: Pistol, Basic, Heavy, Throwing, and Melee within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. This talent may be taken more than once, each time with a different specialisation.
 
 _Source: BC Core Rulebook, p. 135_
@@ -52,6 +54,8 @@ _Source: DH2 Core Rulebook, p. 134_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Weapon Training (page 134): Remove the Specialisations “Heavy” and “Throwing” and include “Flame” after “Chain.”
 

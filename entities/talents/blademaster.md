@@ -3,7 +3,7 @@ title: "Blademaster"
 slug: blademaster
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Your mastery of sword and knife is unsurpassed and your blade always strikes true. When attacking with a sword or a knife of any type, including chainswords and power swords, you may re-roll a missed attack once per Round.
 
 _Source: DH1 Core Rulebook, p. 114_
@@ -40,7 +42,7 @@ The Explorer’s mastery of bladed weapons and their martial disciplines has no 
 
 _Source: RT Core Rulebook, p. 95_
 
-### Deathwatch
+### Deathwatch, Only War
 
 The character’s mastery of bladed weapons and martial disciplines has no peer. When attacking with any bladed weapon, including chainswords and power swords, the character may re-roll one missed attack per Round.
 

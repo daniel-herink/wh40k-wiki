@@ -3,7 +3,7 @@ title: "Plasma Pistol"
 slug: plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -50,6 +50,8 @@ _Source: DH1 Ascension, p. 141_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -81,6 +83,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
 
 _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
@@ -100,6 +104,8 @@ _Source: RT Core Rulebook, p. 124_
 _※ RT Into the Storm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 
 ### Description
+
+#### Rogue Trader
 
 The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingly rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.
 

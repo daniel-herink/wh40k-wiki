@@ -3,7 +3,7 @@ title: "Confessor Graves"
 slug: confessor-graves
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, heretics-and-cultists, line-dh2]
 sources:
@@ -68,6 +68,8 @@ _Source: DH2 Forgotten Gods, p. 107–108_
 
 - Ceremonial Crozius, Damage: 1d10+7 (I) → 1d10+4 (I)
 - Ceremonial Crozius, Special: Balanced, Concussive (1) → Balanced, Concussive (2)
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:
 

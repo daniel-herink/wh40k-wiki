@@ -3,7 +3,7 @@ title: "Chainsword (human)"
 slug: chainsword-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+2 R | 2 | [Tearing](../qualities/tearing-quality.md), [Balanced](../qualities/balanced-quality.md) | 6 kg | Average |
 
 ## Description
+
+### Black Crusade
 
 Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inﬂ icted in that combat. †††† Plague Weapons inﬂ ict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed.
 

@@ -3,7 +3,7 @@ title: "Frohrn the Slayer"
 slug: frohrn-the-slayer
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, outlaws-and-renegades, line-dh2]
 sources:
@@ -69,6 +69,8 @@ _Source: DH2 Forgotten Gods, p. 49_
 
 - Shard Hand Cannon, Range: 60m → 20m
 - Shard Hand Cannon, Pen: 2 → 1
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Frohrn the Slayer (page 48): Replace the Shard Hand Cannon profile with the following:
 

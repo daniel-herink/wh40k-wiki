@@ -3,7 +3,7 @@ title: "Spectre"
 slug: spectre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 122 | official | Basic | 80m | S/3/10 | 1d10+3 I | 0 | 20(×3) | Full (each) | – | 6.5 kg | 375 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (SP)
 

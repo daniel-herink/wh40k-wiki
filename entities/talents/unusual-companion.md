@@ -3,7 +3,7 @@ title: "Unusual Companion"
 slug: unusual-companion
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 109 | official | 1 | Fellowship 30 | General, Social |
 
 ## Rules text
+
+### Only War
 
 Most Guardsmen fight alongside other humans for their entire lives, serving without ever working directly with abhumans and other auxiliaries on the battlefield. Sometimes, however, soldiers will end up with an unexpected squad member from a very different background.
 

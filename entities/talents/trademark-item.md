@@ -3,7 +3,7 @@ title: "Trademark Item"
 slug: trademark-item
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 105 | official | 3 | Fellowship 40, Command +10 | Fellowship, Social |
 
 ## Rules text
+
+### Only War
 
 The character possesses a certain item for which he is well known, such as a decorative cap, a pipe, or even a particular weapon. While this item is likely against regulation, such is the character’s bravado, charm, or reputation that his superiors only rarely berate him for possessing it.
 

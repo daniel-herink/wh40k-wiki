@@ -3,7 +3,7 @@ title: "Bolter (Hesh)"
 slug: bolter-hesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 The Hesh-pattern bolter first appeared in Deathwatch armouries in M36. It was initially designed by Magos Cymbry Jamis, an adherent of the Omnissiah, and gifted to Deathwatch in appreciation for services rendered to the Mechanicus and Holy Mars. These bolters are of exceptional craftsmanship, and more compact than typical weapons of their type. Thanks to their relatively smaller size and ease of use, Hesh-pattern bolters are well suited to close-quarters combat, such as in buildings or aboard voidships, and are favoured by vehicle crews, Tactical Marines specialising in close combat, and, to a lesser degree, Assault Marines. Along with their fine craftsmanship, these bolters also have an integral folding stock, motion predictor, and preysense sight. Hesh-pattern Bolters are automatically of best Craftsmanship (all bonuses have already been added into the weapon’s statistics).
 
 _Source: DW Rites of Battle, p. 135 (described under “Hesh-pattern Bolter”)_
@@ -36,6 +38,8 @@ _Source: DW Rites of Battle, p. 135 (described under “Hesh-pattern Bolter”)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Hesh-Pattern Bolter (page 134): Change “best Craftsmanship” to “Master Craftmanship”.
 

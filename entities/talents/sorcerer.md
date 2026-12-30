@@ -3,7 +3,7 @@ title: "Sorcerer"
 slug: sorcerer
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ sources:
 | RT Edge of the Abyss | 86 | official | Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult) |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Disciples of the Dark Gods
 
 You may utilise the powers of sorcery and channel the power of the warp through a combination of esoteric lore, skill, and focused will. You count as having an effective Psy Rating of 2 (roll 2d10, etc.) and may learn a number of Arcana powers equal to three times your Willpower bonus, with Major powers counting as two powers each, without the necessity of further Talents. When choosing Arcana powers, you are not bound by a particular type of power (such as the psyker Discipline framework), as sorcery is a fragmented and contradictory business. Characters, however, can only fill these power slots by seeking and mastering the rituals independently (either by dangerous experimentation, ancient lore, or dark bargains) and cannot be develop them naturally. If a Character who already has a Psy Rating gains this Talent, it works differently (see page 119).
 

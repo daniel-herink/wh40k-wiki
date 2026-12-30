@@ -3,7 +3,7 @@ title: "Telekinesis"
 slug: telekinesis
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -129,6 +129,8 @@ _Source: DH2 Core Rulebook, p. 210_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Telekinetic Force Techniques (page 171): In Table 6-15: Telekinetic Force Techniques the Precision Telekinesis and Telekinetic Shield [Focus Power Tests](../psychic-rules/using-psychic-powers.md) should be changed to “Willpower.”
 

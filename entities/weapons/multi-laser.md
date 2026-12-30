@@ -3,7 +3,7 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -36,6 +36,8 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Heavy (Las)
 
 A vehicle-mounted weapon, commonly found on the Chimera APC and the Sentinel Wealker, a multilaser’s rapid-pulse configuration allows a multitude of shots to be fired in bursts. While much less powerful than lascannon, they offer a high sustained rate of fire that makes them excellent as suppression and antipersonnel weapons.
@@ -61,6 +63,8 @@ _Source: RT The Fringe is Yours, p. 97 (fan)_
 
 ### Description
 
+#### Black Crusade, Only War
+
 Often found mounted on vehicles as a counter to infantry and light vehicles, the multi-laser is a multi-barrelled gatling laser with an impressive rate of fire. However, its blasts lack the penetration of the lascannon, making it less effective against heavy armour.
 
 _Source: BC Core Rulebook, p. 154_
@@ -72,6 +76,8 @@ Same text in: OW Core Rulebook p. 177.
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The table on page 176 should have the following changes: The name of the table should be Table 6-1: War Zone Ranged Weapons, the Hellpistol should have a rate of fire of S/2/–, the Multi-laser, Autocannon and Missile Launcher should each have an availability of Scarce, the Multi-laser’s weight should † be marked with a symbol, the Mark III Sunfury should have a Penetration rating of 6, the Frag Missile should have a Damage of 2d10 X, and the Krak Missile should have a Damage rating of 3d10+10 X.
 

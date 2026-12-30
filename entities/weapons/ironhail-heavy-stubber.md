@@ -3,7 +3,7 @@ title: "Ironhail Heavy Stubber"
 slug: ironhail-heavy-stubber
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 120m | -/-/10 | 1d10+5I | 6 | – | Scarce |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 An advanced heavy stubber from the Primaris Space Marine armories, the Irontail Heavy Stubber uses heavier rounds to better pierce armor. An Ironhail Heavy Stubber may replace the Heavy Stubber of any Knight pattern capable of equipping one.
 

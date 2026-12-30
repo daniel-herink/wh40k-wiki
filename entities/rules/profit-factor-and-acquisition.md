@@ -3,7 +3,7 @@ title: "Profit Factor and Acquisition"
 slug: profit-factor-and-acquisition
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -170,6 +170,8 @@ Few things acquired or maintained by the Explorers’ dynasty compare to the ast
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.
 

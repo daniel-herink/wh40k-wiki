@@ -3,7 +3,7 @@ title: "Methodical Care"
 slug: methodical-care
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 101 | official | 2 | Intelligence 40, Swift Suture | Intelligence, Knowledge |
 
 ## Rules text
+
+### Only War
 
 This character does his utmost to make sure that his comrades do not die on the operating table. Though no medic can save every patient, this character’s drive to preserve every life possible is reflected in his rate of success.
 

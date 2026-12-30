@@ -3,7 +3,7 @@ title: "Wheeled Vehicle"
 slug: wheeled-vehicle
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ Applies to: vehicles.
 
 ## Rules text
 
+### Only War, Dark Heresy (2nd ed.)
+
 The following rules apply to Wheeled Vehicles:
 
 - Vehicles with the Wheeled Vehicle suffer a –20 penalty to all Tests involving Difficult Terrain.
@@ -41,6 +43,8 @@ Same text in: DH2 Core Rulebook, p. 190.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile?
 

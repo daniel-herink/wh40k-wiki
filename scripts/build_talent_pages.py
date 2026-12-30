@@ -18,8 +18,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_item_pages import (LINE_NAMES, LINE_ORDER, REPRINT, display_heading, md_cell, order_key, slugify,  # noqa: E402
-                              source_label, word_sim)
+from build_item_pages import (LINE_ORDER, REPRINT, display_heading, md_cell, order_key, slugify,  # noqa: E402
+                              source_headings, source_label, word_sim)
 from page_io import snapshot, write_page  # noqa: E402
 
 FIELDS = [("tier", "Tier"), ("prerequisites", "Prerequisites"), ("aptitudes", "Aptitudes"), ("alignment", "Alignment"),
@@ -117,17 +117,9 @@ def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=(), alik
             shown.append([text, a, []])
     if not shown:
         out += ["_No rules text in source._", ""]
-    per_line = [x[1]["line"] for x in shown]
-    for n, (_, a, same) in enumerate(shown):
-        if n or a["printed"] in aka:
-            head = LINE_NAMES[a["line"]]
-            if per_line.count(a["line"]) > 1:
-                head += " – " + source_label(a, meta).split(" ", 1)[1]
-            if a["printed"] in aka:
-                head += f": {a['printed']}"
-            if a["authority"] != "official":
-                head += f" ({a['authority']})"
-            out += [f"### {head}", ""]
+    heads = source_headings([(a, same) for _, a, same in shown], meta)
+    for (_, a, same), head in zip(shown, heads):
+        out += [f"### {head}" + (f": {a['printed']}" if a["printed"] in aka else ""), ""]
         for t in a["text"]:
             out += [t, ""]
         out += [f"_Source: {cite(a, meta)}_", ""]

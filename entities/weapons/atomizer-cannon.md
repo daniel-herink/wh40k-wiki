@@ -3,7 +3,7 @@ title: "Atomizer Cannon"
 slug: atomizer-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -25,6 +25,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Deathwatch
+
 The atomizer cannon is a relic from the Dark Age of Technology. One of the more horrific weapons of war fielded by the Deathwatch Space Marines of the Jericho Reach, they resemble bulky multi-meltas with a heavily shielded backmounted power unit. The weapon fires a blast of heavily irradiated particles that effectively melts living creatures, blowing their individual cells apart and boiling them alive from the inside. Atomizer cannons have even been known to set fire to metals and ceramite momentarily before utterly disintegrating them. Only a handful of these frightening weapons exist among the Deathwatch, and their use against humans is heavily proscribed. Many chapters refuse to use them at all, claiming the technology used is deeply heretical and objecting on moral grounds. Along with their more obvious effects, atomizer cannons also irradiate everything in their blast area—this is reflected in the [Toxic](../qualities/toxic-quality.md) Special Quality as listed in the weapon’s profile.
 
 _Source: DW Rites of Battle, p. 138_
@@ -36,6 +38,8 @@ _Source: DW Rites of Battle, p. 138_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Atomizer Cannon (page 137): Add the following sentence at the end of the entry: “Because the [Toxic](../qualities/toxic-quality.md) Special Quality damage is actually caused by radiation rather than by toxins and poisons, creatures normally immune to [Toxic](../qualities/toxic-quality.md) Special Quality (such as Tyranids) do not receive this immunity when affected by the Atomizer Cannon.”
 

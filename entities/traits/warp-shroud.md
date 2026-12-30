@@ -3,7 +3,7 @@ title: "Warp Shroud"
 slug: warp-shroud
 type: trait
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Fate | 82 | official |
 
 ## Rules text
+
+### Black Crusade – Tome of Decay
 
 Originally conceived by the Sorcerer-Technocrats of Q’Sal, the Warp Shroud sheaths the Daemon Engine in a nimbus of coloured flame that blocks incoming damage much like a Void Shield.
 

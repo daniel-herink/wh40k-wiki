@@ -3,7 +3,7 @@ title: "Character Creation (BC)"
 slug: character-creation-bc
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [bc]
 tags: [rules, character-creation, line-bc]
 sources:
@@ -64,6 +64,8 @@ _Source: BC Core Rulebook, p. 47–48_
 
 ### Errata and FAQ
 
+#### Black Crusade – Errata
+
 Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”
 
 _Source: BC Errata, p. 2_
@@ -90,6 +92,8 @@ All Chaos Space Marine characters begin play with the following Skills, Talents,
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”
 
@@ -183,6 +187,8 @@ Follow this procedure once for each of the Characteristics until results are com
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
 
@@ -300,6 +306,8 @@ The act of rebellion requires a certain amount of Pride. Characters who were bor
 
 #### Errata and FAQ
 
+##### Black Crusade – Errata
+
 **Question:** The Character background “Wealth” allows for an additional acquisition roll at +20 during character creation. However, there are no acquisition “rolls” made at creation; the acquisition is automatic. Is this intended to be an extra creation acquisition at +20, or is it supposed to be an actual roll?
 
 **Answer:** It is not a roll, it is an additional acquisition.
@@ -334,6 +342,8 @@ Every character who follows the path of the Chaos continues along that path beca
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 **Question:** Can a player’s starting Infamy be modified though the “Perfection” Motivation?
 

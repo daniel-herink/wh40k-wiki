@@ -3,7 +3,7 @@ title: "Aspect Armor Mastery"
 slug: aspect-armor-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, eldar-talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Eldar Character Guide | 42 | fan | Eldar |
 
 ## Rules text
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 This talent reflects that the Explorer has not only familiarized themselves with the use of Aspect Armor, but has begun customizing it to their own specifications. The Explorer may now add half their Rank (rounded down) to the Armor Points provided by Aspect Armor.
 

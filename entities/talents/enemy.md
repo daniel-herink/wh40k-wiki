@@ -3,7 +3,7 @@ title: "Enemy"
 slug: enemy
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -51,13 +51,15 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader – Core Rulebook
+
 The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance, and the approval of the GM, if the Acolyte has redeemed himself with the group in question.
 
 _Source: DH1 Ascension, p. 113_
 
 Same text in: DH1 The Radical's Handbook, p. 147; RT Core Rulebook, p. 98.
 
-### Rogue Trader
+### Rogue Trader – The Navis Primer
 
 This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
@@ -71,7 +73,7 @@ The opposite of Good Reputation, the character is particularly despised by a spe
 
 _Source: DW Core Rulebook, p. 117_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The opposite of Peer; the character is particularly despised and possibly hunted by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group and the GM may use them to complicate his life from time to time. Unlike other talents this talent does not cost any experience points to purchase and cannot be taken as an advance. Instead the GM and player may agree to award this talent when appropriate to the adventure or campaign. This talent can be removed with an Elite Advance, and the approval of the GM, if the character has redeemed himself with the group in question. This Talent may be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly hate the Heretic, and want to see him dead. In game terms, the penalty to Fellowship Tests increases to –10 times X, with X being the number of times the Talent has been awarded.
 
@@ -88,6 +90,8 @@ _Source: DH2 Core Rulebook, p. 127_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Enemy (page 126): Replace the last sentence in the last paragraph with “In game terms, the penalty to Fellowship and Influence tests increases to –10 times X.”
 

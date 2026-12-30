@@ -3,7 +3,7 @@ title: "Melta"
 slug: melta-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [quality, weapon-quality, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 149 | official |
 
 ## Rules text
+
+### Black Crusade, Only War
 
 Using intense blasts of heat to excite particles and carve away armour, these weapons can slag even the hardest materials if fired from a close enough range. This weapon doubles its Penetration when firing at Short Range.
 

@@ -3,7 +3,7 @@ title: "Space Marine Advances (DW)"
 slug: space-marine-advances-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -357,6 +357,8 @@ _Source: DW Core Rulebook, p. 61–66_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Starting Talents (page 36): Add the Unarmed Warrior Talent to the list of Space Marine Starting Talents.
 

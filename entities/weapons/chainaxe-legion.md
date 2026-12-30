@@ -3,7 +3,7 @@ title: "Chainaxe (Legion)"
 slug: chainaxe-legion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -23,6 +23,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | — | 1d10+5 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) | 14 kg | Extremely Rare |
 
 ## Description
+
+### Deathwatch
 
 Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
 

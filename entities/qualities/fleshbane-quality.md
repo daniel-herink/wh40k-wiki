@@ -3,7 +3,7 @@ title: "Fleshbane"
 slug: fleshbane-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [quality, weapon-quality, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Quality of: weapons.
 | RT The Fringe is Yours | 98 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Damage from this attack ignores Toughness Bonus. Armor functions normally.
 

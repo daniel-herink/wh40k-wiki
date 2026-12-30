@@ -3,7 +3,7 @@ title: "Ork Slugga"
 slug: ork-slugga
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Core Rulebook | 129 | official | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | [Inaccurate](../qualities/inaccurate-quality.md), [Unreliable](../qualities/unreliable-quality.md)† | 2 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 This is the standard Ork pistol weapon—a heavy calibre slugthrower. It is often also used as a melee weapon or even thrown at the enemy after running out of ammunition.
 

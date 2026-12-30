@@ -3,7 +3,7 @@ title: "True Grit"
 slug: true-grit
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are able to shrug off wounds that would fell lesser men. Whenever you suffer [Critical Damage](../rules/critical-damage.md), halve the result (rounding up).
 
 **Example:**
@@ -53,7 +55,7 @@ The character is able to shrug off wounds that would fell lesser men. Whenever t
 
 _Source: DW Core Rulebook, p. 129_
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage (after reduction for Armour and Toughness) reduce the amount by his Toughness Bonus (to a minimum of 1).
 
@@ -64,6 +66,8 @@ Same text in: OW Core Rulebook, p. 153; DH2 Core Rulebook, p. 133.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a character who has the True Grit talent (page 132) is struck by an attack that ignores Toughness bonus, does the talent still mitigate any Critical damage he might suffer from the attack?
 

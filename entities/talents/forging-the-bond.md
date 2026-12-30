@@ -3,7 +3,7 @@ title: "Forging the Bond"
 slug: forging-the-bond
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [talent, line-dw]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DW Rites of Battle | 227 | official | Adeptus Astartes, Deathwatch |
 
 ## Rules text
+
+### Deathwatch
 
 Cost: 500 xp The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team.
 

@@ -3,7 +3,7 @@ title: "Drive Nailer"
 slug: drive-nailer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -35,6 +35,8 @@ _No description in source._
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Drive Nailer in Table 4-1 on page 120 should have a penetration value of 4.
 

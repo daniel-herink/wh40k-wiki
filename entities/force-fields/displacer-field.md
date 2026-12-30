@@ -3,7 +3,7 @@ title: "Displacer Field"
 slug: displacer-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DH2 Core Rulebook | 170 | official | 55 | 2 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 Unlike most force fields which absorb and defect attacks, archeotech displacer field devices work by moving the wearer out of harm’s way. The wearer can activate the field manually, but the device also somehow detects incoming attacks and automatically activates a miniature warp-jump engine. This flicks the wearer out of the Materium to avoid the attack, restoring him to the Materium some distance away an instant later. These devices are considered hallowed artefacts by the Calixian Machine Cult, and few are known. Almost all of those are enshrined in forge world temples to the Omnissiah’s glory. If the field blocks an attack, roll for a random direction, then then roll 2d10 for the number of metres travelled—the wearer will always emerge on solid footing and in a suitable empty space. If all three dice come up with the same number (e.g. three sevens), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If the wearer was Surprised, he must forfeit his next Turn due to the shock. Protection Rating: 55
 

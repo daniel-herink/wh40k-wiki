@@ -3,7 +3,7 @@ title: "Series-S Venom"
 slug: series-s-venom
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 121 | official | Pistol | 10m | S/–/– | 1d10+1 E | 0 | 15 | — | — | 0.5 kg | 120 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Las)
 

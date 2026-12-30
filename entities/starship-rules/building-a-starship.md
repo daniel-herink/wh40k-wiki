@@ -3,7 +3,7 @@ title: "Building a Starship"
 slug: building-a-starship
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -200,6 +200,8 @@ A ship runs on more than just plasma and adamantium. It also runs on the crew’
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Craftsmanship and Morale (page 17): The second paragraph of the sidebar contains the sentence: “To represent this, after a Component is installed, the ship’s Morale is immediately modified based on the Craftsmanship Level, as per Table 1–4.” Replace this sentence with the following: “To represent this, after a Component is installed, the ship’s Morale is immediately modified based on the Craftsmanship Level, as per Table 1–4 or Table 1–5 (depending on which table is relevant to the Component in question).”
 

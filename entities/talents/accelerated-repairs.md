@@ -3,7 +3,7 @@ title: "Accelerated Repairs"
 slug: accelerated-repairs
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 103 | official | 2 | Any Essential Repair Skill +20 (see page 281 of the Only War Core Rulebook), Tech-Use +10 | Intelligence, Tech |
 
 ## Rules text
+
+### Only War
 
 It is a constant source of great vexation to the Adeptus Mechanicus that the revered machine-spirits of tank and bastion and cannon are often placed in harm’s way at a much greater rate than the appropriate rites of repair can be offered. Since the needs of the Imperium’s war machines are such that it cannot be any other way, skilled and pragmatic Tech-Priests often set themselves to mastering the rites for use at a more practical pace.
 

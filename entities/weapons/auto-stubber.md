@@ -3,7 +3,7 @@ title: "Auto-Stubber"
 slug: auto-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT Hostile Acquisitions | 50 | official | Basic | 60m | S/3/– | 1d10+4 I | 0 | 20 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Tearing](../qualities/tearing-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 4 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Sometimes found in Battlefleet Calixis arms lockers as an alternative to shotguns, the so-called Wrath-pattern stubbers utilise a similar fragmenting round to the more common Naval Pistols. This increases stopping power, while reducing the chance of dangerous ricochets or damage to important components when repelling a [boarding action](../starship-rules/starship-combat.md#ramming-and-boarding-actions). The weapon may use any kind of special ammunition normally available to an autogun, but if any special ammo is used, the weapon’s attacks lose the [Tearing](../qualities/tearing-quality.md) quality.
 

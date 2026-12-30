@@ -3,7 +3,7 @@ title: "Adept (DH1)"
 slug: adept-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -428,6 +428,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Scholar Advances on page 47 should include the [Speak Language](../skills/speak-language-skill.md) (High Gothic) +10 skill at a cost of 100 xp.
 

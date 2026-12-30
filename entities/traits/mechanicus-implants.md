@@ -3,7 +3,7 @@ title: "Mechanicus Implants"
 slug: mechanicus-implants
 type: trait
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 138 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 Over the course of many complicated rituals, you have been blessed and purified. You have been judged a suitable vessel for the following implants:
 
@@ -60,7 +62,7 @@ _Source: DH1 Core Rulebook, p. 28_
 
 Same text in: RT Core Rulebook, p. 367.
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character is a servant of the Machine-God, an initiate into the mysteries of the Priesthood of Mars and as such is vessel for the following implants: ELECTRO-GRAFT The Electro-graft is a small port that is grafted into the nervous system. Once a recipient has been properly trained, this allows him to interface with machine data ports and certain types of data nets. Electro-grafts can take many forms, such as skull shunts, finger probes, or spine jacks. ELECTOO INDUCTORS Electoo Inductors are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into the nervous system, where they derive power from the bio-electrical emanations of the flesh and the sacred mysteries of the Potenia Coil. They can be used to emit or siphon power in many ways. RESPIRATOR UNIT A Respirator Unit implant involves tubes, wires, vox-grills, or other augmetic parts replacing the neck and upper chest. The unit purifies the air supply, granting a +20 bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting the voice in a variety of ways. CYBER-MANTLE The Cyber-mantle is a framework of metal, wires, and impulse transmitters bolted onto the spine and lower ribcage. As the initiate gains further implants, this mantle acts as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as “the true flesh.” POTENTIA COIL Cradled within the cyber-mantle is a power unit known as the Potentia Coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs to bulky electrical galvinators. CRANIAL CIRCUITRY Cranial circuitry is a series of linked processors, implants, and cortical circuits that enhances mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself.
 

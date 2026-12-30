@@ -3,7 +3,7 @@ title: "Loyal"
 slug: loyal
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ Applies to: mounts.
 | OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Some mounts have a consuming loyalty to their masters, sticking with them to the bitter end. Loyal mounts do not leave their riders, and attack anyone who attempts to bring their rider harm. If the rider is thrown, the mount must stay by the rider’s side, acting as a bodyguard. Riders gain a +10 bonus to Riding Tests when attempting to control a mount with this Trait. A mount with this Trait cannot have the Disloyal, Indifferent, or Unruly Trait.
 

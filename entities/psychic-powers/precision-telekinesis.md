@@ -3,7 +3,7 @@ title: "Precision Telekinesis"
 slug: precision-telekinesis
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -68,6 +68,8 @@ _Source: BC Core Rulebook, p. 227_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Precision Telekinesis (page 171): The following sentence should be added to this entry: “If using this Technique to attack with a weapon, the psyker must still spend Actions as he would were he wielding the weapon. He benefits and suffers from all penalties and bonuses he would normally have were he wielding the weapon (including Proficiency penalties), and measures all ranges to targets from himself, not the weapon. If he (not the weapon) does not have line of sight to the target, he suffers the usual penalties for blind firing.”
 

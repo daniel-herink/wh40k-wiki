@@ -3,7 +3,7 @@ title: "Astartes Combat Knife"
 slug: astartes-combat-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -28,6 +28,8 @@ class: ["Melee"]
 | BC Core Rulebook (as “Legion Combat Knife”) | 166 | official | Melee | — | — | 1d10 R | 2 | — | — | — | 2 kg | Very Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 When a Battle-Brother’s last grenade has been thrown, when his bolt rounds are spent and the enemy tide continues to swell, he can always turn to his combat knife. Every Space Marine is issued one of these blades as soon as he recovers from receiving his implants, and he carries it up until his final moment of battle. This large knife—easily the size of a normal human’s sword—holds a mono-molecular edge that never dulls, even through centuries of service. In some Chapters combat knives are passed down through the generations, with the deeds of their owners etched upon them. In others, the forging of metal into blade is simultaneous with the forging of a recruit into Space Marine, and his combat knife is laid to rest when he is.
 
@@ -70,6 +72,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

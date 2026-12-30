@@ -3,7 +3,7 @@ title: "No Rest for the Faithful"
 slug: no-rest-for-the-faithful
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 109 | official | Pure Faith, Respite |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Only in death does duty to the God-Emperor end, and only when faith is extinguished will you truly die. With this Talent the faithful push themselves beyond the frailties of their mortal frames, shaking off wounds, casting aside injury and ignoring pain so that they may serve His will until the end. Such a divine drive has its price and once the faithful’s task is done his body may never recover.
 

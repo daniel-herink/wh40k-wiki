@@ -3,7 +3,7 @@ title: "Follow Through"
 slug: follow-through
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Humanity's Shield (5-6-17) | 67 | fan | Crushing Blow |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
 The Brawler is able to throw their entire body behind any swing, giving all melee attacks a +2 Armor Penetration.
 

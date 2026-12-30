@@ -3,7 +3,7 @@ title: "Force"
 slug: force-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -31,6 +31,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Rogue Trader – The Navis Primer
+
 Force weapons are unique in that they only function properly when wielded by a true psyker, whose mental energies turn these ordinary-looking weapons into devices of terrifying power. They can take the form of almost any normal hand weapon such as a sword, axe, halberd or hammer, and in the hands of a non-psyker they would function as such. When a psyker directs his powers through them though, such a weapon can multiply his strength to superhuman levels. Force weapons have special rules when used by a psyker and otherwise count as a [Best Craftsmanship](../qualities/craftsmanship.md) Mono variant of the standard Primitive weapon. In the hands of a psyker, the weapon deals bonus Damage and gains bonus Penetration equal to the psyker’s Psy Rating (so Psy Rating 3 would grant +3 Damage and +3 Penetration) and the Damage type changes to Energy. In addition, whenever a psyker Damages an opponent with a Force Weapon, he may make a [Focus Power Test](../psychic-rules/using-psychic-powers.md) (Opposed Willpower) as a Free Action. For each Degree by which he wins the Opposed Willpower Test, the Force Weapon’s wielder deals an additional 1d10 Energy Damage, ignoring Armour or Toughness Bonus. Force Weapons cannot be destroyed by weapons with the [Power Field](../qualities/power-field-quality.md) Quality. Navigators gain no bonuses for wielding Force Weapons, as they do not have a Psy Rating.
 
 _Source: RT The Navis Primer, p. 67_
@@ -48,6 +50,8 @@ Used exclusively by psykers, these weapons combine archeotech circuitry pattern 
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 **Question:** Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifically designed for use with Legion power armour.
 

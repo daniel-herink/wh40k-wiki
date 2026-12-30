@@ -3,7 +3,7 @@ title: "Tech-Priest (DH1)"
 slug: tech-priest-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -484,6 +484,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Mech-Deacon on page 93 should include the [Medicae](../skills/medicae-skill.md) +10 skill at a cost of 200 xp.
 

@@ -3,7 +3,7 @@ title: "Inheritor Proselyte"
 slug: inheritor-proselyte
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, heretics-and-cultists, line-dh2]
 sources:
@@ -69,6 +69,8 @@ _Source: DH2 Forgotten Gods, p. 55_
 - Ritual Knife, Damage: 1d10+4 (I) → 1d10+4 (R)
 - Ritual Knife, Clip: 30 → —
 - Ritual Knife, Reload: 1 ful → —
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Inheritor Proselyte (page 54): Replace the Ritual Knife profile with the following:
 

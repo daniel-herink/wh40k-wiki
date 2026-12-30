@@ -3,7 +3,7 @@ title: "Vitality Coils"
 slug: vitality-coils
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 110 | official | 3 | Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45 | Toughness, Tech |
 
 ## Rules text
+
+### Only War
 
 The potentia coil implanted in the initiates of the Cult Mechanicus is thoroughly integrated with both the biological and mechanical components of their frame. This most sacred implant assists in the regulation of everything from the devotee’s bioelectric reserves to his heart rate, becoming the lynchpin of his vital functions. In dire circumstances, a hardy servant of the Machine God can draw greater power into his potentia coil to supplement these functions and accelerate his body’s healing.
 

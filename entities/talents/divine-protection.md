@@ -3,7 +3,7 @@ title: "Divine Protection"
 slug: divine-protection
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 58 | official | 3 | Ballistic Skill 45, Willpower 35 | Finesse |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Those who hunt the witch and mutant often prefer to use cleansing fire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of fire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the [Spray](../qualities/spray-quality.md) quality, it only strikes enemies within the area of effect; the attack does not harm allies.
 

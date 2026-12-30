@@ -3,7 +3,7 @@ title: "Little 'Un"
 slug: little-un
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 106 | official | 1 | Fellowship 30, Non-Ogryn | Fellowship, General |
 
 ## Rules text
+
+### Only War
 
 Beyond trained handlers and assigned charges, it is rare for any human to get on well with Ogryns, however wellmeaning the large abhumans can be. Occasionally particularly large soldiers get special attention from them as easier to pick out of the “little ’uns.” However, it is also possible for any man to learn the right mix of words and demeanour that allow them to command Ogryns with ease.
 

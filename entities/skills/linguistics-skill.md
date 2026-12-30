@@ -3,7 +3,7 @@ title: "Linguistics"
 slug: linguistics-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -152,6 +152,8 @@ _Source: DH2 Errata and FAQ v1.2, p. 2_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a character has no Linguistics skills (page 106), how does he read or write at all? Wouldn’t everyone have the Linguistics (Low Gothic) skill, for example, in order to communicate?
 

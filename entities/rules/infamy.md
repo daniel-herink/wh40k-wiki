@@ -3,7 +3,7 @@ title: "Infamy"
 slug: infamy
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [rules, line-bc]
 sources:
@@ -37,6 +37,8 @@ Infamy can be gained in several ways, and gaining Infamy is one of the principle
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
 
@@ -151,6 +153,8 @@ To obtain the item or service, the Heretic makes an Infamy Test. The difficulty 
 
 ##### Errata and FAQ
 
+###### Black Crusade – Errata
+
 Acquisition Test (page 306): Replace the first sentence with “To obtain an item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by three factors, and all modifiers (positive and negative) should be included before the Test is made. The three factors are as follows:” Remove the sentence “The rarity modifiers are based on the current location.”
 
 _Source: BC Errata, p. 4_
@@ -246,6 +250,8 @@ Like other Characteristics, there is no mechanical downside to having a high Inf
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Black Crusade – Errata
 
 Sacrificing Infamy (page 29): The last sentence “Infamy Sacrifices are also necessary to attain and improve upon Superior Minions of Chaos (below)” should be ignored.
 

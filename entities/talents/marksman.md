@@ -3,7 +3,7 @@ title: "Marksman"
 slug: marksman
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Distance is no object with a gun in your hand, and you are just as adept at picking off far away targets as those nearby. You suffer no penalties for shooting at Long or Extended range.
 
 _Source: DH1 Core Rulebook, p. 119_
@@ -40,7 +42,7 @@ The Explorer’s steady hand and eagle eye allows him to keep crosshairs steady 
 
 _Source: RT Core Rulebook, p. 103_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship, and he suffers no penalties for Ballistic Skill Tests at long or extended range.
 

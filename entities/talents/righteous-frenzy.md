@@ -3,7 +3,7 @@ title: "Righteous Frenzy"
 slug: righteous-frenzy
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 111 | official | Pure Faith, Wrath of the Righteous, The Passion |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Never forget the righteousness of our cause, for to waver in our conviction to the God-Emperor is to invite his foes into our heart and infect us with their filth. With this Talent the faithful and his allies fill themselves with a divine madness and rage against their foes, flying into a righteous frenzy and striking out at the unbelievers and the heretics like a bottomless pit of anger.
 

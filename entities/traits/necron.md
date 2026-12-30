@@ -3,7 +3,7 @@ title: "Necron"
 slug: necron
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [trait, creature-trait, line-rt, line-dw]
 sources:
@@ -22,11 +22,13 @@ sources:
 
 ## Rules text
 
+### Deathwatch
+
 As a result of the Biotransference, the Necrons possess an entirely unique psychology and physiology, neither of which is dependant on organic processes. This gives Necron beings several distinct advantages and abilities. Due to unfathomable technology from which their bodies are crafted, all Necrons have the Machine and Undying Traits. Similarly, as their thoughts are now dictated as much by subroutines and command protocols as they are by individuality and desire, all Necrons also possess the From Beyond Trait. In addition, many Necrons possess the Regeneration Trait. Those that do benefit from the Reanimation Protocols rule, listed below.
 
 _Source: DW The Outer Reach, p. 120_
 
-### Rogue Trader (fan)
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 All Necrons possess the Machine, Undying, and From Beyond trait (but still gain Insanity points).
 

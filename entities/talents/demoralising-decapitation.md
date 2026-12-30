@@ -3,7 +3,7 @@ title: "Demoralising Decapitation"
 slug: demoralising-decapitation
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Enemies of the Imperium | 138 | official | 3 | Weapon Skill 40, Fellowship 35, Combat Master | Social, Weapon Skill |
 
 ## Rules text
+
+### Only War
 
 Battlefield Requirement: If a character fights a Elite-level or Master-level NPC in hand-to-hand combat during a mission without aid and not only survives but wins, he gains the ability to purchase the Demoralising Decapitation Talent. Description: The character has mastered the art of causing panic in an enemy by taking out its leadership, either with a stoic flourish of the blade or a triumphant cry of victory.
 

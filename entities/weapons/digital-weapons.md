@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -35,6 +35,8 @@ aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", 
 Equivalent weapon: [Hellpistol (Lucius)](hellpistol.md#hellpistol-lucius).
 
 ### Description
+
+#### Dark Heresy (1st ed.) – Daemon Hunter
 
 Digital Lasers, or digi-weapons as they are commonly known, are miniaturized guns so advanced that most foes mistake them for mere ornamentation until the digi-weapon unleashes the firepower of a full-sized pistol. Most Throne Agents or Acolytes outfitted with such archaeotech devices usually wear them as a ring or necklace. Each weapon can only be fired once, and reloading a digi-weapon is exceptionally difficult. A character can wear up to one digi-weapon per finger, but not thumbs, and a digi-weapon can be fired even if the character is holding something else in his hands. Digi-weapons may be used in melee like pistols.
 
@@ -77,6 +79,8 @@ Equivalent weapon: [Needle Pistol](needle-pistol.md).
 | DH2 Enemies Without | 46 | official | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | [Reliable](../qualities/reliable-quality.md) | 0.5 kg | Near Unique |
 
 ### Description
+
+#### Dark Heresy (2nd ed.)
 
 Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus. Table 2–1: Armoury Imperialis on page 44 lists the most common digi-weapon, which incorporates the profile of a laspistol. Other digi-weapon types can include ones incorporating the profile of a flamer, grav pistol, inferno pistol, needle pistol, plasma pistol, or others at the GM’s discretion, by using that weapon’s damage, penetration, and weapon qualities. The rate of fire, range, and clip size are always set to the values listed in Table 2–1: Armoury Imperialis (see page 44), no matter the weapon’s normal values. Digi-weapons are worn as rings and do not prevent the hand from performing other tasks. They take one hour to recharge between shots, cannot be modified, and always have an Availability of Near Unique.
 

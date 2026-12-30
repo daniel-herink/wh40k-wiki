@@ -3,7 +3,7 @@ title: "Cold Blooded"
 slug: cold-blooded
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 18 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 All Old Slann characters ignore Penalties to Fear and [Pinning](../rules/combat-circumstances.md#pinning-rt) tests, always testing on base Willpower.
 

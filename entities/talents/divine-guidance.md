@@ -3,7 +3,7 @@ title: "Divine Guidance"
 slug: divine-guidance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 110 | official | Pure Faith, Wrath of the Righteous |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Let the Emperor guide my aim, let his eye be my eye as I fire my weapon at the foes of the Imperium so that my shots might strike true and send my enemies to their eternal rest. This ability guides the aim of the faithful so that they sense more than see when to fire at the enemy, their shots striking home over extreme distances or even in the pitch-dark, guided to their targets by the will of the God-Emperor and the power of their faith.
 

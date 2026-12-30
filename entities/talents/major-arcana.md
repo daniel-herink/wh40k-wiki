@@ -3,7 +3,7 @@ title: "Major Arcana"
 slug: major-arcana
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DH1 The Radical's Handbook | 170 | official | Willpower 45+, Sorcerer |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Disciples of the Dark Gods
 
 You have acquired an additional Major Arcana power over the amount usually allowed. This must be learned or researched as normal.
 

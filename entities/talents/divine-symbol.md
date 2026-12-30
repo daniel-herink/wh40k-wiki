@@ -3,7 +3,7 @@ title: "Divine Symbol"
 slug: divine-symbol
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 106 | official | Pure Faith, Daemon Trap |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 With His mark you are protected, with His sign you shield yourself against the dark and with His symbol you lock your soul against the evil of the warp. This Talent allows the faithful to place a divine mark upon himself or one of his allies, protecting them from psychic attack, possession and other daemonic tampering.
 

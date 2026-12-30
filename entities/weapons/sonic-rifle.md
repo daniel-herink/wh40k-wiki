@@ -3,7 +3,7 @@ title: "Sonic Rifle"
 slug: sonic-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT Into the Storm | 121 | official | Basic | 30m | S/2/– | 1d10+3 X | 2 | 8 | Full | [Tearing](../qualities/tearing-quality.md), [Shocking](../qualities/shocking-quality.md) | 3.5 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 Most sonic weapons require a huge weapons-support platform in order to generate enough power to be effective. In the tight spaces on board ships, however, rifle-sized weapons can generate enough power to rupture eardrums and cause severe, disorienting pain. The Screamer is used aboard some of the warships of Battlefleet Calixis, and has gained a solid reputation for stopping attempted mutinies with little or no collateral damage to the ship.
 

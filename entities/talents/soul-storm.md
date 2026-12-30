@@ -3,7 +3,7 @@ title: "Soul Storm"
 slug: soul-storm
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 112 | official | Pure Faith, Divine Touch, Flames of Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are the centre of the God-Emperor’s might, you are his focus upon the world of men and through your will and your soul flows his burning light. This ability allows the faithful to unleash a fearsome soul storm in a flash of blinding light and burning flame, cleansing an area of the warp, its spawn, and those touched by its corrupting influence.
 

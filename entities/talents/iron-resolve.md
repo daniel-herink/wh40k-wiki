@@ -3,7 +3,7 @@ title: "Iron Resolve"
 slug: iron-resolve
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Beyond | 62 | official | 2 | Resistance (Fear), Jaded | Defence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Acolyte is inured to the terrors of both combat and the Warp, knowing that he must control his fear in order to face foes that threaten both body and soul. When confronted with the machinations of heretics, threats to life and limb, and even the otherworldly creatures of the Warp, the Acolyte stands firm.
 

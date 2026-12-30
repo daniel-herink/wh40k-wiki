@@ -3,7 +3,7 @@ title: "Adepta Sororitas (DH1)"
 slug: adepta-sororitas-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -477,6 +477,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Adepta Sororitas starting gear should list feudal plate as an option instead of “feral plate.”
 

@@ -3,7 +3,7 @@ title: "Arvus Lighter"
 slug: arvus-lighter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [vehicle, aircraft-and-attack-craft, line-rt, line-dh2]
 sources:
@@ -141,6 +141,8 @@ _Source: DH2 Enemies Without, p. 57_
 **What changes:**
 
 - Tactical Speed: 20 m / 22 AUs → 20 m / 10 AUs
+
+### Rogue Trader – Living Errata v1.4
 
 Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It should have a listed speed of 10 AUs.
 

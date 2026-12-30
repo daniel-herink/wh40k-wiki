@@ -3,7 +3,7 @@ title: "‘Ard Hat"
 slug: ard-hat
 type: armour
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Into the Storm | 146 | official | Head | 2 | 3 kg | Scarce/Common |
 
 ## Description
+
+### Rogue Trader
 
 Made from a slab of metal beaten into a rough bowl shape and embellished with rivets, an ‘ard hat complements the protection offered by the Ork’s legendarily thick skull.
 

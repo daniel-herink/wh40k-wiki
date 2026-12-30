@@ -3,7 +3,7 @@ title: "Grox"
 slug: grox
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, ow, dh2]
 tags: [creature, beasts-and-monsters, line-dh1, line-ow, line-dh2]
 sources:
@@ -159,6 +159,8 @@ _Source: DH2 Core Rulebook, p. 401–402_
 - Movement: 5/10/15/30 → 8/16/24/48
 - Threat: 5 → 20
 - Traits: adds Bestial
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Grox (page 401): Replace the NPC profile with the following:
 

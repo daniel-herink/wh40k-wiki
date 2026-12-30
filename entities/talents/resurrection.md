@@ -3,7 +3,7 @@ title: "Resurrection"
 slug: resurrection
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 109 | official | Pure Faith, Divine Ministration, No Rest for the Faithful |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 And he rose anew, as if lifted from the grave by the hand of the God-Emperor, restored by divine providence and ready once again to face the foes of mankind. With this Talent the faithful channels the power of his faith into a fallen comrade, filling their broken frame with life and purpose and tasking them once more with carrying on the Emperor’s holy crusade.
 

@@ -3,7 +3,7 @@ title: "Conflagration Infernus Pistol"
 slug: conflagration-infernus-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Pistol"]
 
 ## Description
 
+### Deathwatch
+
 These powerful weapons are the pistol-sized siblings of the conflagration meltaguns. Like their larger siblings, these weapons trade increased power usage for higher penetration and damage yield. These weapons are a favourite of many Space Marines of the Salamanders Chapter seconded to the Deathwatch.
 
 _Source: DW Rites of Battle, p. 136_
@@ -35,6 +37,8 @@ _Source: DW Rites of Battle, p. 136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

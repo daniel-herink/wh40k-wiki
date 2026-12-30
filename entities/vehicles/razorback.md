@@ -3,7 +3,7 @@ title: "Razorback"
 slug: razorback
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -51,6 +51,8 @@ _Source: DW Rites of Battle, p. 180_
 **What changes:**
 
 - Twin-linked heavy bolter, Damage: 3d10+1 X → 2d10+10 X
+
+### Deathwatch – Living Errata v1.1
 
 Razorback APC Weapons (page 179): The damage for the Twin-linked heavy bolter should be 2d10+10 X.
 

@@ -3,7 +3,7 @@ title: "Gravity Wave Projection"
 slug: gravity-wave-projection
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 39 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 If the character’s voidship possesses a Prow Deflector, the character may perform a Challenging (+0) Pilot (Spacecraft)+Maneuverability test as an Extended Action. If this test is successful, the character causes all enemy voidships within the front arc of the voidship to be pushed back 1d5 meters, as he has realigned the Deflector to shunt away enemy vessels. The vessel is shunted 1d5-1, minimum 1, if the target is a cruiser or battlecruiser, and 1d5-2, minimum 1, if the target is a grand cruiser or battleship.
 

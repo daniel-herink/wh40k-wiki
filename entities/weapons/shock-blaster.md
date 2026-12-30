@@ -3,7 +3,7 @@ title: "Shock Blaster"
 slug: shock-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Exotic"]
 | DH1 The Inquisitor's Handbook | 135 | official | Exotic | 20m | S/2/– | 1d10+2 E | 4 | 7 | Full | Shock | 3 kg | 650 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Shock Blaster)
 

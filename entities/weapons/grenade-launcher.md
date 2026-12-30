@@ -3,7 +3,7 @@ title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -43,6 +43,8 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 
 ### Description
 
+#### Dark Heresy (1st ed.), Only War
+
 The standard grenade launcher uses compressed gas charges to launch a variety of grenade types at the enemy. These shots can be arced high into the air as suppressive fire at unseen targets as well as being used directly against foes.
 
 _Source: DH1 Core Rulebook, p. 137_
@@ -75,6 +77,8 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ### Description
 
+#### Rogue Trader
+
 Grenade launchers can fire a variety of grenade types but generally at a shorter range than other basic weapons due to the heavier nature of their payload. Unlike most weapons they can be fired in arcing shots designed to clear obstructions and strike farther into an enemy formation as well as simply being fired directly at foes. The common Voss design holds a clip of six rounds, but most find the weapon inaccurate even for a launcher. The Forge World of Mezoa produces what many believe a superior shoulder-mounted weapon with a longer range, for though it is a single shot device it has superior firing systems and is highly accurate.
 
 _Source: RT Core Rulebook, p. 126 (described under “Grenade Launcher”)_
@@ -91,6 +95,8 @@ _Source: RT Core Rulebook, p. 126 (described under “Grenade Launcher”)_
 
 ### Description
 
+#### Rogue Trader
+
 Same text as [Grenade Launcher (Mezoa)](#grenade-launcher-mezoa).
 
 ### Table notes
@@ -104,6 +110,8 @@ Same text as [Grenade Launcher (Mezoa)](#grenade-launcher-mezoa).
 | OW Hammer of the Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md)† | 12.5 kg | Scarce |
 
 ### Description
+
+#### Only War
 
 Though disliked by some troopers due to its poor accuracy, there is little denying the raw destruction that can be dealt by a Vosspattern MkV. Though similar in appearance to other patterns of grenade launcher incorporating a drum magazine, the Vosspattern revolves much faster, and is capable of firing almost as quickly as the user can pull the trigger. The high rate of fire of the Voss MkV suits it well to drop infantry and other elite regiments, who often lack the numbers of traditional infantry regiments.
 

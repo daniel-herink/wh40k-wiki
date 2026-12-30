@@ -3,7 +3,7 @@ title: "Warp Conduit"
 slug: warp-conduit
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ sources:
 | DH2 Core Rulebook | 133 | official | 2 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
 
 ## Rules text
+
+### Rogue Trader
 
 The sheer power of the Explorer’s mind allows him to channel much more warp energy than his peers. When pushing, he may add a +1 bonus to his Psy Rating and subtract –10 on any resultant [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md) rolls.
 

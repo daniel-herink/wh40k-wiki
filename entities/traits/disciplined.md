@@ -3,7 +3,7 @@ title: "Disciplined"
 slug: disciplined
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [trait, horde-trait, line-dw, line-bc]
 sources:
@@ -29,6 +29,8 @@ Applies to: Hordes.
 
 ## Rules text
 
+### Deathwatch – Core Rulebook
+
 The horde is made up of hardened and well-disciplined troops who do not break and flee even after having sustained terrible casualties. The horde with this trait does not suffer the –10 penalty to Willpower tests to resist breaking if it is below 50% of its staring magnitude. Also, it does not automatically break (see page360) if it is below 25% of its starting Magnitude.
 
 _Source: DW Core Rulebook, p. 131_
@@ -48,6 +50,8 @@ _Source: BC Tome of Blood, p. 71_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Disciplined (Horde) (page 131): The description of Disciplined (Horde) Trait should be changed to read: “The horde is made up of hardened and well-disciplined troops who do not break and flee even after having sustained terrible casualties. The horde with this trait does not suffer the -10 penalty to Willpower tests to resist breaking if it is below 50% of its starting Magnitude. Also, it does not automatically break (see page 360) if it is below 25% of its starting Magnitude, but instead makes the Willpower test to resist breaking at -10%.”
 

@@ -3,7 +3,7 @@ title: "Flak Armour"
 slug: flak-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -45,6 +45,8 @@ aliases: ["Flak Cloak", "Flak Coat", "Flak Gauntlets", "Flak Greatcoat", "Flak H
 
 ### Description
 
+#### Deathwatch
+
 Relatively lightweight and cheap to produce, flak armour is one of the most common types of armour in the galaxy. It can be found protecting countless human factions and xenos species. It is also standard issue to the millions of Imperial Guard adding their names to the memorial of the fallen on Karlack. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. A great many foes in the Jericho Reach have dreaded weapons powerful enough to completely negate flak armour, but a guardsman who discovers the dark terrors absent from his Primer usually doesn’t live long enough to tell others. As long as the wearer is not on the target spot of the blast, Flak armour counts as AP 5 against weapons with the [Blast](../qualities/blast-quality.md) Quality.
 
 _Source: DW Core Rulebook, p. 167_
@@ -84,6 +86,8 @@ _Source: DW Core Rulebook, p. 167_
 | DH1 The Inquisitor's Handbook | 182 | official | Arms, Body | 4 | 9 kg | 150 | Average |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 Many Imperial Guard and PDF officers favour these heavy garments, as they offer protection against colder climates as well as enemy fire. Stylish as well as functional, they are also favourites among civilian fighters as well.
 
@@ -136,6 +140,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 182_
 **What changes:**
 
 - Flak Cloak, Locations: Body → Head, Arms, Body, Legs
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Flak Cloak on page 145 should cover the following locations: Head, Arms, Legs, Body.
 

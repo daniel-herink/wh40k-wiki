@@ -3,7 +3,7 @@ title: "Ferric Lure"
 slug: ferric-lure
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -24,11 +24,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You can call an unsecured metal object that you can see to your hand. You may summon objects of up to 1 kilogram per point of your Willpower Bonus. The object must be within a 20 metre radius. To use this Talent, you must succeed on a Willpower Test as a Full Action.
 
 _Source: DH1 Core Rulebook, p. 117_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer can cause an unsecured metal object within his field of vision to fly into his hand. The object may mass up to 1 kilogram per point of the character’s Willpower Bonus, and must lie within a 20 metres. Using this Talent requires a Full Action and a successful a Willpower Test
 

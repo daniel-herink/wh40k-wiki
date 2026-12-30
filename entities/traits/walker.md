@@ -3,7 +3,7 @@ title: "Walker"
 slug: walker
 type: trait
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh2]
 tags: [trait, vehicle-trait, line-dh2]
 sources:
@@ -21,6 +21,8 @@ Applies to: vehicles.
 | DH2 Core Rulebook | 190 | official |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The following rules apply to a vehicle with the Walker trait:
 

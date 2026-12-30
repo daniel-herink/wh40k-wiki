@@ -3,7 +3,7 @@ title: "Tripod"
 slug: tripod-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [quality, weapon-quality, line-dh1, fan-made]
 authority: fan
@@ -26,6 +26,8 @@ Quality of: weapons.
 | DH1 Bolters v2.2 | 14 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Las Weapons (fan)
 
 The weapon must be deployed on a tripod and set up, using a two man crew (gunner and loader), and must be braced before it can be fired. It takes 4 full rounds to limber or unlimber the tripod setup. Wt: 24kg Cost: 185 Availability: Very Rare
 

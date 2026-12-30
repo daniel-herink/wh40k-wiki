@@ -3,7 +3,7 @@ title: "Minion of Chaos"
 slug: minion-of-chaos
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -24,6 +24,8 @@ sources:
 
 ## Rules text
 
+### Black Crusade
+
 Though various means the character has acquired a Minion. Such a Minion is less powerful than the character, though tougher than most and come in a variety of forms such as a disturbing wyrd sorcerer, a well-trained traitor guardsman, or a bloodthirsty alien mercenary. Details on creating a Minion can be found on page 135. This talent may be taken more than once, each time adding another Minion to the character’s retinue.
 
 _Source: BC Core Rulebook, p. 129_
@@ -31,6 +33,8 @@ _Source: BC Core Rulebook, p. 129_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Skills (page 136): In the Lesser subsection, replace the sentence: “Lesser: The Minion may choose 4 Skills at Rank 1 (Trained).” with “Lesser: The Minion may choose 4 Skills at Rank 1 (Known).”
 

@@ -3,7 +3,7 @@ title: "Dominate"
 slug: dominate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow, dh2]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -90,13 +90,19 @@ _Source: DH2 Core Rulebook, p. 213_
 
 ## Errata and FAQ
 
+### Dark Heresy (1st ed.) – Errata v3.0
+
 Dominate on page 178 should grant a +20 bonus to the willpower test to resist commands that would result in a suicidal act. The power’s description should also include the addition: “This power can only be used to force the target to perform physical actions. It cannot, for example, be used to force someone to tell the truth or use a psychic power on your behalf.”
 
 _Source: DH1 Errata v3.0, p. 10_
 
+### Rogue Trader – Living Errata v1.4
+
 Dominate (page 165): The following sentence should be added to the end of the Technique’s description: “The psyker may maintain this power for a maximum number of rounds equal to his effective Psy Rating.”
 
 _Source: RT Living Errata v1.4, p. 5_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If a character is under outside control via the Dominate power (page 212), can that character still perform actions as normal in his turn?
 

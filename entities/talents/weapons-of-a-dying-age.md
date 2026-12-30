@@ -3,7 +3,7 @@ title: "Weapons of a Dying Age"
 slug: weapons-of-a-dying-age
 type: talent
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, eldar-talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Eldar Character Guide | 44 | fan | Eldar, Any Three Exotic Weapon Proficiency (Eldar) Talents |
 
 ## Rules text
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 Variety and preparation help survive this warstruck time, and the Outcast has begun to embrace this. The vast array of Eldar weaponry has become much less confusing through exposure and training. The Outcast reduces the penalty for using Exotic Eldar Weapons with which he is not proficient by half.
 

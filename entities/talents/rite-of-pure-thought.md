@@ -3,7 +3,7 @@ title: "Rite of Pure Thought"
 slug: rite-of-pure-thought
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -23,6 +23,8 @@ sources:
 | DW Core Rulebook | 126 | official | Mechanicus or Techmarine Implants |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You have replaced the creative right half of your brain with a cogitator. You no longer feel emotion, and are instead filled with the cold purity of logic. You are now immune to Fear, [Pinning](../rules/combat-circumstances.md) and any effects that cause emotional disturbance. Others now find you disturbing to say the least. Your GM will remove any Mental Disorders that are no longer relevant, and grant you new ones of equal severity.
 

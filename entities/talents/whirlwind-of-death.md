@@ -3,7 +3,7 @@ title: "Whirlwind of Death"
 slug: whirlwind-of-death
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,6 +28,8 @@ sources:
 | DH2 Core Rulebook | 134 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
 
 ## Rules text
+
+### Deathwatch
 
 When facing massed opponents in combat, the Battle-Brother becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking an enemy with the Horde trait in close combat, the Battle-Brother doubles any Damage dealt to the Horde’s Magnitude. For example, if the Battle-Brother’s attacks would reduce the Horde’s Magnitude by 3, this amount is doubled to 6.
 
@@ -54,6 +56,8 @@ _Source: DH2 Core Rulebook, p. 134_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Concerning the Whirlwind of Death talent (page 133):
 

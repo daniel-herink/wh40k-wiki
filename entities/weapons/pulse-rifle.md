@@ -3,7 +3,7 @@ title: "Pulse Rifle"
 slug: pulse-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -34,6 +34,8 @@ class: ["Basic"]
 
 ## Description
 
+### Dark Heresy (2nd ed.)
+
 The Askellian Machine Cult regard pulse weapons with disdain for their heretical designs, yet many seek them out to discover the methods the weapons use to contain and fire their distinctive plasma pulses. The rifle version is seen both in the hands of xenos hunters and in the guarded displays of hive nobles eager to impress fellow collectors of alien artefacts.
 
 _Source: DH2 Enemies Without, p. 51_
@@ -57,6 +59,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 72 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

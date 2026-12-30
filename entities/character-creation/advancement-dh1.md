@@ -3,7 +3,7 @@ title: "Advancement (DH1)"
 slug: advancement-dh1
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1]
 tags: [rules, character-creation, line-dh1]
 sources:
@@ -99,6 +99,8 @@ The costs for Characteristic Advances are cumulative. So you couldn’t just pay
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (1st ed.) – Errata v3.0
 
 Under the Arbitrator Characteristic Advance Scheme sample on page 41, the second paragraph should begin: “Characteristic Advances must be purchased in order” instead of: “The costs for Characteristic Advances are cumulative.”
 

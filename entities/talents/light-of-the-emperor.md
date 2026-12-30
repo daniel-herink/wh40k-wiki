@@ -3,7 +3,7 @@ title: "Light of the Emperor"
 slug: light-of-the-emperor
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 104 | official | Pure Faith, Holy Radiance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Open your mind, body, and soul to the light of the Emperor and let it wash away your fear; in His radiance you are protected and none can stand against your sword. This Talent fills the mind of the faithful and his allies with a powerful calm, preventing even the most horrific of things from unsettling them and allowing them to fight the foes of the Emperor with detached brutality.
 

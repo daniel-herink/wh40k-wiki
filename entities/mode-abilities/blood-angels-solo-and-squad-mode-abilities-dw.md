@@ -3,7 +3,7 @@ title: "Blood Angels Solo and Squad Mode Abilities (DW)"
 slug: blood-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -92,6 +92,8 @@ _Source: DW First Founding, p. 45_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Blood Frenzy (page 217): Blood Frenzy is a Free Action that can be activated at the start of a turn.
 

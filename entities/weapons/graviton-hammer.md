@@ -3,7 +3,7 @@ title: "Graviton Hammer"
 slug: graviton-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | RT The Fringe is Yours | 124 | fan | – | Melee | – | – | 2d10I | 15 | – | – | [Concussive](../qualities/concussive-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), Graviton Wall, Structural Collapse | — | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (2nd ed.)
 
 A somewhat unusual melee device, this weapon is the result of near-heretical experimentation on Core Theta to incorporate graviton technology into personal combat. Many are passed down from Inquisitor to Inquisitor as a rite of ascension for Acolytes within the Askellon Sector. The graviton hammer is a two-handed weapon.
 

@@ -3,7 +3,7 @@ title: "Blessed Ignorance"
 slug: blessed-ignorance
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 104 | official | Pure Faith, Holy Radiance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Look not upon the daemon, the heretic or the unclean enemies of the Emperor; it is through your eyes the foes of purity will lay siege to your soul. This Talent allows the faithful to blind himself or others to creatures and objects which would rend his mind or tarnish his soul. Unfortunately for the faithful, that which he cannot see can still tear his throat out...
 

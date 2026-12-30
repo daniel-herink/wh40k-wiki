@@ -3,7 +3,7 @@ title: "Distinctions and Marks of Distinction"
 slug: distinctions
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [distinction, line-dw]
 sources:
@@ -312,6 +312,8 @@ The Deathwing is the name of the First Company of the Dark Angel Chapter, and li
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Traitor Legions).
 

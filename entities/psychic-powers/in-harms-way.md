@@ -3,7 +3,7 @@ title: "In Harm's Way"
 slug: in-harms-way
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 In Harm’s Way (page 169): Replace the sentence “Until the end of the next turn, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty” with “Until the end of the next turn, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating (to a maximum of +20), and Ballistic Skill Tests against him suffer the same value as a penalty.” Using “In Harm’s Way” does not count as sustaining a Psychic Power. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.”
 

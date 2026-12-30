@@ -3,7 +3,7 @@ title: "Rival"
 slug: rival
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -38,6 +38,8 @@ sources:
 - **DW Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader – Core Rulebook, Deathwatch
 
 Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
 

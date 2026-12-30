@@ -3,7 +3,7 @@ title: "Unnatural Senses"
 slug: unnatural-senses
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 The creature can perceive its surroundings using senses other than sight or hearing, using special organs, fine hairs or some other disturbing quality to make itself aware of what’s around it. This Trait always includes a range, usually 15 metres.
 
 _Source: DH1 Core Rulebook, p. 334_
@@ -42,7 +44,7 @@ The creature can perceive its surroundings using senses other than sight or hear
 
 _Source: BC Core Rulebook, p. 145_
 
-### Only War
+### Only War, Dark Heresy (2nd ed.)
 
 The creature can perceive its surroundings using senses other than sight or hearing, such as special organs, fine hairs, or some other disturbing ability. This Trait always includes a range in metres indicated by the number in parentheses (X).
 

@@ -3,7 +3,7 @@ title: "Concealment"
 slug: concealment-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -64,6 +64,8 @@ _Source: DH1 The Radical's Handbook, p. 144_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Dark Heresy (1st ed.) – Errata v3.0
 
 The AP (Armour Points) section at the top of page 144 should include the addition: “Any armour that offers 7 or more APs inflicts a –30 penalty on the wearer’s Concealment and [Silent Move](../skills/silent-move-skill.md) tests.”
 

@@ -3,7 +3,7 @@ title: "Cryptos Possession"
 slug: cryptos-possession
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Disciples of the Dark Gods | 96 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The Cryptos have the ability to possess physical bodies. While this is very similar to the possessing attack of warp entities (see page 331 in Dark Heresy), the Cryptos ability has a number of important differences resulting from the uniqueness of their physiology and their ability to bond their beings completely with their subjects. The mechanism by which possession occurs in the game is detailed as follows:
 

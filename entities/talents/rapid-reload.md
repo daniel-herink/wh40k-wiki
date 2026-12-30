@@ -3,7 +3,7 @@ title: "Rapid Reload"
 slug: rapid-reload
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have spent so long practising weapons drills that you can reload a gun in an instant. All reload times are reduced by half (round down)—so a Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -40,7 +42,7 @@ The practice bays aboard the Explorer’s vessel are like a second home, and he 
 
 _Source: RT Core Rulebook, p. 106_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The firing ranges and weapon drill chambers are the character’s constant abode, and hours of reloading countless magazines or power cells means that he can replace them without looking and without thinking. The character halves all reload times, rounding down. Thus, Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
 

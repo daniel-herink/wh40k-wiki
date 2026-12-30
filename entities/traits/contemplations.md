@@ -3,7 +3,7 @@ title: "Contemplations"
 slug: contemplations
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 25 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 If a Psychic Power from the High Psykana discipline is successfully manifested, the psyker may choose to "forget" that psychic power. He must then immediately generate a replacement spell from the High Psykana psychic power list by rolling a 1d10 on the following table. It is possible that the psyker may generate the same power he just forgot, one he already has, or one he forgot in previous turns. Them's the breaks. At the end of a combat encounter, the psyker's list of powers reset to those he has purchased with XP.
 

@@ -3,7 +3,7 @@ title: "Shotgun"
 slug: shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -44,6 +44,8 @@ aliases: ["Lucius Shotgun"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Even the lowest-tech factories can produce these weapons, making them a common sight in the galaxy. Favoured for urban and shipboard combat, where their short-range stopping power comes into play, shotguns have found their way into the arsenal of many Imperial organisations.
 
 _Source: DH1 Core Rulebook, p. 134_
@@ -79,6 +81,8 @@ _Source: DH2 Core Rulebook, p. 157_
 | RT Faith and Coin | 82 | official | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | [Scatter](../qualities/scatter-quality.md), [Unreliable](../qualities/unreliable-quality.md) | 5.5 kg | Scarce |
 
 ### Description
+
+#### Rogue Trader
 
 Produced on the forge world of Lucius for use by the Death Korps of Krieg, the Mk22c shotgun features an unusual 8-shell cylinder magazine and gas-operated, self-loading firing mechanism. Though the action on the revolver mechanism is prone to mechanical failure, the shotgun’s large gauge and high rate of fire make it deadly in close combat and a favourite among the Krieg Engineers Korps, as well as among Explorers in the Expanse who appreciate the weapon’s stopping power.
 

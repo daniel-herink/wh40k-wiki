@@ -3,7 +3,7 @@ title: "Disarm"
 slug: disarm
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are able to knock your opponent’s weapons from their hands. When engaged with an opponent wielding a melee weapon, you may use a Full Action to disarm your foe by making an Opposed Weapon Skill Test. If you beat your opponent, he drops his weapon to his feet. Should you get three or more degrees of success, you not only disarm him but also take his weapon from him!
 
 _Source: DH1 Core Rulebook, p. 115_
@@ -40,7 +42,7 @@ The Explorer can wrest weapons from an opponent’s hands through practiced tech
 
 _Source: RT Core Rulebook, p. 97_
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character can wrest weapons from his opponent’s hands through practised technique or brute force. If in close combat, the character may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If the character wins the Test, the enemy drops his weapon at his feet. Should the character obtain three or more Degrees of Success, he may take the enemy’s weapon from him.
 

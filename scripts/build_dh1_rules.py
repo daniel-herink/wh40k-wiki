@@ -258,7 +258,7 @@ def poisons(text, tables, meta, today, page):
         out = entries.setdefault(r[0], [])
         alias = re.search(r"“(.+?)”", i[0])
         out += [f"## {r[0]}", "", "| Source | Page | Authority | Cost (one dose) | Availability |", "|---|---|---|---|---|", f"| {source_label({'slug': GM, 'line': 'dh1'}, meta)} | 32 | official | {r[1]} | {r[2]} |", "",
-                f"**Speed:** {i[1]}<br>**Strength:** {i[2]}<br>**Effect:** {i[3]}", "", *([f"Also known as “{alias[1].lower().capitalize()}”.", ""] if alias else []), "### Description", "", *(z for y in mended(i[4]) for z in (y, "")), cited(GM, [32], meta), ""]
+                f"**Speed:** {i[1]}<br>**Strength:** {i[2]}<br>**Effect:** {i[3]}", "", *([f"Also known as “{alias[1].lower().capitalize()}”.", ""] if alias else []), "### Description", "", f"#### {LINE_NAMES['dh1']}", "", *(z for y in mended(i[4]) for z in (y, "")), cited(GM, [32], meta), ""]
     return page_top + [x for n in sorted(entries, key=str.lower) for x in entries[n]]
 
 

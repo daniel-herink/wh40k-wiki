@@ -3,7 +3,7 @@ title: "Daemonic"
 slug: daemonic
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ Trait of the same name with other rules: [Daemonic (Mount)](daemonic-mount.md).
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader
+
 Daemonic creatures are creatures of the warp, but can manifest in realspace either through sheer strength of will, hunger or occult rituals. Creatures with this Trait double their Toughness Bonus against all Damage, except for Damage inflicted by force weapons, Psychic Powers, holy attacks or other creatures with this Trait. Daemonic creatures are also immune to poison and disease.
 
 _Source: DH1 Core Rulebook, p. 330_
@@ -47,7 +49,7 @@ Daemonic creatures are creatures of the Warp, but can manifest in realspace eith
 
 _Source: DW Core Rulebook, p. 131_
 
-### Black Crusade
+### Black Crusade, Only War
 
 Daemonic creatures are creatures of the warp, but can manifest in real space either through sheer strength of will, hunger, or occult rituals. Creatures with this trait increase their Toughness Bonus against all Damage by the number indicated in the parenthesis (X) in the same manner as an Unnatural Characteristic (see Unnatural Characteristics trait on page 144). The effects of this trait stack with the effects of the Unnatural Characteristic trait. This increase is negated by Damage inflicted by force weapons, psychic powers, holy attacks, or other creatures with this trait. Daemonic creatures are also immune to poison and disease. Creatures with the Daemonic trait also gain benefits when using Psychic Powers as detailed in Chapter VI: The Powers of the Warp.
 
@@ -64,6 +66,8 @@ _Source: DH2 Core Rulebook, p. 136_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Daemonic (page 135): Replace the last sentence with the following: “Daemonic creatures are also immune to disease and poison, gain the Undying trait, and gain benefits when using psychic powers as detailed in Chapter VI: Psychic Powers.”
 

@@ -3,7 +3,7 @@ title: "Mounted Warrior"
 slug: mounted-warrior
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, talent-group, line-dh2]
 sources:
@@ -23,6 +23,8 @@ sources:
 - **DH2 Enemies Within:** Melee, Ranged
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Hard-won experience fighting from the saddle or seat of a vehicle has trained the Acolyte to adjust for the motion of mounted combat, moving with the vehicle instead of fighting against it. When a character purchases this talent, he selects the specialisation that matches the characteristic prerequisite and aptitude used in purchase. He then reduces any penalty for making corresponding attacks (Melee or Ranged) from a moving vehicle or mount by 10 for each time the talent has been purchased in that specialisation. This applies to both ordinary attack actions and vehicle combat actions, such as Hit and Run.
 

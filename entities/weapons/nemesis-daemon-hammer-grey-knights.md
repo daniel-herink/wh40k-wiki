@@ -3,7 +3,7 @@ title: "Nemesis Daemon Hammer (Grey Knights)"
 slug: nemesis-daemon-hammer-grey-knights
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter (as “Nemesis Daemon Hammer”) | 132 | official | Melee | 2d10+5 E | 8 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 20 kg | 5 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The most common Nemesis Force weapon to be used by non-Grey Knights, the Nemesis Daemon Hammer is often used by high ranking Inquisitors of the Ordo Malleus. It combines the crushing power of the Daemon Hammer with the arcane construction of the Nemesis Force Weapon to craft a deadly bane of the daemonic.
 

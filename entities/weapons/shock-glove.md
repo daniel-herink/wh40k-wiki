@@ -3,7 +3,7 @@ title: "Shock Glove"
 slug: shock-glove
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | OW Hammer of the Emperor | 119 | official | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 1 kg | Extremely Rare |
 
 ## Description
+
+### Rogue Trader
 
 While most shock weapons use a long pole or whip to strike the target, shock gloves use a heavy (and heavily insulated) gauntlet covered with wiring. On impact the charges jolt the victim with electrical force, making the heavy blow even more painful.
 

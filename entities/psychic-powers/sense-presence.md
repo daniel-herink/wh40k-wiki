@@ -3,7 +3,7 @@ title: "Sense Presence"
 slug: sense-presence
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, divination, line-dh1, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 1_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of Sense Presence on page 167 should have the following addition inserted between the second and third sentences: “You are aware of the direction of each life-form, but not their exact distance or location. You can distinguish between different sizes (eg. miniscule, puny…enormous, massive) but you cannot determine exact species or race.”
 

@@ -3,7 +3,7 @@ title: "Astartes Power Falchion"
 slug: astartes-power-falchion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee"]
 
 ## Description
 
+### Deathwatch
+
 The power falchion is a heavy, brutal power weapon found commonly among those Battle-Brothers of the White Scars aboard Watch Station Erioch. Combining the striking power of a power axe with the versatility of a power sword, it has a broad blade with a single cutting edge that tapers to the hilt and the tip of the blade is heavy and curves up in a dramatic sweep. This makes the weapon more suited to chopping strikes as opposed to deft manoeuvres, and in the hands of a skilled user can rend armour and remove limbs with ease.
 
 _Source: DW Rites of Battle, p. 140_
@@ -39,6 +41,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

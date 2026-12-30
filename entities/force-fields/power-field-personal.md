@@ -3,7 +3,7 @@ title: "Power Field (Personal)"
 slug: power-field-personal
 type: force-field
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DH2 Core Rulebook | 170 | official | 80 | 50 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.
 

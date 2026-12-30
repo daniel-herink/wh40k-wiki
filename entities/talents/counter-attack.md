@@ -3,7 +3,7 @@ title: "Counter Attack"
 slug: counter-attack
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,6 +32,8 @@ sources:
 | DH2 Core Rulebook | 126 | official | 2 | Weapon Skill 40 | Weapon Skill, Defence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 You are skilled at switching from defence to attack in the blink of an eye. When you successfully Parry an opponent’s attack, you may immediately make an attack against that opponent using the weapon with which you Parried. This attack takes a –20 penalty to the Test.
 
@@ -70,6 +72,8 @@ _Source: DH2 Core Rulebook, p. 126_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Is the penalty when using the Counter Attack talent (page 125) –20, or only –10 as the user gains a +10 bonus as it is made with a Standard Attack?
 

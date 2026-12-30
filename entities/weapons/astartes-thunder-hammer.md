@@ -3,7 +3,7 @@ title: "Astartes Thunder Hammer"
 slug: astartes-thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -27,6 +27,8 @@ class: ["Melee"]
 | BC Tome of Excess (as “Thunder Hammer (Legion)”) | 39 | official | Melee | – | 2d10+9 E | 9 | [Concussive](../qualities/concussive-quality.md) (3), [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md) | 18 kg | Near Unique | — | — |
 
 ## Description
+
+### Deathwatch
 
 The furious energy blast released when these weapons strike creates waves of booming concussive force as loud as thunder, from which their name originates. Enemies that survive the pulverising blow are likely to be incapacitated by the shockwave that follows. Many Battle-Brothers balance the clumsy nature of attempting to parry with a thunder hammer by pairing it with a storm shield; the Storm Wardens are said to be so fond of this combination that some practice a combat style developed specifically around it.
 
@@ -61,6 +63,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Astartes Thunder Hammer (page 155): Add the following to the end of the description: “A Thunder Hammer adds a multiplier to the wielder’s Strength Bonus. (Note: A Space Marine already doubles his Strength Bonus from his Unnatural Strength Trait. Therefore, the Thunder Hammer increases the multiplier by one, tripling the Space Marine’s Strength Bonus.)”
 

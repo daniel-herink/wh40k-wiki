@@ -3,7 +3,7 @@ title: "Zax Holthane"
 slug: zax-holthane
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, outlaws-and-renegades, line-dh2]
 sources:
@@ -71,6 +71,8 @@ _Source: DH2 Core Rulebook, p. 439_
 - Bolt Pistol, Pen: 5 → 4
 - Autopistol, Damage: 1d10+2 (I) → 1d10+3 (I)
 - Autopistol, Pen: 0 → 1
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Zax Holthane (page 438): Replace the weapon profiles with the following:
 

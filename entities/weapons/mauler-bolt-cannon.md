@@ -3,7 +3,7 @@ title: "Mauler Bolt Cannon"
 slug: mauler-bolt-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 129 | fan | – | Heavy | 90m | -/-/6 | 2d10+8X | 8 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 More sophisticated than most bolt weaponry, the Mauler Bolt Cannon is bulkier and more powerful, firing larger caliber rounds than even the Heavy Bolter.
 

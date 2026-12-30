@@ -3,7 +3,7 @@ title: "Graviton Ram"
 slug: graviton-ram
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ class: ["Heavy", "Melee"]
 | RT The Fringe is Yours | 124 | fan | Ranged | Heavy | 30m | S/-/- | – | 6 | 10 | 2 Full | [Concussive](../qualities/concussive-quality.md), [Graviton Wave](../qualities/graviton-wave-quality.md), [Spray](../qualities/spray-quality.md), [Haywire](../qualities/haywire-quality.md) | – |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 A simple device for mining and excavation during the Dark Age of Technology, the Mechanicum has altered the weapon to pulverize anything it touches.
 

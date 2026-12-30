@@ -3,7 +3,7 @@ title: "Serpentine"
 slug: serpentine-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 55 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Wracked by uncontrolled energy at the moment of binding, the Daemon Engine’s shell twists and contorts into the form of a massive serpent.
 

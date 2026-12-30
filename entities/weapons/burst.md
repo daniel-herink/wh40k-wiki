@@ -3,7 +3,7 @@ title: "Burst"
 slug: burst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 162 | official | Basic | 5m | S/–/– | 1d5 E | 0 | 1 | 2 Full | [Flame](../qualities/flame-quality.md), [Primitive](../qualities/primitive-quality.md) | 3 kg | 50 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Flame)
 

@@ -3,7 +3,7 @@ title: "Omnissian Axe"
 slug: omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -40,6 +40,8 @@ aliases: ["Omnisian Axe", "Omnissian Axe (Astartes-Pattern)", "Omnissian Axe (So
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Melee (Power)
 
 A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war.
@@ -70,6 +72,8 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ### Description
 
+#### Deathwatch
+
 Often carried by Techmarines to show their devotion to the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Arcs of energy illuminate the ridged blade and light the skull’s eyes with a hungry glow, leaving little doubt that—even while covered with inscribed circuitry designs indicating its sacred nature—this religious icon is also a deadly weapon in a Space Marine’s powerful hands. The Ommnisian axe also functions as a combi-tool.
 
 _Source: DW Core Rulebook, p. 156 (described under “Omnissian Power Axe (Astartes Pattern)”)_
@@ -86,6 +90,8 @@ _Source: DW Core Rulebook, p. 156 (described under “Omnissian Power Axe (Astar
 
 ### Description
 
+#### Rogue Trader
+
 Granted to suitably devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Covered with inscribed circuitry designs indicating the sacred nature of the weapon, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. The Omnissian axe also functions as a combi-tool.
 
 _Source: RT Core Rulebook, p. 131_
@@ -101,6 +107,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Price of Victory"
 slug: price-of-victory-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -45,6 +45,8 @@ _Source: DW Rites of Battle, p. 82_
 
 - Gear: The character starts with two best-craftsmanship cybernetic implants. This may not be a Servo Arm, Servo Harness, MIU, or Augur Array. → The character starts with two [Master craftsmanship](../qualities/craftsmanship.md) cybernetic implants. These may not be a Servo Arm, Servo Harness, MIU, or Auger Array.
 - Fate Points: the reduction by 1 is no longer among the Effects
+
+### Deathwatch – Living Errata v1.1
 
 Price of Victory (page 81): Change the Effects of the Deed to: “Gear: The character starts with two [Master craftsmanship](../qualities/craftsmanship.md) cybernetic implants. These may not be a Servo Arm, Servo Harness, MIU, or Auger Array.”
 

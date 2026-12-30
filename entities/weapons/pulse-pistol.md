@@ -3,7 +3,7 @@ title: "Pulse Pistol"
 slug: pulse-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -32,6 +32,8 @@ class: ["Pistol"]
 
 ## Description
 
+### Dark Heresy (2nd ed.)
+
 These pistols, like all pulse weapons, feature gyroscopic stabilisation to aid in marksmanship. Few Kroot use them, however, favouring the brutality of their own knives and bladed rifles instead, to the puzzlement of the Askellian Magi Xenologis.
 
 _Source: DH2 Enemies Without, p. 51_
@@ -49,6 +51,8 @@ _Source: DH2 Enemies Without, p. 51_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Dreg"
 slug: dreg
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [creature, outlaws-and-renegades, line-dh1, line-dh2]
 sources:
@@ -104,6 +104,8 @@ _Source: DH2 Core Rulebook, p. 395_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Dreg on page 338 should have an Intelligence of 16.
 

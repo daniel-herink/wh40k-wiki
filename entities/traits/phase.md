@@ -3,7 +3,7 @@ title: "Phase"
 slug: phase
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 138 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade
 
 A creature with this Trait can transform its body into an insubstantial state, passing ghost-like through solid objects or barriers of any sort. This Trait functions exactly like the Incorporeal trait, except the creature may become solid or insubstantial by spending a Half Action.
 

@@ -3,7 +3,7 @@ title: "Inertial Hammer"
 slug: inertial-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d10+7 I | 3 | [Unwieldy](../qualities/unwieldy-quality.md) | 4 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 Found mostly in the ruins of several ancient dead worlds surrounding the Cauldron, the so-called Inertial Hammers have very long haft, nearly shoulder high (leaving some to believe the xenos race that created them were taller than normal humans). The head is a dead black colour, flaring into a huge flat striking surface at one end. The other end is surrounded by what are thought to be power cables and the esoteric engines that drive the device. When swung, the head seems to gather inertial energy exponentially, so the weapon seems lighter and swings more easily the further it moves. On impact the inertia is transformed into kinetic energy, allowing it to strike in a single arc with enough concussive force to rupture a tank hull. If the user performs an Action with this weapon, the weapon deals an additional 1d10+3 I damage (for 2d10+10 total). This weapon requires two hands to use.
 

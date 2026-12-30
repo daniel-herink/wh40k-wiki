@@ -3,7 +3,7 @@ title: "Unreliable"
 slug: unreliable-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 151 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Black Crusade, Only War
 
 Certain weapons misfire more often than normal because they are badly maintained or constructed. An Unreliable weapon suffers a Jam on a roll of 91 or higher, even if fired on Semi- or Full Auto.
 

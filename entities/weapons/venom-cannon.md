@@ -3,7 +3,7 @@ title: "Venom Cannon"
 slug: venom-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Heavy"]
 
 ## Description
 
+### Deathwatch
+
 The Venom Cannon uses an electrostatic charge to shoot highly corrosive crystals coated with a metallic, venomous residue. On impact, the crystals shatter, creating a deadly cloud of fragments. Some larger species of Tyranid also use an even larger and more potent species of the Venom Cannon, referred to by Imperial Forces as a Heavy Venom Cannon.
 
 _Source: DW Core Rulebook, p. 373 (described under “Venom Cannon and Heavy Venom Cannon”)_
@@ -31,6 +33,8 @@ _Source: DW Core Rulebook, p. 373 (described under “Venom Cannon and Heavy Ven
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

@@ -3,7 +3,7 @@ title: "Flameburst"
 slug: flameburst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | RT Hostile Acquisitions | 50 | official | Basic | 40m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | [Flame](../qualities/flame-quality.md), [Recharge](../qualities/recharge-quality.md) | 7 kg | Rare |
 
 ## Description
+
+### Rogue Trader
 
 Created by heretek munitionsmiths in the Breaking Yards, this pattern of flamer has become widespread amongst those who cannot or will not deal with legitimate sources of technology. The fuel is run through a crude but effective compressor before reaching the nozzle, generating brief gouts of flaming promethium that reach further than those projected from conventional flamers. However, the compressor pump does not work quickly, causing a seconds-long delay between shots. Even so, it’s popular amongst the constant fighting that takes place in the Breaking Yards. A flameburst flamer fires in a metre-wide jet, rather than a 30 degree arc. A flameburst flamer may use any special flamer ammunition.
 

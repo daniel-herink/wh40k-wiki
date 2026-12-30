@@ -3,7 +3,7 @@ title: "Second-in-Command"
 slug: second-in-command-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -44,6 +44,8 @@ _Source: DW Rites of Battle, p. 83_
 **What changes:**
 
 - Skills: You gain Command as an Advanced Skill. → You gain Command as a Trained Basic Skill.
+
+### Deathwatch – Living Errata v1.1
 
 Second-in-Command (page 82): The Skills effect should read: “You gain Command as a Trained Basic Skill”.
 

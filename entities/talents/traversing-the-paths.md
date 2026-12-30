@@ -3,7 +3,7 @@ title: "Traversing the Paths"
 slug: traversing-the-paths
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, eldar-talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT Eldar Character Guide | 43 | fan | Eldar |
 
 ## Rules text
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 Eldar are incredibly long lived, and embark upon many different paths in their life. Choose another Path from the “Paths of Ages Past” Section, you gain that benefit in addition to the one selected at Character Creation. This talent may be purchased a maximum of two times.
 

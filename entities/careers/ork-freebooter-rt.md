@@ -3,7 +3,7 @@ title: "Ork Freebooter (RT)"
 slug: ork-freebooter-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -284,6 +284,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Ork Origins: Mekboy and Painboy (page 52): These Origins grant +5 Intelligence in addition to their other benefits.
 

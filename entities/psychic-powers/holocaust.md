@@ -3,7 +3,7 @@ title: "Holocaust"
 slug: holocaust
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [psychic-power, pyromancy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -64,6 +64,8 @@ _Source: DH2 Enemies Beyond, p. 57_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Holocaust on page 175 should include the addition: “Wounds caused by Holocaust may not be healed by any Psychic Powers.”
 

@@ -3,7 +3,7 @@ title: "Mind's Eye"
 slug: minds-eye
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [psychic-power, telepathy, line-rt]
 sources:
@@ -45,6 +45,8 @@ _Source: RT Core Rulebook, p. 164_
 - Action: N/A → Half Action
 - Focus Power: None → Willpower
 - Sustained: N/A → Yes
+
+### Rogue Trader – Living Errata v1.4
 
 Mind’s Eye (page 163): In Table 6-4: Telepathic Communication Techniques, Mind’s Eye should have a Focus Time of “Half Action,” “Yes” in the Sustain column, and “Willpower” in the [Focus Power Test](../psychic-rules/using-psychic-powers.md) column. In the Technique’s entry on that page, its Focus Power Test should read: “Willpower.”
 

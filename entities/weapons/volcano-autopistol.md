@@ -3,7 +3,7 @@ title: "Volcano Autopistol"
 slug: volcano-autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | RT Faith and Coin | 82 | official | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | [Reliable](../qualities/reliable-quality.md) | 3 kg | Scarce |
 
 ## Description
+
+### Rogue Trader
 
 Lyndwyrm Armoury, one of the largest munitions suppliers in the Calixis Sector, produces one of the most coveted autopistols in the segmentum, the A-25A “Volcano.” Manufactured to an exacting standard rivalling that of the Lathes, the Volcano is renowned for reliably firing every time, its mechanisms so precise and well-calibrated that it almost never jams or misfires. A fire selector allows the user to quickly switch between semi-automatic and full automatic fire. Such is the reputation of this weapon that soldiers, Archmilitants, and bounty hunters in the Expanse pay exorbitant sums to obtain a Volcano to keep at their side. Some of Genevieve Almace’s followers on Traynor’s Rest favoured this weapon during their violent uprising against the xenos now known only as “the Corrupters.” Their weapons, emblazoned with a crimson blade that symbolises the famous sword with which Almace is still associated, can occasionally be found in the hands of missionaries and other pious warriors who seek to destroy the apostate in the Koronus Expanse. These consecrated weapons have the same profile as normal [Best Craftsmanship](../qualities/craftsmanship.md) Lyndwyrm A-25A “Volcano” autopistols, but also have the [Sanctified](../qualities/sanctified-quality.md) Quality.
 

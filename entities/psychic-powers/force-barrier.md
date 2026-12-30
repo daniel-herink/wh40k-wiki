@@ -3,7 +3,7 @@ title: "Force Barrier"
 slug: force-barrier
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, dark-angels-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 198_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Force Barrier (page 197): The sentence “While this power is in effect, and as long as the Librarian does not move, he gains 3 AP x PR to all locations.” should change to “While this power is in effect, and as long as the Librarian does not move or Dodge, he gains AP equal to 3 x PR to all locations.”
 

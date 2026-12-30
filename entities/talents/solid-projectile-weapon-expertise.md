@@ -3,7 +3,7 @@ title: "Solid Projectile Weapon Expertise"
 slug: solid-projectile-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 104 | official | 2 | Ballistic Skill 35, Weapon Training (Solid Projectile) | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Only War
 
 Though most Guardsmen wield some variant of the redoubtable lasgun, which many representatives and propaganda parcels from the Departmento Munitorum assure them is the most potent weapon available for use in the field, some regiments or individuals prefer to use solid projectile weapons, despite their relative ammunition limitations. Troopers can learn to overcome this weakness, however, and become extremely adept at clearing jams without sacrificing all of their ammunition.
 

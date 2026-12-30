@@ -3,7 +3,7 @@ title: "Acheros Salient: The Spectre of Vanity"
 slug: acheros-salient-the-spectre-of-vanity-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -54,6 +54,8 @@ _Source: DW Rites of Battle, p. 80–81_
 
 - Skills: Forbidden Lore (Witches) → Forbidden Lore (Psykers)
 - Talents: Hatred (Renegade Marines) → Hatred (Chaos Space Marines)
+
+### Deathwatch – Living Errata v1.1
 
 Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (Witches) should be changed to Forbidden Lore (Psykers), and Hatred (Renegade Marines) should be changed to Hatred (Chaos Space Marines).
 

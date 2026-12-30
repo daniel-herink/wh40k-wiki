@@ -3,7 +3,7 @@ title: "Glassteed"
 slug: glassteed-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [vehicle, civilian-and-utility-vehicles, line-dh2]
 sources:
@@ -56,6 +56,8 @@ _Source: DH2 Core Rulebook, p. 191_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Glassteed (page 190): Replace the Traits entry with: “Natural Weapons (Dagger Teeth), Quadruped, Resistance (Poisons, Radiation), Size (6)
 

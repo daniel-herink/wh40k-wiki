@@ -3,7 +3,7 @@ title: "From Beyond"
 slug: from-beyond
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade, Only War
+
 The mind of a creature with this Trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, [Pinning](../rules/combat-circumstances.md), Insanity Points and Psychic Powers used to cloud, control or delude its mind.
 
 _Source: DH1 Core Rulebook, p. 331_
@@ -48,6 +50,8 @@ _Source: DH2 Core Rulebook, p. 137_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 From Beyond Trait (page 265): The second sentence of this Trait reads: “It is immune to Fear, Pinning, Insanity Points, and psychic powers used to cloud, control, or delude its mind.” This sentence should instead read: “It is immune to Fear, Pinning, and Psychic Techniques used to cloud, control, or delude its mind. It no longer gains Insanity Points.”
 

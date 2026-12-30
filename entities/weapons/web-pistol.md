@@ -3,7 +3,7 @@ title: "Web Pistol"
 slug: web-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Pistol"]
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | [Snare](../qualities/snare-quality.md) (0) | 3.5 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Web pistols fire masses of filaments, which expand in the air to form a web of sticky, near-unbreakable material. Targets are quickly entangled in a painful embrace; if they attempt to struggle the filaments constrict even more, further entrapping them. In addition to the normal effects of Snare weapons, each time an ensnared character fails a Strength or Agility Test to escape he imposes a cumulative –10 penalty on future tests. Should this exceed –30, the character takes 1d5+1 Damage for each future failed test. The webbing breaks down on its own and flakes away after 1d10 Rounds.
 

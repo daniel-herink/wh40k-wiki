@@ -3,7 +3,7 @@ title: "Stripped Chassis"
 slug: stripped-chassis
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [trait, vehicle-trait, line-dh1, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Applies to: vehicles.
 | DH1 Dark Heresy Apocrypha Vehicles | 9 | fan |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Dark Heresy Apocrypha Vehicles (fan)
 
 The vehicle has had its armour stripped and the weight of its frame reduced for greater speed. All of the vehicles Armour values are halved and its Combat Speed values increased by 25%.
 

@@ -3,7 +3,7 @@ title: "Flyer"
 slug: flyer
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Deathwatch
+
 A creature with this Trait has the natural ability to fly, whether with broad leathery wings, strange warp energies or inflatable gas sacs. This Trait always includes a number to indicate at what speeds it moves when it flies. For more details on flying, see Chapter VII: Playing the Game.
 
 _Source: DH1 Core Rulebook, p. 331_
@@ -42,7 +44,7 @@ A creature with this Trait has the natural ability to fly, whether with broad le
 
 _Source: RT Core Rulebook, p. 366_
 
-### Black Crusade
+### Black Crusade, Only War
 
 A creature with this trait has the natural ability to fly, whether with broad leathery wings, strange Warp energies, or inflatable gas sacs. The number in parenthesis (X) indicates its speed when flying. This number replaces the creature’s Agility Bonus for movement Actions. For more details on flying, see Chapter I: Playing the Game.
 

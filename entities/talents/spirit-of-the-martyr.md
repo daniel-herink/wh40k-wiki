@@ -3,7 +3,7 @@ title: "Spirit of the Martyr"
 slug: spirit-of-the-martyr
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DH2 Enemies Within | 40 | official | 2 | Insanity 20, Furious Zeal | Willpower, Defence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 It is through sacrifice and blood that we shall prove our devotion to the Emperor; we offer up our lives willingly in His service so that He may judge us worthy in His light. With this Talent the faithful infuses himself and his allies with the spirit of the holy martyr, strengthening life and limb against hardship so that he might go on serving the Master of Mankind where others fail.
 

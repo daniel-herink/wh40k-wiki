@@ -3,7 +3,7 @@ title: "Stormspear Rockets"
 slug: stormspear-rockets
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Knight"]
 | RT The Fringe is Yours | 96 | fan | – | Knight | 600m | -/3/- | 3d10+10X | 8 | Carapace | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Instead of high explosive warheads, the Stormspear Rocket Pod fires armor-penetrating warheads, allowing the knight to take on heavily-armored infantry and lightly armored vehicles alike.
 

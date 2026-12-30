@@ -3,7 +3,7 @@ title: "Heroic Inspiration"
 slug: heroic-inspiration
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 100 | official | 1 | Fellowship 35, Command | Leadership, Social |
 
 ## Rules text
+
+### Only War
 
 This character is exceptionally skilled at knowing just what to say to bring out the best in his squad mates and keep them on task in the worst of situations, though whether this is through wise words, fiery rhetoric, or mild provocation depends on the individual and the situation.
 

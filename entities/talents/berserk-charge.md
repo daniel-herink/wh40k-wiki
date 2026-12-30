@@ -3,7 +3,7 @@ title: "Berserk Charge"
 slug: berserk-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,11 +28,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You hurl yourself at your enemies with reckless abandon, using the force of your Charge to add force to your strikes. When you make a Charge manoeuvre you gain a +20 bonus to Weapon Skill instead of the usual +10.
 
 _Source: DH1 Core Rulebook, p. 114_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer has learned to put the whole force of his momentum behind his weapon blows. When he charges into combat, few can stand before him. If he uses the Charge Action, he gains a +20 bonus to Weapon Skill instead of +10.
 

@@ -3,7 +3,7 @@ title: "Luminen Charge"
 slug: luminen-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -27,6 +27,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have learnt how to lend your life force to technology. On a successful Toughness Test you may use your bio-electrical field to recharge or power machinery. This takes one minute of meditation and ritual incantation to activate. The Difficulty of the Toughness Test varies depending on the nature of the technology, as follows:
 
 | Difficulty | Example |
@@ -41,7 +43,7 @@ Note that at the GM’s discretion, some technology is simply too arcane, broken
 
 _Source: DH1 Core Rulebook, p. 119_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer has mastered the union between his holy mechanical elements and his mortal flesh, allowing the former to power the latter. With a successful Toughness Test the character may recharge or power machinery with his internal coils. This requires one minute of meditation and ritual incantation. The difficulty of the Toughness Test varies depending on the nature of the powered system:
 
@@ -62,6 +64,8 @@ Same text in: DW Core Rulebook, p. 123.
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Logis Implant on page 117, Luminen Blast on page 117-118, Luminen Charge on page 118, and Luminen Shock on page 118 all state that the character gains one level of Fatigue when the talent is used. What these talents should say is that the character must pass a Toughness test when the talent is used or gain a level of Fatigue.
 

@@ -3,7 +3,7 @@ title: "Wings of Sanguinius"
 slug: wings-of-sanguinius
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, blood-angels-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Core Rulebook, p. 197_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Wings of Sanguinius (page 196): The sentence “While this power is in effect, the Librarian gains the Flyer Trait (see page 132) with a Movement equal to his PR” should read “While this power is in effect, the Librarian gains the Flyer Trait (see page 132) with a Movement equal to his PR + 5.” Add the following to the end of the power’s description: “This power may be Sustained with a Free Action.”
 

@@ -3,7 +3,7 @@ title: "Potentia Coil Induction"
 slug: potentia-coil-induction
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 107 | official | 1 | Implanted Potentia or Mechanicus Implants, Toughness 35 | Toughness, Tech |
 
 ## Rules text
+
+### Only War
 
 The Crimson Guard are said to be as relentless as machines on the march, capable of making journeys on foot with full kit that other regiments could not manage unburdened. While much of this claim can be attributed to their fearsome reputation, the veteran warriors of the Adeptus Mechanicus can achieve feats far beyond the endurance of frail human flesh by drawing on external reserves of power.
 

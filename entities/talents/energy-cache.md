@@ -3,7 +3,7 @@ title: "Energy Cache"
 slug: energy-cache
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -24,11 +24,13 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You have learnt how to focus some of the power stored within your potentia coil. You no longer gain [Fatigue](../rules/injury-and-healing.md) from using Luminen Charge, Luminen Shock and Luminen Blast.
 
 _Source: DH1 Core Rulebook, p. 116_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 The Explorer has learned to focus the power stored within his Potentia Coil with greater efficiency. He no longer gains Fatigue from using Luminen Charge, Luminen Shock, and Luminen Blast.
 

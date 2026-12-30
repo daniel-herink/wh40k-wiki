@@ -3,7 +3,7 @@ title: "Ferrue Fayne, the Pestifex"
 slug: ferrue-fayne-the-pestifex
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [npc, heretics-and-cultists, line-dh2]
 sources:
@@ -62,6 +62,8 @@ _Source: DH2 Gamemaster's Kit, p. 23_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Ferrue Fayne (page 23): Replace the Talents entry with “Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers), Strong Minded”
 

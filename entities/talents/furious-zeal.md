@@ -3,7 +3,7 @@ title: "Furious Zeal"
 slug: furious-zeal
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 40 | official | 1 | Insanity 10, Hatred (Any One) | Weapon Skill, Offence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 The Sister of Battle wields her faith as she would a blade, slashing through all impediments to deliver the Emperor’s Justice. Her sword-arm is strong, and she fights with no regard for her own life and with no fear of defeat.
 

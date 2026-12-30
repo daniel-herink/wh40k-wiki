@@ -3,7 +3,7 @@ title: "Shamanic Insights"
 slug: shamanic-insights
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 70 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Beastmaster fluidly controls his charges in the midst of battle. He may control up to three (3) creatures that he has personally tamed with the [Wrangling](../skills/wrangling-skill.md) Skill. Each creature may make its own Full Action, which may include Move Actions, Attack Actions, etc, with the limitation that if a Beastmaster has his creatures attack, he himself may perform no Attack actions. In addition, the Beastmaster enhances his creatures with new abilities or qualities. Below are listed the baseline creatures a Beastmaster is expected to tame, but GMs and players are encouraged to come up with new abilities!
 

@@ -3,7 +3,7 @@ title: "Hyperphase Sword"
 slug: hyperphase-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | RT Fear and Loathing 1.5.2 | 93 | fan | Melee | — | 1d10+6E | 6 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md) | — | Extremely Rare |
 
 ## Description
+
+### Black Crusade
 
 A potent energy blade, this weapon vibrates between dimensional states and can cut apart armour plating or flesh with equal ease.
 

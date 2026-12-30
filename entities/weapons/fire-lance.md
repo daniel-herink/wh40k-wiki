@@ -3,7 +3,7 @@ title: "Fire Lance"
 slug: fire-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Fire Lance and Flame hammer are peculiar weapons created for use by the guardians of the Cathedral of Illumination as they punish the wicked. A small reserve of promethium heats the cutting edges or spikes of these weapons boiling the blood of the victims as they strike. The weapon also contains a device allowing it to discharge the flame in a spectacular blast of the Emperor’s divine will. Damage dealt by these weapons ignores 3 points of the target’s Toughness Bonus (after modifiers such as Unnatural Toughness). In addition, the weapon cauterizes wounds it inflicts. Any ongoing bleeding effects caused by this weapon are ignored. The weapon may also fire once as a Flamer (after which it needs refueling). Once it has done so, it ceases to heat the weapon and no longer ignores the Toughness of a target or cauterizes wounds, until it is recharged.
 

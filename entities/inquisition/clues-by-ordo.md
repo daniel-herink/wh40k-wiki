@@ -3,7 +3,7 @@ title: "Clues by Ordo"
 slug: clues-by-ordo
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh2]
 tags: [rules, inquisition, line-dh2]
 sources:
@@ -87,6 +87,8 @@ Unnatrual clues include those obtained through means outside of the physical wor
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and other instances on the page.
 

@@ -3,7 +3,7 @@ title: "Graviton Gun"
 slug: graviton-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -29,17 +29,19 @@ class: ["Basic", "Exotic", "Heavy"]
 
 ## Description
 
+### Rogue Trader – Core Rulebook
+
 The Graviton Gun fires a stream of particles that disrupt the localised gravimetric field around the target area, increasing the apparent mass of the enemy and slowing if not pinning them outright to the ground. While the enemy is normally not harmed greatly, they are incapacitated until the effects wear off. As it is not a lethal device, the Graviton Gun is useful for when someone must be captured alive rather than dead. They are exceedingly rare relics from the Dark Age of Technology, and each is a sacred device jealously guarded by the Adeptus Mechanicus—who very rarely allow one outside of their armouries. Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round—see page 368 for more details on this kind of Test). At the GM’s discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
 
 _Source: RT Core Rulebook, p. 129_
 
-### Rogue Trader – The Fringe is Yours (fan)
+### Rogue Trader – The Fringe is Yours (fan), p. 98
 
 Graviton Weaponry was not meant to be a weapon in the first place. Its worth in the dark days of the Horus Heresy, however, meant the weapons would be refined and improved over the following 10,000 years. The weapon’s ability to crush enemies with the weight of their own armor quickly gave it a niche in armored combat. Graviton Wave: Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round. At the GMs discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
 
 _Source: RT The Fringe is Yours, p. 98 (fan)_
 
-### Rogue Trader – The Fringe is Yours (fan)
+### Rogue Trader – The Fringe is Yours (fan), p. 121
 
 Graviton Weaponry was not meant to be a weapon in the first place. Its worth in the dark days of the Horus Heresy, however, meant the weapons would be refined and improved over the following 10,000 years. The weapon’s ability to crush enemies with the weight of their own armor quickly gave it a niche in armored combat. Graviton Wave: Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round. At the GMs discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
 

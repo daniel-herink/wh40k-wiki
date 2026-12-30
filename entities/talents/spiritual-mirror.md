@@ -3,7 +3,7 @@ title: "Spiritual Mirror"
 slug: spiritual-mirror
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 105 | official | Pure Faith, Light of the Emperor |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Fear is the currency of the alien, the heretic, and the mutant; through the strength of the God-Emperor and the will of the just, the faithful will repay such coin in kind. This Talent allows the faithful to turn fear back upon his foes and break their minds as the minds of his flock may be broken, visiting upon them the darkest darkness from within their own twisted hearts.
 

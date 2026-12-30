@@ -3,7 +3,7 @@ title: "Needle Rifle"
 slug: needle-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | DH2 Core Rulebook | 154 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (1), [Toxic](../qualities/toxic-quality.md) (5) | 2 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader, Only War
 
 Prized by snipers, the needle rifle offers the perfect combination of range, stealth and deadliness. The only argument against these exquisite weapons is that they are next to useless against heavily armoured targets.
 

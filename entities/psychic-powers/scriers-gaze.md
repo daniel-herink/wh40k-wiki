@@ -3,7 +3,7 @@ title: "Scrier's Gaze"
 slug: scriers-gaze
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -67,6 +67,8 @@ _Source: DH2 Core Rulebook, p. 205_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Concerning the psychic power Scrier’s Gaze (page 204):
 

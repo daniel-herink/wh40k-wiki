@@ -3,7 +3,7 @@ title: "Bolt Pistol"
 slug: bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -54,6 +54,8 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 
 ### Description
 
+#### Dark Heresy (1st ed.), Only War
+
 Carrying a bolt pistol is a sign of high status in the Imperium, one that only a minority can afford due to the high cost of maintenance and ammunition. However, few can argue with their destructive power in combat and after experiencing their potent capabilities, a man might beggar himself to own one.
 
 _Source: DH1 Core Rulebook, p. 134_
@@ -80,6 +82,8 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ### Description
 
+#### Rogue Trader
+
 Bolt pistols are rare outside of elite Imperial forces, and possessing one is a sign of status and power. They are sometimes passed down through the generations, becoming valuable heirlooms for noble families. Adorned with elaborate scrollwork and family crests these devices are more relic than weapon in some dynasties. The Ceres-pattern is one associated with the Imperial Navy and perhaps fittingly enough the one found most often in the arsenals of Rogue traders.
 
 _Source: RT Core Rulebook, p. 123_
@@ -92,6 +96,8 @@ _Source: RT Core Rulebook, p. 123_
 
 ### Description
 
+#### Rogue Trader
+
 The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.
 
 _Source: RT Hostile Acquisitions, p. 51 (described under “Bolt Weapons (Footfall)”)_
@@ -103,6 +109,8 @@ _Source: RT Hostile Acquisitions, p. 51 (described under “Bolt Weapons (Footfa
 | DH1 The Inquisitor's Handbook (as “Garm Pattern”) | 178 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 4.5 kg | 350 | Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Pistol (Bolt)
 
@@ -124,6 +132,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Garm Pattern 
 
 ### Description
 
+#### Only War
+
 Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe Worlds of the Calixis Sector, the Hesh-pattern M38 MkII was never widely adopted by the Departmento Munitorum due to its temperamental nature, difficult to maintain even by the standards of bolt weaponry. The M38 MkII almost seems as if it was designed to be used by individuals more knowledgeable of firearms than even those august members of the Imperial Guard who wield such weapons. Nevertheless, the Tech-Priests of the Lathes appreciate the weapon’s effectiveness, and do not have the same trouble with its machine spirit as those less attuned to the mysteries of technology. The MkII’s distinctive drum magazine allows for a higher rate of fire than other bolt pistols, but is also prone to more frequent malfunction. A Hesh-pattern Bolt Pistol gains the [Unreliable](../qualities/unreliable-quality.md) Quality when fired as part of a Semi-Auto Fire Action.
 
 _Source: OW Hammer of the Emperor, p. 113_
@@ -135,6 +145,8 @@ _Source: OW Hammer of the Emperor, p. 113_
 **What changes:**
 
 - Special: — → Tearing
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
 

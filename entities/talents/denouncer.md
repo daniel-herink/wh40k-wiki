@@ -3,7 +3,7 @@ title: "Denouncer"
 slug: denouncer
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Ascension | 116 | official | — | Inquisitor |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The character has denounced the actions of one or more of his peers, calling them unclean in the sight of the Emperor and citing evidence of their crimes. Such a denunciation can make others within the Inquisition see the character as an unflinching servant of justice, while to others it may make him seem a traitor to the realities of the Inquisition. Not all denunciations result in the denounced Inquisitor being condemned; if he is not, then by making an unsupported denunciation, an Inquisitor casts his own judgement into doubt and makes at least one enemy who never forgives him.
 

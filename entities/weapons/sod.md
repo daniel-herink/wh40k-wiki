@@ -3,7 +3,7 @@ title: "SOD"
 slug: sod
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Missile"]
 | RT Fear and Loathing 1.5.2 | 103 | fan | Missile | 400m | Special | 4d10+5X | 8 | 6 | Very Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Stand-Off Dispenser releases a fast-flying missile that releases a cluster of bomblets over a large range. The SOD does hits equal to DoS on BS tests to Ground targets only.
 

@@ -3,7 +3,7 @@ title: "Voltaic Staff"
 slug: voltaic-staff
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic", "Melee", "\u2013"]
 | RT Fear and Loathing 1.5.2 | 97 | fan | Melee | – | – | – | 1d10+5E | 0 | — | — | [Haywire](../qualities/haywire-quality.md), [Shocking](../qualities/shocking-quality.md) |
 
 ## Description
+
+### Deathwatch
 
 Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in Table 3-2: Cryptek Weapons. Note that Necrons are not affected by the weapon’s [Haywire](../qualities/haywire-quality.md) Quality.
 

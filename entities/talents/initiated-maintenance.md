@@ -3,7 +3,7 @@ title: "Initiated Maintenance"
 slug: initiated-maintenance
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 105 | official | 1 | Common Lore (Adeptus Mechanicus) +10 | Ballistic Skill, Tech |
 
 ## Rules text
+
+### Only War
 
 Although the deepest mysteries of technology are reserved for those in the ranks of the Red Priesthood of Mars, it is possible for a soldier dedicated to the Cult Mechanicus to learn a number of secrets appropriate to his station. In the Crimson Guard, it is common for the common troopers to learn advanced maintenance rites beyond those disseminated by the Departmento Munitorum. This character has mastered the secrets of the maintenance rites for all weapons within the arsenal of the Imperial Guard. The machine spirits of lasgun and flamer respond to him, and even the volatile war-spirit of plasma weaponry acknowledges his touch.
 

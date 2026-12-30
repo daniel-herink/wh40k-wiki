@@ -3,7 +3,7 @@ title: "Bonding Ritual"
 slug: bonding-ritual
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | WP 35 |
 
 ## Rules text
+
+### Rogue Trader
 
 The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic Bonding Knife as a sign of their pact.
 

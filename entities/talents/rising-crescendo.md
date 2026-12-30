@@ -3,7 +3,7 @@ title: "Rising Crescendo"
 slug: rising-crescendo
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 8 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 When performing any type of movement action or charge, Harlequins may move an additional number of meters equal to the value of their unmodified Agility Bonus. Furthermore, the Harlequin may Charge according to their Run distance.
 

@@ -3,7 +3,7 @@ title: "Cloud of Flies"
 slug: cloud-of-flies
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 54 | official |
 
 ## Rules text
+
+### Black Crusade
 
 Surrounding the engine is a visible and tangible aura made of maggot-flies, poisonous wasps, and corpse locusts.
 

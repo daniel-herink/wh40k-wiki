@@ -3,7 +3,7 @@ title: "Machine"
 slug: machine
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,13 +33,15 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
+
 A creature with the Machine trait is fashioned from inorganic materials and is generally more rigorous than fleshy folks. Machines do not breathe, are immune to the effects of a vacuum, extremes of cold and any mind-influencing psychic effect. Their Armour Points apply towards fire Damage. Machines are also resilient to injury, having 1 to 5 Armour Points for each location. This number is indicated next to the Trait.
 
 _Source: DH1 Core Rulebook, p. 331_
 
 Same text in: RT Core Rulebook, p. 366; DW Core Rulebook, p. 134.
 
-### Black Crusade
+### Black Crusade, Only War
 
 A creature with the Machine trait is fashioned from inorganic materials and is generally more rigorous then fleshy folks. Machines do not breathe, are immune to the effects of a vacuum, extremes of cold, any mind-influencing psychic effect, and their Armour Points apply toward fire Damage. Machines have a certain number of Armour Points (indicated by the number in parentheses). This armour stacks with worn armour, but not with the Natural Armour Trait.
 
@@ -56,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 137_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Machine Trait (page 136): Replace the last sentence with “This armour stacks with worn armour, but not with the Natural Armour trait, and provides resistance against damage from Fire (see page 243).”
 

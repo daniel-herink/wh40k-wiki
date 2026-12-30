@@ -3,7 +3,7 @@ title: "Creative Killer"
 slug: creative-killer
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 98 | official | 2 | Street Fighting | Intelligence, Offence |
 
 ## Rules text
+
+### Only War
 
 This character sees everything as a potential weapon, and can kill while wielding with almost anything he can get his hands on. Though his squad mates likely find this particular knack disconcerting at best, few of them are likely to comment on it for obvious reasons.
 

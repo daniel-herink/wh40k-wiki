@@ -3,7 +3,7 @@ title: "Brazier of Holy Fire"
 slug: brazier-of-holy-fire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | DH2 Enemies Within | 47 | official | Melee | – | 1d10+5 E | 3 | [Flame](../qualities/flame-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 6 kg | Very Rare |
 
 ## Description
+
+### Rogue Trader
 
 Said to light the faces of the faithful and leave the impure in utter darkness, the brazier of holy fire is both a weapon and symbol of divine authority. Large, heavy maces that can unleash jets of burning promethium fuel from their wickedly spiked heads, these weapons are blessed and sanctified by cardinals of the Ministorum and granted to missionaries and confessors-militant to aid them in bringing the light of the Emperor into the darkest corners of the galaxy. A brazier of holy fire is a one-handed weapon.
 

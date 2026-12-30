@@ -3,7 +3,7 @@ title: "Dire Avenger"
 slug: dire-avenger
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [creature, eldar, line-dh1, line-dh2]
 sources:
@@ -130,6 +130,8 @@ _Source: DH2 Core Rulebook, p. 415_
 **What changes:**
 
 - Avenger Shuriken Catapult, Clip: 100 → 120
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Dire Avenger (page 414): Replace the Avenger shuriken catapult weapon profile with the following:
 

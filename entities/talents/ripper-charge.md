@@ -3,7 +3,7 @@ title: "Ripper Charge"
 slug: ripper-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 108 | official | 2 | Strength 45, Bulging Biceps | Ballistic Skill, Offence |
 
 ## Rules text
+
+### Only War
 
 Ogryns typically take to all aspects of combat with enthusiasm, but their limited grasp of tactics tends to lead them straight towards the enemy with great haste—something most commanding officers find commendable. While some are capable of sufficient restraint (or child-like glee at loud noises) to hold back and fire their ripper guns, most simply charge forwards heedlessly. The cleverest of them—and some other soldiers gifted with a similar lust for battle or a dangerous excess of bravado—realise it is possible to do both at once, and try it at every opportunity.
 

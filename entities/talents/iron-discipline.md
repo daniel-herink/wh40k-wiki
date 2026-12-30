@@ -3,7 +3,7 @@ title: "Iron Discipline"
 slug: iron-discipline
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,6 +30,8 @@ sources:
 | OW Core Rulebook | 147 | official | 2 | Fellowship 30 | Fellowship, Leadership |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Not through mercy and kindness but through a stern demeanour and a sense of justice do you inspire loyalty in your followers. So long as you are visible to them, your minions may reroll failed Willpower Tests made to resist Fear and [Pinning](../rules/combat-circumstances.md).
 
@@ -62,6 +64,8 @@ _Source: OW Core Rulebook, p. 147_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Iron Discipline on page 117 should include the addition: “Iron Discipline can affect a number of targets equal to your Willpower Bonus, who must be under your command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader.”
 

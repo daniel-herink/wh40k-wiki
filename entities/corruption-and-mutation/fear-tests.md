@@ -3,7 +3,7 @@ title: "Fear Tests"
 slug: fear-tests
 type: rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -376,11 +376,15 @@ _Source: DH2 Core Rulebook, p. 286–288_
 
 ## Errata and FAQ
 
+### Black Crusade – Errata
+
 **Question:** How are Fear Tests (for both Enemies and Heretics) treated in Combat? Do you simply roll for each source once per encounter, or do you roll for the highest source every round until it goes away?
 
 **Answer:** You only make one roll each round against the most Fear-causing source (see page 277, bottom right paragraph).
 
 _Source: BC Errata, p. 6_
+
+### Only War – Living Errata v1.0
 
 Failing the Fear Test (page 305): The final sentence of this section reads “In addition, if a non-combat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.” It should instead read: ““If a character fails a Fear Test by 3 or more Degrees of Failure, he also gains 1d5 Insanity Points.”
 

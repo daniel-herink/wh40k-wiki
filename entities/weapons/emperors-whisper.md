@@ -3,7 +3,7 @@ title: "Emperor's Whisper"
 slug: emperors-whisper
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -24,6 +24,8 @@ class: ["Melee or Thrown"]
 
 ## Description
 
+### Dark Heresy (1st ed.)
+
 **Class:** Melee (Primitive)
 
 The Emperor’s Whisper is the blade carried by members of the powerful Tithe Guild—the powerbrokers of the eightfold cities. Crafted from ceramics and unique alloys, the result they say is “as sharp as sin”. Each is a deadly work of art, capable of slicing a hand off with a single blow and punching easily through light armour. On Landunder, the Whisper blade is more than simply a weapon; it is a badge of office and a sign of great status. To be gifted with a Whisper blade, if you are not of the Landrian Tithe Guild, is viewed as an incredible honour.
@@ -33,6 +35,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 124 (described under ““Emperor’
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 In Table 4-2 Hive World Melee Weapons on page 124, the Emperor’s Whisper does not have the [Primitive](../qualities/primitive-quality.md) quality. The Sigilite also does not have the [Primitive](../qualities/primitive-quality.md) quality.
 

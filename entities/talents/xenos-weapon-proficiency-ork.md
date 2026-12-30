@@ -3,7 +3,7 @@ title: "Xenos Weapon Proficiency (Ork)"
 slug: xenos-weapon-proficiency-ork
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Into the Storm | 66 | official | Ork |
 
 ## Rules text
+
+### Rogue Trader – The Navis Primer
 
 Orks know from the moment they burst from the ground how to wield a basic range of weaponry. This Ork is proficient in the use of shootas, sluggas, big choppas, choppas, and all Primitive Melee Weapons, and thus does not suffer the penalty for wielding these weapons untrained.
 

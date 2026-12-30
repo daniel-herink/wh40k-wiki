@@ -3,7 +3,7 @@ title: "Las-Impulsor"
 slug: las-impulsor
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ class: ["Knight", "\u2013"]
 | RT The Fringe is Yours | 96 | fan | High Intensity | – | 60m | S/-/- | 5d10+10E | 15 | [Blast](../qualities/blast-quality.md) (5), Heavy Focus | Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 (Low Intensity) Extremely Rare Carapace Plasma Decimator (Standard) - Blast (10) Unique Destroyer Unique Victory at Sea Near Unique Cover Armiger Autocannon (AP Rounds)
 

@@ -3,7 +3,7 @@ title: "Twin-Linked"
 slug: twin-linked-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -34,11 +34,13 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – The Lathe Worlds
+
 A twin-linked weapon represents two identical weapons connected together and linked to fire at the same time, often through one pull of the trigger, increasing both the chances of hitting and the damage that can be caused. A weapon with the Twinlinked Quality gains a +20 bonus to hit when fired and uses twice as much ammunition. In addition, the weapon may score one additional hit if the attack roll succeeds by two or more Degrees of Success. Finally, the weapon’s reload time is doubled.
 
 _Source: DH1 The Lathe Worlds, p. 62_
 
-### Dark Heresy (1st ed.) – Ascension
+### Dark Heresy (1st ed.) – Ascension, Rogue Trader, Deathwatch, Only War
 
 A Twin-linked weapon represents two identical weapons connected together and linked to fire at the same time, often through one pull of the trigger or push of the button. Twinlinked weapons are built this way in order to increase the chances of scoring a hit through the crude expedience of blasting more shots at the target. A weapon with the Twinlinked Quality gains a +20% bonus to hit when fired and uses twice as much ammunition. In addition, the weapon may score one additional hit if the attack roll succeeds by two or more degrees of success. Lastly, the weapon’s reload time is doubled.
 

@@ -3,7 +3,7 @@ title: "Ace Operator"
 slug: ace-operator
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 97 | official | 2 | Operate (Any) +10 | Agility, Tech |
 
 ## Rules text
+
+### Only War
 
 The character is known for maintaining masterful control of his vehicle through seemingly reckless manoeuvres, often astounding others with his daring and skill. Of course, such abilities are not earned without making some number of mistakes along the way. This character has survived making the common errors long enough to not only recognise them, but also maintain some amount of control even when they are unavoidable.
 

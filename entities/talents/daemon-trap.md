@@ -3,7 +3,7 @@ title: "Daemon Trap"
 slug: daemon-trap
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 106 | official | Pure Faith, Repel Daemon |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Just as the sign of the Emperor is abhorrent to the daemon, so too are the marks of his faith; these sacred runes are the shackles of the just and the chains of the true, binding and fettering the warp spawn within a prison of the Materium. This Talent allows the faithful to trap a daemon by blessing a specially constructed protective circle with potent symbols and the divine power of the God-Emperor.
 

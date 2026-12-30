@@ -3,7 +3,7 @@ title: "Gyro-Stabilised"
 slug: gyro-stabilised-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc]
 tags: [quality, weapon-quality, line-rt, line-dw, line-bc]
 sources:
@@ -27,6 +27,8 @@ Quality of: weapons.
 | BC Core Rulebook | 150 | official |
 
 ## Rules text
+
+### Rogue Trader – Tau Character Guide, Deathwatch, Black Crusade
 
 The weapon has a small auto-stabilisation unit that is typically built towards the end of the barrel. While not as powerful as a suspensor, the gyro-stabiliser helps keep the weapon levelled at the optimal angle for firing. A Gyro-Stabilised weapon never counts its target as being further than Long Range (normal maximum range still applies). Heavy weapons with this Quality reduce the penalty for firing without Bracing to –20.
 

@@ -3,7 +3,7 @@ title: "Repair Drones"
 slug: repair-drones
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 40 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Once per encounter, the character may perform a Challenging (+0) [Command](../skills/command-skill.md) test. If this test is successful, he releases repair drones to begin repairing the vessel. For a number of rounds equal to the character’s Intelligence bonus, the drones restore 1d5 Hull Integrity to the voidship at the start of the character’s turn.
 

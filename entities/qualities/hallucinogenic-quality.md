@@ -3,7 +3,7 @@ title: "Hallucinogenic"
 slug: hallucinogenic-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ Dark Heresy (1st ed.) and Rogue Trader have no quality of this name. Their [Hall
 | DH2 Core Rulebook | 147 | official |
 
 ## Rules text
+
+### Black Crusade, Only War
 
 Hallucinogenic weapons use drugs or mind-altering exotic energy to disorient or disable their targets, often inducing a variety of short-lived psychological states and delusions. When a creature takes a hit from a Hallucinogenic weapon it must make a Toughness Test with a penalty equal to 10 times the number in parenthesis (X) or suffer a temporary delusion and roll 1d100 on Table 5-1: Hallucinogenic Effects. Respirators and sealed armour provide a +20 bonus to this Test. The effects last for 1 Round, plus 1 additional Round for every Degree of Failure.
 

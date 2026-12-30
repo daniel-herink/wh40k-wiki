@@ -3,7 +3,7 @@ title: "Silver Tower"
 slug: silver-tower
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 55 | official |
 
 ## Rules text
+
+### Black Crusade
 
 The Daemon Engine’s back reshapes to form a short conical tower of shining silver. Within, bonded Thralls chant praises to Tzeentch as arcs of lightning fly in every direction.
 

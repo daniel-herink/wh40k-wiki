@@ -3,7 +3,7 @@ title: "Nightmare Mines"
 slug: nightmare-mines
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Decay | 55 | official |
 
 ## Rules text
+
+### Black Crusade
 
 As the Daemon Engine moves, small metallic creatures dislodge and skitter towards nearby targets. These repulsive organisms seize anyone within reach, flooding their victims with nightmarish visions before exploding in a blast of energy.
 

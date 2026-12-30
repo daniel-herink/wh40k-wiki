@@ -3,7 +3,7 @@ title: "Hotshot Pilot"
 slug: hotshot-pilot
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [talent, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DH2 Enemies Without | 64 | official | 2 | Rank 2 in Survival or any Operate skill, Agility 35 | Agility, Tech |
 
 ## Rules text
+
+### Rogue Trader
 
 The Explorer can pilot vehicles as if they were extensions of his own body. He may only select this Talent if he has obtained one [Pilot](../skills/pilot-skill.md) Skill as an Advanced Skill. The character treats all other Pilot skills as Basic Skills, and receives a +10 bonus to the Pilot Skills he already possesses.
 

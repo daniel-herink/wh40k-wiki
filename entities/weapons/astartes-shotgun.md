@@ -3,7 +3,7 @@ title: "Astartes Shotgun"
 slug: astartes-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Shotgun”) | 155 | official | Basic | 30m | S/2/– | 1d10+6 I | 0 | 10 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Scatter](../qualities/scatter-quality.md) | 10 kg | Very Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Most commonly encountered in Scout units, the shotgun is a solid and versatile weapon. While its lack of armour penetration does not make it a widely deployed choice with more senior Battle-Brothers, that same aspect is useful in situations where breaching bulkheads or damaging equipment is a concern. The wide shot spray also makes it effective against creatures and enemies in large numbers.
 
@@ -62,6 +64,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

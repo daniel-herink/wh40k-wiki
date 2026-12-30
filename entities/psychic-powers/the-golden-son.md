@@ -3,7 +3,7 @@ title: "The Golden Son"
 slug: the-golden-son
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-power, imperial-fists-powers, line-dw]
 sources:
@@ -38,6 +38,8 @@ _Source: DW Rites of Battle, p. 51_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 The Golden Son (page 50): The last sentence of the description should read: “If the quad currently has its full normal amount of Cohesion, the squad gains 1 bonus point of Cohesion beyond the regular maximum instead.”
 

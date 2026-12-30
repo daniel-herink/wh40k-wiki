@@ -3,7 +3,7 @@ title: "Sleight of Hand"
 slug: sleight-of-hand-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -141,6 +141,8 @@ _Source: DH2 Core Rulebook, p. 116_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Table 3–2: Skill List (page 93): The Skill “Slight of Hand” should read instead “Sleight of Hand.”
 

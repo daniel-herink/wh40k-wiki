@@ -3,7 +3,7 @@ title: "Smelt-Rat Swarm"
 slug: smelt-rat-swarm
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, beasts-and-monsters, line-dh2]
 sources:
@@ -68,6 +68,8 @@ _Source: DH2 Core Rulebook, p. 403_
 **What changes:**
 
 - Body: 4 → —
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 NPC Smelt Rat and Smelt Rat King (page 402): Replace the Armour Points in the Body location with “—”
 

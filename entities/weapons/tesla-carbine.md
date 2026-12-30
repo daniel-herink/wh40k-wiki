@@ -3,7 +3,7 @@ title: "Tesla Carbine"
 slug: tesla-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 92 | fan | – | Basic | 75m | S/-/- | 2d10+3E | 3 | — | — | [Shocking](../qualities/shocking-quality.md), [Tesla](../qualities/tesla-quality.md) | — | Very Rare |
 
 ## Description
+
+### Black Crusade
 
 Sometimes wielded by Necron Immortals, these bulky, intimidating weapons fire arcs of living lightning capable of melting plasteel and charring flesh. The bolts of lightning fired from a Tesla Carbine arc from target to target, almost as if possessed of a mind of their own, and can decimate whole groups of enemies with a single shot. When a Tesla Carbine rolls a 9 or 10 for damage, or kills or otherwise incapacitates a target, a bolt of electricity arcs to a random target within 15m of the first, scoring an additional hit against that target. This extra hit has the potential to score further hits in the same manner. No roll to hit is needed for these additional attacks, which are applied to the target’s Body location.
 

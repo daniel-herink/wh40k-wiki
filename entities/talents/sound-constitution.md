@@ -3,7 +3,7 @@ title: "Sound Constitution"
 slug: sound-constitution
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are able to absorb more damage before you die. You gain an additional Wound. If your advance scheme allows it, you may purchase this Talent multiple times.
 
 _Source: DH1 Core Rulebook, p. 122_
@@ -46,7 +48,7 @@ The character gains an additional Wound. The character may purchase this Talent 
 
 _Source: DW Core Rulebook, p. 127_
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character gains an additional Wound. The character may purchase this Talent multiple times up to his Toughness Bonus. When a character has gained this Talent multiple times note the number of times it has been taken after the talent, such as Sound Constitution (3).
 

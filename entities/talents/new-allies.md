@@ -3,7 +3,7 @@ title: "New Allies"
 slug: new-allies
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT Tau Character Guide | 10 | official | Fellowship 30 |
 
 ## Rules text
+
+### Rogue Trader
 
 This Fire Warrior has grown accustomed to working with xenos allies, whether these be Kroot mercenaries, Vespid warriors, Eldar wanderers, or even human Gue’va.
 

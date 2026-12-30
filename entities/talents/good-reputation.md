@@ -3,7 +3,7 @@ title: "Good Reputation"
 slug: good-reputation
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -44,11 +44,13 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 
 ## Rules text
 
+### Dark Heresy (1st ed.) – Core Rulebook
+
 You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with the Peer talent, for a total of a +20 bonus.
 
 _Source: DH1 Core Rulebook, p. 117_
 
-### Dark Heresy (1st ed.) – Ascension
+### Dark Heresy (1st ed.) – Ascension, Deathwatch
 
 You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
 

@@ -3,7 +3,7 @@ title: "Crushing Blow"
 slug: crushing-blow
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 126 | official | 3 | Weapon Skill 40 | Weapon Skill, Offence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Your melee strikes land with force enough to shatter bone. You add +2 to Damage you inflict in melee.
 

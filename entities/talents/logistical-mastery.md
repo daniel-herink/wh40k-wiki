@@ -3,7 +3,7 @@ title: "Logistical Mastery"
 slug: logistical-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Humanity's Shield (5-6-17) | 83 | fan | — |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
 When attempting to obtain additional equipment with the Work the System Talent, success grants additional funds equal to 200+200*(Degrees of Success).
 

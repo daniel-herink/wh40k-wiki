@@ -3,7 +3,7 @@ title: "Crippling"
 slug: crippling-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, bc, ow, dh2]
 tags: [quality, weapon-quality, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ Quality of: weapons.
 | DH2 Core Rulebook | 146 | official |
 
 ## Rules text
+
+### Rogue Trader
 
 Particularly cruel or deadly weapons sometimes include things like living barbs or shards that remain in their victims’ wounds, causing them immense pain and even slowly killing them. When a target suffers at least one Damage (after reductions for Armour and Toughness Bonus) from a weapon with the Crippling Quality, it counts as being “Crippled” for the remainder of the encounter or until healed of all Damage. If a Crippled character takes more than a Half Action on a single turn, that character suffers Rending Damage equal to the number in parenthesis (X). This damage is not reduced by Armour or Toughness Bonus.
 

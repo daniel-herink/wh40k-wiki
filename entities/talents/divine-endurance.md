@@ -3,7 +3,7 @@ title: "Divine Endurance"
 slug: divine-endurance
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 107 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 In the service of the God-Emperor a man will endure as the Imperium has endured and he will stand unbowed and unbroken as has the Imperium of Mankind. With this Talent the faithful imparts the ageless endurance of the Imperium, realm of the God-Emperor, into his allies, allowing them to press on even when their bodies grow tired or their limbs weary—motivated by visions of the glory of the Emperor’s domain which has lasted millennia.
 

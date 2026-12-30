@@ -3,7 +3,7 @@ title: "Air of Authority"
 slug: air-of-authority
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -34,6 +34,8 @@ sources:
 | OW Core Rulebook | 141 | official | 1 | Fellowship 30 | Fellowship, Leadership |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Core Rulebook
 
 You exude a natural aura of command, instilling subservience in all around you. On a successful [Command](../skills/command-skill.md) Test, you may affect a number of targets equal to 1d10 plus your Fellowship Bonus. Such is the authority in your voice that even those who are not in your service jump to attention when you speak. You may attempt to get non-servants to follow your commands by making a Command Test with a –10 penalty.
 
@@ -78,6 +80,8 @@ _Source: OW Core Rulebook, p. 141_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Air of Authority on page 113 should include the following addition: “This talent has no effect on hostile targets, and only affects NPCs.”
 

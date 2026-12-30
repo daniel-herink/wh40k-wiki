@@ -3,7 +3,7 @@ title: "Reinforced"
 slug: reinforced
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, mount-trait, line-bc]
 sources:
@@ -21,6 +21,8 @@ Applies to: mounts.
 | BC Tome of Blood | 49 | official |
 
 ## Rules text
+
+### Black Crusade
 
 This mount ignores the first point of Damage it takes in an attack. Chaos Space Marines cannot ride mounts that lack this Trait.
 

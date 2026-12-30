@@ -3,7 +3,7 @@ title: "Multi-melta"
 slug: multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -39,6 +39,8 @@ aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 **Class:** Heavy (Melta)
 
 The largest melta weapon and usually only found within the ranks of the Astartes or on Imperial vehicles. This huge weapon can fire in much longer ranges and creates a larger blast area, cooking several square meters at a time. It also generates much more heat than its smaller cousins, and most users must insulate themselves with protective clothing or armour.
@@ -72,6 +74,8 @@ _Source: OW Core Rulebook, p. 181_
 
 ### Description
 
+#### Rogue Trader
+
 The largest type of melta weapon is the multi-melta, usually only employed by the Adeptus Astartes or mounted upon Imperial vehicles. This huge weapon carries more fuel, fires at much longer ranges, and creates a larger blast area, cooking several square metres at a time. It also generates much more heat than its smaller cousins, and most users must insulate themselves with protective clothing or armour.
 
 _Source: RT Core Rulebook, p. 124_
@@ -92,9 +96,13 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 - RoF: S/3/– → S/–/–
 
+### Rogue Trader – Living Errata v1.4
+
 Mars Multi-Melta (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Multi-Melta is listed as having a Rate of Fire of S/3/—. This should be S/—/—. (It has no Semi-automatic Rate of Fire).
 
 _Source: RT Living Errata v1.4, p. 3_
+
+### Deathwatch – Living Errata v1.1
 
 Melta Weapons (page 148): The sentence “Astartes melta weapons deal an extra 1d10 Damage to targets at Short Range or closer” should change to “Astartes melta weapons double their Penetration when firing at Short Range or closer.”
 

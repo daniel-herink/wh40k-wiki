@@ -3,7 +3,7 @@ title: "Regeneration"
 slug: regeneration
 type: trait
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,13 +32,15 @@ Trait of the same name with other rules: [Regeneration (Horde)](regeneration-hor
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader
+
 Creatures with this Trait heal very quickly. Each Round, at the start of its Turn, the creature Tests Toughness to remove 1 point of Damage. It loses this Trait when slain.
 
 _Source: DH1 Core Rulebook, p. 333_
 
 Same text in: RT Core Rulebook, p. 368.
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 Creatures with this trait heal very quickly. Each round, at the start of its turn, the creature tests Toughness to removes an amount of damage indicated in the parenthesis after the trait. It loses this trait when slain.
 

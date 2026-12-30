@@ -3,7 +3,7 @@ title: "Common Lore"
 slug: common-lore-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -281,6 +281,8 @@ _Source: DH2 Core Rulebook, p. 103–104_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.
 

@@ -3,7 +3,7 @@ title: "Wild Charge"
 slug: wild-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 110 | official | 2 | Strength 45, Berserk Charge | Strength, Offence |
 
 ## Rules text
+
+### Only War
 
 The great bulk of an Ogryn makes for intimidating charges upon enemy battle lines, as blazing ripper guns and huge combat blades tear into the foe. These assaults are rarely anything approaching disciplined, but the frenzy of a massive abhuman soldier bearing down on his target often exceeds the value of a more coordinated assault. While Ogryns are not the only ones who can attack with such ferocity, few normal humans can match the brute might that their size grants them.
 

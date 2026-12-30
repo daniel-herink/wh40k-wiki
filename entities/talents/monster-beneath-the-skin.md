@@ -3,7 +3,7 @@ title: "Monster Beneath the Skin"
 slug: monster-beneath-the-skin
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 The Radical's Handbook | 70 | official | Daemonic Essence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 While the daemon within you reigns, the monster that is lurking beneath your skin and behind your eyes is visible to all: your body warps, phases and changes as you are flooded with raw daemonic power. Once activated, this Talent has a number of effects listed below that last for 10 Rounds of combat, or 1 minute of narrative time. At the end of this time the effects of this Talent end. While this Talent is active the character is subject to the following rules:
 

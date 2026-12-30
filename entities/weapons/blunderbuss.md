@@ -3,7 +3,7 @@ title: "Blunderbuss"
 slug: blunderbuss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT Into the Storm | 114 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | [Primitive](../qualities/primitive-quality.md), [Unreliable](../qualities/unreliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md) | 4 kg | — | Plentiful |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Primitive)
 

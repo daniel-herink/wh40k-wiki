@@ -3,7 +3,7 @@ title: "Heavy Burst Cannon (Tau Battlesuit)"
 slug: heavy-burst-cannon-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -30,6 +30,8 @@ class: ["Heavy", "Riptide", "\u2013"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 A drastically oversized version of a standard burst cannon, the heavy burst cannon fires plasma bursts in much the same way as Tau pulse weapons. Its six rotating barrels allow it to maintain an unprecedented rate of fire, which it can overcharge even further by drawing upon the XV104’s nova reactor. A heavy burst cannon is a truly enormous weapon capable of pouring out great blazing gouts of fire. Typically, it cannot be mounted on any battlesuit smaller than a mighty XV104 Riptide.
 

@@ -3,7 +3,7 @@ title: "Crimson Armour"
 slug: crimson-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, ow]
 tags: [armour, line-dh1, line-ow]
 sources:
@@ -21,6 +21,8 @@ sources:
 | OW Shield of Humanity | 131 | official | All | 6 | 6 kg | — | Near Unique |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask.
 

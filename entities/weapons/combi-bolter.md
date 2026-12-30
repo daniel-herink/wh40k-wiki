@@ -3,7 +3,7 @@ title: "Combi-Bolter"
 slug: combi-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 80m | S/3/– | 1d10+5X | 4 | 32 | 2 Full | [Tearing](../qualities/tearing-quality.md), [Twin Linked](../qualities/twin-linked-quality.md) | 12 kg | Extremely Rare |
 
 ## Description
+
+### Black Crusade
 
 The combi-bolter is a precursor to the Imperial storm bolter— essentially two bolters welded together with a linked firing mechanism. The result is an unwieldy and heavy weapon, but one that possesses an impressive rate of fire.
 

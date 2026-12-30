@@ -3,7 +3,7 @@ title: "Harlequin Weapon Training"
 slug: harlequin-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 8 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Harlequin trains with the weapons of their troupe. This comprises Exotic Weapon Training (Shuriken), Exotic Weapon Training (Harlequin Weaponry), and Exotic Weapon Training (Fusion).
 

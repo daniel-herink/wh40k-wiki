@@ -3,7 +3,7 @@ title: "Witchblade"
 slug: witchblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -30,6 +30,8 @@ class: ["Melee"]
 
 ## Description
 
+### Rogue Trader – The Navis Primer
+
 Witchblades are psychically attuned weapons that Eldar walking the Path of the Seer often carry to battle. These blades resonate with their users, enhancing their strength to terrifying levels; Farseers have been known to slash through the heaviest of power armour or cleave battle tanks clean in half with devastating blows from these weapons.
 
 _Source: RT The Navis Primer, p. 124_
@@ -45,6 +47,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Witchblade (page 132): On page 132, the sidebar subsection Witchblades contains a sentence that reads: “Using a Witchblade requires an Exotic Weapon Training talent, and in the hands of a non-Eldar it is simply an unusual power weapon.” Remove this sentence, and replace it with the following: “Using a Witchblade requires an Exotic Weapon Training Talent, and in the hands of anyone other than an Eldar psyker it is simply an unusual power weapon.”
 

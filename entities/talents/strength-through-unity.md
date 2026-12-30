@@ -3,7 +3,7 @@ title: "Strength Through Unity"
 slug: strength-through-unity
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | Bonding Ritual, Fel 40 |
 
 ## Rules text
+
+### Rogue Trader
 
 Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies.
 

@@ -3,7 +3,7 @@ title: "Armour-Breaker"
 slug: armour-breaker
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Enemies of the Imperium | 137 | official | 2 | Ballistic Skill 35, Common Lore (Tech) | Ballistic Skill, Finesse |
 
 ## Rules text
+
+### Only War
 
 Battlefield Requirement: If a Squad destroys three or more enemy vehicles in the course of a single mission, each member gains the ability to purchase the Armour-Breaker Talent. Description: The character has proven himself an expert at taking down enemy armour, and has intimately familiarised himself with the weak points and manoeuvring capabilities of dozens, if not hundreds, of types of enemy vehicles.
 

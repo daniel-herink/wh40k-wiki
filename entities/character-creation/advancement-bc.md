@@ -3,7 +3,7 @@ title: "Advancement (BC)"
 slug: advancement-bc
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [rules, character-creation, line-bc]
 sources:
@@ -52,6 +52,8 @@ Whenever a Heretic earns 10 Corruption Points (in other words, when they hit the
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 **Question:** If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose of checking alignment? For example, if a Heretic has five Slaanesh advances but obtains Skeletal Petrification, will the newly acquired Iron Jaw and Bulging Biceps talents count against aligning with Slaanesh?
 
@@ -170,6 +172,8 @@ _Source: BC Core Rulebook, p. 75–79_
 
 ### Errata and FAQ
 
+#### Black Crusade – Errata
+
 Table 2–5: Advances by Alignment (page 76): Remove the Nurgle Talent “Unnatural Vigour.” The Unaligned Advance “Slight of Hand” should read instead “Sleight of Hand.”
 
 _Source: BC Errata, p. 2_
@@ -187,6 +191,8 @@ Characters that have earned the Mark of Khorne are marked by the Blood God, eith
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Black Crusade – Errata
 
 Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains the Resistance (Psychic Powers) Talent, the Brutal Charge Trait (4), and Unnatural Strength (+2) if he does not already have them.”
 

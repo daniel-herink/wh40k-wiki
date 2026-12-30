@@ -3,7 +3,7 @@ title: "Chapter Creation (DW)"
 slug: chapter-creation-dw
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:
@@ -607,6 +607,8 @@ _Source: DW Rites of Battle, p. 33_
 
 ### Errata and FAQ
 
+#### Deathwatch – Living Errata v1.1
+
 Table 1-19: Solo Mode Abilities (page 32): Entry 31-45 should read: “This chapter is highly skilled in certain areas of expertise. Choose any two skills. At Rank 1, your Chapter may re-roll failed Tests with these skills (once per attempt). At Rank 4, your Chapter gains a +10 to all Skill Tests using those skills. At Rank 8, your Chapter gains a bonus degree of success on any successful Skill Test using those skills.”
 
 _Source: DW Living Errata v1.1, p. 7_
@@ -642,6 +644,8 @@ _Source: DW Rites of Battle, p. 33–34_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Deathwatch – Living Errata v1.1
 
 Table 1-20: Squad Mode Attack Patterns (page 33): Entry 46-60 should read: “Tactical Finesse. Action: Full Action, Cost 3. Sustained: Yes. While this ability is in effect, the Battle-Brother and those within Support Range of him may make one Melee or Ranged attack as a Half Action (the Ranged Attack may only be made using the single shot rate of fire), and may then make a Half Move as a Free Action. A character benefiting from this ability may disengage from an opponent in melee without penalty.”
 

@@ -3,7 +3,7 @@ title: "Holy Light"
 slug: holy-light
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -20,6 +20,8 @@ sources:
 | DH1 Blood of Martyrs | 106 | official | Pure Faith, Holy Radiance |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 From His eyes the sight of clarity, from His mouth the words of truth and from His heart the light of the just which shines across the stars into the darkest corners of His domain. This Talent summons a divine light from within the faithful which causes him to glow with a pearly white radiance, dispelling darkness and making him hard to look upon, especially by the corrupt or the servants of the warp.
 

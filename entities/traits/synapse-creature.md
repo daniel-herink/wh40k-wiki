@@ -3,7 +3,7 @@ title: "Synapse Creature"
 slug: synapse-creature
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dw, bc, ow]
 tags: [trait, creature-trait, line-dw, line-bc, line-ow]
 sources:
@@ -23,6 +23,8 @@ sources:
 | OW Salvaging Solace | 16 | official |
 
 ## Rules text
+
+### Deathwatch
 
 A Tyranid creature with this trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a synapse creature in an encounter grants the Fearless talent to all other Tyranid creatures and also suppresses the effects of the Instinctive Behaviour Trait in those creatures that possess it (see page 132 in this chapter for more details). If an exact range for this effect is needed, it can be considered equal to the creature’s Willpower Bonus x10 metres.
 

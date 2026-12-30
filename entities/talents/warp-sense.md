@@ -3,7 +3,7 @@ title: "Warp Sense"
 slug: warp-sense
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,13 +28,15 @@ sources:
 
 ## Rules text
 
+### Rogue Trader, Deathwatch
+
 The Explorer’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the [Psyniscience](../skills/psyniscience-skill.md) Skill requires a Half Action instead of a Full Action.
 
 _Source: RT Core Rulebook, p. 109_
 
 Same text in: DW Core Rulebook, p. 130.
 
-### Black Crusade
+### Black Crusade, Only War
 
 The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the [Psyniscience](../skills/psyniscience-skill.md) Skill requires a Free Action instead of a Half Action. In addition, the character can passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such warp signature or creature the GM may allow him to make a Psyniscience Skill Test to detect it, in the same way he might use Awareness to spot an ambush without knowing it is there.
 

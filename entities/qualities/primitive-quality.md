@@ -3,7 +3,7 @@ title: "Primitive"
 slug: primitive-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -39,11 +39,13 @@ Trait of the same name: [Primitive](../traits/primitive.md).
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Crude and basic in design, these kinds of weapons, while still deadly, are less effective against modern armour. All Armour Points are doubled against hits from Primitive weapons, unless the armour also has the [Primitive](../qualities/primitive-armour-quality.md) quality.
 
 _Source: DH1 Core Rulebook, p. 130_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 Crude and basic in design, these kinds of weapons, while still deadly, are less effective against modern armour. All Armour Points are doubled against hits from Primitive weapons, unless the armour also has the [Primitive](../qualities/primitive-armour-quality.md) quality. Non-Primitive armour doubles its APs before being reduced for penetration.
 
@@ -72,6 +74,8 @@ _Source: DH2 Core Rulebook, p. 149_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Primitive quality on page 129 should include the addition: “Non-primitive armour gets its APs doubled before being reduced for penetration. For example, Guard Flak Armour (AP 4) hit with a Great Weapon (Primitive quality and Pen 2) would provide 6 points of armour: (4x2)-2.
 

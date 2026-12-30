@@ -3,7 +3,7 @@ title: "Imperial World"
 slug: imperial-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow]
 tags: [home-world, line-dh1, line-rt, line-ow]
 sources:
@@ -241,6 +241,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 25–26_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Characters from the Imperial World of Sinophia, described on pages 24-25, should lose the Superior Origins trait instead of the Liturgical Familiarity trait.
 

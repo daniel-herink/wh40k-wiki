@@ -3,7 +3,7 @@ title: "Steady Hand"
 slug: steady-hand
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | RT The Fringe is Yours | 60 | fan | — |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 The Sapper reduces Degrees of Failure on failed [Demolition](../skills/demolition-skill.md) tests by her Agility Bonus.
 

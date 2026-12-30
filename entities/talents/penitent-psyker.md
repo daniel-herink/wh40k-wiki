@@ -3,7 +3,7 @@ title: "Penitent Psyker"
 slug: penitent-psyker
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH2 Enemies Within | 59 | official | 2 | Psy rating, Strong Minded, Willpower 40 | Psyker, Defence |
 
 ## Rules text
+
+### Dark Heresy (2nd ed.)
 
 Psykers are hated and shunned throughout the Imperium, and even those psykers who serve the Emperor often struggle with their curse. Whether a rogue psyker taken under an Inquisitor’s wing or a sanctioned psyker whose faith condemns his abilities, such an individual might develop the ability to act as a kind of psychic lightning rod, sacrificing his own flesh in order to protect his allies from the Warp-spawned powers of the witch and wyrd.
 

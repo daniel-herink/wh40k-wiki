@@ -3,7 +3,7 @@ title: "Starship Combat"
 slug: starship-combat
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -58,6 +58,8 @@ During each Strategic Round, each ship receives one Strategic Turn. Like regular
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Actions (page 212): This section contains the sentence: “Players may perform actions in any order they choose, so an Extended Action may be performed before a Shooting or Manoeuvre Action in order to provide it with a bonus, or a ship may move before or after shooting.” This should instead read: “Under normal circumstances, players must perform the ship’s Manoeuvre Action before its Shooting Action, and may perform Extended Actions anywhere in this order that they wish (before a Manoeuvre or Shooting Action to grant it a bonus, for instance, or afterward to compensate for its consequences).”
 
@@ -205,6 +207,8 @@ The character makes a Challenging (+0) Scrutiny+Detection Test to scan a particu
 
 ##### Errata and FAQ
 
+###### Rogue Trader – Living Errata v1.4
+
 Focused Augury (page 217): The range on this ability is listed as “extreme range.” It should instead be listed as “20 VUs.”
 
 _Source: RT Living Errata v1.4, p. 7_
@@ -234,6 +238,8 @@ The character makes a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) 
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Jam Communications (page 218): The entry should be changed to “The Character makes a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test, targeting a ship within 10 VUs of his vessel. If he succeeds, that ship is unable to use vox-transmitters or other technologies to communicate with other ships. Psychic communicators—such as an Astropath—are unaffected. For every degree of success, the range of Jam Communications is extended by one VU.”
 
@@ -272,6 +278,8 @@ In Rogue Trader, the weapons on starships are Supplemental Components. Each Weap
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Strength (page 219): The first bullet point under Strength reads: “This is the maximum number of hits a macrobattery can land on an enemy ship.” It should instead read: “This is the maximum number of hits a macrobattery or lance can land on an enemy ship.”
 

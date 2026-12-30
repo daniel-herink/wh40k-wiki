@@ -3,7 +3,7 @@ title: "Musket"
 slug: musket
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 | DH2 Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | [Inaccurate](../qualities/inaccurate-quality.md), [Primitive](../qualities/primitive-quality.md) (8), [Unreliable](../qualities/unreliable-quality.md) | 7 kg | — | Common |
 
 ## Description
+
+### Dark Heresy (1st ed.), Rogue Trader
 
 These crude devices can only fire once before reloading, are prone to failure, and only the most low-tech savage or desperate renegade would generally fight with one. When they do strike, however, they are deadly against unarmoured foes.
 

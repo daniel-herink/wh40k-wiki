@@ -3,7 +3,7 @@ title: "Demeanours (DW)"
 slug: demeanours-dw
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:
@@ -65,6 +65,8 @@ In addition, the benefits of triggering or overcoming the Demeanour may be enhan
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 Improvements (page 33): The sentence “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d5 Damage instead of 1d5, and so forth)” should instead read “An Improvement is a doubling of any applicable bonus (gaining a +20 bonus to a Test instead of a +10, removing 2d10 Damage instead of 1d10, and so forth).”
 

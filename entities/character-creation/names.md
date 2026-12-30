@@ -3,7 +3,7 @@ title: "Character Names"
 slug: names
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, character-creation, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -173,6 +173,8 @@ There are five types of name presented here: Primitive names are short and bruta
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Rogue Trader – Living Errata v1.4
 
 Table 1-3: Example Male Names (page 31): The 91-00 entry ‘Re-roll on Table 1-11: Example Female Names’ should instead refer to Table 1-4: Example Female Names. Table 1-4: Example Female Names (page 31): The 91- 00 entry ‘Re-roll on Table 1-10: Example Male Names’ should instead refer to Table 1-3: Example Male Names.
 

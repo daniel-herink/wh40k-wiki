@@ -3,7 +3,7 @@ title: "Stormchild"
 slug: stormchild
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Pistol"]
 | DH1 The Inquisitor's Handbook | 122 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | 65 | Average |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Pistol (SP)
 

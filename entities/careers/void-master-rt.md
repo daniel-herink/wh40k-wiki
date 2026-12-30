@@ -3,7 +3,7 @@ title: "Void-master (RT)"
 slug: void-master-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -289,6 +289,8 @@ These name this career in their requirements; ranks open to any career are not l
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Void Master Advances (page 69-71): Currently, the Voidmaster can take the True Grit Talent at Rank 2 and Rank 5. The Void-master should only be able to take True Grit at Rank 5 (for 200 xp).
 

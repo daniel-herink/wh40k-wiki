@@ -3,7 +3,7 @@ title: "Devourer"
 slug: devourer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,8 @@ class: ["Basic"]
 
 ## Description
 
+### Deathwatch
+
 A Devourer is a conical lump of flesh that showers its target with a mass of worm-like parasites that burrow through flesh and armour, thus eating the target alive. Brain Leech Worms: A Devourer may be host to these more voracious and deadly variety of creatures. A Devourer with Brain Leech Worms does 2d10+6 R damage, and if it inflicts any damage on a squad of Battle-Brothers, the squad suffers one additional point of [Cohesion](../rules/cohesion-and-modes.md#cohesion-dw) damage.
 
 _Source: DW Core Rulebook, p. 373_
@@ -31,6 +33,8 @@ _Source: DW Core Rulebook, p. 373_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

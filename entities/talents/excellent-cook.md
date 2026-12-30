@@ -3,7 +3,7 @@ title: "Excellent Cook"
 slug: excellent-cook
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Hammer of the Emperor | 99 | official | 1 | Trade (Cook) +10 | Fieldcraft, General |
 
 ## Rules text
+
+### Only War
 
 Though the clerks of the Departmento Munitorum seemingly refuse to recognise the fact, a good meal can provide a great boost to morale for weary troops. A well-fed squad usually takes to the field in higher spirits. Additionally, simply having a good meal to look forward to can give a soldier the necessary drive to fight on, where others might lose all hope. Preparing a proper meal, of course, requires a minimum of certain ingredients, which can be procured legitimately or pilfered from the regiment’s larder.
 

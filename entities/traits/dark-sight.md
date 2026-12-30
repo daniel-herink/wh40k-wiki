@@ -3,7 +3,7 @@ title: "Dark Sight"
 slug: dark-sight
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,6 +29,8 @@ sources:
 | DH2 Core Rulebook | 136 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Black Crusade, Only War
 
 A creature with this Trait sees normally even in areas of total darkness and never takes a penalty for fighting in areas of dim or no lighting.
 

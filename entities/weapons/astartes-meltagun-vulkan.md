@@ -3,7 +3,7 @@ title: "Astartes Meltagun (Vulkan)"
 slug: astartes-meltagun-vulkan
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -27,6 +27,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Meltagun”) | 155 | official | Basic | 20m | S/–/– | 2d10+13E | 12 | 6 | 2 Full | [Melta](../qualities/melta-quality.md) | 17 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Meltaguns are the most common form of melta weapon and are found in many Imperial forces. They are less prone to catastrophic failure than plasma guns and work best at shorter ranges. An ideal weapon for cutting through bulkheads or armour, the Deathwatch has no end of uses for it. The Vulkan-pattern uses a built-in fuel canister, but versions with a backpack attachment are also common.
 
@@ -65,6 +67,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Melta Weapons (page 148): The sentence “Astartes melta weapons deal an extra 1d10 Damage to targets at Short Range or closer” should change to “Astartes melta weapons double their Penetration when firing at Short Range or closer.”
 

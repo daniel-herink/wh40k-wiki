@@ -3,7 +3,7 @@ title: "ADMM"
 slug: admm
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Primary"]
 | RT Fear and Loathing 1.5.2 | 103 | fan | Primary | 500m | -/-/12 | 3d10+10X | 10 | 120 | Unique |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The All-Directional Multi-purpose Missile system is a highly destructive system that fires a set of 12 missiles at swarms of enemies. These missiles can individually track targets using unknown cogitators. The missiles are rolled to hit as normal, and the firer selects how many missiles go to which targets.
 

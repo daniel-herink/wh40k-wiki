@@ -3,7 +3,7 @@ title: "Combat Formation"
 slug: combat-formation
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -27,6 +27,8 @@ sources:
 | OW Core Rulebook | 142 | official | 1 | Intelligence 40 | Leadership, Fieldcraft |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
 The Throne Agent has directed his comrades to be prepared for danger, planning out their actions for many contingencies if attacked. Before rolling initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all initiative rolls rather than their individual Agility Bonuses.
 

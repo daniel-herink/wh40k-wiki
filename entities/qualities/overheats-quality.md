@@ -3,7 +3,7 @@ title: "Overheats"
 slug: overheats-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -32,6 +32,8 @@ Quality of: weapons.
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 Certain weapons are prone to overheating, either because of poor design or they fire unstable superheated ammunition. An unmodified to hit roll of 91 or higher causes the weapon to Overheat. Roll 1d10 and consult Table 5-6: Weapon Overheating to see what happens.
 
 **Weapon Overheating**
@@ -44,7 +46,7 @@ Certain weapons are prone to overheating, either because of poor design or they 
 
 _Source: DH1 Core Rulebook, p. 130_
 
-### Rogue Trader
+### Rogue Trader, Deathwatch
 
 Certain weapons are prone to overheating, either because of poor design or because they fire unstable superheated ammunition. A weapon with the Overheats special quality overheats on an attack roll of 91 or higher. When a weapon overheats, the wielder suffers energy damage equal to the weapon’s damage with a penetration of 0 to an arm location (the arm holding the weapon if the weapon was fired one-handed, or a random arm if the weapon was fired with two hands). The wielder may choose to avoid taking the damage by dropping the weapon. Dropping a weapon is a Free Action. A weapon that overheats must spend the round afterwards cooling down and may not be fired again until the second round after overheating. A weapon with this quality does not Jam, and any effect that would cause the weapon to Jam (i.e., certain psychic powers) instead causes the weapon to overheat.
 

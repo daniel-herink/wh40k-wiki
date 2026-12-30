@@ -3,7 +3,7 @@ title: "Power Blade"
 slug: power-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+3 E | 5 | [Power Field](../qualities/power-field-quality.md) | 3 kg | — | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Power blades are dagger-sized weapons made infinitely more dangerous than their size would suggest by the addition of a power field. They are also easily concealed, making them popular with those who prefer to appear unarmed.
 

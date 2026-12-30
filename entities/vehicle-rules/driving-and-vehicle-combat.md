@@ -3,7 +3,7 @@ title: "Driving and vehicle combat"
 slug: driving-and-vehicle-combat
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw, ow, dh2]
 tags: [vehicle-rules, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -1593,9 +1593,13 @@ _Source: DH2 Enemies Without, p. 55_
 
 ## Errata and FAQ
 
+### Rogue Trader – Living Errata v1.4
+
 Damaging Vehicles (page 177): The rules for Righteous Fury against vehicles should include the sentence: “An attack may only generate Righteous Fury against vehicles if the attack damages the vehicle.”
 
 _Source: RT Living Errata v1.4, p. 9_
+
+### Only War – Living Errata v1.0
 
 Multiple Hits against Vehicles (page 276): This page should contain the following sidebar:
 
@@ -1604,6 +1608,8 @@ Multiple Hits against Vehicles (page 276): This page should contain the followin
 Extra hits beyond the first can either be allocated to the original target or any other targets within range, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, roll on Table 8–24: Vehicle Hit Locations to determine the locations these additional attacks strike. Remember that the location the first hit strikes is made by reversing the dice result made to perform the test (see Attacking Vehicles on page 276 of the Only War Core Rulebook).
 
 _Source: OW Living Errata v1.0, p. 3_
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Table 7–28: Vehicle Combat Actions (page 252): Replace the Description for the Tactical Manoeuvring entry with “Move Tactical Speed (Half Action) or twice (Full Action).”
 

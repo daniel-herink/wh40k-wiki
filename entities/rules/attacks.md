@@ -3,7 +3,7 @@ title: "Attacks"
 slug: attacks
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -165,6 +165,8 @@ Many warriors fight with a weapon in either hand (this includes shields). There 
 
 ##### Errata and FAQ
 
+###### Dark Heresy (1st ed.) – Errata v3.0
+
 **Appendix I: Combat Talents**
 
 In order to effectively wield a weapon you must have the relevant Weapon Training talent. If you do not have the relevant talent, you suffer a –20 penalty to the attack roll.
@@ -231,6 +233,8 @@ During unarmed combat, if you roll a 10 on a die for Damage the rules for Righte
 
 ##### Errata and FAQ
 
+###### Dark Heresy (1st ed.) – Errata v3.0
+
 The Unarmed Combat section on page 197 should have the line “In addition, a successful hit also causes one level of Fatigue” changed to: “In addition, a successful hit that causes damage equal to or greater than the target’s Toughness Bonus also causes one level of Fatigue.”
 
 _Source: DH1 Errata v3.0, p. 11_
@@ -265,6 +269,8 @@ When adjudicating Difficulty, common sense should prevail. No matter what limit 
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (1st ed.) – Errata v3.0
 
 Full Auto Burst, described on page 190, should grant an extra hit for every degree of success instead of every two degrees of success. The maximum situational modifiers in combat should be +60/–60, instead of +30/–30 as described in the Combining Difficulties sidebar on page 197.
 
@@ -338,6 +344,8 @@ When rolling damage after a successful attack, if any die rolled results in a na
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Rogue Trader – Living Errata v1.4
 
 Righteous Fury (page 245): The final sentence of this paragraph reads “If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.” It should read “If that second attack hits, the attacker may roll one additional Damage die (1d10) and adds the result to the Damage total.” Further, add the following sentence at the end of this paragraph: “If the original attack did not have an associated attack roll, the attacker is considered to automatically succeed at the second roll to add the additional Damage for Righteous Fury.”
 
@@ -439,6 +447,8 @@ When rolling Damage after a successful attack, if any die rolled results in a na
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Deathwatch – Living Errata v1.1
 
 Righteous Fury (page 245): The sentence “If that second attack hits, the attacker may make an additional Damage roll and add it to the Damage total” should change to “If that second attack hits, the attacker may roll one additional Damage dice (1d10) and add it to the Damage total.” The Example should read: “Helgath has hit a heretic with his combat knife and proceeds to make his Damage roll. A combat knife deals 1d10+2 points of Damage, plus 10 for Helgath’s Strength Bonus (modified by his power armour) of 10. Helgath rolls 1d10 and gets a 10 and then adds 12 for a total of 22. In addition, as his dice result was a 10, his attack is also a possible Righteous Fury! Helgath then makes a second attack roll identical to his first, which is a Weapon Skill Test using his Weapon Skill of 45. Helgath rolls a 22, which is a hit! He now rolls one additional Damage dice and gets a 5. Helgath’s Damage total for this attack is 27 (22+5). The Emperor has truly smiled upon Helgath this day.”
 
@@ -560,6 +570,8 @@ In BLACK CRUSADE, Zealous Hatred is something that both Heretics and NPCs can in
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Black Crusade – Errata
 
 Zealous Hatred (page 242): In the Example under Zealous Hatred for Heretics and NPCs, the laspistol should do 1d10+2 points of Damage, not 2d10+2. The sentence “Helgath rolls 1d10 and gets...” should read “Azar rolls 1d10 and gets...”
 
@@ -802,6 +814,8 @@ When rolling damage after a successful hit, if any die rolled results in a natur
 <!-- errata -->
 
 ##### Errata and FAQ
+
+###### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** Can the damage roll as a result of Fire (page 243) result in Righteous Fury?
 

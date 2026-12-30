@@ -3,7 +3,7 @@ title: "Cleanse and Purify"
 slug: cleanse-and-purify
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -25,6 +25,8 @@ sources:
 | OW Hammer of the Emperor | 98 | official | 2 | Willpower 35, Weapon Training (Flame) | Offence, Willpower |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 Burn! Burn! Burn! None shall escape your fiery wrath! Targets exposed to your flamer attacks take a –20 penalty to avoid being hit.
 

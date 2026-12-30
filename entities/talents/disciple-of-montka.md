@@ -3,7 +3,7 @@ title: "Disciple of Mont'ka"
 slug: disciple-of-montka
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Twilight Crusade | 113 | official | Ag 40, Silent Move +10 |
 
 ## Rules text
+
+### Rogue Trader
 
 The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
 

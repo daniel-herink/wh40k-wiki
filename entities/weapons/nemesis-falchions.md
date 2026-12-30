@@ -3,7 +3,7 @@ title: "Nemesis Falchions"
 slug: nemesis-falchions
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 1d10+1 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 5 kg (each) | 6 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 Always used in a pair, the Nemesis Falchions can be carried by a Grey Knight with a Storm Bolter thanks to the Storm Bolter’s wrist mounting. The falchions contain monofilament circuitry that greatly enhance the speed at which they can be brought to bear. Opponents attempting to Dodge or Parry an attack from a Nemesis Falchion suffer a –10 penalty to the attempt.
 

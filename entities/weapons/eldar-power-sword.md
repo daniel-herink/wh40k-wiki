@@ -3,7 +3,7 @@ title: "Eldar Power Sword"
 slug: eldar-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -25,6 +25,8 @@ class: ["Melee"]
 | RT Eldar Character Guide (as “Eldar Powersword”) | 54 | fan | Melee | — | — | 1d10+4 E | 8 | — | — | [Power Field](../qualities/power-field-quality.md), [Balanced](../qualities/balanced-quality.md), Special | 2 kg | Near Unique |
 
 ## Description
+
+### Rogue Trader
 
 There is perhaps nothing so dangerous as a skilled swordsman wielding one of these deadly blades. Impossibly slender yet strong, shimmering with field energies, and studded with mysterious glowing gems, an Eldar Powersword is a premier status symbol for any explorer. It is unheard of for these xenos to sell such a weapon and they reclaim them by force, adding even more of delightfully forbidden air to ownership. An Eldar Powersword adds +10 to any Parry attempts made by the bearer (with Balanced, this becomes +20 total).
 

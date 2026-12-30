@@ -3,7 +3,7 @@ title: "Model 41873 Rifle"
 slug: model-41873-rifle
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Basic"]
 | RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 150m | S/2/- | 2d10+5E | 6 | 15 | 2Full | [Accurate](../qualities/accurate-quality.md), [Gyro-stabilized](../qualities/gyro-stabilised-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 A lever-action repeating rifle, more accurate and powerful than the conventional pulse rifle, invented for the same reason as the Model K.
 

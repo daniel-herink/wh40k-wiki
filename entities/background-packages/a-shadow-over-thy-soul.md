@@ -3,7 +3,7 @@ title: "A Shadow Over Thy Soul"
 slug: a-shadow-over-thy-soul
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -41,6 +41,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 36_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The description of the A Shadow Over Thy Soul background package on page 36 includes a typo in the first sentence of the second paragraph. It should read “A psyker who has had such a blight is left unusually resistant to Chaos taint…”
 

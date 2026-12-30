@@ -3,7 +3,7 @@ title: "Angel Pattern Mk.IIb Power Armour"
 slug: angel-pattern-mk-iib-power-armour
 type: armour
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dh1]
 tags: [armour, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Power Armour | 10 | fan | All (not head if helmet removed) | 12 (all) | +20kg | +50,000 | Very Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.) – Power Armour (fan)
 
 The Mk.IIa can be upgraded to the full battle armour pattern designated Mk.IIb. This increases the armour protection across the suit (with associated alterations to performance), and incorporates several extra features. This comes as a complete package and modifies the armour as follows; Locations covered: All (not head if helmet removed) AP: 12 (all) Wt: +20kg Cost: +50,000 Availability: Very rare The wearer gains the following benefits: Com-link* This is upgraded to include a vox-link. In addition, the modulator can project a ‘Blessed Tone’, granting the wearer the ‘Disturbing Voice’ talent (p114). Nutrient recycling* This increases the nutrient recycling period to 72 hours. Recoil suppression The character counts as wearing recoil gloves. Advanced bracing also means the wearer gains the Auto-stabilised trait (p329). Enhanced strength The wearer gains +10 Strength while in the armour. Hexagrammic Fabricae* The fabric of the armour is interwoven with a protective matrix that is proof against psychic assault. The wearer gains the ‘Strong Minded’ talent (p122). The wearer also suffers the following penalties: Lack of dexterity The armoured fingers make fine detailed work difficult. The wearer suffers a -10 penalty to any test involving the use of his fingers for finesse. Restrictive The follwing restriction is added. The wearer cannot take the following actions at all; dodge. * Note that these functions are lost if the suit’s helmet is not worn. The integral re-breather may be part of the helmet (in which case it’s benefit is lost), or may be a separate unit.
 

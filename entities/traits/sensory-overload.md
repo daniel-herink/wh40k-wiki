@@ -3,7 +3,7 @@ title: "Sensory Overload"
 slug: sensory-overload
 type: trait
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [trait, daemon-engine-trait, line-bc]
 sources:
@@ -23,6 +23,8 @@ Applies to: [Daemon Engines](../dark-arts/daemon-engines.md).
 | BC Tome of Excess | 87 | official |
 
 ## Rules text
+
+### Black Crusade – Tome of Decay
 
 Foul devices designed to overwhelm the senses of all nearby cover the Daemon Engine’s shell. Strobe lights, dirge casters, and pheromone spouts all act to confound enemy combatants.
 

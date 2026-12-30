@@ -3,7 +3,7 @@ title: "Chain Greatsword"
 slug: chain-greatsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | BC Core Rulebook | 165 | official | Melee | — | 2d10+2 R | 3 | [Tearing](../qualities/tearing-quality.md), [Unbalanced](../qualities/unbalanced-quality.md) | 16 kg | Scarce |
 
 ## Description
+
+### Black Crusade
 
 This huge two-handed weapon can run almost two meters in length, with a long grip and weighted pommel to allow for some semblance of balance in use. The chained teeth are exposed along the entire length, so that the user can swing it in both directions in combat more like a flail than a real sword. Originally used in Forge Polix as a tool for ripping apart large bulkheads and armour during construction, the tool was repurposed by warriors of Khorne who found it brutally effective on the battlefield. This is a two-handed melee weapon.
 

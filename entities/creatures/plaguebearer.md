@@ -3,7 +3,7 @@ title: "Plaguebearer"
 slug: plaguebearer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -348,6 +348,8 @@ _Source: DH2 Core Rulebook, p. 416_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Plaguebearer on page 354 should have the following profile for its sword: 1d10+3 R, Pen 2, Balanced, Toxic (1d10).
 

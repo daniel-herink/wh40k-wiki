@@ -3,7 +3,7 @@ title: Weapon and armour qualities
 slug: qualities
 type: index
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -145,6 +145,8 @@ The words in the Special column of a weapon. A number in brackets, as in Blast (
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 **Question:** Can a weapon possess multiple instances of the same weapon Quality?
 

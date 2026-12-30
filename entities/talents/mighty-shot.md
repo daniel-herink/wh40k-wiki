@@ -3,7 +3,7 @@ title: "Mighty Shot"
 slug: mighty-shot
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You know how to blast away with a gun to cause the most damage to a target. You add +2 to Damage you inflict with a ranged weapon.
 
 _Source: DH1 Core Rulebook, p. 120_
@@ -40,7 +42,7 @@ The Explorer knows the weak points in every armour and material, and has the ski
 
 _Source: RT Core Rulebook, p. 104_
 
-### Deathwatch
+### Deathwatch, Only War
 
 The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly where they do the most damage. The character adds +2 to Damage inflicted with a ranged weapon.
 

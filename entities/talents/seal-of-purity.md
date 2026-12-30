@@ -3,7 +3,7 @@ title: "Seal of Purity"
 slug: seal-of-purity
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -20,6 +20,8 @@ sources:
 | DH1 Blood of Martyrs | 106 | official | Pure Faith, Divine Symbol |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 And the enemies of the God-Emperor looked upon His seal and despaired, for in its shadow they were powerless and could only cower before His might. With this Talent the faithful can inscribe a potent and sacred version of the Aquila upon the ground and bless it with the divine power of the God-Emperor himself so that his foes might recoil from its presence and be unable to cross its outstretched wings.
 

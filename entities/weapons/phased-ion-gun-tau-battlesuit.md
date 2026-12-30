@@ -3,7 +3,7 @@ title: "Phased Ion Gun (Tau Battlesuit)"
 slug: phased-ion-gun-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -33,11 +33,13 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 ## Description
 
+### Rogue Trader – Tau Character Guide
+
 Phased ion guns represent an attempt to downscale the vehiclemounted ion cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These doublebarrelled guns are usually underslung from the XV9’s arms, and have proven deadly against armoured infantry and vehicles alike.
 
 _Source: RT Tau Character Guide, p. 37_
 
-### Rogue Trader
+### Rogue Trader – Twilight Crusade
 
 This weapon represents an attempt to downscale the vehicle-mounted Ion Cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These double-barrelled guns are usually underslung from the XV9’s arms, and can be extremely deadly against armoured infantry and vehicles alike.
 

@@ -3,7 +3,7 @@ title: "Cerastus-Pattern Tempest Warblade"
 slug: cerastus-pattern-tempest-warblade
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Knight"]
 | RT The Fringe is Yours | 95 | fan | – | Knight | Melee | – | 5d10+15E | 20 | [Balanced](../qualities/balanced-quality.md), [Power Field](../qualities/power-field-quality.md), [Deflagrate](../qualities/deflagrate-quality.md) | Unique |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 An upsized Power Sword, the Cerastus-Pattern Tempest Warblade contains within it a burning Volkite core that can incinerate anything it cuts through.
 

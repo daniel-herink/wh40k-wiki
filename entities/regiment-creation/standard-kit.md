@@ -3,7 +3,7 @@ title: "Standard Regimental Kit (OW)"
 slug: standard-kit
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -137,6 +137,8 @@ _Source: OW Living Errata v1.0 (errata), p. 2–6_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic Weapon” should read “Add one Favoured Basic Weapon to the list of the Regiment’s Favoured Weapons.”
 

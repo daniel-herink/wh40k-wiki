@@ -3,7 +3,7 @@ title: "Speak Not Unto the Alien"
 slug: speak-not-unto-the-alien
 type: trait
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -25,6 +25,8 @@ sources:
 | RT The Fringe is Yours | 5 | fan |
 
 ## Rules text
+
+### Rogue Trader – Tau Character Guide
 
 This creature is a member of an alien species that is viewed with a mixture of fear and loathing, and different enough in form and thought as to make any kind of social interaction a greater challenge.
 

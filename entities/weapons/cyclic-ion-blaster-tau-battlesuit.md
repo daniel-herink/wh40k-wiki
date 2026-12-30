@@ -3,7 +3,7 @@ title: "Cyclic Ion Blaster (Tau Battlesuit)"
 slug: cyclic-ion-blaster-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -29,6 +29,8 @@ class: ["Crisis", "Heavy"]
 Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
+
+### Rogue Trader – Tau Character Guide
 
 An experimental weapon that combines the designs of the burst cannon and the ion rifle, this quad barrelled weapon fires a rapid stream of ion radiation capable of annihilating lightly armoured troops. The design, however, is not perfect. Although the rate of fire is stable, the ion radiation is still quite unpredictable, resulting in an uneven performance when deployed against armour.
 

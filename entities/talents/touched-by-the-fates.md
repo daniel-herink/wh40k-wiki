@@ -3,7 +3,7 @@ title: "Touched by the Fates"
 slug: touched-by-the-fates
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
@@ -47,6 +47,8 @@ sources:
 | DW The Achilus Assault | 133 | official | Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Disciples of the Dark Gods, Deathwatch
 
 The NPC has a number of [Fate Points](../rules/fate-points.md) equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for [Righteous Fury](../rules/attacks.md) also apply to this NPC.
 

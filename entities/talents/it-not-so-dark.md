@@ -3,7 +3,7 @@ title: "It Not So Dark"
 slug: it-not-so-dark
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 106 | official | 1 | Ogryn, Willpower 40 | Willpower, General |
 
 ## Rules text
+
+### Only War
 
 While no Ogryn ever truly feels comfortable confined in small spaces, some of them learn to suppress their fear and act normally once they have been made to enter such areas. Some extraordinary souls even submit themselves to small confines on their own limited initiative, and the rest simply make the best of the situation when necessary.
 

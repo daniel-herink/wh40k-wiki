@@ -3,7 +3,7 @@ title: "Nexene Inmate"
 slug: nexene-inmate
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [creature, outlaws-and-renegades, line-dh2]
 sources:
@@ -62,6 +62,8 @@ _Source: DH2 Enemies Beyond, p. 87_
 
 - Shiv, Damage: 1d10+3 (R) → 1d5+3 (R)
 - Shiv, Pen: 2 → 1
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Nexene Inmate (page 86): Replace the Shiv profile with the following:
 

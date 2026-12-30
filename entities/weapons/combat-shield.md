@@ -3,7 +3,7 @@ title: "Combat Shield"
 slug: combat-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | RT Into the Storm | 124 | official | Melee | — | 1d5 I | 0 | [Primitive](../qualities/primitive-quality.md), [Defensive](../qualities/defensive-quality.md) | 1 kg | Common |
 
 ## Description
+
+### Rogue Trader
 
 Small and lightweight, a combat shields can be attached directly to the forearm and allow the user to wield a pistol or other small arms. A Combat Shield provides 3 Armour Points to the Body and Arm wielding the Shield. This stacks with other armour. Some Combat Shields are crafted out of ceramite or adamantium. These Combat Shields count as two steps rarer, but lose the [Primitive](../qualities/primitive-quality.md) Quality.
 

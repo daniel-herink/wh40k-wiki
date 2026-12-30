@@ -3,7 +3,7 @@ title: "Minerva-Aegis"
 slug: minerva-aegis
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Basic"]
 | DH1 The Inquisitor's Handbook | 121 | official | Basic | 60m | S/4/8 | 1d10+2 E | 0 | 40 | Full | [Reliable](../qualities/reliable-quality.md) | 4.1 kg | 150 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Basic (Las)
 

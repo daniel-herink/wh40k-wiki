@@ -3,7 +3,7 @@ title: "Tau Battlesuit Systems"
 slug: tau-battlesuit-systems
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, battlesuit, tau, line-rt]
 sources:
@@ -217,6 +217,8 @@ As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor imp
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Tau Battlesuit Weapon Systems: Add the following subsection to Integrated Systems section: “Tau weapons mounted on a Battlesuit have the Arm Weapon Mounting upgrade (page 156), but do not suffer the penalty to their range. Tau Battlesuit weapons systems are usually mounted along the forearm or in/on the shoulders, and can be fired one-handed without the –20 penalty, in the same manner as the Astartes Power Armour (page 140).”
 

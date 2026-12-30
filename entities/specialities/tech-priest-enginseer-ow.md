@@ -3,7 +3,7 @@ title: "Tech-Priest Enginseer (OW)"
 slug: tech-priest-enginseer-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -106,6 +106,8 @@ _Source: OW Core Rulebook, p. 99–100_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 **Question:** Can the Tech-Priest Enginseer’s Servitor Comrade participate in Orders other than the ones that expressly call for a Servitor?
 

@@ -3,7 +3,7 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -57,6 +57,8 @@ _Source: DH1 Ascension, p. 141_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 An uncommon weapon, even in the ranks of the Imperial Guard or illustrious Space Marine forces, most extant plasma guns are hundreds if not thousands of years old. However, as a testament to their design, they remain as deadly today as they were on the day of their fabrication. As an alternative to using a plasma gun with attached plasma flasks, you may instead have a backpack and feed line, which doubles the clip size, adds 6 kg to the weight and increases the cost by 100 Thrones.
 
 _Source: DH1 Core Rulebook, p. 135_
@@ -93,6 +95,8 @@ _Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ### Description
 
+#### Rogue Trader
+
 This is a squad-support weapon intended for use by battlefleet armsmen, which has subsequently found extensive use in the private cadres of many Rogue Traders and with renegades and pirates wealthy or fortunate enough to acquire them.
 
 _Source: RT Core Rulebook, p. 124_
@@ -104,6 +108,8 @@ _Source: RT Core Rulebook, p. 124_
 | DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | official | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | [Overheats](../qualities/overheats-quality.md), [Recharge](../qualities/recharge-quality.md) | 12 kg | 3,000 | Very Rare |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Plasma)
 
@@ -119,6 +125,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern 
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
 
 _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
@@ -131,6 +139,8 @@ _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma 
 
 ### Description
 
+#### Rogue Trader
+
 Following its acceptance of the Imperial Creed, the world of Asandre underwent a period of radical technological advancement as Jollus Marquette brought the planet into the fold of the Imperium of Man. With the help of adepts of the Mechanicus, Asandre’s already burgeoning industrial capacity was vastly improved and turned to manufacturing arms and military equipment. Among the weapons manufactured on Asandre are plasma guns modelled on the venerable Mezoa-pattern. Unfortunately, some defect in the plans and schematics provided by the Tech-Priests resulted in unforeseen fluctuations in the weapon’s power output, resulting in somewhat irregular blasts. The defect has been noted by the adepts assigned to Asandre, but the manufactorums continue to produce these plasma guns nevertheless.
 
 _Source: RT Faith and Coin, p. 84_
@@ -140,6 +150,8 @@ _Source: RT Faith and Coin, p. 84_
 ## Errata and FAQ
 
 The profile or table above already has the corrected values; the edition of the book used here prints them.
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Mars Pattern Mark III Sunfury Assault Plasma Gun featured on page 174 has a class of Basic (Plasma).
 

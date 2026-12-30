@@ -3,7 +3,7 @@ title: "Murderous Onslaught"
 slug: murderous-onslaught
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -19,6 +19,8 @@ sources:
 | RT The Dark Kin (Soul Reaver Companion) | 13 | official | WS 45, Battle Rage, Blademaster, Frenzy |
 
 ## Rules text
+
+### Rogue Trader
 
 This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
 

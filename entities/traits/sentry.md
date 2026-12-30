@@ -3,7 +3,7 @@ title: "Sentry"
 slug: sentry
 type: trait
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [ow]
 tags: [trait, vehicle-trait, line-ow]
 sources:
@@ -21,6 +21,8 @@ Applies to: vehicles.
 | OW Shield of Humanity | 136 | official |
 
 ## Rules text
+
+### Only War
 
 The vehicle is controlled not by a living crewman but by some form of machine spirit, logis engine or some other ancient form of technology. A vehicle with the Sentry Vehicle Trait must be set to one of two possible firing modes: Point Defence or Sentry Mode.
 

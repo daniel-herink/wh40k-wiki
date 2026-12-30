@@ -3,7 +3,7 @@ title: "Undaunted Presence"
 slug: undaunted-presence
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -22,6 +22,8 @@ sources:
 | DH1 Humanity's Shield (5-6-17) | 70 | fan | Powerful Presence |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
 
 The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
 

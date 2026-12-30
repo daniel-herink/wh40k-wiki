@@ -3,7 +3,7 @@ title: "Big Shoota"
 slug: big-shoota
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -25,11 +25,13 @@ class: ["Basic"]
 
 ## Description
 
+### Rogue Trader – The Koronus Bestiary
+
 A larger version of the basic Shoota, this weapon is clearly superior in the Ork mind as it is bigger and thus better. The longer range and heavier firepower make it a popular weapon for Da Boyz.
 
 _Source: RT The Koronus Bestiary, p. 69_
 
-### Rogue Trader
+### Rogue Trader – Into the Storm
 
 To the Ork mind, bigger is always better, and as the name suggests, a big shoota is a larger and more destructive version of the standard Ork shoota, though the word “standard” can only be used in the loosest possible sense when applied to Ork technology.
 

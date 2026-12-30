@@ -3,7 +3,7 @@ title: "Las Weapon Expertise"
 slug: las-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -21,6 +21,8 @@ sources:
 | RT Fear and Loathing 1.5.2 | 67 | fan | — | Swooping Hawk Alternate Career | — |
 
 ## Rules text
+
+### Only War
 
 Though all Guardsmen are expected to be proficient with their main weapon and for most this is the noble lasgun, some troopers exceed these baseline expectations and become incredible shots with their lasguns, turning them into the instruments of death that the Emperor most assuredly intended them to be.
 

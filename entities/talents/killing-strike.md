@@ -3,7 +3,7 @@ title: "Killing Strike"
 slug: killing-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc, ow, dh2]
 tags: [talent, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -25,6 +25,8 @@ sources:
 | DH2 Core Rulebook | 130 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
 
 ## Rules text
+
+### Deathwatch
 
 Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a [Fate Point](../rules/fate-points.md) (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
 

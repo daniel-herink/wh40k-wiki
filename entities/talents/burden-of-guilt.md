@@ -3,7 +3,7 @@ title: "Burden of Guilt"
 slug: burden-of-guilt
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, faith-talent, line-dh1]
 sources:
@@ -19,6 +19,8 @@ sources:
 | DH1 Blood of Martyrs | 104 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
 
 The God-Emperor suffers not the lies of his enemies and in His presence even the darkest of hearts will feel the weight of their falsehood heavy on their shoulders. With this Talent the faithful projects the Emperor’s disdain for deceit so that all who look upon him or hear his voice will feel their own secrets gnawing at their conscience like a frenzied rat hungry for escape.
 

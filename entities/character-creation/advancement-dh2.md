@@ -3,7 +3,7 @@ title: "Advancement (DH2)"
 slug: advancement-dh2
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh2]
 tags: [rules, character-creation, line-dh2]
 sources:
@@ -49,6 +49,8 @@ _Source: DH2 Core Rulebook, p. 80_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** When an Acolyte is gaining aptitudes as part of character creation, and is faced with the option of selecting one he already has as opposed to one he does not, can he deliberately pick the duplicate one in order to select a Characteristic-based Aptitude instead (page 79)?
 
@@ -153,6 +155,8 @@ _Source: DH2 Core Rulebook, p. 81–82_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the [Common Lore](../skills/common-lore-skill.md) skill with General.
 

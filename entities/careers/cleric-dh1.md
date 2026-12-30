@@ -3,7 +3,7 @@ title: "Cleric (DH1)"
 slug: cleric-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -434,6 +434,8 @@ These name this career in their requirements; packages open to any career are in
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 CLERIC (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Common Lore (Imperial Creed) (Int) Literacy (Int) Performer (Singer) (Fel) or Trade (Copyist) (Int) Trade (Cook) (Int) or Trade (Valet) (Fel) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) Basic Weapon Training (Primitive) or Thrown Weapon Training (Primitive)
 

@@ -3,7 +3,7 @@ title: "Eldar Aspect Armour"
 slug: eldar-aspect-armour
 type: armour
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, line-rt, fan-made]
 authority: fan
@@ -25,6 +25,8 @@ aliases: ["Aspect Armor", "Eldar Aspect Armor"]
 | RT Fear and Loathing 1.5.2 (as “Aspect Armor”) | 88 | fan | All | 6 | — | Near Unique |
 
 ## Description
+
+### Rogue Trader – Eldar Character Guide (fan)
 
 The armour worn by elite Aspect Warriors and Autarchs is even more advanced than the usual Eldar armour. These gem-studded, psycho-sensitive suits are perfectly fitted for each wearer, with protection designed to match the user’s combat mode.
 

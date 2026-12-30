@@ -3,7 +3,7 @@ title: "Inferno Cannon"
 slug: inferno-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -20,6 +20,8 @@ class: ["Vehicle"]
 | OW Core Rulebook | 176 | official | Vehicle | 50m | S/–/– | 2d10+15 E | 8 | 50 | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 600 kg | Rare |
 
 ## Description
+
+### Only War
 
 Specifically designed as part of the Hellhound Flame Tank, the inferno cannon has a limited number of other uses within the Tactica Imperialis. These enormous flamers send huge gouts of white hot flames over an extended portion of the battlefield. Their accelerated pumping mechanisms grant the turreted weapons the abilities to shoot massive jets of destruction at a range that drastically exceeds that of a traditional flamer. Because of this, when calculating the weapon’s spray area, the cannon’s wielder may choose to begin the spray at a point up to half the weapon’s range away from the firing point. Due to the inferno cannon’s power, other vehicles do not add their Armour value when making the [Operate](../skills/operate-skill.md) Test to avoid catching on fire from the [Flame](../qualities/flame-quality.md) Quality. The inferno cannon draws fuel from a large storage tank, and can’t be easily reloaded on the battlefield. Reloading one requires at least thirty minutes at a properly equipped facility.
 

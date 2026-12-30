@@ -3,7 +3,7 @@ title: "Interaction"
 slug: interaction
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc, dh2]
 tags: [rules, line-dw, line-bc, line-dh2]
 sources:
@@ -220,6 +220,8 @@ Often, an Acolyte finds himself in situations where he needs to convince, mislea
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a number of NPCs equal to ten times the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.”
 

@@ -3,7 +3,7 @@ title: "Astartes Heavy Bolter"
 slug: astartes-heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -29,6 +29,8 @@ class: ["Heavy"]
 | BC Core Rulebook (as “Legion Heavy Bolter”) | 155 | official | Heavy | 150m | –/–/6 | 1d10+12X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) | 45 kg | Extremely Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 Heavy bolter variants have been widely adopted for Imperial forces beyond the Space Marines, although none can compare to the punishment doled out by the original design. These weapons are potent in a wide variety of roles, capable of turning entire infantry platoons into a carpet of gore as well as assailing vehicles in a hail of large, armour-penetrating explosions. Heavy bolters fire rounds of a much larger calibre than the standard bolt, contain more propellant and are capable of achieving longer ranges.
 
@@ -69,6 +71,8 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 Special Issue Ammunition (page 159): The last sentence of the description of Special Issue Ammunition should be changed to read: “Special issue ammunition for Heavy Bolters adds +5 to the Requisition for a regular clip or +15 if an Astartes Backpack Ammo supply is used.”
 

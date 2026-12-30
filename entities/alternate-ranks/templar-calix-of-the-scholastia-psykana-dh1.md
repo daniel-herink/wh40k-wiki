@@ -3,7 +3,7 @@ title: "Templar Calix of the Scholastia Psykana (DH1)"
 slug: templar-calix-of-the-scholastia-psykana-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -102,6 +102,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 81, 82_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Templar Calix Advance Table on page 81 has Meditation +10 listed as a Skill Option. This line should say that Meditation (no +10) is a Talent and has no prerequisite.
 

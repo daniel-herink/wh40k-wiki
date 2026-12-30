@@ -3,7 +3,7 @@ title: "Devil's Kiss"
 slug: devils-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 125 | official | Melee | — | 1d5 R | 3 | [Fast](../qualities/fast-quality.md), [Primitive](../qualities/primitive-quality.md) | 0.3 kg | 55 | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

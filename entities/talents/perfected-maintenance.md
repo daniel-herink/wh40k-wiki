@@ -3,7 +3,7 @@ title: "Perfected Maintenance"
 slug: perfected-maintenance
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -19,6 +19,8 @@ sources:
 | OW Shield of Humanity | 107 | official | 2 | Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance | Ballistic Skill, Tech |
 
 ## Rules text
+
+### Only War
 
 The character can now maintain the weapons from his Standard Kit to a vastly higher standard of operation if given sufficient time to enact the proper rites, speak the supplications of the machine spirits, and anoint his wargear and equipment for battle.
 

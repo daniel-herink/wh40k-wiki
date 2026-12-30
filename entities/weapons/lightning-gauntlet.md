@@ -3,7 +3,7 @@ title: "Lightning Gauntlet"
 slug: lightning-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Exotic"]
 | DH1 The Inquisitor's Handbook | 100 | official | Exotic | — | 1d10 I | 0 | [Primitive](../qualities/primitive-quality.md), [Shocking](../qualities/shocking-quality.md) | 2 kg | 80 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Lightning Gauntlets)
 

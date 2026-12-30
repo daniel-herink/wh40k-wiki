@@ -3,7 +3,7 @@ title: "Moritat Reaper (DH1)"
 slug: moritat-reaper-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -82,6 +82,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 75, 76_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Moritat Reaper Advance Table on page 75 lists Meditation as a Skill. It should be listed as a Talent.
 

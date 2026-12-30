@@ -3,7 +3,7 @@ title: "Gatling Psilencer"
 slug: gatling-psilencer
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Heavy"]
 | DH1 Daemon Hunter | 135 | official | Heavy | 100m | –/–/8 | 1d10+8 E | 0 | – | – | [Sanctified](../qualities/sanctified-quality.md), [Storm](../qualities/storm-quality.md) | 240 kg | 8 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.
 

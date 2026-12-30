@@ -3,7 +3,7 @@ title: "Divine Ministration"
 slug: divine-ministration
 type: talent
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -23,6 +23,8 @@ sources:
 | RT Core Rulebook | 97 | official | Pure Faith |
 
 ## Rules text
+
+### Dark Heresy (1st ed.) – The Inquisitor's Handbook
 
 You are a vessel for the Emperor’s mercy and beneficence, your skill and faith in His divinity can heal where no mere skill can.
 

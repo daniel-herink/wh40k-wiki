@@ -3,7 +3,7 @@ title: "Eldritch Lance"
 slug: eldritch-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -25,6 +25,8 @@ class: ["Basic", "Melee", "\u2013"]
 | RT Fear and Loathing 1.5.2 | 97 | fan | Melee | – | – | – | 1d10+4E | 6 | — | — | [Felling](../qualities/felling-quality.md), [Power Field](../qualities/power-field-quality.md) |
 
 ## Description
+
+### Deathwatch
 
 This long stave is laced with arcane circuitry, its flared tip studded with focusing crystals. An Eldritch Lance emits a beam of annihilating energy, compared to which the Staff of Light seems but a toy. For those rare cases when the Cryptek’s enemies survive long enough to engage him in close combat, the Eldritch Lance can be wielded in a manner akin to a spear. An Eldritch Lance functions as both a melee and a ranged weapon with the profiles listed in Table 3-2: Cryptek Weapons on page124.
 

@@ -3,7 +3,7 @@ title: "Augments and Enhancements"
 slug: augments-and-enhancements
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -303,6 +303,8 @@ _Source: RT Lure of the Expanse, p. 140_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 Excess Void Armour (page 139): Excess Void Armour increases a ship’s Armour by +3, and is cumulative with the Armour Plating component.
 

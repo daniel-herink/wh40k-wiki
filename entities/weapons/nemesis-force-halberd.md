@@ -3,7 +3,7 @@ title: "Nemesis Force Halberd"
 slug: nemesis-force-halberd
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Melee"]
 | DH1 Daemon Hunter | 132 | official | Melee | 1d10+3 E | 2 | [Power Field](../qualities/power-field-quality.md), [Sanctified](../qualities/sanctified-quality.md), [Tearing](../qualities/tearing-quality.md) | 9 kg | 3 |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are finely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the [Tearing](../qualities/tearing-quality.md) Quality.
 

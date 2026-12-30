@@ -3,7 +3,7 @@ title: "Plasma Wave"
 slug: plasma-wave-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [quality, weapon-quality, line-rt, fan-made]
 authority: fan
@@ -24,6 +24,8 @@ Quality of: weapons.
 | RT The Fringe is Yours | 123 | fan |
 
 ## Rules text
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Any Armor granted from cover is calculated from the center of the blast radius, not the position of the firer. In addition, protection provided by cover in the blast radius is permanently reduced by the full amount of the weapon’s Penetration value (12), instead of by 1. This effect may stack, as cover is pummeled and destroyed.
 

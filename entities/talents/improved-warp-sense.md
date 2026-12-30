@@ -3,7 +3,7 @@ title: "Improved Warp Sense"
 slug: improved-warp-sense
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw]
 tags: [talent, line-rt, line-dw]
 sources:
@@ -21,6 +21,8 @@ sources:
 | DW Core Rulebook | 121 | official | Warp Sense |
 
 ## Rules text
+
+### Rogue Trader, Deathwatch
 
 The Explorer can now see the warp and physical universe side by side, no longer taking any concentration on his part. After gaining this Talent, the character may use the [Psyniscience](../skills/psyniscience-skill.md) Skill as a Free Action.
 

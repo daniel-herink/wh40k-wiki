@@ -3,7 +3,7 @@ title: "Kraken Tooth Dagger"
 slug: kraken-tooth-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee or Thrown", "Melee/Thrown"]
 | RT Core Rulebook | 132 | official | Melee/Thrown | 5m | 1d5+1 R | 1 | [Primitive](../qualities/primitive-quality.md) | 0.4 kg | — | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Melee (Primitive)
 

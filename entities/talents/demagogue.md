@@ -3,7 +3,7 @@ title: "Demagogue"
 slug: demagogue
 type: talent
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [talent, line-bc]
 sources:
@@ -21,6 +21,8 @@ sources:
 | BC Tome of Excess | 65 | official | 3 | Air of Authority |
 
 ## Rules text
+
+### Black Crusade – Core Rulebook
 
 The character has learned the techniques required to influence large audiences. When the character uses the [Charm](../skills/charm-skill.md) or [Intimidate](../skills/intimidate-skill.md) Skill to affect more than one person they may affect up to a 100 times his Fellowship Bonus. In addition such is the character’s natural magnetism and charisma that he adds +10 to the loyalty of all his Minions.
 

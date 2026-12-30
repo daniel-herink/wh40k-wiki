@@ -3,7 +3,7 @@ title: "Boltgun"
 slug: boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -53,6 +53,8 @@ aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godw
 
 ### Description
 
+#### Dark Heresy (1st ed.), Only War
+
 Boltguns are known for the unique roar they make when fired, as the propellant in their shells ignite, followed shortly by the explosive detonation as they hit their target. It is an experience only slightly less satisfying than seeing the results of such a weapon in action.
 
 _Source: DH1 Core Rulebook, p. 134_
@@ -73,6 +75,8 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ### Description
 
+#### Rogue Trader
+
 Within the Calixis Sector, there may only be a handful of these extraordinarily rare and ancient devices. Bulky beyond the means of most men to wield, these weapons may once have been wielded by the Emperor’s warriors during the earliest days of the Imperium, and bear the eagle’s claw and thunderbolt symbols common to that distant age. More than merely fine examples of ancient Bolters, these weapons are holy relics, imbued with a tiny fragment of the Emperor’s wrath. Consequently all damage dealt by an Archeotech Boltgun is Holy and will deal greater damage to daemons and similar warp entities, though any character with any Malignancies suffers a –10 penalty to Ballistic Skill when attempting to use this weapon. The scarcity and historical significance of these weapons make them extremely sought-after, prized as relics of a more glorious age by the Ecclesiarchy and the Adeptus Mechanicus both. Any who bear such a device are likely to attract a great deal of unpleasant attention, their very ownership often deemed a minor heresy by ambitious Cardinals and Magi. Utilising powerful shells akin to those employed by the Adeptus Astartes, these bolters are extremely bulky, requiring a Strength Bonus of 6 to wield or they count as Heavy weapons, and expensive to maintain, requiring frequent Upkeep tests in order to remain supplied with ammunition. An archeotech bolter may be used with any special bolter ammunition, but acquisition tests to obtain special bolter ammunition compatible with this weapon suffers an additional –10 penalty.
 
 _Source: RT Hostile Acquisitions, p. 51 (described under “Relic-Boltgun”)_
@@ -85,6 +89,8 @@ _Source: RT Hostile Acquisitions, p. 51 (described under “Relic-Boltgun”)_
 
 ### Description
 
+#### Rogue Trader
+
 The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.
 
 _Source: RT Hostile Acquisitions, p. 51 (described under “Bolt Weapons (Footfall)”)_
@@ -96,6 +102,8 @@ _Source: RT Hostile Acquisitions, p. 51 (described under “Bolt Weapons (Footfa
 | RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md) | 7 kg | Very Rare |
 
 ### Description
+
+#### Rogue Trader
 
 The most common bolter weapon is the boltgun or bolter. Care and maintenance is a matter of supreme importance to an owner of such a weapon, and many have outlasted a long line of bearers. The Locke-pattern weapon is a variant of an old Adeptus Arbites design and the most ‘common’ of these uncommon weapons found traded in the Koronus Expanse, although how it came first to be manufactured remains something of a mystery.
 
@@ -110,6 +118,8 @@ _Source: RT Core Rulebook, p. 123_
 
 ### Description
 
+#### Dark Heresy (1st ed.)
+
 Designed specifically for the Adepta Sororitas, and blessed by the Canonesses of the Orders, these venerated weapons are presented to an Adepta Sororitas upon becoming a Battle Sister. The Sisterhood considers the venerated Godwyn-De’az bolt weapons heirlooms; each one carefully maintained by highly specialized servitors and trusted servants. This pattern bolter has great significance to the Adepta Sororitas, not only as a powerful weapon against the enemies of mankind, but also as a symbol of the Emperor’s judgement and of the sisters personal connection to her faith.
 
 _Source: DH1 Blood of Martyrs, p. 115_
@@ -122,6 +132,8 @@ _Source: DH1 Blood of Martyrs, p. 115_
 | RT Faith and Coin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | [Tearing](../qualities/tearing-quality.md), [Reliable](../qualities/reliable-quality.md) | 9 kg | — | Scarce |
 
 ### Description
+
+#### Dark Heresy (1st ed.)
 
 **Class:** Basic (Bolt)
 
@@ -142,6 +154,8 @@ _Source: RT Faith and Coin, p. 83_
 **What changes:**
 
 - Special: — → Tearing
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 On Table 5-7: Ranged Weapons on page 130, all Bolt Weapons should have the [Tearing](../qualities/tearing-quality.md) quality.
 

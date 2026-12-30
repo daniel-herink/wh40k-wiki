@@ -3,7 +3,7 @@ title: "Arbites Ultima-pattern Power Maul"
 slug: arbites-ultima-pattern-power-maul
 type: weapon
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | DH1 Ascension | 142 | official | High | Melee | — | 1d10+5 I | 5 | [Power Field](../qualities/power-field-quality.md) | 3 kg | Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 The power maul of the Adeptus Arbites is as much a symbol as it is a weapon, and one that is seared into the minds of petty criminals and serious recidivists alike. While rank-and-file arbitrators make do with simple shock-mauls, veteran proctors or the feared Judges prefer to wield something far more impressive. The power maul is a versatile, one-handed weapon with two power settings. At its low setting, the maul’s head delivers an electrical shock powerful enough to stun (and sometimes kill) its targets, just like a regular shock maul. At the high setting however, the energy forms a crackling power field that can sunder steel, armour, and flesh. The user may switch settings on his power maul once per turn as a free action.
 

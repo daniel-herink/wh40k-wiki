@@ -3,7 +3,7 @@ title: "Improvised"
 slug: improvised
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,6 +35,8 @@ class: ["Melee"]
 
 ## Description
 
+### Dark Heresy (1st ed.), Rogue Trader, Deathwatch, Only War
+
 Improvised weapons can take many forms, but are generally any handy weighted object such as table legs, severed limbs or artillery shell casings. Hitting someone with the butt of a basic ranged weapon (such as a lasgun or boltgun) counts as an improvised weapon.
 
 _Source: DH1 Core Rulebook, p. 140_
@@ -64,6 +66,8 @@ _Source: DH2 Core Rulebook, p. 161_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

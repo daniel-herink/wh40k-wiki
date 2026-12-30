@@ -3,7 +3,7 @@ title: "Cyber-Mastiff"
 slug: cyber-mastiff
 type: creature
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [creature, cyber-and-psyber-animals, line-dh1, line-bc]
 sources:
@@ -120,6 +120,8 @@ _Source: BC Hand of Corruption, p. 130_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Adeptus Arbites Cyber-Mastiff on page 143 should have the Double Team Talent.
 

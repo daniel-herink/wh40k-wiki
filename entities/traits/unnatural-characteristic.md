@@ -3,7 +3,7 @@ title: "Unnatural Characteristic"
 slug: unnatural-characteristic
 type: trait
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 One or more of the creature’s Characteristics is unnatural. Each time this Trait is gained, select a Characteristic and double its bonus. For example, a creature with a Strength of 41 normally has a 4 Strength Bonus. With this Trait, its Strength Bonus increases to 8.
 
 The Trait may be gained multiple times. Each time, you may select a new Characteristic or one chosen previously. Each time you apply this Trait to the same Characteristic, the Bonus multiplier increases by 1. For example, one selection multiplies the Characteristic Bonus by ×2, two selections by ×3, and three selections ×4. Note that this Trait does not modify the creature’s movement.
@@ -61,7 +63,7 @@ During Opposed Characteristic Tests, on a success, the bonus multiplier is added
 
 _Source: DW Core Rulebook, p. 137_
 
-### Black Crusade
+### Black Crusade, Only War
 
 One or more of the creature’s Characteristics is unnatural. This is indicated by a number which is then added directly to the creature’s Characteristic Bonus. For example, a creature with a Strength of 41 normally has a 4 Strength Bonus. If the creature had Unnatural Characteristic Strength (3) then its Strength Bonus increases to 7 (4+3). A creature may have this Trait more than once. Each time, it is applied to a new Characteristic. In addition, whenever someone with an Unnatural Characteristic succeeds on a Test utilizing that Characteristic, they gain a number of bonus Degrees of Success equal to half of their Unnatural Characteristic.
 
@@ -78,6 +80,8 @@ _Source: DH2 Core Rulebook, p. 140_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 The Unnatural Characteristic trait described on page 333 should specify that when applied to Agility, it does not increase the creature’s movement. The creature’s movement is based on its unmodified Agility bonus.
 

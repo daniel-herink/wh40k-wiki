@@ -3,7 +3,7 @@ title: "Possession"
 slug: possession
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow]
 tags: [trait, creature-trait, line-dh1, line-dw, line-bc, line-ow]
 sources:
@@ -25,6 +25,8 @@ sources:
 | OW Core Rulebook | 158 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Deathwatch, Black Crusade, Only War
 
 Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging process than most forms of mental control, or even the power of the strongest psykers to “ware” the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinary powerful examples of deliberate, ritualistic possessions, designed to bind and control Daemons in living vessels, are a special case and dealt with separately.
 

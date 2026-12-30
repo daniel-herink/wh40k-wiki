@@ -3,7 +3,7 @@ title: "Chain-Stick"
 slug: chain-stick
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -20,6 +20,8 @@ class: ["Exotic"]
 | DH1 The Inquisitor's Handbook | 100 | official | Exotic | — | 1d10+1 I | 0 | [Fast](../qualities/fast-quality.md), [Primitive](../qualities/primitive-quality.md), [Toxic](../qualities/toxic-quality.md) | 1 kg | 30 | Scarce |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 **Class:** Exotic (Chain-Sticks)
 

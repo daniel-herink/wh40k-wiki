@@ -3,7 +3,7 @@ title: "Amorphous"
 slug: amorphous
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -27,6 +27,8 @@ sources:
 | DH2 Core Rulebook | 135 | official |
 
 ## Rules text
+
+### Dark Heresy (1st ed.), Deathwatch, Black Crusade, Only War
 
 An amorphous creature has a malleable form, capable of squeezing its body or expanding it. It can change Size by one step in either direction, though doing so does not change its speed. Creatures with this Trait determine their movement rates using half their Agility Bonus. Amorphous creatures are often missing senses and so rely on the Unnatural Senses trait to perceive their surroundings.
 

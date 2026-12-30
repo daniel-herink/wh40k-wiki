@@ -96,6 +96,8 @@ _Source: RT Hostile Acquisitions, p. 71_
 
 ### Errata and FAQ
 
+#### Rogue Trader – Living Errata v1.4
+
 Mezoa Gellar Void Integrant (page 33): The second sentence of the Poorly Tuned ability states that “The vessel suffers a +5 penalty to all rolls on the Warp Travel Encounters Table.” It should read as follows: “This vessel suffers a –5 penalty to all rolls on Table 7–4: Warp Travel Encounters (see page 186 of the Rogue Trader Core Rulebook).”
 
 _Source: RT Living Errata v1.4, p. 10_

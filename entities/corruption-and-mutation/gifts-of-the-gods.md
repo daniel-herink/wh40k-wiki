@@ -3,7 +3,7 @@ title: "Gifts of the Gods"
 slug: gifts-of-the-gods
 type: rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [rules, corruption, line-bc]
 sources:
@@ -667,6 +667,8 @@ _Source: BC Core Rulebook, p. 290–304_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Black Crusade – Errata
 
 Mark of Khorne (page 82): Under the Benefits subsection, replace the first sentence with “The character gains the Resistance (Psychic Powers) Talent, the Brutal Charge Trait (4), and Unnatural Strength (+2) if he does not already have them.”
 

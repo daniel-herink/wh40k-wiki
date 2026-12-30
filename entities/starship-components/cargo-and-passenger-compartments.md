@@ -3,7 +3,7 @@ title: "Cargo and Passenger Compartments"
 slug: cargo-and-passenger-compartments
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -102,6 +102,8 @@ _Source: RT Core Rulebook, p. 204_
 <!-- errata -->
 
 ### Errata and FAQ
+
+#### Rogue Trader – Living Errata v1.4
 
 **Question:** How much can a single Barracks Component hold in terms of Strength and Power as set forth in Battlefleet Koronus?
 

@@ -3,7 +3,7 @@ title: "Chapter Trappings"
 slug: chapter-trappings
 type: gear-category
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [gear, chapter-trapping, line-dw]
 sources:
@@ -96,6 +96,8 @@ Blood Angels frequently hang sacred gilded icons on their armour or from their b
 <!-- errata -->
 
 #### Errata and FAQ
+
+##### Deathwatch – Living Errata v1.1
 
 Golden Icons (Blood Angels) (page 170: The Purity Focus entry should be changed to: “Whenever the Battle-Brother gains Corruption Points, reduce the total by 1 to a minimum of 1.”
 
@@ -361,6 +363,8 @@ _Source: DW First Founding, p. 105_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Question:** Can a Battle-Brother bear more than one Chapter Trapping?
 

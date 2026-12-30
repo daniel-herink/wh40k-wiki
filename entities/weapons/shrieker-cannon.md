@@ -3,7 +3,7 @@ title: "Shrieker Cannon"
 slug: shrieker-cannon
 type: weapon
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
@@ -23,6 +23,8 @@ class: ["Heavy"]
 | RT The Fringe is Yours | 133 | fan | Heavy | 110m | -/-/6 | 2d10+5R | 8 | 200 | 3 Full | [Reliable](../qualities/reliable-quality.md), [Toxic](../qualities/toxic-quality.md) | Extremely Rare |
 
 ## Description
+
+### Rogue Trader – The Fringe is Yours (fan)
 
 Shuriken cannons modified by the Death Jesters, these potent weapons are coated in deadly toxins that can annihilate anything living. A Shrieker Cannon counts as a Shuriken Cannon for the purposes of the Bladestorm talent.
 

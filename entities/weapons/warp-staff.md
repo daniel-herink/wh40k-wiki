@@ -3,7 +3,7 @@ title: "Warp Staff"
 slug: warp-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -22,6 +22,8 @@ class: ["Melee"]
 | BC Tome of Fate | 40 | official | Melee | — | 1d10 I | 0 | [Balanced](../qualities/balanced-quality.md) | 3 kg | — | Extremely Rare |
 
 ## Description
+
+### Dark Heresy (1st ed.)
 
 This rod of glimmering metal is studded with shining iconography (typically the crescent moon) and engraved with runes that defy sight. The Warp Staff is a powerful tool in the hands of the Changer of Way's followers, allowing them to wield Psychic Powers and Sorcery with reckless abandon. Any daemon or sorcerer wielding the staff does not suffer [Psychic Phenomena](../psychic-rules/psychic-phenomena.md). Instead, every time the wielder would cause a Psychic Phenomenon, they add their Psy Rating to the damage of the next Psychic Power they manifest. If the next Psychic Power would not deal damage, this bonus is lost until the next Psychic Phenomenon would be caused.
 

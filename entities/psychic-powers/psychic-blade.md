@@ -3,7 +3,7 @@ title: "Psychic Blade"
 slug: psychic-blade
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 lines: [dh1]
 tags: [psychic-power, telekinesis, line-dh1]
 sources:
@@ -40,6 +40,8 @@ _Source: DH1 Core Rulebook, p. 178_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (1st ed.) – Errata v3.0
 
 Psychic Blade on page 177 should include the addition: “When rolling a 95-00 while attacking with a Psychic Blade, a stray thought causes the psyker to attack and automatically strike the nearest being within melee range. If there are several targets, the psyker strikes the one that is most significant to his emotional state. If there is no one in range, he automatically strikes himself.”
 

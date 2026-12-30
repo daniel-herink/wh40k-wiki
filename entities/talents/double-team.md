@@ -3,7 +3,7 @@ title: "Double Team"
 slug: double-team
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,6 +33,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You fight best shoulder to shoulder with a loyal ally. When ganging up on an opponent with an ally, you gain an additional +10 bonus to Weapon Skill Tests. If you both have this Talent you both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonuses gained from outnumbering an opponent.
 
 _Source: DH1 Core Rulebook, p. 115_
@@ -43,7 +45,7 @@ The Explorer has the experience from many mass combats and swirling melees under
 
 _Source: RT Core Rulebook, p. 98_
 
-### Deathwatch
+### Deathwatch, Only War
 
 The character has experience of fighting in paired teams that work together to take down their enemies. When ganging up on an opponent, the character gains an additional +10 bonus to Weapon Skill Tests. If both characters who outnumber the enemy have this Talent, both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from outnumbering opponents.
 
@@ -66,6 +68,8 @@ _Source: DH2 Core Rulebook, p. 127_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Dark Heresy (2nd ed.) – Errata and FAQ v1.2
 
 **Question:** If more than two characters have Double Team (page 126) and are attacking a single foe, would each get a +10 WS bonus from this talent for each character (so four attackers who all have Double Team would each get a +40 bonus, for example)?
 

@@ -3,7 +3,7 @@ title: "Catfall"
 slug: catfall
 type: talent
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,6 +30,8 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.)
+
 You are nimble and balanced, like a cat, and are able to fall much greater distances unharmed than others might. Whenever you fall, you may Test Agility as a Free Action. On a success, and for every degree of success, reduce the distance fallen by a number of metres equal to your Agility Bonus for the purposes of determining the Damage dealt by the fall.
 
 _Source: DH1 Core Rulebook, p. 114_
@@ -46,7 +48,7 @@ Gymnastic ability and natural balance enables the character to fall great distan
 
 _Source: DW Core Rulebook, p. 115_
 
-### Black Crusade
+### Black Crusade, Only War, Dark Heresy (2nd ed.)
 
 Gymnastic ability and natural balance enables the character to fall great distances without harm. The character automatically reduces the distance of all falls by a number of metres equal to his Agility Bonus, ignoring this distance as if it did not exist. In addition the character adds +20 to his [Acrobatics](../skills/acrobatics-skill.md) Skill Tests when using the Jump Special Skill Use as it pertains to reducing Damage from falling.
 

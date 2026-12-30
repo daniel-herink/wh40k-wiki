@@ -3,7 +3,7 @@ title: "Daemon Engine"
 slug: daemon-engine
 type: trait
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [trait, daemon-engine-trait, line-rt, line-bc]
 sources:
@@ -31,6 +31,8 @@ Trait of the same name with other rules: [Daemon Engine (Vehicle)](daemon-engine
 | BC Tome of Blood | 116 | official |
 
 ## Rules text
+
+### Rogue Trader, Black Crusade – Tome of Excess
 
 The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares. Psychic Powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness Bonus equal to the number in parentheses, which, like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or Damage caused by psychic powers.
 

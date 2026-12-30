@@ -3,7 +3,7 @@ title: "Astartes Plasma Gun (Ragefire)"
 slug: astartes-plasma-gun-ragefire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -26,6 +26,8 @@ class: ["Basic"]
 | BC Core Rulebook (as “Legion Plasma Gun”) | 156 | official | Basic | 100m | S/2/– | 1d10+12E | 10 | 24 | 5 Full | [Maximal](../qualities/maximal-quality.md), [Overheats](../qualities/overheats-quality.md) | 18 kg | Very Rare | — | — |
 
 ## Description
+
+### Deathwatch
 
 The most common model of this uncommon technology, plasma guns are often deployed in situations where raw takedown power is required against highly resilient or armoured enemies.
 
@@ -72,6 +74,8 @@ _Source: DW Core Rulebook, p. 148_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Deathwatch – Living Errata v1.1
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

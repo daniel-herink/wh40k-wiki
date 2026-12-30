@@ -3,7 +3,7 @@ title: "Powerful Presence"
 slug: powerful-presence
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1]
 tags: [talent, line-dh1, fan-made]
 authority: fan
@@ -24,7 +24,7 @@ aliases: ["Powerful Presence (Choose One)"]
 
 ## Rules text
 
-### Dark Heresy (1st ed.): Powerful Presence (Choose One) (fan)
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan): Powerful Presence (Choose One)
 
 Inspiring Leader: Once per round as a Free Action (or strategic round if space combat), choose one character. That character gains +10 to the next action of their choice. This bonus must be used before the Commissar’s next turn.
 

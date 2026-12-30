@@ -3,7 +3,7 @@ title: "Kroot Mercenary (RT)"
 slug: kroot-mercenary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -241,6 +241,8 @@ _Source: RT Into the Storm, p. 54–56_
 <!-- errata -->
 
 ## Errata and FAQ
+
+### Rogue Trader – Living Errata v1.4
 
 Kroot Mercenary Starting Talents (page 52): Kroot Mercenaries begin play with Melee Weapon Training (Primitive).
 

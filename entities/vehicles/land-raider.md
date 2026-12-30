@@ -3,7 +3,7 @@ title: "Land Raider"
 slug: land-raider
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -67,6 +67,8 @@ _Source: DW Rites of Battle, p. 173_
 **What changes:**
 
 - Structural Integrity: 95 → 45
+
+### Deathwatch – Living Errata v1.1
 
 Land Raider (page 172): The Structural Integrity should be 45.
 

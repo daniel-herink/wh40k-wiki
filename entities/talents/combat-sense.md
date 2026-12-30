@@ -3,7 +3,7 @@ title: "Combat Sense"
 slug: combat-sense
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,13 +28,15 @@ sources:
 
 ## Rules text
 
+### Dark Heresy (1st ed.), Rogue Trader
+
 The Throne Agent has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving him an edge that mere speed cannot match. He can use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
 _Source: DH1 Ascension, p. 122_
 
 Same text in: RT Core Rulebook, p. 97.
 
-### Deathwatch
+### Deathwatch, Black Crusade, Only War
 
 The character has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. The character may use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
