@@ -337,9 +337,12 @@ def main() -> int:
             "### Role-Playing a Legion of the Damned Space Marine", "", *ps(joined([P(122, "Taking on the role"), P(122, "body (or at least")])), *cite(H, range(120, 123))]
     write("legion-of-the-damned", front("Legion of the Damned", "legion-of-the-damned", [(H, p) for p in range(120, 123)]) + body)
 
+    small = sorted(f"| [{n}](successor-chapters.md#{anchor(n)}) | [{prog}]({slug(prog)}.md) | {label(b)}, p. {p} |" for prog, rows in SUCCESSORS.items() for n, b, p, _ in rows)
     body = ["The Space Marine Chapters a Battle-Brother of the Deathwatch can come from. How a character is made is described under [Character Creation (DW)](../character-creation/character-creation-dw.md).", "", "## Chapters", "",
-            "| Chapter | Benefits | Demeanour | Primarch’s Curse | Source |", "|---|---|---|---|---|", *sorted(index), "", "## Other Chapters", "",
-            "- [Codex Chapters](codex-chapters.md): rules for a character of any Chapter that follows the Codex Astartes", f"- [Successor Chapters](successor-chapters.md): {sum(map(len, SUCCESSORS.values()))} smaller Chapters, by progenitor",
+            "| Chapter | Benefits | Demeanour | Primarch’s Curse | Source |", "|---|---|---|---|---|", *sorted(index), "",
+            "## Successor Chapters", "", f"These {len(small)} smaller Chapters share one page, [Successor Chapters](successor-chapters.md), which also has the rules for creating a successor character.", "",
+            "| Chapter | Base rules | Source |", "|---|---|---|", *small, "", "## Other Chapters", "",
+            "- [Codex Chapters](codex-chapters.md): rules for a character of any Chapter that follows the Codex Astartes",
             "- [Legion of the Damned](legion-of-the-damned.md): taking over a Legionnaire when a Battle-Brother has died", "- [Chapter Creation](../character-creation/chapter-creation-dw.md): inventing a Chapter"]
     write("chapters", front("Chapters", "chapters", [(b, 1) for b in ()], "index")[:-6] + ["sources:", *(f'  - "dw/{b}"' for b in (C, R, FF, H)), "---", "", "# Chapters", ""] + body)
     print(f"{len(CHAPTERS)} Chapters, {sum(map(len, SUCCESSORS.values()))} smaller successors, {additional} tables of additional Pasts")

@@ -41,9 +41,45 @@ The Space Marine Chapters a Battle-Brother of the Deathwatch can come from. How 
 | [Ultramarines](ultramarines.md) | +5 to two Characteristics of the player’s choice, and the Favoured Son Solo Mode ability | Honour the Codex | Pride of Ultramar | DW Core Rulebook, p. 55 |
 | [White Scars](white-scars.md) | +5 Agility, +5 Willpower and the As Swift As The Wind Solo Mode Ability | Son of the Steppes | Chogorian Savagery | DW First Founding, p. 30 |
 
+## Successor Chapters
+
+These 30 smaller Chapters share one page, [Successor Chapters](successor-chapters.md), which also has the rules for creating a successor character.
+
+| Chapter | Base rules | Source |
+|---|---|---|
+| [Angels Encarmine](successor-chapters.md#angels-encarmine) | [Blood Angels](blood-angels.md) | DW Honour the Chapter, p. 104 |
+| [Angels Sanguine](successor-chapters.md#angels-sanguine) | [Blood Angels](blood-angels.md) | DW Honour the Chapter, p. 105 |
+| [Angels Vermillion](successor-chapters.md#angels-vermillion) | [Blood Angels](blood-angels.md) | DW Honour the Chapter, p. 106 |
+| [Angels of Absolution](successor-chapters.md#angels-of-absolution) | [Dark Angels](dark-angels.md) | DW Rites of Battle, p. 62 |
+| [Angels of Redemption](successor-chapters.md#angels-of-redemption) | [Dark Angels](dark-angels.md) | DW Rites of Battle, p. 61 |
+| [Angels of Vengeance](successor-chapters.md#angels-of-vengeance) | [Dark Angels](dark-angels.md) | DW Honour the Chapter, p. 107 |
+| [Astral Claws](successor-chapters.md#astral-claws) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 115 |
+| [Black Consuls](successor-chapters.md#black-consuls) | [Ultramarines](ultramarines.md) | DW Rites of Battle, p. 58 |
+| [Blood Drinkers](successor-chapters.md#blood-drinkers) | [Blood Angels](blood-angels.md) | DW Rites of Battle, p. 65 |
+| [Consecrators](successor-chapters.md#consecrators) | [Dark Angels](dark-angels.md) | DW Rites of Battle, p. 61 |
+| [Disciples of Caliban](successor-chapters.md#disciples-of-caliban) | [Dark Angels](dark-angels.md) | DW Honour the Chapter, p. 108 |
+| [Doom Eagles](successor-chapters.md#doom-eagles) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 110 |
+| [Exorcists](successor-chapters.md#exorcists) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 116 |
+| [Fire Angels](successor-chapters.md#fire-angels) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 111 |
+| [Fire Hawks](successor-chapters.md#fire-hawks) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 114 |
+| [Fire Lords](successor-chapters.md#fire-lords) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 117 |
+| [Genesis Chapter](successor-chapters.md#genesis-chapter) | [Ultramarines](ultramarines.md) | DW Rites of Battle, p. 59 |
+| [Guardians of the Covenant](successor-chapters.md#guardians-of-the-covenant) | [Dark Angels](dark-angels.md) | DW Honour the Chapter, p. 109 |
+| [Hammers of Dorn](successor-chapters.md#hammers-of-dorn) | [Imperial Fists](imperial-fists.md) | DW Rites of Battle, p. 69 |
+| [Invaders](successor-chapters.md#invaders) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 119 |
+| [Knights of Blood](successor-chapters.md#knights-of-blood) | [Blood Angels](blood-angels.md) | DW Rites of Battle, p. 66 |
+| [Knights of the Raven](successor-chapters.md#knights-of-the-raven) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 112 |
+| [Lamenters](successor-chapters.md#lamenters) | [Blood Angels](blood-angels.md) | DW Rites of Battle, p. 64 |
+| [Minotaurs](successor-chapters.md#minotaurs) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 118 |
+| [Mortifactors](successor-chapters.md#mortifactors) | [Ultramarines](ultramarines.md) | DW Rites of Battle, p. 59 |
+| [Silver Skulls](successor-chapters.md#silver-skulls) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 112 |
+| [Sons of Medusa](successor-chapters.md#sons-of-medusa) | [Iron Hands](iron-hands.md) | DW Honour the Chapter, p. 113 |
+| [Star Phantoms](successor-chapters.md#star-phantoms) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 118 |
+| [Subjugators](successor-chapters.md#subjugators) | [Imperial Fists](imperial-fists.md) | DW Rites of Battle, p. 69 |
+| [White Consuls](successor-chapters.md#white-consuls) | [Ultramarines](ultramarines.md) | DW Rites of Battle, p. 57 |
+
 ## Other Chapters
 
 - [Codex Chapters](codex-chapters.md): rules for a character of any Chapter that follows the Codex Astartes
-- [Successor Chapters](successor-chapters.md): 30 smaller Chapters, by progenitor
 - [Legion of the Damned](legion-of-the-damned.md): taking over a Legionnaire when a Battle-Brother has died
 - [Chapter Creation](../character-creation/chapter-creation-dw.md): inventing a Chapter
