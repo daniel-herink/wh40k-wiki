@@ -39,6 +39,8 @@ sources:
 
 # Exploration and Investigation
 
+**See also:** [Investigation Templates: Ordo Hereticus](../campaigns/investigation-templates-hereticus.md)
+
 ## Dark Heresy (1st ed.)
 
 ### Investigation (DH1)

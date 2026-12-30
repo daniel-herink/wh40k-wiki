@@ -31,6 +31,7 @@ TOPICS = {
         ("starship-hulls", "Starship Hulls", "hulls"), ("starship-components", "Starship Components", "Components"), ("starships", "Starships", "ready-made ships"), ("ship-and-warrant-path", "Ship and Warrant Path", "origins of a ship and its Warrant of Trade")],
     "Creatures and people": [("creatures", "Creatures", "every creature"), ("creature-categories", "Creature Categories", "creatures by kind"), ("npcs", "Named Characters", "named characters with a profile")],
     "Worlds and campaigns": [
+        ("campaigns", "Campaigns", "for the Game Master: nemeses, Black Crusades, experience awards, building encounters, mission complications, investigation templates and missions"),
         ("generators", "Generators", "random tables for the Game Master: daemons, xenos, flora and fauna, space hulks, star systems, starship encounters, sub-plots"),
         ("world-generator", "World Generator", "creating systems and worlds (RT)"), ("colonies", "Colonies", "founding and running colonies (RT)"), ("planetside-adventures", "Planetside Adventures", "adventures on a planet (RT)"), ("ground-wars", "Ground Wars", "large battles (RT)")],
 }

@@ -1,0 +1,932 @@
+{
+ "crusade-6": {
+  "title": "Table 3–6: Plunder and Crusade Forces",
+  "book": "bc-tome-of-decay",
+  "page": 85,
+  "head": [
+   "Crusade Force",
+   "Plunder Point Cost"
+  ],
+  "rows": [
+   [
+    "Host",
+    "3"
+   ],
+   [
+    "Cult",
+    "4"
+   ],
+   [
+    "Cabal",
+    "4"
+   ],
+   [
+    "Fleet or Landing Fleet",
+    "5"
+   ],
+   [
+    "Lieutenant",
+    "6"
+   ]
+  ]
+ },
+ "crusade-7": {
+  "title": "Table 3–7: Enemy Reinforcements",
+  "book": "bc-tome-of-decay",
+  "page": 85,
+  "head": [
+   "Territory Status",
+   "Reinforcements Arrive"
+  ],
+  "rows": [
+   [
+    "Uncontested",
+    "1d10 roll of 7–10"
+   ],
+   [
+    "Contested",
+    "1d10 roll of 8–10"
+   ],
+   [
+    "At 0 Defender Strength",
+    "1d10 roll of 9–10"
+   ],
+   [
+    "**Territory Modifiers**",
+    "**Roll Modifiers**"
+   ],
+   [
+    "Corrupted",
+    "–1"
+   ],
+   [
+    "Adjacent to a Warp Route leading off the Crusade Map",
+    "+1"
+   ],
+   [
+    "Adjacent to Warp Routes leading only to Corrupted or Contested Territories",
+    "–1"
+   ]
+  ]
+ },
+ "crusade-8": {
+  "title": "Table 3–8: Map Events",
+  "book": "bc-tome-of-decay",
+  "page": 86,
+  "head": [
+   "1d100 Roll",
+   "Event"
+  ],
+  "rows": [
+   [
+    "01–40",
+    "No Event… this time!"
+   ],
+   [
+    "41–48",
+    "The Dark Gods demand sacrifice! The Warmaster must sacrifice 1d5 Plunder Points to the Dark Gods by the end of the next Crusade Turn or suffer their displeasure. Failure to do so causes the Warmaster to lose 1d5 Infamy and gain 1 Corruption Point as a Failing."
+   ],
+   [
+    "49–56",
+    "The Dark Gods set a goal for the Warmaster. Randomly select a Territory on the Crusade Map. If the Black Crusade can Corrupt it or reduce its Defender Strength to 0 within 3 Crusade Turns, each Heretic gains 1d5 Infamy."
+   ],
+   [
+    "57–63",
+    "Blood for the Blood God! The Lord of Skulls demands slaughter from the Warmaster. His forces must deplete a total of 2d10+10 Defender Strength from Territories across the Crusade Map by the end of the next Crusade Turn or be driven into an indiscriminate bloodlust. If this occurs, one randomly determined Host is killed in the frenzy. If the Black Crusade is Dedicated to a Chaos Power other than Khorne, ignore this result."
+   ],
+   [
+    "64–70",
+    "The Great Manipulator interferes. The Warmaster finds himself deprived of the guidance of sorcery and divination while the Warp churns with Tzeentch’s schemes. The Warmaster gains no benefit from Cabals for the next 1d5–1 Crusade Turns. After that period, the Warmaster gains 1 Plunder Point on a random Territory for each Cabal in his forces, as Tzeentch’s inscrutable favour falls upon him. If the Black Crusade is Dedicated to a Chaos Power other than Tzeentch, ignore this result."
+   ],
+   [
+    "71–76",
+    "Pay tribute to the Prince of Pleasure. The Warmaster is given a chance to impress his patron with a show of depravity and power. If the Heretics can Corrupt one or more new Territories by the end of the next Crusade Turn, each Heretic gains 1d5 Infamy. If the Black Crusade is Dedicated to a Chaos Power other than Slaanesh, ignore this result."
+   ],
+   [
+    "77–81",
+    "The Fly Lord feasts. Decay and ruin spreads from the Imperium to the Warmaster’s own forces, testing their dedication to Nurgle. The Warmaster loses 1d10 Plunder Points from random Territories across the Crusade Map. For each Plunder Point lost in this way, each Heretic gains 1 Infamy. If the Black Crusade is Dedicated to a Chaos Power other than Nurgle, ignore this result."
+   ],
+   [
+    "82–85",
+    "A rival Chaos Champion challenges the Warmaster. During the next Crusade Turn, the Warmaster (and any other Heretics who wish to become involved) must spend a Key Event to deal with a challenge to the Warmaster’s power by another mighty follower of Chaos."
+   ],
+   [
+    "86–90",
+    "The Farseers of the Eldar see fit to meddle in the Warmaster’s plans. During the next Crusade Turn, the GM may choose to involve one or more Heretics in a Key Event where they must halt an Eldar strike force or survive the schemes of Eldar assassins. Otherwise, the GM may re-roll any two die rolls made by forces opposing the Warmaster as the Eldar tip the scales of fate."
+   ],
+   [
+    "91–94",
+    "WAAAGH! An Ork Warboss arrives in the region aboard a space hulk full of Greenskin warriors. Randomly select a Territory on the Crusade Map for the Warboss to claim. Its Defender Strength is immediately set to 75, and the Territory can no longer be Corrupted."
+   ],
+   [
+    "95–97",
+    "The ancients rise from a slumber of aeons. Select a random Territory on the Crusade Map. The Warmaster loses half of any Hosts deployed to that Territory, and its Defender Strength is also reduced by half. After this sudden slaughter, the ancients return to their hidden tombs."
+   ],
+   [
+    "98–99",
+    "A Space Marine strike force arrives from outside the warzone. The GM may choose to involve one or more Heretics in a Key Event where they must deal with the Space Marine assault. Otherwise, randomly choose one Territory adjacent to a Warp Route leading off of the Crusade Map. That Territory gains 20 Defender Strength (to a maximum of 100)."
+   ],
+   [
+    "100",
+    "A Living Saint arises, inspiring the Imperium’s defenders with the Emperor’s manifest will. All Territories on the Crusade Map gain 10 Defender Strength, to a maximum of 100. However, if the Saint can be defeated in a climactic Key Event, all Territories on the Crusade Map lose 20 Defender Strength as whole garrisons fall."
+   ]
+  ]
+ },
+ "xp-dh1": {
+  "title": "Table 8–1: Encounter Difficulty",
+  "book": "dh1-core-rulebook",
+  "page": 230,
+  "head": [
+   "Difficulty",
+   "XP Award"
+  ],
+  "rows": [
+   [
+    "Very Easy",
+    "20"
+   ],
+   [
+    "Easy",
+    "30"
+   ],
+   [
+    "Routine",
+    "40"
+   ],
+   [
+    "Average",
+    "50"
+   ],
+   [
+    "Challenging",
+    "80"
+   ],
+   [
+    "Hard",
+    "100"
+   ],
+   [
+    "Very Hard",
+    "130"
+   ]
+  ]
+ },
+ "xp-rt": {
+  "title": "Table 10–1: Encounter Difficulty",
+  "book": "rt-corerulebook",
+  "page": 292,
+  "head": [
+   "Difficulty",
+   "XP Award"
+  ],
+  "rows": [
+   [
+    "Easy",
+    "50"
+   ],
+   [
+    "Routine",
+    "70"
+   ],
+   [
+    "Ordinary",
+    "100"
+   ],
+   [
+    "Average",
+    "130"
+   ],
+   [
+    "Challenging",
+    "170"
+   ],
+   [
+    "Hard",
+    "200"
+   ],
+   [
+    "Very Hard",
+    "250"
+   ]
+  ]
+ },
+ "xp-bc": {
+  "title": "Table 8–1: Encounter Difficulty",
+  "book": "bc-core-rulebook",
+  "page": 267,
+  "head": [
+   "Difficulty",
+   "XP Award"
+  ],
+  "rows": [
+   [
+    "Easy",
+    "50"
+   ],
+   [
+    "Routine",
+    "70"
+   ],
+   [
+    "Ordinary",
+    "100"
+   ],
+   [
+    "Average",
+    "130"
+   ],
+   [
+    "Challenging",
+    "170"
+   ],
+   [
+    "Hard",
+    "200"
+   ],
+   [
+    "Very Hard",
+    "250"
+   ]
+  ]
+ },
+ "xp-ow": {
+  "title": "Table 9–1: Encounter Difficulty",
+  "book": "ow-core-rulebook",
+  "page": 294,
+  "head": [
+   "Difficulty",
+   "XP Award"
+  ],
+  "rows": [
+   [
+    "Easy",
+    "50"
+   ],
+   [
+    "Routine",
+    "70"
+   ],
+   [
+    "Ordinary",
+    "100"
+   ],
+   [
+    "Average",
+    "130"
+   ],
+   [
+    "Challenging",
+    "170"
+   ],
+   [
+    "Hard",
+    "200"
+   ],
+   [
+    "Very Hard",
+    "250"
+   ]
+  ]
+ },
+ "xp-dh2": {
+  "title": "Table 11–1: Encounter Difficulty",
+  "book": "dh2-core-rulebook",
+  "page": 372,
+  "head": [
+   "Difficulty",
+   "XP Award per PC"
+  ],
+  "rows": [
+   [
+    "Easy",
+    "50"
+   ],
+   [
+    "Routine",
+    "70"
+   ],
+   [
+    "Ordinary",
+    "100"
+   ],
+   [
+    "Challenging",
+    "130"
+   ],
+   [
+    "Difficult",
+    "170"
+   ],
+   [
+    "Hard",
+    "200"
+   ],
+   [
+    "Very Hard",
+    "250"
+   ]
+  ]
+ },
+ "threat": {
+  "title": "Table 12–1: Threat Threshold",
+  "book": "dh2-core-rulebook",
+  "page": 383,
+  "head": [
+   "Encounter Level",
+   "Threat Threshold"
+  ],
+  "rows": [
+   [
+    "0–499 xp",
+    "4 x Number of PCs in warband"
+   ],
+   [
+    "500–999 xp",
+    "5 x Number of PCs in warband"
+   ],
+   [
+    "1000–1299 xp",
+    "6 x Number of PCs in warband"
+   ],
+   [
+    "1300–2299 xp",
+    "7 x Number of PCs in warband"
+   ],
+   [
+    "2300–4499 xp",
+    "8 x Number of PCs in warband"
+   ],
+   [
+    "4500–6999 xp",
+    "10 x Number of PCs in warband"
+   ],
+   [
+    "7000–9999 xp",
+    "12 x Number of PCs in warband"
+   ],
+   [
+    "10,000–13,499 xp",
+    "14 x Number of PCs in warband"
+   ],
+   [
+    "13,500–17,499 xp",
+    "17 x Number of PCs in warband"
+   ],
+   [
+    "17,500–21,999 xp",
+    "20 x Number of PCs in warband"
+   ],
+   [
+    "22,000–26,999 xp",
+    "23 x Number of PCs in warband"
+   ],
+   [
+    "27,000–30,999 xp",
+    "27 x Number of PCs in warband"
+   ],
+   [
+    "31,000–35,999 xp",
+    "31 x Number of PCs in warband"
+   ],
+   [
+    "36,000+ xp",
+    "35 x Number of PCs in warband"
+   ]
+  ]
+ },
+ "phenomena": {
+  "title": "Table 3–2: Warp Phenomena",
+  "book": "dh2-enemies-beyond",
+  "page": 138,
+  "head": [
+   "1d100 Roll",
+   "Effect"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "Water turns to blood."
+   ],
+   [
+    "3–4",
+    "The temperature falls rapidly and thick frost forms on nearby surfaces."
+   ],
+   [
+    "5–6",
+    "Chronos run backward or speed up."
+   ],
+   [
+    "7–8",
+    "Shadows flicker on walls and distort to form the silhouettes of strange figures."
+   ],
+   [
+    "9–10",
+    "Liquids drip upwards, pooling on the ceiling."
+   ],
+   [
+    "11–12",
+    "Plants wither and die, food and drink spoils."
+   ],
+   [
+    "13–14",
+    "Paint peels as if burnt, metal rusts, and wood rots."
+   ],
+   [
+    "15–16",
+    "Characters hear their own voices issuing from voxes or micro-beads, saying things they have never said."
+   ],
+   [
+    "17–18",
+    "The walls bleed."
+   ],
+   [
+    "19–20",
+    "There is a smell of charred flesh."
+   ],
+   [
+    "21–22",
+    "The smell of ozone fills the air."
+   ],
+   [
+    "23–24",
+    "Characters taste gritty ashes."
+   ],
+   [
+    "25–26",
+    "The buzzing of flies is audible."
+   ],
+   [
+    "27–28",
+    "Characters feel things scuttling across their skin, but see nothing."
+   ],
+   [
+    "29–30",
+    "Characters feel nauseous."
+   ],
+   [
+    "31–32",
+    "Light sources flicker or dim, candles snuff out."
+   ],
+   [
+    "33–34",
+    "Sounds echo into barely understood words."
+   ],
+   [
+    "35–36",
+    "Characters hear whispering voices."
+   ],
+   [
+    "37–38",
+    "Sounds are muffled, as if underwater."
+   ],
+   [
+    "39–40",
+    "Stone or metal slowly melts."
+   ],
+   [
+    "41–42",
+    "Mirrors and reflective surfaces ripple and distort."
+   ],
+   [
+    "43–44",
+    "Characters’ noses begin to bleed."
+   ],
+   [
+    "45–46",
+    "Characters see strange things out of the corners of their eyes."
+   ],
+   [
+    "47–48",
+    "Characters’ reflections are disturbingly and frighteningly altered."
+   ],
+   [
+    "49–50",
+    "Characters hear the mocking voices of dead friends and family."
+   ],
+   [
+    "51–52",
+    "Sparks arc across metal."
+   ],
+   [
+    "53–54",
+    "Characters feel intense pain, as if their flesh is burning or stung by horrid insects."
+   ],
+   [
+    "55–56",
+    "A strong, cold wind blows."
+   ],
+   [
+    "57–58",
+    "The taste of bile and blood fills characters’ mouths, even if they try to rinse them out."
+   ],
+   [
+    "59–60",
+    "The air is hot, as if standing in front of a furnace."
+   ],
+   [
+    "61–62",
+    "Glass cracks or shatters."
+   ],
+   [
+    "63–64",
+    "Flames dance along the walls and engulf people, but do not burn."
+   ],
+   [
+    "65–66",
+    "Characters become violently angry or otherwise experience strong and sudden emotions."
+   ],
+   [
+    "67–68",
+    "Hideous insects crawl over every surface."
+   ],
+   [
+    "69–70",
+    "Healed wounds re-open."
+   ],
+   [
+    "71–72",
+    "Scratch marks appear on flesh."
+   ],
+   [
+    "73–74",
+    "Discordant wailing is heard."
+   ],
+   [
+    "75–76",
+    "Faces or hands appear in the walls as if pushing from the other side."
+   ],
+   [
+    "77–78",
+    "Aquilas and other holy symbols burst into flame or crackle with energy."
+   ],
+   [
+    "79–80",
+    "Objects hover in mid-air."
+   ],
+   [
+    "81–82",
+    "Dataslates and other vid-screens scroll nonsense or threatening messages."
+   ],
+   [
+    "83–84",
+    "Characters feel suddenly exhausted or energised."
+   ],
+   [
+    "85–86",
+    "Reflective surfaces or vid-screens show flickering glimpses of daemonic faces."
+   ],
+   [
+    "87–88",
+    "Electronic devices malfunction."
+   ],
+   [
+    "89–90",
+    "Characters become paranoid and suspicious of their allies."
+   ],
+   [
+    "91–92",
+    "Spectral figures fill the air."
+   ],
+   [
+    "93–94",
+    "Gravity feels weaker or stronger."
+   ],
+   [
+    "95–96",
+    "Characters perceive a brief but vivid vision of their own death."
+   ],
+   [
+    "97–98",
+    "Characters experience memories of events that have yet to occur."
+   ],
+   [
+    "99–100",
+    "Characters hear disturbing voices offering riches or power."
+   ]
+  ]
+ },
+ "hadex-3": {
+  "title": "Table 1–3: Hadex Complications",
+  "book": "dw-jerichoreach",
+  "page": 54,
+  "head": [
+   "1d10",
+   "Complication Type"
+  ],
+  "rows": [
+   [
+    "1–3",
+    "Roll again on Table 1–4: Temporal Complications"
+   ],
+   [
+    "4–6",
+    "Roll again on Table 1–5: Spatial Complications"
+   ],
+   [
+    "7–10",
+    "Roll again on Table 1–6: Daemonic Complications"
+   ]
+  ]
+ },
+ "hadex-4": {
+  "title": "Table 1–4: Temporal Complications",
+  "book": "dw-jerichoreach",
+  "page": 54,
+  "head": [
+   "1d5",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Altered Passing"
+   ],
+   [
+    "2",
+    "Early Arrival"
+   ],
+   [
+    "3",
+    "Flow Rifts"
+   ],
+   [
+    "4",
+    "Time Bubble"
+   ],
+   [
+    "5",
+    "Too Late!"
+   ]
+  ]
+ },
+ "hadex-5": {
+  "title": "Table 1–5: Spatial Complications",
+  "book": "dw-jerichoreach",
+  "page": 55,
+  "head": [
+   "1d5",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Blinking Targets"
+   ],
+   [
+    "2",
+    "Interference"
+   ],
+   [
+    "3",
+    "Twisting Paths"
+   ],
+   [
+    "4",
+    "Unexpected Aid"
+   ],
+   [
+    "5",
+    "Variable Locations"
+   ]
+  ]
+ },
+ "hadex-6": {
+  "title": "Table 1–6: Daemonic Complications",
+  "book": "dw-jerichoreach",
+  "page": 55,
+  "head": [
+   "1d5",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Aethyric Manifestation"
+   ],
+   [
+    "2",
+    "Assault from the Warp"
+   ],
+   [
+    "3",
+    "Corrupt Vision"
+   ],
+   [
+    "4",
+    "Daemonic Spying"
+   ],
+   [
+    "5",
+    "Will of the Anomaly"
+   ]
+  ]
+ },
+ "canis": {
+  "title": "Table 2–3: Canis Salient Complications",
+  "book": "dw-jerichoreach",
+  "page": 108,
+  "head": [
+   "1d10",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Alliance of Necessity"
+   ],
+   [
+    "2",
+    "Alien Experiments"
+   ],
+   [
+    "3",
+    "Cadre of Hunters"
+   ],
+   [
+    "4",
+    "Ceasefire"
+   ],
+   [
+    "5",
+    "Defectors"
+   ],
+   [
+    "6",
+    "Flashpoint"
+   ],
+   [
+    "7",
+    "Hand of Madness"
+   ],
+   [
+    "8",
+    "Outgunned"
+   ],
+   [
+    "9",
+    "Uncertain Allies"
+   ],
+   [
+    "10",
+    "Xenos Mercenaries"
+   ]
+  ]
+ },
+ "orpheus": {
+  "title": "Table 3–2: Orpheus Salient Complications",
+  "book": "dw-jerichoreach",
+  "page": 166,
+  "head": [
+   "1d10",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Doom and Despair"
+   ],
+   [
+    "2",
+    "Evolution"
+   ],
+   [
+    "3",
+    "False Dawn"
+   ],
+   [
+    "4",
+    "Foes without Number"
+   ],
+   [
+    "5",
+    "Hunters Hunted"
+   ],
+   [
+    "6",
+    "Position Overrun"
+   ],
+   [
+    "7",
+    "Putting out Fires"
+   ],
+   [
+    "8",
+    "Sacrifice"
+   ],
+   [
+    "9",
+    "The Shadow Falls"
+   ],
+   [
+    "10",
+    "Xenos Cults"
+   ]
+  ],
+  "note": "As printed: the table has “Xenos Cults”, but the last description is headed “Lurking Danger”."
+ },
+ "outer": {
+  "title": "Table 1–4: Outer Reach Complications",
+  "book": "dw-outerreach",
+  "page": 46,
+  "head": [
+   "1d5",
+   "Complication"
+  ],
+  "rows": [
+   [
+    "1",
+    "Ancient Weapons"
+   ],
+   [
+    "2",
+    "Creatures of the Deep"
+   ],
+   [
+    "3",
+    "Scavengers and Pirates"
+   ],
+   [
+    "4",
+    "Shallow Graves"
+   ],
+   [
+    "5",
+    "A Tear in the Void"
+   ]
+  ]
+ },
+ "nemesis": {
+  "title": "The Nemesis Path",
+  "book": "rt-hostileacquisitions",
+  "page": 113,
+  "head": [
+   "Row",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "rows": [
+   [
+    "**Origins**",
+    "—",
+    "Despot<br>BP +5, PF +15",
+    "Puritan<br>BP +7, PF +13",
+    "Enemy in Arms<br>BP +9, PF +11",
+    "Faith Found Wanting<br>BP +11, PF +9",
+    "Rival Intellect<br>BP +13, PF +7",
+    "Reviled by the Throne<br>BP +15, PF +5",
+    "—"
+   ],
+   [
+    "**Motivations**",
+    "—",
+    "Slaughter<br>BP +15, PF +5",
+    "Greed<br>BP +5, PF +15",
+    "Orthodoxy<br>BP +9, PF +11",
+    "Vendetta<br>BP +11, PF +9",
+    "Heresy<br>BP +13, PF +7",
+    "Glory<br>BP +7, PF +13",
+    "—"
+   ],
+   [
+    "**Devices and Downfalls**",
+    "—",
+    "Warrior Without Peer<br>BP +15, PF +5",
+    "Wealthy Scofflaw<br>BP +5, PF +15",
+    "Paranoid Savant<br>BP +11, PF +9",
+    "Coddled by the Machine God<br>BP +9, PF +11",
+    "Dark Ally<br>BP +13, PF +7",
+    "Scandalous Socialite<br>BP +7, PF +13",
+    "—"
+   ],
+   [
+    "**Stakes**",
+    "—",
+    "Wellbeing<br>BP +11, PF +9",
+    "Profit<br>BP +15, PF +5",
+    "Endeavours<br>BP +13, PF +7",
+    "Reputation<br>BP +9, PF +11",
+    "Freedom<br>BP +7, PF +13",
+    "Influence<br>BP +5, PF +15",
+    "Tragedy<br>BP +3d5, PF +3d5"
+   ],
+   [
+    "**Archetypes**",
+    "Rogue Psyker",
+    "Brute",
+    "Pirate Prince",
+    "Heretek",
+    "Apostate",
+    "Inquisitor",
+    "Politico",
+    "Criminal Mastermind"
+   ]
+  ],
+  "note": "BP: Build Points; PF: Profit Factor. The columns give the positions on the chart, which decide what is adjacent; the numbers are not in the book. Tragedy replaces any other Stake. The rows correspond to rows of the Origin Path: Origins to Birthright, Motivations to Lure of the Void, Devices and Downfalls to Trials and Travails, Stakes to Motivation, Archetypes to Career."
+ }
+}

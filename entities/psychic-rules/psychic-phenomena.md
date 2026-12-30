@@ -28,7 +28,7 @@ sources:
 
 # Psychic Phenomena and Perils of the Warp
 
-**See also:** [Using Psychic Powers](using-psychic-powers.md). Ork Weirdboyz roll on tables of their own: [Perils of Da Waaagh!](perils-of-da-waaagh.md)
+**See also:** [Using Psychic Powers](using-psychic-powers.md). Ork Weirdboyz roll on tables of their own: [Perils of Da Waaagh!](perils-of-da-waaagh.md), [Warp Phenomena and Breaches](../campaigns/warp-breaches.md)
 
 ## Dark Heresy (1st ed.)
 

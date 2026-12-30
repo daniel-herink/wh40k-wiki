@@ -22,7 +22,7 @@ sources:
 
 # Infamy
 
-**See also:** [Glorifying Acts and Infamous Acquisitions](../dark-arts/glorifying-acts.md), [Compacts](compacts.md)
+**See also:** [Glorifying Acts and Infamous Acquisitions](../dark-arts/glorifying-acts.md), [Compacts](compacts.md), [Launching a Black Crusade](../campaigns/launching-a-black-crusade.md)
 
 ## Black Crusade
 

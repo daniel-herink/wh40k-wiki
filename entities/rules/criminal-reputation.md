@@ -20,7 +20,7 @@ sources:
 
 # Criminal Reputation
 
-**See also:** [Endeavours](endeavours.md), [Criminal Endeavours](ready-made-endeavours.md#criminal-endeavours), [Profit Factor and Acquisition](profit-factor-and-acquisition.md)
+**See also:** [Endeavours](endeavours.md), [Criminal Endeavours](ready-made-endeavours.md#criminal-endeavours), [Profit Factor and Acquisition](profit-factor-and-acquisition.md), [Nemeses](../campaigns/nemeses.md)
 
 ## Rogue Trader
 

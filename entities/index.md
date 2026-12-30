@@ -99,6 +99,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
+| [Campaigns](campaigns/campaigns.md) | 11 | for the Game Master: nemeses, Black Crusades, experience awards, building encounters, mission complications, investigation templates and missions |
 | [Generators](generators/generators.md) | 11 | random tables for the Game Master: daemons, xenos, flora and fauna, space hulks, star systems, starship encounters, sub-plots |
 | [World Generator](world-generator/world-generator.md) | 7 | creating systems and worlds (RT) |
 | [Colonies](colonies/colonies.md) | 7 | founding and running colonies (RT) |

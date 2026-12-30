@@ -82,7 +82,7 @@ def clean(rows, book):
             hit = [i for i, (p, x) in enumerate(rows) if p == page and re.search(rx, x)]
             if len(hit) != 1:
                 raise SystemExit(f"{book} p. {page}: {rx!r} found {len(hit)} times")
-            rows[hit[0]] = (page, re.sub(rx, new, rows[hit[0]][1]))
+            rows[hit[0]:hit[0] + 1] = [(page, y.strip()) for y in re.sub(rx, new, rows[hit[0]][1]).split("\n")]
     for b, page, start, at, head in MOVE:
         if b == book:
             i = next(i for i, (p, x) in enumerate(rows) if p == page and x.startswith(start))

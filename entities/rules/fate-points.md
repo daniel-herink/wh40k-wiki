@@ -20,6 +20,8 @@ sources:
 
 # Fate Points
 
+**See also:** [Experience Awards](../campaigns/experience-awards.md)
+
 ## Dark Heresy (1st ed.)
 
 ### Using Fate Points (DH1)
