@@ -30,13 +30,13 @@ The Mounts themselves and their Traits have pages already (HotE p. 138-142), and
 
 ## 3. A gap in all six game lines (question 1)
 
-The comparison also showed that the general rules at the start of the Skills and Talents chapters are missing for every line, not only for Only War: untrained use, Specialist Skills, Skill descriptors, using another Characteristic, Talent groups and prerequisites. The rule for mixing armour is missing for all six as well.
+The comparison also showed that the general rules at the start of the Skills and Talents chapters are missing for every line, not only for Only War: untrained use, Specialist Skills, Skill descriptors, using another Characteristic, Talent groups and prerequisites. The rule for mixing armour is missing too, for the five lines that have one; a text search of the Deathwatch Core Rulebook found none.
 
 | Page | Contents | Source |
 |---|---|---|
 | `skills/using-skills.md` | one section per line | DH1 p. 97; RT p. 75-77; DW p. 93-95; BC p. 91-93; OW p. 113-115; DH2 p. 95-98 |
 | `talents/using-talents.md` | one section per line | DH1 p. 111; RT p. 91; DW p. 109; BC p. 115-118; OW p. 137-140; DH2 p. 120-121 |
-| the armour rules | mixing armour | DH1 p. 145; RT p. 138; BC p. 174; OW p. 196; DH2 p. 169 (DW still to be checked) |
+| the armour rules | mixing armour | DH1 p. 145; RT p. 138; BC p. 174; OW p. 196; DH2 p. 169 |
 
 ## 4. Left for step 8 (GM tools)
 
