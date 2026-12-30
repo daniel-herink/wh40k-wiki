@@ -22,6 +22,10 @@ sources:
   - "bc/bc-tome-of-blood p71"
   - "dw/dw-living-errata-v1-1 p6"
   - "bc/bc-errata-english-cs3-hq p4"
+  - "dw/dw-markofthexenos p131"
+  - "dw/dw-markofthexenos p132"
+  - "dw/dw-markofthexenos p133"
+  - "dw/dw-markofthexenos p134"
 ---
 
 # Hordes
@@ -164,6 +168,85 @@ This Horde is a large mob of Chaos Heretics. The Games Master has set the Magnit
 Movement: 3/6/9/18; Magnitude: 34 Skills: Awareness (Per), Climb (S), Speak Language (Low Gothic, Unholy Tongue) (Int), Swim (S), Survival (Int). Talents: Berserk Charge, Furious Assault, Melee Weapon Training (Primitive), Pistol Training (SP). Traits: Blood Soaked Tide (Horde), Size (Massive). Armour: Flak Robes and Brazen Carapace Armour (Horde 5) Weapons: Monoedged blade (1d10+3 R; Pen 2), Autopistol (30m; S/—/6;1d10+2 I; Pen 0; Clip 18; Reload Full).Gear: Respirator, 3 reloads for autopistol.
 
 _Source: DW Core Rulebook, p. 359–361_
+
+### Advanced Horde Rules (DW)
+
+Hordes are a great way of making an individually weak foe, such as a mutant or Grot, into a real danger for the players. In addition to making these kinds of foes harder to defeat, it also increases their Attacks and Damage and thus in many cases gives them a chance of actually hurting a Battle-Brother by getting past their impressive armour and Toughness. Hordes are also an excellent way to impress upon the players the power of their characters as they mow down scores of foes or wade into mobs of enemies hacking them down left and right. This can then also make the appearance of single powerful foes, such as Genestealers or Tau battlesuits, even more notable as they stand out from the throngs of lesser enemies and test the player’s abilities one on one. Pretty much any kind of enemy can be turned into a Horde simply by giving it a Magnitude and applying the special Horde rules from the rulebook, however some foes make better Hordes than others and some can become very deadly indeed. As a general rule, if the GM thinks that an individual foe is a match (or more than a match) for one of the Battle-Brothers, then it should generally not be encountered as a Horde (this is not to say the foe could not be encountered in large numbers, only that the normal rules should be enough to make such an encounter challenging). For anything below this level of power, however, Hordes work well. The GM can even build up to a Horde to give it greater impact when it does arrive, such as having the players easily dispatch numerous small groups or lone Termagants, before a wave of them descends on the Kill-team in their hundreds.
+
+#### Horde Tactics (DW)
+
+Though they are made of many individuals, Hordes functionally behave in much the same way as a single enemy and can do pretty much anything an individual member of the Horde would be capable of. There are some things, however, that Hordes can do but individuals cannot, and the GM can take advantage of these in his games to make his Hordes more challenging and his players’ combats against Hordes more interesting.
+
+#### Splitting (DW)
+
+Hordes are by their nature an amorphous group of individuals which can ebb and flow during the course of a battle, represented abstractly by a Magnitude. However in some instances the GM can have a Horde split in the midst of a combat, having a portion of its Magnitude remove itself and become a second, separate Horde. This could be because the players have split up and the Horde is splitting up to follow them, the Horde is leaving some of its number behind to protect something, giving the other portion covering fire, or any number of similar reasons. When a Horde splits, it in essence becomes two new Hordes. Splitting a Horde is not an Action and does not cost the Horde any time or movement.
+
+#### Regrouping (DW)
+
+Hordes can also form spontaneously from either smaller Hordes or groups of individuals. This can be the case where scattered foes are fighting the players, only to be gathered together into a more formidable fighting unit by a commander or the arrival of a larger contingent of troops. At the start of any Round, as a Full Action for all those involved, two or more Hordes may combine into a single larger Horde by simply adding their Magnitudes together. In addition, individual warriors (i.e., those not part of a Horde) may join a Horde in the same way, adding 1 to its Magnitude (if there are lots of individual warriors joining the Horde, the GM can increase this number but it should typically not exceed 5). Only Hordes and individuals of the same kind (i.e. Renegade Militia, Termagants, Eldar Guardians, and so forth) can join together in this way. In combat situations (or if the players are trying to group together friendly Hordes in this way), the GM may require a Challenging (+0) [Command](../skills/command-skill.md) Test from whoever is in charge.
+
+#### Cover (DW)
+
+Hordes can take advantage of terrain in the same way as individual warriors, and clever use of their environment can make them harder to dispatch. As a rule, as long as at least half of the members of a Horde are in cover (or some other form of advantageous terrain), the whole Horde will gain the benefit from it. The GM should remember however that this also covers hazardous terrain or difficult terrain which can harm or slow down a Horde in the same way that it would affect an individual warrior. In the case of damage inflicted by hazardous terrain, use the normal rules for damaging a Horde (i.e., it will reduce the Horde’s Magnitude by 1 if it inflicts any amount of damage).
+
+#### Massive Hordes (DW)
+
+The Magnitude of a Horde is an abstract number which can represent dozens of foes or thousands; however regardless of the actual number of enemies within a Horde, the Magnitude broadly represents both how deadly it is and how difficult it is to kill. Most Hordes will range in Magnitude from 10–40, which in most cases will present a good challenge and a reasonable threat to the players. It is of course entirely possible to have Magnitudes much higher than this, such as 60 or 70 or more. While a Horde with such a large Magnitude will take the players longer to destroy and have more ranged attacks, there is a cap of how much extra damage a Horde can dish out (a maximum of +2d10 for Hordes of magnitude 20+). For this reason it is often better to have two smaller Hordes working together rather than one larger one.
+
+#### Horde Traits (DW)
+
+In addition to the tactics and combat options open to individual warriors, Hordes can sometimes perform unique and powerful attacks or possess potent defences which make them far more dangerous than they would be as individuals. The GM can use these Traits to change the way his Hordes operate in battle and provide the players with a greater challenge when facing Hordes. A full list of these Traits, and the kinds of Hordes they are most suited to, can be found below in the New Horde Traits section.
+
+#### Psychic Hordes (DW)
+
+Though rare, it is possible for the players to encounter a Horde that is made up of psykers. While powerful individual psykers, such as Eldar Warlocks or Tyranid Zoanthropes, are almost always dealt with as individuals, some psykers, like cultist witches or mutants may only be able to generate a real threat when working together. If a Horde has any psychic abilities then it follows the normal psychic rules for manifesting and maintaining powers found in Chapter VI of the Deathwatch Rulebook, with the following exceptions:
+
+- A psychic Horde may attempt to manifest a power instead to making an attack. If the Horde is large enough to gain multiple attacks then it may sacrifice any number of these to manifest the same number of powers (the same power may even be used more than once since there are many individuals who possess it).
+- A psychic Horde uses the first number of its Magnitude as its Psy Rating unless the Psy Rating of an individual member of the Horde would be higher. For example, a Horde of mutants each with a Psy Rating of 2 but with a Magnitude of 40 would have a Psy Rating of 4 until its Magnitude dropped to less than 20, at which time it would use the individual Psy Rating of 2.
+- Psychic effects which would normally only affect psykers will affect every member of the Horde, treating it as if it was an individual entity. In cases where this would create unusual situations or contradictions, the GM has the final say on the outcome of the power.
+
+- If a psychic Horde triggers [Perils of the Warp](../psychic-rules/psychic-phenomena.md), determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
+
+#### Hordes Versus Hordes (DW)
+
+It can come to pass that the players have support from groups of Imperial warriors such as Guardsmen, Naval Armsmen or planetary defence force which the GM may choose to represent as a Horde. This will sometimes lead to a situation where the GM finds two Hordes facing off against each other in the midst of a combat involving the Battle-Brothers. While the GM can fight out the results of such battles using the standard rules, rolling to hit and dealing damage from one Horde to another, it is often easier to simplify the results of such conflicts (especially when they are unlikely to directly involve the players). Two quick methods for dealing with Horde versus Horde combat are the Narrative Method and the Simplified Method:
+
+- With the Narrative Method the GM decides the outcome of combats between Hordes based on the Magnitude, equipment and characteristics of the Hordes without rolling any dice. If the Kill-team wish to aid a Horde against another using the Narrative Method the GM can factor the damage they inflict into the time it takes to destroy the Horde speeding up the process. The advantage of the Narrative Method is that it keeps the focus of the action firmly on the players while Hordes fight in the background.
+- With the Simplified Method the GM reduces the combat between Hordes to a single opposed dice roll. Each Horde rolls 2d10 and adds the first digit of its Magnitude, plus an additional 1d10 if they have superior weapons, armour or characteristics than their opponents. The difference between the rolls is then subtracted from the losing Hordes Magnitude. The advantage of the Simplified Method is that it introduces an element of chance but keeps things quick. If a Kill-team attacks a Horde engaged in combat with another Horde using the Simplified Method they will inflict damage as normal.
+
+**Example:** A Horde of Guardsmen with a Magnitude of 40 is fighting a Horde of Termagants with a Magnitude of 30. The GM decides to use the Simplified Method to work out the engagement. The Guardsmen roll 2d10 and add 4 (the first digit of their Magnitude) getting an 11. The Termagants then roll 2d10 and add 3 getting 8. The different of 3 is then removed from the Termagants Magnitude reducing them to 27. In a later encounter the Guardsmen face a Horde of Hormagaunts with Magnitude 30 (a foe with better characteristics than themselves). The Guardsmen roll 2d10 adding 4 and get a 10. The Hormagaunts roll 3d10 (using an extra 1d10 than the Guardsmen for being more powerful) and add 3 getting 19. The difference of 9 is then removed from the Guardsmen’s Magnitude as the Hormagaunts tear through their ranks.
+
+#### Hordes on the Table Top (DW)
+
+Because Hordes are in essence a mob or group of many foes, it can be tricky representing them with counters of figures if you use these in your games. Presented here are a couple of ways the GM can represent a Horde on the table top:
+
+- The first is with a number of figures equal to the Horde’s Magnitude all grouped together into a mob; so that they are all occupying adjoining squares or all their bases are touching. When the Horde takes damage, the GM can remove a figure so that the players have a clear representation of just how much of the Horde remains. It is important to remember though that such a Horde can represent a very large number of individuals and not just the figures on the table. To represent this, count characters as “in melee” with the Horde if they are within a number of inches (or squares) equal to twice the first digit of its size modifier, i.e., an Enormous Horde (+20 size modifier) would be able to make melee attacks (and have melee attacks made against it) against characters up to 4 inches or squares from its nearest model.
+- If the GM does not have enough figures or counters to represent the Horde, or does not want to use this many figures on the table top, he could instead use a single figure to represent the Horde, with a dice next to the figure’s base, indicating its current Magnitude. Of course, any Horde has a melee “footprint” much larger than that of a lone figure (or counter if you wish), and if the GM is using this method, he should consider any characters within a number of inches or squares equal to 5 times the Horde’s size modifier to be in melee with it. For example, an Enormous Horde (+20 size modifier) would be able to make melee attacks (and have melee attacks made against it) against characters up to 10 inches or squares from its model or counter.
+
+#### Endless Hordes (DW)
+
+In some cases, the GM may want to represent a truly vast Horde which the players cannot hope to defeat. All they can do is hold back the foe, and perhaps reduce their strength for a time before even more enemies arrive. This can be especially useful to represent such horrors as Tyranid swarms or planets with entirely hostile populations where the goal for the Kill-team is not to slay all their foes but survive long enough to complete their objectives. The GM should be sure to make the situation clear to the players when using Endless Hordes, being sure to describe the fact that there are far too many to kill and even more waiting to replace the enemies they can see. In the right circumstances, Endless Hordes can make for tense and exciting battles, as the Kill-team tries to hold out for precious minutes awaiting support, or fights its way to a target through a sea of enemy troops.
+
+To create an Endless Horde, the GM sets the Horde’s Magnitude as normal, depending on the amount of foes which can realistically get at the characters. This could range from as small as 20 or 30 in confined spaces such as a bunker or void ship, to 60+ in open cities or blasted battlefields. The Horde then fights normally using all the standard rules for Hordes governing its number of attacks and damage it can deal, with the two following exceptions:
+
+- Damage inflicted on the Horde only lasts for its following round, at the end of which it is restored to its starting Magnitude (even if it was reduced to 0 Magnitude) as fresh warriors rush in to fill its ranks.
+- Endless Hordes need never test morale and will never break or run away—there are just too many of them to be defeated by “a handful” of casualties.
+
+**Example:** The Kill-team is holding out in the ruins of an Imperial firebase against a Tau battlegroup numbered in its thousands, while they wait for an orbital barrage to even the odds. The GM decides that there are so many Fire Warriors in the Horde that it counts as Endless and assigns it a Magnitude of 60, given the ease at which they can bring their numbers to bear. In the players’ turn they manage to reduce the Fire Warrior Horde’s Magnitude to 45 with their attacks, so in the Fire Warrior’s turn it makes return attacks at this reduced Magnitude, working out attacks and damage based on a Magnitude of 45. At the end of its turn however it returns to a Magnitude of 60.
+
+#### Horde Traits in Deathwatch (DW)
+
+The Horde Traits presented here are designed to work alongside those from the Traits section of the Deathwatch rulebook. For completeness, the five Horde Traits in the rulebook fall into the following categories:
+
+- Trained Traits
+- Disciplined (Deathwatch page 130)
+- Fighting Withdrawal (Deathwatch page 132)
+- Fire Drill (Deathwatch page 132)
+- Wild Traits
+- Blood Soaked Tide (Deathwatch page 130)
+- Overwhelming (Deathwatch page 133)
+
+_Source: DW Mark of the Xenos, p. 131–134_
 
 ## Black Crusade
 

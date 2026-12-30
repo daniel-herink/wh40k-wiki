@@ -3,7 +3,7 @@ title: "Cohesion, Solo Mode and Squad Mode"
 slug: cohesion-and-modes
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -16,6 +16,8 @@ sources:
   - "dw/dw-corerulebook p221"
   - "dw/dw-living-errata-v1-1 p4"
   - "dw/dw-living-errata-v1-1 p9"
+  - "dw/dw-ritesofbattle p226"
+  - "dw/dw-ritesofbattle p227"
 ---
 
 # Cohesion, Solo Mode and Squad Mode
@@ -193,3 +195,63 @@ It is also possible for a Battle-Brother to join in on a Squad Mode ability that
 As may be apparent, it is possible for a Battle-Brother to use numerous Squad Mode abilities during a single combat. Within a single Kill-team there might also be several Squad Mode abilities being sustained at any one time, and players may wish to jump from one to the next as the tactical situation dictates. This is where the Status Mode sheet can be used to keep track of a Battle-Brother’s current Squad Mode ability and its effects. Players should either make a mark, or place a marker (such as a dice or coin) on their Status Mode sheet next to the Squad Mode ability they are using or benefiting from. This mark can then be moved as their ability changes or removed completely if the sheet is ‘flipped’ and they return to Solo Mode.
 
 _Source: DW Core Rulebook, p. 212–221_
+
+### Advanced Solo and Squad Mode (DW)
+
+In DEATHWATCH, a Space Marine’s Solo Mode abilities represent his Chapter’s individual strengths and advantages. When the Space Marine is part of his home Chapter, he and his Battle-Brothers function as part of a well-oiled war machine, able to work together smoothly regardless of the threat they face. In the Deathwatch, however, things are very different; that same Battle-Brother finds that his instincts and traditional means of battle can diverge greatly from those of the other Space Marines in his Kill-team. A Dark Angel, for example, would find it natural to hold his ground in the face of an enemy advance, whilst the Space Wolf ’s instincts are to leap forward into the fray. However, a Kill-team that serves together over a number of missions often becomes quite tightly-knit, able to learn and adapt to the unusual methods of their Battle-Brothers, no matter their origin. This section provides some additional guidelines and rules for handling Solo Mode and Squad Mode abilities in a DEATHWATCH campaign.
+
+#### Solo Mode Abilities (DW)
+
+Solo Mode abilities are either active or passive; an active Solo Mode ability is one that the player himself activates, usually by stating its use and applying the effects to his own actions. Passive Solo Mode abilities are those that simply function at all times (such as a Space Wolf ’s ability to see in the dark) or are triggered by the GM, usually when he asks for a particular Test to be made (such as an [Awareness](../skills/awareness-skill.md) Test) or other such interaction during the game. As noted on page 215 in the DEATHWACH Rulebook, a Space Marine in Solo Mode can use his Solo Mode abilities freely. When a Space Marine is in Squad Mode, however, he is setting aside his individuality in order to focus on the Kill-team as a whole. It is important to note that a Space Marine in Squad Mode can still use his Solo Mode abilities—there are two main things to keep in mind about doing so:
+
+- Passive Solo Mode abilities function as normal when in Squad Mode. The Space Marine has free use of them at all times.
+- Active Solo Mode abilities can be used when the Space Marine is in Squad Mode; it costs 1 Cohesion point to do so, as he is temporarily focusing more on his own individual nature.
+
+**Table 5–7: Solo Mode Ability Types**
+
+| Solo Mode Ability | Type |
+|---|---|
+| Burst of Speed | Active |
+| Emperor’s Grace | Active |
+| Extreme Endurance | Passive |
+| Feat of Strength | Active |
+| Mental Fortress | Passive |
+| Renewed Vigour | Active |
+| Righteous Zeal | Active |
+| Blood Frenzy | Active |
+| Stoic Defence | Active |
+| Wolf Senses | Passive |
+| Thunder’s Call | Active |
+| Favoured Son | Passive |
+| Siege Master | Active |
+
+#### Squad Mode Abilities (DW)
+
+A Kill-team operating in Squad Mode acts together, providing support to each Battle-Brother in the squad. The Leader of a Kill-team may select an Oath before the mission (see pages 228–229 in the Deathwatch Rulebook) that grants access to certain Squad Mode abilities. In addition, each Space Marine possesses Squad Mode abilities that are unique to his individual Chapter.
+
+##### Activating Squad Mode Abilities (DW)
+
+##### Fostering Teamwork (DW)
+
+If the GM wishes to emphasise teamwork in his DEATHWATCH campaign, he may choose to allow each Space Marine player character to begin the game with the Forging the Bond Talent. In addition, the GM should focus on situations that reward the player characters for working together by awarding them Cohesion points during the game. Overcoming differences, settling rivalries, and saving a Battle-Brother from a dark fate in the midst of battle are all excellent opportunities to give such an award. NO SQUAD MODE?
+
+The rules for Squad Mode are an additional layer that is entirely optional; DEATHWATCH functions without difficulty if the Space Marines remain in Solo Mode at all times. If the group prefers to play Deathwatch this way, the GM need only remember that some threats presented in DEATHWATCH (particularly Master-level adversaries) will need to be adjusted.
+
+Any member of the Kill-team may activate a Squad Mode ability— it does not have to be the Leader! When activating a Squad Mode ability, each ability has a listed Cohesion cost that must be paid from the Kill-team’s total Cohesion (see pages 211–212 in the Deathwatch Rulebook). Squad Mode abilities are divided into two broad categories; Sustained and Non-sustained:
+
+- When activating a Squad Mode ability that is Sustained, the Cohesion cost is only paid once per mission; after the cost has been paid, the Sustained ability may be freely used by any Battle-Brother in the Kill-team (provided he is in Squad Mode) for the duration of the mission.
+- When activating a Squad Mode ability that is not Sustained, the Cohesion is paid once per combat; after the cost has been paid, the Non-sustained ability may be freely used by any Battle-Brother in the Kill-team (provided he is in Squad Mode) for the duration of the combat. The cost must be paid again if a Battle-Brother wishes to activate the ability again in another combat.
+
+##### Evolving as a Kill-Team (DW)
+
+A Deathwatch Kill-team that serves together over a number of missions learns to overcome their differences, saving each other’s lives and working together to gain victory. At the GM’s discretion, a Space Marine may learn how to use and activate another Chapter’s Squad Mode Ability. To do so, the Space Marine should treat the Ability as an Elite Advance that costs 500 xp. Naturally, the Space Marine must learn the Chapter-specific ability from another Space Marine of that Chapter. It is important to note, however, that learning another Chapter’s way of battle is a high honour, granted only in extremely rare circumstances. A Space Marine wishing to take this Elite Advance should have a Renown of 40 or higher. In addition, a new Talent, Forging the Bond, is available to all Deathwatch Space Marines at Rank 2.
+
+##### New Talent: Forging the Bond (DW)
+
+Cost: 500 xp Prerequisites: Adeptus Astartes, Deathwatch The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team.
+
+- At Rank 1–3, the Space Marine may benefit from the Squad Mode abilities specific to any other Chapter. When members of the Kill-team activate a Chapter-specific Squad Mode ability, the activating Battle-Brother can choose to allow any Space Marines from a different Chapter possessing this Talent to benefit from the ability as well. If he chooses to do so, activating the Squad Mode ability costs an additional 3 Cohesion (total, not per Battle-Brother).
+- At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion.
+- At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion.
+
+_Source: DW Rites of Battle, p. 226–227_

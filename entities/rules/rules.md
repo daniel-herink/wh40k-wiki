@@ -43,6 +43,7 @@ sources:
 | [Mass Combat](mass-combat.md) | BC | narrative and formation methods, Combat Skill, Pivotal Events, Victory Points |
 | [Comrades in Combat](comrades.md) | OW | Comrades, cohesion and orders |
 | [Cohesion, Solo Mode and Squad Mode](cohesion-and-modes.md) | DW | Kill-team Cohesion and how the modes work |
+| [Heroic Legacies](heroic-legacies.md) | DW | Roles, Formations and Manoeuvres for an experienced Kill-team; eight packages |
 
 ## Social rules and investigation
 
@@ -61,6 +62,8 @@ sources:
 | [Contacts and Alter Egos](contacts-and-alter-egos.md) | DH1 | false identities; creating, buying, using and losing contacts |
 | [Resources (DH1)](resources-dh1.md) | DH1 | one-off help from shady people and places: Resource Tests, unwanted attention, the price, ready-made Resources |
 | [Minions](minions.md) | BC | creating, equipping, using, improving and replacing Minions; Horde Minions; Superior Minions |
+| [Followers](followers.md) | DW | background and frontline followers, creating, improving and replacing them |
+| [Support Assets](support-assets.md) | DW | Navy, Guard, Inquisition and Astartes support, bought with Requisition; the assets of the three salients |
 | [Reinforcement Characters](reinforcement-characters.md) | DH2 | calling in powerful allies |
 
 ## Standing and acquisition
@@ -72,6 +75,7 @@ sources:
 | [Criminal Reputation](criminal-reputation.md) | RT | five reputations and their Achievement Points, consequences of crimes, wanted criminals and Acquisition |
 | [Profit Factor and Acquisition](profit-factor-and-acquisition.md) | RT | Profit Factor, Acquisition and Upkeep Tests, Influence |
 | [Requisition](requisition.md) | DW, DH2 | Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2) |
+| [Renown and Honours](renown-and-honours.md) | DW | earning, losing and using Renown; the 12 Honours and new ones |
 | [Logistics](logistics.md) | OW | Logistics Rating and Tests |
 | [Availability, Craftsmanship and Money](availability.md) | DH1, RT, BC | finding goods, how long it takes, what craftsmanship costs, income and currencies, passage on a ship |
 
@@ -80,6 +84,7 @@ sources:
 | Page | Game lines | Contents |
 |---|---|---|
 | [Missions](missions.md) | DW | briefings, oaths, objectives, complications, Requisition, Renown and other rewards |
+| [Oaths](oaths.md) | DW | Oaths of the salients and of the Dead Cabal; a list of all Oaths |
 | [Endeavours](endeavours.md) | RT | Endeavours, Achievement Points and Misfortunes |
 | [Meta and Background Endeavours](background-endeavours.md) | RT | Endeavours that span a campaign; Endeavours left to subordinates |
 | [Ready-Made Endeavours](ready-made-endeavours.md) | RT | a Meta Endeavour, criminal Endeavours, Endeavours and components for factions of the Expanse, Labours of Faith |

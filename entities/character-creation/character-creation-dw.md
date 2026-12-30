@@ -18,6 +18,7 @@ sources:
   - "dw/dw-corerulebook p31"
   - "dw/dw-corerulebook p32"
   - "dw/dw-corerulebook p35"
+  - "dw/dw-corerulebook p37"
 ---
 
 # Character Creation (DW)
@@ -169,6 +170,43 @@ Once you have chosen your Space Marine’s home Chapter, the next step is to sel
 
 _Source: DW Core Rulebook, p. 27_
 
+## Space Marine Abilities
+
+All Space Marines go through a period of hypno-indoctrination and training that provides them with an array of special skills and abilities. To represent this hypno-indoctrination in the game, Space Marine characters begin play with the following Skills, Talents, and Traits. Note that many of the starting Traits are provided from the list of Implant game rules listed below. The Space Marine does not need to meet the prerequisites (if any) for these starting Skills and Talents. Starting Skills are considered Trained Skills (either Advanced or Basic depending on the Skill).
+
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Ciphers](../skills/ciphers-skill.md) (Chapter Runes), [Climb](../skills/climb-skill.md), [Dodge](../skills/dodge-skill.md), [Common Lore](../skills/common-lore-skill.md) (Adeptus Astartes, Imperium, War), [Concealment](../skills/concealment-skill.md), [Drive](../skills/drive-skill.md) (Ground Vehicles), [Intimidate](../skills/intimidate-skill.md), [Literacy](../skills/literacy-skill.md), [Navigation](../skills/navigation-skill.md) (Surface), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Codex Astartes), [Silent Move](../skills/silent-move-skill.md), [Speak Language](../skills/speak-language-skill.md) (High Gothic, Low Gothic), [Tactics](../skills/tactics-skill.md) (Choose one), [Tracking](../skills/tracking-skill.md).
+
+**Starting Talents:** Ambidextrous, Astartes Weapons Training, Bulging Biceps, Heightened Senses (Hearing, Sight), Killing Strike, Nerves of Steel, Quick Draw, Resistance (Psychic Powers), True Grit, Unarmed Master.
+
+**Starting Traits:** Unnatural Strength (x2), Unnatural Toughness (x2).
+
+### Deathwatch Hypno-Conditioning
+
+All Space Marine characters in DEATHWATCH begin with Common Lore (Deathwatch) and Forbidden Lore (Xenos) as a trained Advanced Skill.
+
+### Deathwatch Training
+
+All Space Marine characters in DEATHWATCH have received extensive training to battle the alien enemies of Man. Deathwatch Space Marine characters gain the Deathwatch Training Talent.
+
+### Space Marine Implants Game Rules
+
+Space Marines have a series of special organs and modifications implanted into their bodies. Page 16 describes each implant and its function, but the following section describes the in-game effects of each upon the Space Marine character. The Traits and Talents provided by these implants have already been taken into effect and are listed in the Space Marine’s starting Talents and Traits above.
+
+- Secondary Heart: This organ has no in-game effect besides contributing to the Space Marine’s Unnatural Strength and Toughness Traits.
+- **Ossmodula:** This implant, in conjunction with several others, grants the Space Marine the Unnatural Toughness (x2) Trait.
+- **Biscopea:** This implant, in conjunction with several others, grants the Space Marine the Unnatural Strength (x2) Trait.
+- **Haemastamen:** This organ has no in-game effect besides contributing to the Space Marine’s Unnatural Strength and Toughness Traits.
+- Larraman’s Organ: Space Marines do not normally suffer from [Blood Loss](../rules/injury-and-healing.md#blood-loss-dw) (see page 260). In addition, the Space Marine gains the True Grit Talent. However, attacks with the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality (see page 136) may still inflict Blood Loss as normal.
+- Catalepsean Node: A Space Marine suffers no penalties to Perception-based Tests (such as Awareness) when awake for long periods of time.
+- **Preomnor:** The Space Marine gains a +20 bonus to any Toughness Test against ingested poisons.
+- **Omophagea:** By devouring a portion of an enemy, a Space Marine can gain access to certain information (such as the whereabouts of a cult’s hidden lair, access codes, and so forth). The information he can access is at the GM’s discretion, keeping in mind what may have been known by the enemy in the first place. In addition, a Space Marine can temporarily gain access to a Skill or Skill Group (such as Pilot, Lore, Ciphers, and so forth) that he did not already possess. The Skills he may gain are at the GM’s discretion, depending on the Skills originally possessed by the enemy. The Space Marine may access this acquired Skill or Skill Group as an untrained Basic Skill for a number of hours equal to his Intelligence Bonus. After this time, the information begins to fade and the Skill is no longer useable by the Space Marine (until he devours another portion of an enemy, of course).
+- Multi-lung: The Space Marine may re-roll any failed Toughness Tests for drowning or asphyxiation (see page 261). In addition, the Space Marine gains a +30 bonus to Toughness Tests made to resist the effects of gases, and may re-roll failed results. The Space Marine may also breathe water through his multi-lung.
+- **Occulobe:** This implants grants the Space Marine the Heightened Senses (Sight) Talent.
+- Lyman’s Ear: This implant grants the Space Marine the Heightened Senses (Hearing) Talent.
+- Sus-an Membrane: The Space Marine may voluntarily enter a form of suspended animation. To do so, the Space Marine must meditate for 1d5 Rounds. This organ also automatically activates if the Space Marine is knocked unconscious by [Critical Damage](../rules/critical-damage.md). While in suspended animation, the Space Marine’s wounds will not deteriorate or heal. It requires chemical therapy, auto-suggestion techniques, and a successful Hard (–20) [Medicae](../skills/medicae-skill.md) Test to revive a Space Marine in suspended animation.
+
+_Source: DW Core Rulebook, p. 37_
+
 ## Stage 4: Movement, Wounds, Fate, and Experience Points
 
 Once you have determined your Speciality, your next step is to note down your character’s Movement, Fate Points, and Wounds on your character sheet. Finally, you spend your 1,000 starting Experience Points by referencing the appropriate Rank Advances in Chapter II: Specialities before moving on to the next Stage.
@@ -255,6 +293,8 @@ The tables of Pasts are on the pages of the Chapters: [Black Templars](../chapte
 ### Power Armour History
 
 Once you have determined an event in your past, you can move on to the next step: determining any particular quirks of your Space Marine’s power armour—a suit of ancient armour that enhances the Space Marine’s already impressive musculature and senses. To a Space Marine, his power armour is a sacred piece of gear with its own history and legend. Most power armour is quite old and has had numerous wearers before its current owner, and the war spirit of such armour tends to acquire certain unique characteristics that set it aside from the rest. To determine your power armour’s history or quirks, roll on Table 5–12: Power Armour Histories and Quirks on page 162.
+
+The table, three further ones and the Marks of armour are on [Power Armour History](../armour/power-armour-history.md).
 
 ### Nature
 

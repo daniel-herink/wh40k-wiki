@@ -438,7 +438,7 @@ def extra_rules(slug, raw_dir, meta, data):
     return body, list(dict.fromkeys(src))
 
 
-def with_sources(path, src):
+def with_sources(path, src, line="rt"):
     """Name the books of an addition in the front matter; add the line where the page has it not."""
     t = path.read_text()
     head, rest = t.split("\n---\n", 1)
@@ -447,10 +447,10 @@ def with_sources(path, src):
     order = list(LINE_NAMES)
     m = re.search(r"(?m)^lines: \[(.*)\]$", head)
     lines = [x.strip() for x in m[1].split(",")]
-    if "rt" not in lines:
-        lines = sorted([*lines, "rt"], key=order.index)
+    if line not in lines:
+        lines = sorted([*lines, line], key=order.index)
         head = head.replace(m[0], f"lines: [{', '.join(lines)}]")
-        head = re.sub(r"(?m)^(tags: \[.*)\]$", r"\1, line-rt]", head)
+        head = re.sub(r"(?m)^(tags: \[.*)\]$", rf"\1, line-{line}]", head)
     write_page(path, head + "\n---\n" + rest)
 
 

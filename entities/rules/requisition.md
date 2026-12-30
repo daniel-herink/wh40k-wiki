@@ -3,7 +3,7 @@ title: "Requisition"
 slug: requisition
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dw, dh2]
 tags: [rules, line-dw, line-dh2]
 sources:
@@ -13,6 +13,8 @@ sources:
   - "dh2/dh2-core-rulebook p141"
   - "dh2/dh2-core-rulebook p142"
   - "dh2/dh2-core-rulebook p143"
+  - "dw/dw-ritesofbattle p213"
+  - "dw/dw-ritesofbattle p214"
 ---
 
 # Requisition
@@ -74,6 +76,41 @@ Within the Imperium, the quality of goods and services varies widely, from handc
 | Common to Master | x 2 | Distinguished |
 
 _Source: DW Core Rulebook, p. 139–141_
+
+### Requisition in Missions (DW)
+
+Battle-Brothers do not hoard wealth or quibble over coin in the manner of lesser men. Instead, all their tools of war are provided for them by the Deathwatch and assigned at the start of each of their Missions. However, even the vast weapons vaults of the Imperium and armouries of the Adeptus Astartes are not limitless and the resources granted the Battle-Brothers for their mission determine the quantity of their gear, the quality of their support, and the extent to which their action is given priority over others. All of these aspects are known as Requisition, the method by which the players acquire weapons and equipment for themselves, drawing them from the Adeptus Astartes armoury depending on the needs of their mission (For details on assigning Requisition and its uses in acquiring weapons and equipment, see Chapter V: Armoury in the Deathwatch Rulebook). However, Requisition can be used by Battle-Brothers not just for gaining these basic tools for war but also for other kinds of weapons and support, such as the aid of other Imperial formations, additional intelligence, or even potent allies and retainers. Requisition can also be used in different ways and Battle-Brothers can store up their resources to be used during their mission, or the GM can award them special kinds of Requisition which can be used multiple times or which boosts their normal allotment with the strength of the their Renown. This section details both these additional methods of using Requisition and the things the players can use it for as well as different ways in which the GM can handle Requisition depending on the nature of the resources at the Kill-team’s disposal and the type of mission they may have undertaken.
+
+#### Missions and Assigning Requisition (DW)
+
+Requisition is closely tied to Missions and the difficulty of the Mission and its number of its Objectives directly influences the amount of Requisition the players are given to select their weapons and equipment (See Mission and Requisition on page 273 in the Deathwatch Rulebook). However, the GM ultimately decides how many Requisition points are available to the Kill-team and can adjust this total as he see fit, either reducing it to represent shortages in supply or logistical problems or increasing it to reflect an influx of material for the Imperial forces in that sector or perhaps as the precursor to a ‘big push.’ As a guideline, the GM should try not to reduce or increase the player’s combined Requisition by more than 50% either way, even in the most extreme circumstances, simply because the Deathwatch will always have some resources for its Kill-teams, though also have faith in them to complete their given tasks without the need for excessive support or aid. The GM should also remember that Battle-Brothers always have certain items of gear (such as their favoured weapons and power armour) regardless of the Requisition situation or any other shortages their combat zone might be experiencing.
+
+#### Boosting Requisition (DW)
+
+The Deathwatch assigns resources to its Kill-teams based on countless factors, such as the perceived level of threat they must face, the influence and recommendations of the Inquisition, and most importantly, the available material at their disposal. Of course, not all of these factors are beyond the control of the Battle-Brothers, and not all Kill-teams are considered equal in the eyes of the Watch-Captains. The GM may allow players to boost their Requisition by using their reputation and standing within the Deathwatch to acquire more resources for their mission. Each player may choose to have his Battle-Brother sacrifice some of his Renown (reducing its degree by one level, i.e., Distinguished to Respected) and gain an additional 1d10 times Rank in Requisition points to spend during the Requisition step of Mission preparation. These points only apply to the Battle-Brother’s own personal gear and equipment and cannot be used to purchase Imperial Assets or be saved and added to Reserve Requisition.
+
+**Example:** Nick’s Rank 4 Battle-Brother Tarius has been allocated 70 Requisition points for an upcoming mission. He decides that he would rather go for quantity over quality and so chooses to reduce his Renown to get a boost. Nick’s character has a Renown of 37, which means he is ‘Respected.’ However, by choosing to sacrifice a level of his Renown he drops to ‘Initiated.’ This doesn’t actually reduce his Renown score in any way, it simply means for the purposes of this Mission he will only be able to Requisition gear available to an Initiated character. He then gets a boost; rolling 1d10, getting a score of 7, and multiplying it by his Rank of 4 for a total of 28. Finally he adds this to his existing Requisition of 70 for a total of 98.
+
+#### Reserve Requisition (DW)
+
+Not all of the resources a Kill-team will be given are simply weapons and gear from the Deathwatch armoury, and some represent the aid of other Imperial forces, additional methods of insertion and extractions, or even the support of rare personal such as psykers and skilled tacticians. Some resources are even more broad than these and can include such as Inquisitorial mandates, orbital intelligence gathering, or hidden lore pertinent to the Kill-team’s task. The Kill-team may not know ahead of time (or the resource may not be available during the mission preparation period) what they require. In these instances, the GM may allow the players to reserve some of their Requisition points for use during the course of the mission and not spend them straight away. This kind of Requisition is known as Reserve Requisition, and is made up of a pool of unspent points from all of the members of the Kill-team (Reserve Requisition is always represented as a communal pool rather than individual totals for each Battle-Brother). This pool can then be spent on Imperial Assets (see below) during the course of the mission. Any Reserve Requisition not spent by the conclusion of the mission is lost.
+
+**Example:** Damien, Nick, and Andrew are embarking on a mission. Each of them receives 60 Requisition points to spend on acquiring additional weapons and gear. After choosing their equipment, Damien has 25 points left, Jim 15 and Andrew 10. They then combine these totals together to find their Reserve Requisition of 50.
+
+##### Regenerating Reserve Requisition (DW)
+
+Reserve Requisition also differs from normal Requisition points in that it can be regenerated during the course of the mission. This represents the Deathwatch, or the Kill-team’s other Imperial allies, assigning more resources to their efforts or taking a greater interest in their mission based on their successes. There are two ways in which this can work:
+
+- The GM can restore some of the players’ Reserve Requisition when they complete either a Primary or Secondary objective. This should only be the case, however, when completing an objective would somehow be immediately advantageous to the Imperium (such as breaching a gateway or clearing a landing zone and thus allowing an influx of fresh troops). As a guideline, each Primary Objective should restore 2d10+10 Requisition while each Secondary Objective should restore 1d10+5 Requisition. Finally, the GM decides if completing an objective is worth any restoration of Requisition.
+- The Kill-team can ‘cash in’ Kill Markers to restore some of their Reserve Requisition, reflecting the Kill-team changing priorities or switching their focus from one objective to another and taking advantage of any unused Imperial assets in the area. Only Kill Markers from uncompleted objectives can be used in this way, thus diminishing any effort already put into completing the objective. The player will recover 1 Requisition Point for every 2 Kill Markers spent in this way, so if the players decide to spend 50 Kill Markers from one of their uncompleted objectives, they restore 25 Requisition points to their Reserve Requisition pool. In both cases, Requisition recovered in this way cannot take the Kill-team’s reserve above its starting total (as measured when the Mission commenced), and all Reserve Requisition is still lost once the Mission has been completed.
+
+##### Requisition and Influence (DW)
+
+As a measure of resources, Requisition can be used by the Kill-team to buy favour or influence from NPCs and allied organisations. In effect, the players are using some of their underlings or some of the material set aside for them to bribe, threaten and generally influence the actions of others. Players can spend Requisition (or Reserve Requisition) using the rules for Renown and Influence (see page 202). Requisition has no effect on Shock and Awe (since this is a personal measure of a Battle-Brother’s reputation) but can be used for either Favours and Boons or Strength and Support. In both of these cases, each full 20 points of Requisition spent count as a degree of Renown for the purposes of determining their effect. Benefits gained from using Requisition in this manner apply to the entire Kill-team and not just the Battle-Brother spending the points.
+
+**Example:** Andrew wants to use some of his Requisition to influence an Imperial Navy Fleet Captain and use his aid to help complete one of his Mission objective. Choosing Favour and Boons, Andrew spends 40 Requisition Points on influence which counts as the equivalent of sacrificing two degrees of Renown. This means that he then gains 2d10+10 Kill Markers to apply one of his Mission objectives.
+
+_Source: DW Rites of Battle, p. 213–214_
 
 ## Dark Heresy (2nd ed.)
 

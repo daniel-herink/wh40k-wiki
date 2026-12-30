@@ -18,7 +18,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [General Rules](rules/rules.md) | 40 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
+| [General Rules](rules/rules.md) | 45 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
 | [Psychic Rules](psychic-rules/psychic-rules.md) | 8 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
 | [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
@@ -73,7 +73,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 |---|---|---|
 | [Weapons](weapons/) | 1142 | every weapon |
 | [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
-| [Armour](armour/) | 178 | every armour |
+| [Armour](armour/) | 179 | every armour |
 | [Force Fields](force-fields/) | 32 | every force field |
 | [Gear](gear/) | 12 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 185 | every vehicle |

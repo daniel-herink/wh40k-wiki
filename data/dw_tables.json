@@ -1,0 +1,1212 @@
+{
+ "dw-ritesofbattle 3-11": {
+  "page": 154,
+  "title": "Battle Scars",
+  "head": [
+   "d10 Roll",
+   "History Result"
+  ],
+  "rows": [
+   [
+    "1–2",
+    "**Blood of the Enemy:** In a long ago battle this suit was drenched with gore, as its wearer carved through rank after rank of the enemy. Despite many attempts, the blood seemingly refuses to wash off, leaving dark streaks and spatter patterns all across the armour plates. Any foe that witnesses these marks is left in no doubt of his fate. The wearer gains the Fear (1) Trait against his enemies (or increases his Fear Rating by 1 if he already has one)."
+   ],
+   [
+    "3",
+    "**Trophies of Battle:** During some terrible battle, the wearer of this suit fought a xenomorph with claws strong enough to slice right into the armour plating. Perhaps the bonded ceramite proved its worth, or perhaps those talons pieced through into the flesh of the occupant. Either way, the claws were snapped or cleaved off, and remain embedded in the armour to this day. The Machine Spirit seems especially focussed and determined when facing that same class of xenos, providing the wearer a +5 Ballistic Skill bonus when targeting the relevant type of alien."
+   ],
+   [
+    "4",
+    "**Blood of a Battle-Brother:** The blood of a squad-mate is upon this suit of power armour. Its wearer was standing side by side with his comrade, but failed to save him. Perhaps there was nothing to be done, or perhaps the wearer was negligent, distracted by his zeal for battle. Whatever the truth, the suit and its latest wearer make every effort to atone. Add 1 to the Kill-team’s base Cohesion."
+   ],
+   [
+    "5–6",
+    "**Blood of Those Who Came Before:** This suit is stained forever on its inside surfaces by the blood of its previous occupants. For some reason a tradition has developed that the life-fluids spilt when the wearer of this suit is killed should not be cleaned away. Rather they are left as a harsh and visceral reminder of a Space Marine’s ultimate duty, one that steels his mind against the threat of death. The wearer gains a +10 bonus to Pinning tests."
+   ],
+   [
+    "7–9",
+    "**Battered by War:** It is obvious that this suit has seen countless warzones, for its surface is pockmarked with bullet impacts, damage from energy blasts and the dents of enemy blows. Not a single part is smooth or unscratched. None that witness this suit are left in any doubt that it is a weapon or war. The wearer gains +10 to Intimidate test, but –5 to Charm tests."
+   ],
+   [
+    "9–10",
+    "**Pristine Condition:** This suit of armour is gleaming and untarnished by the rigours of war. It has been meticulously repaired and anointed by its wearers and diligent Techmarines, and the Machine Spirit seems to thrive in the armour’s perfection, becoming truculent and uncooperative if that perfection is marred. From the outset of each mission, this suit provides +1 AP to all locations up until the wearer suffers any injury, or becomes dirty in any other way (such as wading through a swamp). This benefit is then replaced with a –3 Initiative penalty, until the armour can be repaired and cleaned."
+   ]
+  ],
+  "notes": [
+   "The book prints 7–9 and 9–10; a 9 fits both rows."
+  ]
+ },
+ "dw-ritesofbattle 3-12": {
+  "page": 155,
+  "title": "Legends of War",
+  "head": [
+   "d10 Roll",
+   "History Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Warp Taint:** At some time in its history this suit was exposed to the raw stuff of the Warp. Perhaps its wearer was fighting at a Warp Rift, completed a mission inside the Hadex Anomaly, or was onboard a vessel navigating the Immaterium during some kind of accident. Whatever the case, the event has had a strange effect on the armour. The occupant permanently gains +10 Corruption Points, but also receives a +10 bonus to Fear tests."
+   ],
+   [
+    "2",
+    "**A Hero’s Shame:** In the history of this armour, it was worn by a mighty Captain who led his Company in a crucial battle. For some reason, however, the Captain failed in his duty and the battle was lost, along with many brother Space Marines. Subsequent wearers have fought hard to prove that this was an isolated case, but none have ever become great leaders. The wearer gains +5 Weapon Skill and +5 Ballistic Skill, but suffers a –10 penalty to Command tests."
+   ],
+   [
+    "3–4",
+    "**The Emperor’s Finest:** The wearers of this suit have time and again shone out as magnificent examples of the Adeptus Astartes—holding breaches, saving commanding officers from certain doom and eliminating enemy leaders to single-handedly win glorious victories. The current occupant has a lot to live up to! He gains a +5 bonus to Pinning tests, Fear tests and Command Tests."
+   ],
+   [
+    "5",
+    "**Undefeated:** Through an incredible series of fortuitous events, the fickle hand of fate and of course a lot of hard fighting, no previous wearer of this armour has ever suffered a major defeat. As a result, they have been bold and fearless, if not a little overconfident. The wearer gains a +10 bonus to Pinning tests and Fear tests, but reduces the Kill-team’s base Cohesion by 1. Every time the occupant retreats for any reason, the +10 bonus (not the Cohesion penalty) is permanently reduced by 1."
+   ],
+   [
+    "6–7",
+    "**Last Survivor:** A previous wearer of this suit was involved in a terrible battle that saw every other member of his squad wiped out. Perhaps he fought his way clear, perhaps he was left for dead, or perhaps it was just dumb luck. Either way, fate played a hand that day, and has continued to smile upon the subsequent occupants of the armour too. The wearer gains an extra Fate Point at the beginning of every mission. It is lost again at the end of the mission if it has not been used."
+   ],
+   [
+    "8–9",
+    "**A Hero’s Spirit:** This armour was once worn by a Space Marine hero of great legend. Following his eventual fall, something of his valorous spirit seemed to remain within the armour. It is said to guide the arm of later occupants and occasionally seems to take control—the wearers claiming to have been in a trance. While in Solo Mode, the wearer may choose to gain bonuses of +15 Weapon Skill, +15 Ballistic Skill and become immune to Fear and Pinning for the duration of the combat. He may not enter Squad Mode during this time, and after the combat is over gains 3d10 Insanity Points."
+   ],
+   [
+    "10",
+    "**Unknown Provenance:** All records of the history of this suit have been lost, the honours or misdeeds of its wearers a mystery. In fact the Machine Spirit seems to behave differently from one mission to the next. Roll a d5 at the start of each mission to determine how the Machine Spirit will behave. 1: +5 Ballistic Skill, 2: +5 Weapon Skill, 3: +5 Strength, 4: +10 to Pinning Tests, 5: –10 Agility."
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 3-13": {
+  "page": 156,
+  "title": "Skill of the Artificer",
+  "head": [
+   "d10 Roll",
+   "History Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Destroyed and Rebuilt:** This suit of armour was completely blown apart by enemy ordnance (along with its occupant), but the shattered, gore-stained pieces were collected and returned to the Chapter forges. There they were painstakingly reassembled by the Artificers, and eventually re-made into a fully functioning suit. The rebuilt armour has weak points in some areas but is actually stronger in others. Roll a d10 for each target location. On a result of 1–3 that location has one less AP than normal. On a 8–10, it has one more AP than normal."
+   ],
+   [
+    "2",
+    "**Cannibalised:** This armour has been crafted using sections and parts from a variety of different sources, and incorporates pieces of more than one Mark of power armour, skilfully engineered into one suit. Choose two locations, then roll d5+3 for each target location (roll once for each leg and each arm) and refer to Table 3–9 to determine which Mark of armour forms the majority of that location (giving you its AP). For example, a roll of 1 for a leg would indicate Mk4 greaves with AP 7. All other rules remain as for the original Mark rolled up on Table 3–9."
+   ],
+   [
+    "3",
+    "**Mk8 Elements:** A section of this suit has been replaced with parts from a rare suit of Mk8 “Errant” armour. Roll a d10: On a 1–5 it is chest plating, providing AP 11 to the body. On a 6–10 it is a gorget, giving the chance to deflect shots as described on page 151. Note that helmets of other Marks will have been adapted to fit the gorget or are simply missing (randomly determine which). Note that there is no way to adapt a Mk6 “Corvus” helmet."
+   ],
+   [
+    "4",
+    "**Mk7 Elements:** A section of this suit has at some time been replaced with parts from a suit of Mk7 “Aquila” armour. Roll a d10: On a 1–5 it is an Aquila chest plate, providing AP 10 to the body. On a 6–10 it is a helmet, providing AP 8 to the head."
+   ],
+   [
+    "5",
+    "**Mk6 Elements:** A section of this suit has been replaced with parts from a suit of Mk6 “Corvus” armour. Roll a d10: On a 1–5 it is leg armour (randomly determine which leg), providing AP 8 to that location and a +5 Agility bonus. On a 6–10 it is a helmet, providing AP 8 to the head and improved Mk6 Bio-monitors (see page 151)."
+   ],
+   [
+    "6",
+    "**Mk5 Elements:** A section of this suit has at some point been replaced with parts of Mk5 “Heresy” armour. Roll a d10: On a 1–5 it is a shoulder pad (randomly determine which arm), providing AP 8 to that location. On a 6–10 it is a helmet, providing AP 8 to the head and Mark 5 Auto-senses (see page 151). Either piece provides a +5 Fellowship bonus in any dealings with other Space Marines."
+   ],
+   [
+    "7*",
+    "**Gauntlets of Xirion:** This suit’s armoured gloves have been replaced with a unique pair of Mk4 gauntlets (with AP 7). They are said to have been worn by one of the Space Marines in the army that fought furthest away from Terra than any other in history—the ultimate reach of the Imperium, now long lost to aliens and warp storms. There is some disagreement among the Adeptus Astartes as to which Legion actually holds this honour, but it is good-natured for the most part. Regardless, the wearer is filled with all the potential and valour of the Imperium Maxima. He gains a +10 Weapon Skill bonus, plus a +5 Fellowship bonus when dealing with anyone loyal to the Imperium of Man."
+   ],
+   [
+    "8*",
+    "**Pauldrons of Fury:** The shoulder pads of this power armour have been removed and in their place, those from a Mk4 suit have been attached. Though their construction is less effective than later types, they seem to imbue the wearer with righteous fire and great strength in his arm. This suit has AP 7 on the arms and grants the occupant a +10 Strength bonus."
+   ],
+   [
+    "9*",
+    "**The Iron Greaves:** An ancient pair of particularly heavy, Mk3 greaves has been worked into the leg armour of this suit. They are surely witness to some of the hardest fighting of the Great Crusade, for the evidence of blast impacts is still visible on the ancient metal. The feeling for the occupant of the power armour is that of being an immoveable bulwark, solid and unshakeable as a stone statue. The suit grants +1 AP against attacks to the front of the legs as well as +10 to Pinning Tests. However, the wearer incurs a –10 penalty to Agility."
+   ],
+   [
+    "10*",
+    "**Helm of Mordicus:** This suit has been modified with the addition of a rare Mk2 helmet, dating from the very outset of the Great Crusade. Its Machine Spirit is a veteran indeed. Such a prized relic commands much respect and authority among the Adeptus Astartes. This helmet provides AP 7 to the head and Mk2 Auto-senses. It also grants +5 Ballistic Skill, +10 to Command Tests and +5 Fellowship when dealing with other Space Marines."
+   ]
+  ],
+  "notes": [
+   "\\* Results 7–10 are really just examples of power armour suits that have unique elements crafted into them. Players should feel free to come up with different names. You could even change the details entirely and ask your GM to devise suitable rules along similar lines to those here."
+  ]
+ },
+ "dw-ritesofbattle 4-3": {
+  "page": 189,
+  "title": "Titan Critical Hit Chart",
+  "head": [
+   "d10 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–3",
+    "**Disrupting Blow:** One of the Titan’s crew is momentarily stunned by the impact of a particularly jarring hit. That crewman (determined by the GM) must make a Routine (+10) Toughness Test or be stunned for 2 Rounds. If at least half the Titan’s Command Crew are stunned, 1 weapon may not fire. Shooting from the Titan takes a non-cumulative –10 penalty during the next round. If the Titan has a gunnery commander and a Princeps, the gunnery commander is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffers the effects."
+   ],
+   [
+    "4",
+    "**Hammer Blow:** The Titan’s pilot or steersman is momentarily shaken by a direct hit that barely fails to penetrate the armour. He must make a Routine (+10) Toughness Test or be stunned for 1d5 rounds. If the Titan has both a steersman and a Princeps, the steersman is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffers the effects."
+   ],
+   [
+    "5",
+    "**Weapon Damaged:** A randomly selected weapon on the Titan is hit by the full effects of the blast. However, Titan weapons are notoriously resilient. Roll 1d10, on a 7 or higher the weapon is damaged to the point where it may not fire until repaired (outside the course of the battle). On any other result, the weapon simply may not fire during the next Round."
+   ],
+   [
+    "6–7",
+    "**Drive Damaged:** The Titan’s motive engines are damaged, slowing it to a limping gait. Reduce the Titan’s Tactical speed by 1d10 (and cruising speed by one quarter the original speed). If this brings either speed to zero, the Titan is immobilised and cannot move until repaired (outside the course of the battle)."
+   ],
+   [
+    "8–9",
+    "**Penetrating Hit:** A powerful shot burns through the Titan’s armour. Reduce the armour on the Titan’s facing that took the hit by one quarter the original value. In addition, roll a d100. On a result of 20 or less, 1d5 crewmembers are hit (a lucky strike to the command chamber or drive chamber). If hit, the crewmember takes 2d10 damage from flying shards of metal."
+   ],
+   [
+    "10",
+    "**Fire!:** A plasma conduit ruptures or fuel reserves ignite. The crew has 1d5 rounds before they begin Suffocating, and 1d5+5 rounds before the fire reaches the command compartment, and they must make a Challenging (+0) Agility Test or catch on fire each round. Using the machine’s integral fire-suppression equipment and shutting off damaged components requires the crew to not take any actions for one round while making a Difficult (–10) Tech-Use Test. This Test may be attempted multiple times."
+   ],
+   [
+    "11",
+    "**Structural Loss:** Devastating blows cause cascading destruction throughout the Titan as machinery tears itself apart under the strain. The Titan takes 2d10 additional Structural Integrity damage, which may well lead to..."
+   ],
+   [
+    "12+",
+    "**Destroyed:** The Titan is destroyed by the force of the attack. Roll 1d10, with a result of 1–6 indicating Corpse of the God Machine and 7-10 indicating an Apocalyptic Explosion!"
+   ]
+  ],
+  "notes": [
+   "**Corpse of the God Machine:** The Titan’s reactor flickers and dies, and the dead corpse either freezes in place or topples forward, potentially crushing those who attacked it. The Titan is effectively destroyed, and cannot be repaired save through centuries of work in a Forge world.",
+   "**Apocalyptic Explosion!:** The containment of the Titan’s plasma reactor breaches, resulting in a horrific explosion. Roll 2d10 and multiply the result by 10. This is the blast zone. Everything within the blast zone takes 5d10+10 E damage, with a Pen of 10 (roll once for everyone). Reduce the rolled damage result by 2 for every full 10 metres the target is from the exploding Titan. Where the Titan once stood are only a few charred pieces and a giant crater plated in molten glass."
+  ]
+ },
+ "dw-ritesofbattle 3-9": {
+  "page": 153,
+  "title": "Standard Issue Power Armour Marks",
+  "head": [
+   "Dice Roll",
+   "Armour Mark"
+  ],
+  "rows": [
+   [
+    "1",
+    "4 “Maximus”"
+   ],
+   [
+    "2",
+    "5 “Heresy”"
+   ],
+   [
+    "3–5",
+    "6 “Corvus”"
+   ],
+   [
+    "6–9",
+    "7 “Aquila”"
+   ],
+   [
+    "10",
+    "8 “Errant”"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 3-10": {
+  "page": 154,
+  "title": "Choosing a History Table",
+  "head": [
+   "d5 Roll",
+   "History Table"
+  ],
+  "rows": [
+   [
+    "1",
+    "[Power Armour History](#power-armour-history-dw) (Table 5–12)"
+   ],
+   [
+    "2",
+    "Battle Scars (Table 3–11)"
+   ],
+   [
+    "3",
+    "Legends of War (Table 3–12)"
+   ],
+   [
+    "4",
+    "Skill of the Artificer (Table 3–13)"
+   ],
+   [
+    "5",
+    "Choose any table."
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-1": {
+  "page": 202,
+  "title": "Renown Rewards",
+  "head": [
+   "Action",
+   "Renown Reward"
+  ],
+  "rows": [
+   [
+    "The Battle-Brother has kept his word even though it was at great cost to himself or placed him in extreme danger (more than ordinary combat would)",
+    "+1 to +3: Depending on the difficulty involved"
+   ],
+   [
+    "The Battle-Brother suffered a terrible wound (such as critical damage) to save a fellow Battle-Brother from death",
+    "+2"
+   ],
+   [
+    "The Battle-Brother defeated a numerically superior foe without firing a single shot or landing a single blow, cowing them with his mere presence and forcing them to either surrender or run away in fear",
+    "+1 to +3: Depending on the size of enemy force, their level of skill and their level of aggression toward the Battle-Brother"
+   ],
+   [
+    "While mortally wounded (suffering from critical damage) the Battle-Brother single-handedly saved the rest of his Kill-team from almost certain destruction",
+    "+5"
+   ],
+   [
+    "The Battle-Brother honoured his own Chapter by bringing glory to their name even while in the service of the Deathwatch",
+    "+1"
+   ],
+   [
+    "When faced with an inferior foe the Battle-Brother fought them without the aid of his best weapons, favouring chainsword over boltgun or even using his bare hands to give them the semblance of a fighting chance",
+    "+1 to +3: Depending on how deadly the foe was and how difficult it was to face them with only melee weapons or bare hands"
+   ],
+   [
+    "In the aftermath of a mission the Battle-Brother gave up any trophies he had won to be sacrificed to the glory of the Emperor and as a mark of his respect and honour for the Master of Mankind",
+    "+1: It is up to the GM to decide if the trophies offered up in this way are to the Emperor’s liking and worth a Renown reward"
+   ],
+   [
+    "The Battle-Brother settles a dispute between rival Battle-Brothers (or their Chapters) peacefully and to the satisfaction of all the members of the Kill-team",
+    "+1"
+   ],
+   [
+    "The Battle-Brother chooses to embark on a mission with a very low chance of success, perhaps forsaking support by going in well ahead of any other Imperial forces or into a zone of immense hostility",
+    "+1: Only if it is the actions of the Battle-Brother (or his Kill-team) which convince the Deathwatch to deploy them on such a dangerous mission"
+   ],
+   [
+    "While on a mission the Battle-Brother chooses not to use a powerful ally or Imperial asset in favour of completing his task with only the aid of his Kill-team despite the odds",
+    "+1 to +3: Depending on the power of the asset or ally not used and how much easier using it would have made completing the mission"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-2": {
+  "page": 203,
+  "title": "Renown Penalties",
+  "head": [
+   "Action",
+   "Renown Reduction"
+  ],
+  "rows": [
+   [
+    "The Battle-Brother betrays the confidence of a trusted ally, either on purpose or by accident",
+    "–1 to –3: Depending on how great the betrayal is and how important the ally is to the Kill-team"
+   ],
+   [
+    "The Battle-Brother fails to complete two missions in a row (i.e., fails to complete the mission’s primary objectives)",
+    "–2"
+   ],
+   [
+    "During the course of a mission the Battle-Brother’s actions lead either directly or inadvertently to the death of a fellow Space Marine",
+    "–1 to –3: Depending on how directly involved the Battle-Brother is and if they could have prevented it"
+   ],
+   [
+    "The Battle-Brother loses, destroys or brings shame to a relic of the Deathwatch while it is in his care",
+    "–1 to –3: Based on the value of the relic and whether it has been damaged, lost or destroyed"
+   ],
+   [
+    "When offered an Honour (see page 204) for service to his Chapter or the Deathwatch, the Space Marine turns it down",
+    "–1"
+   ],
+   [
+    "The Battle-Brother allows, either on purpose or by accident, a powerful xenos warrior to live when he could have slain it",
+    "–1"
+   ],
+   [
+    "While on a mission the Battle-Brother abandons his Kill-team or forsakes a vital Imperial personage to pursue his own glory",
+    "–2"
+   ],
+   [
+    "The Battle-Brother surrenders to a foe; regardless of their power or any extenuating circumstances",
+    "–5: There are few greater shames than this for a Battle-Brother"
+   ],
+   [
+    "While in the position of the Kill-team squad leader the Battle-Brother fails to complete any of the Primary or Secondary Objectives in his current mission",
+    "–2"
+   ],
+   [
+    "The Battle-Brother makes an alliance with xenos, even if he later kills them",
+    "–2: This applies even if the alliance was ordered upon the Kill-team by their commanders"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-3": {
+  "page": 215,
+  "title": "Imperial Navy Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Aquila Lander",
+    "10",
+    "—"
+   ],
+   [
+    "Close Air Support",
+    "20",
+    "Respected"
+   ],
+   [
+    "High Altitude Bombing Run",
+    "30",
+    "Respected"
+   ],
+   [
+    "Lance Strike",
+    "80",
+    "Distinguished"
+   ],
+   [
+    "Naval Tactical Liaison",
+    "20",
+    "Distinguished"
+   ],
+   [
+    "Orbital Insertion/Extraction",
+    "15",
+    "—"
+   ],
+   [
+    "Orbital Surveillance",
+    "15",
+    "—"
+   ],
+   [
+    "Torpedo Strike",
+    "50",
+    "Distinguished"
+   ],
+   [
+    "Void Rapid Relocation",
+    "50",
+    "Distinguished"
+   ],
+   [
+    "Vox Transmission Net",
+    "15",
+    "—"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-4": {
+  "page": 218,
+  "title": "Imperial Guard Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Close Artillery Support",
+    "40",
+    "—"
+   ],
+   [
+    "Commissar Cohort",
+    "30",
+    "Distinguished"
+   ],
+   [
+    "Heavy Weapons Company",
+    "40",
+    "—"
+   ],
+   [
+    "Imperial Guard Armour Support",
+    "60",
+    "Distinguished"
+   ],
+   [
+    "Imperial Guard Armoured Transport",
+    "30",
+    "—"
+   ],
+   [
+    "Imperial Guard Sappers",
+    "30",
+    "Respected"
+   ],
+   [
+    "Imperial Guard Scout Section",
+    "20",
+    "Respected"
+   ],
+   [
+    "Reserve Company",
+    "15",
+    "—"
+   ],
+   [
+    "Sanctioned Psykers",
+    "20",
+    "Respected"
+   ],
+   [
+    "Superheavy Armour Support",
+    "80",
+    "Famed"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-5": {
+  "page": 221,
+  "title": "Inquisitorial Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Anything and Everything",
+    "Varies (see entry)",
+    "Varies (see entry)"
+   ],
+   [
+    "Arcane Weaponry",
+    "15",
+    "Respected"
+   ],
+   [
+    "Effective Interrogation",
+    "10",
+    "—"
+   ],
+   [
+    "Eyes and Ears",
+    "20",
+    "—"
+   ],
+   [
+    "Inquisitorial Involvement",
+    "40",
+    "Distinguished"
+   ],
+   [
+    "‘In the Name of the God-Emperor...’",
+    "50",
+    "Famed"
+   ],
+   [
+    "Mind Cleansing",
+    "20",
+    "Respected"
+   ],
+   [
+    "Primaris Psyker",
+    "40",
+    "Respected"
+   ],
+   [
+    "Sequestered Temple Assassin",
+    "80",
+    "Famed"
+   ],
+   [
+    "Throne Agent Cell",
+    "60",
+    "—"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-ritesofbattle 5-6": {
+  "page": 223,
+  "title": "Adeptus Astartes Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Assault Strike Force",
+    "50",
+    "—"
+   ],
+   [
+    "Astartes Armour Support",
+    "60",
+    "Distinguished"
+   ],
+   [
+    "Astartes Armoured Transport",
+    "40",
+    "—"
+   ],
+   [
+    "Astartes Siege Breakers",
+    "40",
+    "Respected"
+   ],
+   [
+    "Lore of the Librarium",
+    "30",
+    "Distinguished"
+   ],
+   [
+    "Sniper Scouts",
+    "40",
+    "Respected"
+   ],
+   [
+    "Tactical Fire Support",
+    "50",
+    "—"
+   ],
+   [
+    "Thunderhawk Gunship",
+    "80",
+    "Famed"
+   ],
+   [
+    "Whirlwind Barrage",
+    "50",
+    "Respected"
+   ]
+  ],
+  "notes": [
+   "“Death from Above” (below) is not in the table of the book."
+  ]
+ },
+ "dw-ritesofbattle 5-7": {
+  "page": 226,
+  "title": "Solo Mode Ability Types",
+  "head": [
+   "Solo Mode Ability",
+   "Type"
+  ],
+  "rows": [
+   [
+    "Burst of Speed",
+    "Active"
+   ],
+   [
+    "Emperor’s Grace",
+    "Active"
+   ],
+   [
+    "Extreme Endurance",
+    "Passive"
+   ],
+   [
+    "Feat of Strength",
+    "Active"
+   ],
+   [
+    "Mental Fortress",
+    "Passive"
+   ],
+   [
+    "Renewed Vigour",
+    "Active"
+   ],
+   [
+    "Righteous Zeal",
+    "Active"
+   ],
+   [
+    "Blood Frenzy",
+    "Active"
+   ],
+   [
+    "Stoic Defence",
+    "Active"
+   ],
+   [
+    "Wolf Senses",
+    "Passive"
+   ],
+   [
+    "Thunder’s Call",
+    "Active"
+   ],
+   [
+    "Favoured Son",
+    "Passive"
+   ],
+   [
+    "Siege Master",
+    "Active"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 1-2": {
+  "page": 32,
+  "title": "Acheros Salient Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Hadex-Practised Navigator",
+    "15",
+    "Respected"
+   ],
+   [
+    "Sisters of Battle Squad",
+    "25",
+    "—"
+   ],
+   [
+    "Experienced Banisher",
+    "15",
+    "Distinguished"
+   ],
+   [
+    "Explorator Attachment",
+    "20",
+    "Respected"
+   ],
+   [
+    "Grey Knights",
+    "40",
+    "Famed"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 2-2": {
+  "page": 90,
+  "title": "Canis Salient Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Agents of Wrath",
+    "15",
+    "Respected"
+   ],
+   [
+    "Captured Tech",
+    "20",
+    "Respected"
+   ],
+   [
+    "Imperial Envoy",
+    "20",
+    "Respected"
+   ],
+   [
+    "Mechanicus Tech-Adept",
+    "15",
+    "—"
+   ],
+   [
+    "Tau Prisoners",
+    "20",
+    "Distinguished"
+   ],
+   [
+    "Xeno-Archaeologist",
+    "15",
+    "—"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 3-3": {
+  "page": 169,
+  "title": "Orpheus Salient Assets",
+  "head": [
+   "Asset",
+   "Requisition Cost",
+   "Renown"
+  ],
+  "rows": [
+   [
+    "Adeptus Mechanicus Biologis Team",
+    "15",
+    "Respected"
+   ],
+   [
+    "Castobel Vengeance Company",
+    "20",
+    "Distinguished"
+   ],
+   [
+    "Charts and Tides",
+    "10",
+    "—"
+   ],
+   [
+    "Deep Scout Group",
+    "20",
+    "Respected"
+   ],
+   [
+    "Experimental Ammunition",
+    "15",
+    "Respected"
+   ],
+   [
+    "Forward Assault Group",
+    "25",
+    "Distinguished"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 1-1": {
+  "page": 30,
+  "title": "Acheros Oaths",
+  "head": [
+   "Oath",
+   "Prerequisite",
+   "Benefit",
+   "Squad Mode Abilities"
+  ],
+  "rows": [
+   [
+    "Oath of Purity",
+    "Librarian or Apothecary",
+    "+20 to resist psychic powers; +1 Toughness bonus against Daemons",
+    "Tactical Spacing, Faith is Our Shield, Vengeance of the True"
+   ],
+   [
+    "Oath of Vengeance",
+    "Devastator Marine or Tactical Marine",
+    "All successful attacks against Chaos Space Marines count as Tearing",
+    "Cleanse the Traitors, Holy Vengeance, Overlapping Fire"
+   ],
+   [
+    "Oath of the Watchguard",
+    "Techmarine or Tactical Marine",
+    "+10 Bonus BS against daemons, no Cohesion loss",
+    "Bolter Assault, Stalwart Survivors, Soak Fire"
+   ],
+   [
+    "Oath of Zeal",
+    "Tactical Marine or Assault Marine",
+    "Hordes become more likely to break when reduced in size",
+    "Furious Charge, Perdition’s Hand, Squad Advance"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 2-1": {
+  "page": 89,
+  "title": "Canis Oaths",
+  "head": [
+   "Oath",
+   "Prerequisite",
+   "Benefit",
+   "Squad Mode Abilities"
+  ],
+  "rows": [
+   [
+    "Oath of Denial",
+    "Techmarine, Devastator Marine, or Tactical Marine",
+    "+10 Bonus for Demolitions, Grenades, and Heavy Weapons",
+    "Identify and Eliminate, Tank Buster, Terminate the Machine"
+   ],
+   [
+    "Oath of Adherence",
+    "Librarian or Tactical Marine",
+    "Reduce all Cohesion Costs by 1",
+    "Virtue of Ignorance, Soak Fire, Fire Support"
+   ],
+   [
+    "Oath of Resolution",
+    "Tactical Marine, Apothecary, or Librarian",
+    "+10 Bonus to all Scrutiny Tests",
+    "Parlay Terms, Virtue of Ignorance, Tactical Spacing"
+   ],
+   [
+    "Oath of Xenocide",
+    "Apothecary, Assault Marine, or Devastator Marine",
+    "All bolt weapons gain Devastating (1)",
+    "Close the Gap, Brace for Charge, Bolter Assault"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-jerichoreach 3-1": {
+  "page": 150,
+  "title": "Orpheus Oaths",
+  "head": [
+   "Oath",
+   "Prerequisite",
+   "Benefit",
+   "Squad Mode Abilities"
+  ],
+  "rows": [
+   [
+    "Oath for the Fallen",
+    "Tactical Marine, Apothecary, or Assault Marine",
+    "+5 Bonus Wounds",
+    "Lure, Tactical Spacing, Soak Fire"
+   ],
+   [
+    "Oath of Cleansing",
+    "Devastator Marine, Techmarine, or Librarian",
+    "Reroll damage on Blast weapons",
+    "Purge with Fire, Strongpoint, Tunnel Advance"
+   ],
+   [
+    "Oath of Illumination",
+    "Librarian, Devastator Marine, or Tactical Marine",
+    "Penalty for Long Range and Extreme Range Targets reduced to 0 and –20.",
+    "Selective Targeting, Fire by Ranks, Fire for Effect"
+   ],
+   [
+    "Oath of Preservation",
+    "Assault Marine, Tactical Marine, or Apothecary",
+    "+10 Bonus to Dodge or Parry Reactions",
+    "Dig In, Hold the Line, Go to Ground"
+   ]
+  ],
+  "notes": []
+ },
+ "dw-emperorschosen legacy 97": {
+  "page": 97,
+  "title": "The Emperor’s Hand",
+  "cost": "1,250 XP",
+  "lists": {
+   "Offensive roles": [
+    "Squad Leader",
+    "Feller of Giants",
+    "Shepherd of Battle",
+    "Overseer of Iron (400xp)",
+    "Preceptor of Shadows (600xp)",
+    "Wielder of Devastation (400xp)"
+   ],
+   "Defensive roles": [
+    "Builder of Towers",
+    "Guardian from Afar",
+    "Master of Stratagems",
+    "Bearer of Shields (600xp)",
+    "Herald of Signals (600xp)",
+    "Paragon of Zeal (400xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Lightning Assault",
+    "Assault Entry (400xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Staggered Advance",
+    "Covered Redeployment (500xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Take Cover",
+    "Fall Back (500xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 101": {
+  "page": 101,
+  "title": "The Explorers of Aeons",
+  "cost": "1,000 XP",
+  "lists": {
+   "Offensive roles": [
+    "Squad Leader",
+    "Breaker of Hordes",
+    "Finder of Ways",
+    "Shepherd of Battle (500xp)",
+    "Slayer of Heroes (500xp)",
+    "Wielder of Devastation (400xp)"
+   ],
+   "Defensive roles": [
+    "Herald of Signals",
+    "Keeper of Wisdom",
+    "Master of Stratagems",
+    "Bearer of Shields (600xp)",
+    "Decimator of Fortresses (600xp)",
+    "Guardian from Afar (400xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Overrun",
+    "Assault Entry (400xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Covered Redeployment",
+    "Feigned Flight (600xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Fall Back",
+    "Take Cover (400xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 102": {
+  "page": 102,
+  "title": "The Bane of Idolaters",
+  "cost": "1,250 XP",
+  "lists": {
+   "Offensive roles": [
+    "Squad Leader",
+    "Finder of Ways",
+    "Slayer of Heroes",
+    "Breaker of Hordes (600xp)",
+    "Harrier of Foes (500xp)",
+    "Shepherd of Battle (500xp)"
+   ],
+   "Defensive roles": [
+    "Denier of Witches",
+    "Guardian from Afar",
+    "Decimator of Fortresses",
+    "Keeper of Wisdom (600xp)",
+    "Master of Stratagems (500xp)",
+    "Paragon of Zeal (400xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Enfilading Fire",
+    "Lightning Assault (600xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Staggered Advance",
+    "Reinforce (400xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Saturation Fire",
+    "Holding Action (600xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 103": {
+  "page": 103,
+  "title": "The Daemon-Slayers",
+  "cost": "1,000 XP",
+  "lists": {
+   "Offensive roles": [
+    "Squad Leader",
+    "Overseer of Iron",
+    "Wielder of Devastation",
+    "Finder of Ways (400xp)",
+    "Harrier of Foes (500xp)",
+    "Preceptor of Shadows (600xp)"
+   ],
+   "Defensive roles": [
+    "Bearer of Signals",
+    "Denier of Witches",
+    "Master of Stratagems",
+    "Decimator of Fortresses (600xp)",
+    "Herald of Signals (600xp)",
+    "Paragon of Zeal (400xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Assault Entry",
+    "Enfilading Fire (500xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Reinforce",
+    "Covered Redeployment (500xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Take Cover",
+    "Holding Action (600xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 104": {
+  "page": 104,
+  "title": "The Heroes’ Last Stand",
+  "cost": "1,500 XP",
+  "lists": {
+   "Offensive roles": [
+    "Feller of Giants",
+    "Harrier of Foes",
+    "Preceptor of Shadows",
+    "Breaker of Hordes (600xp)",
+    "Shepherd of Battle (500xp)",
+    "Slayer of Heroes (500xp)"
+   ],
+   "Defensive roles": [
+    "Squad Leader",
+    "Bearer of Shields",
+    "Paragon of Zeal",
+    "Builder of Towers (500xp)",
+    "Guardian from Afar (500xp)",
+    "Master of Stratagems (500xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Enfilading Fire",
+    "Overrun (500xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Feigned Flight",
+    "Reinforce (400xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Holding Action",
+    "Fall Back (500xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 105": {
+  "page": 105,
+  "title": "The Illuminators of Truth",
+  "cost": "1,250 XP",
+  "lists": {
+   "Offensive roles": [
+    "Preceptor of Shadows",
+    "Shepherd of Battle",
+    "Wielder of Devastation",
+    "Feller of Giants (600xp)",
+    "Finder of Ways (400xp)",
+    "Harrier of Foes (500xp)"
+   ],
+   "Defensive roles": [
+    "Squad Leader",
+    "Keeper of Wisdom",
+    "Master of Stratagems",
+    "Bearer of Shields (600xp)",
+    "Builder of Towers (500xp)",
+    "Denier of Witches (400xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Assault Entry",
+    "Overrun (500xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Feigned Flight",
+    "Staggered Advance (500xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Fall Back",
+    "Saturation Fire (500xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 106": {
+  "page": 106,
+  "title": "The Avenging Angels",
+  "cost": "1,500 XP",
+  "lists": {
+   "Offensive roles": [
+    "Squad Leader",
+    "Breaker of Hordes",
+    "Feller of Giants",
+    "Overseer of Iron (400xp)",
+    "Slayer of Heroes (500xp)",
+    "Wielder of Devastation (400xp)"
+   ],
+   "Defensive roles": [
+    "Squad Leader",
+    "Builder of Towers",
+    "Decimator of Fortresses",
+    "Keeper of Wisdom (500xp)",
+    "Guardian from Afar (600xp)",
+    "Master of Stratagems (500xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Overrun",
+    "Lightning Assault (600xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Reinforce",
+    "Feigned Flight (600xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Saturation Fire",
+    "Take Cover (400xp)"
+   ]
+  }
+ },
+ "dw-emperorschosen legacy 107": {
+  "page": 107,
+  "title": "The Gathering of Champions",
+  "cost": "1,250 XP",
+  "lists": {
+   "Offensive roles": [
+    "Harrier of Foes",
+    "Overseer of Iron",
+    "Slayer of Heroes",
+    "Breaker of Hordes (600xp)",
+    "Feller of Giants (400xp)",
+    "Preceptor of Shadows (600xp)"
+   ],
+   "Defensive roles": [
+    "Squad Leader",
+    "Herald of Signals",
+    "Paragon of Zeal",
+    "Builder of Towers (500xp)",
+    "Denier of Witches (400xp)",
+    "Keeper of Wisdom (500xp)"
+   ],
+   "Offensive manoeuvres": [
+    "Lightning Assault",
+    "Enfilading Fire (500xp)"
+   ],
+   "Tactical manoeuvres": [
+    "Covered Redeployment",
+    "Staggered Advance (500xp)"
+   ],
+   "Defensive manoeuvres": [
+    "Holding Action",
+    "Saturation Fire (500xp)"
+   ]
+  }
+ },
+ "dw-corerulebook 5-12": {
+  "page": 163,
+  "title": "Power Armour History",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Cower Not Before the Enemy:** This suit of armour has been obsessively maintained with marks of pride, bears pristine heraldic depictions, and is bedecked with sashes, helmet crests, and Banner Displays. The wearer carries himself tall, often heedless of cover or stealth. The armour seemingly sabotages any attempts at subtlety, and imposes a further –20 to all Silent Move and Concealment Tests (in addition to those imposed on standard power armour), while it whirs, vents, or clanks at precisely the wrong moment. However, it also grants a +10 bonus to Command Tests, due to the overwhelming force of authority and confidence the bearer projects."
+   ],
+   [
+    "2",
+    "**None shall escape the Emperor’s Wrath:** Incorporating a rare and prized Persecutor Target Acquisition Spirit, this armour constantly scans for targets, predicting ranges, windage, and elevation, as well as passively noting bio-signs for later targeting recall. It makes nearly imperceptible adjustments to the aim and firing rate of the wearer, sometimes even anticipating the bearer’s movements. Many warriors are put off by such contrary behaviour, but all eventually learn to become one with the intentions of their second skin. The obvious advantage gives the wearer a +5 bonus to BS. However, the armour is sluggish to respond to unplanned events, as it seems to dislike the jostling of its precise calculations. The wearer suffers a –10 penalty to Dodge in melee."
+   ],
+   [
+    "3",
+    "**Thine arm be the scourge of the impure:** The spirit of this armour has been honed by its long years of service into a truly potent adversary. It has been upgraded with numerous enhancements for the sole purpose of bringing ruination to the enemies of Man in glorious close combat. Wearers claim that it knows how and when they are going to strike, and come to trust it as innately as any other brother in arms. Such a suit grants the wearer +5 WS. However, its long range targeting systems are difficult and temperamental. When wearing the suit’s helmet, BS tests suffer a –5 penalty."
+   ],
+   [
+    "4",
+    "**Death is Joy:** Some warriors are simply made to kill. This armour epitomises that archetype, and though it is of comparatively recent manufacture, numberless foes have learned to fear its countenance. The longer a warrior bears this armour, the more the two become one. As time goes on, bringing a swift end to the enemies of Man is as easy as breathing. Add +2 Damage to any of the wearer’s attacks that do Critical Damage and increase the damage to a Horde’s Magnitude by 1 with any successful attack against a Horde."
+   ],
+   [
+    "5",
+    "**A Fury like lightning:** The reactions of the Angels of Death are far beyond what any normal human could achieve. While Astartes power armour manages not to hinder a Battle-Brother’s natural speed, this suit goes to great lengths to enhance and optimise it. The armour’s hyper articulated joint mechanisms allow for more dextrous weight manipulation, and muscle-response auto-readers translate even minute movements into powered assistance. These systems grant the bearer a +5 bonus to Agility, and +1 to Initiative rolls."
+   ],
+   [
+    "6",
+    "**Thy strength be legend:** The raw physical strength of the Adeptus Astartes is already the stuff of legend, which all power armour further enhances. This suit, however, makes the bearer’s strength truly titanic. Such armour has created tales of burning vehicles levered from atop trapped comrades and crumbling buildings supported by the Battle-Brother alone. The bearer receives an extra +10 bonus to Strength, in addition to the normal bonus granted by power armour. The Strength bonus from this power armour is added in after the modifications for Unnatural Strength."
+   ],
+   [
+    "7",
+    "**Terror be thy friend:** Though all suits of power armour are intimidating to say the least, this suit seems to project an air of menace and violence. Its power core periodically emits grumbles that are often confused with the growling of a wild beast. In combat, this turns into a ferocious howl and is truly a paralysing thing to face. Numerous attempts have been made to quiet this phenomena, but Tech-Priests have thus far been unable to appease the temperamental machine. Many bearers enhance this effect by adding terrifying reliquary inlays and scriptures of damnation, causing their impact on the weak souls of their enemies to increase considerably. The wearer gains the Fear (1) Trait against any foe engaged in melee with him (or increases his Fear Rating by 1 if he already possesses one)."
+   ],
+   [
+    "8",
+    "**Lead from the front:** All men need leaders, and all leaders need to be seen and heard to be effective. It is common for the leaders of the Adeptus Astartes to lead from the front, and such warriors have had the honour of bearing this armour into battle over the centuries. Its vox amplifiers ring like booming thunder, and its brilliant heraldry seems to blaze on the battlefield. Truly a sight to behold, there have been statues erected on a hundred worlds of the brave souls who wore this relic into battle and saw the day through to victory. Add +1 Cohesion to your Squad’s total (this bonus may stack with other armour with the same history)."
+   ],
+   [
+    "9",
+    "**Bring Death from Afar:** Borne into service amidst great sieges, this armour has become accustomed to the arduous duty of brandishing heavy weapons. Whether it is the continuous impacts that come with keeping a heavy bolter steadily firing on target, or the raw power required to withstand the ferocious effect of firing a plasma cannon, this armour never fails under stress. While wearing this armour, the wearer never suffers any penalties for moving and firing with a pistol-or basic-class weapon on semi-or fully automatic fire (see pages 239 and 242). Additionally, the wearer may count any heavy weapon he wields as a basic weapon for the purposes of moving and firing on semi-or fully-automatic fire."
+   ],
+   [
+    "10",
+    "**To forget is to forgive. Forget nothing:** Each bearer of this armour has inscribed it with an oath of vengeance against those who have offended the Emperor in some way. Some inscriptions revile a single name, while some condemn entire races of Xenos or planetary populations. Each successive bearer considers it a matter of honour to exact the Emperor’s Vengeance upon the offender and considers it his solemn duty to put right as many of the wrongs as possible. Once the offender has been punished, his name is left as an example to others. Gain the Hatred (choose one) Talent."
+   ]
+  ],
+  "notes": []
+ }
+}

@@ -40,6 +40,7 @@ step build_inquisition.py $IN --out entities
 step build_black_crusade.py $IN --out entities
 step build_dh1_rules.py $IN --out entities
 step build_rt_rules.py $IN --out entities
+step build_dw_rules.py $IN --out entities
 step build_errata.py $IN --out entities
 step build_front_page.py --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

@@ -3,7 +3,7 @@ title: "Missions"
 slug: missions
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -24,6 +24,7 @@ sources:
   - "dw/dw-living-errata-v1-1 p5"
   - "dw/dw-living-errata-v1-1 p6"
   - "dw/dw-living-errata-v1-1 p9"
+  - "dw/dw-nemesisincident p5"
 ---
 
 # Missions
@@ -453,3 +454,9 @@ Kill-teams excel at operating alone and independent of the greater Imperial war 
 In certain circumstances a Kill-team may be tasked with the protection of an important Imperial personage such as an Inquisitor or diplomatic envoy. This is not a request the Deathwatch concedes to lightly, however, and the Battle-Brothers can be sure that if they are charged with keeping a person alive, then it is for a reason vital to the Imperium. As part of their role as bodyguards, the Battle-Brothers will often find themselves caught up in the machinations of Imperial diplomacy (sometimes even to alien worlds) or the shadowy goals of the Inquisition, aiding Inquisitors, Agents, and Acolytes in their endeavours. For the most part, the intimidating black armour and towering stature of a Deathwatch Space Marine is enough to dissuade attackers, however they can be assured their presence would not be requested if trouble was not expected. A Bodyguard Mission’s Primary Objective is usually the successful protection of the Kill-team’s charge. The difficulty of this and the Mission’s other Objectives can be based on the strength of the foes they face and the importance of the person they must protect. Secondary and Tertiary Objectives can include such things as keeping persons important to their charge (such as family, lieutenants, or lovers) alive as well as recovering intelligence on the nature of the threat against the person they are protecting. Sometimes a Bodyguard Mission can be a means to an end and may be linked to other kinds of Missions, such as Assassination or Sabotage, in which the Kill-team uses its position as members of an Imperial envoy’s entourage to get close to the true Objective. Bodyguard Missions often involve themes such as Defence and Recon, as well as Xenos or Daemonic depending on the nature of the target.
 
 _Source: DW Core Rulebook, p. 227–276_
+
+### Mission Complication: Chapter Mystery (DW)
+
+During any Deathwatch mission, there is a possibility that things do not go according to plan (even for the mighty Space Marines!). When this occurs, it is known as a Complication (see page 231 in the Deathwatch Rulebook), and it is a tool for the GM to use to alter the nature of the mission and add additional layers of challenge and uniqueness to the story. At the GM’s discretion, he may either select Chapter Mystery as the Mission’s Complication or he may replace the “A Bad Beginning” result from Table 7–17 on page 231 in the Deathwatch Rulebook. If this Complication is selected for the Mission, at the GM’s discretion, the Kill-team’s cohesion is reduced by 2 (or even more, at the GM’s discretion). This represents mistrust, misunderstandings, secrecy, and perhaps even some abrupt disappearances of a particular Space Marine during the Mission. The GM is encouraged to add additional Cohesion rewards, however, if the Kill-team successfully resolves any of these issues along the way.
+
+_Source: DW The Nemesis Incident, p. 5_

@@ -3,7 +3,7 @@ title: "Driving and vehicle combat"
 slug: driving-and-vehicle-combat
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [rt, dw, bc, ow, dh2]
 tags: [vehicle-rules, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -68,6 +68,7 @@ sources:
   - "rt/rt-errata-v-1-4-hq p9"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  - "dw/dw-ritesofbattle p189"
 ---
 
 # Driving and vehicle combat
@@ -530,6 +531,27 @@ Many of the Space Marine vehicles listed in this Chapter may be assigned to a Ki
 | 10+ | Explodes: A direct hit to ammo stores, fuel tanks or another vital portion of the vehicle turns it into a raging fireball. Anyone inside takes 5d10 Explosive damage. Anyone within 2d10 metres of the vehicle suffers 2d10 Explosive damage from the explosion. If the vehicle has an open top, sides, or hatches, passengers or crew may make a Dodge Reaction to bail out at the last second. Anyone who succeeds at the Dodge Test only suffers the 2d10 damage from the vehicle’s explosion. Note: Depending on the contents of the vehicle, the GM may enhance the explosion’s radius and/or damage as he sees fit. |
 
 _Source: DW Rites of Battle, p. 165–172_
+
+#### Titan Critical Hit Chart (Table 4-3, DW)
+
+**Table 4–3: Titan Critical Hit Chart**
+
+| d10 Roll | Result |
+|---|---|
+| 1–3 | **Disrupting Blow:** One of the Titan’s crew is momentarily stunned by the impact of a particularly jarring hit. That crewman (determined by the GM) must make a Routine (+10) Toughness Test or be stunned for 2 Rounds. If at least half the Titan’s Command Crew are stunned, 1 weapon may not fire. Shooting from the Titan takes a non-cumulative –10 penalty during the next round. If the Titan has a gunnery commander and a Princeps, the gunnery commander is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffers the effects. |
+| 4 | **Hammer Blow:** The Titan’s pilot or steersman is momentarily shaken by a direct hit that barely fails to penetrate the armour. He must make a Routine (+10) Toughness Test or be stunned for 1d5 rounds. If the Titan has both a steersman and a Princeps, the steersman is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffers the effects. |
+| 5 | **Weapon Damaged:** A randomly selected weapon on the Titan is hit by the full effects of the blast. However, Titan weapons are notoriously resilient. Roll 1d10, on a 7 or higher the weapon is damaged to the point where it may not fire until repaired (outside the course of the battle). On any other result, the weapon simply may not fire during the next Round. |
+| 6–7 | **Drive Damaged:** The Titan’s motive engines are damaged, slowing it to a limping gait. Reduce the Titan’s Tactical speed by 1d10 (and cruising speed by one quarter the original speed). If this brings either speed to zero, the Titan is immobilised and cannot move until repaired (outside the course of the battle). |
+| 8–9 | **Penetrating Hit:** A powerful shot burns through the Titan’s armour. Reduce the armour on the Titan’s facing that took the hit by one quarter the original value. In addition, roll a d100. On a result of 20 or less, 1d5 crewmembers are hit (a lucky strike to the command chamber or drive chamber). If hit, the crewmember takes 2d10 damage from flying shards of metal. |
+| 10 | **Fire!:** A plasma conduit ruptures or fuel reserves ignite. The crew has 1d5 rounds before they begin Suffocating, and 1d5+5 rounds before the fire reaches the command compartment, and they must make a Challenging (+0) Agility Test or catch on fire each round. Using the machine’s integral fire-suppression equipment and shutting off damaged components requires the crew to not take any actions for one round while making a Difficult (–10) Tech-Use Test. This Test may be attempted multiple times. |
+| 11 | **Structural Loss:** Devastating blows cause cascading destruction throughout the Titan as machinery tears itself apart under the strain. The Titan takes 2d10 additional Structural Integrity damage, which may well lead to... |
+| 12+ | **Destroyed:** The Titan is destroyed by the force of the attack. Roll 1d10, with a result of 1–6 indicating Corpse of the God Machine and 7-10 indicating an Apocalyptic Explosion! |
+
+**Corpse of the God Machine:** The Titan’s reactor flickers and dies, and the dead corpse either freezes in place or topples forward, potentially crushing those who attacked it. The Titan is effectively destroyed, and cannot be repaired save through centuries of work in a Forge world.
+
+**Apocalyptic Explosion!:** The containment of the Titan’s plasma reactor breaches, resulting in a horrific explosion. Roll 2d10 and multiply the result by 10. This is the blast zone. Everything within the blast zone takes 5d10+10 E damage, with a Pen of 10 (roll once for everyone). Reduce the rolled damage result by 2 for every full 10 metres the target is from the exploding Titan. Where the Titan once stood are only a few charred pieces and a giant crater plated in molten glass.
+
+_Source: DW Rites of Battle, p. 189_
 
 ## Black Crusade
 

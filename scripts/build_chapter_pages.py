@@ -102,7 +102,17 @@ def curse_link(name):
     return f"[{n}](../chapters/{slug(name)}.md#{anchor(f'Primarch’s Curse: {n}')})"
 
 
+# hyphens lost at the end of a line; used by build_dw_rules.py too
+HYPHENS = {"Killteam": "Kill-team", "battleprayers": "battle-prayers", "bikemounted": "bike-mounted", "hypnoindoctrination": "hypno-indoctrination", "illfortune": "ill-fortune", "largecalibre": "large-calibre", "lesserknown": "lesser-known",
+           "longterm": "long-term", "standardissue": "standard-issue", "wellrounded": "well-rounded", "mindwiped": "mind-wiped", "manmade": "man-made", "outof-Turn": "out-of-Turn", "singlehandedly": "single-handedly", "thatstood": "that stood", "ingame": "in-game", "longdead": "long-dead"}
+
+
+def hyphens(x):
+    return re.sub(r"\b(" + "|".join(HYPHENS) + r")(?=s?\b)", lambda m: HYPHENS[m[1]], x)
+
+
 def clean(x):
+    x = hyphens(x)
     x = x.replace("Skill,, ", "Skill, ").replace("players’s", "player’s")
     for a, b in FIX:
         x = x.replace(a, b)
