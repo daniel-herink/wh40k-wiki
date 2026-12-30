@@ -110,7 +110,9 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 |---|---|---|
 | Torpor (Drug), Deluvial Tincture (dose) | `gear/other-gear.md` | drugs |
 | Dreamjuice, Imperium's Fervour | `gear/tools.md` | drugs |
+| Sleep Dust | `gear/other-gear.md` | poisons: it is stirred into a victim's food, and works like a sedative poison |
 | Plaguewort Venom | `gear/tools.md` | poisons |
+| Ploin Juice | `gear/other-gear.md` | consumables; Into the Storm p. 135 has it under Drugs and Consumables |
 | Medi-kit | `gear/tools.md` | consumables, beside Medikit (Advanced); DH1 and RT list it under Drugs and Consumables |
 
 **Worth a look**
