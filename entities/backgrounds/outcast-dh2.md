@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p59"
   - "dh2/dh2-core-rulebook p60"
+  - "dh2/dh2-character-creation-supplement p15"
 ---
 
 # Outcast (DH2)
@@ -56,3 +57,30 @@ Characters from Outcast backgrounds are in the end a breed apart from most other
 While the Greater Askellon Trade Combine has a stranglehold on commerce across the asteroids that make up the port, the Pale League operates across the belt as one of the premier smuggling operations in the region. Made up of failed merchants and sometimes even Rogue Traders who saw their fortunes fall due to catastrophic expeditions or piratical raids, it is a relatively recent formation, but is growing in power. As the League begins moving xenos relics and other forbidden treasures, it has made rivals of other Faceless Trade groups such as Desoleum’s Trade Sable.
 
 _Source: DH2 Core Rulebook, p. 59–60_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Box of Used Matches |
+| 06–10 | Bottle of Shrapnel |
+| 11–15 | Eye Patch |
+| 16–20 | Silk Gorget |
+| 21–25 | Ankle Bracelet |
+| 26–30 | Shotgun Shell Casing |
+| 31–35 | Leather Hair Strap |
+| 36–40 | Cork Bottle Stopper |
+| 41–45 | Bent Coin |
+| 46–50 | Leather Pouch |
+| 51–55 | Flagon Handle |
+| 56–60 | Cloth Armband |
+| 61–65 | Metal Artificial Nose |
+| 66–70 | Cracked Autopistol Clip |
+| 71–75 | Tube of Bright Lipstick |
+| 76–80 | Mouth Harp |
+| 81–85 | Loaded Dice (2) |
+| 86–90 | Badly Forged Coin |
+| 91–95 | Bag of Dust |
+| 96–100 | Plasteel Toothpick |
+
+_Source: DH2 Character Creation Supplement, p. 15_

@@ -23,10 +23,10 @@ TOPICS = {
         ("deeds", "Deeds", "Deeds (DW)"), ("distinctions", "Distinctions", "Distinctions (DW)"), ("chapter-trappings", "Chapter Trappings", "trappings of the Chapters (DW)")],
     "Regiments": [("regiments", "Regiments", "ready-made regiments (OW)"), ("regiment-creation", "Regiment Creation", "building a regiment (OW)")],
     "Skills, Talents, Traits and powers": [
-        ("skills", "Skills", "every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md)"), ("talents", "Talents", "every Talent; general rules: [Using Talents](talents/using-talents.md)"), ("traits", "Traits", "every Trait"), ("psychic-disciplines", "Psychic Disciplines", "disciplines and their powers"), ("psychic-powers", "Psychic Powers", "every power")],
+        ("skills", "Skills", "every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md)"), ("talents", "Talents", "every Talent; general rules: [Using Talents](talents/using-talents.md)"), ("traits", "Traits", "every Trait; general rules: [Using Traits](traits/using-traits.md)"), ("psychic-disciplines", "Psychic Disciplines", "disciplines and their powers"), ("psychic-powers", "Psychic Powers", "every power")],
     "Equipment": [
-        ("weapons", "Weapons", "every weapon"), ("qualities", "Weapon Qualities", "weapon qualities and craftsmanship"), ("armour", "Armour", "every armour; general rules: [Using Armour](armour/using-armour.md)"), ("force-fields", "Force Fields", "every force field"),
-        ("gear", "Gear", "ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear"), ("vehicles", "Vehicles", "every vehicle")],
+        ("weapons", "Weapons", "every weapon; general rules: [Using Weapons](weapons/using-weapons.md)"), ("qualities", "Weapon Qualities", "weapon qualities and craftsmanship"), ("armour", "Armour", "every armour; general rules: [Using Armour](armour/using-armour.md)"), ("force-fields", "Force Fields", "every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md)"),
+        ("gear", "Gear", "ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear"), ("vehicles", "Vehicles", "every vehicle")],
     "Starships": [
         ("starship-hulls", "Starship Hulls", "hulls"), ("starship-components", "Starship Components", "Components"), ("starships", "Starships", "ready-made ships"), ("ship-and-warrant-path", "Ship and Warrant Path", "origins of a ship and its Warrant of Trade")],
     "Creatures and people": [("creatures", "Creatures", "every creature"), ("creature-categories", "Creature Categories", "creatures by kind"), ("npcs", "Named Characters", "named characters with a profile")],

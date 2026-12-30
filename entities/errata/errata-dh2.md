@@ -3,7 +3,7 @@ title: "Errata and FAQ: Dark Heresy (2nd ed.)"
 slug: errata-dh2
 type: errata
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh2]
 tags: [errata, line-dh2]
 sources:
@@ -801,7 +801,7 @@ Concerning the Whirlwind of Death talent (page 133):
 
 **Answer:** Yes. This is also the case when using the Favoured by the Warp talent (page 127).
 
-**On:** [Spook](../gear/drugs-and-consumables.md)
+**On:** [Spook](../gear/drugs.md)
 
 **Question:** When using a Null Rod (page 177) in combat, does it use the same penetration and weapon quality as a truncheon? Also, which Weapon Training talent would be necessary, Power or Low-Tech?
 

@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p33"
   - "dh2/dh2-enemies-within p34"
+  - "dh2/dh2-enemies-within-character-creation-supplement p8"
 ---
 
 # Mutant (DH2)
@@ -62,3 +63,30 @@ Deep beneath the processing plants on Desoleum’s Hive Jarvis, a series of huge
 A player wishing to use the Mutant background should discuss this with the GM to ensure such a character fits into the outlook and disposition of the warband’s Inquisitor. A Puritan Inquisitor, for example, might never allow such a thing, while a Radical might not give it a second thought. A Mutant Acolyte might also not fit into campaign plots, and the GM could need to revise planned adventures. As opposed to an Acolyte who gains malignancies and mutations in the course of adventures, a PC with the Mutant background begins play with physical afflictions—many of which could be so overt as to make disguise impossible. He might have had them at birth or from a young age, and as such he would rarely even think to hide his deformities. An Acolyte with this background could possibly feel more in common with other mutants than with the humans in his warband. The other Acolytes might also have strong feelings about mutants, no matter what their Inquisitor might direct, and make such a character unwelcome in the extreme. Players are encouraged to explore the interactions between Acolytes when one or more has this background, so long as the GM is aware and approves of any actions that could impact the ongoing campaign.
 
 _Source: DH2 Enemies Within, p. 33–34_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Rusted Manacle (twisted open) |
+| 06–10 | Broken Fang |
+| 11–15 | Desiccated Lump of Flesh |
+| 16–20 | Small Rag Doll |
+| 21–25 | Shed Skin (yours?) |
+| 26–30 | Set of Bone Dice |
+| 31–35 | Frayed Lute String |
+| 36–40 | Ichor-soaked Rag |
+| 41–45 | Vial of Saliva (not yours) |
+| 46–50 | Small Stone Knife (cracked) |
+| 51–55 | Metal Aquila (bent) |
+| 56–60 | Worn Habroom Key |
+| 61–65 | Snapped Collar |
+| 66–70 | Length of Intestine (yours) |
+| 71–75 | Burnt Purity Seal |
+| 76–80 | Tip of Stalagmite |
+| 81–85 | Chunk of Coal |
+| 86–90 | Stablight lens (broken) |
+| 91–95 | Crude Metal Cup |
+| 96–100 | Small Glowing Rock |
+
+_Source: DH2 Enemies Within Character Creation Supplement, p. 8_

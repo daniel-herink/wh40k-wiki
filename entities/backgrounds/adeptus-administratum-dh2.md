@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p47"
   - "dh2/dh2-core-rulebook p48"
+  - "dh2/dh2-character-creation-supplement p14"
 ---
 
 # Adeptus Administratum (DH2)
@@ -54,3 +55,30 @@ Members of the Adeptus Administratum can come from any world or station. A certa
 Dwelling deep within the bowels of the world’s main city, this organisation is devoted to maintaining one of the planet’s largest infocrypts. Here information dating back many millennia is stored, some records perhaps originating in the mythical days of the sector’s founding. The loyal workers toil ceaselessly to preserve and organise countless parchments, dataslates, and scrolls. Each day tonnes of information are laid to rest here, but also each day towering mountains of parchment are lost to fire or mould, vermin and invading marauders destroy centuries of records, stacks of dataslates fail or crumble, and tomes are rendered useless as their languages fade and die. Even so, the Regimentum continues its unending battle in the name of the Adeptus Administratum.
 
 _Source: DH2 Core Rulebook, p. 47–48_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Brass Quill Tip |
+| 06–10 | Ribbon Bookmark |
+| 11–15 | Cracked Lens |
+| 16–20 | Singed Parchment |
+| 21–25 | Vial of Powdered Ink |
+| 26–30 | Rusty Scalpel |
+| 31–35 | Map Fragment |
+| 36–40 | Finger Bone |
+| 41–45 | Wire Coil |
+| 46–50 | Lump of Candle Wax |
+| 51–55 | Glass Key |
+| 56–60 | Charcoal Stick |
+| 61–65 | Curled Fingernail (yours) |
+| 66–70 | Copper Key Punch |
+| 71–75 | Metal Book Clasp |
+| 76–80 | Fesnel Hair Paint Brush |
+| 81–85 | Aquila Paperweight |
+| 86–90 | Stitching Needle |
+| 91–95 | Ancient Magnifying Lens |
+| 96–100 | Blank Velum Folio |
+
+_Source: DH2 Character Creation Supplement, p. 14_

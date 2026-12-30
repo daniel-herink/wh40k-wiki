@@ -22,7 +22,7 @@ from pathlib import Path
 import yaml
 
 # pages of rules in folders of items: their text names tables and chapters
-RULE_PAGES = {"skills/crafting.md", "skills/using-skills.md", "talents/using-talents.md", "armour/using-armour.md", "vehicle-rules/mounts-and-mounted-combat.md"}
+RULE_PAGES = {"skills/crafting.md", "skills/using-skills.md", "talents/using-talents.md", "armour/using-armour.md", "vehicle-rules/mounts-and-mounted-combat.md", "weapons/using-weapons.md", "force-fields/using-force-fields.md", "traits/using-traits.md", "gear/services.md"}
 JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\bper)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)(?<!\bUse)(?<!\busing)(?<!\bwith)(?<!\bexhaustive list,)(?<!\btrying to discern;)(?<!\bextend its range\.)(?<!\bmodify appropriately\.)(?<!\ba look at)(?<!\bon table)(?<!: Under)(?<!the GM refers)\s\bTable \d+\s*[–—-]\s*\d+:(?![^.|]{3,110}?(?:\(see |,? (?:on )?page \d))"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<![Ss]ee )(?<!in )(?<!from )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),

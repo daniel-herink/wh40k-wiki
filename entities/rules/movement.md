@@ -45,6 +45,7 @@ sources:
   - "dh1/dh1-darkheresy-errata-v3-0 p11"
   - "rt/rt-errata-v-1-4-hq p7"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  - "dh2/dh2-core-rulebook p251"
 ---
 
 # Movement
@@ -1396,3 +1397,21 @@ A character or creature flying at Low Altitude is beyond normal melee range of l
 A character or creature flying at High Altitude is well beyond the reach of any attacks coming from the ground or from Low Altitude. Characters or creatures at High Altitude can only attack or be attacked by others at the same altitude.
 
 _Source: DH2 Core Rulebook, p. 246–250_
+
+#### Gravity (DH2)
+
+While the Imperium’s inhabited worlds might vary slightly in gravity, its effects on game play are usually minimal. Only when characters visit high gravity or low gravity worlds, or are caught in zero gravity, are movement, lifting, and other factors affected.
+
+##### Low Gravity Worlds (DH2)
+
+On worlds with low gravity, all characters have their Agility bonus increased by 2 for the purposes of Movement and Initiative. Characters also have the sum of their Strength and Toughness bonuses increased by 4 for the purpose of determining Carrying, Lifting, and Pushing Weights. When throwing objects (including weapons) on low gravity worlds, characters have their Strength bonus increased by 2. All Jumping and Leaping distances are doubled when on low gravity worlds.
+
+##### High Gravity Worlds (DH2)
+
+On worlds with high gravity, all characters have their Agility bonus decreased by 2 (to a minimum of 1) for the purposes of Movement and Initiative. Characters also have the sum of their Strength and Toughness bonuses decreased by 4 for the purpose of determining Carrying, Lifting, and Pushing Weights. When throwing objects on high gravity worlds, characters have their Strength bonus decreased by 2 (to a minimum of 0). All Jumping and Leaping distances are halved (rounding up) when on high gravity worlds.
+
+##### Zero Gravity (DH2)
+
+Characters in Dark Heresy are most likely to encounter zero gravity in space, especially when there has been a significant technological failure. Zero gravity is considered difficult terrain for determining movement, and making a Charge or Run action requires a Hard (–20) Agility test to avoid drifting off in a random direction. Characters who fail the Agility test are also considered Prone. A character starting a Move action in zero gravity must be adjacent to a floor, wall, ceiling, deck, or other secure object so that he has something to push off from.
+
+_Source: DH2 Core Rulebook, p. 251_

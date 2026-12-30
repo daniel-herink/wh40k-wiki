@@ -30,6 +30,19 @@ sources:
   - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
+  - "dh1/dh1-core-rulebook p154"
+  - "rt/rt-corerulebook p148"
+  - "rt/rt-corerulebook p149"
+  - "rt/rt-corerulebook p153"
+  - "dw/dw-corerulebook p177"
+  - "dw/dw-corerulebook p178"
+  - "dw/dw-corerulebook p179"
+  - "bc/bc-core-rulebook p189"
+  - "bc/bc-core-rulebook p190"
+  - "ow/ow-core-rulebook p205"
+  - "ow/ow-core-rulebook p210"
+  - "dh2/dh2-core-rulebook p181"
+  - "dh2/dh2-core-rulebook p185"
 ---
 
 # Cybernetics
@@ -134,6 +147,124 @@ sources:
 | [Volitor Implant](#volitor-implant) | DH2, RT, OW |
 | [Vox Implant](#vox-implant) | RT |
 | [Weapon Bracing](#weapon-bracing) | RT |
+
+## Rules for Cybernetics
+
+### Dark Heresy (1st ed.)
+
+#### Cybernetics (DH1)
+
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, and this cost is measured not simply in flesh but, it can be argued, in humanity and even sanity.
+
+Thanks to superstition and the uneven level of technology across the Imperium, the sophistication and use of bionics varies widely (as does the reaction to those who display them). Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on its craftsmanship (see Craftsmanship, page 126). The exception to this is Best quality cybernetics that provide no additional benefits beyond those of Good quality, but are more impressive in the construction and design. The cost and availability listed below represents Common cybernetics.
+
+All mechadendrite cybernetics are considered to be of [Good craftsmanship](../qualities/craftsmanship.md) unless otherwise noted.
+
+#### Bionic Replacement Limbs and Body Parts (DH1)
+
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to (rather than risk ripping themselves out of their host through overpressure), though their robust construction does add +2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations function as normal. However, any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates or discharges stored energy through its owner with lethal effect.
+
+Replacement and additional limbs (such as mechadendrites) can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants.
+
+Note that bonuses and penalties relate only to tests made using the bionic limb, and characters that have two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+
+#### Attaching Bionics and Implants (DH1)
+
+Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base.
+
+If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus (to a minimum of one day). How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter VII: Playing the Game, page 211).
+
+_Source: DH1 Core Rulebook, p. 154_
+
+### Rogue Trader
+
+#### Cybernetics (RT)
+
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity and even sanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Most Explorers view this as an opportunity as well, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven level of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 112). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics that provide no additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+
+#### Bionic Replacement Limbs and Body Parts (RT)
+
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants. Note that bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+
+#### Attaching Bionics and Implants (RT)
+
+Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260).
+
+#### Bionics and Craftsmanship (RT)
+
+The Craftsmanship of individual bionic parts should have an impact on roleplaying as well as the in-game mechanics. For instance, poor-Craftsmanship bionics may be crude, obvious augmetics that creak, grind, squeal, or constantly leak fluids. On the other hand, good-Craftsmanship bionics may be so unobtrusive that they are mostly invisible to the naked eye. [Best-Craftsmanship](../qualities/craftsmanship.md) bionics should be gold- and brassinlaid works of art to reflect an advanced and refined design.
+
+_Source: RT Core Rulebook, p. 148–149, 153_
+
+### Deathwatch
+
+#### Cybernetics (DW)
+
+Usually Battle-Brothers are augmented with cybernetics due to battle wounds. Requisition and Renown requirements are listed for reference, but with the exception of servo-harnesses and servo-arms (which can connect to and detach from external ports), cybernetics are permanent, usually installed to replace lost functionality from Critical Damage. The craftsmanship of the mechanical replacement varies with the Battle-Brother’s Renown as detailed on Table 5–23: Cybernetic Replacement Craftsmanship. The installation process is only carried out by Apothecaries trained in Astartes physiology, and most operational Watch Stations have the necessary facilities. The operation and recovery takes 2d10- TB days (minimum 1). There are exceptions, such as the Iron Hands and many Techmarines, who embrace the chance to become closer to the machine. A Techmarine may start with a Servo-Arm and one other [Common craftsmanship](../qualities/craftsmanship.md) cybernetic. (In some Chapters, like the Space Wolves, the sacrifice of flesh is required to walk the path of Machine Spirits.) When a Techmarine crosses the Renown threshold to Respected, he may opt to install one Exceptional craftsmanship cybernetic; this may either be a new bionic or an upgrade to an existing system. When a Techmarine become Famed, he may opt to install one Master-Crafted cybernetic. The robust construction of cybernetics adds 2 to the owner’s Toughness Bonus (after Unnatural Toughness) in the relevant location. Damage taken to these locations counts as Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result has a 50% chance of rendering the bionic limb useless; otherwise the durable natures of the appendage and its owner manage to shrug off the effect. Critical Damage to a limb that results in death always has the full effect; it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through the owner with lethal results. Replacement and additional limbs—such as servo-arms— can only be used to perform tasks that the owner already knows how to do. Any bonuses or penalties relate only to Tests made using the bionic limb, and characters that possess two bionic limbs do not double the modifier. It is important to note that the Requisition cost for a Cybernetic is a one-time payment. Once the cybernetic is installed, the character possesses it until he dies.
+
+**Table 5–21: Cybernetic Replacement Craftsmanship**
+
+| Renown Rating | Craftsmanship |
+|---|---|
+| Initiate | Common: A high quality, rugged replacement that is functionally equivalent to the replaced body part. |
+| Respected, Distinguished | Exceptional: An advanced system that not only replaces the lost body part, but also possesses additional utility. |
+| Famed, Hero | Master-Crafted: The cybernetic has been crafted by master artisans. It is exceptionally functional and striking in design. |
+
+_Source: DW Core Rulebook, p. 177–179_
+
+### Black Crusade
+
+#### Cybernetics (BC)
+
+Mankind has been replacing defective or destroyed body parts for countless ages, so it is no surprise that in these dark millennia that mechanical augmentations and bionic replacements are relatively commonplace. Depending on the individual’s wealth, social status, or role in the vast oppressiveness of Imperial authority, these may range from simple and obvious replacements to sophisticated designs that are not only indistinguishable from the real thing but actually improve performance. For the Heretic, cybernetics represent another tool to use against their hated foes. For many, no matter how much of the corpus becomes brass and plasteel, it is worth the price if it means becoming closer to their grand goal. The Machine Cult venerates such augmentations; it is difficult to find any member of that pedantic organisation without several bionic limbs or mechanical implantations in their misguided quest to attain closeness to their sham Omnissiah. Those who have broken from the sect retain many of their augmentations, and most continue these upgrades— but now with clearer eyes (or reprogrammed bionic versions). For other Heretics, the violence of the struggle means bionic replacements are an inevitability, else they permanently lose use of the limb or other body part forever. The violence also makes replacements and augmentations attractive for superior combat or espionage skills as well. Across Imperial space, the levels of availability for such devices vary with local superstitions and technological levels, as will the reaction to the more overt bionics (which can often be used to a Heretic’s advantage when dealing with backward savages). Each different cybernetic system grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 146). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics. Unless otherwise noted, these provide no additional benefits beyond those of Good Craftsmanship, but are more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrites are considered to be of Good Craftsmanship unless otherwise noted.
+
+#### Attaching Bionics and Implants (BC)
+
+Simply acquiring implants or bionics is but the first step, as a Heretic will also require both the resources and skilled labour to have them installed. Usually operations of this kind are only available at significant medicae facilities and in societies with ready access to higher technologies, though there are underground resources that can be called upon when necessary. Once a chirurgeon is located who is willing to perform the work, the operation takes 2d10 days, minus one day for each point of the patient’s Toughness Bonus to a minimum of one day (however, the GM can decide certain operations take longer). The GM must make the final determination as to the operation’s overall difficulty; a sufficiently advanced facility may allow it to be considered automatic. A disgraced underhive tech-adept being paid in illegal drugs, on the other hand, might require a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests for success, and failure could lead to such things as permanent crippling or blood loss (see Chapter 1: Playing the Game).
+
+#### Bionic Replacement Limbs and Body Parts (BC)
+
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the host body, as otherwise they might rip themselves out by over-stressing the surrounding tissue. They are generally more robust than flesh, however, and as such add +2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to such locations count towards Damage to the character; Critical Damage dealt to these locations applies as normal but biological damage such as bleeding simply renders the mechanical limb useless as linkages fail or hydraulic fluids leak away. Critical Damage to a limb that results in the owner’s death still causes death, as the limb explodes with terrible shrapnel or discharges lethal currents directly into the body. Note that replacement and additional limbs including mechadendrites can only be used to perform tasks that the owner knows how to do; a Heretic with a Medicae Mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Any bonuses and penalties associated with the mechanical limb relate only to tests made using the limb and characters sporting two bionic limbs do not gain double the bonus; rather they may apply the bonus regardless of which bionic limb they are using.
+
+#### Implant Systems (BC)
+
+The human body is merely the first stage, a canvas upon which a Heretic can not only create new artistic improvements but also fashion new tools to aid them in the Long War. Below are some of the more frequently used artificial implants available, granting new abilities and allowing for further mechanical upgrades.
+
+_Source: BC Core Rulebook, p. 189–190_
+
+### Only War
+
+#### Cybernetics (OW)
+
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Guardsmen often view this as an opportunity, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on Craftsmanship (see page 166). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics, which rarely provide additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+
+#### Bionic Replacement Limbs and Body Parts (OW)
+
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to that particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So, for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Note that the bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+
+#### Bionics and Craftsmanship (OW)
+
+The Craftsmanship of individual bionic parts should have an impact on roleplaying as well as in-game mechanics. For instance, [Poor Craftsmanship](../qualities/craftsmanship.md) bionics might be crude, obvious augmetics that creak, grind, squeal, or constantly leak fluids. On the other hand, Good Craftsmanship bionics could be so unobtrusive that they are mostly invisible to the naked eye. Best Craftsmanship bionics should be gold- and brass-inlaid works of art to reflect an advanced and refined design.
+
+_Source: OW Core Rulebook, p. 205, 210_
+
+### Dark Heresy (2nd ed.)
+
+#### Cybernetics (DH2)
+
+Cybernetics are a highly visible part of the Imperium. It is rare for the powerful to not have at least one mechanical implant, given the dangerous nature of life in the 41st Millennium. Age and wear also contribute to the substitution of organs or other body parts. The Adeptus Mechanicus holds that the replacement of flesh with blessed technology acts to move one closer to the purity of the Omnissiah. Many bionics are indeed superior to the organics they replace, though some would argue that with each alteration of flesh to metal there is a price to be paid in humanity, and perhaps also sanity.
+
+Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic device grants the user different benefits (and sometimes penalties) depending on craftsmanship (see page 141). The exception to this is [Best craftsmanship](../qualities/craftsmanship.md) cybernetics, which rarely provide additional benefits beyond those of Good craftsmanship, but are far more impressive in the construction and design. This can be reflected in bonuses to Social tests, Influence, or Subtlety at the GM’s discretion. The Availabilities listed on page 182 represent Common cybernetics. All mechadendrite cybernetics are considered to be of Good craftsmanship unless otherwise noted.
+
+#### Bionic Replacements (DH2)
+
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to— rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness bonus against hits scored to that particular location. Damage taken to these locations counts towards damage to the character, and Critical damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Note that the bonuses and penalties relate only to tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+
+#### Bionics and Craftsmanship (DH2)
+
+The craftsmanship of individual bionic parts should have an impact on roleplaying as well as in-game mechanics. For instance, [Poor craftsmanship](../qualities/craftsmanship.md) bionics might be crude, obvious augmetics that creak, grind, squeal, or constantly leak fluids. On the other hand, Good craftsmanship bionics could be so unobtrusive that they are mostly invisible to the naked eye. Best craftsmanship bionics should be gold- and brass-inlaid works of art, perhaps reflecting an ancient and refined design.
+
+_Source: DH2 Core Rulebook, p. 181, 185_
 
 ## Aetheric Wave-spars
 

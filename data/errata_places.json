@@ -487,7 +487,7 @@
 "gear/clothing-and-personal-items#Synskin"
 ],
 "dh1 p9 On Table 5-14: Drugs and Consumables on page 148, Obscura has a price ": [
-"gear/drugs-and-consumables#Obscura"
+"gear/drugs#Obscura"
 ],
 "dh1 p9 Implant Systems on page 154 should include the addition “Mechadendrite": [
 "gear/cybernetics#Mechadendrite"
@@ -636,7 +636,7 @@
 "alternate-ranks/red-redemptionist-dh1"
 ],
 "dh1 p14 In the Feral and Feudal Consumables and Services table on page 106, th": [
-"gear/drugs-and-consumables#Styger Milk",
+"gear/consumables#Styger Milk",
 "gear/other-gear#Guide"
 ],
 "dh1 p14 The Cadence Promethium ‘Destroyer’ Destruction Device hand flamer on p": [
@@ -651,7 +651,7 @@
 "weapons/sigilite"
 ],
 "dh1 p14 In the Hive Consumables, Drugs and Services table on page 131, the cor": [
-"gear/drugs-and-consumables#Night Dust"
+"gear/drugs#Night Dust"
 ],
 "dh1 p14 The description for the D’laku Crusade Pattern Hellgun on page 133 now": [
 "weapons/hellgun"
@@ -691,7 +691,7 @@
 "dh1 p14 The table on page 183 should be named Table 6-7: War Zone Battlefield ": [],
 "dh1 p14 The table on page 184 should be named Table 6-8: War Zone Drugs & Medi": [],
 "dh1 p14 The final sentence of the description for Halo on page 184 should be r": [
-"gear/drugs-and-consumables#Halo"
+"gear/drugs#Halo"
 ],
 "dh1 p14 The Eviscerator described on page 188 and in the Collected Melee Weapo": [
 "weapons/eviscerator"
@@ -764,7 +764,7 @@
 "gear/other-gear#Weapon/Gear Storage"
 ],
 "dh1 p15 The description of the Toxin Wand on page 184 should have the line whi": [
-"gear/drugs-and-consumables#Toxin Wands"
+"gear/consumables#Toxin Wands"
 ],
 "dh1 p15 The entry for the Mars Pattern Mark III Sunfury Assault Plasma Gun on ": [
 "weapons/plasma-gun"
@@ -882,7 +882,7 @@
 "armour/power-armour"
 ],
 "rt p4 Medikit (Advanced) (page 142): The final sentence in the item descript": [
-"gear/drugs-and-consumables#Medikit (Advanced)"
+"gear/consumables#Medikit (Advanced)"
 ],
 "rt p4 Arms Coffer (page 143): The Arms Coffer has enough room for two Basic ": [
 "gear/tools#Arms Coffer"
@@ -2400,7 +2400,7 @@
 "armour/light-power-armour"
 ],
 "dh2 p11 Question: If a character uses Spook (page 174) and has the Adeptus Ast": [
-"gear/drugs-and-consumables#Spook"
+"gear/drugs#Spook"
 ],
 "dh2 p12 Question: When using a Null Rod (page 177) in combat, does it use the ": [
 "gear/tools#Null Rod"

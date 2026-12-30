@@ -58,7 +58,7 @@ ADD = [
     ("gear/tools", "Prognosticaon", None, "#### Employing the Prognosticaon", (RH, 194, "Employing the Prognosticaon", 195, "From the Journals of Inquisitor Felroth Gelt, 780.M41")),
     ("gear/tools", "Speculum Umbrae", None, "#### Calling Upon the Dead", (RH, 196, "Calling Upon the Dead", 196, "Shade of the Speculum Profile")),
     ("gear/other-gear", "Magnacles", None, "#### Restraining a Target", (BJ, 70, "CuFF em’", 71, None)),
-    ("gear/drugs-and-consumables", None, r"\n## ", "## Rules for Drugs (DH1)", (RH, 160, "Drugs", 160, "Forbidden Drugs"), (C1, 149, "Excessive Drug Use", 149, "Frenzon (Drug)")),
+    ("gear/drugs", None, r"\n## ", "## Rules for Drugs (DH1)", (RH, 160, "Drugs", 160, "Forbidden Drugs"), (C1, 149, "Excessive Drug Use", 149, "Frenzon (Drug)")),
     ("skills/wrangling-skill", None, r"\n## Rogue Trader\n", "### Training beasts (The Radical's Handbook)", (RH, 141, "Beasts", 142, "Beasts of the Calixis Sector")),
     ("creatures/cyber-mastiff", None, r"\n## Black Crusade\n", "### Orders to Cyber-Constructs", (BJ, 73, "CyBer-ConstruCt use", 74, None)),
     ("talents/lord-of-domains", None, None, "### Domains", (AS, 117, "Domains", 118, "Member of the Tyrantine Cabal")),
@@ -227,7 +227,7 @@ def extra_rules(slug, raw_dir, meta, data):
     return body, list(dict.fromkeys(src))
 
 
-def poisons(text, tables, meta, today):
+def poisons(text, tables, meta, today, page):
     rules, seen = section(text[GM], GM, (31, "Toxins", 32, None), tables, "", [], [], 3)
     rows = tables[f"{GM} 2-6"]["parts"][0][2]
     items, cur = [], None
@@ -240,15 +240,26 @@ def poisons(text, tables, meta, today):
                 cur[4].append(x)
     if len(items) != len(rows) or any(sq(i[0])[:4] != sq(r[0])[:4] for i, r in zip(items, rows)):
         raise SystemExit(f"poisons: {[i[0] for i in items]} and {[r[0] for r in rows]} do not fit")
-    out = ["---", 'title: "Poisons"', "slug: gear/poisons", "type: gear-category", f"created: {today}", f"updated: {today}", "lines: [dh1]", "tags: [gear, poisons]", "sources:", f'  - "dh1/{GM}"', "---", "", "# Poisons", "",
-           "The poisons that Dark Heresy (1st ed.) sells by the dose. Related: [Diseases](diseases.md), [Drugs and Consumables](drugs-and-consumables.md), [Toxic](../qualities/toxic-quality.md).", "",
-           "| Item | Speed | Strength | Effect |", "|---|---|---|---|", *(f"| [{r[0]}](#{re.sub('[^a-z0-9]+', '-', r[0].lower().replace('’', '')).strip('-')}) | {i[1]} | {i[2]} | {i[3]} |" for i, r in zip(items, rows)), "",
+    link = lambda n: f"[{n}](#{re.sub('[^a-z0-9]+', '-', n.lower().replace('’', '').replace(chr(39), '')).strip('-')})"  # noqa: E731
+    # the poisons of the item tables are on the page already (build_item_pages.py); their entries stay as they are
+    head, *old = re.split(r"(?m)^(?=## )", re.sub(r"(?s)\n<!-- errata -->\n\n## Errata.*", "", page.read_text()))
+    ours = {"Rules for Poisons", *(r[0] for r in rows)}
+    listed = dict(re.findall(r"(?m)^\| \[(.+?)\]\(#.*?\) \| ([^|]+?) \|", head))
+    entries = {n: b.rstrip().split("\n") + [""] for b in old if (n := b.split("\n", 1)[0][3:]) not in ours}
+    lines = [x for x in LINE_NAMES if x == "dh1" or x in re.search(r"(?m)^lines: \[(.*)\]$", head)[1].split(", ")]
+    books = sorted({f'  - "dh1/{GM}"', *re.findall(r'(?m)^  - "[^" ]+"$', head)})
+    table = {**{n: f"| {link(n)} | {listed[n]} | | | |" for n in entries}, **{r[0]: f"| {link(r[0])} | DH1 | {i[1]} | {i[2]} | {i[3]} |" for i, r in zip(items, rows)}}
+    page_top = ["---", 'title: "Poisons"', "slug: gear/poisons", "type: gear-category", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [gear, poisons]", "sources:", *books, "---", "", "# Poisons", "",
+           "Toxins that are used on someone else. Speed, Strength and Effect are terms of Dark Heresy (1st ed.), explained below; the poisons of the other lines have their rules in their entries. "
+           "Related: [Drugs](drugs.md), [Consumables](consumables.md), [Diseases](diseases.md), [Toxic](../qualities/toxic-quality.md).", "",
+           "| Item | Lines | Speed | Strength | Effect |", "|---|---|---|---|---|", *(table[n] for n in sorted(table, key=str.lower)), "",
            "## Rules for Poisons", "", *rules, cited(GM, seen, meta), ""]
     for i, r in zip(items, rows):
+        out = entries.setdefault(r[0], [])
         alias = re.search(r"“(.+?)”", i[0])
         out += [f"## {r[0]}", "", "| Source | Page | Authority | Cost (one dose) | Availability |", "|---|---|---|---|---|", f"| {source_label({'slug': GM, 'line': 'dh1'}, meta)} | 32 | official | {r[1]} | {r[2]} |", "",
                 f"**Speed:** {i[1]}<br>**Strength:** {i[2]}<br>**Effect:** {i[3]}", "", *([f"Also known as “{alias[1].lower().capitalize()}”.", ""] if alias else []), "### Description", "", *(z for y in mended(i[4]) for z in (y, "")), cited(GM, [32], meta), ""]
-    return out
+    return page_top + [x for n in sorted(entries, key=str.lower) for x in entries[n]]
 
 
 def add(path, item, front_of, block):
@@ -283,7 +294,7 @@ def main() -> int:
         body, src = written(spec, text, tables, meta, used, left)
         pages[f"{folder}/{slug}"] = ["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", "lines: [dh1]", "tags: [rules, line-dh1]", "sources:", *dict.fromkeys(src), "---", "",
                                      f"# {title}", "", f"**See also:** {SEE[slug]}", "", f"## {LINE_NAMES['dh1']}", "", *body]
-    pages["gear/poisons"] = poisons(text, tables, meta, today)
+    pages["gear/poisons"] = poisons(text, tables, meta, today, args.out / "gear/poisons.md")
     extra = {f"extra: {s}": written(spec, text, tables, meta, used, left)[0] for s, spec in EXTRA.items()}
     blocks = []
     for page, item, front_of, head, *spec in ADD:

@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p55"
   - "dh2/dh2-core-rulebook p56"
+  - "dh2/dh2-character-creation-supplement p15"
 ---
 
 # Adeptus Ministorum (DH2)
@@ -54,3 +55,30 @@ The Ecclesiarchy reaches out into every aspect of life within the Imperium, its 
 The shrine world of Thaur is the resting place of billions, overflowing with the remains of the powerful and the saintly. Millions more of the humble and poor strive to ensure that their remains also find a place on this holy world, arranging in life for their dead forms to be shipped there. Their untold tonnes arrive at the Blessed Charnaven, where bones are prepared for a final rest. The Osseiates of the Charnaven inscribe a unique prayer onto each bone before it is used to fortify a basilica or pave one of the kilometre-wide walkways that encircle the world. No bone is unused, and each becomes an eternal offering to the Emperor.
 
 _Source: DH2 Core Rulebook, p. 55–56_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Broken Sextant |
+| 06–10 | Lamp Wick |
+| 11–15 | Leaking Hourglass |
+| 16–20 | Match (used) |
+| 21–25 | Tin of Soft Wax |
+| 26–30 | Dried Leach |
+| 31–35 | Ball of Feathers |
+| 36–40 | Large Salt Crystal (5cm) |
+| 41–45 | Bone Drill Bit |
+| 46–50 | Phial of Dust |
+| 51–55 | Fragment of Stone Tablet |
+| 56–60 | Stained Wooden Tooth |
+| 61–65 | Regicide Piece |
+| 66–70 | Lump of Candle Wax |
+| 71–75 | Tattered Bookmark |
+| 76–80 | Cord from a Whip |
+| 81–85 | Brass Key Punch |
+| 86–90 | Scorched Fragment of Skin (possibly yours?) |
+| 91–95 | Sliver of Silver in Plasteel Disc |
+| 96–100 | Burned Feather Quill |
+
+_Source: DH2 Character Creation Supplement, p. 15_

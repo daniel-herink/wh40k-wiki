@@ -10,6 +10,7 @@ sources:
   - "dh2/dh2-core-rulebook p49"
   - "dh2/dh2-core-rulebook p50"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12"
+  - "dh2/dh2-character-creation-supplement p14"
 ---
 
 # Adeptus Arbites (DH2)
@@ -31,6 +32,33 @@ Keepers of the Imperium's laws, who see that the rule of the Emperor is brought 
 **Background Aptitude:** Offence or Defence
 
 **Recommended Roles:** [Assassin](../roles/assassin-dh2.md), [Desperado](../roles/desperado-dh2.md), [Seeker](../roles/seeker-dh2.md), [Warrior](../roles/warrior-dh2.md)
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Short Length of Chain |
+| 06–10 | Expired Wanted Poster |
+| 11–15 | Bag of Shot Pellets |
+| 16–20 | Dented Steel Toe Cap |
+| 21–25 | Broken Spy-Eye Lens |
+| 26–30 | Leather Wrist-Band |
+| 31–35 | Bent Key |
+| 36–40 | Lock of Hair |
+| 41–45 | Knife Handle |
+| 46–50 | Metal Shot Glass |
+| 51–55 | Stick of Chalk |
+| 56–60 | Cracked Data-Slate |
+| 61–65 | Old Nameplate |
+| 66–70 | Scrap of Chain Mail |
+| 71–75 | Small Brush |
+| 76–80 | Braided Dog Hair |
+| 81–85 | Pommel Weight |
+| 86–90 | Section of Chest Plate |
+| 91–95 | Bag of Broken Teeth |
+| 96–100 | Amasec Bottle Top |
+
+_Source: DH2 Character Creation Supplement, p. 14_
 
 ## Errata and FAQ
 

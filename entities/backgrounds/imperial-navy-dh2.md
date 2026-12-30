@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-without p36"
   - "dh2/dh2-enemies-without p37"
+  - "dh2/dh2-enemies-without-character-creation-supplement p8"
 ---
 
 # Imperial Navy (DH2)
@@ -62,3 +63,30 @@ Most members of the Imperial Navy are foremost combat veterans, though, having f
 This Sword-class frigate patrols the rimward fringes of the Stygies Cluster Sub-Sector, and has seen its fair share of combat with Eldar pirates and Ork raiders. Its armsmen are renowned throughout Battlefleet Askellon for their skills at repelling boarders, and it even carries a small complement of attack boats for offensive actions. Few speak, though, of the mysterious personage who comes aboard periodically to recruit men and women to her cause. Most suspect that their captain has some secretive connection to her organisation, or that the stern-faced individual was herself once part of the Triumph’s crew.
 
 _Source: DH2 Enemies Without, p. 36–37_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Wires from Torpedo Sensorium |
+| 06–10 | Shoeshine Kit |
+| 11–15 | Former Ship’s Insignia Icon |
+| 16–20 | Pouch of Bridge Uniform Tassels |
+| 21–25 | Small Section of Deck Plating |
+| 26–30 | Rad-burned Purity Seal |
+| 31–35 | Fragment of Body Armour Cloth |
+| 36–40 | Officer’s Baton |
+| 41–45 | Shard of Heirloom Sabre |
+| 46–50 | Large Metal Key |
+| 51–55 | Shotgun Strap |
+| 56–60 | Heirloom Medal in Velvet Case |
+| 61–65 | Lance-burned Hull Fragment |
+| 66–70 | White Gloves |
+| 71–75 | Monocle (cracked) |
+| 76–80 | Haft from Shock Whip |
+| 81–85 | Boson’s Whistle |
+| 86–90 | Impressive Award (not yours) |
+| 91–95 | Large Ale Stein |
+| 96–100 | Greasy Rag |
+
+_Source: DH2 Enemies Without Character Creation Supplement, p. 8_

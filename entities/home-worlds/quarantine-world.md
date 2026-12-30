@@ -10,6 +10,10 @@ sources:
   - "dh2/dh2-enemies-beyond p31"
   - "dh2/dh2-enemies-beyond p32"
   - "dh2/dh2-enemies-beyond p79"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p3"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p4"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p6"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p7"
 ---
 
 # Quarantine World
@@ -73,6 +77,109 @@ Characters from worlds marked for quarantine face immeasurable odds in getting o
 Anyone can come from a quarantine world, for it is the nature of the world or the accident that determines the need for enforced segregation, not the people. Adeptus Mechanicus research stations, agri-worlds, hive worlds…all of these have been the victims of such accidents, condemning their inhabitants to lives of gradual decline and eventual extinction. Those who survive and escape are some of the most versatile and resourceful people in the galaxy. They are also some of the least trusting and secretive, relying on themselves and often willing to strand comrades in order to stay one step ahead of the authorities. In the rarest of circumstances, the Left Hand of the Emperor finds these individuals and offers them a chance to stop running in exchange for their services. It is a very brave or very foolish person who refuses such an offer.
 
 _Source: DH2 Enemies Beyond, p. 31–32_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Spiked | 1.70m/65kg | 1.55m/45kg |
+| 21–50 | Acute | 1.80m/80kg | 1.60m/50kg |
+| 51–80 | Shrunken | 1.85m/70kg | 1.65m/55kg |
+| 81–90 | Prolonged | 1.90m/100kg | 1.70m/70kg |
+| 91–100 | Stable | 1.75m/110kg | 1.55m/65kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Clean (15+1d10) |
+| 11–20 | Survivor (25+1d10) |
+| 21–30 | Survivor (25+1d10) |
+| 31–40 | Survivor (25+1d10) |
+| 41–50 | Survivor (25+1d10) |
+| 51–60 | Survivor (25+1d10) |
+| 61–70 | Fossil (35+1d10) |
+| 71–80 | Fossil (35+1d10) |
+| 81–90 | Fossil (35+1d10) |
+| 91–100 | Fossil (35+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | White | Sky Blue |
+| 31–50 | Tan | Khaki | Grey |
+| 51–70 | Fair | Dark Red | Violet |
+| 71–90 | Ruddy | Blond | Sea Green |
+| 91–100 | Chalky | Black | Yellow |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Bony Elbows |
+| 07–12 | Softly Glowing Teeth |
+| 13–18 | Slightly Pointed Ears |
+| 19–24 | Rad Burns |
+| 25–30 | Rubbery Skin |
+| 31–36 | Stained Teeth |
+| 37–42 | Long Neck |
+| 43–48 | Clammy Skin |
+| 49–54 | Odd Lump Under Skin |
+| 55–60 | Sixth Finger (Cut Off) |
+| 61–66 | Pronounced Chin |
+| 67–72 | Prominent Forehead |
+| 73–78 | Warts (Burnt Off) |
+| 79–84 | Glistening Hair |
+| 85–90 | Protruding Ears |
+| 91–96 | Watery Eyes |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Hold the Breath:** Those who breathe first are often not breathing for long. Whenever walking into a new habroom, a ship cabin, or especially the outdoors, always hold your breath until you see others safely draw air and still live. |
+| 11–20 | **Walk in Footsteps:** Never reveal your passage to others, for who knows what might be watching or what a wayward footfall might trigger? Ensure your feet only follow where others have stepped, especially in rough earth. |
+| 21–30 | **Blood to Ashes:** Offer life to the dead whenever possible. A few drops of blood can suffice for a minor friend or battle- comrade, while a long cut to allow for both a gout and a scar of remembrance is proper for valued friends or family. |
+| 31–40 | **Care for Yourself:** Personal care is often overlooked, but is as essential as armour or filterplugs. Grooming might be mocked, but it detects diseases and ailments before they become necrotic, and also ensures you always leave a clean corpse. |
+| 41–50 | **Watch the Skies:** Death commonly comes from above, be it from xenos raiders, insectoid swarms, or avian predators. Keep your eyes always scanning upwards, and be ready to defend yourself against the lethal dangers in the air. |
+| 51–60 | **Blink Before Seeing:** True sight only comes from clear eyes, so be sure to blink at least three times whenever your vision is essential. This also wards off any biotic mites, strands of poison flora, or foul spirits that might infest your eyes. |
+| 61–70 | **Carry the Water:** There is one thing you should always have—your own water supply. This might be a small flask, an assortment of plasteel bottles, or even a conformal tank worn on the back. Forget your water, and forget tomorrow. |
+| 71–80 | **Observe the Others:** The greatest dangers can be those around you, even those you have trusted for years. Trust only goes so far, so always keep a close eye in case others turn traitor, become possessed by alien minds, or gain unnatural appetites. |
+| 81–90 | **Sanctity of the Meal:** Sustenance is essential for survival, so any opportunity to safely gather and eat together should be grasped and cherished. Every meal could be your last, so give thanks to the Emperor for both food and friendship. |
+| 91–100 | **Paranoia is Not Enough:** Anything, at any moment, could be the cause of your death. Always check your gear before travel, double-check your weaponry before combat, and triple-check your so-called allies before turning your back. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Cracked Auspex Display |
+| 06–10 | Dried Seek Husk (5cm) |
+| 11–15 | Pouch of Ceramic Filings |
+| 16–20 | Small Glowing Rock |
+| 21–25 | Part from Warning Beacon |
+| 26–30 | Cube of Odd Metal (1cm) |
+| 31–35 | Length of Braided Hair (yours?) |
+| 36–40 | Bag of Powdery Sand |
+| 41–45 | Curved Fingerbone (not yours) |
+| 46–50 | Pollen-Stained Rag |
+| 51–55 | Shard of Black Armour |
+| 56–60 | Mechanical Eye (broken) |
+| 61–65 | Used Flare Casing |
+| 66–70 | Empty Food Pouch |
+| 71–75 | Xenos Bone Fragment |
+| 76–80 | Insect-Eaten Coat |
+| 81–85 | Small Soapstone Carving |
+| 86–90 | Piece of Greenish Glassteel |
+| 91–95 | Filtration Plugs (clogged) |
+| 96–100 | Acid-Burned Hat |
+
+_Source: DH2 Enemies Beyond Character Creation Supplement, p. 3–4, 6–7_
 
 ## Named worlds
 

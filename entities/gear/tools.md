@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -90,7 +90,6 @@ sources:
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
 | [Dialogous Staff](#dialogous-staff) | DH1 |
 | [Disguise Kit](#disguise-kit) | DH2, RT, BC |
-| [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
 | [Eclipse Pulsator](#eclipse-pulsator) | BC |
 | [Eikon](#eikon) | DH1 |
@@ -123,7 +122,6 @@ sources:
 | [Hand-Held Targeter](#hand-held-targeter) | DH2, OW |
 | [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1 |
 | [Immateria Ward](#immateria-ward) | DH1 |
-| [Imperium's Fervour](#imperiums-fervour) | DH1 |
 | [Implant](#implant) | DH1 |
 | [Infiltriol Enamel](#infiltriol-enamel) | DW |
 | [Inhaler/Injector](#inhaler-injector) | DH2 |
@@ -143,7 +141,6 @@ sources:
 | [Malygrisian Bioforging](#malygrisian-bioforging) | DH1 |
 | [Manacles](#manacles) | DH1, DH2, RT, OW |
 | [Mantrap](#mantrap) | OW |
-| [Medi-kit](#medi-kit) | DH1, DH2, RT, BC, OW |
 | [Mefonte's Orthodoxy](#mefontes-orthodoxy) | RT |
 | [Micro-bead](#micro-bead) | DH1, DH2, RT, BC, OW |
 | [Monotask Servo-Skull](#monotask-servo-skull) | DH2 |
@@ -168,7 +165,6 @@ sources:
 | [Physik Kit](#physik-kit) | RT |
 | [Pict Recorder](#pict-recorder) | DH1, DH2, RT, DW, BC, OW |
 | [Pilgrim's Travel Staff](#pilgrims-travel-staff) | DH1 |
-| [Plaguewort Venom](#plaguewort-venom) | RT |
 | [Poi-Savant](#poi-savant) | DH1 |
 | [Power Board](#power-board) | RT |
 | [Prognosticaon](#prognosticaon) | DH1 |
@@ -1164,18 +1160,6 @@ All of the materials in this kit can be refilled to these quantities without the
 
 _Source: DH2 Core Rulebook, p. 176_
 
-## Dreamjuice
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 75 | official | — | 75 | Scarce |
-
-### Description
-
-Dreamjuice is a popular recreational drug upon Archaos in the Drusus Marches. Aspiring philosophers often make use of the drug for insight into the universe or to gain an edge in the debates that occur amongst differing schools of thought within the planet’s hives. For psykers of the Ordo Malleus the drug is of far greater use as it dulls its users’ resistance to interrogation. Dreamjuice is a clear, bitter liquid that takes effect within five minutes. A dose of Dreamjuice adds +10 to all Intelligence Tests made by the target for it’s half hour duration. However, all Willpower Tests made under its effects suffer a –20 Penalty. After the effects have worn off, the user has distorted perceptions, suffering a –10 penalty to all Perception Tests. While it is not physically addictive, many users take multiple doses throughout each day, leading to the common description of Archaen philosophers: “dreamed up.”
-
-_Source: DH1 Daemon Hunter, p. 74_
-
 ## Drop Canister
 
 | Source | Page | Authority | Wt | Availability |
@@ -1635,18 +1619,6 @@ The machine spirit of an immateria ward protects its bearer by blocking up to 6 
 
 _Source: DH1 The Radical's Handbook, p. 193_
 
-## Imperium's Fervour
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 75 | official | — | 20 | Scarce |
-
-### Description
-
-Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.
-
-_Source: DH1 Daemon Hunter, p. 75_
-
 ## Implant
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -2035,46 +2007,6 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 A portable hinged jaw device that has become popular in the Spinward Front, being used against the Orks of Waaagh! Grimtoof. It was designed as a lightweight tool that the Guardsmen could place as a trap or to protect an area from outside enemies. Most Orks, not being of the highest level of intelligence, tend not to notice them. It was developed primarily for fighting in cities such as Kulth, to slow the Orks down without sacrificing the city’s buildings. If a character steps on the clutch inside the trap, it snaps shut on their leg dealing 1d10 Rending Damage, and rendering him Immobilized. The individual must pass a Difficult (–10) Strength Test to free themselves from the clutches of the trap.
 
 _Source: OW Core Rulebook, p. 203_
-
-## Medi-kit
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Medikit”) | 149 | official | 2 kg | 150 | Common |
-| RT Core Rulebook (as “Medikit”) | 143 | official | 2 kg | — | Common |
-| BC Core Rulebook | 187 | official | 2 kg | — | Common |
-| OW Core Rulebook | 202 | official | 2 kg | — | Common |
-| DH2 Core Rulebook | 179 | official | 2 kg | — | Common |
-
-### Description
-
-This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics and synthskin. A character that has a medikit at hand when using the [Medicae](../skills/medicae-skill.md) skill gains a +20 bonus to their test. Medikits also come with 6 doses of stimm, which must be replaced separately when used.
-
-_Source: DH1 Core Rulebook, p. 149_
-
-#### Rogue Trader
-
-This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics, and synthetic skin applicators. A character who has a medikit at hand when using the [Medicae](../skills/medicae-skill.md) skill gains a +20 bonus to their Test.
-
-_Source: RT Core Rulebook, p. 143_
-
-#### Black Crusade
-
-Small, compact, and reliable, medi-kits are an essential part of anyone operating outside of Imperial society or away from easy access to medicae support. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and will grant a +20 to those using it in conjunction with the [Medicae](../skills/medicae-skill.md) Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These gain the +20 bonus even if not possessing the Medicae Skill, but weight +3 kg and are Rare instead of Common.
-
-_Source: BC Core Rulebook, p. 186_
-
-#### Only War
-
-Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the [Medicae](../skills/medicae-skill.md) Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
-
-_Source: OW Core Rulebook, p. 203_
-
-#### Dark Heresy (2nd ed.)
-
-Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to [Medicae](../skills/medicae-skill.md) tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
-
-_Source: DH2 Core Rulebook, p. 177_
 
 ## Mefonte's Orthodoxy
 
@@ -2483,18 +2415,6 @@ _Source: DH2 Core Rulebook, p. 178_
 Formed from any number of materials (such as wood on Feral Worlds, or extruded polymers on Forge Worlds), a pilgrim’s travel staff serves as a tool, a weapon, and a symbol of the pilgrim’s devotion to the God-Emperor and the Ecclesiarchy. A typical travel staff is two metres long with a small hook about a half a metre from the top. This hook is intended for attaching a badge, charm, symbol, or other object indicative of which Shrine World the pilgrim intends to visit. It’s not unknown for pilgrims from Forge and Hive Worlds to have small vox-casters mounted on their staves, which endlessly repeat chants, prayers, and songs dedicated to the God-Emperor and his Saints.
 
 _Source: DH1 Blood of Martyrs, p. 121_
-
-## Plaguewort Venom
-
-| Source | Page | Authority | Wt | Availability |
-|---|---|---|---|---|
-| RT Into the Storm | 139 | official | — | Rare |
-
-### Description
-
-This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the [Toxic](../qualities/toxic-quality.md) quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or [Best Craftsmanship](../qualities/craftsmanship.md) version of this item.
-
-_Source: RT Into the Storm, p. 138_
 
 ## Poi-Savant
 

@@ -10,6 +10,10 @@ sources:
   - "dh2/dh2-enemies-without p32"
   - "dh2/dh2-enemies-without p33"
   - "dh2/dh2-enemies-without p82"
+  - "dh2/dh2-enemies-without-character-creation-supplement p3"
+  - "dh2/dh2-enemies-without-character-creation-supplement p4"
+  - "dh2/dh2-enemies-without-character-creation-supplement p6"
+  - "dh2/dh2-enemies-without-character-creation-supplement p7"
 ---
 
 # Research Station
@@ -73,6 +77,109 @@ Instilled in all of them is a drive to make sure that the work continues; they a
 While the Machine Cult and the Imperial Guard both have significant numbers on many stations, other agencies provide staff and also draw personnel from them. The Adeptus Astra Telepathica operates many facilities to study the tides of the Warp, and no matter the type of research, the massive transcription and data sorting required can lead many to positions within the Adeptus Administratum. The dark and remote locations, as well as some of the highly dangerous researches, also generate the deformed and shunned mutant. Some of these might in turn become subjects for research, a future only slightly better than the torch.
 
 _Source: DH2 Enemies Without, p. 32–33_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Pulse | 1.55m/60kg | 1.50m/55kg |
+| 21–50 | Spike | 1.90m/75kg | 1.75m/65kg |
+| 51–80 | Sigma | 1.80m/95kg | 1.70m/70kg |
+| 81–90 | Attenuated | 1.95m/70kg | 1.80m/60kg |
+| 91–100 | Saturated | 2.00m/120kg | 1.85m/75kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Notion (15+1d10) |
+| 11–20 | Notion (15+1d10) |
+| 21–30 | Notion (15+1d10) |
+| 31–40 | Evidentiary (25+2d10) |
+| 41–50 | Evidentiary (25+210) |
+| 51–60 | Evidentiary (25+2d10) |
+| 61–70 | Evidentiary (25+2d10) |
+| 71–80 | Conviction (45+2d10) |
+| 81–90 | Conviction (45+2d10) |
+| 91–100 | Conviction (45+2d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Grey | Grey |
+| 31–50 | Pale | Black | Red |
+| 51–70 | Fair | Ginger | Hazel |
+| 71–90 | Ruddy | Brown | Brown |
+| 91–100 | Tan | Ash-Blond | Blue |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Bulging Eyes |
+| 07–12 | Smashed Fingernail |
+| 13–18 | Scars From Ex-Tattoo |
+| 19–24 | Large Ears |
+| 25–30 | Oddly Shaped Mole |
+| 31–36 | Hacking Cough |
+| 37–42 | Inkstained Fingernails |
+| 43–48 | Radiation Burns |
+| 49–54 | Hunched Posture |
+| 55–60 | Prominent Chin |
+| 61–66 | Unnerving Stare |
+| 67–72 | Missing Toenails |
+| 73–78 | Hairy Knuckles |
+| 79–84 | No Eyelashes |
+| 85–90 | Long Toes |
+| 91–96 | Bloodshot Eyes |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **No Datum Irrelevant:** None but the Omnissiah can ever know what information is actually useful or not, as all data can be necessary at some point or in some way. Never discard any data, or any other items found in the course of research. |
+| 11–20 | **Power is All:** Without the flow of power, machinery cannot function and information cannot be gathered. Before undertaking any effort ensure power conduits are secure and cells are charged, or your quest will end before it begins. |
+| 21–30 | **Only the Emperor Knows:** The quests for understanding can never end, but the wisest know there are some truths that Mankind will never find. To know all would place humanity above itself, and so some secrets will always remain secret. |
+| 31–40 | **Purity of the Data:** Once collected, information must be protected above all else lest it be corrupted by tainting mockery or disbelief. Keep evidence and findings away from those who would not properly honour the blessed data. |
+| 41–50 | **Everything a Factor:** It is not just the actual data; any aspect from ambient lighting to the colour of the parchment could be important. Whenever gathering information you should record everything, no matter how seemingly trivial. |
+| 51–60 | **Reward in the Ritual:** Others might find glory in end results, but properly following rote liturgy of the process is the real path to truth. Carefully adhere to all rites and instructions, and the Emperor will reward your proper dedication. |
+| 61–70 | **Honour the Recorders:** Information is only as good as the blessed mechanisms used to collect it, so it is essential to properly care for your machinery. Keep all devices pristine so their spirits are appeased and eager to operate. |
+| 71–80 | **Ever Vigilant:** Data not recorded is data that is lost forever. There is no telling when items of importance might appear, so always be ready to react to them from recording features in ink to isolating physicalities in huge Gellar-Field tanks. |
+| 81–90 | **Question Not the Cause:** It is not for those who gather the data to understand the goal or purpose behind the effort. Directives from those above you should be faithfully followed and trust the Emperor’s Judgement in their station. |
+| 91–100 | **Not Real Unless Recorded:** Events that are not preserved to parchment or dataslate for the ages do not exist except in error-prone memories. Always seek to document every deed, lest it be forgotten and consigned to dust. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Tin of Scribing Ink (empty) |
+| 06–10 | Scroll of Smudged Parchment |
+| 11–15 | Dataslate Pouch |
+| 16–20 | Lump of Melted Candle Wax |
+| 21–25 | Wide-brimmed Visor |
+| 26–30 | Focusing Lens (cracked) |
+| 31–35 | Ribbon Used to Bind Scrolls |
+| 36–40 | Autoquill Nib (dulled) |
+| 41–45 | Collection of Machine Spirit Cants |
+| 46–50 | Softly Glowing Rock |
+| 51–55 | Toggle Switch |
+| 56–60 | Fragment of Voidsuit Faceplate |
+| 61–65 | Small Fossilised Creature (2cm) |
+| 66–70 | Rad-Shield Glove (torn) |
+| 71–75 | Length of Leaky Tubing (10cm) |
+| 76–80 | Auspex Probe (broken) |
+| 81–85 | Set of Small Callipers (faulty) |
+| 86–90 | Thin Stick of Charcoal |
+| 91–95 | Dial from Transcription Station |
+| 96–100 | Section of Burnt Cable (5cm) |
+
+_Source: DH2 Enemies Without Character Creation Supplement, p. 3–4, 6–7_
 
 ## Named worlds
 

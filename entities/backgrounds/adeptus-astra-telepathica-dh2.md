@@ -10,6 +10,7 @@ sources:
   - "dh2/dh2-core-rulebook p51"
   - "dh2/dh2-core-rulebook p52"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12"
+  - "dh2/dh2-character-creation-supplement p14"
 ---
 
 # Adeptus Astra Telepathica (DH2)
@@ -33,6 +34,33 @@ _Tested on Terra:_ If the character takes the [Psyker](../elite-advances/psyker-
 **Background Aptitude:** Defence or Psyker
 
 **Recommended Roles:** [Chirurgeon](../roles/chirurgeon-dh2.md), [Mystic](../roles/mystic-dh2.md), [Sage](../roles/sage-dh2.md), [Seeker](../roles/seeker-dh2.md)
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Myrrhine Musk Stick |
+| 06–10 | Bent Spoon |
+| 11–15 | Torn Tarot Card |
+| 16–20 | Deck Plating Fragment |
+| 21–25 | Pressed Flower Petal |
+| 26–30 | Wooden Egg |
+| 31–35 | Necklace of Beads |
+| 36–40 | Metal Tube (5cm) |
+| 41–45 | Wide Black Ribbon (30cm) |
+| 46–50 | Cracked Looking Glass |
+| 51–55 | Animal Horn Chip |
+| 56–60 | Swath of Metallic Cloth |
+| 61–65 | Charred Mahogonite Chip |
+| 66–70 | Bag of Toenail Clippings |
+| 71–75 | Thin Glassteel Disc |
+| 76–80 | Crystal Ring |
+| 81–85 | Rusted Iron Nail |
+| 86–90 | Chipped Trilobite Fossil |
+| 91–95 | Broken Chrono |
+| 96–100 | Chipped Pearl |
+
+_Source: DH2 Character Creation Supplement, p. 14_
 
 ## Errata and FAQ
 

@@ -3,7 +3,7 @@ title: "Errata and FAQ: Dark Heresy (1st ed.)"
 slug: errata-dh1
 type: errata
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1]
 tags: [errata, line-dh1]
 sources:
@@ -670,7 +670,7 @@ Synskin on page 147 should be listed with other armours instead of clothing. As 
 
 On Table 5-14: Drugs and Consumables on page 148, Obscura has a price of 285. The price should be 28.
 
-**On:** [Obscura](../gear/drugs-and-consumables.md)
+**On:** [Obscura](../gear/drugs.md)
 
 Implant Systems on page 154 should include the addition “Mechadendrites are cybernetic limbs that are usually mounted on the back or shoulder. The maximum number of Mechadendrites a character can have mounted on their body is equal to their Toughness Bonus.”
 
@@ -939,7 +939,7 @@ The last sentence on page 89 which describes the effect of the Cult of the Red R
 
 In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
 
-**On:** [Styger Milk](../gear/drugs-and-consumables.md), [Guide](../gear/other-gear.md)
+**On:** [Styger Milk](../gear/consumables.md), [Guide](../gear/other-gear.md)
 
 The Cadence Promethium ‘Destroyer’ Destruction Device hand flamer on page 111 should have the word ‘Destruction’ replaced with ‘Incineration.’
 
@@ -955,7 +955,7 @@ In Table 4-2 Hive World Melee Weapons on page 124, the Emperor’s Whisper does 
 
 In the Hive Consumables, Drugs and Services table on page 131, the correct cost of Night Dust is 25 per dose.
 
-**On:** [Night Dust](../gear/drugs-and-consumables.md)
+**On:** [Night Dust](../gear/drugs.md)
 
 The description for the D’laku Crusade Pattern Hellgun on page 133 now includes the following information: “The D’laku hellgun has an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.”
 
@@ -1007,7 +1007,7 @@ The table on page 184 should be named Table 6-8: War Zone Drugs & Medical Gear.
 
 The final sentence of the description for Halo on page 184 should be replaced to read: “A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by –10, effects lasts for 1d10 hours.”
 
-**On:** [Halo](../gear/drugs-and-consumables.md)
+**On:** [Halo](../gear/drugs.md)
 
 The Eviscerator described on page 188 and in the Collected Melee Weapons table on page 250 should have a damage of 1d10+10 R and the [Tearing](../qualities/tearing-quality.md) quality.
 
@@ -1107,7 +1107,7 @@ The description of the Weapon/Gear Storage on page 183 should include the additi
 
 The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” changed to: “…by making a Challenging (+0) Perception Test or a Routine (+20) [Medicae](../skills/medicae-skill.md) Test.”
 
-**On:** [Toxin Wands](../gear/drugs-and-consumables.md)
+**On:** [Toxin Wands](../gear/consumables.md)
 
 The entry for the Mars Pattern Mark III Sunfury Assault Plasma Gun on page 251 should have a range of 80m.
 

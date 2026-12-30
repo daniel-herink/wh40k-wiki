@@ -2171,7 +2171,7 @@
    "source": "bc/bc-errata-english-cs3-hq p3"
   }
  ],
- "gear/drugs-and-consumables": [
+ "gear/drugs": [
   {
    "item": "Obscura",
    "line": "dh1",
@@ -2179,14 +2179,6 @@
    "text": "On Table 5-14: Drugs and Consumables on page 148, Obscura has a price of 285. The price should be 28.",
    "cite": "_Source: DH1 Errata v3.0, p. 9_",
    "source": "dh1/dh1-darkheresy-errata-v3-0 p9"
-  },
-  {
-   "item": "Styger Milk",
-   "line": "dh1",
-   "key": "In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and",
-   "text": "In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.",
-   "cite": "_Source: DH1 Errata v3.0, p. 14_",
-   "source": "dh1/dh1-darkheresy-errata-v3-0 p14"
   },
   {
    "item": "Night Dust",
@@ -2203,22 +2195,6 @@
    "text": "The final sentence of the description for Halo on page 184 should be replaced to read: “A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by –10, effects lasts for 1d10 hours.”",
    "cite": "_Source: DH1 Errata v3.0, p. 14_",
    "source": "dh1/dh1-darkheresy-errata-v3-0 p14"
-  },
-  {
-   "item": "Toxin Wands",
-   "line": "dh1",
-   "key": "The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” ",
-   "text": "The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” changed to: “…by making a Challenging (+0) Perception Test or a Routine (+20) Medicae Test.”",
-   "cite": "_Source: DH1 Errata v3.0, p. 15_",
-   "source": "dh1/dh1-darkheresy-errata-v3-0 p15"
-  },
-  {
-   "item": "Medikit (Advanced)",
-   "line": "rt",
-   "key": "Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus ",
-   "text": "Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to Medicae Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”",
-   "cite": "_Source: RT Living Errata v1.4, p. 4_",
-   "source": "rt/rt-errata-v-1-4-hq p4"
   },
   {
    "item": "Spook",
@@ -2997,6 +2973,32 @@
    "text": "The last sentence on page 89 which describes the effect of the Cult of the Red Redemption elite advance package should read: “Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.”",
    "cite": "_Source: DH1 Errata v3.0, p. 13_",
    "source": "dh1/dh1-darkheresy-errata-v3-0 p13"
+  }
+ ],
+ "gear/consumables": [
+  {
+   "item": "Styger Milk",
+   "line": "dh1",
+   "key": "In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and",
+   "text": "In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.",
+   "cite": "_Source: DH1 Errata v3.0, p. 14_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p14"
+  },
+  {
+   "item": "Toxin Wands",
+   "line": "dh1",
+   "key": "The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” ",
+   "text": "The description of the Toxin Wand on page 184 should have the line which ends “…by making a Perception Test.” changed to: “…by making a Challenging (+0) Perception Test or a Routine (+20) Medicae Test.”",
+   "cite": "_Source: DH1 Errata v3.0, p. 15_",
+   "source": "dh1/dh1-darkheresy-errata-v3-0 p15"
+  },
+  {
+   "item": "Medikit (Advanced)",
+   "line": "rt",
+   "key": "Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus ",
+   "text": "Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to Medicae Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”",
+   "cite": "_Source: RT Living Errata v1.4, p. 4_",
+   "source": "rt/rt-errata-v-1-4-hq p4"
   }
  ],
  "weapons/destroyer": [

@@ -70,15 +70,21 @@ GEAR_CATEGORIES = [
     # moves the rows whose text says they go on armour
     (r"^(?!.*weapon).*armou?r.*(upgrade|modification)", "armour-upgrades", "Armour Upgrades"),
     (r"upgrade|downgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
-    (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),
+    (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),      # split by data/drug_pages.json
     (r"tool", "tools", "Tools"),
     (r"^(?:table [\d–-]+: ?)?diseases?$", "diseases", "Diseases"),
     (r"cybernetic|bionic|implant", "cybernetics", "Cybernetics"),
     (r"clothing|personal|worn", "clothing-and-personal-items", "Clothing and Personal Items"),
 ]
 OTHER_GEAR = ("other-gear", "Other Gear")
+DRUG_EFFECTS: dict[str, list[str]] = {}      # from data/drug_pages.json
+DRUG_PAGES = {"drugs": "Drugs", "poisons": "Poisons", "consumables": "Consumables"}
 # lines under the title of a gear page
-GEAR_INTRO = {"diseases": "Diseases that Black Crusade treats as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a "
+GEAR_INTRO = {
+              "drugs": "Anything taken for its effect on body or mind. The general rules of each line, with overdosing and addiction, stand below the table. “Addictive” names the lines whose books say that the drug causes addiction; "
+                       "— means that they do not say so; “Unclear”: Tome of Excess calls the drugs of its section addictive, but does not label this item a drug. The table is a summary: the entry of the drug has the full rules. Related: [Poisons](poisons.md), [Consumables](consumables.md) (alcohol, recaf and lho-sticks too), [Chem-Use](../skills/chem-use-skill.md).",
+              "consumables": "Food, drink, smokes, medical supplies, oils and repair materials. Some lines treat alcohol, recaf and lho-sticks as drugs: the rules for excessive use and addiction are on [Drugs](drugs.md). Related: [Poisons](poisons.md), [Services](services.md).",
+              "diseases": "Diseases that have rules of their own. Those of Black Crusade count as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a "
                           "[Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md). A disease of Rogue Trader: [the Grasping Rot](other-gear.md#the-grasping-rot)."}
 GRENADE_NAME_RE = re.compile(r"\b(grenade|missile|bomb|charge|round|shell)s?\b", re.I)
 
@@ -657,10 +663,11 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
            f"tags: [gear, {cat_slug}] ", "sources:"] + [f"  - \"{s}\"" for s in srcs] + ["---", "", f"# {label}", ""]
     if cat_slug in GEAR_INTRO:
         out += [GEAR_INTRO[cat_slug], ""]
-    out += ["| Item | Lines |", "|---|---|"]
+    more = DRUG_EFFECTS if cat_slug == "drugs" else {}
+    out += ["| Item | Lines | Effect in short | Addictive |", "|---|---|---|---|"] if more else ["| Item | Lines |", "|---|---|"]
     for it in members:
         ls = sorted({LINE_SHORT[a["line"]] for a in it["appearances"]}, key=lambda s: list(LINE_SHORT.values()).index(s))
-        out.append(f"| [{it['name']}](#{slugify(it['name'])}) | {', '.join(ls)} |")
+        out.append(f"| [{it['name']}](#{slugify(it['name'])}) | {', '.join(ls)} |" + "".join(f" {x} |" for x in more.get(it["name"], [])))
     out += ["", *rule_boxes(members, book_meta, first=True)]
     for it in members:
         cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
@@ -703,6 +710,31 @@ def main() -> int:
         "Items found only in errata documents (kept as entities), or only on reprint pages (data/reprint_pages.json;\n"
         "marked MISSING, no entity: find the real row, or add an alias if it is printed under another name).\n\n"
         + "\n".join(sorted(reprint_only)) + "\n")
+    for x in json.loads((args.aliases.parent / "items_without_table.json").read_text()):      # described in the text only
+        if args.only and x["slug"] not in args.only:
+            continue
+        rec = book_meta.setdefault(x["slug"], next(r for r in manifest if r["slug"] == x["slug"]))      # the book may have no tables at all
+        text = text_under(args.raw_dir / rec["line"] / x["slug"] / f"{x['slug']}-full.md", x["page"], x["heading"])
+        if not text or ("gear", norm_key(x["name"])) in items:
+            sys.exit(f"items_without_table.json: {x['name']}: no text, or already an item")
+        cat = next(((s, l) for s, l in [*((s, l) for _, s, l in GEAR_CATEGORIES), OTHER_GEAR, *DRUG_PAGES.items()] if s == x["category"]))
+        items["gear", norm_key(x["name"])] = {"name": x["name"], "kind": "gear", "category": cat, "names_seen": {x["name"]}, "appearances": [{
+            "reprint": False, "errata": False, "line": rec["line"], "slug": x["slug"], "authority": rec["authority"], "priority": rec["priority"], "book_type": rec["book_type"], "page": x["page"],
+            "table_title": "", "section": None, "cells": x["cells"], "name_in_book": x["name"], "footnotes": [], "corrected": {}, "desc": text, "desc_page": x["page"], "desc_match": "exact",
+            "desc_heading": x["heading"], "categories": [], "kind": "gear"}]}
+    split = json.loads((args.aliases.parent / "drug_pages.json").read_text())
+    DRUG_EFFECTS.update(split["effects"])
+    if bad := set(split["effects"]) ^ set(split["drugs"]):
+        sys.exit(f"drug_pages.json: drugs without an effect, or the reverse: {sorted(bad)}")
+    for page, label in DRUG_PAGES.items():
+        for n in split[page]:
+            it = items.get(("gear", norm_key(n)))
+            if it:
+                it["category"] = (page, label)
+            elif not args.only:
+                sys.exit(f"drug_pages.json: no gear item {n!r}")
+    if lost := [it["name"] for it in items.values() if it["category"] and it["category"][0] == "drugs-and-consumables"]:
+        sys.exit(f"drug_pages.json: say on which page these belong: {lost}")
     today = dt.date.today().isoformat()
     sa = args.aliases.parent / "see_also.json"
     for src, targets in (json.loads(sa.read_text()) if sa.exists() else {}).items():

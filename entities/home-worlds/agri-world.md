@@ -11,6 +11,10 @@ sources:
   - "dh2/dh2-enemies-within p25"
   - "dh2/dh2-enemies-within p26"
   - "dh2/dh2-enemies-within p86"
+  - "dh2/dh2-enemies-within-character-creation-supplement p3"
+  - "dh2/dh2-enemies-within-character-creation-supplement p4"
+  - "dh2/dh2-enemies-within-character-creation-supplement p5"
+  - "dh2/dh2-enemies-within-character-creation-supplement p7"
 ---
 
 # Agri-World
@@ -97,6 +101,109 @@ Working on any agri-world, no matter its produce, is harsh and remorseless. Ther
 Agri-worlds often supply the bulk of their Imperial Tithes in edible produce rather than manpower, given their relatively low populations and the importance of their exports. Still, the Imperial Guard is known to draw in agri-world natives, especially in times of invasion for nearby planets. Some agri-worlders might develop an affinity for machinery, after much experience working with auto-scythes or harvest crawlers, and could be noticed for recruitment into the Cult Mechanicus. The Ecclesiarchy calls to others, from their years spent intoning prayers for successful harvests. The endless tabulations of harvest output, seed usage, or other essential organisational recording can indicate a talent perfectly suited to the Adeptus Administratum and a vital posting anywhere across the Imperium. The curse of mutation is also present, though less often confronted and eradicated. Agri-worlds, with lower population densities, allow the afflicted to more easily hide deformities or elude watchful eyes. Such characters would welcome escape offworld, where they can repay their rescuers with inhuman muscle or arcane abilities.
 
 _Source: DH2 Enemies Within, p. 25–26_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Sprout | 1.70m/85kg | 1.60m/50kg |
+| 21–50 | Weedy | 1.75m/75kg | 1.65m/45kg |
+| 51–80 | Oaken | 1.80m/95kg | 1.70m/65kg |
+| 81–90 | Willowy | 1.90m/80kg | 1.80m/55kg |
+| 91–100 | Generous | 1.65m/105kg | 1.65m/70kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Seedling (15+1d10) |
+| 11–20 | Seedling (15+1d10) |
+| 21–30 | Ripe (25+1d10) |
+| 31–40 | Ripe (25+1d10) |
+| 41–50 | Ripe (25+1d10) |
+| 51–60 | Ripe (25+1d10) |
+| 61–70 | Ripe (25+1d10) |
+| 71–80 | Ripe (25+1d10) |
+| 81–90 | Deep-rooted (40+1d10) |
+| 91–100 | Deep-rooted (40+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Blond | Grey |
+| 31–50 | Tan | Ginger | Blue |
+| 51–70 | Fair | Black | Green |
+| 71–90 | Ruddy | Grey | Brown |
+| 91–100 | Pallid | Brown | Red |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Bald Spot |
+| 07–12 | Large Birthmark |
+| 13–18 | Broken Nose |
+| 19–24 | Yellowed Eyes |
+| 25–30 | Crooked Teeth |
+| 31–36 | Thinned Eyebrows |
+| 37–42 | Smokey Odour |
+| 43–48 | Torn Ear |
+| 49–54 | Stooped Posture |
+| 55–60 | Grass-stained Fingernails |
+| 61–66 | Missing Earlobe |
+| 67–72 | Hunched Shoulders |
+| 73–78 | Widely Spaced Eyes |
+| 79–84 | Thin Lips |
+| 85–90 | Burn Scars |
+| 91–96 | Hairy Ears |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Earth to Earth:** Always ensure a vessel takes a portion of the land with it when it departs, such as a lump of soil or handful of grass, to share the Emperor’s blessings from one world to the next. |
+| 11–20 | **Share the Pain, Share the Gain:** Watering the green with red shows respect for the blessed crops that feed Mankind. Always cut one’s thumb before cutting a plant or chopping wood, or suffer poor digestion for a fortnight. |
+| 21–30 | **Water to Water:** The waters that bind all humans and the worlds they inhabit is one. Whenever it rains, spit into a puddle or open body of water, or be thirsty the rest of the day. |
+| 31–40 | **Grand in the Light, Small in the Dark:** When light is strongest, be of least dark so vile things cannot find any haven. Stand upright when the sun is directly overhead to lessen one’s shadow and shine brightly for the Emperor. |
+| 41–50 | **Strength from the Dead:** Even when departed to the Emperor, the fallen should aid the living. Grind a bone from the departed and add it into the next meal. |
+| 51–60 | **Tread Lightly, Grow Brightly:** Only through direct communion with the ground can luck grow in abundance. Honour the soil by walking barefoot on it before planting, or to ensure terrain acts favourably in battle. |
+| 61–70 | **Smooth Cuttings, Strong Blessings:** No scything should be unimportant. Gather and bury one’s trimmed hair to promote a speedy harvest, or to smooth a comrade’s passage to the Emperor’s embrace. |
+| 71–80 | **Deny the Black, Embrace the Green:** Patience is rewarded at night. Those who place a plucked leaf over each eye before sleeping will see crops grow faster and voyages pass more smoothly. |
+| 81–90 | **Close the Season, Sound the Horn:** Announce every victory loudly and with pride, so the Emperor can rejoice. After the last crops are taken from a field or a hard-fought battle is won, stomp on the ground in a thunderous manner. |
+| 91–100 | **Connect to the Land, Taller You Stand:** It behooves the tillers to know their fields. Sprinkle soil taken from the first steps onto a new land into one’s shoes, and only remove it when leaving. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Knife Handle (cracked) |
+| 06–10 | Toenail (yours) |
+| 11–15 | Bundle of Dried Leaves |
+| 16–20 | Charcoal Stylus |
+| 21–25 | Mealbrick wrapper |
+| 26–30 | Pouch of Burnt Soil |
+| 31–35 | Clump of Lichen |
+| 36–40 | Frayed Scrap of Cloth |
+| 41–45 | Rusted Coin |
+| 46–50 | Dried Root (inedible) |
+| 51–55 | Broken Lens |
+| 56–60 | Insect in Amber |
+| 61–65 | Length of Twine (10cm) |
+| 66–70 | Wooden Dowel (split) |
+| 71–75 | Seed Pod (empty) |
+| 76–80 | Small Fossil |
+| 81–85 | Pressed Leaf |
+| 86–90 | Vial of Native Rainwater |
+| 91–95 | Bloodstained Bandana |
+| 96–100 | Small Pebble |
+
+_Source: DH2 Enemies Within Character Creation Supplement, p. 3–5, 7_
 
 ## Named worlds
 

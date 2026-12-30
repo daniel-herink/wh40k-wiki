@@ -34,6 +34,8 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**See also:** [Using Weapons](../weapons/using-weapons.md)
+
 | Item | Lines |
 |---|---|
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |

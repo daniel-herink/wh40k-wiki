@@ -3,7 +3,7 @@ title: "Requisition"
 slug: requisition
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw, dh2]
 tags: [rules, line-dw, line-dh2]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "dh2/dh2-core-rulebook p143"
   - "dw/dw-ritesofbattle p213"
   - "dw/dw-ritesofbattle p214"
+  - "dh2/dh2-core-rulebook p144"
 ---
 
 # Requisition
@@ -190,3 +191,17 @@ To repair a damaged item, the character makes a [Tech-Use](../skills/tech-use-sk
 To acquire an item or service, a character must make a Requisition test. To do so, the character makes a test and compare the result to his Influence characteristic. This test is modified by the Availability of the item being acquired, the status of the item being acquired, any items traded, as well as any modifiers decided by the GM due to location-specific conditions. If the character succeeds, he acquires the item or service. Acquired weapons come with two standard ammunition clips, plus one extra clip for every degree of success on the test beyond the first. Successful requisitions for ammo clips yield two clips, plus one extra clip for every degree of success beyond the first, while those for grenades, drugs, and other single-use items garner one item, plus one extra for every degree of success on the test beyond the first. Each time a character makes a Requisition test to acquire an item with a negative Availability modifier, the group’s Subtlety value is decreased by a number equal to the tens digit of that availability modifier. Thus, a Requisition test to acquire an item with the Scarce (–20) availability modifier decreases the group’s Subtlety by 2, even if the attempt was unsuccessful. Other tests can impact Subtlety at the GM’s discretion, such as in highly conspicuous settings or when dealing with infamous merchants. Each test should also take time to conduct, with the Acolyte relating what means he is using and where he is going. The GM can then apply a realistic time for the attempt to prevent the warband from spending undue time acquiring items during their investigations and adventures.
 
 _Source: DH2 Core Rulebook, p. 141–143_
+
+#### Location Modifiers (DH2)
+
+The worlds of the Imperium are infinitely varied, and what is available on a crowded hive world can be very different from what is available on a backwater feral world. Some items might be impossible to obtain on certain worlds or locations. Lasguns, for example, are commonly used across the Imperium, but an Acolyte might not be able to find a working las power cell on a remote feral world. The GM can apply modifiers to the Requisition test based on the economy and trade network of the current location, including native creeds and technological conditions. In cases where the character is not near any source from which he could acquire the item or service, the GM can even simply disallow the Requisition test.
+
+#### Trading in Items (DH2)
+
+When attempting to obtain an item or service, any bargaining chip is helpful. When a character is making a Requisition test, he can offer up one item he has in his possession to trade in, making the test easier. The item selected to trade must have an availability lower than the item being requisitioned. For example, if the item being requisitioned has an availability of –20, the traded in item must have an availability of –30 or below. When trading in an item this way, the character gets a bonus to his Requisition test equal to the difference between the two items’ availabilities. For example, if the item being requisitioned has an availability of –10, and the item being traded in has an Availability of –30, the character gains a +20 bonus to his Requisition test. If the Requisition test succeeds, the offered item is traded away, and lost. If the test fails, however, the item is not traded, and the character keeps it.
+
+#### “The Emperor Provides...” (DH2)
+
+A player might decide that it is in his character’s best interest to focus his skills so that he is better suited for acquiring equipment. In this way, one Acolyte could be the main negotiator for obtaining unusual items for the warband, or for bartering for any extra gear. A character who chooses to develop himself in this way would likely seek to advance his [Commerce](../skills/commerce-skill.md) skill and Fellowship characteristic. Following this path, the warband improves its odds of having access to the most appropriate gear for its investigation, and might even acquire a few luxuries along the way. Any time that a character seeks to obtain an item, he begins by identifying the person or group most likely to provide it. Once he has done so, he can engage in a Challenging (+0) Opposed Commerce test. For every degree of success on the test, the Acolyte receives a +10 bonus to his Requisition test to obtain an item. Three or more degrees of failure, however, imposes a –10 penalty on the test and could possibly impact the warband’s Subtlety.
+
+_Source: DH2 Core Rulebook, p. 144_

@@ -10,6 +10,10 @@ sources:
   - "dh2/dh2-enemies-beyond p27"
   - "dh2/dh2-enemies-beyond p28"
   - "dh2/dh2-enemies-beyond p100"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p3"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p4"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p5"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p7"
 ---
 
 # Daemon World
@@ -71,6 +75,109 @@ When a planet is classified as a Daemon world, it is present in realspace or has
 One characteristic that many of these survivors show is a stronger connection to the Warp. They are forever attuned to disturbances and entities from the other side of the veil. While this skill only seems to be active in realspace, this sensitivity allows them to know when daemonic entities or psychic phenomena are nearby. Those few capable of explaining how it works for them indicate that it is an infusion of colour and brilliance in what is largely a grey world. These rare individuals come to an Inquisitor’s service bearing the scars of exposure. Odd compulsions, night terrors, and paranoia are common among these survivors. Many display wills of steel, forged in their daily resistance to their daemonic homeland, or possess humour bitter and dark to reflect the horrors they have lived through. Knowing this, Inquisitors using Acolytes from a Daemon world maintain a short leash on these individuals, for the threat of corruption is always strong.
 
 _Source: DH2 Enemies Beyond, p. 27–28_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Lesser | 1.70m/85kg | 1.60m/50kg |
+| 21–50 | Sinuous | 1.75m/75kg | 1.65m/45kg |
+| 51–80 | Muscular | 1.80m/95kg | 1.70m/65kg |
+| 81–90 | Gaunt | 1.90m/80kg | 1.80m/55kg |
+| 91–100 | Corpulent | 1.65m/105kg | 1.55m/70kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Runner (16+1d10) |
+| 11–20 | Runner (16+1d10) |
+| 21–30 | Rock (24+1d10) |
+| 31–40 | Rock (24+1d10) |
+| 41–50 | Rock (24+1d10) |
+| 51–60 | Rock (24+1d10) |
+| 61–70 | Rock (24+1d10) |
+| 71–80 | Rock (24+1d10) |
+| 81–90 | Saint (32+1d10) |
+| 91–100 | Saint (32+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Copper | Purple |
+| 31–50 | Tan | Blond | Blue |
+| 51–70 | Fair | Black | Green |
+| 71–90 | Ruddy | White | Red |
+| 91–100 | Golden | White | Brown |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Webbed Toes |
+| 07–12 | Extremely Stiff Posture |
+| 13–18 | Elongated Canine Teeth |
+| 19–24 | Stunningly Attractive |
+| 25–30 | Missing Eyebrows |
+| 31–36 | Thick Skin |
+| 37–42 | Hairless |
+| 43–48 | Reddish Sclera |
+| 49–54 | Aquila Branding |
+| 55–60 | Oily Hair |
+| 61–66 | Long Fingers |
+| 67–72 | Vibrant Birthmark |
+| 73–78 | Shifting Scars |
+| 79–84 | Mismatched Eye Colours |
+| 85–90 | Blinks Too Often |
+| 91–96 | Odd Odour |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Endless Appetites:** Those who enjoy excesses, be they food, drink, or base sensation, can only find themselves starving and deprived when they are without such things. Self-denial is the only true path to self-reliance. |
+| 11–20 | **Feel the Pain:** Any who would try to understand and share the pain of others will only find that pain only multiplied. Empathy is for the weak; the Emperor knows the pain of His subjects, and that should be enough for anyone. |
+| 21–30 | **Seek the Truth:** The untainted truth is the foulest of poisons. Any who would insist that the truth is all should instead try to find whatever enjoyment possible, for a life filled with truth has no room for the Emperor. |
+| 31–40 | **Honour is All:** A life structured around perfect integrity in one’s actions is a life made of brittle bricks. Do not demand honourable behaviour from anyone, or hold yourself to such standards—concentrate instead only on the end results. |
+| 41–50 | **Hope Pains Eternal:** To long for a better future is to be forever disappointed. Forego any faith that tomorrow could be an improvement on yesterday; the only faith that matters is your faith in the Emperor. |
+| 51–60 | **Fall to Pride:** Those who dare take pride in their accomplishments are surely seeking destruction. Always remember that self-satisfaction can only lead to arrogance, so shrug off compliments and concentrate on past failings instead. |
+| 61–70 | **Perfect Vision:** To truly study the world around you in exacting clarity is to witness more than mortal minds can withstand. Better to merely see and not observe, and trust that the Emperor is watching over all. |
+| 71–80 | **Never Forget:** Those who forget the past might repeat it, but those who cannot forget it are doomed to never be content with the present. Memories can only lead to pain, so let them go and apply yourself to surviving the current day. |
+| 81–90 | **Pressing Throngs:** There are few hells worse than those that come from being surrounded by maddening crowds. Find solace in solitude instead, for in the end we are all alone save for the Emperor’s grace. |
+| 91–100 | **Persistent Dreams:** The fantasies of sleep can make the night pass more easily, but dreams that refuse to fade away in waking hours only reinforce the horrid nature of life. Better to forget your dreams and live in the world around you. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Sealed Pot of Oily Mud |
+| 06–10 | Glistening Feather |
+| 11–15 | Dead Compass |
+| 16–20 | Lump of Wax |
+| 21–25 | Bag of Grass Clippings |
+| 26–30 | Dried Piece of Meat |
+| 31–35 | Chunk of Rough Glass |
+| 36–40 | Faded Prayer Parchment |
+| 41–45 | Remains of Burned-Out Candle |
+| 46–50 | Vial of Blood (not yours) |
+| 51–55 | Chip of Obsidian Horn |
+| 56–60 | Chewed-Up Bolter Shell |
+| 61–65 | Iron Shackles (bent open) |
+| 66–70 | Bag of Bone Dust |
+| 71–75 | Root of Unknown Plant |
+| 76–80 | Backwards-Running Chrono |
+| 81–85 | Pressed Violet Flower |
+| 86–90 | Chip of Voidship Hull |
+| 91–95 | Rock with Claw Marks |
+| 96–100 | Hand-Carved Wooden Aquila |
+
+_Source: DH2 Enemies Beyond Character Creation Supplement, p. 3–5, 7_
 
 ## Named worlds
 

@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p57"
   - "dh2/dh2-core-rulebook p58"
+  - "dh2/dh2-character-creation-supplement p15"
 ---
 
 # Imperial Guard (DH2)
@@ -54,3 +55,30 @@ Some Guardsmen might rise to a position of command, and learn something of the t
 Part of the vicious Hrax Bloodknives, this unit specialises in infiltration and destruction, and has breached impassable fortifications and forced tank formations to a grinding halt. As in all Hraxian forces, the unit’s lasguns are fitted with chainblades for close-quarters fighting. Accompanied with Tech-Priest Enginseers, the demolitions squads venture deep behind lines to plant explosives and mines, and the 33rd is well known for always finding enemy units to rip apart with their silenced chainblades.
 
 _Source: DH2 Core Rulebook, p. 57–58_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Burnt Las Power Pack |
+| 06–10 | Xenos Skin Fragment |
+| 11–15 | Braided Boot Lace |
+| 16–20 | Bent Grenade Pin |
+| 21–25 | Bloodstained Rock |
+| 26–30 | Chip of Tank Tread |
+| 31–35 | Shard of Ceramite Armour |
+| 36–40 | Ration Pack Foil |
+| 41–45 | Small Iron Horseshoe |
+| 46–50 | Rock that Glows in Dark |
+| 51–55 | Cracked Baton |
+| 56–60 | Ork Toof Necklace |
+| 61–65 | Chunk of Fused Sand |
+| 66–70 | Bloodstained Bandage |
+| 71–75 | Smoked Glass Shard |
+| 76–80 | Frayed Pennant |
+| 81–85 | Old Helmet Strap |
+| 86–90 | Dented Belt Buckle |
+| 91–95 | Form 4111-JUN-555 |
+| 96–100 | Burnt and Cracked Commendation Medal |
+
+_Source: DH2 Character Creation Supplement, p. 15_

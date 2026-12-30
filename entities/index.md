@@ -3,7 +3,7 @@ title: "Warhammer 40,000 Roleplay Wiki"
 slug: index
 type: index
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [index]
 sources:
@@ -63,7 +63,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
 | [Talents](talents/) | 834 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
-| [Traits](traits/) | 334 | every Trait |
+| [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
 
@@ -71,11 +71,11 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1142 | every weapon |
+| [Weapons](weapons/) | 1143 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
 | [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
 | [Armour](armour/) | 180 | every armour; general rules: [Using Armour](armour/using-armour.md) |
-| [Force Fields](force-fields/) | 32 | every force field |
-| [Gear](gear/) | 13 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear |
+| [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
+| [Gear](gear/) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 185 | every vehicle |
 
 ## Starships

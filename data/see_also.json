@@ -1,6 +1,24 @@
 {
-  "_comment": "Links from one gear entry to another: item -> related items.",
-  "Laud Hailer": [
-    "Monotask Servo-Skull (Loud Hailer)"
-  ]
+ "_comment": "Links from one gear entry to another: item -> related items.",
+ "Laud Hailer": [
+  "Monotask Servo-Skull (Loud Hailer)"
+ ],
+ "Lho": [
+  "Lho Sticks"
+ ],
+ "Lho Sticks": [
+  "Lho"
+ ],
+ "Delay Agent (Toxin)": [
+  "Binary Agents"
+ ],
+ "Binary Agents": [
+  "Delay Agent (Toxin)"
+ ],
+ "Medi-kit": [
+  "Medikit (Advanced)"
+ ],
+ "Final Kiss": [
+  "Alcohol"
+ ]
 }

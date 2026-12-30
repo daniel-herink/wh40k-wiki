@@ -12,6 +12,10 @@ sources:
   - "dh2/dh2-enemies-beyond p29"
   - "dh2/dh2-enemies-beyond p30"
   - "dh2/dh2-enemies-beyond p84"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p3"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p4"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p6"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p7"
 ---
 
 # Penal Colony
@@ -112,6 +116,109 @@ Individuals who have skills and talent outside the norm are often noticed by tho
 Penal colonies hold all kinds of criminals and therefore also all kinds of hidden talents. While most doomed to such a world are rough thugs or insane killers, some inmates are gifted thinkers, skilled procurers, rousing orators, or budding technomats who were captured and incarcerated for activities that local rulers deemed heretical or revolutionary (or simply bothersome). Once imprisoned with others of their ilk, they might hone their skills or develop new ones. If ever unleashed upon the Imperium, most are eager to share their new abilities with unsuspecting enemies on the direction of their Inquisitorial masters.
 
 _Source: DH2 Enemies Beyond, p. 29–30_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Chain | 1.65m/60kg | 1.55m/40kg |
+| 21–50 | Stiletto | 1.85m/80kg | 1.75m/60kg |
+| 51–80 | Hammer | 1.80m/90kg | 1.70m/65kg |
+| 81–90 | Boulder | 1.70m/100kg | 1.60m/75kg |
+| 91–100 | Stubber | 1.75m/95kg | 1.65m/70kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | New Meat (20+1d10) |
+| 11–20 | New Meat (20+1d10) |
+| 21–30 | New Meat (20+1d10) |
+| 31–40 | Convict (30+1d10) |
+| 41–50 | Convict (30+1d10) |
+| 51–60 | Convict (30+1d10) |
+| 61–70 | Convict (30+1d10) |
+| 71–80 | Lifer (40+2d10) |
+| 81–90 | Lifer (40+2d10) |
+| 91–100 | Lifer (40+2d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | None | Brown |
+| 31–50 | Tan | Black | Green |
+| 51–70 | Fair | Blond | Dark Blue |
+| 71–90 | Ruddy | Brown | Hazel |
+| 91–100 | Pale | Chestnut | Black |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Missing Fingertip |
+| 07–12 | Scarred Back |
+| 13–18 | Broken Nose |
+| 19–24 | Missing One Toe |
+| 25–30 | Tattoos (Gang) |
+| 31–36 | Slight Overbite |
+| 37–42 | Torn Ear |
+| 43–48 | Double- Jointed |
+| 49–54 | ID Tattoo (Burnt Off) |
+| 55–60 | Hairy Knuckles |
+| 61–66 | Multiple Piercings |
+| 67–72 | Torn Fingernails |
+| 73–78 | Metal Teeth |
+| 79–84 | Tattoos (Personal) |
+| 85–90 | Shuffling Gait |
+| 91–96 | Nervous Tic |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Code of Silence:** No matter what the event, never speak of it to outsiders or warders. Despite the intentions or assurances of others, it is better to deal with transgressions against yourself or your cadre internally and through your own means. |
+| 11–20 | **Code of Vengeance:** Every slight must be returned, no matter how small or who it was from. Anything less only invites further disrespect, and so any misconceptions concerning your strength must be corrected lest others also act against you. |
+| 21–30 | **Code of Blood:** Family is all, be the connection arise from shared blood or shared bloodshed. Care for your kin, and your kin will care for you. Turn against your blood kin, and no one will aid you when your kin come for your blood. |
+| 31–40 | **Code of Forgiveness:** The only way for bloodshed to end is to grant forgiveness, not out of weakness but out of pragmatism. Endless conflict profits no one, and if needed you can always strike once a back is foolishly turned to you. |
+| 41–50 | **Code of Protection:** Take care to watch for danger, and prepare for any occurrence. With proper protection, attacks and insults can be turned away or twisted against a foe, and others will flock to your side as they see your power. |
+| 51–60 | **Code of Remembrance:** Never forget, ever. The past is everything, and once it is lost then so are the lives and deeds of those who came before you. Thus so too will your own deeds turn to dust when you are gone if they are forgotten. |
+| 61–70 | **Code of Trust:** The highest honour you can bestow on others is to rely on them, no matter how bad things get. They will stand with you when death or worse is on the line, and you for them—without such trust, life is worthless. |
+| 71–80 | **Code of Reliance:** There are only two things you can count on in the end: yourself and the Emperor—and the Emperor expects you to take care of yourself, as He’s busy. Mind yourself, and let the Emperor can take care of the rest. |
+| 81–90 | **Code of Faith:** There is more around you than prison walls and iron chains, but only those who reach out and place their fate in the Emperor’s hands will ever see this. Have faith that the Emperor acts through all things, and you will be rewarded. |
+| 91–100 | **Code of Discipline:** The best way to survive is to always follow a strict internal regimen and rigidly control yourself no matter the madness around you. Only when you master yourself can you master others. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Bloodstained Bandana |
+| 06–10 | Set of Juggling Balls |
+| 11–15 | Cracked Leg Irons |
+| 16–20 | Leather Cap |
+| 21–25 | Glassteel Armonica Disk |
+| 26–30 | Pouch of Crumbled Masonry |
+| 31–35 | Metal Key |
+| 36–40 | Broken Shock Maul Haft |
+| 41–45 | Regicide Piece |
+| 46–50 | Paintbrush |
+| 51–55 | Broken Shiv |
+| 56–60 | Orange Tunic (torn) |
+| 61–65 | Cracked Guard’s Badge |
+| 66–70 | Metal Shot Glass |
+| 71–75 | Broken Tattoo Needle |
+| 76–80 | Cracked Reading Lens |
+| 81–85 | Lho Stick Stub |
+| 86–90 | Leaky Flask |
+| 91–95 | Explosive Collar Fragments |
+| 96–100 | Expired Handmeal Brick |
+
+_Source: DH2 Enemies Beyond Character Creation Supplement, p. 3–4, 6–7_
 
 ## Named worlds
 

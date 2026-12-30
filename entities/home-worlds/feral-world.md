@@ -16,6 +16,12 @@ sources:
   - "dh2/dh2-enemies-within p105"
   - "dh2/dh2-enemies-without p87"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p7"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p8"
+  - "dh2/dh2-character-creation-supplement p12"
 ---
 
 # Feral World
@@ -192,6 +198,109 @@ Feral worlders can be as diverse, and might encompass nomadic hunters, cave dwel
 Many feral world characters took up arms for the Imperium and later used the skills they learnt in the service of an Inquisitor. They are drafted into the Imperial Guard by the millions, whole regiments formed from single tribes or clans; soon their swords, spears, and shields are replaced with lasguns to fight the enemies of Mankind. It can be a brutal and unforgiving way to leave their surroundings behind, thrust into a war light-years from their home world. Those that survive are destined to become among the best the Imperium has to offer, skilled in the arts of war but retaining their hardy origins, able to adapt and endure where others fail. They might also leave their world by choice, seeking out the tales and legends they have heard of far-off worlds and men that walk between the stars. These are rare individuals indeed, fighting their way up from nothing to take their place among the Emperor’s faithful. More likely, feral worlders seek help to explore the stars, impressing an Imperial Acolyte or even an Inquisitor with combat prowess or tracking skills and earning a place at his side. Some are burdened with the psyker curse. These damned souls can expect only a lifetime of being feared and reviled as shamans, wizards, or oracles. Many face a brutal death at the hands of their own people, or become a sacrifice to their ancient gods. Taken away by the Black Ships of the Adeptus Astra Telepathica for sanctioning and training in the use of their gifts, some might in time come to be of use to the Imperium and their new masters.
 
 _Source: DH2 Core Rulebook, p. 33–34_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Rangy | 1.90m/65kg | 1.80m/60kg |
+| 21–50 | Lean | 1.75m/60kg | 1.65m/55kg |
+| 51–80 | Muscular | 1.85m/85kg | 1.70m/70kg |
+| 81–90 | Squat | 1.65m/80kg | 1.55/70kg |
+| 91–100 | Strapping | 2.10m/120kg | 2m/100kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Warrior (15+1d10) |
+| 11–20 | Warrior (15+1d10) |
+| 21–30 | Warrior (15+1d10) |
+| 31–40 | Warrior (15+1d10) |
+| 41–50 | Warrior (15+1d10) |
+| 51–60 | Warrior (15+1d10) |
+| 61–70 | Warrior (15+1d10) |
+| 71–80 | Old One (25+1d10) |
+| 81–90 | Old One (25+1d10) |
+| 91–100 | Old One (25+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Red | Blue |
+| 31–50 | Tan | Blond | Grey |
+| 51–70 | Fair | Brown | Brown |
+| 71–90 | Ruddy | Black | Green |
+| 91–100 | Bronze | Grey | Yellow |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Hairy Knuckles |
+| 07–12 | Joined Eyebrows |
+| 13–18 | Warpaint |
+| 19–24 | Huge Hands |
+| 25–30 | Filed Teeth |
+| 31–36 | Beetling Brows |
+| 37–42 | Musky Smell |
+| 43–48 | Hairy |
+| 49–54 | Ripped Ears |
+| 55–60 | Long Fingernails |
+| 61–66 | Tribal Tattooing |
+| 67–72 | Scarring |
+| 73–78 | Pierced Nose |
+| 79–84 | Cat’s Eyes |
+| 85–90 | Small Head |
+| 91–96 | Thick Jaw |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Ward of Soil:** Each world protects those who honour it; applying a handful of native soil to the skin helps keep foul spirits at bay. |
+| 11–20 | **Unlucky Colour:** The sky flashed an unnatural shade just before the tribe's greatest disaster; this colour must be shunned whenever it appears. |
+| 21–30 | **Hunter’s Oath:** Eating food that he did not personally kill brings bad luck, and only acts of contrition can appease the angry spirits. |
+| 31–40 | **Thirsty Blade:** The spirit of a weapon is a hungry ghost; it must taste blood every time it is drawn lest great ill befall those around it. |
+| 41–50 | **Spirit Shackle:** All items gain a portion of their owner's soul; taking a trophy from a vanquished foe brings the victor great luck. |
+| 51–60 | **A Good Death:** Honour comes from a glorious death, while cowardice brings only shame to the tribe. The ancestors are watching; do not disappoint them. |
+| 61–70 | **Power of Names:** Never use the true names of friends and loved ones; the shadows are always listening and ready to use them for evil. |
+| 71–80 | **Lonely Dead:** Never utter the true names of the dead, lest they be summoned back from the void. |
+| 81–90 | **Living Record:** Each victory must be recorded; scarred inscriptions and tattoos ensures the Emperor can read of their mighty deeds. |
+| 91–100 | **Sacred Ground:** Distance from the living earth upsets the natural balance; time spent not in contact with a world is ill-omened and unnatural. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Length of Braided Hair |
+| 06–10 | Animal Skull |
+| 11–15 | Bag of Home World Dirt |
+| 16–20 | Broken Spear Tip |
+| 21–25 | Leather Pouch |
+| 26–30 | Collection of Dried Leaves |
+| 31–35 | Carved Idol |
+| 36–40 | Stone Finger Ring |
+| 41–45 | Dried Umbilical Cord (yours) |
+| 46–50 | Fire Stick |
+| 51–55 | Fur or Skin Cloak |
+| 56–60 | Stone Knife |
+| 61–65 | Hide Boots |
+| 66–70 | Human Skull |
+| 71–75 | Leather Bracers |
+| 76–80 | Bag of Ashes |
+| 81–85 | Necklace of Teeth |
+| 86–90 | Tallow Candle |
+| 91–95 | Ceremonial Mask |
+| 96–100 | Dried Frog |
+
+_Source: DH2 Character Creation Supplement, p. 4–8, 12_
 
 ## Named worlds
 

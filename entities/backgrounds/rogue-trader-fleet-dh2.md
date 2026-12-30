@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-without p38"
   - "dh2/dh2-enemies-without p39"
+  - "dh2/dh2-enemies-without-character-creation-supplement p8"
 ---
 
 # Rogue Trader Fleet (DH2)
@@ -62,3 +63,30 @@ Many, though, take on their master’s zeal for riches, glory, and independence 
 Rogue Trader Eliza Diamonde was exploring far spinward of Thaur when Eldar raiders ambushed and crippled her ship, The Boundless Endeavour, and left the crew for dead. Only the unexpected arrival of a nameless Inquisitor saved them. Diamonde now supplies the mysterious individual with fast passage to wherever he requires, any information she gathers in her voyages, and the pick of her crew as he demands. Though most taken never return after they depart with him, it is still considered a high honour to be chosen. Diamonde, though, has begun to wonder if the Inquisition had a hand in arranging the ambush and the lifetime of debt she owes him.
 
 _Source: DH2 Enemies Without, p. 38–39_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Burnt Parchment |
+| 06–10 | Scarf Stained with Xenos Blood |
+| 11–15 | Bag of Metallic Soil |
+| 16–20 | Ornate Overcoat |
+| 21–25 | Nail File |
+| 26–30 | Ancient Feather Quill |
+| 31–35 | Ornamental Tin of Ground Lho |
+| 36–40 | Clump of Xenos Plumage |
+| 41–45 | Kerchief with Fleet Iconography |
+| 46–50 | Archaeotech Power Cell (dead) |
+| 51–55 | Claw from Alien Beast |
+| 56–60 | Corroded Brass Sextant |
+| 61–65 | Aralesque Flask (sadly empty) |
+| 66–70 | Tablet of Alien Runes |
+| 71–75 | Xenos Fingerbone |
+| 76–80 | Refractor Field Gem (shattered) |
+| 81–85 | Length of Braided Beard (5cm) |
+| 86–90 | Cracked Shuriken Catapult Disc |
+| 91–95 | Fine Hat |
+| 96–100 | Corner of Faded Warp Map |
+
+_Source: DH2 Enemies Without Character Creation Supplement, p. 8_

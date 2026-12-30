@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-without p34"
   - "dh2/dh2-enemies-without p35"
+  - "dh2/dh2-enemies-without-character-creation-supplement p8"
 ---
 
 # Heretek (DH2)
@@ -64,3 +65,30 @@ Askellian tech-lore holds that the enigmatic Eldar race makes use of a unique or
 This sect of Hereteks operating in the Asphodel Depths secretly studies any wraithbone artefacts they can gather, from Faceless Traders or even on the remains of fresh battlefields. Some reclusive Bone Collectors have claimed they have somehow replicated the psychic technology necessary to grow and shape wraithbone, or at least have shown enough promise to attract the attention of those seeking experts in such alien technologies.
 
 _Source: DH2 Enemies Without, p. 34–35_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Electromotive Force Probe (bent) |
+| 06–10 | Length of Frayed Wire (20cm) |
+| 11–15 | Magnifying Lens (scratched) |
+| 16–20 | Ceramic Wrench |
+| 21–25 | Shard of Insulation Silicate |
+| 26–30 | Bag of Small Metal Cogs |
+| 31–35 | Ichor-stained Hook |
+| 36–40 | Sliver of Magnetic Glass |
+| 41–45 | Segment of Plasma Coil |
+| 46–50 | Fragment of Unknown Metal |
+| 51–55 | Sealed Tube of Xenos Ichor |
+| 56–60 | Hand-shaped Fulgurite |
+| 61–65 | Arterial Clamp (faulty) |
+| 66–70 | Cranial Socket (not yours) |
+| 71–75 | Power Micro-conduit (fused) |
+| 76–80 | Scalpel (cracked) |
+| 81–85 | Scrap of Rust-coloured Fabric |
+| 86–90 | Vial of Xenos Metal Shavings |
+| 91–95 | Galvanic Pump Casing |
+| 96–100 | Polarised Goggles (cracked) |
+
+_Source: DH2 Enemies Without Character Creation Supplement, p. 8_

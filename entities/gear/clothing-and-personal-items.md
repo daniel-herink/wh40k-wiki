@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -11,6 +11,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-without"
   - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
@@ -38,6 +39,7 @@ sources:
 | [Cognomen](#cognomen) | DH1 |
 | [Combat Vest](#combat-vest) | DH2 |
 | [Concealed Holster](#concealed-holster) | DH2, RT |
+| [Court Robes](#court-robes) | DH2 |
 | [Deadspace Earpiece](#deadspace-earpiece) | DH2, BC, OW |
 | [Djesset Talisman](#djesset-talisman) | RT |
 | [Eos Star Amulet](#eos-star-amulet) | RT |
@@ -45,14 +47,19 @@ sources:
 | [Explosive Collar & Controller](#explosive-collar-controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, DH2, RT, BC, OW |
 | [Gloom Eyes](#gloom-eyes) | DH1 |
+| [Harlequin Mask](#harlequin-mask) | DH2 |
 | [Heretic's Wake Deck](#heretics-wake-deck) | DH1 |
 | [Holo Wafer](#holo-wafer) | DH1 |
 | [Infra-Red Goggles](#infra-red-goggles) | DH1 |
 | [Mantle Shrine](#mantle-shrine) | DH1 |
+| [Mercantile Bodyglove](#mercantile-bodyglove) | DH2 |
+| [Mirrorcloth](#mirrorcloth) | DH2 |
 | [Ocular Catechizer](#ocular-catechizer) | DH1 |
 | [Penthrift Dreadfuls](#penthrift-dreadfuls) | DH1 |
 | [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, DH2, RT, BC, OW |
+| [Port Lokhart Coveralls](#port-lokhart-coveralls) | DH2 |
 | [Preysense Goggles](#preysense-goggles) | DH2, RT, BC, OW |
+| [Rag-Robes](#rag-robes) | DH2 |
 | [Re-Breather](#re-breather) | DH1, DH2, RT, BC, OW |
 | [Recoil Glove](#recoil-glove) | DH1, DH2, RT, BC, OW |
 | [Respirator/Gas Mask](#respirator-gas-mask) | DH1, DH2, RT, BC, OW |
@@ -323,6 +330,18 @@ These conformal pouches can hold a small pistol such as an autopistol or stub au
 
 _Source: DH2 Core Rulebook, p. 171_
 
+## Court Robes
+
+| Source | Page | Authority |
+|---|---|---|
+| DH2 Core Rulebook | 172 | official |
+
+### Description
+
+Heavy and encrusted with layers of stitching in remembrance of each ruler to have graced Juno, these robes are common within the many courts and other judicial offices, from lowly offence-barkers to sentencing lords.
+
+_Source: DH2 Core Rulebook, p. 172_
+
 ## Deadspace Earpiece
 
 | Source | Page | Authority | Wt | Availability |
@@ -459,6 +478,18 @@ In the deepest regions of Volg, where light of any form rarely penetrates, the d
 
 _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Volgite Gloom Eyes”)_
 
+## Harlequin Mask
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Without | 125 | official | Extremely Rare |
+
+### Description
+
+The “false face” mask presents an ever-shifting visage to all who look upon it, concealing the Harlequin’s true face so that none—even he—knows the Eldar from the performer. A Harlequin mask is an Eldar light mesh helmet, with a sealed visor combining the effects of a respirator and photo-visor.
+
+_Source: DH2 Enemies Without, p. 125_
+
 ## Heretic's Wake Deck
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -506,6 +537,30 @@ _Source: DH1 Core Rulebook, p. 148_
 Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God-Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.
 
 _Source: DH1 The Inquisitor's Handbook, p. 128_
+
+## Mercantile Bodyglove
+
+| Source | Page | Authority |
+|---|---|---|
+| DH2 Core Rulebook | 172 | official |
+
+### Description
+
+Many rising merchants on Snope’s World have adopted these comfortable sheaths of form-fitting, flexible material, a variant of the rougher ones many workers on that planet wear. While bodygloves are more common for those with physical or hazardous duties, they have become a fashion choice here, with elaborate glyphs denoting house affiliation.
+
+_Source: DH2 Core Rulebook, p. 172_
+
+## Mirrorcloth
+
+| Source | Page | Authority |
+|---|---|---|
+| DH2 Core Rulebook | 172 | official |
+
+### Description
+
+A new fabric style of unknown origin, clothing made from this material resembles liquid silver as it softly drapes over the wealthy and powerful of Vouxis Prime in waves of perfect reflection. Nearly impossible to find, it is often more about having the right connections than enough currency. Rumours persist of what lengths some have gone to, or the dread favours they have promised to acquire them.
+
+_Source: DH2 Core Rulebook, p. 172_
 
 ## Ocular Catechizer
 
@@ -567,6 +622,18 @@ These can be worn as corneal lenses or as outer eyewear, and amplify any low-lev
 
 _Source: DH2 Core Rulebook, p. 172_
 
+## Port Lokhart Coveralls
+
+| Source | Page | Authority |
+|---|---|---|
+| DH2 Core Rulebook | 172 | official |
+
+### Description
+
+The standard clothing for service workers on the transport levels on Port Lokhart, these sturdy and cheap designs come in a variety of colours and patterns denoting position and speciality. They also provide a modicum of protection against the harsh blasts of transport takeoffs and corrosive fuel venting.
+
+_Source: DH2 Core Rulebook, p. 172_
+
 ## Preysense Goggles
 
 | Source | Page | Authority | Wt | Availability |
@@ -597,6 +664,18 @@ _Source: OW Core Rulebook, p. 198_
 #### Dark Heresy (2nd ed.)
 
 This eyewear device reveals thermal images so that the wearer can detect things that would be otherwise hidden in obscuring mists and shadow. [Poor craftsmanship](../qualities/craftsmanship.md) models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness, and gains a +20 bonus to vision-based Perception tests at night.
+
+_Source: DH2 Core Rulebook, p. 172_
+
+## Rag-Robes
+
+| Source | Page | Authority |
+|---|---|---|
+| DH2 Core Rulebook | 172 | official |
+
+### Description
+
+Common in the depths of Desoleum, these are made from assorted cast-off lengths of clothing scavenged from corpses or washed up on effluent tides, and then bound together into formless coverings. Some of the tatters might have once been gossamer silks or xenos leathers, but few notice such details in the feeble lighting and muck encasing the material.
 
 _Source: DH2 Core Rulebook, p. 172_
 

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Snake",
+  "slug": "dh2-enemies-beyond",
+  "page": 88,
+  "category": "drugs",
+  "heading": "Snake",
+  "cells": {
+   "Availability": "Very Rare"
+  }
+ },
+ {
+  "name": "Mindshade",
+  "slug": "dh2-forgotten-gods",
+  "page": 84,
+  "category": "drugs",
+  "heading": "Mindshade",
+  "cells": {
+   "Availability": "Common (Hive Desoleum), Very Rare (elsewhere)"
+  }
+ },
+ {
+  "name": "Absolla Root",
+  "slug": "dh2-enemies-without",
+  "page": 102,
+  "category": "drugs",
+  "heading": "Absolla Root",
+  "cells": {}
+ },
+ {
+  "name": "Windreth Vines",
+  "slug": "dh2-enemies-without",
+  "page": 102,
+  "category": "drugs",
+  "heading": "Windreth Vines",
+  "cells": {}
+ },
+ {
+  "name": "Hypoletta Seeds",
+  "slug": "dh2-enemies-without",
+  "page": 103,
+  "category": "drugs",
+  "heading": "Hypoletta Seeds",
+  "cells": {}
+ },
+ {
+  "name": "Dusk Leaf",
+  "slug": "dh2-enemies-without",
+  "page": 103,
+  "category": "drugs",
+  "heading": "Dusk Leaf",
+  "cells": {}
+ },
+ {
+  "name": "Rag-Robes",
+  "slug": "dh2-core-rulebook",
+  "page": 172,
+  "category": "clothing-and-personal-items",
+  "heading": "Rag-Robes",
+  "cells": {}
+ },
+ {
+  "name": "Port Lokhart Coveralls",
+  "slug": "dh2-core-rulebook",
+  "page": 172,
+  "category": "clothing-and-personal-items",
+  "heading": "Port Lokhart Coveralls",
+  "cells": {}
+ },
+ {
+  "name": "Mercantile Bodyglove",
+  "slug": "dh2-core-rulebook",
+  "page": 172,
+  "category": "clothing-and-personal-items",
+  "heading": "Mercantile Bodyglove",
+  "cells": {}
+ },
+ {
+  "name": "Court Robes",
+  "slug": "dh2-core-rulebook",
+  "page": 172,
+  "category": "clothing-and-personal-items",
+  "heading": "Court Robes",
+  "cells": {}
+ },
+ {
+  "name": "Mirrorcloth",
+  "slug": "dh2-core-rulebook",
+  "page": 172,
+  "category": "clothing-and-personal-items",
+  "heading": "Mirrorcloth",
+  "cells": {}
+ },
+ {
+  "name": "Harlequin Mask",
+  "slug": "dh2-enemies-without",
+  "page": 125,
+  "category": "clothing-and-personal-items",
+  "heading": "Harlequin Mask",
+  "cells": {
+   "Availability": "Extremely Rare"
+  }
+ },
+ {
+  "name": "Creidann Grenade Harness",
+  "slug": "dh2-enemies-without",
+  "page": 125,
+  "category": "other-gear",
+  "heading": "Creidann Grenade Harness",
+  "cells": {
+   "Availability": "Extremely Rare"
+  }
+ },
+ {
+  "name": "Mind-Mould",
+  "slug": "dh2-core-rulebook",
+  "page": 404,
+  "category": "diseases",
+  "heading": "mind-mould",
+  "cells": {}
+ }
+]

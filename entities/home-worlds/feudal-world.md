@@ -13,6 +13,10 @@ sources:
   - "dh2/dh2-enemies-within p28"
   - "dh2/dh2-enemies-within p81"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p4"
+  - "dh2/dh2-enemies-within-character-creation-supplement p3"
+  - "dh2/dh2-enemies-within-character-creation-supplement p4"
+  - "dh2/dh2-enemies-within-character-creation-supplement p6"
+  - "dh2/dh2-enemies-within-character-creation-supplement p7"
 ---
 
 # Feudal World
@@ -105,6 +109,109 @@ Feudal worlders can range from peasants expert at raising crops, to artisans and
 Most feudal worlds owe minor agricultural or mineral tithes, with raw manpower their most important Imperial offering. Feudal worlds often experience culture shock when the Imperium contacts them; once this is overcome and the threats humanity faces are translated into forms the natives can understand, they can become strong sources for Imperial Guard recruitment. Mounted feudal warriors, used in combat on steeds ranging from near-Terran equines, reptilian lizards, or huge, flightless avians, provide for some of the most famous shock troops in the Imperium. Feudal worlders often venerate personal combat and honour, and some of their planets might become recruiting grounds or even fortress-monasteries for Chapters of the Adeptus Astartes. War is not the only area feudal worlders might excel at, for without advanced technologies, their reliance on memorisation and mental organisation can make for strong fittings within the Adeptus Administratum. Many turn their devotion to the newlyrevealed Imperial Creed, displaying veneration sufficient to join the Ecclesiarchy or even possibly the Adepta Sororitas. Despite unauthorised pogroms and burnings, witches are still captured as per Imperial dictate. Those brought to the Black Ships, though, might go on to serve their Emperor directly, or provide aid against the very forces that spawned their unholy and unwelcome powers.
 
 _Source: DH2 Enemies Within, p. 27–28_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Measly | 1.65m/60kg | 1.55m/40kg |
+| 21–50 | Lank | 1.85m/80kg | 1.75m/60kg |
+| 51–80 | Stalwart | 1.80m/90kg | 1.70m/65kg |
+| 81–90 | Stout | 1.70m/100kg | 1.60m/75kg |
+| 91–100 | Hardy | 1.75m/95kg | 1.65m/70kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Childe (20+1d10) |
+| 11–20 | Childe (20+1d10) |
+| 21–30 | Of Age (30+1d10) |
+| 31–40 | Of Age (30+1d10) |
+| 41–50 | Of Age (30+1d10) |
+| 51–60 | Of Age (30+1d10) |
+| 61–70 | Of Age (30+1d10) |
+| 71–80 | Hoary (45+1d10) |
+| 81–90 | Hoary (45+1d10) |
+| 91–100 | Hoary (45+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Golden | Green |
+| 31–50 | Tan | Brown | Brown |
+| 51–70 | Fair | Blond | Hazel |
+| 71–90 | Ruddy | Chestnut | Blue |
+| 91–100 | Ochre | Black | Olive |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Wide Nose |
+| 07–12 | Cracked Fingernail |
+| 13–18 | Thinning Hair |
+| 19–24 | Joined Eyebrows |
+| 25–30 | Pierced Nose |
+| 31–36 | Smashed Toe |
+| 37–42 | Faded Family Tattoo |
+| 43–48 | Stubby Fingers |
+| 49–54 | Facial Wart |
+| 55–60 | Missing Tooth |
+| 61–66 | Squinting Eye |
+| 67–72 | Earthy Smell |
+| 73–78 | Punishment Scars |
+| 79–84 | Boney Hands |
+| 85–90 | Chalky Skin |
+| 91–96 | Slightly Crossed Eyes |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Humbled Visitor:** So as a vassal to his lord, bow when entering a house to honour the dead who dwelled within. |
+| 11–20 | **Impart Stewardship:** All much belong to someone, for all belong to the Emperor. Whenever venturing into a forest, carve a marking to show dominion over the land. |
+| 21–30 | **Always Loyal:** Even when no present, none should forget their obligations. Spit out the last mouthful of food as an offering to absent lords. |
+| 31–40 | **Honour Thy Lords:** The burden of command weighs heavy, only lightening through the service of others. Invoke the Emperor’s Blessing on the ruler of each land after stepping foot onto a new domain. |
+| 41–50 | **Respect the Craft:** To carve the bedrock of a world is to impart the grace of the Emperor on it. Knock on stonework to show respect for its mason. |
+| 51–60 | **Gifts for the Night:** There is no greater favour than to house others, and no greater gift than to nourish those who would provide it. Food should be offered to any who would grant shelter. |
+| 61–70 | **Shield from Darkness:** Only through the mark of the Emperor can the vile unknowables be kept at bay. Make the sign of the Aquila whenever witchcraft is invoked or spoken of. |
+| 71–80 | **Friends before Spirits:** No vintage is more valuable than a ready blade at one’s side. Always pour for others, and only drink if there is any left after this. |
+| 81–90 | **Give Thanks to the Flames:** For that which keeps life warm and protected, life’s blood is called for. After dousing a fire, offer three drops of blood to the ashes for the warmth it provided. |
+| 91–100 | **Trust Not the New:** What was enough for the father is good enough for the son. Wherever possible, the weapons of the honoured forefathers should be used above all others. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Metal Bell (missing clapper) |
+| 06–10 | Woolen Cap |
+| 11–15 | Brightly Coloured Feather |
+| 16–20 | Dried Animal Intestine (5cm) |
+| 21–25 | Crossbow Shaft (cracked) |
+| 26–30 | Mudstreaked Straw (5cm) |
+| 31–35 | Small Animal Femur |
+| 36–40 | Small Hair-stuffed Pillow |
+| 41–45 | Chip of Granite |
+| 46–50 | Parchment Fragment (blank) |
+| 51–55 | Stone Arrowhead |
+| 56–60 | Scrap of Leather |
+| 61–65 | Reed Flute |
+| 66–70 | Darning Needle (bent) |
+| 71–75 | Torn Cloth Pouch |
+| 76–80 | Shard of Armour Plate |
+| 81–85 | Frayed Rope (10cm) |
+| 86–90 | Bloodstained Quill |
+| 91–95 | Lump of Dyed Wax |
+| 96–100 | Thick Ribbon (20cm) |
+
+_Source: DH2 Enemies Within Character Creation Supplement, p. 3–4, 6–7_
 
 ## Named worlds
 

@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-beyond p33"
   - "dh2/dh2-enemies-beyond p34"
+  - "dh2/dh2-enemies-beyond-character-creation-supplement p8"
 ---
 
 # Exorcised (DH2)
@@ -68,3 +69,30 @@ In the end, though, often their sin threatens to consume them. Their spirits des
 Its existence a hushed whisper within Askellian Ordo Malleus circles, this group of hardened survivors is bound in service to the Inquisitor who expelled the Daemons that once inhabited their forms. Many Radicals have sought out its numbers to gain personal insight into the Ruinous Powers. For some of the Everdamned, this service is an act of repentance, to seek out the Emperor’s Forgiveness for their weakness. Other members seek out vengeance against denizens of the Warp, every hopeful that they might encounter their own Daemon to inflict as much pain on it as they themselves suffered. For their mistress and saviour, Inquisitor Miranda Blithia, each is merely one more weapon in her arsenal, to be used and expended in her endless battle against the Enemy Beyond.
 
 _Source: DH2 Enemies Beyond, p. 33–34_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Bag of Dried Blood (not yours) |
+| 06–10 | Small Iron Disk |
+| 11–15 | Entire Fingernail (yours) |
+| 16–20 | Strip of Stained Ribbon (10cm) |
+| 21–25 | Faintly Glowing Fossil |
+| 26–30 | Burnt Ministorum Sigil |
+| 31–35 | Broken Magnifying Lens |
+| 36–40 | Sealed Tube of Salt |
+| 41–45 | Glistening Needle |
+| 46–50 | Rusted Nail |
+| 51–55 | Vial of Bluish Liquid |
+| 56–60 | Drop of Blood in Amber Lump |
+| 61–65 | Short Length of Thick Chain |
+| 66–70 | Shedded Reptilian Skin |
+| 71–75 | Stone Carved with Terrible Runes |
+| 76–80 | Rib Bone (yours?) |
+| 81–85 | Handkerchief Stained with Tears |
+| 86–90 | Charred Parchment |
+| 91–95 | Broken Metal Lock |
+| 96–100 | Cracked Aquila |
+
+_Source: DH2 Enemies Beyond Character Creation Supplement, p. 8_

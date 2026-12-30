@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -162,6 +162,7 @@ sources:
 | [Cortex Controller](#cortex-controller) | RT |
 | [Council of the Under-spire Aerie](#council-of-the-under-spire-aerie) | DW |
 | [Counterfire Defense System](#counterfire-defense-system) | RT |
+| [Creidann Grenade Harness](#creidann-grenade-harness) | DH2 |
 | [Crimson Bestiary](#crimson-bestiary) | DH1 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
 | [Crystal Stack Treatise ZX-129](#crystal-stack-treatise-zx-129) | DW |
@@ -173,7 +174,6 @@ sources:
 | [Death Mask](#death-mask) | DW |
 | [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
 | [Decryption Cogitator](#decryption-cogitator) | RT |
-| [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
 | [Digital Housing](#digital-housing) | DW |
 | [Dilation Field](#dilation-field) | DW |
@@ -340,7 +340,6 @@ sources:
 | [Pict Fly](#pict-fly) | DH1 |
 | [Pinner](#pinner) | DH1 |
 | [Planetary Codex](#planetary-codex) | RT |
-| [Ploin Juice](#ploin-juice) | DH1, RT |
 | [Portable Gravity Adjustment Panels](#portable-gravity-adjustment-panels) | RT |
 | [Porter](#porter) | DH1 |
 | [Positional Relay](#positional-relay) | RT |
@@ -413,7 +412,6 @@ sources:
 | [Skull of Brantor](#skull-of-brantor) | DW |
 | [Skull Totem](#skull-totem) | BC |
 | [Skyriver Interface Unit](#skyriver-interface-unit) | RT |
-| [Sleep Dust](#sleep-dust) | DH1 |
 | [Smoke Flare](#smoke-flare) | DH1 |
 | [Smoke Shell](#smoke-shell) | OW |
 | [Solar Pulse](#solar-pulse) | RT |
@@ -477,7 +475,6 @@ sources:
 | [Thurible](#thurible) | DH1 |
 | [Timesplinter Cloak](#timesplinter-cloak) | RT |
 | [Tool Kit](#tool-kit) | DH1 |
-| [Torpor (Drug)](#torpor-drug) | DH1 |
 | [Totem](#totem) | RT |
 | [Totem of Subetai](#totem-of-subetai) | DW |
 | [Tox Rounds](#tox-rounds) | DH2, BC |
@@ -1868,6 +1865,18 @@ Logic circuitry added to the battlesuit allows for accurate fire against incomin
 
 _Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 
+## Creidann Grenade Harness
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Without | 125 | official | Extremely Rare |
+
+### Description
+
+This multi-launcher harness is used both in performance and war, sending short-ranged volleys of hallucinogen grenades into the midst of the enemy and adoring audiences alike.
+
+_Source: DH2 Enemies Without, p. 125_
+
 ## Crimson Bestiary
 
 | Source | Page | Authority | Cost | Availability |
@@ -2008,18 +2017,6 @@ _Source: DW The Emperor's Chosen, p. 56 (described under “the Death Oath of th
 Based on STC design principles, the decryption cogitator is intended to assist in cracking enemy ciphers and battle codes. The chugging, hissing cogitator is about the size of a massive ammo crate and able to run incredibly complex algorithms over which only the red-robed adepts of Mars claim understanding or mastery. While Rogue Traders find these devices useful in reading the secret encoded correspondence of their rivals, Explorers in the Expanse have also found the cogitator invaluable in deciphering the writings and hieroglyphs of long-dead xenos races. An Explorer in possession of a decryption cogitator counts the [Ciphers](../skills/ciphers-skill.md), [Literacy](../skills/literacy-skill.md), [Scholastic Lore](../skills/scholastic-lore-skill.md) (Cryptology), [Secret Tongue](../skills/secret-tongue-skill.md), [Speak Language](../skills/speak-language-skill.md), and [Trade](../skills/trade-skill.md) (Cryptographer) Skills as Basic Skills. Further, he can use his [Tech-Use](../skills/tech-use-skill.md) Skill in place of the usual Skill for Tests in any of these Skills. However, using a decryption cogitator doubles the usual amount of time required for such translation or code-breaking.
 
 _Source: RT Faith and Coin, p. 99_
-
-## Deluvial Tincture (dose)
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Disciples of the Dark Gods | 74 | official | 300 | Rare |
-
-### Description
-
-One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
-
-_Source: DH1 Disciples of the Dark Gods, p. 74 (described under “Deluvial Tincture (Drug)”)_
 
 ## Digesta Emporia Calixia
 
@@ -4453,29 +4450,6 @@ A somewhat dubious counterpart to the eternally soughtafter charts used by Navig
 
 _Source: RT Stars of Inequity, p. 95_
 
-## Ploin Juice
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 166 | official | 0.5 kg | 25 | Scarce |
-| RT Into the Storm | 135 | official | — | — | Ubiquitous |
-
-### Description
-
-A common non-alcoholic beverage popular with many ship’s crews as it combats many common illnesses brought on by the habitual poor diets most find in space travel. Made from the lopsided ploin fruit, it is rich in many vitamins and has an extended shelf life. It can be added to most poor quality distillations to add much-needed flavour, or even used as the basis for its own strong drink commonly known as “wobble” (as this is both what the fruit does when set upright, and what most users do after imbibing a few shots).
-
-_Source: DH1 The Inquisitor's Handbook, p. 166_
-
-#### Rogue Trader
-
-The ploin is a fruit grown in both the Calixis Sector and Koronus Expanse. It is often brewed into a non-alcoholic beverage popular with many Explorers as it combats many common illnesses brought on by the habitual poor diets inherent to extended space travel. Made from the lopsided ploin fruit, it is rich in nutrients. When cheaply fermented it produces a clear, strong drink commonly known as “wobble”—as this is both what the fruit does when set upright, as well as what most users do after imbibing. Drinking wobble requires a Difficult (–10) [Carouse](../skills/carouse-skill.md) Test to avoid extreme drunkenness—a level of fatigue in game terms—and painful headaches the following morning.
-
-_Source: RT Into the Storm, p. 135_
-
-### Table notes
-
-- † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
-
 ## Portable Gravity Adjustment Panels
 
 | Source | Page | Authority | Wt | Availability |
@@ -5422,18 +5396,6 @@ The leaders of the House of Korst’la personally designed this system to allow 
 
 _Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
 
-## Sleep Dust
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 105 | official | 0.5 kg | 100 | Rare |
-
-### Description
-
-Harvested on Zillman’s Domain, the apothecaries found that crushing the seeds of an innocuous red and black flowered plant created a potent soporific powder. Inhaling the dust would drop a full-grown human in a matter of minutes and allow them to sleep dreamlessly for hours. Apart from feeling slightly drowsy for another couple hours afterwards, there are no other short- or long-term effects. The powder is tasteless and is often administered by being stirred into food. Inhaling or ingesting sleep dust forces a character to make a Difficult (–10) Toughness Test or 1d10 minutes later fall into a deep sleep for 1d5–TB hours.
-
-_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Sleep Dust, Zillman’s Domain”)_
-
 ## Smoke Flare
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -6255,18 +6217,6 @@ _Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
-
-## Torpor (Drug)
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 195 | official | — | 500ea | Very Rare |
-
-### Description
-
-Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes. A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.
-
-_Source: DH1 The Inquisitor's Handbook, p. 195 (described under “Torpor”)_
 
 ## Totem
 

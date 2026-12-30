@@ -12,6 +12,10 @@ sources:
   - "dh2/dh2-enemies-without p28"
   - "dh2/dh2-enemies-without p29"
   - "dh2/dh2-enemies-without p100"
+  - "dh2/dh2-enemies-without-character-creation-supplement p3"
+  - "dh2/dh2-enemies-without-character-creation-supplement p4"
+  - "dh2/dh2-enemies-without-character-creation-supplement p5"
+  - "dh2/dh2-enemies-without-character-creation-supplement p7"
 ---
 
 # Death World
@@ -157,6 +161,109 @@ Death world natives are pragmatic and realistic. Many exhibit little tolerance f
 As befits such hostile environments, death world natives also make excellent Arbitrators, as their practical mindset and grit enable them to survive the deadly violence of that position. Those aligned with the Adeptus Mechanicus or the Adeptus Administratum, already fairly pragmatic in nature, also thrive as their technological and logistical skills are perpetually in need. For all of them, the understanding of self-sacrifice for the larger well-being as well as the rapid thinking processes born from grappling with imminent death allow them to find effective solutions quickly when time is of the essence.
 
 _Source: DH2 Enemies Without, p. 28–29_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Longpole | 1.90m/80kg | 1.75m/55kg |
+| 21–50 | Tough | 1.85m/90kg | 1.55m/60kg |
+| 51–80 | Muscle | 1.80m/95kg | 1.70m/65kg |
+| 81–90 | Dagger | 1.60m/60kg | 1.50m/50kg |
+| 91–100 | Bastion | 2.00m/115kg | 1.85m/75kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Green (15+1d10) |
+| 11–20 | Green (15+1d10) |
+| 21–30 | Green (15+1d10) |
+| 31–40 | Green (15+1d10) |
+| 41–50 | Lucky (20+1d10) |
+| 51–60 | Lucky (20+1d10) |
+| 61–70 | Lucky (20+1d10) |
+| 71–80 | Lucky (20+1d10) |
+| 81–90 | Immortal (30+1d10) |
+| 91–100 | Immortal (30+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Fair | Black | Brown |
+| 31–50 | Olive | Blond | Cobalt |
+| 51–70 | Pallid | Brown | Black |
+| 71–90 | Dark | Chestnut | Green |
+| 91–100 | Tan | Coppery | Amber |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Impressive Scars |
+| 07–12 | Pockmarked Skin |
+| 13–18 | Thick Fingernails |
+| 19–24 | Front Teeth Missing |
+| 25–30 | Large Hands |
+| 31–36 | Cracking Joints |
+| 37–42 | Ripped Nostril |
+| 43–48 | Bent Fingertip |
+| 49–54 | Nervous Twitch |
+| 55–60 | Missing Eyebrow |
+| 61–66 | Rough Skin |
+| 67–72 | Hoarse Voice |
+| 73–78 | Acid Burns |
+| 79–84 | Broken Nose |
+| 85–90 | Thick Eyebrows |
+| 91–96 | Swampy Odour |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Softly into the Dark:** Your end should be a personal matter. When death approaches, strive to find a place of isolation and privacy where you can settle your duty to the Emperor. |
+| 11–20 | **Gain from Death:** Each end is an opportunity to learn ways to prevent future endings. Whenever death occurs seek to gain as much information as the cause, either from nature or combat, to ensure it does not follow that way again. |
+| 21–30 | **At Peace with the End:** No matter how you lived your life or what brought you here, it all ends the same way. Given this, face your end with serenity and grace, knowing that your real duty to the Emperor is only beginning. |
+| 31–40 | **Scars for the Emperor:** Judgement is based on scars, not on words. Ensure every victory (but also every failure) is proudly and clearly marked, so the Emperor can properly judge your life when it ends. |
+| 41–50 | **Rail Against the Night:** Death can only represent the end of your duty, and duty to the Emperor should never be allowed to end. Fight death to the utmost, with everything method possible, for every loss is one less fighter for Mankind. |
+| 51–60 | **Go Not Alone:** The only thing worse than dying would be dying alone. Never leave a friend who is facing the final moments—instead offer support and courage until the end, no matter what dangers you might face yourself. |
+| 61–70 | **A Blaze of Glory:** Anyone can die, but only the best can die in the midst of extraordinary accomplishment or after completing a fantastic feat. Ensure the Emperor sees your final action by making it as exceptional as possible. |
+| 71–80 | **The More Dead, the More Worthy:** There is only one important thing about dying, and that is how many of your foes you take with you. The higher the mound of slain enemies around you, the more the Emperor values your end. |
+| 81–90 | **Create the Legend:** Each death should become a heroic story that becomes tales of wonder, to grow with each telling around firepits at night. Strive for an end that can be made into epic myth, as legend inspires better than mere fact. |
+| 91–100 | **When the Emperor Calls:** Death can come at any moment, so any attempt to prepare for it is futile—even thinking about the end is a waste of precious time. Live for the moment, for only the Emperor can know when you are needed. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Crumpled ID Tag (not yours) |
+| 06–10 | Bloodstained Rag |
+| 11–15 | Section of Reptilian Hide (10cm) |
+| 16–20 | Fragment of Skull Bone (yours?) |
+| 21–25 | Dried Plant Tentacle (5cm) |
+| 26–30 | Metallic Eggshell Fragments |
+| 31–35 | Beast Snare Hook (bent) |
+| 36–40 | Xenos Femur |
+| 41–45 | Tooth-marked Bolter Shell |
+| 46–50 | Length of Braided Vine (10cm) |
+| 51–55 | Chunk of Volcanic Rock |
+| 56–60 | Bionic Hand (melted) |
+| 61–65 | Wristband of Human Teeth |
+| 66–70 | Bandana |
+| 71–75 | Bag of Slightly Acidic Soil |
+| 76–80 | Heavy Steel-toed Boot |
+| 81–85 | Chipped Carnivore Tooth |
+| 86–90 | Chip of Chewed Stone |
+| 91–95 | Insectoid Leg Segment (5cm) |
+| 96–100 | Worn Leather Vest |
+
+_Source: DH2 Enemies Without Character Creation Supplement, p. 3–5, 7_
 
 ## Named worlds
 

@@ -9,6 +9,7 @@ tags: [background, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p31"
   - "dh2/dh2-enemies-within p32"
+  - "dh2/dh2-enemies-within-character-creation-supplement p8"
 ---
 
 # Adepta Sororitas (DH2)
@@ -54,3 +55,30 @@ The unquestioned access and deference to the power of the Adepta Sororitas grant
 As the capital of Askellon, Juno is home to more wealth, aristocracy, dignitaries, and potentially damaging treachery than any other planet in the sector. Each day the sun sets on a thousand new alliances between families, traders, and rival powers. The Ordo Famulous maintains a sizeable monastery here to track the unending dealings and shifting tides of influence, and its monastery is a highly-sought destination for young Sisters wishing to prove themselves in even the most difficult of bureaucratic circumstances. Those who carve out a strong reputation might be recruited to execute the Emperor’s Will in even greater service.
 
 _Source: DH2 Enemies Within, p. 31–32_
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Burnt Leather Strap |
+| 06–10 | Broken Piece of Slate |
+| 11–15 | Tooth from a Chainsword |
+| 16–20 | Snapped Bootlace |
+| 21–25 | Shard of Stained Glass |
+| 26–30 | Handcarved Wooden Aquila |
+| 31–35 | Shredded Flamer Hose |
+| 36–40 | Fragment of Ceramite Plate |
+| 41–45 | Flower Petal Embedded in Glass |
+| 46–50 | Woolen Scarf |
+| 51–55 | Cracked Exterminator Cartridge |
+| 56–60 | Vial of Tattoo Ink |
+| 61–65 | Pouch of Powdery Sand |
+| 66–70 | Bag of Fingernails (yours?) |
+| 71–75 | Piece of Melted Plasteel |
+| 76–80 | Gear from Broken Autoquill |
+| 81–85 | Used Field Sutures |
+| 86–90 | Bloodstained Cestus Spike |
+| 91–95 | Length of Braided String |
+| 96–100 | Empty Bolt Shell |
+
+_Source: DH2 Enemies Within Character Creation Supplement, p. 8_

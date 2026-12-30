@@ -19,6 +19,10 @@ sources:
   - "dh2/dh2-core-rulebook p85"
   - "dh2/dh2-core-rulebook p86"
   - "dh2/dh2-core-rulebook p87"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p8"
+  - "dh2/dh2-character-creation-supplement p12"
+  - "dh2/dh2-character-creation-supplement p14"
 ---
 
 # Character Creation (DH2)
@@ -138,6 +142,36 @@ In Stages 1–3 of character creation, players decide what home world, backgroun
 The war-torn worlds of the 41st Millennium are home to an unfathomable number of different types of people. Most Inquisitors are only interested in Acolytes who can perform their duty better than anyone else, and care little about their gender or appearance. A character can have any desired gender, unless the GM or a specific home world or background would preclude such an option otherwise. The same goes for appearance, which should follow any details made part of the character’s creation, but otherwise be open to free construction. As a player is creating the appearance of his Acolyte, he should keep in mind the descriptions given in the character creation options he has chosen, as those can often give ideas as to how those from that life might appear. For example, feral worlders are often large and muscular while the servants of the Adeptus Mechanics are usually covered in cybernetics and the red robes of their order. Many hive worlders are pale, having never seen their sun. An Acolyte from the Adeptus Astra Telepathica could be uncomfortable in crowds, but an Outcast might welcome them as new sources of income. These are only suggestions, however, as there is no such thing as a typical character in Dark Heresy. There are commonalities within home worlds, backgrounds, and roles, and players should look to them to guide character creation, but fashioning Acolytes with their own unique details can be very rewarding and make for warbands that stand apart. The Fantasy Flight Games website (www.fantasyflightgames.com) has additional support for players who prefer chance to guide their character’s personalisation, with tables providing appearance details such as build and age, odd physical aspects, personality quirks, mementos from home worlds and backgrounds, and other features. Players can use results from these tables, or simply select things from them to assist in bringing their character to life.
 
 _Source: DH2 Core Rulebook, p. 83–84_
+
+### Tables for appearance, superstitions and mementos (DH2)
+
+The following is an assortment of additional tables players can use as part of the Dark Heresy character creation process, as described in Chapter II of the Dark Heresy Core Rulebook. These are in no way essential to the process, but are provided for players wishing additional inspiration to flesh out minor details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now.
+
+**Home worlds:** [Agri-World](../home-worlds/agri-world.md#appearance-superstitions-and-mementos), [Daemon World](../home-worlds/daemon-world.md#appearance-superstitions-and-mementos), [Death World](../home-worlds/death-world.md#appearance-superstitions-and-mementos), [Feral World](../home-worlds/feral-world.md#appearance-superstitions-and-mementos), [Feudal World](../home-worlds/feudal-world.md#appearance-superstitions-and-mementos), [Forge World](../home-worlds/forge-world.md#appearance-superstitions-and-mementos), [Frontier World](../home-worlds/frontier-world.md#appearance-superstitions-and-mementos), [Garden World](../home-worlds/garden-world.md#appearance-superstitions-and-mementos), [Highborn](../home-worlds/highborn.md#appearance-superstitions-and-mementos), [Hive World](../home-worlds/hive-world.md#appearance-superstitions-and-mementos), [Penal Colony](../home-worlds/penal-colony.md#appearance-superstitions-and-mementos), [Quarantine World](../home-worlds/quarantine-world.md#appearance-superstitions-and-mementos), [Research Station](../home-worlds/research-station.md#appearance-superstitions-and-mementos), [Shrine World](../home-worlds/shrine-world.md#appearance-superstitions-and-mementos), [Void Born](../home-worlds/void-born.md#appearance-superstitions-and-mementos).
+
+**Backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md#background-mementos), [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md#background-mementos), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md#background-mementos), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md#background-mementos), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md#background-mementos), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md#background-mementos), [Exorcised](../backgrounds/exorcised-dh2.md#background-mementos), [Heretek](../backgrounds/heretek-dh2.md#background-mementos), [Imperial Guard](../backgrounds/imperial-guard-dh2.md#background-mementos), [Imperial Navy](../backgrounds/imperial-navy-dh2.md#background-mementos), [Mutant](../backgrounds/mutant-dh2.md#background-mementos), [Outcast](../backgrounds/outcast-dh2.md#background-mementos), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md#background-mementos).
+
+#### Appearance (DH2)
+
+Appearance encompasses all of a Player Character’s outer traits, such as build, age, colouration, and physical quirks. While it is fun to randomly generate an appearance, players should feel free to alter any rolls on these tables as desired, or even make up new own entries based on the locales or situations that are part of the Acolyte’s origins.
+
+#### Home World Superstitions (DH2)
+
+The following selections represent various special beliefs found on the Acolyte’s homeworld, and can help guide a player in fleshing out his character. These social idiosyncrasies might be dominant on the world, or unique to just the small group from which the Acolyte emerged from to join the warband.
+
+#### Home World Mementos (DH2)
+
+Often an Acolyte manages to keep a small trinket as a link to his place of birth. Though it is relatively worthless in cost, it is a priceless reminder of his past life, when things were so much simpler, before he or she began his service to the Emperor. A player should think about how his Acolyte gained the item and what personal significance it may carry. It could perhaps be a piece of “home,” a family heirloom, or something that reminds the Acolyte of a significant event.
+
+While most mementos have no actual use in game terms, they are exactly the kind of thing a character might toy with while doing some heavy thinking or passing the hours in Warp transit with his fellow Acolytes. It could also be something the Acolyte might turn to when in need of spiritual reinforcement, or a reminder of how far he has come from his lowly beginnings. Roll on the appropriate entry on the Home World Mementos table below to see what item the Acolyte carries with him. If a player rolls doubles (11, 22, 33, etc.), then he can roll again on the appropriate table for a second Homeworld Memento for his Acolyte.
+
+#### Background Mementos (DH2)
+
+Acquired whilst in service to an organisation or other aspect of his background, such mementos would be meaningless except to another who walked the same path. These can often act as a common bond between Acolytes who had similar backgrounds; only a fellow Imperial Guardsman, for example, might recognise the significance of a certain pennant burnt in a familiar pattern. For similar reasons, these mementos might reveal a disguised prior vocation or even be secret signals used to furtively gain attention.
+
+Like Home World Mementos, these items should be used as the basis for creating layers of personal history for a character, especially in the time spent before joining the warband in service to the Inquisitor. Roll on the appropriate entry on Background Mementos table below to see what souvenir of a previous occupation or training has stuck with the Acolyte long after other more valuable items have been lost or traded away. If a player rolls doubles (11, 22, 33, etc.), then he can roll again on the appropriate table for a second Background Memento for his Acolyte.
+
+_Source: DH2 Character Creation Supplement, p. 4, 8, 12, 14_
 
 ### Twist of Destiny
 

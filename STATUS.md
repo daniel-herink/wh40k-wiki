@@ -1,14 +1,13 @@
 # Status
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 What is built, what is open and what comes next. Decisions and page layouts are in docs/PLAN.md; the December 17-18 overnight log is docs/OVERNIGHT.md.
 
 ## At a glance
 
-- 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 6033 pages in entities/. Lint: 6033 pages checked, 0 problems.
-- Waiting for the user's review: docs/DARK_HERESY_2_LAYOUT.md.
+- 302 files in the collection, 120 included (102 official, 6 errata, 12 fan).
+- 6038 pages in entities/. Lint: 6038 pages checked, 0 problems.
 - Vehicles: done (pages, hull pages, rules).
 
 ## Pages
@@ -18,7 +17,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Weapons | 1142 | build_item_pages.py | done, official and fan books |
 | Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
-| Gear | 9 category pages | build_item_pages.py | done, official and fan books |
+| Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
 | Talents | 833 | build_talent_pages.py | done |
 | Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
 | Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
@@ -60,6 +59,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Further DW rules | 6 (5 in rules/, 1 in armour/) and 10 additions to other pages | build_dw_rules.py | Renown and Honours, Support Assets, Heroic Legacies, Oaths, Followers, Power Armour History; Hordes, massed battles, Requisition, Solo and Squad Mode, conversion, salient Demeanours, implants, Titan critical hits |
 | Further OW rules | 4 (3 in rules/, 1 in gear/) and 14 additions to other pages | build_ow_rules.py | Orders, Formations, Medals and Honours, Variant Equipment Patterns; mounts, Comrades, logistics, missions, massive battles, conversion, integrated weapons, Ork clans, Marks and Rewards of Chaos for enemies, crafting (OW, DH2); tables in data/ow_tables.json |
 | Using Skills, Talents and armour | 3 (skills/, talents/, armour/) | build_using_rules.py | the general rules of the six core rulebooks, one section per line |
+| General rules of the Armoury chapters, further DH2 rules | 4 (weapons/, force-fields/, traits/, gear/) and 43 additions to other pages | build_armoury_rules.py, read_dh2_supplements.py | using weapons, force fields and Traits, services; cybernetics, drugs, poisons, power armour, requisition, gravity, Reinforcement Characters, five Faith Talents; appearance, superstitions and mementos on the DH2 home world and background pages |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |

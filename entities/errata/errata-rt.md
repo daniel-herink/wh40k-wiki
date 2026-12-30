@@ -3,7 +3,7 @@ title: "Errata and FAQ: Rogue Trader"
 slug: errata-rt
 type: errata
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [rt]
 tags: [errata, line-rt]
 sources:
@@ -175,7 +175,7 @@ Light Power Armour and Power Armour Availability (page 138): The Availability fo
 
 Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to [Medicae](../skills/medicae-skill.md) Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”
 
-**On:** [Medikit (Advanced)](../gear/drugs-and-consumables.md)
+**On:** [Medikit (Advanced)](../gear/consumables.md)
 
 Arms Coffer (page 143): The Arms Coffer has enough room for two Basic weapons or four Pistol weapons (or one Basic weapon and up to two Pistol weapons). In addition, there is enough room for up to four clips of Basic weapon ammunition, or eight clips of Pistol weapon ammunition (or any combination thereof, where one clip of Basic weapon ammunition takes up the space of two clips of Pistol weapon ammunition).
 

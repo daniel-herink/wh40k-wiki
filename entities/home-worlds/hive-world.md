@@ -22,6 +22,12 @@ sources:
   - "dh2/dh2-forgotten-gods p8"
   - "dh2/dh2-enemies-within p116"
   - "dh2/dh2-enemies-without p93"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p10"
+  - "dh2/dh2-character-creation-supplement p13"
 ---
 
 # Hive World
@@ -244,6 +250,109 @@ Hive worlds are a perfect expression of life in the Imperium in many ways, and t
 All of the great Imperial organisations have their place with the maintenance of a hive world. The Administratum governs its resources and sees it meets its tithes, the Ministorum cares for the souls of its citizens, and the Mechanicum oversees the ancient machines that clean its air, recycle its food, and keep it running. Hive worlds also contribute large numbers to both the Imperial Guard and the Imperial Navy, and a hiver can often be found in these organisations. Where a hive worlder really comes into his own, and a path all too many of those who finally escape the hive take, is that of the Outcast. Whether he is a true recidivist or simply an antiauthoritarian, a hiver who rejects the world he has been given and tries to twist it to his own advantage starts down a path he can never turn back from. These Outcasts might be petty crooks or rise to become the heads of powerful organisations, controlling vices and illegal enterprises throughout their hive. However, to really escape the shackles of hive life, he must travel away from structured society. This might be into the depths of an underhive, into the wastelands surrounding the city, or even offworld. Here he can live free, provided he is quick with a gun and willing to do whatever it takes to survive.
 
 _Source: DH2 Core Rulebook, p. 39–40_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Runt | 1.60m/45kg | 1.55m/40kg |
+| 21–50 | Scrawny | 1.70m/55kg | 1.60m/50kg |
+| 51–80 | Wiry | 1.75m/65kg | 1.65m/55kg |
+| 81–90 | Lanky | 1.80m/65kg | 1.70/60kg |
+| 91–100 | Brawny | 1.75m/80kg | 1.65/75kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Nipper (15+1d10) |
+| 11–20 | Nipper (15+1d10) |
+| 21–30 | Nipper (15+1d10) |
+| 31–40 | Adult (25+1d10) |
+| 41–50 | Adult (25+1d10) |
+| 51–60 | Adult (25+1d10) |
+| 61–70 | Adult (25+1d10) |
+| 71–80 | Adult (25+1d10) |
+| 81–90 | Adult (25+1d10) |
+| 91–100 | Old Timer (35+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Brown | Blue |
+| 31–50 | Tan | Mousy | Grey |
+| 51–70 | Fair | Dyed (any) | Brown |
+| 71–90 | Ruddy | Grey | Green |
+| 91–100 | Stained (any) | Black | Lenses (any) |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Thin Lips |
+| 07–12 | Grimy Skin |
+| 13–18 | Painted Fingernails |
+| 19–24 | Rotten Teeth |
+| 25–30 | Faded Electoo |
+| 31–36 | Pierced Eyebrow |
+| 37–42 | Wire Mesh Along Cheek |
+| 43–48 | Hacking Cough |
+| 49–54 | Tattoo Over One Eye |
+| 55–60 | Bullet Wound Scar |
+| 61–66 | Nervous Tic |
+| 67–72 | Large Mole |
+| 73–78 | Pollution Scars |
+| 79–84 | Hump |
+| 85–90 | Small Hands |
+| 91–96 | Chemical Smell |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Touch the Sky:** To feel the sturdy metal above is to know serenity; whenever entering a new enclosure, always reach upwards to the ceiling to honour the dwelling. |
+| 11–20 | **Blight in Darkness:** An area unlit is a dangerous area; whenever possible, leave glow-globes and torches lit and never wander from their comforting presence. |
+| 21–30 | **Combat Strength:** Tap a melee weapon against a wall or flooring before battle, allowing it to gain a sliver of the hive's strength and power. |
+| 31–40 | **Comfortable Numbers:** Only when surrounded with fellow hivers is the hive complete, and rooms should never be allowed to become bereft of crowded flesh. |
+| 41–50 | **Distrust the Strange:** Familiarity breeds comfort; new places, people, or sights should be avoided as they can only bring unwelcome change. |
+| 51–60 | **Strengthen the Hive:** Forming stray objects into pyramidal shapes bolsters the hive's spirit and brings good fortune until the next waking hour. |
+| 61–70 | **Fear the Silence:** A hive is always filled with sound; quiet only means death is coming, and should silence descend, make noise to ward off ill-fortune. |
+| 71–80 | **Keep Nature at Bay:** Base life should never intrude; pluck and toss stray weeds to gain luck. |
+| 81–90 | **Hive and Skin:** Make the hive part of the flesh, and honour its spirit; always rub dust or metal shavings from the ground under fingernails to ensure luck. |
+| 91–100 | **Solitude is Golden:** For the crowded masses, the smallest measure of privacy is priceless; seclusion should be respected and honoured. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Heavy Gloves |
+| 06–10 | Jacket in Gang/Hive Colours |
+| 11–15 | Deck of Cards |
+| 16–20 | Wooden Dice |
+| 21–25 | Spent Bullet Casing |
+| 26–30 | Engraved Knife |
+| 31–35 | Hipflask |
+| 36–40 | Identity Card |
+| 41–45 | Tattoo Kit |
+| 46–50 | Chip from Hive Wall |
+| 51–55 | Leather Cap |
+| 56–60 | Vial of Glowing Water |
+| 61–65 | Smoking Pipe |
+| 66–70 | Mass of Melted Bullets |
+| 71–75 | Crystalline Carving |
+| 76–80 | Steel Toecap Boots |
+| 81–85 | Small Length of Chain |
+| 86–90 | Lucky Cog |
+| 91–95 | Tube of Grease |
+| 96–100 | Fancy Vest |
+
+_Source: DH2 Character Creation Supplement, p. 4–7, 10, 13_
 
 ## Named worlds
 

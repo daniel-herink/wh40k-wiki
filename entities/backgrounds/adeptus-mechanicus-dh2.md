@@ -10,6 +10,7 @@ sources:
   - "dh2/dh2-core-rulebook p53"
   - "dh2/dh2-core-rulebook p54"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12"
+  - "dh2/dh2-character-creation-supplement p15"
 ---
 
 # Adeptus Mechanicus (DH2)
@@ -33,6 +34,33 @@ Keepers of the ancient secrets of technology and the Imperium's most venerable a
 **Background Aptitude:** Knowledge or Tech
 
 **Recommended Roles:** [Chirurgeon](../roles/chirurgeon-dh2.md), [Hierophant](../roles/hierophant-dh2.md), [Sage](../roles/sage-dh2.md), [Seeker](../roles/seeker-dh2.md)
+
+## Background mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Brass Cog Wheel |
+| 06–10 | Sulphur Crystal |
+| 11–15 | Length of Coiled Wire |
+| 16–20 | Plasteel Cube (1cm) |
+| 21–25 | Bag of Red Sand |
+| 26–30 | Tiny Hand-Gyroscope |
+| 31–35 | Nugget of Copper Ore |
+| 36–40 | Bar Magnet in Glass Block |
+| 41–45 | Lump of Mummified Flesh (yours) |
+| 46–50 | Cracked Crystal Wafer |
+| 51–55 | Hematite Stone |
+| 56–60 | Phial of Iron Filings |
+| 61–65 | Small Brass Ingot |
+| 66–70 | Oily Cleaning Rags |
+| 71–75 | Twisted Metal Wrench |
+| 76–80 | Phial of Gelatinous Liquid |
+| 81–85 | Small Metal Pyramid |
+| 86–90 | Fragment of Stained Glass |
+| 91–95 | Finger Bone (possibly yours?) |
+| 96–100 | Metal Carbon Rod (3cm) |
+
+_Source: DH2 Character Creation Supplement, p. 15_
 
 ## Errata and FAQ
 

@@ -17,6 +17,7 @@ sources:
   - "rt/rt-thekoronusbestiary p40"
   - "rt/rt-thekoronusbestiary p41"
   - "dh2/dh2-core-rulebook p401"
+  - "dh2/dh2-core-rulebook p404"
 ---
 
 # Beasts and monsters
@@ -258,3 +259,17 @@ Askellon hosts a wide range of flora and fauna, most of them valued resources on
 A variety of native animals, indigenes, and beasts can be found across the sector, alongside many species introduced by humanity during Askellon’s millennia of existence. Some are even thought to be the result of forbidden gene-sculpting from the Dark Age of Technology.
 
 _Source: DH2 Core Rulebook, p. 401_
+
+### Plantlife
+
+#### Boneweed
+
+Found primarily on the agri-world of Kalto, this vine takes its name from its hard, segmented internal structure. The parasite takes root alongside other plants, coiling around them as it grows. It robs other plants of sunlight, but worse, uses vicious barbs to pierce victim plants, siphoning away nutrients. A single vine can spread across a wide field, decimating crops. More disturbing is the effect boneweed has on animal life. Those that come near succumb to a violent psychosis, becoming mindlessly homicidal. This has resulted in many costly incidents, including the deaths of a great many animal stock and several massacres involving agri-workers. The plant is also believed to be the cause for incidents in other systems, where it has taken root on other planets. It is unknown if it is a resurgent native species; some even fear its introduction was a deliberate act of xenos sabotage, and that the plant might even be unnatural in origin.
+
+**Plant Physiology:** Boneweed has a uniform Toughness of 20 (TB=2) and no Armour. It does not have Hit Locations and does not suffer from Critical effects. Each metre length of boneweed is treated as a separate target with 5 wounds (although once severed from the root, it dies in a matter of hours). Most growths are from 2 to 5 metres, although longer is possible. A boneweed’s roots descend from 1 to 3 metres underground, and unless removed, the plant begins to regrow in days. When needed, treat a boneweed growth as having a Threat Level of 8.
+
+**Banemind:** At the end of every third consecutive round a character spends within 15 metres of boneweed, he must make an Ordinary (+10) Willpower test. If he fails, he enters a Frenzy (as per the talent on page 127) and attacks the nearest character with whatever melee weapon is closest to hand. This condition lasts for 1d10 minutes after leaving the boneweed’s presence.
+
+For the parasitic fungus mind-mould see [Diseases](../gear/diseases.md#mind-mould).
+
+_Source: DH2 Core Rulebook, p. 404_

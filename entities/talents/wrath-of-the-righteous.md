@@ -4,12 +4,13 @@ slug: wrath-of-the-righteous
 type: talent
 created: 2026-12-22
 updated: 2026-12-27
-lines: [dh1, rt]
-tags: [talent, faith-talent, line-dh1, line-rt]
+lines: [dh1, dh2, rt]
+tags: [talent, faith-talent, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p52"
   - "dh1/dh1-blood-of-martyrs p110"
   - "rt/rt-corerulebook p109"
+  - "dh2/dh2-core-rulebook p297"
 ---
 
 # Wrath of the Righteous
@@ -44,3 +45,13 @@ _Source: DH1 Blood of Martyrs, p. 110_
 The Explorer is a killing angel, and he visits the Emperor’s righteous fury on those who deny His dominion over the stars, or who profane that which is sacred. When making an attack, the Explorer may spend a Fate Point to deal an additional 1d5 points of Damage. At any time while the Explorer is attacking, he may burn a Fate Point to trigger Righteous Fury on a single successful attack. The attack automatically deals the maximum Damage for the weapon plus 1d10 points of Damage. If the second roll results in 10, further Damage is possible (see Righteous Fury on page 245).
 
 _Source: RT Core Rulebook, p. 109_
+
+### Dark Heresy (2nd ed.)
+
+Printed with the Reinforcement Character [Sister of Battle Canoness](../creatures/sister-of-battle-canoness.md); the book names no prerequisites.
+
+As a Free Action, a character with a Faith Talent may spend a Fate point to activate that talent until the end of the encounter.
+
+The character chooses a number of allies up to her FelB. She and these allies inflict 1d5 additional damage on Melee attacks, and these attacks gain [Vengeful](../qualities/vengeful-quality.md) (9) quality.
+
+_Source: DH2 Core Rulebook, p. 297_

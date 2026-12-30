@@ -1,0 +1,521 @@
+{
+ "mishaps-dh1": {
+  "head": [
+   "1d10 Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–5",
+    "**Dud.** The explosive or round fails to explode and, in the case of grenade launchers, the weapon must be reloaded before it can fire."
+   ],
+   [
+    "6–8",
+    "**“It might be ok…”** Nothing happens. Roll again on this table next round."
+   ],
+   [
+    "9–0",
+    "**BOOM!** The round or explosive detonates immediately. Centre the effect on the character. If this was the result of firing a grenade launcher, the grenade detonates in the barrel, having its normal effect as well as destroying the weapon."
+   ]
+  ]
+ },
+ "noise-dh2": {
+  "title": "Table 5–5: Weapon Volume",
+  "head": [
+   "Audible Weapon",
+   "Distance"
+  ],
+  "rows": [
+   [
+    "Impact of a throwing knife",
+    "10m"
+   ],
+   [
+    "Silenced autopistol",
+    "50m"
+   ],
+   [
+    "Warhammer smashing in a skull",
+    "100m"
+   ],
+   [
+    "Revving of a chainsword",
+    "200m"
+   ],
+   [
+    "Lasgun crack",
+    "500m"
+   ],
+   [
+    "Autogun fire",
+    "1km"
+   ],
+   [
+    "Bolter round detonation",
+    "2km"
+   ],
+   [
+    "Earthshaker cannon impact",
+    "10km"
+   ]
+  ]
+ },
+ "overload-bc": {
+  "title": "Table 5–12: Field Craftsmanship and Overload",
+  "head": [
+   "Field Craftsmanship",
+   "Overload Roll"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "01–15"
+   ],
+   [
+    "Common",
+    "01–10"
+   ],
+   [
+    "Good",
+    "01–05"
+   ],
+   [
+    "Best",
+    "1"
+   ]
+  ]
+ },
+ "overload-ow": {
+  "title": "Table 6–18: Field Overload Chance",
+  "head": [
+   "Field Craftsmanship",
+   "Overload Roll"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "01–15"
+   ],
+   [
+    "Common",
+    "01–10"
+   ],
+   [
+    "Good",
+    "01–05"
+   ],
+   [
+    "Best",
+    "1"
+   ]
+  ]
+ },
+ "overload-dh2": {
+  "title": "Table 5–13: Field Overload Chance",
+  "head": [
+   "Field Craftsmanship",
+   "Overload Roll"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "01–15"
+   ],
+   [
+    "Common",
+    "01–10"
+   ],
+   [
+    "Good",
+    "01–05"
+   ],
+   [
+    "Best",
+    "01"
+   ]
+  ]
+ },
+ "services-dh1": {
+  "title": "Table 5–17: Services",
+  "head": [
+   "Type",
+   "Examples",
+   "Cost",
+   "Availability"
+  ],
+  "rows": [
+   [
+    "**Accommodation**",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Hab Sleeper Capsule, Grox Pen, Bilge Berth",
+    "5",
+    "Plentiful"
+   ],
+   [
+    "Mid Grade",
+    "Down Cell, Single Lodge Room, Mid Cabin",
+    "20",
+    "Common"
+   ],
+   [
+    "High Grade",
+    "Grand Hall Lodgings, High Berth Quarters",
+    "100",
+    "Scarce"
+   ],
+   [
+    "**Provisions**",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Vermin Meat, Hydro-Fungus, Silt Ale",
+    "1",
+    "Plentiful"
+   ],
+   [
+    "Mid Grade",
+    "Proto Paste, Side of Grox, Round of Amasec",
+    "5",
+    "Common"
+   ],
+   [
+    "High Grade",
+    "Roasted Vex Worm, Liquid of Amberic",
+    "40",
+    "Scarce"
+   ],
+   [
+    "**Transportation**",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Dust Dog, Sub-level Conveyer, Silt Barge",
+    "5",
+    "Plentiful"
+   ],
+   [
+    "Mid Grade",
+    "Light Civ Ground Vehicle, Atmospheric Flight",
+    "20",
+    "Common"
+   ],
+   [
+    "High Grade",
+    "Low Orbit Flight, Sedan Chair",
+    "150",
+    "Scarce"
+   ]
+  ]
+ },
+ "medical-dh1": {
+  "title": "Table 5–18: Medical Care",
+  "head": [
+   "Type",
+   "Example",
+   "Cost",
+   "Availability",
+   "Effect"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "feral world shaman",
+    "50",
+    "Average",
+    "Int 30, Medicae skill"
+   ],
+   [
+    "Average",
+    "trained medic",
+    "75",
+    "Scarce",
+    "Int 40, Medicae skill"
+   ],
+   [
+    "Good",
+    "trained doctor, med-servitor",
+    "150",
+    "Rare",
+    "Int 50, Medicae skill +10"
+   ],
+   [
+    "Excellent",
+    "skilled physician",
+    "500",
+    "Very Rare",
+    "Int 60, Medicae skill +20, Master Chirurgeon"
+   ]
+  ]
+ },
+ "services-dh2": {
+  "title": "Table 5–18: Services",
+  "head": [
+   "Type",
+   "Examples",
+   "Availability"
+  ],
+  "rows": [
+   [
+    "**Accommodations**",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Hab capsule, grox barn, taproom hammock",
+    "Abundant"
+   ],
+   [
+    "Mid Grade",
+    "Basic hab room, main cabin quarters, mid-hive hostelry",
+    "Average"
+   ],
+   [
+    "High Grade",
+    "Grand hall lodgings, high berth billet, spire suite",
+    "Rare"
+   ],
+   [
+    "**Provisions**",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Stickrats, fungus loaf, void sweat ale",
+    "Abundant"
+   ],
+   [
+    "Mid Grade",
+    "Vatmeal cakes, grox stew, bowl of recaf",
+    "Average"
+   ],
+   [
+    "High Grade",
+    "Jellied heffen tongue, vintage amasec, roast starfin cheek",
+    "Rare"
+   ],
+   [
+    "**Transportation**",
+    "",
+    ""
+   ],
+   [
+    "Low Grade",
+    "Rickshaw, dust sailer, hab conveyer",
+    "Abundant"
+   ],
+   [
+    "Mid Grade",
+    "Basic autocarriage, short-range cutter, intra-hive tramway",
+    "Average"
+   ],
+   [
+    "High Grade",
+    "Orbital shuttle, dedicated autocarriage with driver, furnished palanquin",
+    "Rare"
+   ]
+  ]
+ },
+ "ships-dh2": {
+  "title": "Table 5–19: Finding a Ship",
+  "head": [
+   "Ship Type",
+   "Availability"
+  ],
+  "rows": [
+   [
+    "Bulk transport",
+    "Abundant"
+   ],
+   [
+    "Passenger ship",
+    "Plentiful"
+   ],
+   [
+    "Pilgrim ship",
+    "Common"
+   ],
+   [
+    "System ship (intra-system only)",
+    "Average"
+   ],
+   [
+    "Tramp freighter",
+    "Average"
+   ],
+   [
+    "Void jumper (nearby systems only)",
+    "Scarce"
+   ]
+  ]
+ },
+ "medical-dh2": {
+  "title": "Table 5–20: Medical Care",
+  "head": [
+   "Type",
+   "Example",
+   "Availability",
+   "Effect"
+  ],
+  "rows": [
+   [
+    "Poor",
+    "Underhive bonecutter",
+    "Average",
+    "Int 30, Medicae skill +0 (rank 1)"
+   ],
+   [
+    "Standard",
+    "Factory medic",
+    "Scarce",
+    "Int 40, Medicae skill +0 (rank 1)"
+   ],
+   [
+    "Good",
+    "Trained medicae, med-servitor",
+    "Rare",
+    "Int 50, Medicae skill +10 (rank 2)"
+   ],
+   [
+    "Excellent",
+    "Spire Medicae",
+    "Very Rare",
+    "Int 60, Medicae skill +20 (rank 3)"
+   ]
+  ]
+ },
+ "daemonhosts-dh2": {
+  "title": "Table 2–19: Daemonhost Reinforcement Characters",
+  "head": [
+   "Binding Strength",
+   "Influence Minimum",
+   "Influence Cost"
+  ],
+  "rows": [
+   [
+    "Unbound",
+    "70",
+    "10"
+   ],
+   [
+    "Once-Bound",
+    "60",
+    "8"
+   ],
+   [
+    "Twice-Bound",
+    "55",
+    "7"
+   ],
+   [
+    "Thrice-Bound",
+    "50",
+    "5"
+   ]
+  ]
+ },
+ "cybernetics-dw": {
+  "title": "Table 5–21: Cybernetic Replacement Craftsmanship",
+  "head": [
+   "Renown Rating",
+   "Craftsmanship"
+  ],
+  "rows": [
+   [
+    "Initiate",
+    "Common: A high quality, rugged replacement that is functionally equivalent to the replaced body part."
+   ],
+   [
+    "Respected, Distinguished",
+    "Exceptional: An advanced system that not only replaces the lost body part, but also possesses additional utility."
+   ],
+   [
+    "Famed, Hero",
+    "Master-Crafted: The cybernetic has been crafted by master artisans. It is exceptionally functional and striking in design."
+   ]
+  ],
+  "page": 179
+ },
+ "power-dw": {
+  "title": "Power Unit Critical Effects",
+  "head": [
+   "Critical Damage",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–3",
+    "Unaffected: The power unit continues functioning normally."
+   ],
+   [
+    "4–5",
+    "Damaged: The power flow is diminished, causing system failures and difficulty moving. All benefits granted by the armour (except its inherent AP) are lost. All physical actions suffer a –10 penalty. Decrease Base Movement by 2."
+   ],
+   [
+    "6+",
+    "Unpowered: The suit completely shuts down. All benefits granted by the armour including History (but not its inherent AP) are lost. The wearer must make an Arduous (–40) Strength Test to simply move. If he passes the test, his Base Movement is still reduced to 1, and all physical actions suffer a –30 penalty."
+   ]
+  ]
+ },
+ "customization-bc": {
+  "title": "Armour Customization",
+  "head": [
+   "1d10 Roll",
+   "Customization Result"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Scavenged Reconstruction:** This suit of armour has been rebuilt from the armour of loyal Space Marines. It may have been repainted in the wearers chosen heraldry, but the icons and distinct markings are still visible, although probably defaced. When dealing with other Adeptus Astartes (both loyal and traitor) the character gains +10 to all Infamy, Intimidate or Command tests. Non-Traitor Legionnaires must re-roll this result."
+   ],
+   [
+    "2",
+    "**Power Supply Tampering:** The Power supply of the armour has been augmented to provide more power and to output that power into attached weaponry. A character can attach any Pistol or Basic Las weapon or any Pistol Melta, Plasma, or Flame weapon. That weapon no longer requires reloading, never running out of ammunition unless the power supply is disabled. Additionally, the weapon is connected by a thick cable and may not benefit from the Quick Draw Talent."
+   ],
+   [
+    "3",
+    "**Horns:** Large horns and a re-enforced neck guard allow the wearer to charge into battle, knocking weapons away as he rushes forward. The wearer may not be parried (but may still be dodged) when making a Charge."
+   ],
+   [
+    "4",
+    "**Spikes:** Dozens of finger sized spikes jut from the armour at strategic locations. Anyone attempting to make an unarmed attack against the wearer who fails their Weapon Skill test to hit suffers 1d5 damage per degree of failure."
+   ],
+   [
+    "5",
+    "**Careful Maintenance:** This armour has been carefully maintained by the user over its service. It looks almost new. Choose two additional sub-systems that the armour still has functioning (see page 175)."
+   ],
+   [
+    "6",
+    "**Chain Bandoliers:** Several lengths of chain wrap around the body of the armour, providing additional protection from melee strikes. Any non-Power Field melee attack that hits the body must test to see if it is damaged as if being parried by a Power Weapon (see page 162)."
+   ],
+   [
+    "7",
+    "**Chain Loinguard:** Worn around the waist, this protective garment helps defend the legs from attack, allowing the wearer to stay mobile. Any Critical Effect to the legs is reduced by 2."
+   ],
+   [
+    "8",
+    "**Devotional Iconography:** The armour is clearly dedicated to the service of one particular Chaos God. The wearer gains +10 to Command tests made against Daemons and targets devoted to that Chaos God. In addition, all Lesser Daemons of the chosen Chaos God not under someone else’s command or control automatically treat the wearer as their commander. The character suffers a -10 to all Fellowship tests made against Deamons and targets devoted to a Chaos Gods opposed to the chosen Chaos God."
+   ],
+   [
+    "9",
+    "**Remnants of Mutation:** This armour was once worn by another who adapted it to function with a physical mutation. The armour remembers this mutation and longs for a bearer with similar physical properties. Select one of the following mutations: Animal Hybrid, Bestial, Winged, Boneless, Eye-Stalks, Centauroid, Flaming Skull, Grossly Fat, Slayer Limb, Additional Limb, Tail, Magnificent Horns, or Tentacle. When the wearer must next roll on Table 9-1: Gifts of the Gods he automatically gets this result instead."
+   ],
+   [
+    "10",
+    "**The Black Legion’s Armour:** This armour once belonged to a member of the Black Legion, and it’s dedication to the unaligned Chaos provides additional protection to its wearer. A Chaos Space Marine wearing this armour treats its armour rating as 1 higher on all locations if he is not aligned to a Chaos God. Non-Traitor Legionnaires must re-roll this result."
+   ]
+  ]
+ }
+}

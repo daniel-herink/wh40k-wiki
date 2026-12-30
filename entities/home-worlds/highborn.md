@@ -10,6 +10,12 @@ sources:
   - "ow/ow-core-rulebook p61"
   - "dh2/dh2-core-rulebook p37"
   - "dh2/dh2-core-rulebook p38"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p10"
+  - "dh2/dh2-character-creation-supplement p12"
 ---
 
 # Highborn
@@ -108,3 +114,106 @@ While born to power, highborn characters might also be born with little or even 
 A highborn character not fortunate enough to have a place of real power could spend his days in luxurious indolence, or find adventure on his own in other areas of his world to pass his time. Some might be ceded to one of the Imperial organisations operating on his system or world, thus extending the influence of the family. Here the highborn might rise through the ranks or be as idle as he desires, putting in token effort and continuing a decadent lifestyle secure in the knowledge that the weight of his family can protect him from any chance of dismissal. It is not uncommon for a highborn youth to be given a commission in the Imperial Guard or Imperial Navy. While it falls to such a highborn to decide if he cares to strive in his position, he might easily earn the resentment of those officers who have had to earn their rank, at least until he has proved himself in some way. Those that endeavour to escape their families also often choose the Imperial Guard or Navy, hoping it can take them far away from those that know them. In this role they strive to earn their place upon their own deeds and not the word of their family, but it is a dangerous game. Imperial forces are filled with those of noble blood, and the chance of encountering someone that recognises the highborn never goes away. Some truly cut ties with their family, becoming criminals or pirates after first stealing as much of their house’s wealth as possible. Others, even worse in their family’s eyes, forge a reputation for themselves as liberators and freedmen, living lives impossible for their relations to comprehend.
 
 _Source: DH2 Core Rulebook, p. 37–38_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Slender | 1.75m/65kg | 1.65m/60kg |
+| 21–50 | Svelte | 1.85m/70kg | 1.75m/65kg |
+| 51–80 | Fit | 1.75m/70kg | 1.65m/60kg |
+| 81–90 | Well-built | 1.90m/90kg | 1.80m/80kg |
+| 91–100 | Powerful | 1.80m/100kg | 1.70m/90kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Scion (20+1d10) |
+| 11–20 | Scion (20+1d10) |
+| 21–30 | Scion (20+1d10) |
+| 31–40 | Scion (20+1d10) |
+| 41–50 | Scion (20+1d10) |
+| 51–60 | Prime (30+1d10) |
+| 61–70 | Prime (30+1d10) |
+| 71–80 | Prime (30+1d10) |
+| 81–90 | Authority (40+1d10) |
+| 91–100 | Authority (40+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Dyed (any) | Blue |
+| 31–50 | Tan | Blond | Grey |
+| 51–70 | Fair | Brown | Brown |
+| 71–90 | Ruddy | Black | Green |
+| 91–100 | Dyed (any) | Grey | Lenses (any) |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Missing Fingertip |
+| 07–12 | Aquiline Nose |
+| 13–18 | Bright White Teeth |
+| 19–24 | Duelling Scar |
+| 25–30 | Pierced Nose |
+| 31–36 | Shiny Hair |
+| 37–42 | Aquila Tattoo |
+| 43–48 | Perfumed Odour |
+| 49–54 | Pox Marks |
+| 55–60 | Devotional Scar |
+| 61–66 | Decorative Electoo |
+| 67–72 | Quivering Fingers |
+| 73–78 | Pierced Ears |
+| 79–84 | Sinister Boil |
+| 85–90 | Sharp Cheekbones |
+| 91–96 | Slouched Gait |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Count the Blessings:** Knowledge of power is power continued; maintaining a ledger of debts and favours helps ensure power is retained and strengthened. |
+| 11–20 | **Each Land a Conquest:** To journey to a planet is to start the process of control; the first step onto a new world must be a firm stomp, to begin its taming. |
+| 21–30 | **Layers of Protection:** A deed pawned to another is a deed disguised; whenever possible, have others conduct your directives so they can never be traced to their source. |
+| 31–40 | **Arms Length:** Nearness breeds contempt; always seek to keep lessers at a distance, lest they believe themselves equal. |
+| 41–50 | **Nothing Left Behind:** Fill the belly and enforce the station; never leave an unfinished meal which could allow lessers to dine far above their lot. |
+| 51–60 | **Speak Strongly:** None should be unaware when their betters speak; always vocalise with powerful tones to suitably impress those nearby. |
+| 61–70 | **Comport in Style:** Proper conduct is the true test of blood; to never panic, to maintain the finest of manners, and to never embarrass the family name, are all marks of the lordly. |
+| 71–80 | **Beware the Poisoner:** The quickest way to the heart is through the stomach; be wary of a meal from unknown sources, lest it be the last. |
+| 81–90 | **Trappings of Power:** It is essential to display power in order to wield it properly; fine clothing, carrying batons or other devices of control, and well-styled hair should always be the goal. |
+| 91–100 | **Disguise Strength:** Power hidden is power multiplied; always refrain from showing the full extent of capabilities to ensure there are still surprises left to use. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Brocade Coat |
+| 06–10 | Metal Lho-Stick Case |
+| 11–15 | Tattered Cape |
+| 16–20 | Ancestral Sabre (broken) |
+| 21–25 | Glassteel Disc |
+| 26–30 | Necklace |
+| 31–35 | Metal Flute |
+| 36–40 | Book of Inspiring Words |
+| 41–45 | Icon of the Emperor |
+| 46–50 | Metal Coin (bent) |
+| 51–55 | Antique Earring |
+| 56–60 | Tattered Velvet Cloak |
+| 61–65 | Impressive Hat |
+| 66–70 | Incense Sticks |
+| 71–75 | Old key |
+| 76–80 | Shard of Stained Glass |
+| 81–85 | Headband |
+| 86–90 | Skull Charm |
+| 91–95 | Pilgrimage Token |
+| 96–100 | Vial of Blessed Water |
+
+_Source: DH2 Character Creation Supplement, p. 4–7, 10, 12_

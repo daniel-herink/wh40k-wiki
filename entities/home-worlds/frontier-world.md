@@ -13,6 +13,10 @@ sources:
   - "dh2/dh2-enemies-within p29"
   - "dh2/dh2-enemies-within p30"
   - "dh2/dh2-enemies-within p123"
+  - "dh2/dh2-enemies-within-character-creation-supplement p3"
+  - "dh2/dh2-enemies-within-character-creation-supplement p4"
+  - "dh2/dh2-enemies-within-character-creation-supplement p6"
+  - "dh2/dh2-enemies-within-character-creation-supplement p7"
 ---
 
 # Frontier World
@@ -152,6 +156,109 @@ Isolated along a rough Warp-route at Thule’s far rimward edges, Marnine has fe
 Living on a frontier world is often an exercise in daily survival: an existence not as extreme as that on a death world, but still fraught with peril. Those who do survive learn to rely on themselves, but can still go on to act as part of a wider society in the Imperium. Given the scarcity of any clearly worthwhile resources, even raw manpower, most of these planets are tithed at a relatively low grade. Raising new Imperial Guard regiments might only happen once a generation. For many, the only regular contact with the Imperium might be visitations from the Adeptus Astra Telepathica and its League of Black Ships. Where proper Imperial oversight or societal watchfulness is lax, unculled psykers can exist or breed with impunity for years before discovery, giving them time to increase in power and danger. This also is true for those twisted in body as well as mind, with physical mutants both subtle and gross untamed, especially in wilderness areas. Combatting these deviations, missionaries of the Ecclesiarchy often flock to these worlds to bring the faith and fire of the Emperor to those who have strayed. Many become martyrs to their holy causes, and their offspring may perhaps be called to the Schola Progenium and become excellent Arbitrators on other worlds across the Imperium. Others natives, though, retain their sense of self-reliance and refrain from becoming part of any organisation, living for themselves according to their own code as countless other frontier worlders do each day.
 
 _Source: DH2 Enemies Within, p. 29–30_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Meagre | 1.70m/65kg | 1.55m/45kg |
+| 21–50 | Rangy | 1.80m/80kg | 1.60m/60kg |
+| 51–80 | Tough | 1.85m/95kg | 1.65m/65kg |
+| 81–90 | Robust | 1.90m/100kg | 1.70m/70kg |
+| 91–100 | Marbled | 1.75m/110kg | 1.55m/75kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Kid (15+1d10) |
+| 11–20 | Kid (15+1d10) |
+| 21–30 | Kid (15+1d10) |
+| 31–40 | Primed (25+1d10) |
+| 41–50 | Primed (25+1d10) |
+| 51–60 | Primed (25+1d10) |
+| 61–70 | Primed (25+1d10) |
+| 71–80 | Primed (25+1d10) |
+| 81–90 | Grandly (45+1d10) |
+| 91–100 | Grandly (45+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | White | Brown |
+| 31–50 | Tan | Blond | Grey |
+| 51–70 | Fair | Henna | Green |
+| 71–90 | Ruddy | Black | Blue |
+| 91–100 | Olive | Khaki | Violet |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Weathered Skin |
+| 07–12 | Hairy Arms |
+| 13–18 | Cauliflower Ear |
+| 19–24 | Long Fingers |
+| 25–30 | Blackened Lips |
+| 31–36 | Branding Scars |
+| 37–42 | Mottled Skin |
+| 43–48 | Large Ears |
+| 49–54 | Twitching Eye |
+| 55–60 | Bullet- marked Skin |
+| 61–66 | Yellowed Teeth |
+| 67–72 | Rope Burns |
+| 73–78 | Bowlegged |
+| 79–84 | Wheezing Cough |
+| 85–90 | Long Eyebrows |
+| 91–96 | Greasy Hair |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Never Kill with a Dull Blade:** Clean and resharpen a knife after each use, or it will turn badly in the next fight. |
+| 11–20 | **May Their Dead Eyes Burn:** Mere death isn’t enough for the worst. Bury hated enemies face up, so they can always witness the Emperor’s eternal hatred. |
+| 21–30 | **Early to Bleed, Lessen Will Feed:** Early light means darkness is still about. Butchering an animal before noon means the meat will spoil early. |
+| 31–40 | **Three on Three, Witches May Be:** Evil comes in flocks, so always burn any feathers found in groups of nine. |
+| 41–50 | **See the Good First:** None should trust a gun until it’s fired and draws blood or saves a life. Shun strangers until they show evidence of their worthiness. |
+| 51–60 | **From One to the Next:** Let strength and courage pass on, to ensure it never dies. If a steed falls in combat, remove a tooth to make as an offering to the next steed. |
+| 61–70 | **Blood Proof Deal:** Only through shared pain and blood can honesty grow. Mingle blood with that from a trading partner to ensure the deal is good. |
+| 71–80 | **Cracked Echoes, Dark Comings:** A visage that is broken can never heal properly. If a mirror cracks, bury all of the pieces so it cannot reflect again. |
+| 81–90 | **Signed Death:** Even if one’s face is hidden, let the bullets signal the marksman. Carve a nick in the first shell of each clip so an enemy knows who struck him. |
+| 91–100 | **Smite for the Emperor:** Let the first blow drive out bad and welcome the good. When constructing a dwelling, pound a hammer into the wood once before driving in nails to invoke blessings on the house. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Belt Buckle (bent) |
+| 06–10 | Leaky Waterskin |
+| 11–15 | Melted Lump of Lead |
+| 16–20 | Dead Dataslate |
+| 21–25 | Shot Glass (cracked) |
+| 26–30 | Lucky Leather Leggings |
+| 31–35 | Autopistol Clip (crushed) |
+| 36–40 | Imperial Hymnal |
+| 41–45 | Eyepatch |
+| 46–50 | Rusty Razorblade (dulled) |
+| 51–55 | Bag of Gravel |
+| 56–60 | Bullet on a Necklace |
+| 61–65 | Widebrimmed Hat |
+| 66–70 | Autogun Trigger |
+| 71–75 | Pouch of Grass Clippings |
+| 76–80 | Strip of Grox Hide |
+| 81–85 | Bottle (broken) |
+| 86–90 | Faded Ship’s Manifest |
+| 91–95 | Sour-smelling Cork |
+| 96–100 | Large Seashell Button |
+
+_Source: DH2 Enemies Within Character Creation Supplement, p. 3–4, 6–7_
 
 ## Named worlds
 

@@ -21,6 +21,12 @@ sources:
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p7"
   - "dh2/dh2-enemies-within p91"
   - "dh2/dh2-enemies-within p109"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p9"
+  - "dh2/dh2-character-creation-supplement p12"
 ---
 
 # Forge World
@@ -236,6 +242,109 @@ A forge world is not one, but many, societies pressed together in a carefully co
 Forge worlds also sometimes provide tithed manpower for forces such as the Imperial Guard. Service here is often a worker’s first exposure to open air and sunlight away from the oppressive heat of his manufactorum. Unlike those pressed into service, or those who must suffice with whatever meagre weapons the Imperium can provide, regiments from a forge world might be equipped with weaponry beyond what might be granted to a lesser world. The men making up these ranks often forge the very weapons they carry. Imperial fighting forces always have a use for those raised among the manufactorums and habs of a forge world, their supreme reverence for the machine setting them apart from the countless masses of the Imperium.
 
 _Source: DH2 Core Rulebook, p. 35–36_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Minimal | 1.70m/55kg | 1.60m/50kg |
+| 21–50 | Low Nominal | 1.75m/65kg | 1.65m/50kg |
+| 51–80 | Optimal | 1.80m/75kg | 1.70/70kg |
+| 81–90 | High Nominal | 1.85m/85kg | 1.70m/70kg |
+| 91–100 | Maximal | 1.90m/100kg | 1./90kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Young (15+1d10) |
+| 11–20 | Young (15+1d10) |
+| 21–30 | Mature (25+1d10) |
+| 31–40 | Mature (25+1d10) |
+| 41–50 | Mature (25+1d10) |
+| 51–60 | Mature (25+1d10) |
+| 61–70 | Mature (25+1d10) |
+| 71–80 | Mature (25+1d10) |
+| 81–90 | Venerated (45+1d10) |
+| 91–100 | Venerated (45+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | Rust | Brown |
+| 31–50 | Tan | Blond | Green |
+| 51–70 | Fair | Brown | Blue |
+| 71–90 | Ruddy | Black | Grey |
+| 91–100 | Pale | None | Lenses (any) |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Radiation Scar |
+| 07–12 | Large Head |
+| 13–18 | Mechanicum Tattoo |
+| 19–24 | Crooked Nose |
+| 25–30 | Metallic Smell |
+| 31–36 | Small Eyes |
+| 37–42 | Soot-stained Skin |
+| 43–48 | Acid Burns |
+| 49–54 | Missing Eyebrows |
+| 55–60 | Wheezing Speech |
+| 61–66 | Missing One Ear |
+| 67–72 | Smashed Toe |
+| 73–78 | Squinted Eyes |
+| 79–84 | Short Fingers |
+| 85–90 | Wire Grill Over Eyes |
+| 91–96 | Discoloured Fingernail |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Native Metal:** A forge's primary metal is linked to each birth there; when that alloy is encountered, it is wise to softly polish or oil it to improve probabilities. |
+| 11–20 | **Waste Not:** There is no such thing as unneeded materials; let nothing go to waste, and always seek to reuse and refurbish lest the spirits of the item become upset. |
+| 21–30 | **Binary Perfection:** The machine speaks in binary to show the proper path. Life should also form in pairs, and whenever possible, turn the odd into even to honour the balance. |
+| 31–40 | **Castigate the Flesh:** The flesh must always be reminded of its inherent weakness; inflicting minor tortures and pain upon oneself brings strength to nearby machine spirits. |
+| 41–50 | **Purifying Heat:** A forge purifies ores into refined metal; always seek out heat and steam to purify the mind and strengthen the will. |
+| 51–60 | **Placate the Machine-Spirit:** To soothe the machine is to honour its spirit; soft humming and sub-vocal harmonics brings favour with devices. |
+| 61–70 | **Never to Dust:** No machine should go still; always seek to utilise all moving parts on a device and activate its motive means, lest its spirit grow quiet and fade. |
+| 71–80 | **Tapping for Blessing:** A machine spirit that is acknowledged is one that responds well to its users; slightly tapping a device twice with two fingers soothes the spirit and brings fortune. |
+| 81–90 | **Honour the Metal:** No machine should fall forgotten; whenever a stray part or shard is found left in the dirt, raise it up and place it in a prominent spot to honour its service. |
+| 91–100 | **Abhor the Natural:** The flesh is best serviced with machine-blessed meals; avoid food and drink that have not been properly rendered and processed. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Skull Fragment |
+| 06–10 | Small Copper Disk |
+| 11–15 | Vial of Sand |
+| 16–20 | Snapped Lock |
+| 21–25 | Plasteel Marble |
+| 26–30 | Pressed Leaf |
+| 31–35 | Twisted Wire |
+| 36–40 | Chunk of Coal |
+| 41–45 | Greasy Rod (2cm) |
+| 46–50 | Tin of Ashes |
+| 51–55 | Strip of Conduit Insulation |
+| 56–60 | Handkerchief with Burn Holes |
+| 61–65 | Boot Lace |
+| 66–70 | Smudged Optic Lens |
+| 71–75 | Broken Tooth (not yours) |
+| 76–80 | Phial of Used Lubricant Oil |
+| 81–85 | Bloodstained Kerchief |
+| 86–90 | Snapped Callipers |
+| 91–95 | Broken Bionic Finger |
+| 96–100 | Cracked Gunsight |
+
+_Source: DH2 Character Creation Supplement, p. 4–7, 9, 12_
 
 ## Named worlds
 

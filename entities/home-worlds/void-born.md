@@ -21,6 +21,12 @@ sources:
   - "dh2/dh2-enemies-within p98"
   - "dh2/dh2-enemies-beyond p96"
   - "dh2/dh2-forgotten-gods p58"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p11"
+  - "dh2/dh2-character-creation-supplement p13"
 ---
 
 # Void Born
@@ -239,6 +245,109 @@ Living in outer space brings with it more dangers than the mere lack of gravity,
 Voidborn often find themselves in spacefaring vocations, such as in the Imperial Navy, the Adeptus Mechanicus, or civilian merchant vessels. A lifetime spent aboard stellar craft can make the gravity of a world feel too heavy, the air too rich, and the sunlight too bright for sensitive eyes and pale skin. Fortunately, the Imperium has a significant presence in the emptiness between worlds, and there is always a need for humans to serve without ever descending into the gravity well of a planet. Voidborn can be counted among prominent organisations like the Imperial Guard or Administratum. They are more naturally Outcasts, though; it is far easier for them to work those areas which exist outside the structured classes of the Imperium. Voidborn also know how to walk within the shadows, operating as criminals, pirates, and scavengers. In many cases, the voidborn find acceptance hard to come by, as the people of their home ship or station are the only ones who will ever truly understand them and welcome them without suspicion or prejudice.
 
 _Source: DH2 Core Rulebook, p. 43–44_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Skeletal | 1.75m/55kg | 1.70m/50kg |
+| 21–50 | Stunted | 1.65m/55kg | 1.55m/45kg |
+| 51–80 | Gaunt | 1.80m/60kg | 1.75m/60kg |
+| 81–90 | Gangling | 2m/80kg | 1.85m/70kg |
+| 91–100 | Spindly | 2.10m/75kg | 1.95m/70kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Youth (15+1d10) |
+| 11–20 | Youth (15+1d10) |
+| 21–30 | Youth (15+1d10) |
+| 31–40 | Youth (15+1d10) |
+| 41–50 | Mature (20+1d10) |
+| 51–60 | Mature (20+1d10) |
+| 61–70 | Mature (20+1d10) |
+| 71–80 | Methuselah (50+1d10) |
+| 81–90 | Methuselah (50+1d10) |
+| 91–100 | Methuselah (50+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Porcelain | Red | Watery Blue |
+| 31–50 | Fair | Blond | Grey |
+| 51–70 | Bluish | Copper | Black |
+| 71–90 | Greyish | Black | Green |
+| 91–100 | Milky | Auburn | Violet |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Long Toes |
+| 07–12 | Fine Hair |
+| 13–18 | Long Fingers |
+| 19–24 | Tiny Ears |
+| 25–30 | Spindly Limbs |
+| 31–36 | Yellow Fingernails |
+| 37–42 | Stumpy Teeth |
+| 43–48 | Widely Spaced Eyes |
+| 49–54 | Large Head |
+| 55–60 | Curved Spine |
+| 61–66 | Hairless |
+| 67–72 | Elegant Hands |
+| 73–78 | Slightly Cross-eyed |
+| 79–84 | Webbed Toes |
+| 85–90 | Minor Limp |
+| 91–96 | Mismatched Eyes |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Nailed Hulls:** Leaving a pile of toenail clippings (the longer and more plentiful the better) at the base of a bulkhead bolsters its strength. |
+| 11–20 | **Haunted Decks:** If the lights in an area fail three times in a shift, hold one hand over the eyes when passing through it. This allows passage without detection from the angry souls trapped within. |
+| 21–30 | **Welcoming Hatches:** Always leave hatchways open, to ensure the vessel's spirit can move freely. |
+| 31–40 | **Unlucky Eclipses:** Refrain from important actions whenever the vessel is in shadow. |
+| 41–50 | **Feared Octet:** When prominent stars are sighted in an eightfold symbol, make the sign of the Aquila, lest foul spirits notice the unprotected soul. |
+| 51–60 | **Third Ship Omen:** If a squadron comes alongside, the third vessel to pass along the viewport is destined to bring bad luck. |
+| 61–70 | **Rumbling Plasma:** If the ship's engines roar loudly in a burst of vibration, always stomp three times on the deck as an answering reply. |
+| 71–80 | **Lucky Rub:** If offered real meat, first rub it up and down twice against a wall or bulkhead, so the ship's luck infuses the meal. |
+| 81–90 | **Knocking Shells:** Before loading a weapon, bounce three shells off the ceiling. If all are caught in one hand, the clip becomes lucky. |
+| 91–100 | **Ebon Offerings:** To remove poor fortune, venture to the under-decks and throw a day's rations into the darkness. If no impact is heard, good luck is certain to return. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Bag of Salt |
+| 06–10 | Ceremonial Sword (broken) |
+| 11–15 | Corpse Hair Amulet |
+| 16–20 | Three Quartz Marbles |
+| 21–25 | Bone Dice |
+| 26–30 | Wooden Beads |
+| 31–35 | Indent Tags |
+| 36–40 | Glow Lantern |
+| 41–45 | Aquila Pendent |
+| 46–50 | Squeezebox |
+| 51–55 | Lodestone |
+| 56–60 | Lucky Rat’s Foot |
+| 61–65 | Mirror |
+| 66–70 | Asteroid Fragment |
+| 71–75 | Deck Plate Section |
+| 76–80 | Expired Rad-Counter |
+| 81–85 | Glass Lens |
+| 86–90 | Bag of Seeds |
+| 91–95 | Polished Coral Icon |
+| 96–100 | Whittling Knife |
+
+_Source: DH2 Character Creation Supplement, p. 4–7, 11, 13_
 
 ## Named worlds
 

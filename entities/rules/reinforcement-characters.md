@@ -9,6 +9,17 @@ tags: [rules, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p295"
   - "dh2/dh2-core-rulebook p296"
+  - "dh2/dh2-enemies-within p41"
+  - "dh2/dh2-enemies-within p42"
+  - "dh2/dh2-enemies-without p42"
+  - "dh2/dh2-enemies-without p43"
+  - "dh2/dh2-enemies-beyond p39"
+  - "dh2/dh2-enemies-beyond p40"
+  - "dh2/dh2-enemies-beyond p68"
+  - "dh2/dh2-core-rulebook p297"
+  - "dh2/dh2-core-rulebook p298"
+  - "dh2/dh2-core-rulebook p299"
+  - "dh2/dh2-core-rulebook p300"
 ---
 
 # Reinforcement Characters
@@ -44,3 +55,39 @@ Just like Player Characters and important NPCs, Reinforcement Characters are uni
 The arrival of a Reinforcement Character should be a pivotal event in the warband’s current adventure, and require the entire warband’s consent. Should the situation demand it, then between games or while in narrative time one player can call upon the RC for support. That player must have an Influence score equal to or higher than the RC’s Influence Minimum. The player then spends Influence equal to the RC’s Influence Cost; this is permanently reduced from his Influence score. Other warband members can contribute Influence as well towards calling in the RC, but no more than half (rounding up) of the Influence Cost. For example, if an RC has an Influence Cost of 9, then the other members of the warband could spend up to a maximum of 5 Influence towards the cost and the calling player would only need to spend 4 himself. Note that each character who contributes Influence in this way reduces his Influence characteristic by the amount he contributed. The players must also present a narrative rationale and method for the RC to arrive when and where desired. This should include the expected duration of his support; this might be until a certain foe is defeated or some other agreed upon objective, or even simply until the end of the current session. The GM then uses all of this in determining the final Influence Cost. For example, if the rationale is vague, poorly developed, or does not fit with the RC’s pre-established background and motivations, the GM should feel free to impose additional points to the Influence Cost. Similarly, if the expected duration becomes extended, the cost should increase commensurately. The GM can also increase the Influence Cost in situations where the RC would not reasonably be available, or where a particular RC would have difficulty reaching the warband. Examples where additional Influence is required might be if the warband is trapped in the bowels of a forgotten Space Hulk, or requests the aid of a torch-wielding Canoness to furtively infiltrate a proudly loathsome cult. While the Reinforcement Character is in play, the calling player uses the RC as his main Player Character, but also controls his original Acolyte as an additional character. This makes RCs useful for players to call on when their regular Acolyte character is unavailable, such as when undergoing Extended Rest, away being fitted for bionic replacement parts, or even imprisoned. Reinforcement Characters do not gain experience, though the player’s regular character can as normal. If the RC takes Critical damage that is not healed before he departs, or is for other reasons at the GM’s discretion is impacted during his intervention, the GM can decree he is unavailable while recuperating, reporting to his superiors, or otherwise occupied. This period should be at least one gameplay session, though it can be not until the current campaign is completed for extraordinary circumstances. If the RC is killed during play, he can never be summoned again. The warband must “create” a new RC if it wants to call on a similar RC of that type in future sessions, complete with a different background and motivations for aiding the warband.
 
 _Source: DH2 Core Rulebook, p. 295–296_
+
+### Ready-Made Reinforcement Characters (DH2)
+
+| Character | Influence Minimum | Influence Cost | Special | Source |
+|---|---|---|---|---|
+| [Arco-Flagellant](../creatures/arco-flagellant.md) | 35 | 6 | Peer (Adeptus Ministorum) lowers the Cost by 1d5 | DH2 Enemies Within, p. 41 |
+| [Callidus Assassin](../creatures/callidus-assassin.md) | 60 | 11 | Peer (Officio Assassinorum) lowers the Cost by 2 | DH2 Enemies Without, p. 42 |
+| [Culexus Assassin](../creatures/culexus-assassin.md) | 60 | 11 | Peer (Officio Assassinorum) lowers the Cost by 2 | DH2 Enemies Beyond, p. 39 |
+| [Deathwatch Space Marine](../creatures/deathwatch-space-marine.md) | 55 | 7 | Peer (Adeptus Astartes) lowers the Cost by 2 | DH2 Core Rulebook, p. 298 |
+| [Eldar Ranger](../creatures/eldar-ranger.md) | 55 | 7 | Peer (Craftworld Eldar) lowers the Cost by 2; uses the NPC profile, with 2 Fate points | DH2 Enemies Without, p. 43 |
+| [Eversor Assassin](../creatures/eversor-assassin.md) | 60 | 11 | Peer (Officio Assassinorum) lowers the Cost by 2 | DH2 Core Rulebook, p. 299 |
+| [Grey Knights Space Marine](../creatures/grey-knight-space-marine.md) | 65 | 16 | Peer (Inquisition) lowers the Cost by 2 | DH2 Core Rulebook, p. 300 |
+| [Kroot Mercenary](../creatures/kroot-mercenary.md) | 40 | 4 | Peer (Kroot or Tau) lowers the Cost by 2; uses the NPC profile, with 2 Fate points | DH2 Enemies Without, p. 43 |
+| [Ork Freeboota](../creatures/freeboota.md) | 45 | 5 | Peer (Orks) lowers the Cost by 2; uses the NPC profile, with 2 Fate points | DH2 Enemies Without, p. 43 |
+| [Penitent Engine](../creatures/penitent-engine.md) | 45 | 5 | Peer (Adeptus Ministorum) lowers the Cost by 2 | DH2 Enemies Within, p. 42 |
+| [Rogue Trader](../creatures/rogue-trader.md) | 50 | 5 | Peer (Rogue Traders) lowers the Cost by 2; uses the NPC profile, with 2 Fate points | DH2 Enemies Without, p. 43 |
+| [Sister of Battle Canoness](../creatures/sister-of-battle-canoness.md) | 50 | 5 | Peer (Adepta Sororitas) lowers the Cost by 2 | DH2 Core Rulebook, p. 297 |
+| [Sslyth Mercenary](../creatures/sslyth-dark-eldar.md) | 45 | 6 | Peer (Dark Eldar) lowers the Cost by 2; uses the NPC profile, with 2 Fate points | DH2 Enemies Without, p. 43 |
+| [Thrice-Bound Daemonhost](../creatures/thrice-bound-daemonhost.md) | 50 | 5 | needs Forbidden Lore (Daemonology) at the Trained level; gives 1d5 Corruption points | DH2 Enemies Beyond, p. 40 |
+
+#### Daemonhosts as Reinforcement Characters (DH2)
+
+**Table 2–19: Daemonhost Reinforcement Characters**
+
+| Binding Strength | Influence Minimum | Influence Cost |
+|---|---|---|
+| Unbound | 70 | 10 |
+| Once-Bound | 60 | 8 |
+| Twice-Bound | 55 | 7 |
+| Thrice-Bound | 50 | 5 |
+
+A Daemonhost’s Influence minimum and cost are based on its binding strength. However, GMs should feel free to modify the Influence minimum or cost if the warband goes through the process of creating the Daemonhost themselves. In this situation, a GM should consider waiving the Influence minimum and reducing the cost by as much as half.
+
+For guidelines for Influence minimum and cost for Daemonhosts created using the rules in this section, see Table 2–19: Daemonhost Reinforcement Characters above. Unbound Daemonhosts are included, as some characters might enter into a pact with such an entity or otherwise find means to call upon its services. An Unbound Daemonhost is not under the Acolytes’ control: it might be an ally, but never a servant.
+
+_Source: DH2 Enemies Beyond, p. 68_

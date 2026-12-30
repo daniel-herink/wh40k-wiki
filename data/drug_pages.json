@@ -1,0 +1,460 @@
+{
+ "_comment": "Gear page of each item from the tables of drugs and consumables, by the heading or label in the books (decided with the user), and items moved there from other gear pages. The build stops when an item of such a table is missing here. effects: for each drug a short effect and whether a book says it causes addiction, and which line; — = the books do not say so.",
+ "drugs": [
+  "Absolla Root",
+  "Accelerai",
+  "Aletheias Root",
+  "Attention Spanner",
+  "Azure Cap",
+  "Barkweed Juice",
+  "Barrage",
+  "Binary Agents",
+  "Blue Fire",
+  "Clear",
+  "Cold Fire",
+  "Corpse Obmulen",
+  "Counterseptic Drugs",
+  "Cursewine",
+  "D-dust",
+  "De-Tox",
+  "Deadfall",
+  "Deluvial Tincture (dose)",
+  "Desoleum Fungus",
+  "Dreamjuice",
+  "Dryas (per dose)",
+  "Dusk Leaf",
+  "Eazille",
+  "Eviscerine",
+  "Explication Serum",
+  "Final Kiss",
+  "Frenzon",
+  "Geist",
+  "Ghostfire Extract",
+  "Glimmer",
+  "Glimmerdust",
+  "Halo",
+  "Haze",
+  "Holdfast",
+  "Hyperexia",
+  "Hypoletta Seeds",
+  "Imperium's Fervour",
+  "Karrikian Red-Eye",
+  "Kick",
+  "Leatherwort",
+  "Lho",
+  "Manic",
+  "Mindshade",
+  "Mortis",
+  "Murder's Boon",
+  "Night Dust",
+  "Obscura",
+  "Pain Suppressant",
+  "Panimmune",
+  "Phetamote",
+  "Plas",
+  "Rainbow",
+  "Resuscitex",
+  "Rez",
+  "Rhodopis Juice",
+  "Rose",
+  "Sandstone",
+  "Satrophine",
+  "Scab",
+  "Scav-Glysten",
+  "Scraper-Ripper",
+  "Shudderstep",
+  "Sisk-Ash",
+  "Slam",
+  "Slaught",
+  "Snake",
+  "Somna",
+  "Soul Echo",
+  "Spook",
+  "Spur",
+  "Stimm",
+  "Sweep",
+  "Sweetmeats",
+  "Torpor (Drug)",
+  "Truth Revealed",
+  "Verita",
+  "White Void",
+  "Wideawake",
+  "Windreth Vines",
+  "Zumthorian Greyve"
+ ],
+ "poisons": [
+  "Burnscour Rain",
+  "Deadlock (Toxin)",
+  "Delay Agent (Toxin)",
+  "Essence of Perfect Vitriol",
+  "Final Breath",
+  "Genophage (Toxin)",
+  "Heartfire",
+  "Liquid Agony",
+  "Nightmare Philtre",
+  "Sanguine Exodus",
+  "Silver Anathema",
+  "Spinebark Sap",
+  "Tox-Mister",
+  "Vitae Rebellion",
+  "Plaguewort Venom",
+  "Sleep Dust"
+ ],
+ "consumables": [
+  "Alcohol",
+  "Amasec",
+  "Belly-Churn",
+  "Blush",
+  "Cast Spray",
+  "Coral Paste",
+  "Gorsk White Gyn",
+  "High Provender",
+  "Kataline Malmsey",
+  "Lho Sticks",
+  "Ligature Oils",
+  "Medicus Ministorum",
+  "Medikit (Advanced)",
+  "Narthecium",
+  "Polygum",
+  "Quaddis Wine (Golden Tokay)",
+  "Quaddis Wine (Sorrowful Vintage)",
+  "Raenka",
+  "Ration Grubs",
+  "Ration Pack",
+  "Recaf",
+  "Repair Cement",
+  "Rotgut Booze",
+  "Sacred Machine Oil",
+  "Sacred Unguents",
+  "Spirit Tonic",
+  "Styger Milk",
+  "Synth-Skin",
+  "Thosophist's Philtre",
+  "Toxin Wands",
+  "Tranq",
+  "Ploin Juice",
+  "Medi-kit"
+ ],
+ "effects": {
+  "Absolla Root": [
+   "Heals 2d5 damage",
+   "—"
+  ],
+  "Accelerai": [
+   "One more attack with Multiple Attacks",
+   "—"
+  ],
+  "Aletheias Root": [
+   "Truth serum: –20 to Opposed Interaction Tests",
+   "No"
+  ],
+  "Attention Spanner": [
+   "+30 to Intelligence Tests, or –20 to all Tests if the Willpower Test fails",
+   "—"
+  ],
+  "Azure Cap": [
+   "+20 Strength Tests, –10 Perception Tests; may cause hallucinations",
+   "—"
+  ],
+  "Barkweed Juice": [
+   "Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Willpower (1)",
+   "No"
+  ],
+  "Barrage": [
+   "Unnatural Strength and Toughness, in RT also Perception; damages the user",
+   "Yes (BC)"
+  ],
+  "Binary Agents": [
+   "Splits a drug into two harmless parts that work once both are taken",
+   "—"
+  ],
+  "Blue Fire": [
+   "Re-roll Focus Power Tests; may give Corruption",
+   "Yes (BC)"
+  ],
+  "Clear": [
+   "Decadence; +30 Toughness Tests against passing out and poisons",
+   "—"
+  ],
+  "Cold Fire": [
+   "Battle Rage",
+   "—"
+  ],
+  "Corpse Obmulen": [
+   "+20 Strength",
+   "—"
+  ],
+  "Counterseptic Drugs": [
+   "+20 to resist disease and infection",
+   "—"
+  ],
+  "Cursewine": [
+   "+30 to performing a Curse; Toxic (3) damage",
+   "Unclear (BC)"
+  ],
+  "D-dust": [
+   "Daemonic Trait if the Willpower Test succeeds; else Stunned, with Corruption",
+   "Yes (BC)"
+  ],
+  "De-Tox": [
+   "Ends the effects of drugs, toxins and gases",
+   "—"
+  ],
+  "Deadfall": [
+   "Appears dead for hours",
+   "—"
+  ],
+  "Deluvial Tincture (dose)": [
+   "+10 Agility and Perception, –5 Willpower and Intelligence",
+   "—"
+  ],
+  "Desoleum Fungus": [
+   "Swap the digits of one 1d100 roll; 1 Fatigue",
+   "—"
+  ],
+  "Dreamjuice": [
+   "+10 Intelligence Tests, –20 Willpower Tests",
+   "No"
+  ],
+  "Dryas (per dose)": [
+   "+20 Survival in arid places, half the water; –10 Strength and Perception Tests",
+   "No"
+  ],
+  "Dusk Leaf": [
+   "Unnatural Senses (20)",
+   "Yes (DH2)"
+  ],
+  "Eazille": [
+   "Removes inhibitions",
+   "—"
+  ],
+  "Eviscerine": [
+   "+20 Weapon Skill",
+   "—"
+  ],
+  "Explication Serum": [
+   "–20 Willpower to resist interrogation",
+   "—"
+  ],
+  "Final Kiss": [
+   "Re-roll failed Toughness Tests; counts as alcohol",
+   "No"
+  ],
+  "Frenzon": [
+   "Frenzy and no Fear",
+   "Yes (BC, DH2)"
+  ],
+  "Geist": [
+   "+2 Psy Rating; no Fettered powers, +10 on Psychic Phenomena",
+   "—"
+  ],
+  "Ghostfire Extract": [
+   "Fearless, Frenzy, Unnatural Agility (×2); 1 Damage",
+   "—"
+  ],
+  "Glimmer": [
+   "Relaxation: –1d10 Perception and Willpower, may fall asleep",
+   "—"
+  ],
+  "Glimmerdust": [
+   "Resistance (Psychic Powers); –30 Perception Tests",
+   "Yes (BC)"
+  ],
+  "Halo": [
+   "+10 against Fear and Pinning, –10 Perception",
+   "—"
+  ],
+  "Haze": [
+   "Delirium: 1d5 Intelligence, Perception and Willpower damage",
+   "Yes (RT)"
+  ],
+  "Holdfast": [
+   "Neurological drugs work at –30; –20 Willpower Tests",
+   "—"
+  ],
+  "Hyperexia": [
+   "Resistance (Cold, Heat) after a course of doses; 1 Fatigue",
+   "—"
+  ],
+  "Hypoletta Seeds": [
+   "Doubles the degrees of success of First Aid",
+   "—"
+  ],
+  "Imperium's Fervour": [
+   "Less Fear and Insanity; –10 Perception Tests, hazy memory",
+   "—"
+  ],
+  "Karrikian Red-Eye": [
+   "+20 Awareness to detect heat",
+   "—"
+  ],
+  "Kick": [
+   "Removes Fatigue for some Rounds; 1d5 Fatigue afterwards",
+   "—"
+  ],
+  "Leatherwort": [
+   "+2 Armour Points where applied, +10 Toughness Tests",
+   "—"
+  ],
+  "Lho": [
+   "Very relaxed state",
+   "Yes (DH1)"
+  ],
+  "Manic": [
+   "+30 Willpower Tests; no Fatigue, Stunning or Pinning",
+   "Yes (BC)"
+  ],
+  "Mindshade": [
+   "Detachment: +30 against Fear and Intimidation, –30 Agility Tests, –20 to others, no Reactions",
+   "Yes (DH2)"
+  ],
+  "Mortis": [
+   "Appears dead",
+   "Yes (BC)"
+  ],
+  "Murder's Boon": [
+   "Melee attacks gain Proven (4)",
+   "—"
+  ],
+  "Night Dust": [
+   "–20 to all Tests, then feverish sleep; may give Insanity",
+   "—"
+  ],
+  "Obscura": [
+   "Dream-like state, then depression",
+   "Yes (BC, DH2)"
+  ],
+  "Pain Suppressant": [
+   "Ignore Critical Effects for 1d10 Rounds",
+   "—"
+  ],
+  "Panimmune": [
+   "+30 to resist toxins and diseases",
+   "—"
+  ],
+  "Phetamote": [
+   "+10 Perception; –5 Strength, Toughness and Agility",
+   "Yes (DH1)"
+  ],
+  "Plas": [
+   "Reshape the face: +30 for a false identity",
+   "—"
+  ],
+  "Rainbow": [
+   "Re-roll Tests against disease and toxins; stops Blood Loss",
+   "—"
+  ],
+  "Resuscitex": [
+   "Wakes an unconscious character",
+   "—"
+  ],
+  "Rez": [
+   "–2d10 on Psychic Phenomena and Perils of the Warp",
+   "Yes (BC)"
+  ],
+  "Rhodopis Juice": [
+   "2 more Degrees of Success on Fellowship and Intelligence Tests",
+   "Yes (RT)"
+  ],
+  "Rose": [
+   "Dark Sight, +20 Perception Tests",
+   "Yes (BC)"
+  ],
+  "Sandstone": [
+   "+30 Willpower Tests, 10 more against interrogation",
+   "—"
+  ],
+  "Satrophine": [
+   "+30 Agility, Perception, Strength and Toughness Tests",
+   "Yes (BC)"
+  ],
+  "Scab": [
+   "+1 Toughness Bonus",
+   "Yes (BC)"
+  ],
+  "Scav-Glysten": [
+   "–30 to track the user by scent",
+   "—"
+  ],
+  "Scraper-Ripper": [
+   "+30 Agility Tests; may react violently when surprised",
+   "—"
+  ],
+  "Shudderstep": [
+   "Unnatural Speed",
+   "—"
+  ],
+  "Sisk-Ash": [
+   "Relaxation; the pure drug may cause unconsciousness",
+   "—"
+  ],
+  "Slam": [
+   "Unnatural Strength (×2) and Toughness (×2); permanent loss afterwards",
+   "—"
+  ],
+  "Slaught": [
+   "+3 Agility Bonus and Perception Bonus",
+   "Yes (BC, DH2)"
+  ],
+  "Snake": [
+   "Unnatural Agility (1) and Perception (2); –10 Willpower and 1 Corruption afterwards",
+   "Yes (DH2)"
+  ],
+  "Somna": [
+   "Death-like trance for days",
+   "—"
+  ],
+  "Soul Echo": [
+   "1d10 Pain Tokens; 1d10 more Corruption",
+   "—"
+  ],
+  "Spook": [
+   "A psychic power, or a better Psy Rating; may give Insanity or Corruption",
+   "Yes (BC, DH2)"
+  ],
+  "Spur": [
+   "No Stunning or Fatigue; exhausted afterwards",
+   "Yes (RT, BC)"
+  ],
+  "Stimm": [
+   "Ignore the effects of Damage on Characteristics; no Stunning",
+   "Yes (BC, DH2)"
+  ],
+  "Sweep": [
+   "Cures addictions; –10 Agility and Perception Tests",
+   "Yes (BC)"
+  ],
+  "Sweetmeats": [
+   "Regeneration (4)",
+   "Unclear (BC)"
+  ],
+  "Torpor (Drug)": [
+   "Fatigued and hardly able to act; –4 Psy Rating",
+   "—"
+  ],
+  "Truth Revealed": [
+   "–50 against interrogation",
+   "—"
+  ],
+  "Verita": [
+   "Visions; –20 Perception Tests, –10 Willpower Tests; may give Insanity",
+   "—"
+  ],
+  "White Void": [
+   "+20 Willpower",
+   "Yes (RT)"
+  ],
+  "Wideawake": [
+   "Stay awake, ignore one level of Fatigue",
+   "—"
+  ],
+  "Windreth Vines": [
+   "Heals Critical damage",
+   "—"
+  ],
+  "Zumthorian Greyve": [
+   "Ignore Fatigue; +40 Toughness Tests and against interrogation",
+   "—"
+  ]
+ }
+}

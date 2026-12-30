@@ -46,6 +46,8 @@ sources:
 
 # Grenades, Missiles and Explosives
 
+**See also:** [Using Weapons](../weapons/using-weapons.md)
+
 | Item | Lines |
 |---|---|
 | [Abyssal Charge](#abyssal-charge) | DH2 |

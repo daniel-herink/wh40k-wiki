@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -40,7 +40,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-**See also:** [Variant Equipment Patterns](variant-equipment-patterns.md) (OW)
+**See also:** [Variant Equipment Patterns](variant-equipment-patterns.md) (OW), [Using Weapons](../weapons/using-weapons.md)
 
 | Item | Lines |
 |---|---|

@@ -1,0 +1,6512 @@
+{
+ "home-worlds": {
+  "feral-world": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Rangy",
+      "1.90m/65kg",
+      "1.80m/60kg"
+     ],
+     [
+      "21–50",
+      "Lean",
+      "1.75m/60kg",
+      "1.65m/55kg"
+     ],
+     [
+      "51–80",
+      "Muscular",
+      "1.85m/85kg",
+      "1.70m/70kg"
+     ],
+     [
+      "81–90",
+      "Squat",
+      "1.65m/80kg",
+      "1.55/70kg"
+     ],
+     [
+      "91–100",
+      "Strapping",
+      "2.10m/120kg",
+      "2m/100kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "41–50",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "51–60",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "61–70",
+      "Warrior (15+1d10)"
+     ],
+     [
+      "71–80",
+      "Old One (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Old One (25+1d10)"
+     ],
+     [
+      "91–100",
+      "Old One (25+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Red",
+      "Blue"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Brown",
+      "Brown"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Black",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Bronze",
+      "Grey",
+      "Yellow"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Hairy Knuckles"
+     ],
+     [
+      "07–12",
+      "Joined Eyebrows"
+     ],
+     [
+      "13–18",
+      "Warpaint"
+     ],
+     [
+      "19–24",
+      "Huge Hands"
+     ],
+     [
+      "25–30",
+      "Filed Teeth"
+     ],
+     [
+      "31–36",
+      "Beetling Brows"
+     ],
+     [
+      "37–42",
+      "Musky Smell"
+     ],
+     [
+      "43–48",
+      "Hairy"
+     ],
+     [
+      "49–54",
+      "Ripped Ears"
+     ],
+     [
+      "55–60",
+      "Long Fingernails"
+     ],
+     [
+      "61–66",
+      "Tribal Tattooing"
+     ],
+     [
+      "67–72",
+      "Scarring"
+     ],
+     [
+      "73–78",
+      "Pierced Nose"
+     ],
+     [
+      "79–84",
+      "Cat’s Eyes"
+     ],
+     [
+      "85–90",
+      "Small Head"
+     ],
+     [
+      "91–96",
+      "Thick Jaw"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Ward of Soil: Each world protects those who honour it; applying a handful of native soil to the skin helps keep foul spirits at bay."
+     ],
+     [
+      "11–20",
+      "Unlucky Colour: The sky flashed an unnatural shade just before the tribe's greatest disaster; this colour must be shunned whenever it appears."
+     ],
+     [
+      "21–30",
+      "Hunter’s Oath: Eating food that he did not personally kill brings bad luck, and only acts of contrition can appease the angry spirits."
+     ],
+     [
+      "31–40",
+      "Thirsty Blade: The spirit of a weapon is a hungry ghost; it must taste blood every time it is drawn lest great ill befall those around it."
+     ],
+     [
+      "41–50",
+      "Spirit Shackle: All items gain a portion of their owner's soul; taking a trophy from a vanquished foe brings the victor great luck."
+     ],
+     [
+      "51–60",
+      "A Good Death: Honour comes from a glorious death, while cowardice brings only shame to the tribe. The ancestors are watching; do not disappoint them."
+     ],
+     [
+      "61–70",
+      "Power of Names: Never use the true names of friends and loved ones; the shadows are always listening and ready to use them for evil."
+     ],
+     [
+      "71–80",
+      "Lonely Dead: Never utter the true names of the dead, lest they be summoned back from the void."
+     ],
+     [
+      "81–90",
+      "Living Record: Each victory must be recorded; scarred inscriptions and tattoos ensures the Emperor can read of their mighty deeds."
+     ],
+     [
+      "91–100",
+      "Sacred Ground: Distance from the living earth upsets the natural balance; time spent not in contact with a world is ill-omened and unnatural."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 12,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Length of Braided Hair"
+     ],
+     [
+      "06–10",
+      "Animal Skull"
+     ],
+     [
+      "11–15",
+      "Bag of Home World Dirt"
+     ],
+     [
+      "16–20",
+      "Broken Spear Tip"
+     ],
+     [
+      "21–25",
+      "Leather Pouch"
+     ],
+     [
+      "26–30",
+      "Collection of Dried Leaves"
+     ],
+     [
+      "31–35",
+      "Carved Idol"
+     ],
+     [
+      "36–40",
+      "Stone Finger Ring"
+     ],
+     [
+      "41–45",
+      "Dried Umbilical Cord (yours)"
+     ],
+     [
+      "46–50",
+      "Fire Stick"
+     ],
+     [
+      "51–55",
+      "Fur or Skin Cloak"
+     ],
+     [
+      "56–60",
+      "Stone Knife"
+     ],
+     [
+      "61–65",
+      "Hide Boots"
+     ],
+     [
+      "66–70",
+      "Human Skull"
+     ],
+     [
+      "71–75",
+      "Leather Bracers"
+     ],
+     [
+      "76–80",
+      "Bag of Ashes"
+     ],
+     [
+      "81–85",
+      "Necklace of Teeth"
+     ],
+     [
+      "86–90",
+      "Tallow Candle"
+     ],
+     [
+      "91–95",
+      "Ceremonial Mask"
+     ],
+     [
+      "96–100",
+      "Dried Frog"
+     ]
+    ]
+   }
+  },
+  "forge-world": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Minimal",
+      "1.70m/55kg",
+      "1.60m/50kg"
+     ],
+     [
+      "21–50",
+      "Low Nominal",
+      "1.75m/65kg",
+      "1.65m/50kg"
+     ],
+     [
+      "51–80",
+      "Optimal",
+      "1.80m/75kg",
+      "1.70/70kg"
+     ],
+     [
+      "81–90",
+      "High Nominal",
+      "1.85m/85kg",
+      "1.70m/70kg"
+     ],
+     [
+      "91–100",
+      "Maximal",
+      "1.90m/100kg",
+      "1./90kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Young (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Young (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Mature (25+1d10)"
+     ],
+     [
+      "31–40",
+      "Mature (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Mature (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Mature (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Mature (25+1d10)"
+     ],
+     [
+      "71–80",
+      "Mature (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Venerated (45+1d10)"
+     ],
+     [
+      "91–100",
+      "Venerated (45+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Rust",
+      "Brown"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Green"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Brown",
+      "Blue"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Black",
+      "Grey"
+     ],
+     [
+      "91–100",
+      "Pale",
+      "None",
+      "Lenses (any)"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Radiation Scar"
+     ],
+     [
+      "07–12",
+      "Large Head"
+     ],
+     [
+      "13–18",
+      "Mechanicum Tattoo"
+     ],
+     [
+      "19–24",
+      "Crooked Nose"
+     ],
+     [
+      "25–30",
+      "Metallic Smell"
+     ],
+     [
+      "31–36",
+      "Small Eyes"
+     ],
+     [
+      "37–42",
+      "Soot-stained Skin"
+     ],
+     [
+      "43–48",
+      "Acid Burns"
+     ],
+     [
+      "49–54",
+      "Missing Eyebrows"
+     ],
+     [
+      "55–60",
+      "Wheezing Speech"
+     ],
+     [
+      "61–66",
+      "Missing One Ear"
+     ],
+     [
+      "67–72",
+      "Smashed Toe"
+     ],
+     [
+      "73–78",
+      "Squinted Eyes"
+     ],
+     [
+      "79–84",
+      "Short Fingers"
+     ],
+     [
+      "85–90",
+      "Wire Grill Over Eyes"
+     ],
+     [
+      "91–96",
+      "Discoloured Fingernail"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 9,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Native Metal: A forge's primary metal is linked to each birth there; when that alloy is encountered, it is wise to softly polish or oil it to improve probabilities."
+     ],
+     [
+      "11–20",
+      "Waste Not: There is no such thing as unneeded materials; let nothing go to waste, and always seek to reuse and refurbish lest the spirits of the item become upset."
+     ],
+     [
+      "21–30",
+      "Binary Perfection: The machine speaks in binary to show the proper path. Life should also form in pairs, and whenever possible, turn the odd into even to honour the balance."
+     ],
+     [
+      "31–40",
+      "Castigate the Flesh: The flesh must always be reminded of its inherent weakness; inflicting minor tortures and pain upon oneself brings strength to nearby machine spirits."
+     ],
+     [
+      "41–50",
+      "Purifying Heat: A forge purifies ores into refined metal; always seek out heat and steam to purify the mind and strengthen the will."
+     ],
+     [
+      "51–60",
+      "Placate the Machine-Spirit: To soothe the machine is to honour its spirit; soft humming and sub-vocal harmonics brings favour with devices."
+     ],
+     [
+      "61–70",
+      "Never to Dust: No machine should go still; always seek to utilise all moving parts on a device and activate its motive means, lest its spirit grow quiet and fade."
+     ],
+     [
+      "71–80",
+      "Tapping for Blessing: A machine spirit that is acknowledged is one that responds well to its users; slightly tapping a device twice with two fingers soothes the spirit and brings fortune."
+     ],
+     [
+      "81–90",
+      "Honour the Metal: No machine should fall forgotten; whenever a stray part or shard is found left in the dirt, raise it up and place it in a prominent spot to honour its service."
+     ],
+     [
+      "91–100",
+      "Abhor the Natural: The flesh is best serviced with machine-blessed meals; avoid food and drink that have not been properly rendered and processed."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 12,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Skull Fragment"
+     ],
+     [
+      "06–10",
+      "Small Copper Disk"
+     ],
+     [
+      "11–15",
+      "Vial of Sand"
+     ],
+     [
+      "16–20",
+      "Snapped Lock"
+     ],
+     [
+      "21–25",
+      "Plasteel Marble"
+     ],
+     [
+      "26–30",
+      "Pressed Leaf"
+     ],
+     [
+      "31–35",
+      "Twisted Wire"
+     ],
+     [
+      "36–40",
+      "Chunk of Coal"
+     ],
+     [
+      "41–45",
+      "Greasy Rod (2cm)"
+     ],
+     [
+      "46–50",
+      "Tin of Ashes"
+     ],
+     [
+      "51–55",
+      "Strip of Conduit Insulation"
+     ],
+     [
+      "56–60",
+      "Handkerchief with Burn Holes"
+     ],
+     [
+      "61–65",
+      "Boot Lace"
+     ],
+     [
+      "66–70",
+      "Smudged Optic Lens"
+     ],
+     [
+      "71–75",
+      "Broken Tooth (not yours)"
+     ],
+     [
+      "76–80",
+      "Phial of Used Lubricant Oil"
+     ],
+     [
+      "81–85",
+      "Bloodstained Kerchief"
+     ],
+     [
+      "86–90",
+      "Snapped Callipers"
+     ],
+     [
+      "91–95",
+      "Broken Bionic Finger"
+     ],
+     [
+      "96–100",
+      "Cracked Gunsight"
+     ]
+    ]
+   }
+  },
+  "highborn": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Slender",
+      "1.75m/65kg",
+      "1.65m/60kg"
+     ],
+     [
+      "21–50",
+      "Svelte",
+      "1.85m/70kg",
+      "1.75m/65kg"
+     ],
+     [
+      "51–80",
+      "Fit",
+      "1.75m/70kg",
+      "1.65m/60kg"
+     ],
+     [
+      "81–90",
+      "Well-built",
+      "1.90m/90kg",
+      "1.80m/80kg"
+     ],
+     [
+      "91–100",
+      "Powerful",
+      "1.80m/100kg",
+      "1.70m/90kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Scion (20+1d10)"
+     ],
+     [
+      "11–20",
+      "Scion (20+1d10)"
+     ],
+     [
+      "21–30",
+      "Scion (20+1d10)"
+     ],
+     [
+      "31–40",
+      "Scion (20+1d10)"
+     ],
+     [
+      "41–50",
+      "Scion (20+1d10)"
+     ],
+     [
+      "51–60",
+      "Prime (30+1d10)"
+     ],
+     [
+      "61–70",
+      "Prime (30+1d10)"
+     ],
+     [
+      "71–80",
+      "Prime (30+1d10)"
+     ],
+     [
+      "81–90",
+      "Authority (40+1d10)"
+     ],
+     [
+      "91–100",
+      "Authority (40+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Dyed (any)",
+      "Blue"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Brown",
+      "Brown"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Black",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Dyed (any)",
+      "Grey",
+      "Lenses (any)"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Missing Fingertip"
+     ],
+     [
+      "07–12",
+      "Aquiline Nose"
+     ],
+     [
+      "13–18",
+      "Bright White Teeth"
+     ],
+     [
+      "19–24",
+      "Duelling Scar"
+     ],
+     [
+      "25–30",
+      "Pierced Nose"
+     ],
+     [
+      "31–36",
+      "Shiny Hair"
+     ],
+     [
+      "37–42",
+      "Aquila Tattoo"
+     ],
+     [
+      "43–48",
+      "Perfumed Odour"
+     ],
+     [
+      "49–54",
+      "Pox Marks"
+     ],
+     [
+      "55–60",
+      "Devotional Scar"
+     ],
+     [
+      "61–66",
+      "Decorative Electoo"
+     ],
+     [
+      "67–72",
+      "Quivering Fingers"
+     ],
+     [
+      "73–78",
+      "Pierced Ears"
+     ],
+     [
+      "79–84",
+      "Sinister Boil"
+     ],
+     [
+      "85–90",
+      "Sharp Cheekbones"
+     ],
+     [
+      "91–96",
+      "Slouched Gait"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 10,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Count the Blessings: Knowledge of power is power continued; maintaining a ledger of debts and favours helps ensure power is retained and strengthened."
+     ],
+     [
+      "11–20",
+      "Each Land a Conquest: To journey to a planet is to start the process of control; the first step onto a new world must be a firm stomp, to begin its taming."
+     ],
+     [
+      "21–30",
+      "Layers of Protection: A deed pawned to another is a deed disguised; whenever possible, have others conduct your directives so they can never be traced to their source."
+     ],
+     [
+      "31–40",
+      "Arms Length: Nearness breeds contempt; always seek to keep lessers at a distance, lest they believe themselves equal."
+     ],
+     [
+      "41–50",
+      "Nothing Left Behind: Fill the belly and enforce the station; never leave an unfinished meal which could allow lessers to dine far above their lot."
+     ],
+     [
+      "51–60",
+      "Speak Strongly: None should be unaware when their betters speak; always vocalise with powerful tones to suitably impress those nearby."
+     ],
+     [
+      "61–70",
+      "Comport in Style: Proper conduct is the true test of blood; to never panic, to maintain the finest of manners, and to never embarrass the family name, are all marks of the lordly."
+     ],
+     [
+      "71–80",
+      "Beware the Poisoner: The quickest way to the heart is through the stomach; be wary of a meal from unknown sources, lest it be the last."
+     ],
+     [
+      "81–90",
+      "Trappings of Power: It is essential to display power in order to wield it properly; fine clothing, carrying batons or other devices of control, and well-styled hair should always be the goal."
+     ],
+     [
+      "91–100",
+      "Disguise Strength: Power hidden is power multiplied; always refrain from showing the full extent of capabilities to ensure there are still surprises left to use."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 12,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Brocade Coat"
+     ],
+     [
+      "06–10",
+      "Metal Lho-Stick Case"
+     ],
+     [
+      "11–15",
+      "Tattered Cape"
+     ],
+     [
+      "16–20",
+      "Ancestral Sabre (broken)"
+     ],
+     [
+      "21–25",
+      "Glassteel Disc"
+     ],
+     [
+      "26–30",
+      "Necklace"
+     ],
+     [
+      "31–35",
+      "Metal Flute"
+     ],
+     [
+      "36–40",
+      "Book of Inspiring Words"
+     ],
+     [
+      "41–45",
+      "Icon of the Emperor"
+     ],
+     [
+      "46–50",
+      "Metal Coin (bent)"
+     ],
+     [
+      "51–55",
+      "Antique Earring"
+     ],
+     [
+      "56–60",
+      "Tattered Velvet Cloak"
+     ],
+     [
+      "61–65",
+      "Impressive Hat"
+     ],
+     [
+      "66–70",
+      "Incense Sticks"
+     ],
+     [
+      "71–75",
+      "Old key"
+     ],
+     [
+      "76–80",
+      "Shard of Stained Glass"
+     ],
+     [
+      "81–85",
+      "Headband"
+     ],
+     [
+      "86–90",
+      "Skull Charm"
+     ],
+     [
+      "91–95",
+      "Pilgrimage Token"
+     ],
+     [
+      "96–100",
+      "Vial of Blessed Water"
+     ]
+    ]
+   }
+  },
+  "hive-world": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Runt",
+      "1.60m/45kg",
+      "1.55m/40kg"
+     ],
+     [
+      "21–50",
+      "Scrawny",
+      "1.70m/55kg",
+      "1.60m/50kg"
+     ],
+     [
+      "51–80",
+      "Wiry",
+      "1.75m/65kg",
+      "1.65m/55kg"
+     ],
+     [
+      "81–90",
+      "Lanky",
+      "1.80m/65kg",
+      "1.70/60kg"
+     ],
+     [
+      "91–100",
+      "Brawny",
+      "1.75m/80kg",
+      "1.65/75kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Nipper (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Nipper (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Nipper (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Adult (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Adult (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Adult (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Adult (25+1d10)"
+     ],
+     [
+      "71–80",
+      "Adult (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Adult (25+1d10)"
+     ],
+     [
+      "91–100",
+      "Old Timer (35+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Brown",
+      "Blue"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Mousy",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Dyed (any)",
+      "Brown"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Grey",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Stained (any)",
+      "Black",
+      "Lenses (any)"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Thin Lips"
+     ],
+     [
+      "07–12",
+      "Grimy Skin"
+     ],
+     [
+      "13–18",
+      "Painted Fingernails"
+     ],
+     [
+      "19–24",
+      "Rotten Teeth"
+     ],
+     [
+      "25–30",
+      "Faded Electoo"
+     ],
+     [
+      "31–36",
+      "Pierced Eyebrow"
+     ],
+     [
+      "37–42",
+      "Wire Mesh Along Cheek"
+     ],
+     [
+      "43–48",
+      "Hacking Cough"
+     ],
+     [
+      "49–54",
+      "Tattoo Over One Eye"
+     ],
+     [
+      "55–60",
+      "Bullet Wound Scar"
+     ],
+     [
+      "61–66",
+      "Nervous Tic"
+     ],
+     [
+      "67–72",
+      "Large Mole"
+     ],
+     [
+      "73–78",
+      "Pollution Scars"
+     ],
+     [
+      "79–84",
+      "Hump"
+     ],
+     [
+      "85–90",
+      "Small Hands"
+     ],
+     [
+      "91–96",
+      "Chemical Smell"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 10,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Touch the Sky: To feel the sturdy metal above is to know serenity; whenever entering a new enclosure, always reach upwards to the ceiling to honour the dwelling."
+     ],
+     [
+      "11–20",
+      "Blight in Darkness: An area unlit is a dangerous area; whenever possible, leave glow-globes and torches lit and never wander from their comforting presence."
+     ],
+     [
+      "21–30",
+      "Combat Strength: Tap a melee weapon against a wall or flooring before battle, allowing it to gain a sliver of the hive's strength and power."
+     ],
+     [
+      "31–40",
+      "Comfortable Numbers: Only when surrounded with fellow hivers is the hive complete, and rooms should never be allowed to become bereft of crowded flesh."
+     ],
+     [
+      "41–50",
+      "Distrust the Strange: Familiarity breeds comfort; new places, people, or sights should be avoided as they can only bring unwelcome change."
+     ],
+     [
+      "51–60",
+      "Strengthen the Hive: Forming stray objects into pyramidal shapes bolsters the hive's spirit and brings good fortune until the next waking hour."
+     ],
+     [
+      "61–70",
+      "Fear the Silence: A hive is always filled with sound; quiet only means death is coming, and should silence descend, make noise to ward off ill-fortune."
+     ],
+     [
+      "71–80",
+      "Keep Nature at Bay: Base life should never intrude; pluck and toss stray weeds to gain luck."
+     ],
+     [
+      "81–90",
+      "Hive and Skin: Make the hive part of the flesh, and honour its spirit; always rub dust or metal shavings from the ground under fingernails to ensure luck."
+     ],
+     [
+      "91–100",
+      "Solitude is Golden: For the crowded masses, the smallest measure of privacy is priceless; seclusion should be respected and honoured."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 13,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Heavy Gloves"
+     ],
+     [
+      "06–10",
+      "Jacket in Gang/Hive Colours"
+     ],
+     [
+      "11–15",
+      "Deck of Cards"
+     ],
+     [
+      "16–20",
+      "Wooden Dice"
+     ],
+     [
+      "21–25",
+      "Spent Bullet Casing"
+     ],
+     [
+      "26–30",
+      "Engraved Knife"
+     ],
+     [
+      "31–35",
+      "Hipflask"
+     ],
+     [
+      "36–40",
+      "Identity Card"
+     ],
+     [
+      "41–45",
+      "Tattoo Kit"
+     ],
+     [
+      "46–50",
+      "Chip from Hive Wall"
+     ],
+     [
+      "51–55",
+      "Leather Cap"
+     ],
+     [
+      "56–60",
+      "Vial of Glowing Water"
+     ],
+     [
+      "61–65",
+      "Smoking Pipe"
+     ],
+     [
+      "66–70",
+      "Mass of Melted Bullets"
+     ],
+     [
+      "71–75",
+      "Crystalline Carving"
+     ],
+     [
+      "76–80",
+      "Steel Toecap Boots"
+     ],
+     [
+      "81–85",
+      "Small Length of Chain"
+     ],
+     [
+      "86–90",
+      "Lucky Cog"
+     ],
+     [
+      "91–95",
+      "Tube of Grease"
+     ],
+     [
+      "96–100",
+      "Fancy Vest"
+     ]
+    ]
+   }
+  },
+  "shrine-world": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Diminished",
+      "1.60m/45kg",
+      "1.55m/40kg"
+     ],
+     [
+      "21–50",
+      "Lessened",
+      "1.70m/55kg",
+      "1.60m/50kg"
+     ],
+     [
+      "51–80",
+      "Faithful",
+      "1.75m/60kg",
+      "1.65m/55kg"
+     ],
+     [
+      "81–90",
+      "Commended",
+      "1.90m/95kg",
+      "1.80m/70kg"
+     ],
+     [
+      "91–100",
+      "Abundant",
+      "1.65m/85kg",
+      "1.55/75kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Novate (20+1d10)"
+     ],
+     [
+      "11–20",
+      "Novate (20+1d10)"
+     ],
+     [
+      "21–30",
+      "Vital (25+1d10)"
+     ],
+     [
+      "31–40",
+      "Vital (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Vital (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Vital (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Vital (25+1d10)"
+     ],
+     [
+      "71–80",
+      "Vital (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Elder (50+1d10)"
+     ],
+     [
+      "91–100",
+      "Elder (50+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "None",
+      "Amber"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Brown"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Black",
+      "Grey"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Brown",
+      "Blue"
+     ],
+     [
+      "91–100",
+      "Freckled",
+      "Russet",
+      "Emerald"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Heavy Brows"
+     ],
+     [
+      "07–12",
+      "Long Nose"
+     ],
+     [
+      "13–18",
+      "Ministorum Tattoo"
+     ],
+     [
+      "19–24",
+      "Ridged Fingernails"
+     ],
+     [
+      "25–30",
+      "Crooked Teeth"
+     ],
+     [
+      "31–36",
+      "Clefted Chin"
+     ],
+     [
+      "37–42",
+      "Dry Skin"
+     ],
+     [
+      "43–48",
+      "Thick Eyebrows"
+     ],
+     [
+      "49–54",
+      "Ink-stained Fingernails"
+     ],
+     [
+      "55–60",
+      "Shrivelled Ear"
+     ],
+     [
+      "61–66",
+      "Ritual Scars"
+     ],
+     [
+      "67–72",
+      "Third Nipple"
+     ],
+     [
+      "73–78",
+      "Bloodshot Eyes"
+     ],
+     [
+      "79–84",
+      "Mouldy Scent"
+     ],
+     [
+      "85–90",
+      "Winestain Birthmark"
+     ],
+     [
+      "91–96",
+      "Broad Shoulders"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 11,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Honour the Skulls: Those who serve after death are especially favoured; always show signs of respect to all servo- skulls and honour their duty."
+     ],
+     [
+      "11–20",
+      "Endless Repose: Respect the spirits of the fallen by refraining from sudden movements or gestures; perfect stillness is perfect honour."
+     ],
+     [
+      "21–30",
+      "Suffer the Pilgrims: Only through pain can pilgrims properly appreciate the sacrifice of others; always scatter nails or sharp rocks along any pathways they would take."
+     ],
+     [
+      "31–40",
+      "Never Disturb the Dead: Those buried should be allowed their sleep; never walk over a grave or even any location where a death occurred."
+     ],
+     [
+      "41–50",
+      "Cloud Revelations: The patterns above can reveal the faith below; the colours and shapes in aerial masses of smoke indicate true faith of the next pilgrim encountered."
+     ],
+     [
+      "51–60",
+      "Challenge the Sun: Faith is stronger than nature; stare into the sun once a day until it is sufficiently cowed into submission to man's dominion."
+     ],
+     [
+      "61–70",
+      "Stone Abides: When entering a new building or habitation, press strongly against a wall to ensure it is as strong and eternal as faith."
+     ],
+     [
+      "71–80",
+      "Death in the Odds: Any group of pilgrims with an odd number of people will surely suffer a death before sundown, so ensure they are split or merged to create an even number."
+     ],
+     [
+      "81–90",
+      "Drink to the Dead: The first sip of any liquid should be spit unto the floor, as an offering to those who fell that the Imperium would survive."
+     ],
+     [
+      "91–100",
+      "Aquila Blessing: The sign of the Emperor is sacred; always return the mark of the Aquila after it is given."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 13,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Pinfeather"
+     ],
+     [
+      "06–10",
+      "Burned Pilgrimage Ribbon"
+     ],
+     [
+      "11–15",
+      "Fragment of Tanned Skin"
+     ],
+     [
+      "16–20",
+      "Bag of Wax Scrapings"
+     ],
+     [
+      "21–25",
+      "Cloth Sash"
+     ],
+     [
+      "26–30",
+      "Chip of Inscribed Bone"
+     ],
+     [
+      "31–35",
+      "Bag of Blessed Dirt"
+     ],
+     [
+      "36–40",
+      "Small Stone Bowl"
+     ],
+     [
+      "41–45",
+      "Bag of Dead Spices"
+     ],
+     [
+      "46–50",
+      "Torn Page from a Prayer Scroll"
+     ],
+     [
+      "51–55",
+      "Phial of Ashes"
+     ],
+     [
+      "56–60",
+      "Vial of Blood"
+     ],
+     [
+      "61–65",
+      "Handmade Aquila"
+     ],
+     [
+      "66–70",
+      "Rat Tail"
+     ],
+     [
+      "71–75",
+      "Bone Flute"
+     ],
+     [
+      "76–80",
+      "Bundle of Dried Grass"
+     ],
+     [
+      "81–85",
+      "Bone Ring"
+     ],
+     [
+      "86–90",
+      "Chip from Fallen Servo-Skull"
+     ],
+     [
+      "91–95",
+      "Fragment from Statue"
+     ],
+     [
+      "96–100",
+      "Carved Animal Tooth"
+     ]
+    ]
+   }
+  },
+  "void-born": {
+   "build": {
+    "book": "dh2-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Skeletal",
+      "1.75m/55kg",
+      "1.70m/50kg"
+     ],
+     [
+      "21–50",
+      "Stunted",
+      "1.65m/55kg",
+      "1.55m/45kg"
+     ],
+     [
+      "51–80",
+      "Gaunt",
+      "1.80m/60kg",
+      "1.75m/60kg"
+     ],
+     [
+      "81–90",
+      "Gangling",
+      "2m/80kg",
+      "1.85m/70kg"
+     ],
+     [
+      "91–100",
+      "Spindly",
+      "2.10m/75kg",
+      "1.95m/70kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Youth (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Youth (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Youth (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Youth (15+1d10)"
+     ],
+     [
+      "41–50",
+      "Mature (20+1d10)"
+     ],
+     [
+      "51–60",
+      "Mature (20+1d10)"
+     ],
+     [
+      "61–70",
+      "Mature (20+1d10)"
+     ],
+     [
+      "71–80",
+      "Methuselah (50+1d10)"
+     ],
+     [
+      "81–90",
+      "Methuselah (50+1d10)"
+     ],
+     [
+      "91–100",
+      "Methuselah (50+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Porcelain",
+      "Red",
+      "Watery Blue"
+     ],
+     [
+      "31–50",
+      "Fair",
+      "Blond",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Bluish",
+      "Copper",
+      "Black"
+     ],
+     [
+      "71–90",
+      "Greyish",
+      "Black",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Milky",
+      "Auburn",
+      "Violet"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Long Toes"
+     ],
+     [
+      "07–12",
+      "Fine Hair"
+     ],
+     [
+      "13–18",
+      "Long Fingers"
+     ],
+     [
+      "19–24",
+      "Tiny Ears"
+     ],
+     [
+      "25–30",
+      "Spindly Limbs"
+     ],
+     [
+      "31–36",
+      "Yellow Fingernails"
+     ],
+     [
+      "37–42",
+      "Stumpy Teeth"
+     ],
+     [
+      "43–48",
+      "Widely Spaced Eyes"
+     ],
+     [
+      "49–54",
+      "Large Head"
+     ],
+     [
+      "55–60",
+      "Curved Spine"
+     ],
+     [
+      "61–66",
+      "Hairless"
+     ],
+     [
+      "67–72",
+      "Elegant Hands"
+     ],
+     [
+      "73–78",
+      "Slightly Cross-eyed"
+     ],
+     [
+      "79–84",
+      "Webbed Toes"
+     ],
+     [
+      "85–90",
+      "Minor Limp"
+     ],
+     [
+      "91–96",
+      "Mismatched Eyes"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-character-creation-supplement",
+    "page": 11,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Nailed Hulls: Leaving a pile of toenail clippings (the longer and more plentiful the better) at the base of a bulkhead bolsters its strength."
+     ],
+     [
+      "11–20",
+      "Haunted Decks: If the lights in an area fail three times in a shift, hold one hand over the eyes when passing through it. This allows passage without detection from the angry souls trapped within."
+     ],
+     [
+      "21–30",
+      "Welcoming Hatches: Always leave hatchways open, to ensure the vessel's spirit can move freely."
+     ],
+     [
+      "31–40",
+      "Unlucky Eclipses: Refrain from important actions whenever the vessel is in shadow."
+     ],
+     [
+      "41–50",
+      "Feared Octet: When prominent stars are sighted in an eightfold symbol, make the sign of the Aquila, lest foul spirits notice the unprotected soul."
+     ],
+     [
+      "51–60",
+      "Third Ship Omen: If a squadron comes alongside, the third vessel to pass along the viewport is destined to bring bad luck."
+     ],
+     [
+      "61–70",
+      "Rumbling Plasma: If the ship's engines roar loudly in a burst of vibration, always stomp three times on the deck as an answering reply."
+     ],
+     [
+      "71–80",
+      "Lucky Rub: If offered real meat, first rub it up and down twice against a wall or bulkhead, so the ship's luck infuses the meal."
+     ],
+     [
+      "81–90",
+      "Knocking Shells: Before loading a weapon, bounce three shells off the ceiling. If all are caught in one hand, the clip becomes lucky."
+     ],
+     [
+      "91–100",
+      "Ebon Offerings: To remove poor fortune, venture to the under-decks and throw a day's rations into the darkness. If no impact is heard, good luck is certain to return."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 13,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Bag of Salt"
+     ],
+     [
+      "06–10",
+      "Ceremonial Sword (broken)"
+     ],
+     [
+      "11–15",
+      "Corpse Hair Amulet"
+     ],
+     [
+      "16–20",
+      "Three Quartz Marbles"
+     ],
+     [
+      "21–25",
+      "Bone Dice"
+     ],
+     [
+      "26–30",
+      "Wooden Beads"
+     ],
+     [
+      "31–35",
+      "Indent Tags"
+     ],
+     [
+      "36–40",
+      "Glow Lantern"
+     ],
+     [
+      "41–45",
+      "Aquila Pendent"
+     ],
+     [
+      "46–50",
+      "Squeezebox"
+     ],
+     [
+      "51–55",
+      "Lodestone"
+     ],
+     [
+      "56–60",
+      "Lucky Rat’s Foot"
+     ],
+     [
+      "61–65",
+      "Mirror"
+     ],
+     [
+      "66–70",
+      "Asteroid Fragment"
+     ],
+     [
+      "71–75",
+      "Deck Plate Section"
+     ],
+     [
+      "76–80",
+      "Expired Rad-Counter"
+     ],
+     [
+      "81–85",
+      "Glass Lens"
+     ],
+     [
+      "86–90",
+      "Bag of Seeds"
+     ],
+     [
+      "91–95",
+      "Polished Coral Icon"
+     ],
+     [
+      "96–100",
+      "Whittling Knife"
+     ]
+    ]
+   }
+  },
+  "agri-world": {
+   "build": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Sprout",
+      "1.70m/85kg",
+      "1.60m/50kg"
+     ],
+     [
+      "21–50",
+      "Weedy",
+      "1.75m/75kg",
+      "1.65m/45kg"
+     ],
+     [
+      "51–80",
+      "Oaken",
+      "1.80m/95kg",
+      "1.70m/65kg"
+     ],
+     [
+      "81–90",
+      "Willowy",
+      "1.90m/80kg",
+      "1.80m/55kg"
+     ],
+     [
+      "91–100",
+      "Generous",
+      "1.65m/105kg",
+      "1.65m/70kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Seedling (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Seedling (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "31–40",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "71–80",
+      "Ripe (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Deep-rooted (40+1d10)"
+     ],
+     [
+      "91–100",
+      "Deep-rooted (40+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Blond",
+      "Grey"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Ginger",
+      "Blue"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Black",
+      "Green"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Grey",
+      "Brown"
+     ],
+     [
+      "91–100",
+      "Pallid",
+      "Brown",
+      "Red"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Bald Spot"
+     ],
+     [
+      "07–12",
+      "Large Birthmark"
+     ],
+     [
+      "13–18",
+      "Broken Nose"
+     ],
+     [
+      "19–24",
+      "Yellowed Eyes"
+     ],
+     [
+      "25–30",
+      "Crooked Teeth"
+     ],
+     [
+      "31–36",
+      "Thinned Eyebrows"
+     ],
+     [
+      "37–42",
+      "Smokey Odour"
+     ],
+     [
+      "43–48",
+      "Torn Ear"
+     ],
+     [
+      "49–54",
+      "Stooped Posture"
+     ],
+     [
+      "55–60",
+      "Grass-stained Fingernails"
+     ],
+     [
+      "61–66",
+      "Missing Earlobe"
+     ],
+     [
+      "67–72",
+      "Hunched Shoulders"
+     ],
+     [
+      "73–78",
+      "Widely Spaced Eyes"
+     ],
+     [
+      "79–84",
+      "Thin Lips"
+     ],
+     [
+      "85–90",
+      "Burn Scars"
+     ],
+     [
+      "91–96",
+      "Hairy Ears"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Earth to Earth: Always ensure a vessel takes a portion of the land with it when it departs, such as a lump of soil or handful of grass, to share the Emperor’s blessings from one world to the next."
+     ],
+     [
+      "11–20",
+      "Share the Pain, Share the Gain: Watering the green with red shows respect for the blessed crops that feed Mankind. Always cut one’s thumb before cutting a plant or chopping wood, or suffer poor digestion for a fortnight."
+     ],
+     [
+      "21–30",
+      "Water to Water: The waters that bind all humans and the worlds they inhabit is one. Whenever it rains, spit into a puddle or open body of water, or be thirsty the rest of the day."
+     ],
+     [
+      "31–40",
+      "Grand in the Light, Small in the Dark: When light is strongest, be of least dark so vile things cannot find any haven. Stand upright when the sun is directly overhead to lessen one’s shadow and shine brightly for the Emperor."
+     ],
+     [
+      "41–50",
+      "Strength from the Dead: Even when departed to the Emperor, the fallen should aid the living. Grind a bone from the departed and add it into the next meal."
+     ],
+     [
+      "51–60",
+      "Tread Lightly, Grow Brightly: Only through direct communion with the ground can luck grow in abundance. Honour the soil by walking barefoot on it before planting, or to ensure terrain acts favourably in battle."
+     ],
+     [
+      "61–70",
+      "Smooth Cuttings, Strong Blessings: No scything should be unimportant. Gather and bury one’s trimmed hair to promote a speedy harvest, or to smooth a comrade’s passage to the Emperor’s embrace."
+     ],
+     [
+      "71–80",
+      "Deny the Black, Embrace the Green: Patience is rewarded at night. Those who place a plucked leaf over each eye before sleeping will see crops grow faster and voyages pass more smoothly."
+     ],
+     [
+      "81–90",
+      "Close the Season, Sound the Horn: Announce every victory loudly and with pride, so the Emperor can rejoice. After the last crops are taken from a field or a hard-fought battle is won, stomp on the ground in a thunderous manner."
+     ],
+     [
+      "91–100",
+      "Connect to the Land, Taller You Stand: It behooves the tillers to know their fields. Sprinkle soil taken from the first steps onto a new land into one’s shoes, and only remove it when leaving."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Knife Handle (cracked)"
+     ],
+     [
+      "06–10",
+      "Toenail (yours)"
+     ],
+     [
+      "11–15",
+      "Bundle of Dried Leaves"
+     ],
+     [
+      "16–20",
+      "Charcoal Stylus"
+     ],
+     [
+      "21–25",
+      "Mealbrick wrapper"
+     ],
+     [
+      "26–30",
+      "Pouch of Burnt Soil"
+     ],
+     [
+      "31–35",
+      "Clump of Lichen"
+     ],
+     [
+      "36–40",
+      "Frayed Scrap of Cloth"
+     ],
+     [
+      "41–45",
+      "Rusted Coin"
+     ],
+     [
+      "46–50",
+      "Dried Root (inedible)"
+     ],
+     [
+      "51–55",
+      "Broken Lens"
+     ],
+     [
+      "56–60",
+      "Insect in Amber"
+     ],
+     [
+      "61–65",
+      "Length of Twine (10cm)"
+     ],
+     [
+      "66–70",
+      "Wooden Dowel (split)"
+     ],
+     [
+      "71–75",
+      "Seed Pod (empty)"
+     ],
+     [
+      "76–80",
+      "Small Fossil"
+     ],
+     [
+      "81–85",
+      "Pressed Leaf"
+     ],
+     [
+      "86–90",
+      "Vial of Native Rainwater"
+     ],
+     [
+      "91–95",
+      "Bloodstained Bandana"
+     ],
+     [
+      "96–100",
+      "Small Pebble"
+     ]
+    ]
+   }
+  },
+  "feudal-world": {
+   "build": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Measly",
+      "1.65m/60kg",
+      "1.55m/40kg"
+     ],
+     [
+      "21–50",
+      "Lank",
+      "1.85m/80kg",
+      "1.75m/60kg"
+     ],
+     [
+      "51–80",
+      "Stalwart",
+      "1.80m/90kg",
+      "1.70m/65kg"
+     ],
+     [
+      "81–90",
+      "Stout",
+      "1.70m/100kg",
+      "1.60m/75kg"
+     ],
+     [
+      "91–100",
+      "Hardy",
+      "1.75m/95kg",
+      "1.65m/70kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Childe (20+1d10)"
+     ],
+     [
+      "11–20",
+      "Childe (20+1d10)"
+     ],
+     [
+      "21–30",
+      "Of Age (30+1d10)"
+     ],
+     [
+      "31–40",
+      "Of Age (30+1d10)"
+     ],
+     [
+      "41–50",
+      "Of Age (30+1d10)"
+     ],
+     [
+      "51–60",
+      "Of Age (30+1d10)"
+     ],
+     [
+      "61–70",
+      "Of Age (30+1d10)"
+     ],
+     [
+      "71–80",
+      "Hoary (45+1d10)"
+     ],
+     [
+      "81–90",
+      "Hoary (45+1d10)"
+     ],
+     [
+      "91–100",
+      "Hoary (45+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Golden",
+      "Green"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Brown",
+      "Brown"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Blond",
+      "Hazel"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Chestnut",
+      "Blue"
+     ],
+     [
+      "91–100",
+      "Ochre",
+      "Black",
+      "Olive"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Wide Nose"
+     ],
+     [
+      "07–12",
+      "Cracked Fingernail"
+     ],
+     [
+      "13–18",
+      "Thinning Hair"
+     ],
+     [
+      "19–24",
+      "Joined Eyebrows"
+     ],
+     [
+      "25–30",
+      "Pierced Nose"
+     ],
+     [
+      "31–36",
+      "Smashed Toe"
+     ],
+     [
+      "37–42",
+      "Faded Family Tattoo"
+     ],
+     [
+      "43–48",
+      "Stubby Fingers"
+     ],
+     [
+      "49–54",
+      "Facial Wart"
+     ],
+     [
+      "55–60",
+      "Missing Tooth"
+     ],
+     [
+      "61–66",
+      "Squinting Eye"
+     ],
+     [
+      "67–72",
+      "Earthy Smell"
+     ],
+     [
+      "73–78",
+      "Punishment Scars"
+     ],
+     [
+      "79–84",
+      "Boney Hands"
+     ],
+     [
+      "85–90",
+      "Chalky Skin"
+     ],
+     [
+      "91–96",
+      "Slightly Crossed Eyes"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Humbled Visitor: So as a vassal to his lord, bow when entering a house to honour the dead who dwelled within."
+     ],
+     [
+      "11–20",
+      "Impart Stewardship: All much belong to someone, for all belong to the Emperor. Whenever venturing into a forest, carve a marking to show dominion over the land."
+     ],
+     [
+      "21–30",
+      "Always Loyal: Even when no present, none should forget their obligations. Spit out the last mouthful of food as an offering to absent lords."
+     ],
+     [
+      "31–40",
+      "Honour Thy Lords: The burden of command weighs heavy, only lightening through the service of others. Invoke the Emperor’s Blessing on the ruler of each land after stepping foot onto a new domain."
+     ],
+     [
+      "41–50",
+      "Respect the Craft: To carve the bedrock of a world is to impart the grace of the Emperor on it. Knock on stonework to show respect for its mason."
+     ],
+     [
+      "51–60",
+      "Gifts for the Night: There is no greater favour than to house others, and no greater gift than to nourish those who would provide it. Food should be offered to any who would grant shelter."
+     ],
+     [
+      "61–70",
+      "Shield from Darkness: Only through the mark of the Emperor can the vile unknowables be kept at bay. Make the sign of the Aquila whenever witchcraft is invoked or spoken of."
+     ],
+     [
+      "71–80",
+      "Friends before Spirits: No vintage is more valuable than a ready blade at one’s side. Always pour for others, and only drink if there is any left after this."
+     ],
+     [
+      "81–90",
+      "Give Thanks to the Flames: For that which keeps life warm and protected, life’s blood is called for. After dousing a fire, offer three drops of blood to the ashes for the warmth it provided."
+     ],
+     [
+      "91–100",
+      "Trust Not the New: What was enough for the father is good enough for the son. Wherever possible, the weapons of the honoured forefathers should be used above all others."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Metal Bell (missing clapper)"
+     ],
+     [
+      "06–10",
+      "Woolen Cap"
+     ],
+     [
+      "11–15",
+      "Brightly Coloured Feather"
+     ],
+     [
+      "16–20",
+      "Dried Animal Intestine (5cm)"
+     ],
+     [
+      "21–25",
+      "Crossbow Shaft (cracked)"
+     ],
+     [
+      "26–30",
+      "Mudstreaked Straw (5cm)"
+     ],
+     [
+      "31–35",
+      "Small Animal Femur"
+     ],
+     [
+      "36–40",
+      "Small Hair-stuffed Pillow"
+     ],
+     [
+      "41–45",
+      "Chip of Granite"
+     ],
+     [
+      "46–50",
+      "Parchment Fragment (blank)"
+     ],
+     [
+      "51–55",
+      "Stone Arrowhead"
+     ],
+     [
+      "56–60",
+      "Scrap of Leather"
+     ],
+     [
+      "61–65",
+      "Reed Flute"
+     ],
+     [
+      "66–70",
+      "Darning Needle (bent)"
+     ],
+     [
+      "71–75",
+      "Torn Cloth Pouch"
+     ],
+     [
+      "76–80",
+      "Shard of Armour Plate"
+     ],
+     [
+      "81–85",
+      "Frayed Rope (10cm)"
+     ],
+     [
+      "86–90",
+      "Bloodstained Quill"
+     ],
+     [
+      "91–95",
+      "Lump of Dyed Wax"
+     ],
+     [
+      "96–100",
+      "Thick Ribbon (20cm)"
+     ]
+    ]
+   }
+  },
+  "frontier-world": {
+   "build": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Meagre",
+      "1.70m/65kg",
+      "1.55m/45kg"
+     ],
+     [
+      "21–50",
+      "Rangy",
+      "1.80m/80kg",
+      "1.60m/60kg"
+     ],
+     [
+      "51–80",
+      "Tough",
+      "1.85m/95kg",
+      "1.65m/65kg"
+     ],
+     [
+      "81–90",
+      "Robust",
+      "1.90m/100kg",
+      "1.70m/70kg"
+     ],
+     [
+      "91–100",
+      "Marbled",
+      "1.75m/110kg",
+      "1.55m/75kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Kid (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Kid (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Kid (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Primed (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Primed (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Primed (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Primed (25+1d10)"
+     ],
+     [
+      "71–80",
+      "Primed (25+1d10)"
+     ],
+     [
+      "81–90",
+      "Grandly (45+1d10)"
+     ],
+     [
+      "91–100",
+      "Grandly (45+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "White",
+      "Brown"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Henna",
+      "Green"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Black",
+      "Blue"
+     ],
+     [
+      "91–100",
+      "Olive",
+      "Khaki",
+      "Violet"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Weathered Skin"
+     ],
+     [
+      "07–12",
+      "Hairy Arms"
+     ],
+     [
+      "13–18",
+      "Cauliflower Ear"
+     ],
+     [
+      "19–24",
+      "Long Fingers"
+     ],
+     [
+      "25–30",
+      "Blackened Lips"
+     ],
+     [
+      "31–36",
+      "Branding Scars"
+     ],
+     [
+      "37–42",
+      "Mottled Skin"
+     ],
+     [
+      "43–48",
+      "Large Ears"
+     ],
+     [
+      "49–54",
+      "Twitching Eye"
+     ],
+     [
+      "55–60",
+      "Bullet- marked Skin"
+     ],
+     [
+      "61–66",
+      "Yellowed Teeth"
+     ],
+     [
+      "67–72",
+      "Rope Burns"
+     ],
+     [
+      "73–78",
+      "Bowlegged"
+     ],
+     [
+      "79–84",
+      "Wheezing Cough"
+     ],
+     [
+      "85–90",
+      "Long Eyebrows"
+     ],
+     [
+      "91–96",
+      "Greasy Hair"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Never Kill with a Dull Blade: Clean and resharpen a knife after each use, or it will turn badly in the next fight."
+     ],
+     [
+      "11–20",
+      "May Their Dead Eyes Burn: Mere death isn’t enough for the worst. Bury hated enemies face up, so they can always witness the Emperor’s eternal hatred."
+     ],
+     [
+      "21–30",
+      "Early to Bleed, Lessen Will Feed: Early light means darkness is still about. Butchering an animal before noon means the meat will spoil early."
+     ],
+     [
+      "31–40",
+      "Three on Three, Witches May Be: Evil comes in flocks, so always burn any feathers found in groups of nine."
+     ],
+     [
+      "41–50",
+      "See the Good First: None should trust a gun until it’s fired and draws blood or saves a life. Shun strangers until they show evidence of their worthiness."
+     ],
+     [
+      "51–60",
+      "From One to the Next: Let strength and courage pass on, to ensure it never dies. If a steed falls in combat, remove a tooth to make as an offering to the next steed."
+     ],
+     [
+      "61–70",
+      "Blood Proof Deal: Only through shared pain and blood can honesty grow. Mingle blood with that from a trading partner to ensure the deal is good."
+     ],
+     [
+      "71–80",
+      "Cracked Echoes, Dark Comings: A visage that is broken can never heal properly. If a mirror cracks, bury all of the pieces so it cannot reflect again."
+     ],
+     [
+      "81–90",
+      "Signed Death: Even if one’s face is hidden, let the bullets signal the marksman. Carve a nick in the first shell of each clip so an enemy knows who struck him."
+     ],
+     [
+      "91–100",
+      "Smite for the Emperor: Let the first blow drive out bad and welcome the good. When constructing a dwelling, pound a hammer into the wood once before driving in nails to invoke blessings on the house."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Belt Buckle (bent)"
+     ],
+     [
+      "06–10",
+      "Leaky Waterskin"
+     ],
+     [
+      "11–15",
+      "Melted Lump of Lead"
+     ],
+     [
+      "16–20",
+      "Dead Dataslate"
+     ],
+     [
+      "21–25",
+      "Shot Glass (cracked)"
+     ],
+     [
+      "26–30",
+      "Lucky Leather Leggings"
+     ],
+     [
+      "31–35",
+      "Autopistol Clip (crushed)"
+     ],
+     [
+      "36–40",
+      "Imperial Hymnal"
+     ],
+     [
+      "41–45",
+      "Eyepatch"
+     ],
+     [
+      "46–50",
+      "Rusty Razorblade (dulled)"
+     ],
+     [
+      "51–55",
+      "Bag of Gravel"
+     ],
+     [
+      "56–60",
+      "Bullet on a Necklace"
+     ],
+     [
+      "61–65",
+      "Widebrimmed Hat"
+     ],
+     [
+      "66–70",
+      "Autogun Trigger"
+     ],
+     [
+      "71–75",
+      "Pouch of Grass Clippings"
+     ],
+     [
+      "76–80",
+      "Strip of Grox Hide"
+     ],
+     [
+      "81–85",
+      "Bottle (broken)"
+     ],
+     [
+      "86–90",
+      "Faded Ship’s Manifest"
+     ],
+     [
+      "91–95",
+      "Sour-smelling Cork"
+     ],
+     [
+      "96–100",
+      "Large Seashell Button"
+     ]
+    ]
+   }
+  },
+  "death-world": {
+   "build": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Longpole",
+      "1.90m/80kg",
+      "1.75m/55kg"
+     ],
+     [
+      "21–50",
+      "Tough",
+      "1.85m/90kg",
+      "1.55m/60kg"
+     ],
+     [
+      "51–80",
+      "Muscle",
+      "1.80m/95kg",
+      "1.70m/65kg"
+     ],
+     [
+      "81–90",
+      "Dagger",
+      "1.60m/60kg",
+      "1.50m/50kg"
+     ],
+     [
+      "91–100",
+      "Bastion",
+      "2.00m/115kg",
+      "1.85m/75kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Green (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Green (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Green (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Green (15+1d10)"
+     ],
+     [
+      "41–50",
+      "Lucky (20+1d10)"
+     ],
+     [
+      "51–60",
+      "Lucky (20+1d10)"
+     ],
+     [
+      "61–70",
+      "Lucky (20+1d10)"
+     ],
+     [
+      "71–80",
+      "Lucky (20+1d10)"
+     ],
+     [
+      "81–90",
+      "Immortal (30+1d10)"
+     ],
+     [
+      "91–100",
+      "Immortal (30+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Fair",
+      "Black",
+      "Brown"
+     ],
+     [
+      "31–50",
+      "Olive",
+      "Blond",
+      "Cobalt"
+     ],
+     [
+      "51–70",
+      "Pallid",
+      "Brown",
+      "Black"
+     ],
+     [
+      "71–90",
+      "Dark",
+      "Chestnut",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Tan",
+      "Coppery",
+      "Amber"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Impressive Scars"
+     ],
+     [
+      "07–12",
+      "Pockmarked Skin"
+     ],
+     [
+      "13–18",
+      "Thick Fingernails"
+     ],
+     [
+      "19–24",
+      "Front Teeth Missing"
+     ],
+     [
+      "25–30",
+      "Large Hands"
+     ],
+     [
+      "31–36",
+      "Cracking Joints"
+     ],
+     [
+      "37–42",
+      "Ripped Nostril"
+     ],
+     [
+      "43–48",
+      "Bent Fingertip"
+     ],
+     [
+      "49–54",
+      "Nervous Twitch"
+     ],
+     [
+      "55–60",
+      "Missing Eyebrow"
+     ],
+     [
+      "61–66",
+      "Rough Skin"
+     ],
+     [
+      "67–72",
+      "Hoarse Voice"
+     ],
+     [
+      "73–78",
+      "Acid Burns"
+     ],
+     [
+      "79–84",
+      "Broken Nose"
+     ],
+     [
+      "85–90",
+      "Thick Eyebrows"
+     ],
+     [
+      "91–96",
+      "Swampy Odour"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Softly into the Dark: Your end should be a personal matter. When death approaches, strive to find a place of isolation and privacy where you can settle your duty to the Emperor."
+     ],
+     [
+      "11–20",
+      "Gain from Death: Each end is an opportunity to learn ways to prevent future endings. Whenever death occurs seek to gain as much information as the cause, either from nature or combat, to ensure it does not follow that way again."
+     ],
+     [
+      "21–30",
+      "At Peace with the End: No matter how you lived your life or what brought you here, it all ends the same way. Given this, face your end with serenity and grace, knowing that your real duty to the Emperor is only beginning."
+     ],
+     [
+      "31–40",
+      "Scars for the Emperor: Judgement is based on scars, not on words. Ensure every victory (but also every failure) is proudly and clearly marked, so the Emperor can properly judge your life when it ends."
+     ],
+     [
+      "41–50",
+      "Rail Against the Night: Death can only represent the end of your duty, and duty to the Emperor should never be allowed to end. Fight death to the utmost, with everything method possible, for every loss is one less fighter for Mankind."
+     ],
+     [
+      "51–60",
+      "Go Not Alone: The only thing worse than dying would be dying alone. Never leave a friend who is facing the final moments—instead offer support and courage until the end, no matter what dangers you might face yourself."
+     ],
+     [
+      "61–70",
+      "A Blaze of Glory: Anyone can die, but only the best can die in the midst of extraordinary accomplishment or after completing a fantastic feat. Ensure the Emperor sees your final action by making it as exceptional as possible."
+     ],
+     [
+      "71–80",
+      "The More Dead, the More Worthy: There is only one important thing about dying, and that is how many of your foes you take with you. The higher the mound of slain enemies around you, the more the Emperor values your end."
+     ],
+     [
+      "81–90",
+      "Create the Legend: Each death should become a heroic story that becomes tales of wonder, to grow with each telling around firepits at night. Strive for an end that can be made into epic myth, as legend inspires better than mere fact."
+     ],
+     [
+      "91–100",
+      "When the Emperor Calls: Death can come at any moment, so any attempt to prepare for it is futile—even thinking about the end is a waste of precious time. Live for the moment, for only the Emperor can know when you are needed."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Crumpled ID Tag (not yours)"
+     ],
+     [
+      "06–10",
+      "Bloodstained Rag"
+     ],
+     [
+      "11–15",
+      "Section of Reptilian Hide (10cm)"
+     ],
+     [
+      "16–20",
+      "Fragment of Skull Bone (yours?)"
+     ],
+     [
+      "21–25",
+      "Dried Plant Tentacle (5cm)"
+     ],
+     [
+      "26–30",
+      "Metallic Eggshell Fragments"
+     ],
+     [
+      "31–35",
+      "Beast Snare Hook (bent)"
+     ],
+     [
+      "36–40",
+      "Xenos Femur"
+     ],
+     [
+      "41–45",
+      "Tooth-marked Bolter Shell"
+     ],
+     [
+      "46–50",
+      "Length of Braided Vine (10cm)"
+     ],
+     [
+      "51–55",
+      "Chunk of Volcanic Rock"
+     ],
+     [
+      "56–60",
+      "Bionic Hand (melted)"
+     ],
+     [
+      "61–65",
+      "Wristband of Human Teeth"
+     ],
+     [
+      "66–70",
+      "Bandana"
+     ],
+     [
+      "71–75",
+      "Bag of Slightly Acidic Soil"
+     ],
+     [
+      "76–80",
+      "Heavy Steel-toed Boot"
+     ],
+     [
+      "81–85",
+      "Chipped Carnivore Tooth"
+     ],
+     [
+      "86–90",
+      "Chip of Chewed Stone"
+     ],
+     [
+      "91–95",
+      "Insectoid Leg Segment (5cm)"
+     ],
+     [
+      "96–100",
+      "Worn Leather Vest"
+     ]
+    ]
+   }
+  },
+  "garden-world": {
+   "build": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Flowering",
+      "1.80m/90kg",
+      "1.60m/55kg"
+     ],
+     [
+      "21–50",
+      "Vine",
+      "1.95m/80kg",
+      "1.80m/65kg"
+     ],
+     [
+      "51–80",
+      "Pastoral",
+      "1.75m/85kg",
+      "1.65m/60kg"
+     ],
+     [
+      "81–90",
+      "Mountain",
+      "2.00m/110kg",
+      "1.75m/75kg"
+     ],
+     [
+      "91–100",
+      "Zephyr",
+      "1.60m/70kg",
+      "1.50m/50kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Attendant (20+1d10)"
+     ],
+     [
+      "11–20",
+      "Attendant (20+1d10)"
+     ],
+     [
+      "21–30",
+      "Docent (30+1d10)"
+     ],
+     [
+      "31–40",
+      "Docent (30+1d10)"
+     ],
+     [
+      "41–50",
+      "Docent (30+1d10)"
+     ],
+     [
+      "51–60",
+      "Docent (30+1d10)"
+     ],
+     [
+      "61–70",
+      "Exemplar (40+1d10)"
+     ],
+     [
+      "71–80",
+      "Exemplar (40+1d10)"
+     ],
+     [
+      "81–90",
+      "Exemplar (40+1d10)"
+     ],
+     [
+      "91–100",
+      "Exemplar (40+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Ruddy",
+      "Khaki",
+      "Olive"
+     ],
+     [
+      "31–50",
+      "Pale",
+      "Brown",
+      "Sapphire"
+     ],
+     [
+      "51–70",
+      "Bronzed",
+      "White",
+      "Gold"
+     ],
+     [
+      "71–90",
+      "Dark",
+      "Black",
+      "Green"
+     ],
+     [
+      "91–100",
+      "Tan",
+      "Auburn",
+      "Teal"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Perfect Complexion"
+     ],
+     [
+      "07–12",
+      "Long Nose"
+     ],
+     [
+      "13–18",
+      "Vibrant Tattoo"
+     ],
+     [
+      "19–24",
+      "Extra Toe"
+     ],
+     [
+      "25–30",
+      "Watery Eyes"
+     ],
+     [
+      "31–36",
+      "Streaked Hair"
+     ],
+     [
+      "37–42",
+      "Poorly Removed Tattoo"
+     ],
+     [
+      "43–48",
+      "Wispy Hair"
+     ],
+     [
+      "49–54",
+      "Pierced Cheek"
+     ],
+     [
+      "55–60",
+      "Calloused Feet"
+     ],
+     [
+      "61–66",
+      "No Body Hair"
+     ],
+     [
+      "67–72",
+      "Hidden Piercing"
+     ],
+     [
+      "73–78",
+      "Slightly Pointed Ears"
+     ],
+     [
+      "79–84",
+      "Glistening Teeth"
+     ],
+     [
+      "85–90",
+      "Pleasant Smell"
+     ],
+     [
+      "91–96",
+      "Tiny Feet"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Answers Come From Within: While your home planet is wondrous indeed, its nature is only a distraction. Only though introspection and contemplation can the soul find its true place in the Emperor’s Plan."
+     ],
+     [
+      "11–20",
+      "Embrace the Wild: Nature contains red secrets that cannot be found anywhere else, from the ways of bloodthirsty predators to those of devious prey. Observe from the creatures around you, and learn new ways to thrive."
+     ],
+     [
+      "21–30",
+      "Every World a Garden: No matter its outward nature, any location can achieve the Emperor’s Grace if enough believe it to be worthy. Always encourage natives to seek perfection in their own settings and thus create their own gardens."
+     ],
+     [
+      "31–40",
+      "Serenity of the Green: Take inspiration from the calm and peaceful native flora of your world. Keeping an even countenance no matter what terrors come your way will ensure all goes as smoothly as your nature."
+     ],
+     [
+      "41–50",
+      "Honour the Wounded: Many of the Emperor’s servants came to your world to recuperate in mind and body, and you grew up knowing of their bravery. Always show proper respect to those who openly display their wounds and scars."
+     ],
+     [
+      "51–60",
+      "Tend the Garden: No natural setting can sustain itself without proper support. Wherever you go, strive to improve your settings and leave them better than when you arrived, from retrieving discarded bolter shells to replanting burnt flora."
+     ],
+     [
+      "61–70",
+      "Perfection in Everything: Life surrounded with immaculate nature has taught you that perfection can be found everywhere and in all things. Examine your surroundings and you will always find wonders that display the Emperor’s Hand."
+     ],
+     [
+      "71–80",
+      "Welcome the Stranger: Your world saw continuous visitors, all of whom left some part of their own culture and grace after they departed. Always embrace newcomers as ways to discover more of the Imperium and its peoples."
+     ],
+     [
+      "81–90",
+      "Beauty is All: Your world and its natives are epitomes of physical perfection, and you grew knowing this the most crucial element in life. No matter your circumstances, ensure your form and your surroundings are always flawless."
+     ],
+     [
+      "91–100",
+      "Breathe in the Air: The only way to embrace a new world is to embrace its atmosphere. No matter how unpleasant it might be for non-natives, take at least one full breath before leaving to honour your setting and those who live there."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Length of Silk Ribbon (10cm)"
+     ],
+     [
+      "06–10",
+      "Pouch of Fine Black Sand"
+     ],
+     [
+      "11–15",
+      "Multicoloured Flower (pressed)"
+     ],
+     [
+      "16–20",
+      "Shard of Aquila Lander Footpad"
+     ],
+     [
+      "21–25",
+      "Leather Slipper"
+     ],
+     [
+      "26–30",
+      "Piece of Burnt Firelog"
+     ],
+     [
+      "31–35",
+      "Vial of Native Water"
+     ],
+     [
+      "36–40",
+      "String from Family Lyre"
+     ],
+     [
+      "41–45",
+      "Small Animal Paw (preserved)"
+     ],
+     [
+      "46–50",
+      "Length of Braided Hair (yours)"
+     ],
+     [
+      "51–55",
+      "Fragment of Xenos Material"
+     ],
+     [
+      "56–60",
+      "Bag of Bound Twigs"
+     ],
+     [
+      "61–65",
+      "Chunk of Honeycomb"
+     ],
+     [
+      "66–70",
+      "Small Polished Stone"
+     ],
+     [
+      "71–75",
+      "Thin Fabric Cloak"
+     ],
+     [
+      "76–80",
+      "Phial of Tree Sap"
+     ],
+     [
+      "81–85",
+      "Bamboo Fife"
+     ],
+     [
+      "86–90",
+      "Paintbrush"
+     ],
+     [
+      "91–95",
+      "Rock with Odd Markings"
+     ],
+     [
+      "96–100",
+      "Long Iridescent Feather"
+     ]
+    ]
+   }
+  },
+  "research-station": {
+   "build": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Pulse",
+      "1.55m/60kg",
+      "1.50m/55kg"
+     ],
+     [
+      "21–50",
+      "Spike",
+      "1.90m/75kg",
+      "1.75m/65kg"
+     ],
+     [
+      "51–80",
+      "Sigma",
+      "1.80m/95kg",
+      "1.70m/70kg"
+     ],
+     [
+      "81–90",
+      "Attenuated",
+      "1.95m/70kg",
+      "1.80m/60kg"
+     ],
+     [
+      "91–100",
+      "Saturated",
+      "2.00m/120kg",
+      "1.85m/75kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Notion (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Notion (15+1d10)"
+     ],
+     [
+      "21–30",
+      "Notion (15+1d10)"
+     ],
+     [
+      "31–40",
+      "Evidentiary (25+2d10)"
+     ],
+     [
+      "41–50",
+      "Evidentiary (25+210)"
+     ],
+     [
+      "51–60",
+      "Evidentiary (25+2d10)"
+     ],
+     [
+      "61–70",
+      "Evidentiary (25+2d10)"
+     ],
+     [
+      "71–80",
+      "Conviction (45+2d10)"
+     ],
+     [
+      "81–90",
+      "Conviction (45+2d10)"
+     ],
+     [
+      "91–100",
+      "Conviction (45+2d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Grey",
+      "Grey"
+     ],
+     [
+      "31–50",
+      "Pale",
+      "Black",
+      "Red"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Ginger",
+      "Hazel"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Brown",
+      "Brown"
+     ],
+     [
+      "91–100",
+      "Tan",
+      "Ash-Blond",
+      "Blue"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Bulging Eyes"
+     ],
+     [
+      "07–12",
+      "Smashed Fingernail"
+     ],
+     [
+      "13–18",
+      "Scars From Ex-Tattoo"
+     ],
+     [
+      "19–24",
+      "Large Ears"
+     ],
+     [
+      "25–30",
+      "Oddly Shaped Mole"
+     ],
+     [
+      "31–36",
+      "Hacking Cough"
+     ],
+     [
+      "37–42",
+      "Inkstained Fingernails"
+     ],
+     [
+      "43–48",
+      "Radiation Burns"
+     ],
+     [
+      "49–54",
+      "Hunched Posture"
+     ],
+     [
+      "55–60",
+      "Prominent Chin"
+     ],
+     [
+      "61–66",
+      "Unnerving Stare"
+     ],
+     [
+      "67–72",
+      "Missing Toenails"
+     ],
+     [
+      "73–78",
+      "Hairy Knuckles"
+     ],
+     [
+      "79–84",
+      "No Eyelashes"
+     ],
+     [
+      "85–90",
+      "Long Toes"
+     ],
+     [
+      "91–96",
+      "Bloodshot Eyes"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "No Datum Irrelevant: None but the Omnissiah can ever know what information is actually useful or not, as all data can be necessary at some point or in some way. Never discard any data, or any other items found in the course of research."
+     ],
+     [
+      "11–20",
+      "Power is All: Without the flow of power, machinery cannot function and information cannot be gathered. Before undertaking any effort ensure power conduits are secure and cells are charged, or your quest will end before it begins."
+     ],
+     [
+      "21–30",
+      "Only the Emperor Knows: The quests for understanding can never end, but the wisest know there are some truths that Mankind will never find. To know all would place humanity above itself, and so some secrets will always remain secret."
+     ],
+     [
+      "31–40",
+      "Purity of the Data: Once collected, information must be protected above all else lest it be corrupted by tainting mockery or disbelief. Keep evidence and findings away from those who would not properly honour the blessed data."
+     ],
+     [
+      "41–50",
+      "Everything a Factor: It is not just the actual data; any aspect from ambient lighting to the colour of the parchment could be important. Whenever gathering information you should record everything, no matter how seemingly trivial."
+     ],
+     [
+      "51–60",
+      "Reward in the Ritual: Others might find glory in end results, but properly following rote liturgy of the process is the real path to truth. Carefully adhere to all rites and instructions, and the Emperor will reward your proper dedication."
+     ],
+     [
+      "61–70",
+      "Honour the Recorders: Information is only as good as the blessed mechanisms used to collect it, so it is essential to properly care for your machinery. Keep all devices pristine so their spirits are appeased and eager to operate."
+     ],
+     [
+      "71–80",
+      "Ever Vigilant: Data not recorded is data that is lost forever. There is no telling when items of importance might appear, so always be ready to react to them from recording features in ink to isolating physicalities in huge Gellar-Field tanks."
+     ],
+     [
+      "81–90",
+      "Question Not the Cause: It is not for those who gather the data to understand the goal or purpose behind the effort. Directives from those above you should be faithfully followed and trust the Emperor’s Judgement in their station."
+     ],
+     [
+      "91–100",
+      "Not Real Unless Recorded: Events that are not preserved to parchment or dataslate for the ages do not exist except in error-prone memories. Always seek to document every deed, lest it be forgotten and consigned to dust."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Tin of Scribing Ink (empty)"
+     ],
+     [
+      "06–10",
+      "Scroll of Smudged Parchment"
+     ],
+     [
+      "11–15",
+      "Dataslate Pouch"
+     ],
+     [
+      "16–20",
+      "Lump of Melted Candle Wax"
+     ],
+     [
+      "21–25",
+      "Wide-brimmed Visor"
+     ],
+     [
+      "26–30",
+      "Focusing Lens (cracked)"
+     ],
+     [
+      "31–35",
+      "Ribbon Used to Bind Scrolls"
+     ],
+     [
+      "36–40",
+      "Autoquill Nib (dulled)"
+     ],
+     [
+      "41–45",
+      "Collection of Machine Spirit Cants"
+     ],
+     [
+      "46–50",
+      "Softly Glowing Rock"
+     ],
+     [
+      "51–55",
+      "Toggle Switch"
+     ],
+     [
+      "56–60",
+      "Fragment of Voidsuit Faceplate"
+     ],
+     [
+      "61–65",
+      "Small Fossilised Creature (2cm)"
+     ],
+     [
+      "66–70",
+      "Rad-Shield Glove (torn)"
+     ],
+     [
+      "71–75",
+      "Length of Leaky Tubing (10cm)"
+     ],
+     [
+      "76–80",
+      "Auspex Probe (broken)"
+     ],
+     [
+      "81–85",
+      "Set of Small Callipers (faulty)"
+     ],
+     [
+      "86–90",
+      "Thin Stick of Charcoal"
+     ],
+     [
+      "91–95",
+      "Dial from Transcription Station"
+     ],
+     [
+      "96–100",
+      "Section of Burnt Cable (5cm)"
+     ]
+    ]
+   }
+  },
+  "daemon-world": {
+   "build": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Lesser",
+      "1.70m/85kg",
+      "1.60m/50kg"
+     ],
+     [
+      "21–50",
+      "Sinuous",
+      "1.75m/75kg",
+      "1.65m/45kg"
+     ],
+     [
+      "51–80",
+      "Muscular",
+      "1.80m/95kg",
+      "1.70m/65kg"
+     ],
+     [
+      "81–90",
+      "Gaunt",
+      "1.90m/80kg",
+      "1.80m/55kg"
+     ],
+     [
+      "91–100",
+      "Corpulent",
+      "1.65m/105kg",
+      "1.55m/70kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Runner (16+1d10)"
+     ],
+     [
+      "11–20",
+      "Runner (16+1d10)"
+     ],
+     [
+      "21–30",
+      "Rock (24+1d10)"
+     ],
+     [
+      "31–40",
+      "Rock (24+1d10)"
+     ],
+     [
+      "41–50",
+      "Rock (24+1d10)"
+     ],
+     [
+      "51–60",
+      "Rock (24+1d10)"
+     ],
+     [
+      "61–70",
+      "Rock (24+1d10)"
+     ],
+     [
+      "71–80",
+      "Rock (24+1d10)"
+     ],
+     [
+      "81–90",
+      "Saint (32+1d10)"
+     ],
+     [
+      "91–100",
+      "Saint (32+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "Copper",
+      "Purple"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Blond",
+      "Blue"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Black",
+      "Green"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "White",
+      "Red"
+     ],
+     [
+      "91–100",
+      "Golden",
+      "White",
+      "Brown"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Webbed Toes"
+     ],
+     [
+      "07–12",
+      "Extremely Stiff Posture"
+     ],
+     [
+      "13–18",
+      "Elongated Canine Teeth"
+     ],
+     [
+      "19–24",
+      "Stunningly Attractive"
+     ],
+     [
+      "25–30",
+      "Missing Eyebrows"
+     ],
+     [
+      "31–36",
+      "Thick Skin"
+     ],
+     [
+      "37–42",
+      "Hairless"
+     ],
+     [
+      "43–48",
+      "Reddish Sclera"
+     ],
+     [
+      "49–54",
+      "Aquila Branding"
+     ],
+     [
+      "55–60",
+      "Oily Hair"
+     ],
+     [
+      "61–66",
+      "Long Fingers"
+     ],
+     [
+      "67–72",
+      "Vibrant Birthmark"
+     ],
+     [
+      "73–78",
+      "Shifting Scars"
+     ],
+     [
+      "79–84",
+      "Mismatched Eye Colours"
+     ],
+     [
+      "85–90",
+      "Blinks Too Often"
+     ],
+     [
+      "91–96",
+      "Odd Odour"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 5,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Endless Appetites: Those who enjoy excesses, be they food, drink, or base sensation, can only find themselves starving and deprived when they are without such things. Self-denial is the only true path to self-reliance."
+     ],
+     [
+      "11–20",
+      "Feel the Pain: Any who would try to understand and share the pain of others will only find that pain only multiplied. Empathy is for the weak; the Emperor knows the pain of His subjects, and that should be enough for anyone."
+     ],
+     [
+      "21–30",
+      "Seek the Truth: The untainted truth is the foulest of poisons. Any who would insist that the truth is all should instead try to find whatever enjoyment possible, for a life filled with truth has no room for the Emperor."
+     ],
+     [
+      "31–40",
+      "Honour is All: A life structured around perfect integrity in one’s actions is a life made of brittle bricks. Do not demand honourable behaviour from anyone, or hold yourself to such standards—concentrate instead only on the end results."
+     ],
+     [
+      "41–50",
+      "Hope Pains Eternal: To long for a better future is to be forever disappointed. Forego any faith that tomorrow could be an improvement on yesterday; the only faith that matters is your faith in the Emperor."
+     ],
+     [
+      "51–60",
+      "Fall to Pride: Those who dare take pride in their accomplishments are surely seeking destruction. Always remember that self-satisfaction can only lead to arrogance, so shrug off compliments and concentrate on past failings instead."
+     ],
+     [
+      "61–70",
+      "Perfect Vision: To truly study the world around you in exacting clarity is to witness more than mortal minds can withstand. Better to merely see and not observe, and trust that the Emperor is watching over all."
+     ],
+     [
+      "71–80",
+      "Never Forget: Those who forget the past might repeat it, but those who cannot forget it are doomed to never be content with the present. Memories can only lead to pain, so let them go and apply yourself to surviving the current day."
+     ],
+     [
+      "81–90",
+      "Pressing Throngs: There are few hells worse than those that come from being surrounded by maddening crowds. Find solace in solitude instead, for in the end we are all alone save for the Emperor’s grace."
+     ],
+     [
+      "91–100",
+      "Persistent Dreams: The fantasies of sleep can make the night pass more easily, but dreams that refuse to fade away in waking hours only reinforce the horrid nature of life. Better to forget your dreams and live in the world around you."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Sealed Pot of Oily Mud"
+     ],
+     [
+      "06–10",
+      "Glistening Feather"
+     ],
+     [
+      "11–15",
+      "Dead Compass"
+     ],
+     [
+      "16–20",
+      "Lump of Wax"
+     ],
+     [
+      "21–25",
+      "Bag of Grass Clippings"
+     ],
+     [
+      "26–30",
+      "Dried Piece of Meat"
+     ],
+     [
+      "31–35",
+      "Chunk of Rough Glass"
+     ],
+     [
+      "36–40",
+      "Faded Prayer Parchment"
+     ],
+     [
+      "41–45",
+      "Remains of Burned-Out Candle"
+     ],
+     [
+      "46–50",
+      "Vial of Blood (not yours)"
+     ],
+     [
+      "51–55",
+      "Chip of Obsidian Horn"
+     ],
+     [
+      "56–60",
+      "Chewed-Up Bolter Shell"
+     ],
+     [
+      "61–65",
+      "Iron Shackles (bent open)"
+     ],
+     [
+      "66–70",
+      "Bag of Bone Dust"
+     ],
+     [
+      "71–75",
+      "Root of Unknown Plant"
+     ],
+     [
+      "76–80",
+      "Backwards-Running Chrono"
+     ],
+     [
+      "81–85",
+      "Pressed Violet Flower"
+     ],
+     [
+      "86–90",
+      "Chip of Voidship Hull"
+     ],
+     [
+      "91–95",
+      "Rock with Claw Marks"
+     ],
+     [
+      "96–100",
+      "Hand-Carved Wooden Aquila"
+     ]
+    ]
+   }
+  },
+  "penal-colony": {
+   "build": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Chain",
+      "1.65m/60kg",
+      "1.55m/40kg"
+     ],
+     [
+      "21–50",
+      "Stiletto",
+      "1.85m/80kg",
+      "1.75m/60kg"
+     ],
+     [
+      "51–80",
+      "Hammer",
+      "1.80m/90kg",
+      "1.70m/65kg"
+     ],
+     [
+      "81–90",
+      "Boulder",
+      "1.70m/100kg",
+      "1.60m/75kg"
+     ],
+     [
+      "91–100",
+      "Stubber",
+      "1.75m/95kg",
+      "1.65m/70kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "New Meat (20+1d10)"
+     ],
+     [
+      "11–20",
+      "New Meat (20+1d10)"
+     ],
+     [
+      "21–30",
+      "New Meat (20+1d10)"
+     ],
+     [
+      "31–40",
+      "Convict (30+1d10)"
+     ],
+     [
+      "41–50",
+      "Convict (30+1d10)"
+     ],
+     [
+      "51–60",
+      "Convict (30+1d10)"
+     ],
+     [
+      "61–70",
+      "Convict (30+1d10)"
+     ],
+     [
+      "71–80",
+      "Lifer (40+2d10)"
+     ],
+     [
+      "81–90",
+      "Lifer (40+2d10)"
+     ],
+     [
+      "91–100",
+      "Lifer (40+2d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "None",
+      "Brown"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Black",
+      "Green"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Blond",
+      "Dark Blue"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Brown",
+      "Hazel"
+     ],
+     [
+      "91–100",
+      "Pale",
+      "Chestnut",
+      "Black"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Missing Fingertip"
+     ],
+     [
+      "07–12",
+      "Scarred Back"
+     ],
+     [
+      "13–18",
+      "Broken Nose"
+     ],
+     [
+      "19–24",
+      "Missing One Toe"
+     ],
+     [
+      "25–30",
+      "Tattoos (Gang)"
+     ],
+     [
+      "31–36",
+      "Slight Overbite"
+     ],
+     [
+      "37–42",
+      "Torn Ear"
+     ],
+     [
+      "43–48",
+      "Double- Jointed"
+     ],
+     [
+      "49–54",
+      "ID Tattoo (Burnt Off)"
+     ],
+     [
+      "55–60",
+      "Hairy Knuckles"
+     ],
+     [
+      "61–66",
+      "Multiple Piercings"
+     ],
+     [
+      "67–72",
+      "Torn Fingernails"
+     ],
+     [
+      "73–78",
+      "Metal Teeth"
+     ],
+     [
+      "79–84",
+      "Tattoos (Personal)"
+     ],
+     [
+      "85–90",
+      "Shuffling Gait"
+     ],
+     [
+      "91–96",
+      "Nervous Tic"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Code of Silence: No matter what the event, never speak of it to outsiders or warders. Despite the intentions or assurances of others, it is better to deal with transgressions against yourself or your cadre internally and through your own means."
+     ],
+     [
+      "11–20",
+      "Code of Vengeance: Every slight must be returned, no matter how small or who it was from. Anything less only invites further disrespect, and so any misconceptions concerning your strength must be corrected lest others also act against you."
+     ],
+     [
+      "21–30",
+      "Code of Blood: Family is all, be the connection arise from shared blood or shared bloodshed. Care for your kin, and your kin will care for you. Turn against your blood kin, and no one will aid you when your kin come for your blood."
+     ],
+     [
+      "31–40",
+      "Code of Forgiveness: The only way for bloodshed to end is to grant forgiveness, not out of weakness but out of pragmatism. Endless conflict profits no one, and if needed you can always strike once a back is foolishly turned to you."
+     ],
+     [
+      "41–50",
+      "Code of Protection: Take care to watch for danger, and prepare for any occurrence. With proper protection, attacks and insults can be turned away or twisted against a foe, and others will flock to your side as they see your power."
+     ],
+     [
+      "51–60",
+      "Code of Remembrance: Never forget, ever. The past is everything, and once it is lost then so are the lives and deeds of those who came before you. Thus so too will your own deeds turn to dust when you are gone if they are forgotten."
+     ],
+     [
+      "61–70",
+      "Code of Trust: The highest honour you can bestow on others is to rely on them, no matter how bad things get. They will stand with you when death or worse is on the line, and you for them—without such trust, life is worthless."
+     ],
+     [
+      "71–80",
+      "Code of Reliance: There are only two things you can count on in the end: yourself and the Emperor—and the Emperor expects you to take care of yourself, as He’s busy. Mind yourself, and let the Emperor can take care of the rest."
+     ],
+     [
+      "81–90",
+      "Code of Faith: There is more around you than prison walls and iron chains, but only those who reach out and place their fate in the Emperor’s hands will ever see this. Have faith that the Emperor acts through all things, and you will be rewarded."
+     ],
+     [
+      "91–100",
+      "Code of Discipline: The best way to survive is to always follow a strict internal regimen and rigidly control yourself no matter the madness around you. Only when you master yourself can you master others."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Bloodstained Bandana"
+     ],
+     [
+      "06–10",
+      "Set of Juggling Balls"
+     ],
+     [
+      "11–15",
+      "Cracked Leg Irons"
+     ],
+     [
+      "16–20",
+      "Leather Cap"
+     ],
+     [
+      "21–25",
+      "Glassteel Armonica Disk"
+     ],
+     [
+      "26–30",
+      "Pouch of Crumbled Masonry"
+     ],
+     [
+      "31–35",
+      "Metal Key"
+     ],
+     [
+      "36–40",
+      "Broken Shock Maul Haft"
+     ],
+     [
+      "41–45",
+      "Regicide Piece"
+     ],
+     [
+      "46–50",
+      "Paintbrush"
+     ],
+     [
+      "51–55",
+      "Broken Shiv"
+     ],
+     [
+      "56–60",
+      "Orange Tunic (torn)"
+     ],
+     [
+      "61–65",
+      "Cracked Guard’s Badge"
+     ],
+     [
+      "66–70",
+      "Metal Shot Glass"
+     ],
+     [
+      "71–75",
+      "Broken Tattoo Needle"
+     ],
+     [
+      "76–80",
+      "Cracked Reading Lens"
+     ],
+     [
+      "81–85",
+      "Lho Stick Stub"
+     ],
+     [
+      "86–90",
+      "Leaky Flask"
+     ],
+     [
+      "91–95",
+      "Explosive Collar Fragments"
+     ],
+     [
+      "96–100",
+      "Expired Handmeal Brick"
+     ]
+    ]
+   }
+  },
+  "quarantine-world": {
+   "build": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Build",
+     "Male",
+     "Female"
+    ],
+    "rows": [
+     [
+      "01–20",
+      "Spiked",
+      "1.70m/65kg",
+      "1.55m/45kg"
+     ],
+     [
+      "21–50",
+      "Acute",
+      "1.80m/80kg",
+      "1.60m/50kg"
+     ],
+     [
+      "51–80",
+      "Shrunken",
+      "1.85m/70kg",
+      "1.65m/55kg"
+     ],
+     [
+      "81–90",
+      "Prolonged",
+      "1.90m/100kg",
+      "1.70m/70kg"
+     ],
+     [
+      "91–100",
+      "Stable",
+      "1.75m/110kg",
+      "1.55m/65kg"
+     ]
+    ]
+   },
+   "age": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 3,
+    "head": [
+     "d100 Roll",
+     "Age"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Clean (15+1d10)"
+     ],
+     [
+      "11–20",
+      "Survivor (25+1d10)"
+     ],
+     [
+      "21–30",
+      "Survivor (25+1d10)"
+     ],
+     [
+      "31–40",
+      "Survivor (25+1d10)"
+     ],
+     [
+      "41–50",
+      "Survivor (25+1d10)"
+     ],
+     [
+      "51–60",
+      "Survivor (25+1d10)"
+     ],
+     [
+      "61–70",
+      "Fossil (35+1d10)"
+     ],
+     [
+      "71–80",
+      "Fossil (35+1d10)"
+     ],
+     [
+      "81–90",
+      "Fossil (35+1d10)"
+     ],
+     [
+      "91–100",
+      "Fossil (35+1d10)"
+     ]
+    ]
+   },
+   "colouration": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Skin",
+     "Hair",
+     "Eyes"
+    ],
+    "rows": [
+     [
+      "01–30",
+      "Dark",
+      "White",
+      "Sky Blue"
+     ],
+     [
+      "31–50",
+      "Tan",
+      "Khaki",
+      "Grey"
+     ],
+     [
+      "51–70",
+      "Fair",
+      "Dark Red",
+      "Violet"
+     ],
+     [
+      "71–90",
+      "Ruddy",
+      "Blond",
+      "Sea Green"
+     ],
+     [
+      "91–100",
+      "Chalky",
+      "Black",
+      "Yellow"
+     ]
+    ]
+   },
+   "quirks": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 4,
+    "head": [
+     "d100 Roll",
+     "Quirk"
+    ],
+    "rows": [
+     [
+      "01–06",
+      "Bony Elbows"
+     ],
+     [
+      "07–12",
+      "Softly Glowing Teeth"
+     ],
+     [
+      "13–18",
+      "Slightly Pointed Ears"
+     ],
+     [
+      "19–24",
+      "Rad Burns"
+     ],
+     [
+      "25–30",
+      "Rubbery Skin"
+     ],
+     [
+      "31–36",
+      "Stained Teeth"
+     ],
+     [
+      "37–42",
+      "Long Neck"
+     ],
+     [
+      "43–48",
+      "Clammy Skin"
+     ],
+     [
+      "49–54",
+      "Odd Lump Under Skin"
+     ],
+     [
+      "55–60",
+      "Sixth Finger (Cut Off)"
+     ],
+     [
+      "61–66",
+      "Pronounced Chin"
+     ],
+     [
+      "67–72",
+      "Prominent Forehead"
+     ],
+     [
+      "73–78",
+      "Warts (Burnt Off)"
+     ],
+     [
+      "79–84",
+      "Glistening Hair"
+     ],
+     [
+      "85–90",
+      "Protruding Ears"
+     ],
+     [
+      "91–96",
+      "Watery Eyes"
+     ],
+     [
+      "97–100",
+      "Roll twice on the chart, applying both results"
+     ]
+    ]
+   },
+   "superstitions": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 6,
+    "head": [
+     "d100 Roll",
+     "Belief"
+    ],
+    "rows": [
+     [
+      "01–10",
+      "Hold the Breath: Those who breathe first are often not breathing for long. Whenever walking into a new habroom, a ship cabin, or especially the outdoors, always hold your breath until you see others safely draw air and still live."
+     ],
+     [
+      "11–20",
+      "Walk in Footsteps: Never reveal your passage to others, for who knows what might be watching or what a wayward footfall might trigger? Ensure your feet only follow where others have stepped, especially in rough earth."
+     ],
+     [
+      "21–30",
+      "Blood to Ashes: Offer life to the dead whenever possible. A few drops of blood can suffice for a minor friend or battle- comrade, while a long cut to allow for both a gout and a scar of remembrance is proper for valued friends or family."
+     ],
+     [
+      "31–40",
+      "Care for Yourself: Personal care is often overlooked, but is as essential as armour or filterplugs. Grooming might be mocked, but it detects diseases and ailments before they become necrotic, and also ensures you always leave a clean corpse."
+     ],
+     [
+      "41–50",
+      "Watch the Skies: Death commonly comes from above, be it from xenos raiders, insectoid swarms, or avian predators. Keep your eyes always scanning upwards, and be ready to defend yourself against the lethal dangers in the air."
+     ],
+     [
+      "51–60",
+      "Blink Before Seeing: True sight only comes from clear eyes, so be sure to blink at least three times whenever your vision is essential. This also wards off any biotic mites, strands of poison flora, or foul spirits that might infest your eyes."
+     ],
+     [
+      "61–70",
+      "Carry the Water: There is one thing you should always have—your own water supply. This might be a small flask, an assortment of plasteel bottles, or even a conformal tank worn on the back. Forget your water, and forget tomorrow."
+     ],
+     [
+      "71–80",
+      "Observe the Others: The greatest dangers can be those around you, even those you have trusted for years. Trust only goes so far, so always keep a close eye in case others turn traitor, become possessed by alien minds, or gain unnatural appetites."
+     ],
+     [
+      "81–90",
+      "Sanctity of the Meal: Sustenance is essential for survival, so any opportunity to safely gather and eat together should be grasped and cherished. Every meal could be your last, so give thanks to the Emperor for both food and friendship."
+     ],
+     [
+      "91–100",
+      "Paranoia is Not Enough: Anything, at any moment, could be the cause of your death. Always check your gear before travel, double-check your weaponry before combat, and triple-check your so-called allies before turning your back."
+     ]
+    ]
+   },
+   "mementos": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 7,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Cracked Auspex Display"
+     ],
+     [
+      "06–10",
+      "Dried Seek Husk (5cm)"
+     ],
+     [
+      "11–15",
+      "Pouch of Ceramic Filings"
+     ],
+     [
+      "16–20",
+      "Small Glowing Rock"
+     ],
+     [
+      "21–25",
+      "Part from Warning Beacon"
+     ],
+     [
+      "26–30",
+      "Cube of Odd Metal (1cm)"
+     ],
+     [
+      "31–35",
+      "Length of Braided Hair (yours?)"
+     ],
+     [
+      "36–40",
+      "Bag of Powdery Sand"
+     ],
+     [
+      "41–45",
+      "Curved Fingerbone (not yours)"
+     ],
+     [
+      "46–50",
+      "Pollen-Stained Rag"
+     ],
+     [
+      "51–55",
+      "Shard of Black Armour"
+     ],
+     [
+      "56–60",
+      "Mechanical Eye (broken)"
+     ],
+     [
+      "61–65",
+      "Used Flare Casing"
+     ],
+     [
+      "66–70",
+      "Empty Food Pouch"
+     ],
+     [
+      "71–75",
+      "Xenos Bone Fragment"
+     ],
+     [
+      "76–80",
+      "Insect-Eaten Coat"
+     ],
+     [
+      "81–85",
+      "Small Soapstone Carving"
+     ],
+     [
+      "86–90",
+      "Piece of Greenish Glassteel"
+     ],
+     [
+      "91–95",
+      "Filtration Plugs (clogged)"
+     ],
+     [
+      "96–100",
+      "Acid-Burned Hat"
+     ]
+    ]
+   }
+  }
+ },
+ "backgrounds": {
+  "adeptus-administratum-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 14,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Brass Quill Tip"
+     ],
+     [
+      "06–10",
+      "Ribbon Bookmark"
+     ],
+     [
+      "11–15",
+      "Cracked Lens"
+     ],
+     [
+      "16–20",
+      "Singed Parchment"
+     ],
+     [
+      "21–25",
+      "Vial of Powdered Ink"
+     ],
+     [
+      "26–30",
+      "Rusty Scalpel"
+     ],
+     [
+      "31–35",
+      "Map Fragment"
+     ],
+     [
+      "36–40",
+      "Finger Bone"
+     ],
+     [
+      "41–45",
+      "Wire Coil"
+     ],
+     [
+      "46–50",
+      "Lump of Candle Wax"
+     ],
+     [
+      "51–55",
+      "Glass Key"
+     ],
+     [
+      "56–60",
+      "Charcoal Stick"
+     ],
+     [
+      "61–65",
+      "Curled Fingernail (yours)"
+     ],
+     [
+      "66–70",
+      "Copper Key Punch"
+     ],
+     [
+      "71–75",
+      "Metal Book Clasp"
+     ],
+     [
+      "76–80",
+      "Fesnel Hair Paint Brush"
+     ],
+     [
+      "81–85",
+      "Aquila Paperweight"
+     ],
+     [
+      "86–90",
+      "Stitching Needle"
+     ],
+     [
+      "91–95",
+      "Ancient Magnifying Lens"
+     ],
+     [
+      "96–100",
+      "Blank Velum Folio"
+     ]
+    ]
+   }
+  },
+  "adeptus-arbites-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 14,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Short Length of Chain"
+     ],
+     [
+      "06–10",
+      "Expired Wanted Poster"
+     ],
+     [
+      "11–15",
+      "Bag of Shot Pellets"
+     ],
+     [
+      "16–20",
+      "Dented Steel Toe Cap"
+     ],
+     [
+      "21–25",
+      "Broken Spy-Eye Lens"
+     ],
+     [
+      "26–30",
+      "Leather Wrist-Band"
+     ],
+     [
+      "31–35",
+      "Bent Key"
+     ],
+     [
+      "36–40",
+      "Lock of Hair"
+     ],
+     [
+      "41–45",
+      "Knife Handle"
+     ],
+     [
+      "46–50",
+      "Metal Shot Glass"
+     ],
+     [
+      "51–55",
+      "Stick of Chalk"
+     ],
+     [
+      "56–60",
+      "Cracked Data-Slate"
+     ],
+     [
+      "61–65",
+      "Old Nameplate"
+     ],
+     [
+      "66–70",
+      "Scrap of Chain Mail"
+     ],
+     [
+      "71–75",
+      "Small Brush"
+     ],
+     [
+      "76–80",
+      "Braided Dog Hair"
+     ],
+     [
+      "81–85",
+      "Pommel Weight"
+     ],
+     [
+      "86–90",
+      "Section of Chest Plate"
+     ],
+     [
+      "91–95",
+      "Bag of Broken Teeth"
+     ],
+     [
+      "96–100",
+      "Amasec Bottle Top"
+     ]
+    ]
+   }
+  },
+  "adeptus-astra-telepathica-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 14,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Myrrhine Musk Stick"
+     ],
+     [
+      "06–10",
+      "Bent Spoon"
+     ],
+     [
+      "11–15",
+      "Torn Tarot Card"
+     ],
+     [
+      "16–20",
+      "Deck Plating Fragment"
+     ],
+     [
+      "21–25",
+      "Pressed Flower Petal"
+     ],
+     [
+      "26–30",
+      "Wooden Egg"
+     ],
+     [
+      "31–35",
+      "Necklace of Beads"
+     ],
+     [
+      "36–40",
+      "Metal Tube (5cm)"
+     ],
+     [
+      "41–45",
+      "Wide Black Ribbon (30cm)"
+     ],
+     [
+      "46–50",
+      "Cracked Looking Glass"
+     ],
+     [
+      "51–55",
+      "Animal Horn Chip"
+     ],
+     [
+      "56–60",
+      "Swath of Metallic Cloth"
+     ],
+     [
+      "61–65",
+      "Charred Mahogonite Chip"
+     ],
+     [
+      "66–70",
+      "Bag of Toenail Clippings"
+     ],
+     [
+      "71–75",
+      "Thin Glassteel Disc"
+     ],
+     [
+      "76–80",
+      "Crystal Ring"
+     ],
+     [
+      "81–85",
+      "Rusted Iron Nail"
+     ],
+     [
+      "86–90",
+      "Chipped Trilobite Fossil"
+     ],
+     [
+      "91–95",
+      "Broken Chrono"
+     ],
+     [
+      "96–100",
+      "Chipped Pearl"
+     ]
+    ]
+   }
+  },
+  "adeptus-mechanicus-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 15,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Brass Cog Wheel"
+     ],
+     [
+      "06–10",
+      "Sulphur Crystal"
+     ],
+     [
+      "11–15",
+      "Length of Coiled Wire"
+     ],
+     [
+      "16–20",
+      "Plasteel Cube (1cm)"
+     ],
+     [
+      "21–25",
+      "Bag of Red Sand"
+     ],
+     [
+      "26–30",
+      "Tiny Hand-Gyroscope"
+     ],
+     [
+      "31–35",
+      "Nugget of Copper Ore"
+     ],
+     [
+      "36–40",
+      "Bar Magnet in Glass Block"
+     ],
+     [
+      "41–45",
+      "Lump of Mummified Flesh (yours)"
+     ],
+     [
+      "46–50",
+      "Cracked Crystal Wafer"
+     ],
+     [
+      "51–55",
+      "Hematite Stone"
+     ],
+     [
+      "56–60",
+      "Phial of Iron Filings"
+     ],
+     [
+      "61–65",
+      "Small Brass Ingot"
+     ],
+     [
+      "66–70",
+      "Oily Cleaning Rags"
+     ],
+     [
+      "71–75",
+      "Twisted Metal Wrench"
+     ],
+     [
+      "76–80",
+      "Phial of Gelatinous Liquid"
+     ],
+     [
+      "81–85",
+      "Small Metal Pyramid"
+     ],
+     [
+      "86–90",
+      "Fragment of Stained Glass"
+     ],
+     [
+      "91–95",
+      "Finger Bone (possibly yours?)"
+     ],
+     [
+      "96–100",
+      "Metal Carbon Rod (3cm)"
+     ]
+    ]
+   }
+  },
+  "adeptus-ministorum-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 15,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Broken Sextant"
+     ],
+     [
+      "06–10",
+      "Lamp Wick"
+     ],
+     [
+      "11–15",
+      "Leaking Hourglass"
+     ],
+     [
+      "16–20",
+      "Match (used)"
+     ],
+     [
+      "21–25",
+      "Tin of Soft Wax"
+     ],
+     [
+      "26–30",
+      "Dried Leach"
+     ],
+     [
+      "31–35",
+      "Ball of Feathers"
+     ],
+     [
+      "36–40",
+      "Large Salt Crystal (5cm)"
+     ],
+     [
+      "41–45",
+      "Bone Drill Bit"
+     ],
+     [
+      "46–50",
+      "Phial of Dust"
+     ],
+     [
+      "51–55",
+      "Fragment of Stone Tablet"
+     ],
+     [
+      "56–60",
+      "Stained Wooden Tooth"
+     ],
+     [
+      "61–65",
+      "Regicide Piece"
+     ],
+     [
+      "66–70",
+      "Lump of Candle Wax"
+     ],
+     [
+      "71–75",
+      "Tattered Bookmark"
+     ],
+     [
+      "76–80",
+      "Cord from a Whip"
+     ],
+     [
+      "81–85",
+      "Brass Key Punch"
+     ],
+     [
+      "86–90",
+      "Scorched Fragment of Skin (possibly yours?)"
+     ],
+     [
+      "91–95",
+      "Sliver of Silver in Plasteel Disc"
+     ],
+     [
+      "96–100",
+      "Burned Feather Quill"
+     ]
+    ]
+   }
+  },
+  "imperial-guard-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 15,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Burnt Las Power Pack"
+     ],
+     [
+      "06–10",
+      "Xenos Skin Fragment"
+     ],
+     [
+      "11–15",
+      "Braided Boot Lace"
+     ],
+     [
+      "16–20",
+      "Bent Grenade Pin"
+     ],
+     [
+      "21–25",
+      "Bloodstained Rock"
+     ],
+     [
+      "26–30",
+      "Chip of Tank Tread"
+     ],
+     [
+      "31–35",
+      "Shard of Ceramite Armour"
+     ],
+     [
+      "36–40",
+      "Ration Pack Foil"
+     ],
+     [
+      "41–45",
+      "Small Iron Horseshoe"
+     ],
+     [
+      "46–50",
+      "Rock that Glows in Dark"
+     ],
+     [
+      "51–55",
+      "Cracked Baton"
+     ],
+     [
+      "56–60",
+      "Ork Toof Necklace"
+     ],
+     [
+      "61–65",
+      "Chunk of Fused Sand"
+     ],
+     [
+      "66–70",
+      "Bloodstained Bandage"
+     ],
+     [
+      "71–75",
+      "Smoked Glass Shard"
+     ],
+     [
+      "76–80",
+      "Frayed Pennant"
+     ],
+     [
+      "81–85",
+      "Old Helmet Strap"
+     ],
+     [
+      "86–90",
+      "Dented Belt Buckle"
+     ],
+     [
+      "91–95",
+      "Form 4111-JUN-555"
+     ],
+     [
+      "96–100",
+      "Burnt and Cracked Commendation Medal"
+     ]
+    ]
+   }
+  },
+  "outcast-dh2": {
+   "mementos": {
+    "book": "dh2-character-creation-supplement",
+    "page": 15,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Box of Used Matches"
+     ],
+     [
+      "06–10",
+      "Bottle of Shrapnel"
+     ],
+     [
+      "11–15",
+      "Eye Patch"
+     ],
+     [
+      "16–20",
+      "Silk Gorget"
+     ],
+     [
+      "21–25",
+      "Ankle Bracelet"
+     ],
+     [
+      "26–30",
+      "Shotgun Shell Casing"
+     ],
+     [
+      "31–35",
+      "Leather Hair Strap"
+     ],
+     [
+      "36–40",
+      "Cork Bottle Stopper"
+     ],
+     [
+      "41–45",
+      "Bent Coin"
+     ],
+     [
+      "46–50",
+      "Leather Pouch"
+     ],
+     [
+      "51–55",
+      "Flagon Handle"
+     ],
+     [
+      "56–60",
+      "Cloth Armband"
+     ],
+     [
+      "61–65",
+      "Metal Artificial Nose"
+     ],
+     [
+      "66–70",
+      "Cracked Autopistol Clip"
+     ],
+     [
+      "71–75",
+      "Tube of Bright Lipstick"
+     ],
+     [
+      "76–80",
+      "Mouth Harp"
+     ],
+     [
+      "81–85",
+      "Loaded Dice (2)"
+     ],
+     [
+      "86–90",
+      "Badly Forged Coin"
+     ],
+     [
+      "91–95",
+      "Bag of Dust"
+     ],
+     [
+      "96–100",
+      "Plasteel Toothpick"
+     ]
+    ]
+   }
+  },
+  "adepta-sororitas-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Burnt Leather Strap"
+     ],
+     [
+      "06–10",
+      "Broken Piece of Slate"
+     ],
+     [
+      "11–15",
+      "Tooth from a Chainsword"
+     ],
+     [
+      "16–20",
+      "Snapped Bootlace"
+     ],
+     [
+      "21–25",
+      "Shard of Stained Glass"
+     ],
+     [
+      "26–30",
+      "Handcarved Wooden Aquila"
+     ],
+     [
+      "31–35",
+      "Shredded Flamer Hose"
+     ],
+     [
+      "36–40",
+      "Fragment of Ceramite Plate"
+     ],
+     [
+      "41–45",
+      "Flower Petal Embedded in Glass"
+     ],
+     [
+      "46–50",
+      "Woolen Scarf"
+     ],
+     [
+      "51–55",
+      "Cracked Exterminator Cartridge"
+     ],
+     [
+      "56–60",
+      "Vial of Tattoo Ink"
+     ],
+     [
+      "61–65",
+      "Pouch of Powdery Sand"
+     ],
+     [
+      "66–70",
+      "Bag of Fingernails (yours?)"
+     ],
+     [
+      "71–75",
+      "Piece of Melted Plasteel"
+     ],
+     [
+      "76–80",
+      "Gear from Broken Autoquill"
+     ],
+     [
+      "81–85",
+      "Used Field Sutures"
+     ],
+     [
+      "86–90",
+      "Bloodstained Cestus Spike"
+     ],
+     [
+      "91–95",
+      "Length of Braided String"
+     ],
+     [
+      "96–100",
+      "Empty Bolt Shell"
+     ]
+    ]
+   }
+  },
+  "mutant-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-within-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Rusted Manacle (twisted open)"
+     ],
+     [
+      "06–10",
+      "Broken Fang"
+     ],
+     [
+      "11–15",
+      "Desiccated Lump of Flesh"
+     ],
+     [
+      "16–20",
+      "Small Rag Doll"
+     ],
+     [
+      "21–25",
+      "Shed Skin (yours?)"
+     ],
+     [
+      "26–30",
+      "Set of Bone Dice"
+     ],
+     [
+      "31–35",
+      "Frayed Lute String"
+     ],
+     [
+      "36–40",
+      "Ichor-soaked Rag"
+     ],
+     [
+      "41–45",
+      "Vial of Saliva (not yours)"
+     ],
+     [
+      "46–50",
+      "Small Stone Knife (cracked)"
+     ],
+     [
+      "51–55",
+      "Metal Aquila (bent)"
+     ],
+     [
+      "56–60",
+      "Worn Habroom Key"
+     ],
+     [
+      "61–65",
+      "Snapped Collar"
+     ],
+     [
+      "66–70",
+      "Length of Intestine (yours)"
+     ],
+     [
+      "71–75",
+      "Burnt Purity Seal"
+     ],
+     [
+      "76–80",
+      "Tip of Stalagmite"
+     ],
+     [
+      "81–85",
+      "Chunk of Coal"
+     ],
+     [
+      "86–90",
+      "Stablight lens (broken)"
+     ],
+     [
+      "91–95",
+      "Crude Metal Cup"
+     ],
+     [
+      "96–100",
+      "Small Glowing Rock"
+     ]
+    ]
+   }
+  },
+  "heretek-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Electromotive Force Probe (bent)"
+     ],
+     [
+      "06–10",
+      "Length of Frayed Wire (20cm)"
+     ],
+     [
+      "11–15",
+      "Magnifying Lens (scratched)"
+     ],
+     [
+      "16–20",
+      "Ceramic Wrench"
+     ],
+     [
+      "21–25",
+      "Shard of Insulation Silicate"
+     ],
+     [
+      "26–30",
+      "Bag of Small Metal Cogs"
+     ],
+     [
+      "31–35",
+      "Ichor-stained Hook"
+     ],
+     [
+      "36–40",
+      "Sliver of Magnetic Glass"
+     ],
+     [
+      "41–45",
+      "Segment of Plasma Coil"
+     ],
+     [
+      "46–50",
+      "Fragment of Unknown Metal"
+     ],
+     [
+      "51–55",
+      "Sealed Tube of Xenos Ichor"
+     ],
+     [
+      "56–60",
+      "Hand-shaped Fulgurite"
+     ],
+     [
+      "61–65",
+      "Arterial Clamp (faulty)"
+     ],
+     [
+      "66–70",
+      "Cranial Socket (not yours)"
+     ],
+     [
+      "71–75",
+      "Power Micro-conduit (fused)"
+     ],
+     [
+      "76–80",
+      "Scalpel (cracked)"
+     ],
+     [
+      "81–85",
+      "Scrap of Rust-coloured Fabric"
+     ],
+     [
+      "86–90",
+      "Vial of Xenos Metal Shavings"
+     ],
+     [
+      "91–95",
+      "Galvanic Pump Casing"
+     ],
+     [
+      "96–100",
+      "Polarised Goggles (cracked)"
+     ]
+    ]
+   }
+  },
+  "imperial-navy-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Wires from Torpedo Sensorium"
+     ],
+     [
+      "06–10",
+      "Shoeshine Kit"
+     ],
+     [
+      "11–15",
+      "Former Ship’s Insignia Icon"
+     ],
+     [
+      "16–20",
+      "Pouch of Bridge Uniform Tassels"
+     ],
+     [
+      "21–25",
+      "Small Section of Deck Plating"
+     ],
+     [
+      "26–30",
+      "Rad-burned Purity Seal"
+     ],
+     [
+      "31–35",
+      "Fragment of Body Armour Cloth"
+     ],
+     [
+      "36–40",
+      "Officer’s Baton"
+     ],
+     [
+      "41–45",
+      "Shard of Heirloom Sabre"
+     ],
+     [
+      "46–50",
+      "Large Metal Key"
+     ],
+     [
+      "51–55",
+      "Shotgun Strap"
+     ],
+     [
+      "56–60",
+      "Heirloom Medal in Velvet Case"
+     ],
+     [
+      "61–65",
+      "Lance-burned Hull Fragment"
+     ],
+     [
+      "66–70",
+      "White Gloves"
+     ],
+     [
+      "71–75",
+      "Monocle (cracked)"
+     ],
+     [
+      "76–80",
+      "Haft from Shock Whip"
+     ],
+     [
+      "81–85",
+      "Boson’s Whistle"
+     ],
+     [
+      "86–90",
+      "Impressive Award (not yours)"
+     ],
+     [
+      "91–95",
+      "Large Ale Stein"
+     ],
+     [
+      "96–100",
+      "Greasy Rag"
+     ]
+    ]
+   }
+  },
+  "rogue-trader-fleet-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-without-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Burnt Parchment"
+     ],
+     [
+      "06–10",
+      "Scarf Stained with Xenos Blood"
+     ],
+     [
+      "11–15",
+      "Bag of Metallic Soil"
+     ],
+     [
+      "16–20",
+      "Ornate Overcoat"
+     ],
+     [
+      "21–25",
+      "Nail File"
+     ],
+     [
+      "26–30",
+      "Ancient Feather Quill"
+     ],
+     [
+      "31–35",
+      "Ornamental Tin of Ground Lho"
+     ],
+     [
+      "36–40",
+      "Clump of Xenos Plumage"
+     ],
+     [
+      "41–45",
+      "Kerchief with Fleet Iconography"
+     ],
+     [
+      "46–50",
+      "Archaeotech Power Cell (dead)"
+     ],
+     [
+      "51–55",
+      "Claw from Alien Beast"
+     ],
+     [
+      "56–60",
+      "Corroded Brass Sextant"
+     ],
+     [
+      "61–65",
+      "Aralesque Flask (sadly empty)"
+     ],
+     [
+      "66–70",
+      "Tablet of Alien Runes"
+     ],
+     [
+      "71–75",
+      "Xenos Fingerbone"
+     ],
+     [
+      "76–80",
+      "Refractor Field Gem (shattered)"
+     ],
+     [
+      "81–85",
+      "Length of Braided Beard (5cm)"
+     ],
+     [
+      "86–90",
+      "Cracked Shuriken Catapult Disc"
+     ],
+     [
+      "91–95",
+      "Fine Hat"
+     ],
+     [
+      "96–100",
+      "Corner of Faded Warp Map"
+     ]
+    ]
+   }
+  },
+  "exorcised-dh2": {
+   "mementos": {
+    "book": "dh2-enemies-beyond-character-creation-supplement",
+    "page": 8,
+    "head": [
+     "d100 Roll",
+     "Memento"
+    ],
+    "rows": [
+     [
+      "01–05",
+      "Bag of Dried Blood (not yours)"
+     ],
+     [
+      "06–10",
+      "Small Iron Disk"
+     ],
+     [
+      "11–15",
+      "Entire Fingernail (yours)"
+     ],
+     [
+      "16–20",
+      "Strip of Stained Ribbon (10cm)"
+     ],
+     [
+      "21–25",
+      "Faintly Glowing Fossil"
+     ],
+     [
+      "26–30",
+      "Burnt Ministorum Sigil"
+     ],
+     [
+      "31–35",
+      "Broken Magnifying Lens"
+     ],
+     [
+      "36–40",
+      "Sealed Tube of Salt"
+     ],
+     [
+      "41–45",
+      "Glistening Needle"
+     ],
+     [
+      "46–50",
+      "Rusted Nail"
+     ],
+     [
+      "51–55",
+      "Vial of Bluish Liquid"
+     ],
+     [
+      "56–60",
+      "Drop of Blood in Amber Lump"
+     ],
+     [
+      "61–65",
+      "Short Length of Thick Chain"
+     ],
+     [
+      "66–70",
+      "Shedded Reptilian Skin"
+     ],
+     [
+      "71–75",
+      "Stone Carved with Terrible Runes"
+     ],
+     [
+      "76–80",
+      "Rib Bone (yours?)"
+     ],
+     [
+      "81–85",
+      "Handkerchief Stained with Tears"
+     ],
+     [
+      "86–90",
+      "Charred Parchment"
+     ],
+     [
+      "91–95",
+      "Broken Metal Lock"
+     ],
+     [
+      "96–100",
+      "Cracked Aquila"
+     ]
+    ]
+   }
+  }
+ }
+}

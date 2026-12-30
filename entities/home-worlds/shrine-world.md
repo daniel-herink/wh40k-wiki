@@ -14,6 +14,12 @@ sources:
   - "dh2/dh2-core-rulebook p42"
   - "dh2/dh2-enemies-beyond p90"
   - "dh2/dh2-forgotten-gods p110"
+  - "dh2/dh2-character-creation-supplement p4"
+  - "dh2/dh2-character-creation-supplement p5"
+  - "dh2/dh2-character-creation-supplement p6"
+  - "dh2/dh2-character-creation-supplement p7"
+  - "dh2/dh2-character-creation-supplement p11"
+  - "dh2/dh2-character-creation-supplement p13"
 ---
 
 # Shrine World
@@ -167,6 +173,109 @@ A shrine worlder has a unique perspective on the Imperium, raised among the hars
 Service within the Emperor’s fighting forces is also fitting for one born on a shrine world, there being no greater mark of devotion to the Emperor than sacrificing one’s life to protect others. Some of the greatest regiments were founded on shrine worlds, known for their fervour and fearlessness. Even those that find their way into the priesthood seek out battle to prove their devotion, acting as regimental priests or shipboard confessors. Many shrine worlders follow in the footsteps of their patron saint. The population is also moulded by faith in the saint to which it is dedicated, and even those who do not join the Ministorum or choose religious vocations often carry the saint’s teachings with them. This can also include the saint’s venerated characteristics or legendary nature, and shrine world characters could reflect their unique saint in a particular recklessness in battle, an abiding hatred for a specific xenos, or a disdain for technology.
 
 _Source: DH2 Core Rulebook, p. 41–42_
+
+### Appearance, superstitions and mementos
+
+How to use these tables: [Character Creation (DH2)](../character-creation/character-creation-dh2.md#tables-for-appearance-superstitions-and-mementos-dh2).
+
+#### Build
+
+| d100 Roll | Build | Male | Female |
+|---|---|---|---|
+| 01–20 | Diminished | 1.60m/45kg | 1.55m/40kg |
+| 21–50 | Lessened | 1.70m/55kg | 1.60m/50kg |
+| 51–80 | Faithful | 1.75m/60kg | 1.65m/55kg |
+| 81–90 | Commended | 1.90m/95kg | 1.80m/70kg |
+| 91–100 | Abundant | 1.65m/85kg | 1.55/75kg |
+
+#### Age
+
+| d100 Roll | Age |
+|---|---|
+| 01–10 | Novate (20+1d10) |
+| 11–20 | Novate (20+1d10) |
+| 21–30 | Vital (25+1d10) |
+| 31–40 | Vital (25+1d10) |
+| 41–50 | Vital (25+1d10) |
+| 51–60 | Vital (25+1d10) |
+| 61–70 | Vital (25+1d10) |
+| 71–80 | Vital (25+1d10) |
+| 81–90 | Elder (50+1d10) |
+| 91–100 | Elder (50+1d10) |
+
+#### Colouration
+
+| d100 Roll | Skin | Hair | Eyes |
+|---|---|---|---|
+| 01–30 | Dark | None | Amber |
+| 31–50 | Tan | Blond | Brown |
+| 51–70 | Fair | Black | Grey |
+| 71–90 | Ruddy | Brown | Blue |
+| 91–100 | Freckled | Russet | Emerald |
+
+#### Physical Quirks
+
+| d100 Roll | Quirk |
+|---|---|
+| 01–06 | Heavy Brows |
+| 07–12 | Long Nose |
+| 13–18 | Ministorum Tattoo |
+| 19–24 | Ridged Fingernails |
+| 25–30 | Crooked Teeth |
+| 31–36 | Clefted Chin |
+| 37–42 | Dry Skin |
+| 43–48 | Thick Eyebrows |
+| 49–54 | Ink-stained Fingernails |
+| 55–60 | Shrivelled Ear |
+| 61–66 | Ritual Scars |
+| 67–72 | Third Nipple |
+| 73–78 | Bloodshot Eyes |
+| 79–84 | Mouldy Scent |
+| 85–90 | Winestain Birthmark |
+| 91–96 | Broad Shoulders |
+| 97–100 | Roll twice on the chart, applying both results |
+
+#### Superstitions
+
+| d100 Roll | Belief |
+|---|---|
+| 01–10 | **Honour the Skulls:** Those who serve after death are especially favoured; always show signs of respect to all servo- skulls and honour their duty. |
+| 11–20 | **Endless Repose:** Respect the spirits of the fallen by refraining from sudden movements or gestures; perfect stillness is perfect honour. |
+| 21–30 | **Suffer the Pilgrims:** Only through pain can pilgrims properly appreciate the sacrifice of others; always scatter nails or sharp rocks along any pathways they would take. |
+| 31–40 | **Never Disturb the Dead:** Those buried should be allowed their sleep; never walk over a grave or even any location where a death occurred. |
+| 41–50 | **Cloud Revelations:** The patterns above can reveal the faith below; the colours and shapes in aerial masses of smoke indicate true faith of the next pilgrim encountered. |
+| 51–60 | **Challenge the Sun:** Faith is stronger than nature; stare into the sun once a day until it is sufficiently cowed into submission to man's dominion. |
+| 61–70 | **Stone Abides:** When entering a new building or habitation, press strongly against a wall to ensure it is as strong and eternal as faith. |
+| 71–80 | **Death in the Odds:** Any group of pilgrims with an odd number of people will surely suffer a death before sundown, so ensure they are split or merged to create an even number. |
+| 81–90 | **Drink to the Dead:** The first sip of any liquid should be spit unto the floor, as an offering to those who fell that the Imperium would survive. |
+| 91–100 | **Aquila Blessing:** The sign of the Emperor is sacred; always return the mark of the Aquila after it is given. |
+
+#### Home World Mementos
+
+| d100 Roll | Memento |
+|---|---|
+| 01–05 | Pinfeather |
+| 06–10 | Burned Pilgrimage Ribbon |
+| 11–15 | Fragment of Tanned Skin |
+| 16–20 | Bag of Wax Scrapings |
+| 21–25 | Cloth Sash |
+| 26–30 | Chip of Inscribed Bone |
+| 31–35 | Bag of Blessed Dirt |
+| 36–40 | Small Stone Bowl |
+| 41–45 | Bag of Dead Spices |
+| 46–50 | Torn Page from a Prayer Scroll |
+| 51–55 | Phial of Ashes |
+| 56–60 | Vial of Blood |
+| 61–65 | Handmade Aquila |
+| 66–70 | Rat Tail |
+| 71–75 | Bone Flute |
+| 76–80 | Bundle of Dried Grass |
+| 81–85 | Bone Ring |
+| 86–90 | Chip from Fallen Servo-Skull |
+| 91–95 | Fragment from Statue |
+| 96–100 | Carved Animal Tooth |
+
+_Source: DH2 Character Creation Supplement, p. 4–7, 11, 13_
 
 ## Named worlds
 
