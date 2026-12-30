@@ -236,7 +236,16 @@
    "heading": "Penetrator Slug",
    "text": "Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.",
    "chars": 181,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Longshot Ammunition",
+     "page": 129,
+     "text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
+    }
+   ],
+   "category_heading": "Longshot Ammunition",
+   "category_page": 129,
+   "category_text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
   },
   {
    "table": 3,
@@ -251,7 +260,16 @@
    "heading": "Explosive Slug",
    "text": "Designed to explode on impact, explosive slugs mimic the effects of frag grenades, but over a much longer distance.",
    "chars": 115,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Longshot Ammunition",
+     "page": 129,
+     "text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
+    }
+   ],
+   "category_heading": "Longshot Ammunition",
+   "category_page": 129,
+   "category_text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
   },
   {
    "table": 3,
@@ -266,7 +284,16 @@
    "heading": "Flash Slug",
    "text": "Based on a similar concept to the explosive slug, the flash slug sends out a short pulse of blinding light and sparks, disorientating foes from afar. Hits from a flash slug do no damage, but cause everyone within 5 metres of the impact to Test for Blindness in the same way as a photon flash grenade. (see page 183 of the Only War Core Rulebook).",
    "chars": 346,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Longshot Ammunition",
+     "page": 129,
+     "text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
+    }
+   ],
+   "category_heading": "Longshot Ammunition",
+   "category_page": 129,
+   "category_text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
   },
   {
    "table": 3,
@@ -281,7 +308,16 @@
    "heading": "Toxin Slug",
    "text": "Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the Accurate Quality.",
    "chars": 276,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Longshot Ammunition",
+     "page": 129,
+     "text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
+    }
+   ],
+   "category_heading": "Longshot Ammunition",
+   "category_page": 129,
+   "category_text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds."
   },
   {
    "table": 3,
@@ -296,7 +332,16 @@
    "heading": "Manticore Missiles",
    "text": "Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.",
    "chars": 179,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Manticore Ammunition",
+     "page": 130,
+     "text": "Manticores must have four of the same ammunition type chosen from the options below:"
+    }
+   ],
+   "category_heading": "Manticore Ammunition",
+   "category_page": 130,
+   "category_text": "Manticores must have four of the same ammunition type chosen from the options below:"
   },
   {
    "table": 3,
@@ -311,7 +356,16 @@
    "heading": "Storm Eagle Rockets",
    "text": "A slightly longer rocket that is gaining popularity among Spinward Front artillery crews stationed on worlds with heavy Ork populations, the Storm Eagle Rocket deploys multiple smaller warheads that lack the penetrative capabilities of the standard missiles but more than make up for it with their explosive yield. Once the final hit location for a Storm Eagle rocket is determined, the Guardsman that fired it should scatter 1d5 additional hits 2d10 metres away from the initial hit. Once the location of every hit has been determined resolve Damage as normal.",
    "chars": 561,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Manticore Ammunition",
+     "page": 130,
+     "text": "Manticores must have four of the same ammunition type chosen from the options below:"
+    }
+   ],
+   "category_heading": "Manticore Ammunition",
+   "category_page": 130,
+   "category_text": "Manticores must have four of the same ammunition type chosen from the options below:"
   },
   {
    "table": 3,
@@ -326,7 +380,16 @@
    "heading": "Sky Eagle Rockets",
    "text": "Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the Indirect (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.",
    "chars": 490,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Manticore Ammunition",
+     "page": 130,
+     "text": "Manticores must have four of the same ammunition type chosen from the options below:"
+    }
+   ],
+   "category_heading": "Manticore Ammunition",
+   "category_page": 130,
+   "category_text": "Manticores must have four of the same ammunition type chosen from the options below:"
   },
   {
    "table": 3,
@@ -341,7 +404,16 @@
    "heading": "Heavy Frag Shells",
    "text": "The standard shell of the heavy mortar, the heavy frag shell lacks the punch of the bigger Earthshaker shell, but covers a much wider area than the standard frag shells used by regular mortars.",
    "chars": 193,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Heavy Mortar Shells",
+     "page": 130,
+     "text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
+    }
+   ],
+   "category_heading": "Heavy Mortar Shells",
+   "category_page": 130,
+   "category_text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
   },
   {
    "table": 3,
@@ -356,7 +428,16 @@
    "heading": "Heavy Minefield Shell",
    "text": "Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.",
    "chars": 472,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Heavy Mortar Shells",
+     "page": 130,
+     "text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
+    }
+   ],
+   "category_heading": "Heavy Mortar Shells",
+   "category_page": 130,
+   "category_text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
   },
   {
    "table": 3,
@@ -371,7 +452,16 @@
    "heading": "Infernus Mortar Shell",
    "text": "Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.",
    "chars": 196,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Heavy Mortar Shells",
+     "page": 130,
+     "text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
+    }
+   ],
+   "category_heading": "Heavy Mortar Shells",
+   "category_page": 130,
+   "category_text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
   },
   {
    "table": 3,
@@ -386,7 +476,16 @@
    "heading": "Siege Shell",
    "text": "A shell unique to the griffon, the siege shell contains a specialised fuse that detonates only after it has punctured the hard exterior of an enemy fortification or building. This makes the round excellent at destroying bunkers, but limits its use against standard targets. When fired at buildings or other fortifications the siege shell increases its Penetration to 20 and inflicts an extra 2d10 Damage.",
    "chars": 404,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Heavy Mortar Shells",
+     "page": 130,
+     "text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
+    }
+   ],
+   "category_heading": "Heavy Mortar Shells",
+   "category_page": 130,
+   "category_text": "Only heavy mortars, such as the one found on page 127, can use the following shells."
   },
   {
    "table": 4,

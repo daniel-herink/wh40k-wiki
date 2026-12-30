@@ -2492,5 +2492,115 @@
   "page": 47,
   "heading": "Catapult",
   "display": "Shuriken Catapult"
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Penetrator Slug",
+  "categories": [
+   [
+    129,
+    "Longshot Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Explosive Slug",
+  "categories": [
+   [
+    129,
+    "Longshot Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Flash Slug",
+  "categories": [
+   [
+    129,
+    "Longshot Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Toxin Slug",
+  "categories": [
+   [
+    129,
+    "Longshot Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Manticore Missile",
+  "categories": [
+   [
+    130,
+    "Manticore Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Storm Eagle Rocket",
+  "categories": [
+   [
+    130,
+    "Manticore Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Sky Eagle Rocket",
+  "categories": [
+   [
+    130,
+    "Manticore Ammunition"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Heavy Frag Shell",
+  "categories": [
+   [
+    130,
+    "Heavy Mortar Shells"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Heavy Minefield Shell",
+  "categories": [
+   [
+    130,
+    "Heavy Mortar Shells"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Infernus Mortar Shell",
+  "categories": [
+   [
+    130,
+    "Heavy Mortar Shells"
+   ]
+  ]
+ },
+ {
+  "slug": "ow-shield-of-humanity",
+  "name": "Siege Shell",
+  "categories": [
+   [
+    130,
+    "Heavy Mortar Shells"
+   ]
+  ]
  }
 ]

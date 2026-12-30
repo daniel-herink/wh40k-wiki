@@ -772,6 +772,10 @@ Designed to explode on impact, explosive slugs mimic the effects of frag grenade
 
 _Source: OW Shield of Humanity, p. 129_
 
+### Category notes
+
+**Longshot Ammunition** (OW Shield of Humanity, p. 129): Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds.
+
 ## Flash Slug
 
 | Source | Page | Authority | Special | Wt | Availability |
@@ -783,6 +787,10 @@ _Source: OW Shield of Humanity, p. 129_
 Based on a similar concept to the explosive slug, the flash slug sends out a short pulse of blinding light and sparks, disorientating foes from afar. Hits from a flash slug do no damage, but cause everyone within 5 metres of the impact to Test for Blindness in the same way as a photon flash grenade. (see page 183 of the Only War Core Rulebook).
 
 _Source: OW Shield of Humanity, p. 129_
+
+### Category notes
+
+**Longshot Ammunition** (OW Shield of Humanity, p. 129): Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds.
 
 ### Table notes
 
@@ -923,6 +931,10 @@ The standard shell of the heavy mortar, the heavy frag shell lacks the punch of 
 
 _Source: OW Shield of Humanity, p. 130_
 
+### Category notes
+
+**Heavy Mortar Shells** (OW Shield of Humanity, p. 130): Only heavy mortars, such as the one found on page 127, can use the following shells.
+
 ## Heavy Lasgenerator
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
@@ -960,6 +972,10 @@ _No description in source._
 Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.
 
 _Source: OW Shield of Humanity, p. 130_
+
+### Category notes
+
+**Heavy Mortar Shells** (OW Shield of Humanity, p. 130): Only heavy mortars, such as the one found on page 127, can use the following shells.
 
 ## Heavy Multi-Lasgenerator
 
@@ -1159,6 +1175,10 @@ Much like the heavy frag shell, the infernus mortar shell lacks the punch of sta
 
 _Source: OW Shield of Humanity, p. 130_
 
+### Category notes
+
+**Heavy Mortar Shells** (OW Shield of Humanity, p. 130): Only heavy mortars, such as the one found on page 127, can use the following shells.
+
 ## Kraken Penetrator (0.75)
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
@@ -1254,6 +1274,10 @@ _No description in source._
 Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.
 
 _Source: OW Shield of Humanity, p. 130_
+
+### Category notes
+
+**Manticore Ammunition** (OW Shield of Humanity, p. 130): Manticores must have four of the same ammunition type chosen from the options below:
 
 ## Melta Canister
 
@@ -1501,6 +1525,10 @@ _Source: DW Rites of Battle, p. 141_
 Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.
 
 _Source: OW Shield of Humanity, p. 129_
+
+### Category notes
+
+**Longshot Ammunition** (OW Shield of Humanity, p. 129): Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds.
 
 ## Pistol Laspack
 
@@ -1863,6 +1891,10 @@ A shell unique to the griffon, the siege shell contains a specialised fuse that 
 
 _Source: OW Shield of Humanity, p. 130_
 
+### Category notes
+
+**Heavy Mortar Shells** (OW Shield of Humanity, p. 130): Only heavy mortars, such as the one found on page 127, can use the following shells.
+
 ### Table notes
 
 - † This ammunition has additional rules. See entry for details. (OW Shield of Humanity, p. 130)
@@ -1890,6 +1922,10 @@ _Source: DH2 Enemies Within, p. 48_
 Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the [Indirect](../qualities/indirect-quality.md) (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.
 
 _Source: OW Shield of Humanity, p. 130_
+
+### Category notes
+
+**Manticore Ammunition** (OW Shield of Humanity, p. 130): Manticores must have four of the same ammunition type chosen from the options below:
 
 ## Slug Rounds
 
@@ -1981,6 +2017,10 @@ _Source: DW Core Rulebook, p. 161_
 A slightly longer rocket that is gaining popularity among Spinward Front artillery crews stationed on worlds with heavy Ork populations, the Storm Eagle Rocket deploys multiple smaller warheads that lack the penetrative capabilities of the standard missiles but more than make up for it with their explosive yield. Once the final hit location for a Storm Eagle rocket is determined, the Guardsman that fired it should scatter 1d5 additional hits 2d10 metres away from the initial hit. Once the location of every hit has been determined resolve Damage as normal.
 
 _Source: OW Shield of Humanity, p. 130_
+
+### Category notes
+
+**Manticore Ammunition** (OW Shield of Humanity, p. 130): Manticores must have four of the same ammunition type chosen from the options below:
 
 ## Straight Bolt Pistol Magazine
 
@@ -2087,6 +2127,10 @@ _Source: RT Into the Storm, p. 129_
 Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the [Accurate](../qualities/accurate-quality.md) Quality.
 
 _Source: OW Shield of Humanity, p. 129_
+
+### Category notes
+
+**Longshot Ammunition** (OW Shield of Humanity, p. 129): Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds.
 
 ## Toxin-saturated Promethium
 
