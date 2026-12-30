@@ -41,9 +41,9 @@ No errata wait for these.
 |---|---|
 | DH1 | GM tools for step 8: daemon generator (Daemon Hunter p. 84-102); xenos generator (Game Master's Kit p. 23-29); advice on horror, minions and stronger adversaries (Creatures Anathema p. 135-145) |
 | RT | GM tools for step 8: xenos generator (Koronus Bestiary p. 127-145); Nemesis Path and running a criminal adventure (Hostile Acquisitions p. 96-102, 111-129); Treasures of the Expanse (Hostile Acquisitions p. 138-145); star system and starship encounter generators (Game Master's Kit p. 28-31); Game Master chapter (Core p. 287-293) |
-| DW | support assets (Rites of Battle p. 210-228); Heroic Legacies (The Emperor's Chosen p. 78-97); space hulk generator (Ark of Lost Souls p. 92-118); followers (First Founding p. 106-112); Massed Battles, further Horde rules (Mark of the Xenos p. 131-143) |
+| DW | GM tools for step 8: space hulk generator (Ark of Lost Souls p. 93-117); mission building blocks (Game Master's Kit p. 28-31); Game Master chapter (Core p. 265-277); salient and Dead Cabal campaigns (The Jericho Reach p. 34-54, 92-109, 152-168; The Outer Reach p. 39-47); Chapter campaigns and rivalries (First Founding p. 115-121; Honour the Chapter p. 139-145); local rules (The Achilus Assault p. 84, 107) |
 | BC | GM tools for step 8: launching a Black Crusade, with crusade map and turns (Tome of Decay p. 75-86); Game Master chapter (Core p. 262-270); heretical campaigns (Game Master's Kit p. 27-29, 32) |
-| OW | Mounts, new Orders (Hammer of the Emperor p. 106-112, 131-144; Shield of Humanity p. 101-123); formations (Enemies of the Imperium p. 126-137); vehicle squadrons (Core p. 381-384) |
+| OW | see docs/ONLY_WAR_LAYOUT.md (proposed, for review) |
 | DH2 | GM tools for step 8: sub-plots, Hereticus mysteries, themes and Subtlety (Enemies Within p. 134-138, 142-145); space travel, xenos remnants generator, Xenos adventures (Enemies Without p. 134-144); daemonic names, Warp Phenomena, Malleus adventures (Enemies Beyond p. 135-143); Nemeses (Game Master's Kit p. 26-32); encounters, managing investigations (Core p. 368-371); encounter and XP rules (Core p. 372-384) |
 
 Some of these sections are partly covered already, for example talents, powers and items that have their own pages.

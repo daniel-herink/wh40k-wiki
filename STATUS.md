@@ -8,7 +8,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
 - 6025 pages in entities/. Lint: 6025 pages checked, 0 problems.
-- Nothing is waiting for the user's review. Vehicles: done (pages, hull pages, rules).
+- Waiting for the user's review: docs/ONLY_WAR_LAYOUT.md. Vehicles: done (pages, hull pages, rules).
 
 ## Pages
 
