@@ -24,7 +24,8 @@ Proposal: a new folder `chapters/` with an index.
 - HtC p. 27-96: Blood Ravens, Red Scorpions, Marines Errant, Flesh Tearers, Crimson Fists, Howling Griffons, Novamarines, Raptors, Carcharodons.
 
 The Novamarines, Flesh Tearers and Crimson Fists have older, shorter rules in RoB (p. 57, 64, 68). These go on the same page as a separate section.
-The Curses of the six Core Chapters stay on `corruption-and-mutation/insanity.md` and their Pasts on `character-creation/character-creation-dw.md`; the Chapter pages link to them. The 15 other Curses are missing today and go on the Chapter pages. FF and HtC also have additional Pasts for the six Core Chapters (FF p. 46, 53, 66, 75; HtC p. 16, 26).
+All Primarch's Curses go on the Chapter pages: the 15 that are missing today, and the six of the Core Chapters, which move there from `corruption-and-mutation/insanity.md`. That page keeps the general rule (when a Curse sets in, and its levels) and gets a list of links to every Chapter's Curse.
+The Pasts are handled the same way: those of the six Core Chapters move from `character-creation/character-creation-dw.md` to the Chapter pages, together with the additional ones from FF and HtC (FF p. 46, 53, 66, 75; HtC p. 16, 26). The step in character creation stays and links to them.
 
 ## 2. Other new pages
 
