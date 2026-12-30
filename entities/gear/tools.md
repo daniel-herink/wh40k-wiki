@@ -15,6 +15,7 @@ sources:
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
+  - "dh2/dh2-enemies-without"
   - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
@@ -52,7 +53,7 @@ sources:
 | [Astartes Signum Link](#astartes-signum-link) | DW |
 | [Astartes Targeter](#astartes-targeter) | DW |
 | [Auspex](#auspex) | DW |
-| [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
+| [Auspex/Scanner](#auspexscanner) | DH1, DH2, RT, BC, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
 | [Auto-sense Goggles](#auto-sense-goggles) | DW |
 | [Beast Cage (Average)](#beast-cage-average) | RT |
@@ -102,16 +103,16 @@ sources:
 | [Firewater](#firewater) | RT |
 | [Flak Spray](#flak-spray) | RT |
 | [Flex Tent](#flex-tent) | RT |
-| [Flip-Belt](#flip-belt) | RT |
+| [Flip-Belt](#flip-belt) | DH2, RT |
 | [Forgery Kit](#forgery-kit) | DH1, BC |
 | [Fragment of the Tome of Ammicus Tole](#fragment-of-the-tome-of-ammicus-tole) | DH1 |
 | [Glidewing](#glidewing) | RT |
-| [Glow-Globe/Lamp](#glow-globe-lamp) | BC |
-| [Glow-globe/Lamp pack](#glow-globe-lamp-pack) | DH1, RT, OW |
-| [Glow-globe/Stablight](#glow-globe-stablight) | DH2 |
+| [Glow-Globe/Lamp](#glow-globelamp) | BC |
+| [Glow-globe/Lamp pack](#glow-globelamp-pack) | DH1, RT, OW |
+| [Glow-globe/Stablight](#glow-globestablight) | DH2 |
 | [Graffitio Paints](#graffitio-paints) | BC |
 | [Grapnel](#grapnel) | DH1, RT |
-| [Grapnel & Line](#grapnel-line) | DH2, BC, OW |
+| [Grapnel & Line](#grapnel--line) | DH2, BC, OW |
 | [Grapplehawk](#grapplehawk) | RT |
 | [Grav-flares](#grav-flares) | DW |
 | [Gravity Generator](#gravity-generator) | RT |
@@ -124,9 +125,9 @@ sources:
 | [Immateria Ward](#immateria-ward) | DH1 |
 | [Implant](#implant) | DH1 |
 | [Infiltriol Enamel](#infiltriol-enamel) | DW |
-| [Inhaler/Injector](#inhaler-injector) | DH2 |
+| [Inhaler/Injector](#inhalerinjector) | DH2 |
 | [Injector](#injector) | DH1, RT, DW, BC, OW |
-| [Lamp/Glow-globe](#lamp-glow-globe) | DW |
+| [Lamp/Glow-globe](#lampglow-globe) | DW |
 | [Lascutter](#lascutter) | DH1, DH2, BC, OW |
 | [Laud Hailer](#laud-hailer) | DH2, RT, BC, OW |
 | [Liber Heresius](#liber-heresius) | DH1, RT |
@@ -1332,6 +1333,7 @@ _Source: RT Into the Storm, p. 137_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT Into the Storm | 139 | official | 2 kg | Extremely Rare |
+| DH2 Enemies Without | 125 | official | — | Extremely Rare |
 | RT Eldar Character Guide | 54 | fan | 2 kg | Extremely Rare |
 
 ### Description
@@ -1341,6 +1343,12 @@ Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cu
 _Source: RT Into the Storm, p. 137_
 
 Same text in: RT Eldar Character Guide p. 52 (fan).
+
+#### Dark Heresy (2nd ed.)
+
+The flip belt, or geirgilath, allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll any failed [Dodge](../skills/dodge-skill.md) test (but cannot re-roll a failed re-roll, per page 22 of the Dark Heresy Core Rulebook) In addition, a character wearing a flip belt ignores the penalties for firing a heavy weapon without bracing.
+
+_Source: DH2 Enemies Without, p. 125_
 
 ## Forgery Kit
 

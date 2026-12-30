@@ -30,11 +30,11 @@ sources:
 | [Adeptus Astartes Bolt Casing](#adeptus-astartes-bolt-casing) | OW |
 | [Axe-Rake](#axe-rake) | DH1 |
 | [Backpack](#backpack) | DH1, DH2, RT, BC |
-| [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
+| [Barbed Ring/Venom Nail](#barbed-ringvenom-nail) | BC |
 | [Blast Goggles](#blast-goggles) | RT |
 | [Cameleoline Cloak](#cameleoline-cloak) | DH1, DH2, RT, DW, BC, OW |
 | [Charm](#charm) | DH1, RT, DW |
-| [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC, OW |
+| [Clip/Drop Harness](#clipdrop-harness) | DH1, DH2, BC, OW |
 | [Clothing](#clothing) | DH1, DH2 |
 | [Cognomen](#cognomen) | DH1 |
 | [Combat Vest](#combat-vest) | DH2 |
@@ -44,7 +44,7 @@ sources:
 | [Djesset Talisman](#djesset-talisman) | RT |
 | [Eos Star Amulet](#eos-star-amulet) | RT |
 | [Explosive collar](#explosive-collar) | DH1, DH2, OW |
-| [Explosive Collar & Controller](#explosive-collar-controller) | BC |
+| [Explosive Collar & Controller](#explosive-collar--controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, DH2, RT, BC, OW |
 | [Gloom Eyes](#gloom-eyes) | DH1 |
 | [Harlequin Mask](#harlequin-mask) | DH2 |
@@ -56,13 +56,13 @@ sources:
 | [Mirrorcloth](#mirrorcloth) | DH2 |
 | [Ocular Catechizer](#ocular-catechizer) | DH1 |
 | [Penthrift Dreadfuls](#penthrift-dreadfuls) | DH1 |
-| [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, DH2, RT, BC, OW |
+| [Photo-Visor/Contacts](#photo-visorcontacts) | DH1, DH2, RT, BC, OW |
 | [Port Lokhart Coveralls](#port-lokhart-coveralls) | DH2 |
 | [Preysense Goggles](#preysense-goggles) | DH2, RT, BC, OW |
 | [Rag-Robes](#rag-robes) | DH2 |
 | [Re-Breather](#re-breather) | DH1, DH2, RT, BC, OW |
 | [Recoil Glove](#recoil-glove) | DH1, DH2, RT, BC, OW |
-| [Respirator/Gas Mask](#respirator-gas-mask) | DH1, DH2, RT, BC, OW |
+| [Respirator/Gas Mask](#respiratorgas-mask) | DH1, DH2, RT, BC, OW |
 | [Rockhound Voidware Suit](#rockhound-voidware-suit) | RT |
 | [Salvation Auger (Basic)](#salvation-auger-basic) | DH1 |
 | [Salvation Auger (Superior)](#salvation-auger-superior) | DH1 |

@@ -3,7 +3,7 @@ title: "Measured Response"
 slug: measured-response
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -38,7 +38,7 @@ Some crew report that the ship’s auger arrays are unusually sensitive when sea
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), Void Shield, [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), Void Shield, [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

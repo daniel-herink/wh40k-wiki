@@ -3,7 +3,7 @@ title: "Nameless Saint"
 slug: nameless-saint
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Fairly new additions to Retaliator group, the Nameless Saint, Just Persecution a
 
 ## Essential Components
 
-[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

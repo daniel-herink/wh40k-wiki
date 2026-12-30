@@ -3,7 +3,7 @@ title: "Shield VII"
 slug: shield-vii
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Designed for system defence, monitors are slow and cumbersome, but well-armed an
 
 ## Essential Components
 
-[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Mark 1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Mark 1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

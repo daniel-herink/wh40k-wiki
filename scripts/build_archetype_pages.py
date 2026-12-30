@@ -20,7 +20,7 @@ from build_background_pages import linker, names  # noqa: E402
 from build_item_pages import not_official, slugify, source_label  # noqa: E402
 from build_origin_pages import front, join, load, spaced  # noqa: E402
 from build_talent_pages import key  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE, ERRATA, FOLDER = "bc-core-rulebook", "bc-errata-english-cs3-hq", "archetypes"
@@ -158,7 +158,7 @@ def main() -> int:
 
         title = f"{name} (BC)"
         out = front(title, slug(name), "bc-archetype", ["archetype"], ["bc"], [f"bc/{b} p{p}" for p in range(e["first"], e["last"] + 1)] + ([f"bc/{ERRATA}"] if e.get("errata") else []), today)
-        out += [f"# {title}", "", f"Black Crusade [archetype]({FOLDER}.md).", "", "## Rules", "", f"**Race:** {race} ([starting abilities]({FOLDER}.md#{slugify(race)}-starting-abilities))", ""]
+        out += [f"# {title}", "", f"Black Crusade [archetype]({FOLDER}.md).", "", "## Rules", "", f"**Race:** {race} ([starting abilities]({FOLDER}.md#{heading_anchor(race)}-starting-abilities))", ""]
         if b in advanced:
             out += [f"**Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created {race} character who has received an additional {int(advanced[b][race].replace(',', '')):,} experience points. The GM is advised to grant no additional starting experience.", ""]
         for h in FIELDS:

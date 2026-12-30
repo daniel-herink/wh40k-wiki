@@ -20,7 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key as plain_key, title as nice, whole_sentences  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 import familiar_rules  # noqa: E402
 from build_corruption_pages import between, by_starts, paragraphs as load  # noqa: E402
 from rule_links import talents_and_traits  # noqa: E402
@@ -426,7 +426,7 @@ def profiles(paras):
         cells[3] = ", ".join(t[:1].upper() + t[1:] for t in cells[3].split(", "))
         name = names[key(x[m.end():])]
         kind = f"Psychic {m[1].capitalize()}"
-        out.append((p, f"**{name}**{BOX} Range | Damage | Pen | Special |\n|---|---|---|---|---|\n| [{kind}]({ATTACK_PAGE}#{slugify(kind)}-dh2) | " + " | ".join(cells) + " |"))
+        out.append((p, f"**{name}**{BOX} Range | Damage | Pen | Special |\n|---|---|---|---|---|\n| [{kind}]({ATTACK_PAGE}#{heading_anchor(kind)}-dh2) | " + " | ".join(cells) + " |"))
         n += 3
     return out
 
@@ -878,7 +878,7 @@ def main() -> int:
             text, linked = [], a["slug"] not in ATTACK_RULES and a["line"] not in ("bc", "ow", "dh2")
             for t in a["text"]:
                 if not linked and BOX not in t and re.search(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", t):
-                    t = re.sub(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", lambda m: f"[{m[0]}]({ATTACK_PAGE}#{slugify(m[0])}-{a['line']})", t, count=1)
+                    t = re.sub(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", lambda m: f"[{m[0]}]({ATTACK_PAGE}#{heading_anchor(m[0])}-{a['line']})", t, count=1)
                     linked = True
                 text.append(t)
             out += spaced(text)

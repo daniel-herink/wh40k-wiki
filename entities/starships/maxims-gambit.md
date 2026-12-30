@@ -3,7 +3,7 @@ title: "Maxim’s Gambit"
 slug: maxims-gambit
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Abel’s vessel is small for its class but packs a fair punch none-the-less. It 
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

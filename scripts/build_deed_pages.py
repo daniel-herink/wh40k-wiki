@@ -16,7 +16,7 @@ from build_background_pages import linker, names  # noqa: E402
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
 from build_rules_pages import name_of  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 RITES = "dw-ritesofbattle"
 GROUPS = ["Chapter Deeds", "Campaign Deeds", "Valorous Deeds", "Speciality Deeds", "Deeds of Disdain"]
@@ -198,7 +198,7 @@ def main() -> int:
         raise SystemExit(f"no trappings found: {missing}")
     out = front("Chapter Trappings", "chapter-trappings", "gear-category", src, "gear, chapter-trapping")
     out += [*(y for x in intro[("dw-corerulebook", None)] for y in (x, "")), cite("dw-corerulebook", [170]), "", "| Chapter | Trappings |", "|---|---|"]
-    out += [f"| {c} | {', '.join(f'[{i['name']}](#{slugify(i['name'])})' for i in its)} |" for c, its in sorted(by.items())] + [""]
+    out += [f"| {c} | {', '.join(f'[{i['name']}](#{heading_anchor(i['name'])})' for i in its)} |" for c, its in sorted(by.items())] + [""]
     for c, its in sorted(by.items()):
         out += [f"## {c}", ""]
         for (b, ch), xs in intro.items():                    # rules of their own; "The following items are Chapter Trappings ..." is not one
@@ -248,14 +248,14 @@ def main() -> int:
             continue
         out += [f"{'##' if top else '###'} {n}", ""] if n not in ("Distinctions", "Example") else []
         out += ["**Example:** " + xs[0], "", *para(xs[1:])] if n == "Example" else para(xs)
-    out += ["| Mark | Group | Cost |", "|---|---|---|", *(f"| [{n}](#{slugify(n)}) | {g} | {c} xp |" for n, g, c, _ in marks), ""]
+    out += ["| Mark | Group | Cost |", "|---|---|---|", *(f"| [{n}](#{heading_anchor(n)}) | {g} | {c} xp |" for n, g, c, _ in marks), ""]
     lead = {n: xs for n, _, xs in rules}
     for g in ("Command Marks", "Combat Marks", "Determination Marks"):
         out += [f"## {g}", "", *para(lead[g])]
         for n, w, c, t in marks:
             out += [f"### {n}", "", f"**Cost:** {c} xp", "", t, ""] if w == g else []
     out += ["## Creating New Marks of Distinction", "", *para(lead["Creating New Marks of Distinction"]), "## Example Distinctions", "", *para(lead["Example Distinctions"])]
-    link = lambda v: re.sub("|".join(sorted((re.escape(m[0]) for m in marks), key=len, reverse=True)), lambda m: f"[{m[0]}](#{slugify(m[0])})", v)      # noqa: E731
+    link = lambda v: re.sub("|".join(sorted((re.escape(m[0]) for m in marks), key=len, reverse=True)), lambda m: f"[{m[0]}](#{heading_anchor(m[0])})", v)      # noqa: E731
     for n, t, need, c, ms in known:
         total = sum(m[2] for m in marks if re.search(re.escape(m[0]), ms))
         if total != int(c):
@@ -273,12 +273,12 @@ def main() -> int:
     for n, _, need, _, _ in known:
         c = re.search(r"member of the (.+?) Chapter", need)[1]
         f = f"mode-abilities/{slugify(c)}-solo-and-squad-mode-abilities-dw"
-        back[f] = "<br>".join(x for x in (back.get(f), f"**Distinction:** [{n}](../distinctions/distinctions.md#{slugify(n)})") if x)
+        back[f] = "<br>".join(x for x in (back.get(f), f"**Distinction:** [{n}](../distinctions/distinctions.md#{heading_anchor(n)})") if x)
     for c in by:
         f = f"mode-abilities/{slugify(c)}-solo-and-squad-mode-abilities-dw"
         if not (args.out / f"{f}.md").exists():
             raise SystemExit(f"no page for {c}")
-        back[f] = "<br>".join(x for x in (back.get(f), f"**Trappings:** [{c}](../chapter-trappings/chapter-trappings.md#{slugify(c)})") if x)
+        back[f] = "<br>".join(x for x in (back.get(f), f"**Trappings:** [{c}](../chapter-trappings/chapter-trappings.md#{heading_anchor(c)})") if x)
     (args.manifest.parent / "deed_links.json").write_text(json.dumps(back, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
     previous = snapshot([folder, trap, dist])

@@ -24,7 +24,7 @@ from build_background_pages import links as package_links  # noqa: E402
 from build_dh2_pages import option_links  # noqa: E402
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STAGES = ["Home World", "Birthright", "Lure of the Void", "Trials and Travails", "Motivation", "Career"]
@@ -302,7 +302,7 @@ def main() -> int:
                 parts[k].remove(x)
                 parts[h].append(x)
             find = lambda h: next((join(x) for k, x in parts.items() if key(k) == key(h)), None)      # noqa: E731, B023
-            anchor = f"{slug}.md#{slugify(v['name'] + ' ' + LINE_SHORT[line])}"
+            anchor = f"{slug}.md#{heading_anchor(v['name'] + ' ' + LINE_SHORT[line])}"
             local += [f"### {v['name']} ({LINE_SHORT[line]})", "", *([f"**Changes:** {v['changes']}", ""] if v.get("changes") else [])]
             if v.get("origin"):                              # a short text, then the rule
                 x = join([x for k in parts for x in parts[k]])
@@ -344,7 +344,7 @@ def main() -> int:
         out += ["## At a glance", "", "| Source | Page | " + " | ".join(cols) + " |", "|---|---|" + "---|" * len(cols)]
         out += [f"| {s} | {p[0]}{f'–{p[1]}' if p[1] != p[0] else ''} | " + " | ".join(md_cell(r.get(c, "")) for c in cols) + " |" for s, p, r in rows] + [""]
         if local:
-            names = [f"[{v['name']}](#{slugify(v['name'] + ' ' + LINE_SHORT[meta[v['book']]['line']])})" for v in sorted(w["local"], key=lambda v: LINE_ORDER.index(meta[v["book"]]["line"]))]
+            names = [f"[{v['name']}](#{heading_anchor(v['name'] + ' ' + LINE_SHORT[meta[v['book']]['line']])})" for v in sorted(w["local"], key=lambda v: LINE_ORDER.index(meta[v["book"]]["line"]))]
             out += ["Named worlds that change these rules: " + ", ".join(names) + ".", ""]
         if w.get("see"):
             out += ["See also: " + ", ".join(f"[{n}]({slugify(n)}.md)" for n in w["see"]) + ".", ""]
@@ -433,7 +433,7 @@ def main() -> int:
                 opts.append((h, m[2], re.sub(r" (Special): ", r"\n\n**\1:** ", m[3]), m[1]))
             costs[name] = [int(o[1]) for o in opts]
             out += ["Pick one of these options and pay its cost from your starting experience.", "", "| Option | XP cost |", "|---|---|"]
-            out += [f"| [{h}](#{slugify(h)}) | {xp} |" for h, xp, _, _ in opts] + [""]
+            out += [f"| [{h}](#{heading_anchor(h)}) | {xp} |" for h, xp, _, _ in opts] + [""]
             for h, xp, eff, text in opts:
                 out += [f"## {h}", "", f"**Cost:** {xp} xp", "", "**Effect:** " + "\n\n".join(link(x) for x in eff.split("\n\n")), "", text, ""]
             out += ["## Background", ""] + spaced(join(parts[""]))

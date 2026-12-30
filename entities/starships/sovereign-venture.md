@@ -3,7 +3,7 @@ title: "Sovereign Venture"
 slug: sovereign-venture
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -42,7 +42,7 @@ Under Stellan’s guidance, the cruiser was crafted into a veritable temple-fort
 
 ## Essential Components
 
-Hull, [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), Repulsor Void Shield Array, [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+Hull, [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), Repulsor Void Shield Array, [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

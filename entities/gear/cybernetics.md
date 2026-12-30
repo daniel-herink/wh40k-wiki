@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -63,7 +63,7 @@ sources:
 | [Bionic Arm](#bionic-arm) | DH1, DH2, DW, BC, OW |
 | [Bionic Heart](#bionic-heart) | DH2, RT, DW, OW |
 | [Bionic Legs](#bionic-legs) | DH2, OW |
-| [Bionic Legs/Locomotion](#bionic-legs-locomotion) | BC |
+| [Bionic Legs/Locomotion](#bionic-legslocomotion) | BC |
 | [Bionic Limb](#bionic-limb) | RT |
 | [Bionic Locomotion](#bionic-locomotion) | DH1, RT |
 | [Bionic Locomotion (Legs etc)](#bionic-locomotion-legs-etc) | DW |
@@ -110,7 +110,7 @@ sources:
 | [Mechanicus Assimilation](#mechanicus-assimilation) | BC |
 | [Mechatendril](#mechatendril) | BC |
 | [Medicae Mechadendrite](#medicae-mechadendrite) | DH1, RT, OW |
-| [Medicae/Torture Mechadendrite](#medicae-torture-mechadendrite) | BC |
+| [Medicae/Torture Mechadendrite](#medicaetorture-mechadendrite) | BC |
 | [Memorance Implant](#memorance-implant) | DH2, RT, OW |
 | [Mind Impulse Unit](#mind-impulse-unit) | DH1, DH2, RT, OW |
 | [Mind Impulse Unit (MIU)](#mind-impulse-unit-miu) | BC |

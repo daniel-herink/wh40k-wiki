@@ -118,5 +118,27 @@
   "category": "diseases",
   "heading": "mind-mould",
   "cells": {}
+ },
+ {
+  "name": "Flip-Belt",
+  "slug": "dh2-enemies-without",
+  "page": 125,
+  "category": "tools",
+  "heading": "Flip Belt",
+  "cells": {
+   "Availability": "Extremely Rare"
+  },
+  "add_to_item": true
+ },
+ {
+  "name": "Holo-Suit",
+  "slug": "dh2-enemies-without",
+  "page": 125,
+  "category": "other-gear",
+  "heading": "Holo-suit",
+  "cells": {
+   "Availability": "Extremely Rare"
+  },
+  "add_to_item": true
  }
 ]

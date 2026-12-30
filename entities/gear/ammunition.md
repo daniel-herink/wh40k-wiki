@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -41,7 +41,7 @@ sources:
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |
 | [Acid Shells](#acid-shells) | RT |
 | [Airtorch Canister](#airtorch-canister) | RT |
-| [Arrows/Quarrels](#arrows-quarrels) | DH1, RT, OW |
+| [Arrows/Quarrels](#arrowsquarrels) | DH1, RT, OW |
 | [Artillery](#artillery) | OW |
 | [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
 | [Belt Magazine Bulk-Hopper](#belt-magazine-bulk-hopper) | DH1 |
@@ -59,8 +59,8 @@ sources:
 | [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW |
 | [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW |
 | [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW |
-| [Dense Core Bolt (0.75)](#dense-core-bolt-0-75) | DH1 |
-| [Dense Core Bolt (1.00)](#dense-core-bolt-1-00) | DH1 |
+| [Dense Core Bolt (0.75)](#dense-core-bolt-075) | DH1 |
+| [Dense Core Bolt (1.00)](#dense-core-bolt-100) | DH1 |
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
 | [Dragonfire Shells](#dragonfire-shells) | DW |
 | [Drum Bolter Magazine](#drum-bolter-magazine) | DH1 |
@@ -72,7 +72,7 @@ sources:
 | [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1 |
 | [Exotic](#exotic) | DH1, RT, DW, OW |
 | [Expander Rounds](#expander-rounds) | DH2, RT, OW |
-| [Explosive Arrows/Quarrels](#explosive-arrows-quarrels) | DH2, RT, OW |
+| [Explosive Arrows/Quarrels](#explosive-arrowsquarrels) | DH2, RT, OW |
 | [Explosive Slug](#explosive-slug) | OW |
 | [Flash Slug](#flash-slug) | OW |
 | [Flechette Shells](#flechette-shells) | RT |
@@ -93,19 +93,19 @@ sources:
 | [Heavy Pistol Sabot Rack](#heavy-pistol-sabot-rack) | DH1 |
 | [Heavy Sabot Rack](#heavy-sabot-rack) | DH1 |
 | [Hellfire Bolts](#hellfire-bolts) | RT |
-| [Hellfire Round (0.75)](#hellfire-round-0-75) | DH1 |
-| [Hellfire Round (1.00)](#hellfire-round-1-00) | DH1 |
+| [Hellfire Round (0.75)](#hellfire-round-075) | DH1 |
+| [Hellfire Round (1.00)](#hellfire-round-100) | DH1 |
 | [Hellfire Rounds](#hellfire-rounds) | DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
 | [Hot-Shot Charge](#hot-shot-charge) | DH1 |
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Implosion Shells](#implosion-shells) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
-| [Inferno Round (0.75)](#inferno-round-0-75) | DH1 |
-| [Inferno Round (1.00)](#inferno-round-1-00) | DH1 |
+| [Inferno Round (0.75)](#inferno-round-075) | DH1 |
+| [Inferno Round (1.00)](#inferno-round-100) | DH1 |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
-| [Kraken Penetrator (0.75)](#kraken-penetrator-0-75) | DH1 |
-| [Kraken Penetrator (1.00)](#kraken-penetrator-1-00) | DH1 |
+| [Kraken Penetrator (0.75)](#kraken-penetrator-075) | DH1 |
+| [Kraken Penetrator (1.00)](#kraken-penetrator-100) | DH1 |
 | [Kraken Rounds](#kraken-rounds) | RT, DW |
 | [Lasgenerator (MP)](#lasgenerator-mp) | DH1 |
 | [Laspack](#laspack) | DH1 |
@@ -114,8 +114,8 @@ sources:
 | [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
 | [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW |
-| [Metal Storm Round (0.75)](#metal-storm-round-0-75) | DH1 |
-| [Metal Storm Round (1.00)](#metal-storm-round-1-00) | DH1 |
+| [Metal Storm Round (0.75)](#metal-storm-round-075) | DH1 |
+| [Metal Storm Round (1.00)](#metal-storm-round-100) | DH1 |
 | [Micro-blast Needles](#micro-blast-needles) | RT |
 | [Microburst Flask](#microburst-flask) | RT |
 | [Mini-Pistol Laspack](#mini-pistol-laspack) | DH1 |
@@ -160,8 +160,8 @@ sources:
 | [Slug Rounds](#slug-rounds) | DW |
 | [Snare Shells](#snare-shells) | RT |
 | [Solid Slugs](#solid-slugs) | RT, OW |
-| [Stalker Round (0.75)](#stalker-round-0-75) | DH1 |
-| [Stalker Round (1.00)](#stalker-round-1-00) | DH1 |
+| [Stalker Round (0.75)](#stalker-round-075) | DH1 |
+| [Stalker Round (1.00)](#stalker-round-100) | DH1 |
 | [Stalker Rounds](#stalker-rounds) | DW |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
 | [Straight Bolt Pistol Magazine](#straight-bolt-pistol-magazine) | DH1 |

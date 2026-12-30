@@ -3,7 +3,7 @@ title: "Colossus"
 slug: colossus
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Bastille runs his ship like a military vessel, his years of naval training keepi
 
 ## Essential Components
 
-[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Bridge of Antiquity](../starship-components/archeotech-components.md#bridge-of-antiquity), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Bridge of Antiquity](../starship-components/archeotech-components.md#bridge-of-antiquity), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

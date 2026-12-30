@@ -3,7 +3,7 @@ title: "The Hand of Redemption"
 slug: the-hand-of-redemption
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -43,11 +43,11 @@ This Lunar-class cruiser is an incredibly powerful warship, a testament to the m
 
 [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge)
 
-[M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer)
+[M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer)
 
 [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters)
 
-[M–201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[M–201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

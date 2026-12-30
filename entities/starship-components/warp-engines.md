@@ -3,7 +3,7 @@ title: "Warp Engines"
 slug: warp-engines
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -42,8 +42,8 @@ _Source: RT Hostile Acquisitions, p. 70_
 | [Strelov 2 Warp Engine](#strelov-2-warp-engine) | Light Cruisers, Cruisers | 12 | 12 | – | RT Core Rulebook, p. 202 |
 | [Markov 1 Warp Engine](#markov-1-warp-engine) | Transports, Raiders, Frigates | 12 | 12 | +1 | RT Into the Storm, p. 158 |
 | [Markov 2 Warp Engine](#markov-2-warp-engine) | Light Cruisers | 13 | 13 | +1 | RT Into the Storm, p. 158 |
-| [Miloslav H-616.b Warp Engine](#miloslav-h-616-b-warp-engine) | Light Cruisers, Cruisers | 10 | 12 | – | RT Battlefleet Koronus, p. 34 |
-| [Miloslav H-616.b Warp Engine](#miloslav-h-616-b-warp-engine) | Transports, Raiders, Frigates | 8 | 10 | – | RT Battlefleet Koronus, p. 34 |
+| [Miloslav H-616.b Warp Engine](#miloslav-h-616b-warp-engine) | Light Cruisers, Cruisers | 10 | 12 | – | RT Battlefleet Koronus, p. 34 |
+| [Miloslav H-616.b Warp Engine](#miloslav-h-616b-warp-engine) | Transports, Raiders, Frigates | 8 | 10 | – | RT Battlefleet Koronus, p. 34 |
 | [Albanov 1 Warp Engine](#albanov-1-warp-engine) | Transports, Raiders, Frigates | 10 | 11 | +1 | RT Hostile Acquisitions, p. 71 |
 | [Klenova Class M Warp Engine](#klenova-class-m-warp-engine) | Transports, Raiders, Frigates | 10 | 10 | – | RT Hostile Acquisitions, p. 71 |
 

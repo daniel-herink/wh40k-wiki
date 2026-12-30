@@ -3,7 +3,7 @@ title: "The Sirius"
 slug: the-sirius
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ The Sirius is a stalwart Lunar-class cruiser, and is armed with a diverse and th
 
 ## Essential Components
 
-[Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Stelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian Pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Stelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

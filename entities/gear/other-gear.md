@@ -119,8 +119,8 @@ sources:
 | [Borro's Final Sacrifice](#borros-final-sacrifice) | DW |
 | [Braid Cloak](#braid-cloak) | DH1 |
 | [Bypass Spike](#bypass-spike) | RT |
-| [C.A.T.](#c-a-t) | DH1 |
-| [C/C Node and MSSS](#c-c-node-and-msss) | RT |
+| [C.A.T.](#cat) | DH1 |
+| [C/C Node and MSSS](#cc-node-and-msss) | RT |
 | [Caged Songbird](#caged-songbird) | RT |
 | [Calligraphus Servitor](#calligraphus-servitor) | DH1 |
 | [Caltrop](#caltrop) | DH1 |
@@ -137,7 +137,7 @@ sources:
 | [Chronal Energizer](#chronal-energizer) | RT |
 | [Chronometron](#chronometron) | RT |
 | [Civilian Relief Rations](#civilian-relief-rations) | DH1 |
-| [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
+| [Clip Harness/Drop Harness](#clip-harnessdrop-harness) | RT |
 | [Clone Field](#clone-field) | DH2, RT |
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
@@ -149,7 +149,7 @@ sources:
 | [Combat Ration Pack](#combat-ration-pack) | DH1 |
 | [Combat Webbing Harness](#combat-webbing-harness) | BC |
 | [Command-Link Drone](#command-link-drone) | RT |
-| [Compass/Orienting Device](#compass-orienting-device) | DH1 |
+| [Compass/Orienting Device](#compassorienting-device) | DH1 |
 | [Confession](#confession) | DH1 |
 | [Confessions of Kobras Aquairre](#confessions-of-kobras-aquairre) | RT |
 | [Contego-pattern Bomb Disposal Servitor](#contego-pattern-bomb-disposal-servitor) | DH1 |
@@ -247,7 +247,7 @@ sources:
 | [Holo Visor](#holo-visor) | DH1 |
 | [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
-| [Holo-Suit](#holo-suit) | RT |
+| [Holo-Suit](#holo-suit) | DH2, RT |
 | [Horn of Chaos](#horn-of-chaos) | BC |
 | [Hostile Weather Gear](#hostile-weather-gear) | DH1 |
 | [Hot-shot Charge Pack](#hot-shot-charge-pack) | DH2, RT, BC, OW |
@@ -514,7 +514,7 @@ sources:
 | [Warp Jump Pack](#warp-jump-pack) | RT |
 | [Weapon Charm](#weapon-charm) | DW |
 | [Weapon Maintenance Kit](#weapon-maintenance-kit) | DH1 |
-| [Weapon/Gear Storage](#weapon-gear-storage) | DH1 |
+| [Weapon/Gear Storage](#weapongear-storage) | DH1 |
 | [Whistle](#whistle) | DH1 |
 | [Winged Jump Pack](#winged-jump-pack) | DW |
 | [Wings of Saronath](#wings-of-saronath) | DW |
@@ -3038,12 +3038,19 @@ _Source: DH1 The Inquisitor's Handbook, p. 148_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT Into the Storm | 141 | official | 2 kg | Extremely Rare |
+| DH2 Enemies Without | 125 | official | — | Extremely Rare |
 
 ### Description
 
 The so-called “Harlequin” Eldar use a variety of items to disorientate their opponents before bringing about their excruciating deaths. They wear little or no physical armour, instead relying on cowardly Holo-suits to project dozens of distorted illusions of their mocking image as they move. When they fall still, the suits rapidly activate mimicry cells so that the user appears to fade into the surrounding terrain. Holo-suits apply a -20 to all Ballistic and Weapon Skill Tests targeting the user. The user also gains +30 to [Concealment](../skills/concealment-skill.md) Tests if they are stationary, and attempts to target them with Ranged Weapons suffer an additional -20 penalty.
 
 _Source: RT Into the Storm, p. 141 (described under “Holo-suit”)_
+
+#### Dark Heresy (2nd ed.)
+
+The holo-suit generates a scintillating “domino field” (Eldar: dathedi), projecting multiple images of the user. This is treated as a Force Field with a protection rating of 35 that cannot be overloaded.
+
+_Source: DH2 Enemies Without, p. 125_
 
 ## Horn of Chaos
 

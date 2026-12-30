@@ -3,7 +3,7 @@ title: "Grace of Sopha"
 slug: grace-of-sopha
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ An ancient and battle scarred vessel that has seen a hard life and much hard fig
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Lathe Pattern Class 1 Drive](../starship-components/plasma-drives.md#lathe-pattern-class-1-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsman Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [R-50 Auspex Multi-band](../starship-components/auger-arrays.md#r-50-auspex-multi-band)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Lathe Pattern Class 1 Drive](../starship-components/plasma-drives.md#lathe-pattern-class-1-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsman Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [R-50 Auspex Multi-band](../starship-components/auger-arrays.md#r50-auspex-multi-band)
 
 ## Supplemental Components
 

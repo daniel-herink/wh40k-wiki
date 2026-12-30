@@ -3,7 +3,7 @@ title: "Aegis"
 slug: aegis
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -36,7 +36,7 @@ The Aegis is a Dauntless-class light cruiser currently under the command of Lord
 
 ### Essential Components
 
-[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-5-warcruiser-drive) (grants additional power), [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), Armoured Combat Bridge, M—1.r Life Sustainer, [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Mark 201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array).
+[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-45-warcruiser-drive) (grants additional power), [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), Armoured Combat Bridge, M—1.r Life Sustainer, [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Mark 201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array).
 
 ### Supplemental Components
 
@@ -75,7 +75,7 @@ Recently recalled from her quasi-exile at Damaris after thwarting a full-scale O
 
 ### Essential Components
 
-[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-5-warcruiser-drive) (grants additional power), [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), Armoured Combat Bridge, [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), Mark 210.b Augur Array.
+[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-45-warcruiser-drive) (grants additional power), [Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), Armoured Combat Bridge, [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), Mark 210.b Augur Array.
 
 ### Supplemental Components
 

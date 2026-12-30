@@ -3,7 +3,7 @@ title: "Infidel Class Raider"
 slug: infidel-class-raider
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -33,7 +33,7 @@ It is widely believed that the Infidel-class Raider was developed from stolen pl
 
 ## Essential Components
 
-[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), L-12.b Life Sustainer, [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array).
+[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), L-12.b Life Sustainer, [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array).
 
 ## Supplemental Components
 

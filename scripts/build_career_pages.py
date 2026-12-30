@@ -19,7 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import md_cell, slugify, source_label  # noqa: E402
 from build_talent_pages import key  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 DH1_XP = ["0–499", "500–999", "1,000–1,999", "2,000–2,999", "3,000–5,999", "6,000–7,999", "8,000–9,999", "10,000–14,999"]
 RT_XP = ["5,000–6,999", "7,000–9,999", "10,000–12,999", "13,000–16,999", "17,000–20,999", "21,000–24,999",
@@ -190,7 +190,7 @@ CERTIFIED = {"Command Link Drone": "Command-Link Drone", "Shield Drone": "MV-52 
 
 class Talents:
     def __init__(self, out):
-        self.gear = {key(h): f"gear/{f.name}#{slugify(h)}" for f in sorted((out / "gear").glob("*.md"))
+        self.gear = {key(h): f"gear/{f.name}#{heading_anchor(h)}" for f in sorted((out / "gear").glob("*.md"))
                      for h in re.findall(r"(?m)^## (.+)$", f.read_text())}
         self.gear |= {key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])): f"armour/{f.name}" for f in sorted((out / "armour").glob("*.md"))}
         self.at, self.missing = {}, {}

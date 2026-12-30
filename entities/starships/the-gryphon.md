@@ -3,7 +3,7 @@ title: "The Gryphon"
 slug: the-gryphon
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ The Gryphon is ancient and redoubtable ship, said to be constructed in the Jovia
 
 ## Essential Components
 
-[Saturine-pattern Class 4A “Ultra” Drive](../starship-components/plasma-drives.md#saturnine-pattern-class-4a-ultra-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Fleet Flag Bridge](../starship-components/ships-bridges.md#fleet-flag-bridge), [Vitae pattern life sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Saturine-pattern Class 4A “Ultra” Drive](../starship-components/plasma-drives.md#saturnine-pattern-class-4a-ultra-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Fleet Flag Bridge](../starship-components/ships-bridges.md#fleet-flag-bridge), [Vitae pattern life sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

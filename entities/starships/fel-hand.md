@@ -3,7 +3,7 @@ title: "Fel Hand"
 slug: fel-hand
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Though Fel’s vessel does not have the brute power of a larger ship, it combine
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Armoured Command Bridge](../starship-components/ships-bridges.md#armoured-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Armoured Command Bridge](../starship-components/ships-bridges.md#armoured-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

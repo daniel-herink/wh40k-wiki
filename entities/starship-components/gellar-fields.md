@@ -3,7 +3,7 @@ title: "Gellar Fields"
 slug: gellar-fields
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -39,7 +39,7 @@ _Source: RT Hostile Acquisitions, p. 71_
 | [Geller Field](#geller-field) | All Ships | 1 | 0 | – | RT Core Rulebook, p. 202 |
 | [Warpsbane Hull](#warpsbane-hull) | All Ships | 1 | 0 | +2 | RT Core Rulebook, p. 202 |
 | [Emergency Field](#emergency-field) | All Ships | 2 | 0 | – | RT Into the Storm, p. 158 |
-| [Belecane-pattern 90.r Gellar Field](#belecane-pattern-90-r-gellar-field) | All Ships | 1 | 0 | – | RT Battlefleet Koronus, p. 34 |
+| [Belecane-pattern 90.r Gellar Field](#belecane-pattern-90r-gellar-field) | All Ships | 1 | 0 | – | RT Battlefleet Koronus, p. 34 |
 | [Mezoa Geller Void Integrant](#mezoa-geller-void-integrant) | Transports, Raiders | 0 | 0 | – | RT Hostile Acquisitions, p. 71 |
 
 ## Geller Field

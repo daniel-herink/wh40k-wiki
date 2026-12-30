@@ -3,7 +3,7 @@ title: "Wolfpack Raider"
 slug: wolfpack-raider
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Pirates are known for using whatever vessels they can lay their hands on. If pos
 
 ## Essential Components
 
-[Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), Standard Bridge, [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M–100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), Standard Bridge, [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M–100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

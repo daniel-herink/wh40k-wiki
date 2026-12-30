@@ -3,7 +3,7 @@ title: "Promise of Sedition"
 slug: promise-of-sedition
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -33,7 +33,7 @@ Dating back to the early 33rd Millennium, the Promise of Sedition was once a pro
 
 ## Essential Components
 
-Saturnine Pattern Class 4 Drive, [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), Sacramentum Maleficus, [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Mark–201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+Saturnine Pattern Class 4 Drive, [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), Sacramentum Maleficus, [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Mark–201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

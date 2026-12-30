@@ -3,7 +3,7 @@ title: "Necessary Expenditure"
 slug: necessary-expenditure
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Necessary Expenditure is the rather tongue-in-cheek name of the richly appointed
 
 ## Essential Components
 
-[Modified Lathe Pattern Class 1 Drive](../starship-components/archeotech-components.md#modified-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), Void Shield Projectors, [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Commerce Bridge](../starship-components/ships-bridges.md#commerce-bridge), [Ancient Life Sustainer](../starship-components/archeotech-components.md#ancient-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [R-50 Auspex Multi-Band](../starship-components/auger-arrays.md#r-50-auspex-multi-band).
+[Modified Lathe Pattern Class 1 Drive](../starship-components/archeotech-components.md#modified-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), Void Shield Projectors, [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Commerce Bridge](../starship-components/ships-bridges.md#commerce-bridge), [Ancient Life Sustainer](../starship-components/archeotech-components.md#ancient-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [R-50 Auspex Multi-Band](../starship-components/auger-arrays.md#r50-auspex-multi-band).
 
 ## Supplemental Components
 

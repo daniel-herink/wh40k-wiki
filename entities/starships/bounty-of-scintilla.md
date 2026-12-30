@@ -3,7 +3,7 @@ title: "Bounty of Scintilla"
 slug: bounty-of-scintilla
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -36,7 +36,7 @@ Pirates soon learned to their misfortune that the Bounty of Scintilla was no mer
 
 ## Essential Components
 
-Hull, [Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Lathe Pattern Class 1 Drive](../starship-components/plasma-drives.md#lathe-pattern-class-1-drive), Void Shield, [Commerce Bridge](../starship-components/ships-bridges.md#commerce-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+Hull, [Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Lathe Pattern Class 1 Drive](../starship-components/plasma-drives.md#lathe-pattern-class-1-drive), Void Shield, [Commerce Bridge](../starship-components/ships-bridges.md#commerce-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

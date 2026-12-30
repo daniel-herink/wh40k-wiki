@@ -3,7 +3,7 @@ title: "Starweaver"
 slug: starweaver
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Starweaver is a heavily modified Tempest-class strike frigate currently serving 
 
 ## Essential Components
 
-[Lathe-pattern 2a Drive](../starship-components/plasma-drives.md#lathe-pattern-class-2a-sprint-trader-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae-pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array).
+[Lathe-pattern 2a Drive](../starship-components/plasma-drives.md#lathe-pattern-class-2a-sprint-trader-drive), [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae-pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array).
 
 ## Supplemental Components
 

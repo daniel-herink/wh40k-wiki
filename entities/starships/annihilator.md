@@ -3,7 +3,7 @@ title: "Annihilator"
 slug: annihilator
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Laid down at Orestes at the beginning of the Angevin Crusade as Kamala, Annihila
 
 ## Essential Components
 
-[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-5-warcruiser-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Deep Void Augur Array](../starship-components/auger-arrays.md#deep-void-auger-array).
+[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-45-warcruiser-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Deep Void Augur Array](../starship-components/auger-arrays.md#deep-void-auger-array).
 
 ## Supplemental Components
 

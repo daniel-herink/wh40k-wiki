@@ -3,7 +3,7 @@ title: "Plasma Drives"
 slug: plasma-drives
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -42,14 +42,14 @@ _Source: RT Hostile Acquisitions, p. 70_
 | [Jovian Pattern Class 2 Drive](#jovian-pattern-class-2-drive) | Raiders, Frigates | 45 generated | 10 | – | RT Core Rulebook, p. 202 |
 | [Jovian Pattern Class 3 Drive](#jovian-pattern-class-3-drive) | Light Cruisers | 60 generated | 12 | – | RT Core Rulebook, p. 202 |
 | [Jovian Pattern Class 4 Drive](#jovian-pattern-class-4-drive) | Cruisers | 75 generated | 14 | – | RT Core Rulebook, p. 202 |
-| [Jovian-pattern Class 4.5 “Warcruiser” Drive](#jovian-pattern-class-4-5-warcruiser-drive) | Light Cruisers | 65 generated | 14 | +2 | RT Into the Storm, p. 158 |
-| [Jovian-pattern Class 4.5 “Warcruiser” Drive](#jovian-pattern-class-4-5-warcruiser-drive) | Cruisers | 85 generated | 17 | +2 | RT Into the Storm, p. 158 |
+| [Jovian-pattern Class 4.5 “Warcruiser” Drive](#jovian-pattern-class-45-warcruiser-drive) | Light Cruisers | 65 generated | 14 | +2 | RT Into the Storm, p. 158 |
+| [Jovian-pattern Class 4.5 “Warcruiser” Drive](#jovian-pattern-class-45-warcruiser-drive) | Cruisers | 85 generated | 17 | +2 | RT Into the Storm, p. 158 |
 | [Lathe-pattern Class 2a “Sprint Trader” Drive](#lathe-pattern-class-2a-sprint-trader-drive) | Transports | 40 generated | 14 | +2 | RT Into the Storm, p. 158 |
 | [Lathe-pattern Class 2b “Escort” Drive](#lathe-pattern-class-2b-escort-drive) | Raiders, Frigates | 47 generated | 14 | +2 | RT Into the Storm, p. 158 |
-| [Jovian-pattern Class 8.1 Drive](#jovian-pattern-class-8-1-drive) | Frigates | 44 generated | 11 | +1 | RT Battlefleet Koronus, p. 34 |
-| [Jovian-pattern Class 8.2 Drive](#jovian-pattern-class-8-2-drive) | Light Cruisers | 59 generated | 13 | +1 | RT Battlefleet Koronus, p. 34 |
-| [Jovian-pattern Class 8.3 Drive](#jovian-pattern-class-8-3-drive) | Cruisers | 74 generated | 15 | +1 | RT Battlefleet Koronus, p. 34 |
-| [Jovian-pattern Class 8.4 Drive](#jovian-pattern-class-8-4-drive) | Grand Cruisers | 93 generated | 20 | +1 | RT Battlefleet Koronus, p. 34 |
+| [Jovian-pattern Class 8.1 Drive](#jovian-pattern-class-81-drive) | Frigates | 44 generated | 11 | +1 | RT Battlefleet Koronus, p. 34 |
+| [Jovian-pattern Class 8.2 Drive](#jovian-pattern-class-82-drive) | Light Cruisers | 59 generated | 13 | +1 | RT Battlefleet Koronus, p. 34 |
+| [Jovian-pattern Class 8.3 Drive](#jovian-pattern-class-83-drive) | Cruisers | 74 generated | 15 | +1 | RT Battlefleet Koronus, p. 34 |
+| [Jovian-pattern Class 8.4 Drive](#jovian-pattern-class-84-drive) | Grand Cruisers | 93 generated | 20 | +1 | RT Battlefleet Koronus, p. 34 |
 | [Mezoa-pattern Theta-7 Drive](#mezoa-pattern-theta-7-drive) | – | – | – | – | RT Battlefleet Koronus, p. 32 |
 | [Mezoa-pattern Theta-7 Drive](#mezoa-pattern-theta-7-drive) (errata)<!--corrected--> | **Transport** | **44** | **18** | **+1** | RT Battlefleet Koronus, p. 32 |
 | [Saturnine-pattern Class 4a “Ultra” Drive](#saturnine-pattern-class-4a-ultra-drive) | Battlecruisers | 90 generated | 14 | – | RT Battlefleet Koronus, p. 34 |

@@ -3,7 +3,7 @@ title: "Nihontu"
 slug: nihontu
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ A fearsome vessel equipped with banks of lance turrets and heavy armour, and the
 
 ## Essential Components
 
-[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 3 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-3-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 3 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-3-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

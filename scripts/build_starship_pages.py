@@ -19,7 +19,7 @@ import starship_vessels as ships  # noqa: E402
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_deed_pages import joined  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 SHORT = {"Speed": "Speed", "Manoeuvrability": "Man.", "Detection": "Det.", "Hull Integrity": "Hull Int.", "Armour": "Armour", "Turret Rating": "Turrets", "Space": "Space", "SP": "SP", "Weapon Capacity": "Weapon capacity"}
 SIZES = ["Dimensions", "Mass", "Crew", "Acceleration"]
@@ -77,7 +77,7 @@ def main() -> int:
             out += [f"- **{k}:** {v}" for k, v in zip(SIZES, h["size"]) if v] + [""]
             if h["rules"] or h.get("bare"):
                 out += [f"##{d} Special rules", "", *(y for k, v in h["rules"] for y in (f"**{k}:** {v}", ""))]
-                out += [f"- [{r}](starship-hulls.md#{slugify(r)})" for r in h.get("bare", [])] + [""]
+                out += [f"- [{r}](starship-hulls.md#{heading_anchor(r)})" for r in h.get("bare", [])] + [""]
             if h["text"]:
                 out += [f"##{d} Description", "", h["text"], ""]
             if slug == "lunar-class-cruiser":
@@ -100,7 +100,7 @@ def main() -> int:
             out += [*(y for x in xs for y in (x, "")), cite(b, [min(h["pages"][0] for hs in found.values() for h in hs if h["book"] == b and h["type"] == t)]), ""] if xs else []
         out += [row(cols), "|" + "---|" * len(cols), *(line(s, h) for s, hs in found.items() for h in hs if not h["fan"] and h["type"] == t), ""]
         if t == "Cruiser":
-            out += ["Variants of the Lunar class: " + ", ".join(f"[{n}](lunar-class-cruiser.md#{slugify(n)})" for n, _ in variants) + ".", ""]
+            out += ["Variants of the Lunar class: " + ", ".join(f"[{n}](lunar-class-cruiser.md#{heading_anchor(n)})" for n, _ in variants) + ".", ""]
     out += ["## Fan-made hulls", "", "_Fan-made material._", ""]
     for r in ("Eldar", "Dark Eldar", "Tau", "Necron"):
         out += [f"### {r}", "", row(["Hull", "Hull type", *cols[1:]]), "|" + "---|" * (len(cols) + 1)]
@@ -132,13 +132,13 @@ def main() -> int:
             out += [*(y for x in xs for y in (x, "")), cite(b, ps), ""]
         out += ["## Comparison", ""]
         if g == "Upgrades":
-            out += [row(["Component", "Rarity", "Source"]), "|---|---|---|", *(row([f"[{c['name']}](#{slugify(c['name'])})", c["rarity"], label(c["book"])]) for c in mine), ""]
+            out += [row(["Component", "Rarity", "Source"]), "|---|---|---|", *(row([f"[{c['name']}](#{heading_anchor(c['name'])})", c["rarity"], label(c["book"])]) for c in mine), ""]
         else:
             cols = ["Component", "Hull types", "Power", "Space", "SP", *(guns if armed else []), "Source"]
             out += [row(cols), "|" + "---|" * len(cols)]
             for c in mine:
                 for r in c["rows"] or [dict(hulls="–", power="–", space="–", sp="–", page=c["pages"][0])]:
-                    out.append(row([f"[{c['name']}](#{slugify(c['name'])})", r["hulls"], *(value(r[k]) for k in ("power", "space", "sp")), *(r.get("stats", ["–"] * 4) if armed else []), f"{label(c['book'])}, p. {r['page']}"]))
+                    out.append(row([f"[{c['name']}](#{heading_anchor(c['name'])})", r["hulls"], *(value(r[k]) for k in ("power", "space", "sp")), *(r.get("stats", ["–"] * 4) if armed else []), f"{label(c['book'])}, p. {r['page']}"]))
             out.append("")
         for c in mine:
             out += [f"## {c['name']}", ""]
@@ -164,12 +164,12 @@ def main() -> int:
         out += [f"## {head}", ""]
         for b, ps, xs in intros.get(head, []):
             out += [*(y for x in xs for y in (x, "")), cite(b, ps), ""]
-        out += [row(["Type", "Components"]), "|---|---|", *(row([f"[{t}]({s}.md)", ", ".join(f"[{c['name']}]({s}.md#{slugify(c['name'])})" for c in mine)]) for g, t, s, mine in listed if g in gs), ""]
+        out += [row(["Type", "Components"]), "|---|---|", *(row([f"[{t}]({s}.md)", ", ".join(f"[{c['name']}]({s}.md#{heading_anchor(c['name'])})" for c in mine)]) for g, t, s, mine in listed if g in gs), ""]
     pages[cfolder / "starship-components.md"] = out
 
     # Ready-made ships
     sfolder, fleet = args.out / "starships", {}
-    index = [(c["name"], f"../starship-components/{s}.md#{slugify(c['name'])}") for _, _, s, mine in listed for c in mine if c["group"] != "Upgrades"]
+    index = [(c["name"], f"../starship-components/{s}.md#{heading_anchor(c['name'])}") for _, _, s, mine in listed for c in mine if c["group"] != "Upgrades"]
     index += [(n, to) for (_, to), c in zip(list(index), [c for _, _, _, mine in listed for c in mine if c["group"] != "Upgrades"]) for n in {r["name"] for r in c["rows"]} - {c["name"]}]      # as the tables call them
     link, official = vp.linker(index), {s: hs[0]["name"] for s, hs in found.items() if not hs[0]["fan"]}
     for v in ships.vessels(text)[0]:

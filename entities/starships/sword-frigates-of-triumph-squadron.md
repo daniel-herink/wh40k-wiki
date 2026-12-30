@@ -3,7 +3,7 @@ title: "Sword Frigates of Triumph Squadron"
 slug: sword-frigates-of-triumph-squadron
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Sword-class frigates are similar to Lunar-class cruisers, in that both are the w
 
 ## Essential Components
 
-[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Stelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Stelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

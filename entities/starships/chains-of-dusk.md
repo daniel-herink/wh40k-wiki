@@ -3,7 +3,7 @@ title: "Chains of Dusk"
 slug: chains-of-dusk
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Krawkin’s ship is a light swift raider that suits his purposes well. Despite i
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsman Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsman Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

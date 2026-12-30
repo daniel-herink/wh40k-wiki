@@ -3,7 +3,7 @@ title: "Vengeful Martyr"
 slug: vengeful-martyr
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -34,7 +34,7 @@ The lead vessel of patrol group 686, the Vengeful Martyr is an ancient and rever
 
 ## Essential Components
 
-[Jovian Pattern Class 4.5 “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-5-warcruiser-drive), Strelov 2 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), Single Void Shield, [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian Pattern Class 4.5 “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-45-warcruiser-drive), Strelov 2 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), Single Void Shield, [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Mark 100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

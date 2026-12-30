@@ -3,7 +3,7 @@ title: "Slaughter Class Cruiser"
 slug: slaughter-class-cruiser
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -34,7 +34,7 @@ Amongst one of the fastest Imperial capital ships ever built, the Slaughter clas
 
 ## Essential Components
 
-Scartix Engine Coil Drive (grants the Scartix Coil bonus, see below), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array).
+Scartix Engine Coil Drive (grants the Scartix Coil bonus, see below), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed-crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array).
 
 ## Supplemental Components
 

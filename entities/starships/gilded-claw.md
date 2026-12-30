@@ -3,7 +3,7 @@ title: "Gilded Claw"
 slug: gilded-claw
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -37,7 +37,7 @@ As De’Soth becomes ever more embroiled in Modren’s schemes, the Rogue Trader
 
 ## Essential Components
 
-[Jovian-pattern Class 2 drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), Strelov 1 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), Pirate Bridge, L-12.b Life Sustainer, Pirate Quarters, [M-100 Augur Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Jovian-pattern Class 2 drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), Strelov 1 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), Pirate Bridge, L-12.b Life Sustainer, Pirate Quarters, [M-100 Augur Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

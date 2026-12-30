@@ -88,7 +88,7 @@ sources:
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
-| [Mag-lock Holster/Scabbard](#mag-lock-holster-scabbard) | BC |
+| [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard) | BC |
 | [Maglev Impeller](#maglev-impeller) | RT |
 | [Manual Operation](#manual-operation) | DH1 |
 | [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW |
@@ -132,7 +132,7 @@ sources:
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Trigger Adjustment](#trigger-adjustment) | DH1 |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
-| [Tripod/Bipod](#tripod-bipod) | DH2 |
+| [Tripod/Bipod](#tripodbipod) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
 | [Venom Drip](#venom-drip) | BC |

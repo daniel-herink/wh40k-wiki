@@ -3,7 +3,7 @@ title: "Life Sustainers"
 slug: life-sustainers
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -31,8 +31,8 @@ _Source: RT Hostile Acquisitions, p. 71_
 
 | Component | Hull types | Power | Space | SP | Source |
 |---|---|---|---|---|---|
-| [Mark 1.r Life Sustainer](#mark-1-r-life-sustainer) | Transports, Raiders, Frigates | 3 | 1 | – | RT Core Rulebook, p. 202 |
-| [Mark 1.r Life Sustainer](#mark-1-r-life-sustainer) | Light Cruisers, Cruisers | 4 | 2 | – | RT Core Rulebook, p. 202 |
+| [Mark 1.r Life Sustainer](#mark-1r-life-sustainer) | Transports, Raiders, Frigates | 3 | 1 | – | RT Core Rulebook, p. 202 |
+| [Mark 1.r Life Sustainer](#mark-1r-life-sustainer) | Light Cruisers, Cruisers | 4 | 2 | – | RT Core Rulebook, p. 202 |
 | [Vitae Pattern Life Sustainer](#vitae-pattern-life-sustainer) | Transports, Raiders, Frigates | 4 | 2 | – | RT Core Rulebook, p. 202 |
 | [Vitae Pattern Life Sustainer](#vitae-pattern-life-sustainer) | Light Cruisers, Cruisers | 5 | 3 | – | RT Core Rulebook, p. 202 |
 | [Clemency-pattern Life Sustainer](#clemency-pattern-life-sustainer) | Transports, Raiders, Frigates | 4 | 4 | – | RT Battlefleet Koronus, p. 34 |

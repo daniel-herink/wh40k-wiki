@@ -17,7 +17,7 @@ from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
 from build_rules_pages import QUOTE, md, name_of  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
-from page_io import write_page  # noqa: E402
+from page_io import heading_anchor, write_page  # noqa: E402
 
 BOOK = "dw-ritesofbattle"
 TABLES = Path(__file__).resolve().parent.parent / "data/chapter_tables.json"
@@ -272,7 +272,7 @@ def main() -> int:
             raise SystemExit(f"{slug}: headings twice: {[h for h in heads if heads.count(h) > 1]}")
         intro = ["See also: [Character Creation (DW)](character-creation-dw.md), [Demeanours (DW)](demeanours-dw.md), " + ("[Chapter Creation (DW)](chapter-creation-dw.md)" if slug.startswith("trials") else "[Trials of the Aspirant (DW)](trials-of-the-aspirant-dw.md)") + ".", ""]
         if slug.startswith("chapter"):
-            intro += ["**Sections:** " + " · ".join(f"[{t}](#{slugify(t)})" for t in main_), ""]
+            intro += ["**Sections:** " + " · ".join(f"[{t}](#{heading_anchor(t)})" for t in main_), ""]
         text = "\n".join(["---", f'title: "{title}"', f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", "lines: [dw]", "tags: [rules, character-creation, line-dw]", "sources:",
                           *(f'  - "dw/{BOOK} p{p}"' for p in pages), "---", "", f"# {title}", "", *intro, *body])
         if args.check:

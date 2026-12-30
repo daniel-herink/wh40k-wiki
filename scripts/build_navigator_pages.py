@@ -17,7 +17,7 @@ from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
 from build_rules_pages import QUOTE, md, name_of, sq  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
-from page_io import write_page  # noqa: E402
+from page_io import heading_anchor, write_page  # noqa: E402
 
 CR, IS, NP = BOOKS = ["rt-corerulebook", "rt-intothestorm", "rt-the-navis-primer"]
 RANGES = {CR: [(175, 187)], IS: [(190, 193)], NP: [(12, 25), (27, 36), (39, 42), (89, 92)]}
@@ -321,14 +321,14 @@ def main() -> int:
                 seen += [(book, p) for p in run]
                 run = []
         if slug == "navigator-powers":
-            rows = [[f"[{n}](#{slugify(n)})", label[b], str(parts[b, sq(n)][0])] for b, ns in ((CR, CORE), (IS, STORM), (NP, PRIMER)) for n in ns]
+            rows = [[f"[{n}](#{heading_anchor(n)})", label[b], str(parts[b, sq(n)][0])] for b, ns in ((CR, CORE), (IS, STORM), (NP, PRIMER)) for n in ns]
             body = md(["Power", "Source", "Page"], sorted(rows)) + [""] + body
         if slug == "navigator-houses":
             rows = []
             for h in HOUSES:
                 text = " ".join(x for _, x in parts[NP, sq(f"Creating a House {h} Navigator")][2])
                 kind = re.search(r"using the rules for (\w+) Houses", text)[1]
-                rows.append([f"[House {h}](#{slugify('House ' + h)})", f"[{kind}](#{kind.lower()}-houses)"])
+                rows.append([f"[House {h}](#{heading_anchor('House ' + h)})", f"[{kind}](#{kind.lower()}-houses)"])
             body = ["The character options of a House of the Koronus Expanse come on top of the rules for its lineage:", "", *md(["House", "Lineage"], rows), ""] + body
         if slug == "astropathic-dedications":
             body = ["Options for an [Astropath](../careers/astropath-transcendent-rt.md) at character creation, one at most.", ""] + body

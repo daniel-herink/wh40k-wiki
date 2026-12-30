@@ -16,6 +16,12 @@ import quality_links  # noqa: E402
 import rule_links  # noqa: E402
 import skill_links  # noqa: E402
 
+
+def heading_anchor(heading: str) -> str:
+    """The anchor a Markdown viewer gives a heading: punctuation goes without a trace ("Auspex/Scanner" -> auspexscanner), a space becomes a hyphen. Not the slug of a file name."""
+    return re.sub(r"[^\w\- ]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", heading).strip().lower()).replace(" ", "-")
+
+
 DATE_RE = re.compile(r"^(created|updated): (\S+)$", re.M)
 
 

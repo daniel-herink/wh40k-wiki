@@ -3,7 +3,7 @@ title: "Adeptus Mechanicus Probe"
 slug: adeptus-mechanicus-probe
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ The Adeptus Mechanicus probe is a strange spherical vessel. It seems to have no 
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [M-201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

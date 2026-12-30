@@ -3,7 +3,7 @@ title: "Forge World"
 slug: forge-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -40,7 +40,7 @@ sources:
 | OW Hammer of the Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | 4 | — |
 | DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | — | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | Intelligence |
 
-Named worlds that change these rules: [Lathe-Hadd](#lathe-hadd-dh1), [Lathe-Hesh](#lathe-hesh-dh1), [Lathe-Het](#lathe-het-dh1), [Belecane](#belecane-dh1), [Cyclopea](#cyclopea-dh1), [Explorator Fleet](#explorator-fleet-dh1), [Idumea](#idumea-dh1), [Mechanicum Research Station](#mechanicum-research-station-dh1), [Omnicron 71-DX](#omnicron-71-dx-dh1), [Opus Macharius](#opus-macharius-dh1), [Perinetus](#perinetus-dh1), [Ryboth](#ryboth-dh1), [Skorgulian](#skorgulian-dh1), [Synford](#synford-dh1), [Synford II](#synford-ii-dh1), [Turanshush](#turanshush-dh1), [Uziel/Heterodyne Station](#uziel-heterodyne-station-dh1), [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
+Named worlds that change these rules: [Lathe-Hadd](#lathe-hadd-dh1), [Lathe-Hesh](#lathe-hesh-dh1), [Lathe-Het](#lathe-het-dh1), [Belecane](#belecane-dh1), [Cyclopea](#cyclopea-dh1), [Explorator Fleet](#explorator-fleet-dh1), [Idumea](#idumea-dh1), [Mechanicum Research Station](#mechanicum-research-station-dh1), [Omnicron 71-DX](#omnicron-71-dx-dh1), [Opus Macharius](#opus-macharius-dh1), [Perinetus](#perinetus-dh1), [Ryboth](#ryboth-dh1), [Skorgulian](#skorgulian-dh1), [Synford](#synford-dh1), [Synford II](#synford-ii-dh1), [Turanshush](#turanshush-dh1), [Uziel/Heterodyne Station](#uzielheterodyne-station-dh1), [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
 
 See also: [Lathe Worlds](lathe-worlds.md).
 

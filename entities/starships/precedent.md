@@ -3,7 +3,7 @@ title: "Precedent"
 slug: precedent
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -34,7 +34,7 @@ Swift enough to keep pace with smaller, lighter raiders, and nimble through the 
 
 ## Essential Components
 
-[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Markov 1 Warp Engine](../starship-components/warp-engines.md#markov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Mark 201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Jovian Pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Markov 1 Warp Engine](../starship-components/warp-engines.md#markov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Pressed Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Mark 201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

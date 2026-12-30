@@ -3,7 +3,7 @@ title: "System Ship"
 slug: system-ship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -37,11 +37,11 @@ Class D Plasma Drive
 
 [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array)
 
-[Mark 1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer)
+[Mark 1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer)
 
 [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters)
 
-[M–100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[M–100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

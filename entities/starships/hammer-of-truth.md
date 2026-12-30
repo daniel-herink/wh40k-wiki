@@ -3,7 +3,7 @@ title: "Hammer of Truth"
 slug: hammer-of-truth
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Djanko’s ship is as unsophisticated as he is. Once a swift Dauntless class cru
 
 ## Essential Components
 
-[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 3 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-3-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Armoured Command Bridge](../starship-components/ships-bridges.md#armoured-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark-100-auger-array)
+[Strelov 2 Warp Engines](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Jovian Pattern Class 3 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-3-drive), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Armoured Command Bridge](../starship-components/ships-bridges.md#armoured-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Pressed-Crew Quarters](../starship-components/crew-quarters.md#pressed-crew-quarters), [M-100 Auger Array](../starship-components/auger-arrays.md#mark100-auger-array)
 
 ## Supplemental Components
 

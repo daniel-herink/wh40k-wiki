@@ -3,7 +3,7 @@ title: "Bansidhe"
 slug: bansidhe
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ The Bansidhe is an ancient vessel, a Lunar-class cruiser that has served the Imp
 
 ## Essential Components
 
-[Jovian-pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Warpsbane Hull](../starship-components/gellar-fields.md#warpsbane-hull), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters)*, [R-50 Auspex Multi-band](../starship-components/auger-arrays.md#r-50-auspex-multi-band).
+[Jovian-pattern Class 4 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-drive), [Strelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Warpsbane Hull](../starship-components/gellar-fields.md#warpsbane-hull), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Ship Master’s Bridge](../starship-components/ships-bridges.md#ship-masters-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters)*, [R-50 Auspex Multi-band](../starship-components/auger-arrays.md#r50-auspex-multi-band).
 
 ## Supplemental Components
 

@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify  # noqa: E402
 from build_item_pages import source_label as book_label  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 import vehicle_rules  # noqa: E402
 from vehicle_profile import missing, parse, weapons  # noqa: E402
 
@@ -435,7 +435,7 @@ def shared_rules(done, general):
 
 def upgrade_links(path):
     """{(game line, name): link} from the page of vehicle upgrades (build_item_pages.py)."""
-    return {(m[2], m[1].removesuffix(" (Vehicle)")): f"../gear/{path.name}#{slugify(m[1])}" for x in re.split(r"(?m)^(?=## )", path.read_text())[1:] if (m := re.match(r"## (.+)\n[\s\S]*?\n\|---.*\n\| (\w+) ", x))}
+    return {(m[2], m[1].removesuffix(" (Vehicle)")): f"../gear/{path.name}#{heading_anchor(m[1])}" for x in re.split(r"(?m)^(?=## )", path.read_text())[1:] if (m := re.match(r"## (.+)\n[\s\S]*?\n\|---.*\n\| (\w+) ", x))}
 
 
 SEE = "**See also:** "

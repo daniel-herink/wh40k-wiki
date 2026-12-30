@@ -25,7 +25,7 @@ import creature_categories  # noqa: E402
 import familiar_rules  # noqa: E402
 import dh2_creatures  # noqa: E402
 from creature_profile import assemble, parse, split_rows  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER = "creatures"
@@ -603,7 +603,7 @@ def cybernetics():
     for x in re.split(r"(?m)^## ", (ROOT / "entities/gear/cybernetics.md").read_text())[1:]:
         name = x.split("\n")[0].strip()
         for n in (name, name + "s"):
-            out.setdefault(n, (f"gear/cybernetics.md#{slugify(name)}", {y.lower() for y in re.findall(r"(?m)^\| (DH1|DH2|RT|DW|BC|OW) ", x)}))
+            out.setdefault(n, (f"gear/cybernetics.md#{heading_anchor(name)}", {y.lower() for y in re.findall(r"(?m)^\| (DH1|DH2|RT|DW|BC|OW) ", x)}))
     return out
 
 

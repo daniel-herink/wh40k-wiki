@@ -3,7 +3,7 @@ title: "Auger Arrays"
 slug: auger-arrays
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -31,9 +31,9 @@ _Source: RT Hostile Acquisitions, p. 72_
 
 | Component | Hull types | Power | Space | SP | Source |
 |---|---|---|---|---|---|
-| [Mark–100 Auger Array](#mark-100-auger-array) | All Ships | 3 | 0 | – | RT Core Rulebook, p. 202 |
-| [Mark–201.b Auger Array](#mark-201-b-auger-array) | All Ships | 5 | 0 | – | RT Core Rulebook, p. 202 |
-| [R–50 Auspex Multi-band](#r-50-auspex-multi-band) | All Ships | 4 | 0 | – | RT Core Rulebook, p. 202 |
+| [Mark–100 Auger Array](#mark100-auger-array) | All Ships | 3 | 0 | – | RT Core Rulebook, p. 202 |
+| [Mark–201.b Auger Array](#mark201b-auger-array) | All Ships | 5 | 0 | – | RT Core Rulebook, p. 202 |
+| [R–50 Auspex Multi-band](#r50-auspex-multi-band) | All Ships | 4 | 0 | – | RT Core Rulebook, p. 202 |
 | [Deep Void Auger Array](#deep-void-auger-array) | All Ships | 7 | 0 | +1 | RT Core Rulebook, p. 202 |
 | [BG-15 Assault Scanners](#bg-15-assault-scanners) | All Ships | 5 | 0 | – | RT Battlefleet Koronus, p. 34 |
 | [X-470 Ultimo Array](#x-470-ultimo-array) | All Ships | 6 | 0 | – | RT Battlefleet Koronus, p. 34 |

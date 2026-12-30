@@ -3,7 +3,7 @@ title: "Sacrament of Judgement"
 slug: sacrament-of-judgement
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -37,7 +37,7 @@ Thus, while light cruisers such as the Dauntless tend to operate in fleet action
 
 ## Essential Components
 
-[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-4-5-warcruiser-drive), [Stelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters), [Mark 201.b Auger Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Jovian-pattern “Warcruiser” Drive](../starship-components/plasma-drives.md#jovian-pattern-class-45-warcruiser-drive), [Stelov 2 Warp Engine](../starship-components/warp-engines.md#strelov-2-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Clan-kin Quarters](../starship-components/crew-quarters.md#clan-kin-quarters), [Mark 201.b Auger Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

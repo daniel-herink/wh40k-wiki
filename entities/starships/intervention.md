@@ -3,7 +3,7 @@ title: "Intervention"
 slug: intervention
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Pried from the grasp of a space hulk, this ship is a relic of an earlier time. N
 
 ## Essential Components
 
-Jovian Pattern ‘Warcruiser’ Drive, Strelov 2 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), Single Void Shield, [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Mark 201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+Jovian Pattern ‘Warcruiser’ Drive, Strelov 2 Warp Drive, [Gellar Field](../starship-components/gellar-fields.md#geller-field), Single Void Shield, [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [Vitae Pattern Life Sustainer](../starship-components/life-sustainers.md#vitae-pattern-life-sustainer), [Voidmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [Mark 201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

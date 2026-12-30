@@ -3,7 +3,7 @@ title: "The Cerberus"
 slug: the-cerberus
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -34,7 +34,7 @@ The first ship in Sarvus Trask’s fleet and the ancestral flagship of his dynst
 
 ## Essential Components
 
-Jovian Pattern Class 2 Plasma Drive, [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+Jovian Pattern Class 2 Plasma Drive, [Strelov 1 Warp Engine](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Single Void Shield Array](../starship-components/void-shields.md#single-void-shield-array), [Combat Bridge](../starship-components/ships-bridges.md#combat-bridge), [M-1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M-201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

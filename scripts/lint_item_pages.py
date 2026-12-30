@@ -2,7 +2,7 @@
 """lint_item_pages.py — Structural checks over generated item / gear-category pages.
 
   1. Frontmatter parses as YAML and has title, slug, type, sources, lines
-  2. Every in-page anchor link [x](#anchor) resolves to a heading on that page
+  2. Every link resolves to a page, and its #anchor to a heading there, by the rule of the Markdown viewers
   3. Every stats table has at least one data row, and rows have the header's column count
   4. No extraction junk in descriptions: "Table N–M:", "Chapter X:", control chars, split ligatures
   5. Slugs are unique across entities/
@@ -21,6 +21,8 @@ from pathlib import Path
 
 import yaml
 
+from page_io import heading_anchor
+
 # pages of rules in folders of items: their text names tables and chapters
 RULE_PAGES = {"skills/crafting.md", "skills/using-skills.md", "talents/using-talents.md", "armour/using-armour.md", "vehicle-rules/mounts-and-mounted-combat.md", "weapons/using-weapons.md", "force-fields/using-force-fields.md", "traits/using-traits.md", "gear/services.md"}
 JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\bper)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)(?<!\bUse)(?<!\busing)(?<!\bwith)(?<!\bexhaustive list,)(?<!\btrying to discern;)(?<!\bextend its range\.)(?<!\bmodify appropriately\.)(?<!\ba look at)(?<!\bon table)(?<!: Under)(?<!the GM refers)\s\bTable \d+\s*[–—-]\s*\d+:(?![^.|]{3,110}?(?:\(see |,? (?:on )?page \d))"), "table caption"),  # not cross-refs
@@ -32,8 +34,14 @@ JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\
         (re.compile(r"\b(frie|fgiht|fniely|confnied|f leet|fi led)\b"), "ligature damage")]
 
 
-def anchor(h: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", h.lower().replace("'", "").replace("’", "")).strip("-")
+def anchors(text: str) -> set[str]:
+    """All anchors of a page; a repeated heading gets -1, -2 ..."""
+    seen, out = Counter(), set()
+    for h in re.findall(r"^#{1,6} (.+)$", text, re.M):
+        a = heading_anchor(h)
+        out.add(f"{a}-{seen[a]}" if seen[a] else a)
+        seen[a] += 1
+    return out
 
 
 def main() -> int:
@@ -41,7 +49,7 @@ def main() -> int:
     ap.add_argument("--entities", type=Path, required=True)
     ap.add_argument("--bleed-report", type=Path, default=Path("logs/description_bleed_review.txt"))
     args = ap.parse_args()
-    problems, slugs, n = [], Counter(), 0
+    problems, slugs, n, heads = [], Counter(), 0, {}
     for f in sorted(args.entities.rglob("*.md")):
         n += 1
         t = f.read_text()
@@ -59,10 +67,15 @@ def main() -> int:
             if not fm.get(k):
                 problems.append(f"{rel}: missing frontmatter {k}")
         slugs[fm.get("slug")] += 1
-        heads = {anchor(h) for h in re.findall(r"^#{1,6} (.+)$", t, re.M)}
-        for a in re.findall(r"\]\(#([^)]+)\)", t):
-            if a not in heads:
-                problems.append(f"{rel}: anchor #{a} has no heading")
+        for to, a in re.findall(r"\]\((?!https?:)([^)#\s]*)(?:#([^)\s]+))?\)", t):
+            there = (f.parent / to).resolve() if to else f.resolve()
+            if not there.exists():
+                problems.append(f"{rel}: link to a missing page: {to}")
+            elif a and there.suffix == ".md":
+                if there not in heads:
+                    heads[there] = anchors(there.read_text())
+                if a not in heads[there]:
+                    problems.append(f"{rel}: {to}#{a}: no such heading")
         for tbl in re.findall(r"((?:^\|.*\|\n)+)", t, re.M):
             rows = tbl.strip("\n").split("\n")
             if len(rows) < 3:

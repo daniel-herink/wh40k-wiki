@@ -3,7 +3,7 @@ title: "Freedom’s Price"
 slug: freedoms-price
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -33,7 +33,7 @@ Recently purchased by House Feckward, Freedom’s Price is a Dauntless-class lig
 
 ## Essential Components
 
-[Jovian-pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M–201.b Augur Array](../starship-components/auger-arrays.md#mark-201-b-auger-array)
+[Jovian-pattern Class 2 Drive](../starship-components/plasma-drives.md#jovian-pattern-class-2-drive), [Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Gellar Field](../starship-components/gellar-fields.md#geller-field), [Multiple Void Shield Array](../starship-components/void-shields.md#multiple-void-shield-array), [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), [M–201.b Augur Array](../starship-components/auger-arrays.md#mark201b-auger-array)
 
 ## Supplemental Components
 

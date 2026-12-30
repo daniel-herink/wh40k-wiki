@@ -3,7 +3,7 @@ title: "Sabre"
 slug: sabre-starship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -34,7 +34,7 @@ The Sabre, a Firestorm-class frigate, was originally built and commissioned far 
 
 ## Essential Components
 
-[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Modified Jovian Pattern Class 2 Drive](../starship-components/archeotech-components.md#modified-drive), Void Shield, [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1-r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), R–50 Multi-band Auspex
+[Strelov 1 Warp Engines](../starship-components/warp-engines.md#strelov-1-warp-engine), [Geller Field](../starship-components/gellar-fields.md#geller-field), [Modified Jovian Pattern Class 2 Drive](../starship-components/archeotech-components.md#modified-drive), Void Shield, [Command Bridge](../starship-components/ships-bridges.md#command-bridge), [M–1.r Life Sustainer](../starship-components/life-sustainers.md#mark-1r-life-sustainer), [Voidsmen Quarters](../starship-components/crew-quarters.md#voidsmen-quarters), R–50 Multi-band Auspex
 
 ## Supplemental Components
 

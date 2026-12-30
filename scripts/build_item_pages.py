@@ -42,7 +42,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from link_descriptions import block_starting, text_between, text_under  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, snapshot, write_page  # noqa: E402
 
 LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
 LINE_NAMES = {"dh1": "Dark Heresy (1st ed.)", "dh2": "Dark Heresy (2nd ed.)", "rt": "Rogue Trader",
@@ -538,7 +538,7 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
         pass
     elif seen_text and all(a["desc"] in seen_text for a in with_text):
         first = seen_text[with_text[0]["desc"]]
-        out += [f"{level} Description", "", f"Same text as [{first}](#{slugify(first)}).", ""]
+        out += [f"{level} Description", "", f"Same text as [{first}](#{heading_anchor(first)}).", ""]
     elif not with_text:
         out += [f"{level} Description", "", "_No description in source._", ""]
     else:
@@ -667,7 +667,7 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
     out += ["| Item | Lines | Effect in short | Addictive |", "|---|---|---|---|"] if more else ["| Item | Lines |", "|---|---|"]
     for it in members:
         ls = sorted({LINE_SHORT[a["line"]] for a in it["appearances"]}, key=lambda s: list(LINE_SHORT.values()).index(s))
-        out.append(f"| [{it['name']}](#{slugify(it['name'])}) | {', '.join(ls)} |" + "".join(f" {x} |" for x in more.get(it["name"], [])))
+        out.append(f"| [{it['name']}](#{heading_anchor(it['name'])}) | {', '.join(ls)} |" + "".join(f" {x} |" for x in more.get(it["name"], [])))
     out += ["", *rule_boxes(members, book_meta, first=True)]
     for it in members:
         cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
@@ -715,13 +715,18 @@ def main() -> int:
             continue
         rec = book_meta.setdefault(x["slug"], next(r for r in manifest if r["slug"] == x["slug"]))      # the book may have no tables at all
         text = text_under(args.raw_dir / rec["line"] / x["slug"] / f"{x['slug']}-full.md", x["page"], x["heading"])
-        if not text or ("gear", norm_key(x["name"])) in items:
-            sys.exit(f"items_without_table.json: {x['name']}: no text, or already an item")
+        known = items.get(("gear", norm_key(x["name"])))
+        if not text or bool(known) != x.get("add_to_item", False) and not args.only:      # add_to_item: another book has the item in a table
+            sys.exit(f"items_without_table.json: {x['name']}: no text, or already an item, or no item to add to")
         cat = next(((s, l) for s, l in [*((s, l) for _, s, l in GEAR_CATEGORIES), OTHER_GEAR, *DRUG_PAGES.items()] if s == x["category"]))
-        items["gear", norm_key(x["name"])] = {"name": x["name"], "kind": "gear", "category": cat, "names_seen": {x["name"]}, "appearances": [{
+        new = {"name": x["name"], "kind": "gear", "category": cat, "names_seen": {x["name"]}, "appearances": [{
             "reprint": False, "errata": False, "line": rec["line"], "slug": x["slug"], "authority": rec["authority"], "priority": rec["priority"], "book_type": rec["book_type"], "page": x["page"],
             "table_title": "", "section": None, "cells": x["cells"], "name_in_book": x["name"], "footnotes": [], "corrected": {}, "desc": text, "desc_page": x["page"], "desc_match": "exact",
             "desc_heading": x["heading"], "categories": [], "kind": "gear"}]}
+        if known:
+            known["appearances"] += new["appearances"]
+        else:
+            items["gear", norm_key(x["name"])] = new
     split = json.loads((args.aliases.parent / "drug_pages.json").read_text())
     DRUG_EFFECTS.update(split["effects"])
     if bad := set(split["effects"]) ^ set(split["drugs"]):
@@ -744,7 +749,7 @@ def main() -> int:
             for n in targets:
                 to = items[("gear", norm_key(n))]
                 page = "" if to["category"] == it["category"] else f"{to['category'][0]}.md"
-                it["see_also"].append((n, f"{page}#{slugify(n)}"))
+                it["see_also"].append((n, f"{page}#{heading_anchor(n)}"))
 
     dirs = {"weapon": "weapons", "armour": "armour", "force-field": "force-fields"}
     # keep each page's created/updated dates across rebuilds (scripts/page_io.py); read before --clean wipes them
@@ -784,7 +789,7 @@ def main() -> int:
         if ("weapon", norm_key(to)) not in items:
             sys.exit(f"equivalents.json: no such weapon: {to}")
         title = home.get(norm_key(to))
-        it["equivalent"] = (to, f"{slugify(title)}.md#{slugify(to)}" if title else f"{slugify(to)}.md")
+        it["equivalent"] = (to, f"{slugify(title)}.md#{heading_anchor(to)}" if title else f"{slugify(to)}.md")
     grouped_keys = set()
     for g in pg:
         keys = [(g["group"], norm_key(n)) for n in g["members"]]

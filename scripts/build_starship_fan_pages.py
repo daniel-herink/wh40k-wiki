@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify, source_label  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
-from page_io import write_page  # noqa: E402
+from page_io import heading_anchor, write_page  # noqa: E402
 
 FL, FR, EG = BOOKS = ["rt-fear-and-loathing-1-5-2", "rt-the-fringe-is-yours", "rt-eldar-character-guide"]
 KEYS = ["Power", "Space", "SP", "Str", "Dam", "Crit", "Range", "Speed", "Terminal Pen", "Cap", "Availability"]
@@ -126,7 +126,7 @@ def main() -> int:
         raise SystemExit(f"{len(named)} Components, {len(craft)} attack craft, {len(guide)} tables: {[c['name'] for c in named]}")
     out = front("Fan-Made Starship Components", "fan-made-components", "starship-components", [(c["book"], p) for c in comps for p in c["pages"]] + [(x[0], x[2]) for x in craft] + [(EG, 79)], ["starship-component"])
     out += ["## Comparison", ""]
-    lines = [[f"[{c['name']}](#{slugify(c['name'])})" + (f" ({v})" if v else ""), c["group"], c["type"], s, *(d.get(k, "–") for k in KEYS[:7]), f"{label(c['book'])}, p. {c['pages'][-1]}"] for c in named for v, s, d in c["stats"] or [("", "–", {})]]
+    lines = [[f"[{c['name']}](#{heading_anchor(c['name'])})" + (f" ({v})" if v else ""), c["group"], c["type"], s, *(d.get(k, "–") for k in KEYS[:7]), f"{label(c['book'])}, p. {c['pages'][-1]}"] for c in named for v, s, d in c["stats"] or [("", "–", {})]]
     out += table(["Component", "Group", "Type", "Hull types", *HEADS[:7], "Source"], lines)
     for g in dict.fromkeys(c["group"] for c in comps):
         mine = [c for c in comps if c["group"] == g]
