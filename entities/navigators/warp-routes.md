@@ -1,18 +1,21 @@
 ---
-title: "Warp Routes of the Koronus Expanse"
+title: "Warp Routes"
 slug: warp-routes
 type: rules
 created: 2026-12-27
 updated: 2026-12-27
-lines: [rt]
-tags: [rules, navigators, line-rt]
+lines: [dh2, rt]
+tags: [rules, navigators, line-rt, line-dh2]
 sources:
   - "rt/rt-the-navis-primer p39"
   - "rt/rt-the-navis-primer p40"
   - "rt/rt-the-navis-primer p41"
+  - "dh2/dh2-enemies-without p134"
+  - "dh2/dh2-enemies-without p135"
+  - "dh2/dh2-enemies-without p136"
 ---
 
-# Warp Routes of the Koronus Expanse
+# Warp Routes
 
 ## Warp Routes Through the Koronus Expanse
 
@@ -165,3 +168,38 @@ A forbidding, eldritch realm beyond human reach, no explorer from the Imperium h
 **Charts:** All routes through this region are unchartable.
 
 _Source: RT The Navis Primer, p. 39–41_
+
+## Warp Routes of the Askellon Sector (DH2)
+
+Travelling between different stars is not a casual endeavour. Once a ship translates into the Immaterium, it is able to make incredible journeys at unimaginable speeds, but given the vastness of interstellar distances, even this may take a long time. The amount of time a journey takes within the Warp depends on a number of factors, but the most crucial of these is the reliability of the route that the vessel traverses. Some routes have been carefully mapped by many centuries of traffic, while others are chaotic messes, ignored or avoided by most.
+
+Within the Askellon Sector, Warp routes are typically placed into one of four categories. The Grand Processional is a single route of incredible size that runs swiftly and reliably between the sector’s most prominent worlds. Tributary paths are much more common and connect more systems, but run more slowly and with reduced stability. Lesser routes cobweb across Askellian space in networks of tenuous and barely charted paths, and are used only if no other passage is known. Uncharted paths are just that, perhaps the first time any vessel has attempted using the route or one that has not been employed for so long that no one knows its status. Their only constant in these routes is in the high uncertainty of the duration (and possibly, also the point of emergence).
+
+When the Acolytes are travelling on an Askellian Warp route, consult Table 3–1: Expected Warp Route Durations to determine the expected travel time. A journey from one Grand World to another is always along the Processional, but any journey involving a Tributary or Low World always involves travel along other, less reliable routes. When constructing a lengthy path to another system, it is possible for it to contain segments along differing routes, and so each segment would contribute times to the overall duration.
+
+**Table 3–1: Expected Warp Route Durations**
+
+| Destination | Grand Processional | Tributary Path | Lesser Route | Uncharted |
+|---|---|---|---|---|
+| A nearby system | 2–3 days | 7–15 days | 10–15 days | 1d10 days |
+| Within same sub-sector | 5–10 days | 20–30 days | 15–30 days | 3d10 days |
+| Within nearby sub-sector | 15–25 days | 1–2 months | 2–3 months | 1d5 months |
+| The far side of the sector | 30–40 days | 2–4 months | 4–7 months | 2d5 months |
+
+### Planning a Voyage (DH2)
+
+When the Acolytes travel to another system, they could be purchasing berths as normal passengers on a regularly scheduled crossing, or they could perhaps be actively planning and plotting out the journey’s route. If they choose to try the latter, such as if the captain is an ally or they need to travel outside of normal travel schedules, they can use a variety of skills to improve their voyage.
+
+To help plot the most effective route to their destination, skills such as Scholastic Lore (Askellon Sector), Forbidden Lore (The Warp), Navigate (Warp), and Trade (Astrographer) can be attempted as they prepare to depart. The Game Master can assign difficulties based on the circumstances of the journey, the current location, and the vessel available, and adjust the duration based on the successes (and failures) gained on any tests. The Acolytes might also make use of a map for the route, especially useful for travel to a new or long-lost system; the quest to find the map might make for an adventure in its own right. It could even be possible for an excellently planned and plotted route using the finest charts to shorten a trip along a Tributary Path to the duration of a Grand Processional voyage of similar distance.
+
+The GM should feel free to apply modifiers to the expected durations also based on the route; those along the Grand Processional might have little to no change, due to the reliability of this ancient passage, while those along uncharted or poorly mapped routes might vary wildly to possibly double the expected time. Other factors that could affect a journey might be unexpected Warp storms, favourable Warp currents, devout pilgrims who constantly chant prayers to calm the Immaterium, or nascent psyker eruptions that can roil the Sea of Souls.
+
+Of special note is of course the Askellon Sector's infamous Pandaemonium. This Warp storm could erupt at any moment, dimming the blessed light of the Astronomican or bedevilling any vessel the Unending Storm captures in its ethereal talons. The GM can even work this into encounter plots, as the storm often appears to display near sentient behaviour and could respond to the actions and plans of the Acolytes or their foes during an investigation. The GM is encouraged to explore all these aspects and more to make travel through the Warp not just a trip but an adventure.
+
+### Travel Within a System (DH2)
+
+Travel though realspace to other planets or destinations within a system is often much more reliable than through the Warp, so long as the vessel’s plasma drives maintain thrust. Though durations can vary, typically voyaging from one planet to another is a matter of a few days, and venturing outwards to the far edges of a system (typically needed before a ship can safely translate from realspace into the Immaterium) can take roughly a week.
+
+While usually not as perilous as travel through the Warp, voyages within a system can offer threats of other natures. Though there are likely few dangers from daemonic incursions, attacks from pirates and xenos raiders are much more possible. Asteroids, comets, and other stellar debris can act as cover—from behind which all manner of enemies can lay in wait—and careful captains always keep an eye on their augur arrays for signs of predators.
+
+_Source: DH2 Enemies Without, p. 134–136_

@@ -57,5 +57,5 @@ Some of these sections are partly covered already, for example talents, powers a
 5. Done (entities/dark-arts/, rules/infamy.md): daemon weapons, sorcery and rituals, daemonhosts, possession, True Names, Dark Pacts, relics and wards across DH1, BC and DH2, with sacrificing Infamy. Cleared 1 entry.
 6. Done (entities/inquisition/): DH2 Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo; also Reinforcement Characters in play, aircraft and the Jokaero weaponsmith on existing pages. Cleared 2 entries.
 7. The rest of the player-facing rules in section 5, by line. Order: BC, DH1, RT, DW, OW, DH2. Done: all six (pages in rules/, chapters/, dark-arts/, starship-rules/, character-creation/, armour/ and gear/, by topic).
-8. GM generators and campaign tools (xenos, daemon and space hulk generators, Nemesis Path, conquest): surveyed; layout proposed in docs/GM_TOOLS_LAYOUT.md, waiting for the user's review.
+8. GM generators and campaign tools (xenos, daemon and space hulk generators, Nemesis Path, conquest): done (entities/generators/, entities/campaigns/, additions to other pages); decisions in docs/PLAN.md.
 

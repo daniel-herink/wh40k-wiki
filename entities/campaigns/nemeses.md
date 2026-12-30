@@ -28,6 +28,7 @@ sources:
   - "dh2/dh2-gamemaster-s-kit-book p29"
   - "dh2/dh2-gamemaster-s-kit-book p30"
   - "dh2/dh2-gamemaster-s-kit-book p31"
+  - "dh2/dh2-core-rulebook p418"
 ---
 
 # Nemeses
@@ -466,3 +467,9 @@ Although he is regularly found working as a mediator and diplomat in the highest
 Several prominent planetary governors and major Administratum officials are in on his scheme, and plan to support him once he is prepared to make his move. Some of his allies suspect he has further designs than simple secession, but they dare not question him when he orates on the “Askellian destiny of ascension” with a passionate fire in his eyes.
 
 _Source: DH2 Gamemaster's Kit, p. 26–31_
+
+### Returning Daemons (DH2)
+
+As immortal creatures that exist outside of space and time, Daemons do not usually possess Fate points. Nevertheless, important Daemons, such as Heralds, can make for excellent recurring foes. When defeated, a Daemon is not truly killed, but rather banished to the Warp. Occult texts and forbidden lore hold that when banished, it cannot return to the material universe until a certain amount of time has passed. Some sources may cite a number such as 1,000 years and a day, while others hold that a number of factors, such as the nature of the Daemon, the method of banishment, and the alignment of the cosmos together determine the duration. Time has little meaning in the Warp, however, and even the wisest of Daemonhunters and the most gifted prognosticators can only provide a rough idea of when a Daemon shall return. In Dark Heresy, a Daemon’s return depends primarily on the needs of the plot. A Daemon can reappear whenever the GM determines appropriate. This could come as an unexpected and shocking twist for the Acolytes, or an entire adventure could revolve around the Acolytes’ efforts to uncover and halt a summoning plot. The reappearance of a Daemon that the Acolytes previously banished should make for a dramatic and frightening event, as the only thing worse than facing a Daemon is facing a Daemon with a grudge.
+
+_Source: DH2 Core Rulebook, p. 418_

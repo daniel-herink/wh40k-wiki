@@ -24,6 +24,7 @@ sources:
   - "dw/dw-jerichoreach p91"
   - "dw/dw-jerichoreach p169"
   - "dw/dw-jerichoreach p170"
+  - "dw/dw-achilusassault p107"
 ---
 
 # Support Assets
@@ -396,3 +397,15 @@ As the Tyranids are always evolving to face the Imperium, the forces of the Achi
 When working closely with Imperial forces, the Deathwatch can make use of assault groups to clear an area before the insertion of Kill-teams, either drawing away the bulk of enemy forces or punching a hole in their defences which the Kill-team can then exploit. The nature of these forward assault groups can vary widely depending on the warzone in which they are used, but could include Stormtrooper companies, Space Marine Tactical squads or even Skitarii heavy infantry. A Kill-team can use a forward assault group to reduce the number of enemies protecting one of their objectives, using the assault group to take some of the pressure off their own attack. The PCs can choose one of their mission objectives and reduce the enemies protecting that objective by half (not including special enemies such as NPCs or unique enemies such as war engines or single creatures). The GM has final say in which forces the forward assault group has dealt with, but they should reduce the combat difficulty of the objective by roughly half, thinning out the numbers of foes the PCs need to take out.
 
 _Source: DW The Jericho Reach, p. 32–33, 90–91, 169–170_
+
+### Seeing Through the Eyes of Wrath (DW)
+
+A Deathwatch Techmarine PC can utilise Ebongrave’s Eyes of Wrath, communing with the Machine Spirits of the vast network of spy-lenses, vox-thieves and datasentinels to further their own mission. To do so, the Kill-team must be operating on one of the worlds within the Canis Salient that is under Ebongrave’s control, and either inside, or within vox-range of a facility the GM deems to be suitable for accessing the Eyes of Wrath. Such facilities include defence bastions, administration centres, ordnance storage depots and many other types, and the GM should use his discretion when determining if any given location has an access point the Techmarine can utilise. To access the Eyes of Wrath the Techmarine should make a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test. The usefulness of the information gleaned depends on the Degree of Success by which the test is passed, as presented below. The test should be modified by circumstance, and the GM may require several to be taken over a number of turns. If the Techmarine is accessing the node via a vox-link, the test should be increased to Very Hard (–30). If the agents of Lord Commander Ebongrave have reason to suspect a rival faction of attempting to access the Eyes of Wrath through a particular node then further penalties can be placed on the test, or the GM could require the PC and NPC to make Opposed Tests.
+
+| Degrees of Success | Result |
+|---|---|
+| 1 | The Techmarine is able to access the local nodes, gaining spy-logs of all individuals that work or pass through the immediate locale. |
+| 2 | The Techmarine finds details of all individuals within a district of a city, or within a region if he is searching within a sparsely populated area. |
+| 3 or more | The Techmarine gains access to the entire planetary network, and can see through any spy-lens and access any archival data core. |
+
+_Source: DW The Achilus Assault, p. 107_

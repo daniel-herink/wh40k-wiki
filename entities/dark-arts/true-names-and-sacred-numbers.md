@@ -10,6 +10,8 @@ sources:
   - "bc/bc-tome-of-excess p59"
   - "bc/bc-tome-of-excess p58"
   - "dh2/dh2-core-rulebook p433"
+  - "dh2/dh2-enemies-beyond p135"
+  - "dh2/dh2-enemies-beyond p136"
 ---
 
 # True Names and Sacred Numbers
@@ -94,3 +96,66 @@ _Source: BC Tome of Excess, p. 58–59_
 A Daemon might be known by hundreds of names and titles on thousands of worlds, but it can have only one True Name. These originate within the madness of the Warp, not from any human language. As such, they are extraordinarily difficult to speak, both for the odd sound and structure of the syllables, and for the otherworldly power contained therein. Daemons jealously guard them, for to know a Daemon’s True Name is to have power over it. The discovery of even a minor Daemon’s True Name is a monumental feat for a practitioner of the dark arts, one that he may work many lifetimes to achieve. In the creation and control of a Daemonhost, knowing the Daemon’s True Name is a great advantage, and the knowledge of its True Name is often what marks a Daemon out for binding. Certain dark tomes, heavy with the evil they contain, record rituals and rites specific to a single Daemon, including its True Name. As these tainted manuals pass through the hands of different occultists through the centuries, a Daemonhost might be bound again and again. Though it inhabits a different host body each time, it contains the same malefic intellect, and the same dark changes mark its appearance.
 
 _Source: DH2 Core Rulebook, p. 433_
+
+### Daemonic Names (DH2)
+
+Daemons may adopt a variety of titles, some of which might resemble names, but the true name of a Daemon is unlike that of a mortal being. A Daemon’s true name can be incorporated into rituals of summoning or binding, or be invoked by its servants to call their master’s attention to them. Daemonic names are often very nearly unpronounceable by human tongues, but a trained ritualist learns the intricacies of speaking them exactly as they must be spoken for the power to flow through the strange syllables.
+
+Table 3–1: Daemonic Names on page 135 allows the GM to generate names for Daemonic NPCs with d100 rolls. Each roll on the table provides a single name element. Daemons of greater power have longer, more complex names, while lesser Daemons might have as few as three name elements. For example, a minor Bloodletter of Khorne might be called by invoking the name Dredaruz (composed of the Khorne name elements “dre,” “dar,” and “uz”), while a powerful Keeper of Secrets might jealously guard its true name of Malya’aishui’iel (made up of the Slaaneshi name elements “ma,” “lya,” “ais,” “hui,” and “iel”).
+
+**Table 3–1: Daemonic Names**
+
+| 1d100 Roll | Khorne Daemons | Tzeentch Daemons | Nurgle Daemons | Slaanesh Daemons |
+|---|---|---|---|---|
+| 01–05 | -ar- | -az- | -ble- | -aa- |
+| 06–10 | -cro- | -aw- | -fle- | -ais- |
+| 11–15 | -dar- | -cai- | -gla | -ce- |
+| 16–20 | -dre- | -eph- | -fle- | -el- |
+| 21–25 | -ek- | -hy- | -gil- | -es- |
+| 26–30 | -gra- | -iz- | -ggo- | -hai- |
+| 31–35 | -har- | -iq- | -hoph- | -hui- |
+| 36–40 | -ka- | -je- | -hur- | -ia- |
+| 41–45 | -kher- | -kko- | -kuk- | -iel- |
+| 46–50 | -kon- | -ma- | -kuf- | -iss- |
+| 51–55 | -kul- | -ozz- | -lof | -ja- |
+| 56–60 | -mur- | -oq- | -mu- | -la- |
+| 61–65 | -onn- | -pho- | -nur- | -lei- |
+| 66–70 | -ohr- | -q- | -off- | -lya- |
+| 71–75 | -rag- | -qa- | -oi- | -ma- |
+| 76–80 | -ror | -qir- | -olg- | -umm- |
+| 81–85 | -tra- | -tz- | -oo- | -pha- |
+| 86–90 | -to- | -yz- | -ur- | -sa- |
+| 91–95 | -vo- | -za- | -ulg- | -sse- |
+| 96–00 | -uz- | -zz- | -yk- | -vu- |
+
+_Source: DH2 Enemies Beyond, p. 135–136_
+
+### Sacred Numbers (DH2)
+
+Each of the four Chaos Gods holds a peculiar fixation with a particular number, for reasons that—like all aspects of Chaos—no mortal could begin to fully comprehend. The mortal followers and Daemons of each Chaos god often use such numbers when invoking power from their chosen Ruinous Power.
+
+#### Khorne (DH2)
+
+**Sacred Number:** 8 (and multiples of 8)
+
+**Effect:** Characters dedicated to the Blood God who roll an 8 when determining damage inflicted by a hit from a melee weapon may add +1 to the damage result. Characters correctly using the number 8 in any rite, summoning ritual, or other act dedicated to Khorne gain a +20 bonus to all relevant tests.
+
+#### Tzeentch (DH2)
+
+**Sacred Number:** 9 (and multiples of 9)
+
+**Effect:** Characters dedicated to the Fate Weaver who perform a [Focus Power test](../psychic-rules/using-psychic-powers.md) where the sum of the two dice used equals 9 can re-roll one of the dice, but must accept the second result. Characters correctly using the number 9 in any rite, summoning ritual, or other act dedicated to Tzeentch gain a +20 bonus to all relevant tests.
+
+#### Nurgle (DH2)
+
+**Sacred Number:** 7 (and multiples of 7)
+
+**Effect:** Characters dedicated to the Plague Father who roll a 7 to determine damage inflicted by a hit from a weapon or psychic power with the [Toxic](../qualities/toxic-quality.md) quality add +1 to the result. Characters correctly using the number 7 in any rite, summoning ritual, or other act dedicated to Nurgle gain a +20 bonus to all relevant tests.
+
+#### Slaanesh (DH2)
+
+**Sacred Number:** 6 (and multiples of 6)
+
+**Effect:** Characters dedicated to the Dark Prince who roll a 6 as part of an Opposed Willpower test add their Willpower bonus to the result of their opponent's roll (before calculating success or failure). Characters correctly using the number 6 in any rite, summoning ritual, or other act dedicated to Slaanesh gain a +20 bonus to all relevant tests.
+
+_Source: DH2 Enemies Beyond, p. 136_

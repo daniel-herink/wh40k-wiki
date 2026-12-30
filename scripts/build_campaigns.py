@@ -1,4 +1,4 @@
-"""build_campaigns.py -- entities/campaigns/: rules for campaigns, nemeses, encounters and experience of all lines (layout approved by the user, docs/GM_TOOLS_LAYOUT.md).
+"""build_campaigns.py -- entities/campaigns/: rules for campaigns, nemeses, encounters and experience of all lines (layout approved by the user, docs/PLAN.md).
 
 Works as build_generators.py, whose functions it uses; a page here has sections, one for each line or part: (heading or "", tag for its headings, [stretches]). Tables: data/campaign_tables.json.
 --check DIR writes the pages there instead, with left_out.txt, and prints what looks cut.

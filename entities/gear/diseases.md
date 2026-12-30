@@ -4,11 +4,12 @@ slug: gear/diseases
 type: gear-category
 created: 2026-12-28
 updated: 2026-12-30
-lines: [bc, dh2]
+lines: [dh1, dh2, bc]
 tags: [gear, diseases] 
 sources:
   - "bc/bc-tome-of-decay"
   - "dh2/dh2-core-rulebook"
+  - "dh1/dh1-daemon-hunter p100"
 ---
 
 # Diseases
@@ -17,11 +18,17 @@ Diseases that have rules of their own. Those of Black Crusade count as equipment
 
 | Item | Lines |
 |---|---|
+| [Bone Ague](#sample-diseases-dh1) | DH1 |
+| [Creeping Buboes](#sample-diseases-dh1) | DH1 |
 | [Death's Grasp](#deaths-grasp) | BC |
 | [Enfeeble](#enfeeble) | BC |
+| [Eye Rot](#sample-diseases-dh1) | DH1 |
 | [Festering Shroud](#festering-shroud) | BC |
+| [Grey Fever](#sample-diseases-dh1) | DH1 |
 | [Mind-Mould](#mind-mould) | DH2 |
 | [Nurgle's Breath](#nurgles-breath) | BC |
+| [Ochre Pox](#sample-diseases-dh1) | DH1 |
+| [The Shakes](#sample-diseases-dh1) | DH1 |
 
 ## Catching a Disease
 
@@ -92,3 +99,48 @@ _Source: DH2 Core Rulebook, p. 404_
 Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the [Toxic](../qualities/toxic-quality.md) Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
 
 _Source: BC Tome of Decay, p. 48_
+
+## Diseases and Infections (DH1)
+
+The galaxy is filled with all manner of plague and pestilence. Diseases and infections are serious concerns for Acolytes operating in the Calixis Sector. Each disease is unique, and curing them is often of the utmost importance.
+
+### Characteristics of a Disease (DH1)
+
+**Virulence Rating:** This is the severity of the disease. Each level of Virulence past the first imposes a cumulative –10 modifier on any Toughness or [Medicae](../skills/medicae-skill.md) Tests made to resist or cure the disease.
+
+**Incubation Period:** This is the length of time it takes for the disease to go from one stage to the next.
+
+**Characteristic Damage:** This is the Characteristic that suffers damage as a result of the disease.
+
+### Initial Infection (DH1)
+
+This is the initial point of contact between the disease and the character. The character makes his first Ordinary (+10) Toughness Test to see if the infection will be able to take hold. Whether the character knows he's been infected or not is at the GM’s discretion, but it is rare that any symptoms will manifest at this stage.
+
+### Stage One (DH1)
+
+After the incubation period the character makes a Challenging (+0) Toughness Test. If successful the character has fought off the disease. If the character fails he will suffer the first symptoms of 1d10 Characteristic Damage. Any Characteristic Damage cannot be removed until the disease has been healed.
+
+### Stage Two (DH1)
+
+The character makes another Challenging (+0) Toughness Test. If successful the character has recovered, and may now begin to heal his Characteristic Damage. If the character fails he suffers a further 1d10 Characteristic Damage.
+
+### Stage Three (DH1)
+
+The character makes a final Challenging (+0) Toughness Test. If successful the character has fought off the disease and may begin to recover. If he fails he suffers a further 2d10 Characteristic Damage. The plague has now run its course. Assuming the character has survived, his Characteristic Damage is now permanent.
+
+### Medicae and Contagion (DH1)
+
+A character may attempt a Extended Care [Medicae](../skills/medicae-skill.md) Test (see page 104 of the Dark Heresy Rulebook) to counter the effects of the infection once per stage. Any character that has prolonged exposure to an infected character should be required to make an Initial Contact Test (at the GM’s discretion). A character that has been infected with a disease cannot contract the same disease again.
+
+### Sample Diseases (DH1)
+
+| Disease | Virulence | Incubation | Characteristic Damage | Effect |
+|---|---|---|---|---|
+| **Bone Ague** | 2 | 2 days | Strength or Weapon Skill | The victim’s bones painfully twist and warp. Strenous exertion becomes increasingly difficult. |
+| **Creeping Buboes** | 3 | 4 days | Fellowship | This disease manifests as hideous and painful sores, bursting with black, foul-smelling bile. |
+| **Eye Rot** | 2 | 3 days | Perception or Ballistic Skill | The character's eyes fill with liquid, blurring and distorting vision. |
+| **Ochre Pox** | 3 | 5 hours | Toughness | This pox causes ochre brown spots and pulsating pimples. |
+| **Grey Fever** | 1 | 1 week | Intelligence or Willpower | There are no visible outward signs of this plague, but the unfortunate character’s brain begins to waste away. |
+| **The Shakes** | 2 | 1 day | Agility | This disease causes uncontrollable shaking fits. |
+
+_Source: DH1 Daemon Hunter, p. 100_

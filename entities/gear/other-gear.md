@@ -41,6 +41,7 @@ sources:
   - "rt/rt-eldar-character-guide"
   - "rt/rt-faithandcoin"
   - "rt/rt-fear-and-loathing-1-5-2"
+  - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
   - "rt/rt-stars-of-inequity"
   - "rt/rt-taucharacterguide"
@@ -82,6 +83,8 @@ sources:
 | [Astartes Magboots](#astartes-magboots) | DW |
 | [Astartes Omni-Tool](#astartes-omni-tool) | DW |
 | [Astartes Psychic Hood](#astartes-psychic-hood) | DW |
+| [Astrarium Koronus](#astrarium-koronus) | RT |
+| [Ataxis](#ataxis) | RT |
 | [Augury Malifica](#augury-malifica) | DW |
 | [Auto-Ledger](#auto-ledger) | RT |
 | [Back Banner](#back-banner) | DW |
@@ -112,12 +115,14 @@ sources:
 | [Blood Chalice](#blood-chalice) | DW |
 | [Blood of Decatru](#blood-of-decatru) | DW |
 | [Blood of Heroes](#blood-of-heroes) | DW |
+| [Bloodforged Blades](#bloodforged-blades) | RT |
 | [Bloodskull Pendant](#bloodskull-pendant) | BC |
 | [Blurshield](#blurshield) | RT |
 | [Boarding Armour](#boarding-armour) | DH1 |
 | [Book of Saint Lucius](#book-of-saint-lucius) | RT |
 | [Borro's Final Sacrifice](#borros-final-sacrifice) | DW |
 | [Braid Cloak](#braid-cloak) | DH1 |
+| [Brass Prism](#brass-prism) | RT |
 | [Bypass Spike](#bypass-spike) | RT |
 | [C.A.T.](#cat) | DH1 |
 | [C/C Node and MSSS](#cc-node-and-msss) | RT |
@@ -358,6 +363,7 @@ sources:
 | [Pulse Accelerator Drone](#pulse-accelerator-drone) | RT |
 | [Purified Plasma](#purified-plasma) | BC |
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
+| [Quills of Kangak](#quills-of-kangak) | RT |
 | [Rad Furnace](#rad-furnace) | RT |
 | [Ran-Thawll's Gaze](#ran-thawlls-gaze) | DW |
 | [Rapturous Standard](#rapturous-standard) | BC |
@@ -482,6 +488,7 @@ sources:
 | [Tremorstave](#tremorstave) | RT |
 | [Triarch Stalker](#triarch-stalker) | RT |
 | [Trophy Maker](#trophy-maker) | DH1 |
+| [True Fragments of Winterscale's Journal](#true-fragments-of-winterscales-journal) | RT |
 | [Tulius' Insight](#tulius-insight) | DW |
 | [Undead Heart](#undead-heart) | BC |
 | [Uniform](#uniform) | DH1 |
@@ -807,6 +814,30 @@ _Source: DW First Founding, p. 102 (described under “Astartes Omni-tool (Death
 The arcane devices known as psychic hoods are lined with psienhancing crystals that amplify the wearer’s psychic powers. Some would say more importantly, they render the wearer capable of nullifying the effects that other psykers have on the warp nearby. A character equipped with a psychic hood may spend his Reaction to attempt to nullify a psychic technique being used by another psyker within a number of metres equal to the character’s Willpower. This attempt should be declared before the enemy psyker makes his Focus Power roll. The psychic hood’s wearer first makes a Focus Power (Willpower) Test. Every degree of success imposes a –10 penalty on the enemy’s [Focus Power Test](../psychic-rules/using-psychic-powers.md). Alternatively, the wearer may attempt to nullify the effects of a Psychic Technique on himself only, regardless of Range. To do this, the character takes a Focus Power (Willpower) Test. If he succeeds, he is unaffected by the Psychic Technique, but any other targets or areas are affected normally. A nullification Test may trigger psychic phenomena based on Psychic Strength as normal. Additionally, the psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts.
 
 _Source: DW Core Rulebook, p. 172_
+
+## Astrarium Koronus
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 143 | official |
+
+### Description
+
+Rumours tell of an ancient archeotech device long lost to the Processional of the Damned. The Astrarium is an elaborate navigational ship component with a detailed map of the Koronus Expanse, recorded millennia ago by an unknown interstellar cartographer. Perhaps as old as the Dark Age of Man, star systems and planets unknown to the Imperium today are charted here. Who originally crafted the device and recorded the extensive information stored within it is unknown and the events that have reshaped the Expanse since the Astrarium’s last voyage are not yet recorded. The best knowledge available concerning the Astrarium comes from the only man to have seen it firsthand. In addition to holographic projections of planets, solar systems, and sites of interest, he claimed that the Astrarium also utilised datascreens that displayed coordinates, information pertinent to specific star systems, and routes through the Materium and Immaterium alike. It also allows a competent user to modify information stored on its systems and rivals even the most sophisticated navigational systems available today. Should some lucky Explorers stumble upon the Astrarium Koronus and decide to make use of it, a skilled Tech-Priest proves invaluable. The ancient technology used in its construction and long years floating amongst the rubble in the Processional of the Damned have made the Astrarium’s machine-spirit temperamental and demanding. An Arduous (–40) [Tech-Use](../skills/tech-use-skill.md) Test suffices along with the burning of incenses and enacting of humble supplications. When pleased, the Astrarium provides a +20 bonus to all [Common Lore](../skills/common-lore-skill.md) (Koronus Expanse), [Navigation](../skills/navigation-skill.md) (Stellar), Navigation (Warp), [Pilot](../skills/pilot-skill.md) (Space Craft), and [Scholastic Lore](../skills/scholastic-lore-skill.md) (Astromancy) Tests. Additionally, when working toward an Exploration endeavour, the Explorers earn an additional 100 Achievement Points toward completing that objective. This relatively small and efficient component takes up 1 Space and 1 Power. A canny operator knows to be wary of any information gleaned from the Astrarium, however. Its cogitators account for the movements of planetary and other astronomical phenomenon recorded on its data-slates with stunning accuracy. Knowledge lost to scholars of the Expanse today lies within its data-bank’s grasp. However, events that have occurred over the last several thousand years have rendered some information obsolete and in serious need of correcting. The GM should feel free to invent information that would have been accurate several thousand years ago and feed it to the Explorers in order to add a layer of complication or excitement to their endeavours. Similarly, use the Astrarium as a source of ancient knowledge to lead Explorers on new adventures and to reward them with valuable information (perhaps a little known warp route or the like).
+
+_Source: RT Hostile Acquisitions, p. 143_
+
+## Ataxis
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 144 | official |
+
+### Description
+
+An Adeptus Mechanicus vessel on a secret mission was hijacked by the devious Candris and his pirate crew not long after unearthing a mighty artefact, a rod they refer to as the Ataxis. Attempting to dodge the attention of others with the means and desire to get their hands on the archeotech wonders present on the missing ship, Mechanicus agents attempted to track down the pirates secretly. They later discovered that the hijacked vessel somehow ended up on the surface of the desert planet, Dross. The Adeptus Mechanicus’s activity aroused the suspicions of other voidfarers and now knowledge of the Ataxis has leaked to more than one Rogue Trader. Interested parties abound, especially psykers. Little is known about the Ataxis’s origins or uses, simply that it acts as a catalyst for manifesting psychic powers while limiting the attendant perils. It has a simple design and would go unnoticed to one not sensitive to psychic phenomenon—a one meter long iron rod encrusted in patterns with tiny, cubic grains of an unidentified, rust-coloured metal. The patterns have no discernible significance and anyone who tries to study them for too long finds himself fatigued. Stranger still, holding the rod for extended periods of time leaves lesions on one’s hands. Without exercising restraint, a psyker risks the lives of those around him with his arcane practices: anything from the evocation of strange sensations to the summoning of daemonic entities could come about. His allies fear him for the damage he might cause at any moment. As of yet, no sacred technology or xenos relic has mitigated this flaw in the psychic design, which is why the Ataxis is so coveted. When in the hands of a competent psyker, the Ataxis functions as an anchor in space and time. Although he still draws on the Warp for the energy which fuels his techniques, the psyker and the reality around him maintains a large degree of stability. He may reach further and longer into the Warp with a reduced risk of [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and, consequently, [Perils of the Warp](../psychic-rules/psychic-phenomena.md). When an Astropath or other Psyker makes use of the Ataxis (by merely wielding it while performing the Focus Power action) he suffers a reduced risk for rolls on the Psychic Phenomena Table. When using an Unfettered Power and rolling doubles, the psyker takes a –15 on the Psychic Phenomena roll. When a psychic technique is pushed, apply a +2 per +1 Psy Rating to the Psychic Phenomena roll (for a maximum of +6 when a power is pushed to a +3 Psy Rating). Finally, when sustaining multiple powers, the psyker need not add +10 to his Psychic Phenomena rolls. The benefits of such a device do not come without a price however. Those who have tried to investigate the Ataxis’ inner workings have failed—it defiles all life that touches it and resists any lingering gaze. Any Explorer who attempts to study or investigate the nature of the item through directly observing or scrutinising it automatically fails at the endeavour. Any Skill Test made while observing the Ataxis (such as a [Scrutiny](../skills/scrutiny-skill.md) Test) automatically fails and results in the Explorer gaining one level of [Fatigue](../rules/injury-and-healing.md). Looking at it blurs vision and causes exhaustion. Handling the Ataxis is nearly as bad. Anyone can hold it for a short time but for no longer than an hour without consequence and then, only if he does not manifest any psychic powers. For every hour that he holds the Ataxis, or for using any psychic technique while wielding it, the Explorer must make a Hard (–20) Toughness Test or gain one level of Fatigue. Levels of Fatigue gained in this way may not be removed until the Ataxis is no longer in close contact with the Explorer’s skin. Gloves cannot prevent this effect and it seems to affect even those with prosthetics. At minimum it must be placed in a pack or wrapped in several layers of cloth to be transported any distance.
+
+_Source: RT Hostile Acquisitions, p. 144_
 
 ## Augury Malifica
 
@@ -1172,7 +1203,7 @@ _Source: DH1 Blood of Martyrs, p. 127_
 
 ### Description
 
-A group blessing, this sees the participants led in a group prayer followed by a short sermon outlining the importance of the character’s mission to the Ecclesiarchy. This affirmation of duty and faith allows the characters to ignore the first level of [Fatigue](../rules/injury-and-healing.md) they may gain while on their journey.
+A group blessing, this sees the participants led in a group prayer followed by a short sermon outlining the importance of the character’s mission to the Ecclesiarchy. This affirmation of duty and faith allows the characters to ignore the first level of Fatigue they may gain while on their journey.
 
 _Source: DH1 Blood of Martyrs, p. 127_
 
@@ -1211,6 +1242,18 @@ _Source: DW The Emperor's Chosen, p. 72 (described under “the Blood of Decatru
 It was during the first battles of the Greyhell front against the accursed Tau that the Blood of Heroes was created. The Chapter records that a single Blood Angel, outnumbered and alone, stood against an entire cadre of alien warriors, blessed by a single drop of blood from each of his fallen brothers gathered in a vial and held close to his chest. The Battle-Brother claimed his brothers spoke to him through their blood and strengthened his will to survive against his foes. After testing the truth of the Battle-Brother’s tale, the Chapter’s Chaplains declared the gathered blood a relic of the Reach and a reminder of the duty all Blood Angels owe to the Crusade. If a Battle-Brother carries the Blood of Heroes into battle, he will feel the presence of the essence of the fallen warriors it holds. The Battle-Brother adds 1d5 Cohesion to the group, whether he is the leader or not, and once during the Mission may enter Squad Mode as a Free Action without the need to make a test.
 
 _Source: DW First Founding, p. 102 (described under “Blood of Heroes (Blood Angels)”)_
+
+## Bloodforged Blades
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 140 | official |
+
+### Description
+
+It is mostly in the quiet times after the bottles have run low that this tale is told, of the chest containing an even dozen of the finest blades ever created, buried and lost centuries before the recorded coming of Purity, Emperor bless her soul. The story tells of a mighty warlord plundering a ruined world of dead cities and collapsed glories, for though there was little opposition there were spoils still to be had. Here he found the shattered remnants of swords large enough to decapitate a Titan, each made of metals that defied any attempt of classification. The scale of these weapons impressed even such as he, and he vowed to carry their power away with him. His war machines managed to carve off a sliver by striking a blade with concentrated turbo laser fire, a section miniscule in comparison to the host metal but larger than his war-shuttle. From this bounty he commissioned his tech-smiths to make a set of blades for him and his finest warlord lieutenants. For months on end they laboured, drawing on all their ancient knowledge from the days before the collapse as well as new ritualistic techniques of blood and sacrifice uncovered in hidden machinery cathedrals and furtive cult-forges. Much of the metal was ruined, reduced to brittle ceramics or frozen in unnatural shapes, but when the warlord returned after a year and a day, they were done. The twelve appeared identical but when held, one would be revealed as the ruling blade, the one to be carried by the warlord himself. He learned of the dark genesis of the weapons, and carried their birth rites into battle. Each newly forged blade he reforged in the blood of his foes as his armies tore apart the Expanse, growing in power with each newly conquered planet, every time a thousand thousand put to the sword. Each reforging and blood quenching made the blades more and more powerful until even the stars quaked at their unsheathing. Only the combined might of all his foes could cut short his conquest and his life, but these weapons could never be destroyed. The gathered swords were sealed away where none could possibly ever find them, but many an explorer has traded away his wealth in search of them. To possess the blades would mean one was ready to conquer the Expanse, and possibly beyond. But many have been ‘buried with the blades’ as the saying goes, their lives and fortunes interred to history in endless questing, just as the blades passed from history to legend. Each of these weapons is unremarkable at first appearance, and only a puissant psyker or techno-arcanist would detect the concealed power each carries. To carry one is to invoke unheard of martial prowess and battle rage, as well as near certain obedience from those who would otherwise stand opposed. This effect will be subtle at first, especially in the hands of a novice swordsman. A lucky strike here, a surgical parry there, suggestions to those around them suddenly heeded more often. The voice becomes a whispered desire for more, a growling need to defy constraints, with appetites becoming larger with each fight. In time, the wielder challenges any above them, and gathers a vast army until a new power is unleashed upon the region, ready to continue the bloody work suspended so many dark millennia ago. As more blades are gathered, so will their power increase. They will also attract the attentions of many who have stood as caretakers through the ages, and force the entire crew to face deadly and implacable foes who would not hesitate to destroy them all if it meant a blade would be sheathed again. Like the blades themselves, these agents are also powerful and wrapped in layers of history, carefully hiding their lineage and even species. They will hound unto death any who would wield one of the blades, even those ignorant of its true power. Should the blades be allowed to gather, either by design or accident, the Koronus Expanse would be ripped asunder with ripples spreading throughout Sector and Segmentum. Woe to any poor Explorers who should fall into such a fate, even if acting as unknowing agents. When using these items, the GM will have to provide his players with weapon stats. It is recommended that he begin with a [Best Craftsmanship](../qualities/craftsmanship.md) Sword with the Mono Upgrade (Melee; 1d10+1 R; Pen 2; Balanced, +5 to Hit Rolls), that is completely invulnerable to harm (such as from the effects of a Power Field). As the wielder slays more and more foes with the weapon, the GM can begin to increase the weapon’s damage and penetration. As the number of kills passes into the scores or even hundreds, he can add special Qualities such as Tearing and have it grant additional bonuses to Weapon Skill. However, the wielder can begin to suffer penalties when he does not wield the blade, and accrue Insanity and Corruption when he does not acquiesce to its “suggestions.” The exact penalties and benefits are up the GM, but it should be a weapon that is incredibly rewarding to use, incredibly dangerous to discard, and constantly pushing the wielder on an unknown path towards some final fate.
+
+_Source: RT Hostile Acquisitions, p. 140_
 
 ## Bloodskull Pendant
 
@@ -1305,6 +1348,18 @@ _Source: DW The Emperor's Chosen, p. 57_
 The hunters of Fedrid rarely go tracking without wearing a braid cloak. The cloak is made from the tough hide of a large herbivorous creature, called the Ungorth, which has evolved a tough hide to repel the sharp claws of its predators. The braid cloak is worn by hunters to protect against similar attacks, as the predators that fall from the trees on Fedrid are not particularly choosy about what they attack. Hunters often incorporate vines, leaves and other vegetation for camouflage. Outside of the Fedrid jungles, the cloak’s value is somewhat lessened. A braid cloak grants a +10 bonus on [Concealment](../skills/concealment-skill.md) Tests when worn in forest or jungle terrain. In addition, the cloak grants 1 Armour Point to the Body. The protection provided counts as Primitive.
 
 _Source: DH1 The Inquisitor's Handbook, p. 103 (described under “Braid Cloak, Fedrid”)_
+
+## Brass Prism
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 141 | official |
+
+### Description
+
+All who serve under the wheeled skull in the service of the Omnissiah dream binary dreams of the day they may purge their fleshy carcasses of pathetic emotions and undisciplined consciousness. Only when they are pure in thought can they be pure in their devotion to the Machine God. Many only achieve their goal after decades of linear meditations, focusing their minds away from the distractions of the flesh as they also substitute it with more worthy mechanical replacements. Others undergo the Rite of Pure Reason to achieve this perfect state of totally rational thought. In the Expanse there is a device that allows this blessed state of mind and more, and it is the goal of many throughout the region. It is the Brass Prism, and it has the wondrous ability to refract myriad thoughts into a single beam of blindingly brilliant mentality, faster than the finest of ancient cogitators or chem-acellerated lexmechanics. Those who have seen the Prism say it is in fact constructed of dull golden materials, but closer inspection indicates it is not one of the Seven Blessed Metals and is perhaps even of xenos origin. The main chassis is large and bulky, with heavy cables connected to a helm that adjusts to the size of whoever dons it. There is no instrumentality—once worn, it activates and moves its operator’s mind into a laser-like awareness with unmatched cognitive velocities. For followers of the Omnissiah, it is a state of holy rapture they are loath to end as they experience a mode of thought beyond even the rites of purity. Even those not part of the Machine Cult may also partake of such a blessing, finding their neurons superconductive and all emotional distractions removed. But there are dangers in imbibing of such a powerful concoction. Users strive to explore each tendril of knowledge to its ultimate end, a task as impossible as trying to find the end of a ray of starlight, and there are tales of users who even left themselves to waste away unto death rather than disrupt their blessed state. But for true devotees, this is a petty price for such a holy experience. While it is unlikely, it is possible that a crew may be able to barter a luckless owner for this priceless artefact, perhaps as they are unaware of its true value or have become to realise the price it invokes in use. More likely, it would be part of a plundered vault or spoils of conquest. Here it would take some study and research to determine its nature and worth, for unless the Explorers are skilled in such lore they may not immediately recognise the device. The Prism can be invaluable in many tasks and adventures, but also will draw much attention from agents of the Machine God throughout the Expanse and beyond. The Inquisition would also seek to examine it for possible xenos or Chaos taint, as they would any who use it. There are other drawbacks as well; those who use it for sustained periods of time find themselves becoming distracted by even the most prosaic of matters, and unable to focus for any length of time. Their minds become dependent on the Prism and only time away from it will allow them to regain their mental strength. As the Prism has yet to be fully understood, it is possible that the more obvious usages are but a side effect of its true, more sinister purpose. The exact effects of using the Brass Prism are illrepresented by granting mechanical benefits, though GMs could award bonuses to any Intelligence-based Skills when using the device. The true worth of the device should be answering questions Characters would normally have no way of finding out. Characters who use it should be able to ask the GM questions of events in their game and receive answers they normally could not comprehend, such as the true cause of the Siren Star’s supernatural effects and how to harness and replicate them at the wielder’s whims. However using such a device should always come with a price, as the user’s own intellect is warped and shaped by the Brass Prism. Eventually, the device should throw the user into irrevocable madness, or destroy their mind so utterly that they die.
+
+_Source: RT Hostile Acquisitions, p. 141_
 
 ## Bypass Spike
 
@@ -4694,6 +4749,18 @@ No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard o
 
 _Source: BC Tome of Fate, p. 42_
 
+## Quills of Kangak
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 142 | official |
+
+### Description
+
+This mysterious artefact is a bundle of quills from the ruff of Kroot Shaper Kangak. Some say these quills have medicinal properties well beyond anything the Imperium could muster, usable not only by the Kroot who guard them but by other creatures as well. Stories tell of a painful ritual in which dying Kroot have been healed of their wounds by tattooing pigments deep within the flesh using these quills. Stylized avian images, of what significance only those who work the rituals know, adorn the skin of those warriors deemed worthy of salvation from death. Beyond Shek—the Kroot warsphere floating somewhere in the Accursed Demesne—few know of the Quills or their miraculous properties. In the rare event that an Imperial citizen should secure the services and confidence of a Kroot mercenary, he would just as likely offer some cryptic words on the subject as deny the Quills’ existence altogether. Seeing the Quills used in a rare ritual outside of Shek is the surest way to confirm their existence, but such an event is unlikely as only the finest warriors of the Kroot receive a gift of the Quills’ healing. Additionally, the Kroot are keenly aware of the danger that knowledge of the Quills could bring should it be widely spread. Therefore, they only use them sparingly outside of the warsphere itself. Though explanations of how the Quills work remain vague and of an esoteric, primal sort, their use requires little effort given the fantastic nature of their effects. Kroot in possession of a Quill can perform the necessary oblations to complete a healing ritual by making a Hard (–20) [Scholastic Lore](../skills/scholastic-lore-skill.md) (Occult) Test. All other wielders of the Quills need knowledge of Kroot spiritual beliefs as well as a basic understanding of the ritual itself. Using a ritual, once these prerequisites are accomplished, demands an Arduous (–40) Scholastic Lore (Occult) Test. In either case, the ritual requires minimal supplies (appropriate fetishes and ink among them), at least two hours of ritual labour, and at least a few comrades willing to play minor roles as witnesses and support. A wounded or dying Kroot that receives benefits from a Quill’s rejuvenating effects heals at three times the normal rate and adds a bonus Wound to all supernatural healing effects until he has fully recovered. A human, Ork, or other beneficiary heals at twice their normal rate and also receives the bonus Wound from other healing effects until he has fully recovered. Damage that would otherwise require bionic replacements heals naturally, regenerating lost arms and internal organs over a period of one to two weeks. The Quills have an affinity for the Kindred of Kangak and the Kroot in general, deteriorating when used on other beings. Once used on a non-Kroot, a Quill has 1d5–2 uses left. If the result of the roll is 0 or less, the Quill becomes useless immediately. The GM should make this roll and keep it hidden from the players since this deterioration shows no physical sign on the Quill itself. This makes each Quill a valuable and finite resource, although the total number of Quills is unknown (and left up to GMs to determine).
+
+_Source: RT Hostile Acquisitions, p. 142_
+
 ## Rad Furnace
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
@@ -6319,6 +6386,18 @@ _Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
 On many primitive worlds, the inhabitants take trophies from notable kills, dead relatives or defeated enemies. A visit to the trophy maker sees the object properly preserved for display. From shrunken heads to bleached bones and stuffed animals, all sorts of keepsakes can be made.
 
 _Source: DH1 The Inquisitor's Handbook, p. 107_
+
+## True Fragments of Winterscale's Journal
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Hostile Acquisitions | 140 | official |
+
+### Description
+
+Those who travel though Winterscale’s Realm are used to using the ancient scraps that claim to be remnants of the great Sebastian’s fabled charts, for as poorly recorded as they are, they are still the most assured guides to safe travel. Each is priceless and invaluable for any Trader seeking to make his fortune. Even more sought after though is the actual journal Winterscale used to record his journeys, an object that so far remains a wisp of historical fancy. The only reason it is believed to actually exist are the pages that some claim to come from this apocryphal tome, for these pages reveal secrets of the Expanse that only a true explorer such as Winterscale would have uncovered in the centuries long ago. And such secrets they are! Each page seems unique (so far as those who own one and have compared warily obscured details with other owners), and each details priceless remembrances such as forgotten warp routes, carefully hidden caches of pillaged relics, precise dates and times of ore-rich asteroid passages, and more. To own one of the pages is to have tapped into the primordial secrets of the Expanse… or to have been duped by a clever forgery that may spell embarrassment at best or disastrous calamity at worst. Or of course to attract the attention of those who feel only they should be the rightful owners of such a treasure. Each of these pages (assuming it is actually true and not one of the many forgeries) contains invaluable information. It may lead the crew on a harrowing expedition to a seemingly worthless planetoid, where clever rockcrete craters hide stashes of purloined goods dating back to the initial explorations of the Expanse. It could offer more reliable and faster warp transits across the Realm, cutting many valuable days in travel. A page might offer tantalising hints at a dead civilisation that is yet to be plundered on a forgotten world, or details on races yet discovered. It could also be just the portion of an entry, leading the owners in search of the other pages to complete the puzzle or perhaps even work with the other owners in piecing together the mystery. To own one of the pages is to embark on a new level of opportunity in the Expanse, a double-edged blade indeed but one worth owning. At the very least, any True Fragment should provide the Explorers with a +20 to +50 bonus to [Navigation](../skills/navigation-skill.md) Tests within Winterscale’s Realm (depending on the quantity of information and number of pages in the Fragment). They could even increase the Profit Factor awarded when completing Endeavours within the region, as they help the Explorers traverse it more easily through secret paths amongst the stars. However, their true worth should be in revealing lost and valuable locations within Winterscale’s Realm, as well as secrets of Winterscale’s long and infamous dynasty that may prove valuable on their own.
+
+_Source: RT Hostile Acquisitions, p. 140_
 
 ## Tulius' Insight
 

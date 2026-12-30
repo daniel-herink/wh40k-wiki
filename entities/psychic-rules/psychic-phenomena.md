@@ -3,7 +3,7 @@ title: "Psychic Phenomena and Perils of the Warp"
 slug: psychic-phenomena
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -24,6 +24,7 @@ sources:
   - "dh2/dh2-core-rulebook p196"
   - "dh2/dh2-core-rulebook p197"
   - "dh2/dh2-core-rulebook p198"
+  - "dw/dw-achilusassault p84"
 ---
 
 # Psychic Phenomena and Perils of the Warp
@@ -179,6 +180,16 @@ _Source: RT Core Rulebook, p. 160–162_
 ### Perils of the Warp (DW)
 
 When a psyker reaches deeper into the Warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor that is invariably destructive and damaging. Sometimes this manifestation of the Warp is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In very rare instances, full-scale warp breaches with the direst of consequences can occur. When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the Warp. Any Unfettered Focus Power test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 6–1: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 6–2: Perils of the Warp.
+
+### Psykers and the Hadex Anomaly (DW)
+
+The radiance of the Hadex Anomaly corrupts psychic power as surely as it distorts the order of space and time. Psykers find their unnatural abilities riskier to use, their manipulations of empyrean energy more likely to attract reprisal from the Warp.
+
+**Time Distortions:** Whenever a Psyker (Librarians included) rolls on Table 6–1: Psychic Phenomenon (see page 187 in the Deathwatch Rulebook) while bathed in the glow of the Hadex Anomaly, add 1d10 to the result. Additionally, all rolls on Table 6-2: Perils of the Warp resulting in 38 or less trigger Chronological Incontinence, representing the Anomaly corroding time around the Psyker.
+
+**Resisting the Lamentation Wave:** All Psykers possessing the Telepathy discipline are at risk of intercepting the Lamentation Wave. Whenever a manifestation of the Limitless Grasp occurs within a Psyker’s Astrotelepathy range he must make an immediate Challenging (+0) Willpower Test. Failure means suffering 1d10 Insanity Points. A result of 96+ triggers the loss of 1d10 Wounds due to internal haemorrhaging.
+
+_Source: DW The Achilus Assault, p. 84_
 
 ### Psychic Phenomena Table (DW)
 

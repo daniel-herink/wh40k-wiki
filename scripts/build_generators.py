@@ -1,4 +1,4 @@
-"""build_generators.py -- entities/generators/: the GM's generators of all lines, one page each, and an index (layout approved by the user, docs/GM_TOOLS_LAYOUT.md).
+"""build_generators.py -- entities/generators/: the GM's generators of all lines, one page each, and an index (layout approved by the user, docs/PLAN.md).
 
 A stretch is (book, page, first heading, page, heading it stops at or None for the end of that page). The text comes from raw/, the tables from data/generator_tables.json (read from the
 page images where the text layer is scrambled) or, for The Koronus Bestiary, from raw/ itself. --check DIR writes the pages there and prints what is left out and what looks cut.

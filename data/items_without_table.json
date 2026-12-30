@@ -140,5 +140,137 @@
    "Availability": "Extremely Rare"
   },
   "add_to_item": true
+ },
+ {
+  "name": "True Fragments of Winterscale's Journal",
+  "slug": "rt-hostileacquisitions",
+  "page": 140,
+  "category": "other-gear",
+  "heading": "True Fragments of Winterscale's Journal",
+  "cells": {},
+  "parts": [
+   [
+    140,
+    "Those who travel though Winterscale"
+   ],
+   [
+    140,
+    "Each of these pages (assuming"
+   ],
+   [
+    140,
+    "and valuable locations within"
+   ]
+  ]
+ },
+ {
+  "name": "Bloodforged Blades",
+  "slug": "rt-hostileacquisitions",
+  "page": 140,
+  "category": "other-gear",
+  "heading": "Bloodforged Blades",
+  "cells": {},
+  "parts": [
+   [
+    140,
+    "It is mostly in the quiet times"
+   ],
+   [
+    140,
+    "Each of these weapons is unremarkable"
+   ],
+   [
+    141,
+    "subtle at first"
+   ]
+  ]
+ },
+ {
+  "name": "Brass Prism",
+  "slug": "rt-hostileacquisitions",
+  "page": 141,
+  "category": "other-gear",
+  "heading": "Brass Prism",
+  "cells": {},
+  "parts": [
+   [
+    141,
+    "All who serve under"
+   ],
+   [
+    141,
+    "Those who have seen the Prism"
+   ],
+   [
+    141,
+    "While it is unlikely"
+   ]
+  ]
+ },
+ {
+  "name": "Quills of Kangak",
+  "slug": "rt-hostileacquisitions",
+  "page": 142,
+  "category": "other-gear",
+  "heading": "Quills of Kangak",
+  "cells": {},
+  "parts": [
+   [
+    142,
+    "This mysterious artefact"
+   ],
+   [
+    142,
+    "Though explanations of how"
+   ],
+   [
+    143,
+    "Using a ritual"
+   ]
+  ]
+ },
+ {
+  "name": "Astrarium Koronus",
+  "slug": "rt-hostileacquisitions",
+  "page": 143,
+  "category": "other-gear",
+  "heading": "Astrarium Koronus",
+  "cells": {},
+  "parts": [
+   [
+    143,
+    "Rumours tell of an ancient"
+   ],
+   [
+    144,
+    "Should some lucky Explorers"
+   ]
+  ]
+ },
+ {
+  "name": "Ataxis",
+  "slug": "rt-hostileacquisitions",
+  "page": 144,
+  "category": "other-gear",
+  "heading": "Ataxis",
+  "cells": {},
+  "parts": [
+   [
+    144,
+    "An Adeptus Mechanicus vessel"
+   ],
+   [
+    144,
+    "go unnoticed to one"
+   ],
+   [
+    144,
+    "Without exercising restraint"
+   ],
+   [
+    145,
+    "about. His allies"
+   ]
+  ]
  }
 ]

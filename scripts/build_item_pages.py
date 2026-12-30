@@ -714,7 +714,12 @@ def main() -> int:
         if args.only and x["slug"] not in args.only:
             continue
         rec = book_meta.setdefault(x["slug"], next(r for r in manifest if r["slug"] == x["slug"]))      # the book may have no tables at all
-        text = text_under(args.raw_dir / rec["line"] / x["slug"] / f"{x['slug']}-full.md", x["page"], x["heading"])
+        full = args.raw_dir / rec["line"] / x["slug"] / f"{x['slug']}-full.md"
+        if "parts" in x:                                 # [[page, first words]]: the paragraphs with the rules, of a longer text
+            found = [block_starting(full, p, s) for p, s in x["parts"]]
+            text = " ".join(found) if all(found) else ""
+        else:
+            text = text_under(full, x["page"], x["heading"])
         known = items.get(("gear", norm_key(x["name"])))
         if not text or bool(known) != x.get("add_to_item", False) and not args.only:      # add_to_item: another book has the item in a table
             sys.exit(f"items_without_table.json: {x['name']}: no text, or already an item, or no item to add to")
