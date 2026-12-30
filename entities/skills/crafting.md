@@ -3,19 +3,23 @@ title: Crafting
 slug: crafting
 type: skill-rules
 created: 2026-12-26
-updated: 2026-12-26
-lines: [dh1]
-tags: [skill, line-dh1]
+updated: 2026-12-29
+lines: [dh1, dh2, ow]
+tags: [skill, line-dh1, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p246"
   - "dh1/dh1-the-inquisitor-s-handbook p247"
   - "dh1/dh1-the-inquisitor-s-handbook p248"
   - "dh1/dh1-the-inquisitor-s-handbook p249"
+  - "ow/ow-core-rulebook p116"
+  - "dh2/dh2-core-rulebook p98"
 ---
 
 # Crafting
 
-**See also:** [Trade](trade-skill.md)
+**See also:** [Trade](trade-skill.md), [Using Skills](using-skills.md)
+
+The rules down to the first source line are for Dark Heresy (1st ed.); [Only War](#only-war) and [Dark Heresy (2nd ed.)](#dark-heresy-2nd-ed) have their own, further down.
 
 There will come a time in every Acolyte’s career when they will crave something unique, perhaps a compact bolter with devotional inlays of gold, or maybe a cloak cut from the hide of a vanquished beast. They might even wish to erect a shrine to honour a comrade fallen in the name of the Emperor. Acolytes with the proper Skills can design and create these things, and many more besides, with the appropriate Skills and tools.
 
@@ -139,3 +143,87 @@ After rolling the final success, the work is complete. However, simply completin
 There may come a time for particularly difficult projects when it becomes clear that a substandard result, or even failure, is unavoidable. If you accumulate more than five negative degrees of success, the project has failed and all materials utilised in it are lost. You may also voluntarily abandon a project at any time during the Tests, yielding the same result.
 
 _Source: DH1 The Inquisitor's Handbook, p. 246–249_
+
+## Only War
+
+It is possible with the right Skills and materials for a character to create his own items, such as crafting basic gear and equipment like spears or storm-cloaks, brewing up herbal remedies or even advanced drugs and medicines, or building advanced gear such as automatic rifles or grenades. To create an item, a character needs three things: the right Skill, materials, and time.
+
+### Crafting Skills (OW)
+
+There are three different kinds of crafting Skills, each one covering the creation of different kinds of items.
+
+**Medicae:** This Skill allows a character to create all manner of drugs and poisons as detailed on page 198 of Chapter VI: Armoury. With the GM’s permission, players can even create new drugs and poisons based on the venom of slain creatures or to mimic the effect of certain worlds or environments. When creating drugs or poisons, a character always needs at least a small sample of the substance he is trying to create.
+
+**Survival:** This Skill allows a character to create any kind of primitive device or basic items such as clothing or foodstuffs. Survival can be used to craft any item with the [Primitive](../qualities/primitive-quality.md) Special Quality or any Low-tech Weapon (see Chapter VI: Armoury). With the GM’s permission, players can also create any simple item with this Skill provided it can be fashioned from unprocessed materials and lacks any complex moving parts (i.e. clothing, a cart, a hovel, etc.).
+
+**Tech-Use:** This Skill allows a character to create complex or technical devices such as those commonly created within the forges of Imperial worlds. With the GM’s permission, any weapon, armour, explosive, or piece of tech can be created using this Skill. Unlike Survival and Medicae, however, many items created using this Skill are fiendishly complex or their design a closely guarded secret and are only available to characters with the right knowledge and access to advanced workshops.
+
+### Materials (OW)
+
+When creating an item, a character must have access to the right materials, otherwise he cannot make it. Whether or not these materials are on hand is up to the GM, though common sense should play a part (i.e. a character on a feral world is going to have access to lots of basic materials good for the [Survival](../skills/survival-skill.md) Skill but might have trouble finding the complex parts or manufacturing base needed to make an autogun). Once it has been determined whether or not the materials are on hand, the GM then decides if the character needs to expend any resources acquiring them. As a general rule when creating items using the [Tech-Use](../skills/tech-use-skill.md) Skill (or the [Medicae](../skills/medicae-skill.md) Skill when creating advanced drugs such as those not occurring naturally), characters must always buy materials. Items crafted with Survival, on the other hand, can other be made from “found” materials, such as fashioning a bow when in a forest, or making a spear from scrap metal in an underhive. When acquiring materials for crafting, determine the item’s Availability and then decrease it by one step (i.e. Average items become Common, Common items become Plentiful, etc.). The character then makes a Logistics Test to acquire the materials just as if he were acquiring an item. Once he has the materials, he can then try to create the item.
+
+### Time (OW)
+
+Creating an item takes time and is always an Extended Test set by the GM. The length of the Extended Test and the time it takes depends on the complexity of the item. While both these factors are up to the GM, he can use Table 4-2: Crafting Items as a guideline.
+
+**Table 4–2: Crafting Items**
+
+| Type of Item | Time | Extended Test Successes |
+|---|---|---|
+| Chem-Use: Natural Drugs/Poisons | 1d5 hours | 4 |
+| Chem-Use: Synthetic Drugs/Poisons | 2d10 hours | 8 |
+| Survival: Weapons | 1d5 hours | 5 |
+| Survival: Armour | 1d10 hours | 6 |
+| Survival: Gear | 1d5 hours | 3 |
+| Tech-Use†: Weapons | 1d5 days | 8 |
+| Tech-Use†: Armour | 1d10 days | 12 |
+| Tech-Use†: Gear | 1d5 days | 8 |
+
+†Note in the case of Tech-Use, characters cannot create items they do not have access to designs for.
+
+The GM can also modify Crafting Tests depending on factors such as the presence of assistants, the workshop or lab available, or an excess of funding or materials.
+
+_Source: OW Core Rulebook, p. 116_
+
+## Dark Heresy (2nd ed.)
+
+It is possible—with the right skills and materials—for a character to create his own items: crafting basic gear and equipment like spears or storm-cloaks, brewing up herbal remedies and advanced drugs and medicines, or building advanced weapons and works of art. To create an item, a character needs three things: the right skill, materials, and time.
+
+### Crafting Skills (DH2)
+
+There are four different kinds of crafting skills, each one covering the creation of different kinds of items.
+
+**Medicae:** This skill allows a character to create all manner of drugs and poisons as detailed on page 172 of Chapter V: Armoury. With the GM’s permission, players can even create new drugs and poisons based on the venom of slain creatures or to mimic the effects of certain environments (note that here a character always needs at least a small sample of the original substance).
+
+**Survival:** This skill allows a character to create any kind of basic device or basic item such as clothing or foodstuffs. Survival can be used to craft any item with the [Primitive](../qualities/primitive-quality.md) special quality or any Low-tech Weapon (see Chapter V: Armoury). With the GM’s permission, players can also create any simple item with this skill, provided it can be fashioned from unprocessed materials and lacks any complex moving parts (i.e., clothing, a cart, a hovel, etc.).
+
+**Tech-Use:** This skill allows a character to create complex or technical devices such as those commonly created within the forges of Imperial worlds. With the GM’s permission, any weapon, armour, explosive, or piece of tech can be created using this skill. Unlike things made with Survival and Medicae, however, many items created using this skill are fiendishly complex, or their designs a closely guarded secret, and are only available to characters with the right knowledge and access to advanced workshops.
+
+**Trade:** This skill allows a character to manufacture things, from inspiring sculpture to mighty starships. What can be created depends on the speciality (see page 118). Like items made with Tech-Use, these often require advanced workshops and specialised materials. Trade crafting often involves fashioning new, unique items of personal design, and thus do not always require detailed plans for the item. Major projects, such as vehicles or huge statuary, should require large amounts of time, with the GM altering the Time listings in Table 3–2: Crafting Items from hours to days or even months and longer.
+
+### Materials (DH2)
+
+When creating an item, a character must first have access to the right materials. Whether these materials are on hand is up to the GM, though common sense should play a part (i.e., a character on a feral world is going to have access to many basic materials good for the [Survival](../skills/survival-skill.md) skill, but might have trouble finding the parts needed to make an autogun). Once it has been determined whether the materials are on hand, the GM then decides if the character needs to expend any resources acquiring them. As a general rule, when creating items using the [Tech-Use](../skills/tech-use-skill.md) skill (or the [Medicae](../skills/medicae-skill.md) skill when creating advanced drugs, such as those not occurring naturally), characters must always buy materials. Items crafted with Survival, on the other hand, can other be made from “found” materials, such as fashioning a bow when in a forest, or making a spear from scrap metal in an underhive. When acquiring materials for crafting, determine the item’s Availability and then decrease it by one level (i.e., Average items become Common, Common items become Plentiful, etc.). The character then makes a Requisition test to acquire the materials just as if he were acquiring an item. Once he has the materials, he can then try to create the item.
+
+### Time (DH2)
+
+Creating an item takes time and is always an Extended test set by the GM. The length of the test and the time it takes depends on the complexity of the item. While both these factors are up to the GM, he can use Table 3–2: Crafting Items as a guideline. The Game Master can also modify Crafting tests depending on factors such as the presence of assistants, the workshop or lab available, the levels of funding or materials available, and the quality of each.
+
+**Table 3–2: Crafting Items**
+
+| Type of Item | Time | Extended Test Successes |
+|---|---|---|
+| Medicae: Natural Drugs and Poisons | 1d5 hours | 4 |
+| Medicae: Synthetic Drugs and Poisons | 2d10 hours | 8 |
+| Survival: Weapons | 1d5 hours | 5 |
+| Survival: Armour | 1d10 hours | 6 |
+| Survival: Gear | 1d5 hours | 3 |
+| Tech-Use†: Weapons | 1d5 hours | 8 |
+| Tech-Use†: Armour | 1d10 hours | 12 |
+| Tech-Use†: Gear | 1d5 hours | 8 |
+| Trade: Small Art, Minor Projects | 1d5 hours | 4 |
+| Trade: Large Art, Major Projects | 1d10 hours | 12 |
+
+†Note in the case of Tech-Use, characters cannot create items they do not have access to designs for.
+
+_Source: DH2 Core Rulebook, p. 98_

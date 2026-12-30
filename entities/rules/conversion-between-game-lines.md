@@ -4,8 +4,8 @@ slug: conversion-between-game-lines
 type: rules
 created: 2026-12-29
 updated: 2026-12-29
-lines: [dw, bc]
-tags: [rules, line-bc, line-dw]
+lines: [dw, bc, ow]
+tags: [rules, line-bc, line-dw, line-ow]
 sources:
   - "bc/bc-core-rulebook p281"
   - "bc/bc-core-rulebook p282"
@@ -18,6 +18,9 @@ sources:
   - "dw/dw-ritesofbattle p71"
   - "dw/dw-ritesofbattle p72"
   - "dw/dw-ritesofbattle p73"
+  - "ow/ow-core-rulebook p311"
+  - "ow/ow-core-rulebook p312"
+  - "ow/ow-core-rulebook p313"
 ---
 
 # Conversion between Game Lines
@@ -215,3 +218,117 @@ The change to Unnatural Characteristics is particularly significant when dealing
 | Unbalanced, Unwieldy | Weapons with these properties can no longer be used to make Lightning Attacks. |
 
 _Source: BC Core Rulebook, p. 281–287_
+
+## Only War
+
+### Using Only War with Other Games (OW)
+
+The ONLY WAR roleplaying game is a game of battlefield heroism, and as such a host of NPCs, suitable for use as both allies and adversaries, can be found within the character creation guidelines and adversary sections of BLACK CRUSADE, DEATHWATCH, ROGUE TRADER, and DARK HERESY. A wealth of setting information can likewise be found in the other books of the WARHAMMER 40,000 ROLEPLAY line.
+
+### Bringing Other Games into Only War (OW)
+
+The things a Guardsman can run into on the battlefields of the 41st Millennium are wide and varied. The other books of the WARHAMMER 40,000 ROLEPLAY line offer great resources for allies and enemies of all kinds.
+
+#### Dark Heresy in Only War (OW)
+
+DARK HERESY presents a wealth of knowledge about the dayto-day operations of the Imperium as a whole, and what life is like for its common citizens, as well as specific information about the operations of the Inquisition. Any number of missions might bring an ONLY WAR group face-to-face with an Inquisitor, or at least his Acolytes, and an Inquisitor has the authority to swoop in and commandeer a squad, regiment, or entire campaign for whatever arcane and inscrutable reasons he desires. Inquisitors themselves are strange and aloof—the nature of their service to the Emperor often keeps them at arm’s length from other members of the Imperium. Entire adventures or campaigns can be set around such a central figure. DARK HERESY also has a whole host of adversaries that an Imperial Guard squad could theoretically find itself in combat against. The pages of the DARK HERESY books are filled with cults, servants of the Ruinous Powers, strange xenos threats, daemons, and Imperial traitors. The Calixis Sector is a rich and varied place to set any ONLY WAR campaign. In fact, two of the sample regiments, the Maccabian Janissaries and the Brontian Longknives, hail from that sector of the galaxy, and the Spinward Front is merely its subsector. Any campaign that prominently features either of these regiments would benefit greatly from a more nuanced understanding of the sector of space they call home.
+
+#### Rogue Trader in Only War (OW)
+
+ROGUE TRADER has ship-to-ship combat rules that are as well-suited to simulating high-level Imperial Navy engagements as they are to the operations of any given Rogue Trader vessel. ROGUE TRADER also has plenty of extra details on what life is like inside an Imperial starship, something the Guardsmen of ONLY WAR will undoubtedly experience as they are ferried from campaign to campaign in service to the Emperor. While the Koronus Expanse has very little Imperial Guard presence, there are plenty of threats that snake their dark tentacles into other parts of the galaxy, and large-scale Imperial military operations, though rare, do occasionally happen there. Many of the dread xenos threats that make that dark frontier their home can just as easily rear their ugly head in the Calixis Sector. Inquisitors and high level Rogue Traders are completely capable of diverting the interests of the Imperial Guard to whatever sector of space they so choose, so it is not without precedent that a few regiments would be called to fight in the Koronus Expanse, without reinforcement and far from the safety of the Imperium as a whole.
+
+#### Deathwatch in Only War (OW)
+
+Bringing a DEATHWATCH game into an ONLY WAR game might, at first glance, seem like one of the easiest campaigns to combine, but it is actually one of the trickiest. It’s very difficult to reconcile the disparate power levels of Space Marines and Imperial Guardsmen, and the genetic super-soldiers of the Adeptus Astartes can easily overshadow Imperial Guard characters. Space Marines in an ONLY WAR campaign are best used sparingly, and will always be a source of shock and reverence for any Imperial Guard characters they encounter. The Jericho Reach setting, however, is an extremely rich place for a Guardsman to be. The Achilus Crusade is seeing some of the most desperate and pitched battles in the galaxy, and any Imperial Guard regiment would be right at home fighting in any of the three battlefronts of that massive conflict.
+
+#### Black Crusade in Only War (OW)
+
+BLACK CRUSADE has a host of enemy options for the heroes of the Imperial Guard. The character creation system of BLACK CRUSADE can just as easily be used to create epic villains as PCs, whether the GM wants an Apostate and his army of Chaos-worshippers or a small but terrifying squad of Chaos Space Marines. BLACK CRUSADE characters make excellent antagonists for the Imperial Guard, especially as enemy commanders or recurring villains. Ships are lost in the warp all the time, and though chances are unlikely that a regiment of the Imperial Guard would survive for any length of time in the Screaming Vortex, that could be the basis for a very interesting (if harrowing) campaign, as the regiment literally has to fight its way through hell and back.
+
+### Bringing Only War into Other Games (OW)
+
+Being the largest military organisation in the entire galaxy, the Imperial Guard affects every corner of the Imperium in some way. This makes ONLY WAR a great resource for use with any of the other books of the WARHAMMER 40,000 ROLEPLAY line.
+
+#### Only War in Dark Heresy (OW)
+
+The Guardsman career can easily be fitted into a position of battlefield command. Massive battles can easily be integrated into a DARK HERESY campaign, either for a session or as part of a grand campaign.
+
+Fighting alongside the campaigns of the Spinward Front is also a viable option for any Inquisitor and his retinue, as there are plenty of xenos and daemonic threats in the area, and hordes of heretics to root out.
+
+#### Only War in Rogue Trader (OW)
+
+Each Rogue Trader already has an army unto himself, the loyal men and women of the ship’s crew. The massive battle rules work equally well for a Trader’s private armies and personal defence forces as they do for the Imperial Guard, with the ship’s Arch-Militant or even the Rogue Trader himself acting as the army’s commander as they pacify a belligerent planet. A Rogue Trader may easily prosecute an entire campaign for his own personal profit and pleasure, either against one of the fringe worlds outside of Imperial authority or against one of his rivals. The Spinward Front also has the potential for of profit. A clever or desperate Rogue Trader may also hitch his cause to the any of the many Imperial Guard campaigns being prosecuted in the area: blockade running, acting as a troop transport, and privateering to his heart’s content, and getting paid twice; once in plunder and again by the Imperium.
+
+#### Only War in Deathwatch (OW)
+
+DEATHWATCH has a host of options for requisitioning Imperial allies, and RITES OF BATTLE introduces the Imperial Assets component of the requisition rules. With ONLY WAR players can make more detailed Imperial allies, and lead them to battle with a host of vehicle and regimental rules that can easily be adapted to a DEATHWATCH campaign.
+
+#### Only War in Black Crusade (OW)
+
+Normally, when a PC or a squad reaches 100 on the corruption track, the game is over. In BLACK CRUSADE, however, that’s where the game begins. If the GM and his players are interested in the further adventures of a squad that has turned traitor, he may convert them over to BLACK CRUSADE characters. The massive battle rules are excellent for depicting the internecine squabbling of the servants of Chaos, and the Imperial Guardspecific character creation rules could easily be used to create a dreaded regiment of the damned.
+
+### Conversion Rules (OW)
+
+Some of the most common mechanical questions for integrating characters from different games are covered here, although this discussion is by no means exhaustive, and the finer points must always be up to the GM’s judgement. When running a game using characters or other elements from more than one WARHAMMER 40,000 ROLEPLAY game, the GM should select a primary game, and the game is then run under the mechanics of the primary game. All game play follows the Playing the Game and Combat Chapters of the primary game and that system’s rules for Psychic Powers. Characters from games other than the primary game use their own system’s rules for character creation and progression. The characters’ access to Skills and Talents is therefore also based on their own system, though with any differences in a Skill or Talent’s wording or rules, the primary game takes priority. Many Skills, Talents, Traits, and Weapon Qualities have changed in small but significant ways from the versions found in previous games. The remainder of this section covers in broad and simple terms some the biggest differences that may affect characters created from games other than ONLY WAR: Degrees of Success and Failure: Degrees of Success and Failure in the previous games begin at 0, for succeeding or failing by less than 10, with a single Degree for every full 10 by which the Test was passed or failed. ONLY WAR instead begins at 1 Degree for the most basic level of success, adding an additional Degree of Success or Failure for every 10 as above. The overall difference is of one Degree in either direction, and elements converted from other games should be adjusted to account for this change.
+
+**Skills:** A number of skills present in previous games have been consolidated into a smaller number of broad skills in ONLY WAR. In addition, the system for Skill Mastery has changed slightly, adding an additional level of mastery that didn’t exist previously. Table 9–11: Skill Changes summarizes these changes. With regards to Skill Mastery, any character with a +20 in a given Skill and the Talented Talent for that Skill, should be considered to have it at the Veteran Skill Rank in ONLY WAR terms. Players should notice that, in turn, there is no longer a “Talented” Talent that provides +10 to a chosen Skill. In addition, the [Invocation](../skills/invocation-skill.md) skill has been removed.
+
+**Talents:** A number of Talents presented in previous games have been changed or renamed in ONLY WAR, the main details of which are summarised in Table 9–12: Talent Changes. In addition, a number of abilities that were previously Talents have now been redefined as bionic implants augmented by Talents, though the effects have largely remained the same.
+
+**Traits:** A number of Traits presented in previous games have been changed or renamed in ONLY WAR, the main details of which have been summarised in Table 9–13: Trait Changes. The change to Unnatural Characteristics is particularly significant when dealing with Player Characters, specifically Ascension-level DARK HERESY characters, all DEATHWATCH characters, and xenos characters from ROGUE TRADER. The Characteristic Bonuses of all such characters should be recalculated when transferring them into ONLY WAR.
+
+**Weapon Qualities:** A number of weapon qualities presented in previous games have been changed or renamed in ONLY WAR, the main details of which have been summarised in Table 9–14: Weapon Quality Changes.
+
+**Table 9–11: Skill Changes**
+
+| Only War Skill | Previous Warhammer 40,000 Roleplay Skill |
+|---|---|
+| Acrobatics | Acrobatics, Contortionist |
+| Athletics | Climb, Swim |
+| Awareness | Awareness, Lip Reading, Search |
+| Charm | Charm, Performer |
+| Commerce | Barter, Commerce, Evaluate (with regard to an item’s worth only) |
+| Logic | Logic, Gambling, Tactics |
+| Linguistics | Ciphers, Literacy, Secret Tongue, Speak Language |
+| Medicae | Chem-Use, Medicae |
+| Operate | Drive, Pilot |
+| Parry | Not previously a Skill; any character with WS advances or a WS 50+ should have the Parry Skill |
+| Stealth | Concealment, Silent Move, Shadowing |
+| Survival | Survival, Tracking, Wrangling |
+| Tech-Use | Demolitions, Tech-Use |
+| Toughness† | Carouse |
+
+†Carouse has been removed and should now be resolved with a Toughness Characteristic Test.
+
+**Table 9–12: Talent Changes**
+
+| Only War Talent | Changes from Previous Systems |
+|---|---|
+| Weapon Training | Pistol Weapon Training, Basic Weapon Training, Heavy Weapon Training; individual Weapon Training Talents in Only War cover a different range of weapons than those in previous games. |
+
+**Table 9–13: Trait Changes**
+
+| Only War Trait | Changes from Previous Systems |
+|---|---|
+| Brutal Charge (X) | This Trait, rather than giving a flat +3 bonus to Damage, adds (X) Damage to attacks made in the same Round as the charge. |
+| Daemonic | This Trait no longer multiplies Toughness Bonus, but rather increases the Toughness Bonus by a static value. A good rule of thumb is that a 3–5 point increase to Toughness Bonus is functionally equivalent to doubling the Characteristic Bonus. |
+| Deadly Natural Weapons | Previously named Improved Natural Weapons. |
+| Multiple Limbs (X) | Previously known as Multiple Arms, this gave a flat modifier. Now it varies depending on how many additional arms the creature possesses. |
+| Quadruped | This Trait, rather than multiplying movement rates, adds a flat bonus of +2 for every pair of legs beyond the first. The movement values of creatures should be recalculated to take this into account. |
+| Toxic (X) | This Trait now deals Damage to anyone who successfully attacks the creature, and the Toughness Test suffers a penalty equal to ten times (X). |
+| Unnatural Characteristics | These Traits no longer multiply Characteristic Bonuses, but rather increase them by a flat value. A good rule of thumb is that a 3–5 point increase to a Characteristic Bonus is functionally equivalent to the level of the old Unnatural Characteristics values. |
+| Unnatural Speed | This Trait no longer exists. Unnatural Agility now increases movement values where it did not before, rendering Unnatural Speed redundant. |
+
+**Table 9–14: Weapon Quality Changes**
+
+| Only War Weapon Quality | Changes from Previous Systems |
+|---|---|
+| Concussive (X) | Concussive previously had no variable value; Concussive weapons from previous books should be treated as Concussive (1). |
+| Felling (X) | Felling weapons no longer simply remove levels of Unnatural Toughness. The change to Unnatural Characteristics means that a value of 3–5 is appropriate for a weapon from a previous game with Felling (1). |
+| Flame, Spray | The old Flame Quality has now been split into two qualities—one covering the chance of igniting a target, the other covering the manner of attack. All weapons that had a chance of setting a target alight have the new Flame quality, while all weapons that previously had the Flame Quality should now have both Flame and Spray. |
+| Primitive | Primitive has changed from a weapon type to a Quality (Primitive weapons are now Low-tech weapons). Old Primitive weapons should, as a rule of thumb, gain Primitive (8) instead, unless there is some compelling reason to have a higher or lower value. |
+| Reliable | Reliable weapons now jam on an unmodified roll of 00. |
+| Scatter | The change to this quality can be applied without difficulty to weapons from the previous games. |
+| Unbalanced, Unwieldy | Weapons with these properties can no longer be used to make Lighting Attacks. |
+
+_Source: OW Core Rulebook, p. 311–313_

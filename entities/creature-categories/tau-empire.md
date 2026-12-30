@@ -3,7 +3,7 @@ title: "Tau Empire"
 slug: tau-empire
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt, dw, bc, ow, dh2]
 tags: [creature-category, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -19,6 +19,8 @@ sources:
 ---
 
 # Tau Empire
+
+**See also:** [Formations](../rules/formations.md) (OW)
 
 **Part of:** [Xenos](xenos.md)
 

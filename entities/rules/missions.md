@@ -4,8 +4,8 @@ slug: missions
 type: rules
 created: 2026-12-27
 updated: 2026-12-29
-lines: [dw]
-tags: [rules, line-dw]
+lines: [dw, ow]
+tags: [rules, line-dw, line-ow]
 sources:
   - "dw/dw-corerulebook p227"
   - "dw/dw-corerulebook p228"
@@ -25,9 +25,14 @@ sources:
   - "dw/dw-living-errata-v1-1 p6"
   - "dw/dw-living-errata-v1-1 p9"
   - "dw/dw-nemesisincident p5"
+  - "ow/ow-core-rulebook p297"
+  - "ow/ow-core-rulebook p298"
+  - "ow/ow-core-rulebook p299"
 ---
 
 # Missions
+
+**See also:** [Medals and Honours](medals-and-honours.md) (OW)
 
 ## Deathwatch
 
@@ -460,3 +465,109 @@ _Source: DW Core Rulebook, p. 227–276_
 During any Deathwatch mission, there is a possibility that things do not go according to plan (even for the mighty Space Marines!). When this occurs, it is known as a Complication (see page 231 in the Deathwatch Rulebook), and it is a tool for the GM to use to alter the nature of the mission and add additional layers of challenge and uniqueness to the story. At the GM’s discretion, he may either select Chapter Mystery as the Mission’s Complication or he may replace the “A Bad Beginning” result from Table 7–17 on page 231 in the Deathwatch Rulebook. If this Complication is selected for the Mission, at the GM’s discretion, the Kill-team’s cohesion is reduced by 2 (or even more, at the GM’s discretion). This represents mistrust, misunderstandings, secrecy, and perhaps even some abrupt disappearances of a particular Space Marine during the Mission. The GM is encouraged to add additional Cohesion rewards, however, if the Kill-team successfully resolves any of these issues along the way.
 
 _Source: DW The Nemesis Incident, p. 5_
+
+## Only War
+
+In ONLY WAR, mission parameters exist to aid the GM in fashioning scenarios and encounters for his players. While missions can be extremely varied in terms of details, adversaries and location, most missions fall under a few very broad categories. These missions are the heart of an Imperial Guardsman’s duty, and the penalties for ignoring or failing these orders can be dire.
+
+### Briefing (OW)
+
+The main duty of the soldiers of the Imperial Guard is a simple one: follow orders. The reality of following this directive, unfortunately, can be very complicated. There are a wide variety of orders, some of which are very specific, and some of which are vague. Some commanding officers are controlling, while others prefer to give their subordinates looser directives. The method through which a unit receives its commands varies by regiment, by rank, and by the state of the campaign and the whim of its commanding officers. The chain-ofcommand may send the Squad its next mission by vox, courier, or the Player Characters may be briefed directly by high command (usually necessitating an intimidating visit to headquarters, which could be anything from a tent to a fortified bunker to an orbiting starship). The orders may be standing orders, telling the unit to engage in a given action until told otherwise, or they might be active orders, directing the unit to accomplish a given objective or objectives. Sometimes orders are nebulous, and sometimes conflicting orders are given. Many times orders will be handed out with incorrect or incomplete intel. Orders also sometimes come from outside the normal chain-of-command, such as when a unit in the field is requisitioned by an Inquisitor or fall under the control of another pillar of the Imperium. Navigating these choices can be tense, and deciding who to trust and when, may lead to some very tense moments for the players.
+
+#### Active Missions (OW)
+
+Active Missions usually revolve around specific objectives handed down to the squad by command, and they are normally offensive in nature. Every Active Mission will have a primary objective that the squad is required to complete, and many will have secondary and even tertiary objectives assigned to them. These missions have a clear goal and ending that the squad can work towards.
+
+**Common Active Mission Archetypes:** Recon, Escort, Assault, Search and Destroy, Special Ops, Open Warfare.
+
+#### Standing Orders (OW)
+
+Standing orders are usually more nebulous in nature. While standing orders are occasionally results-oriented, they are usually not, and they are always open ended. If a unit receives a standing order to patrol a certain location or defend a given fortification, it may be for an indeterminate amount of time. Standing orders may last months, years, or sometimes even decades.
+
+**Common Standing Order Archetypes:** Clearing Patrol, Guard Duty, Fortification, Rest and Refit.
+
+#### General Orders (OW)
+
+General Orders are directives, procedures, and protocols mandated by command. General orders may be things as simple as the order to minimize civilian casualties (a rarity) or utilize certain established code-phrases in official military communication, or as complex as precise chemical earthsalting directives the unit is expected to abide by as it makes a tactical withdrawal on an agri-world.
+
+### Objectives (OW)
+
+All Active Missions and most Standing Orders have one or more objectives that the players must achieve in order for the Mission to be completed. An objective is a way of quantifying the success of an Active Mission, giving the players a set of clear goals for their characters to achieve. In keeping with the military nature of ONLY WAR, objectives are typically set by the GM when the Mission is created and passed on to the characters during the Mission briefing. However, such is the fickle nature of war that objectives can often change during the course of a Mission. There are three kinds of objectives, some or all of which may be present in an Active Mission:
+
+#### Primary Objectives (OW)
+
+These are the key objectives to the Mission that are vital for its completion. If the players do not complete their primary objectives, then the Mission is considered a failure. For this reason, when the GM sets the Mission’s primary objectives, he should keep them as simple and as broad as possible. For instance, a primary objective could be to destroy an enemy base, leaving the method of its destruction up to the players. The players should be aware that to complete their Mission they must complete their primary objectives.
+
+#### Secondary Objectives (OW)
+
+Most Missions have additional objectives attached to the primary objective, which reinforce the Mission’s success. For instance, if the primary objective is to destroy an enemy base, it might also come with a secondary objective to destroy the nearby enemy landing platform. Typically, secondary objectives are smaller and easier to complete than primary objectives, though they nonetheless require a degree of daring and effort on the part of the players. While completing secondary objectives does not govern the success or failure of the Mission in the same way as primary objectives do, their completion reinforces the Mission’s success.
+
+#### Tertiary Objectives—Targets of Opportunity (OW)
+
+After primary and secondary objectives come tertiary objectives, also known as targets of opportunity. These are not objectives in the strictest sense and do not directly influence the completion of the core Mission. They do, however, present the Squad with a chance to earn more glory for themselves and further enhance their standing with command by proving their skill on the battlefield. A typical target of opportunity could be eliminating an enemy commander, destroying a munitions supply dump, or liberating Imperial captives. The GM should give limited information or hints about the Mission’s targets of opportunity during the mission briefing, leaving it up to the players to identify them during the game.
+
+### Mission Archetypes (OW)
+
+Listed below are some Mission archetypes for an Imperial Guard Squad that the GM can use as the basis for creating his own Missions:
+
+#### Reconnaissance (OW)
+
+Recon missions favour fast-moving vehicles and sharp-eyed soldiers. Intelligence gathering is a vital part of the war effort, and often times the subject of a recon mission will be the subject of a search and destroy mission down the line. An example of a reconnaissance mission would be locating an enemy war machine, or getting the rough count of an approaching Ork horde.
+
+#### Clearing Patrol (OW)
+
+Clearing patrol missions involve the unit investigating a given area, often proceeding in a set pattern, and eliminating any enemy forces they find there. If given as a standing order, a clearing patrol will usually set a given unit a swathe of territory that must be kept under that unit’s sphere of influence. A variation on this theme with a given target already in mind is a Search and Destroy mission.
+
+#### Escort (OW)
+
+An escort mission has the unit protecting a target or targets while on the move. Escort missions often involve securing supply lines, bodyguard missions for high-ranking officers, or protecting slower moving support vehicles.
+
+#### Assault (OW)
+
+An assault mission is an order to take an objective, which could be a bunker, a hill, a cluster of buildings, or a simple patch of ground. An assault mission against a well-entrenched foe is extremely dangerous, some of the highest casualties are incurred from assaulting a fortified enemy position.
+
+#### Defence (OW)
+
+A defence mission is an order to defend an objective. These missions will sometimes have the Guardsmen fortifying the objective, by building trenches and sandbagging entrances, though sometimes the mission may be simple Guard Duty.
+
+#### Special Ops (OW)
+
+Special Operations missions are usually done behind enemy lines, and usually place stealth as a high priority. Assassination missions and sabotage missions fall under this archetype, which may have a small team of squad veterans sneak into an enemy encampment and kill their commander, or rig a bridge with explosives ahead of an oncoming transport convoy.
+
+#### Rest and Refit (OW)
+
+Rest and Refit is the duty everyone wants to pull. Usually involves light guard duty far from the front, as well as vehicle maintenance and repair.
+
+#### Open Warfare (OW)
+
+An open warfare mission involves epic-scale front-line fighting on one of the campaign’s main battlefronts. These battles may have kilometre-long battle lines, thousands or millions of combatants, and may last days or even years. See Running Massive Battles on page 301 for further information.
+
+### Mission Complications (OW)
+
+These Mission complications are ways in which the GM can keep the players off balance and make the mission more interesting by adding the “fog of war”:
+
+#### Bad Intel (OW)
+
+Frequently the Imperium’s intelligence about its foes is just plain wrong. Commanders base decisions on unfounded information and send common soldiers to pay for their ignorance. The players will notice something off or contradictory to the intelligence they received in their briefing. Sometimes this incorrect information is merely inconvenient, such as discovering a mountain pass is snowed in or a bridge on the map has been destroyed. Sometimes this is disastrous, such as when enemy forces are far more numerous and powerful than the unit was previously led to believe. In this instance, a tactical withdrawal may be in order.
+
+#### Friendly Fire (OW)
+
+During a mission, the squad may be mistaken for an enemy unit, or find itself subject to Imperial ordnance fire. This is especially troublesome if communication channels are down. The players need to find some way to rectify the situation without causing too much damage to their fellow soldiers.
+
+#### They Knew We Were Coming... (OW)
+
+The enemy has been forewarned of the squad’s arrival, perhaps because of superior reconnaissance, but perhaps there is a traitor in the Imperial Guard’s ranks.
+
+#### Cut Off (OW)
+
+The battle-lines shift, and the unit finds itself cut off from the main Imperial force. It is unlikely that they’ll be able to vox in for support, and they may have to travel quite a way to regroup if they don’t have the strength to break back through the enemy’s lines and return to safety.
+
+#### Rivalry (OW)
+
+The unit is working in close proximity to another Imperial Guard unit with which they have knowingly or unknowingly developed a rivalry. That unit may be attempting to accomplish the same or a similar objective, and may be looking at the Squad’s objective as their own potential target of opportunity.
+
+### Debriefing (OW)
+
+The first order of business after any major engagement is damage assessment and burial (if the unit has time for it). Burial Procedures are handled by regimental tradition, and are as diverse as the planets from where the Imperial Guard claims its tithe. Guardsmen from a regiment composed of primitive warriors may hold elaborate ceremonies, burning their fallen comrades on funeral pyres and singing dirges about their ancestors well into the night, while Guardsmen from a particularly brutal Death World may do little more than grab their dead brothers’ dog tags and any boots in good repair before moving on. Damage Assessment is handled by the unit’s quartermaster, though some larger units (or units that are composed primarily of illiterate soldiers) may have a Departmento Munitorum adjutant that handles this paperwork for them. Once the unit has returned to their lines or base camp and met up with the rest of the army, they can expect to be fully debriefed. A Squad of lower rank, one that has habitually upset command, or one has simply gained the enmity of the wrong people, can usually expect to have their unit thoroughly inspected, to have most of their command decisions critiqued, to experience relatively hostile interrogations, and be expected to file detailed after-action reports. Veteran Squads or Squads who have successfully gained the respect of the campaign’s commanding officers (or who have successfully bootlicked their way into little or no oversight) are usually given much greater autonomy, with a cursory inspection and with command only intervening in the case of gross misconduct, disobeying orders, or abuse of command (real or perceived). It is at this time that medals and honours are awarded, disciplinary actions noted, reports filed, any necessary executions carried out, and new orders given.
+
+_Source: OW Core Rulebook, p. 297–299_

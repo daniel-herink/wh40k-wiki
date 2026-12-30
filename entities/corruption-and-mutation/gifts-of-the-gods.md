@@ -31,6 +31,8 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**See also:** [Marks of Chaos for enemies](../creature-categories/chaos.md#marks-of-chaos-for-enemies) (OW)
+
 In Black Crusade a character who passes a point on the Corruption Track rolls for a Gift of the Gods, not for mutations or malignancies.
 
 ## BC

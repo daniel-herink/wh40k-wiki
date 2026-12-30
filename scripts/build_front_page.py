@@ -13,7 +13,7 @@ TOPICS = {
     "Rules": [
         ("rules", "General Rules", "tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith"), ("psychic-rules", "Psychic Rules", "using psychic powers, phenomena, astropaths"),
         ("dark-arts", "Dark Arts", "daemon weapons and engines, rituals, sorcery, possession, pacts"), ("corruption-and-mutation", "Corruption and Mutation", "Corruption, Insanity, fear, mutations, Gifts of the Gods"),
-        ("inquisition", "Inquisition Rules", "Inquests, Explications, relics, cults, clues (DH2)"), ("vehicle-rules", "Vehicle Rules", "driving, vehicle combat, vehicle traits"),
+        ("inquisition", "Inquisition Rules", "Inquests, Explications, relics, cults, clues (DH2)"), ("vehicle-rules", "Vehicle Rules", "driving, vehicle combat, mounts, vehicle traits"),
         ("starship-rules", "Starship Rules", "starship combat, crew, building a ship"), ("navigators", "Navigators and Warp Travel", "Navigator powers, warp travel"), ("errata", "Errata and FAQ", "the official errata, entry by entry")],
     "Characters": [
         ("character-creation", "Character Creation and Advancement", "creation and advancement of all lines, names, Chapters, ascended characters"), ("chapters", "Space Marine Chapters", "the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW)"), ("home-worlds", "Home Worlds", "where characters come from"),
@@ -23,9 +23,9 @@ TOPICS = {
         ("deeds", "Deeds", "Deeds (DW)"), ("distinctions", "Distinctions", "Distinctions (DW)"), ("chapter-trappings", "Chapter Trappings", "trappings of the Chapters (DW)")],
     "Regiments": [("regiments", "Regiments", "ready-made regiments (OW)"), ("regiment-creation", "Regiment Creation", "building a regiment (OW)")],
     "Skills, Talents, Traits and powers": [
-        ("skills", "Skills", "every Skill, with its uses per line"), ("talents", "Talents", "every Talent"), ("traits", "Traits", "every Trait"), ("psychic-disciplines", "Psychic Disciplines", "disciplines and their powers"), ("psychic-powers", "Psychic Powers", "every power")],
+        ("skills", "Skills", "every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md)"), ("talents", "Talents", "every Talent; general rules: [Using Talents](talents/using-talents.md)"), ("traits", "Traits", "every Trait"), ("psychic-disciplines", "Psychic Disciplines", "disciplines and their powers"), ("psychic-powers", "Psychic Powers", "every power")],
     "Equipment": [
-        ("weapons", "Weapons", "every weapon"), ("qualities", "Weapon Qualities", "weapon qualities and craftsmanship"), ("armour", "Armour", "every armour"), ("force-fields", "Force Fields", "every force field"),
+        ("weapons", "Weapons", "every weapon"), ("qualities", "Weapon Qualities", "weapon qualities and craftsmanship"), ("armour", "Armour", "every armour; general rules: [Using Armour](armour/using-armour.md)"), ("force-fields", "Force Fields", "every force field"),
         ("gear", "Gear", "ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear"), ("vehicles", "Vehicles", "every vehicle")],
     "Starships": [
         ("starship-hulls", "Starship Hulls", "hulls"), ("starship-components", "Starship Components", "Components"), ("starships", "Starships", "ready-made ships"), ("ship-and-warrant-path", "Ship and Warrant Path", "origins of a ship and its Warrant of Trade")],

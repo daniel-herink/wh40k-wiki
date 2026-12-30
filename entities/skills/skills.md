@@ -3,7 +3,7 @@ title: Skills
 slug: skills
 type: index
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, index]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
-Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md). Rules for DH1: [Crafting](crafting.md), [Pursuits](pursuits.md).
+Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md). Rules: [Using Skills](using-skills.md), [Crafting](crafting.md) (DH1, OW, DH2), [Pursuits](pursuits.md) (DH1).
 
 | Skill | Game lines | Characteristic | Later skill |
 |---|---|---|---|

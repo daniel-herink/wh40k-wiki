@@ -3,7 +3,7 @@ title: "Advancement (DH1)"
 slug: advancement-dh1
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dh1]
 tags: [rules, character-creation, line-dh1]
 sources:
@@ -15,6 +15,8 @@ sources:
 ---
 
 # Advancement (DH1)
+
+**See also:** [Using Skills](../skills/using-skills.md), [Using Talents](../talents/using-talents.md)
 
 ## Career Paths
 

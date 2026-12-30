@@ -234,7 +234,9 @@ def main() -> int:
             e["variant"], e["title"] = e["title"] if e["title"] != page else "", page
     pages = trait_page(args, meta, today)
     body, src = vehicle_rules.rules_page(lambda b: paragraphs(args.raw_dir, meta[b]), LINES, SHORT, lambda b, line, p: f"_Source: {source_label({'slug': b, 'line': line})}, p. {p}_")
-    pages[args.out / RULES / "driving-and-vehicle-combat.md"] = front("Driving and vehicle combat", "driving-and-vehicle-combat", "vehicle-rules", ["vehicle-rules"], ["rt", "dw", "bc", "ow", "dh2"], src, today) + ["# Driving and vehicle combat", ""] + body
+    pages[args.out / RULES / "driving-and-vehicle-combat.md"] = front("Driving and vehicle combat", "driving-and-vehicle-combat", "vehicle-rules", ["vehicle-rules"], ["rt", "dw", "ow", "dh2"], src, today) + ["# Driving and vehicle combat", ""] + body
+    body, src = vehicle_rules.rules_page(lambda b: paragraphs(args.raw_dir, meta[b]), LINES, SHORT, lambda b, line, p: f"_Source: {source_label({'slug': b, 'line': line})}, p. {p}_", mounts=True)
+    pages[args.out / RULES / "mounts-and-mounted-combat.md"] = front("Mounts and mounted combat", "mounts-and-mounted-combat", "vehicle-rules", ["vehicle-rules"], ["bc"], src, today) + ["# Mounts and mounted combat", ""] + body
     traits = {re.sub(r"[^a-z0-9]", "", h.lower()): f"../vehicle-rules/vehicle-traits.md#{anchor(h)}" for h in re.findall(r"(?m)^### (.+)$", "\n".join(pages[args.out / RULES / "vehicle-traits.md"]))}
     by = {}
     for e in done:

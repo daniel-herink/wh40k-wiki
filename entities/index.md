@@ -18,12 +18,12 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [General Rules](rules/rules.md) | 45 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
+| [General Rules](rules/rules.md) | 48 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
 | [Psychic Rules](psychic-rules/psychic-rules.md) | 8 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
 | [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
 | [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |
-| [Vehicle Rules](vehicle-rules/) | 2 | driving, vehicle combat, vehicle traits |
+| [Vehicle Rules](vehicle-rules/) | 3 | driving, vehicle combat, mounts, vehicle traits |
 | [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
 | [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
@@ -61,8 +61,8 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Skills](skills/skills.md) | 61 | every Skill, with its uses per line |
-| [Talents](talents/) | 833 | every Talent |
+| [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
+| [Talents](talents/) | 834 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
 | [Traits](traits/) | 334 | every Trait |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
@@ -73,9 +73,9 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 |---|---|---|
 | [Weapons](weapons/) | 1142 | every weapon |
 | [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
-| [Armour](armour/) | 179 | every armour |
+| [Armour](armour/) | 180 | every armour; general rules: [Using Armour](armour/using-armour.md) |
 | [Force Fields](force-fields/) | 32 | every force field |
-| [Gear](gear/) | 12 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear |
+| [Gear](gear/) | 13 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, diseases, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 185 | every vehicle |
 
 ## Starships

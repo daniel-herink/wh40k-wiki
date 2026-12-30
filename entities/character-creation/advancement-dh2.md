@@ -3,7 +3,7 @@ title: "Advancement (DH2)"
 slug: advancement-dh2
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [dh2]
 tags: [rules, character-creation, line-dh2]
 sources:
@@ -15,6 +15,8 @@ sources:
 ---
 
 # Advancement (DH2)
+
+**See also:** [Using Skills](../skills/using-skills.md), [Using Talents](../talents/using-talents.md)
 
 ## Aptitudes
 

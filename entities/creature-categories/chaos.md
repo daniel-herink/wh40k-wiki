@@ -3,7 +3,7 @@ title: "Chaos"
 slug: chaos
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -24,9 +24,14 @@ sources:
   - "ow/ow-enemies-of-the-imperium p113"
   - "dh2/dh2-enemies-beyond p105"
   - "dh2/dh2-enemies-beyond p133"
+  - "ow/ow-enemies-of-the-imperium p121"
+  - "ow/ow-enemies-of-the-imperium p122"
+  - "ow/ow-enemies-of-the-imperium p123"
 ---
 
 # Chaos
+
+**See also:** [Formations](../rules/formations.md) (OW)
 
 ## Groups
 
@@ -189,6 +194,105 @@ _Source: OW Core Rulebook, p. 351–352_
 The Imperium of Mankind’s intervention in the Spinward Front has created an incalculable array of opportunities for marauders to strike at unguarded targets, and the servants of Chaos have not been sitting idle during this time. A number of warbands have made their way to the Spinward Front seeking to uncover lost artefacts, pillage valuable supplies, ruin the works of the Imperium of Mankind, or simply spill blood in the name of their unspeakable gods.
 
 _Source: OW Enemies of the Imperium, p. 113_
+
+### Marks of Chaos for Enemies
+
+These Marks are for the enemies of an Only War campaign. For player characters see [Gifts of the Gods](../corruption-and-mutation/gifts-of-the-gods.md) and [Advancement (BC)](../character-creation/advancement-bc.md#marks-of-chaos).
+
+Mortal servants of the Dark Gods who attain great renown or achieve great deeds in the name of their patrons are sometimes known as Champions of Chaos. These Champions may receive special gifts and exhibit powerful abilities related to the Ruinous Power whom they serve—such rewards take the form of the Marks of Chaos. A Mark of Chaos acts as a badge of glory amongst many Chaos warbands, designating a specially recognised servant of the Dark Gods, and one with a powerful destiny before him.
+
+#### Using the Marks of Chaos
+
+At the GM’s discretion, the Marks of Chaos can be given to any profile found in this section as a way to create a new variation on the existing enemy, or as a way to personalise the profile for a specific role in the Only War campaign.
+
+#### The Mark of Khorne
+
+Khorne is the Blood God, lord of murderous slaughter and battle. The God of Battles takes notice of but a few warriors, and only the most skilled and brutal fighters in the galaxy attract his attention. Those Marked by Khorne often lead great armies of blood-thirsty murderers and leave a trail of conquest and subjugation in their wake. A warrior favoured by Khorne has fought hundreds of duels, battled bizarre creatures in ritual combat, or has simply accrued an unspeakable body-count at the point of his sword. The abilities granted to those marked by Khorne inevitably lead to carnage and bloodshed. However, Khorne himself does not care about his Champions… all that matters is that blood is spilled, and from whence the blood flows is of no concern.
+
+**Effects:** Bearers of the Mark of Khorne gain the Berserk Charge, Frenzy, and Resistance (Psychic Powers) Talents and the Unnatural Strength (4) Trait. If the recipient already possesses the Unnatural Strength Trait, increase the value of this Trait by 2 instead.
+
+#### GM Advice: Using the Worshippers of Khorne
+
+Dedicants of Khorne give themselves over completely to violence, spilling oceans of blood, unhindered by thought.
+
+**Engagement:** Particularly dedicated worshippers of Khorne often ignore strategy entirely, charging straight into battle with a blood-curdling scream regardless of combat circumstances.
+
+**Combat Tactics:** Khorne does not care from whom the blood flows, only that it flows copiously! Worshippers of Khorne slaughter any foes (a category that includes virtually anyone and anything) they encounter. Many Khorne worshippers arm themselves only with melee weapons, or wield their ranged weapons as such instead of firing them.
+
+#### The Mark of Tzeentch
+
+Also known as the Great Sorcerer, Tzeentch is the Dark God of magic, conspiracy, and fate. Those marked by Tzeentch command powerful sorceries and possess a talent for subtle manipulations. All too often, a Champion of Chaos pursuing his own agenda discovers that all along, he had been fulfilling the goals of Tzeentch, his reward an arcane rune branded into his flesh and the surrender of his soul to the God of Change. The Mark of Tzeentch lends its bearer a portion of understanding of Tzeentch’s great plan for the universe—just enough to provide mutations or unusual abilities without blasting the recipient’s mind into oblivion.
+
+**Effects:** Bearers of the Mark of Tzeentch gain the Psyker Trait, a Psy Rating of 4, and the Unnatural Willpower (4). Recipients count as Unbound Psykers (see page 224 of the Only War Core Rulebook). If a recipient already possesses a Psy Rating or the Unnatural Willpower Trait, increase the value of its Psy Rating or that Trait by 2 instead. Recipients of this Mark also gain any Psychic Powers that the Game Master deems appropriate, based on the specifics of the sorceries they wield and the challenge that he wishes to present to the Player Characters.
+
+#### GM Advice: Using the Worshippers of Tzeentch
+
+Worshippers of Tzeentch plan every move in triplicate, considering countless mad scenarios and twisting their minds in inconceivable ways to prepare for anything.
+
+**Engagement:** Worshippers of Tzeentch are sometimes gifted with foresight that allows them an unparalleled ability to choose their battles. Some prepare elaborate traps and deadly sorceries for their foreseen foes, while others tailor unfathomable strategies against their opponents.
+
+**Combat Tactics:** If they are psykers, worshippers of Tzeentch often fight from a distance, slinging the foul sorcery of their capricious god. Of course, no list of tactics can encompass the madness of Tzeentch and his followers, and acolytes of Tzeentch often use the most unexpected or seemingly nonsensical tricks, all of which play a small role in the schemes of the Master of Change.
+
+#### The Mark of Nurgle
+
+Nurgle is the Lord of Decay, the grandfather who embodies corruption and decay in all forms. Those Marked by Nurgle become bloated with corruption, their flesh deadened to pain and fatigue. As the recipient’s flesh rots, he gestates within his body the sacred plagues of his patron, eager to share such “blessings” with all he encounters. Unlike Khorne, Nurgle is often very willing to respond to pleas from those who suffer from weakness or poverty. These pathetic cries for aid are sweet music to Nurgle, a joyful chorus welcoming his touch. Nurgle is pleased to grant life to those on death’s door, eternally amused by the nature of his assistance—those who accept it become damned for eternity, endlessly serving to incubate virulent strains of noxious sickness.
+
+**Effects:** Bearers of the Mark of Nurgle increase their Wounds by 1d10 and gain the Stuff of Nightmares and Unnatural Toughness (4) Traits. If a recipient already possesses the Unnatural Toughness Trait, increase the value of this Trait by 2 instead.
+
+#### GM Advice: Using the Worshippers of Nurgle
+
+Dour and fatalistic, worshippers of Nurgle cling to life by any means, even as they choke out all life around them.
+
+**Engagement:** Nurgle’s champions trudge forward with inevitable purpose, favouring neither ambush nor reaction. They rarely employ stealth in their approach, allowing their enemies to see the futility of their struggles as the lumber forward in plain sight.
+
+**Combat Tactics:** Worshippers of Nurgle rely on their resilience to carry them through, knowing that their mere presence corrupts and destroys all life around them. They butcher their foes at range as they slowly approach and then with deadly, plagued weapons once within melee range, feeling neither pleasure or anguish, seeing only the inevitability that their enemies struggle in vain to reject.
+
+#### The Mark of Slaanesh
+
+Slaanesh is the Prince of Pleasure, the God of Unnatural Beauty and Sensual Delights. Slaanesh’s nature is hedonism and excess, secret pleasures kept hidden, and addiction to forbidden lusts. To gain the attentions of the Dark Prince of Chaos, a mortal champion must push his senses far beyond any normal limits in an eternal quest for perfection. The champion must be insatiable, a living embodiment of unending sacrilege and fulfilment. Few champions survive the experience of gaining the favour of Slaanesh, their bodies and minds warped beyond repair by the unholy pleasures they have experienced. Those who gain the Mark of Slaanesh exude a sinister aura of seduction, and move with fluid grace unlike any normal being.
+
+**Effects:** Bearers of the Mark of Slaanesh gain the Heightened Senses Talent for all appropriate senses, and the Unnatural Agility (4) and Unnatural Fellowship (4) Traits. If the recipient already possesses the Unnatural Agility or Unnatural Fellowship Traits, increase the values of these Trait by 2 instead.
+
+#### GM Advice: Using the Worshippers of Slaanesh
+
+Slaanesh’s disciples are consumed by their own excesses, living testaments to their god’s pervasive power.
+
+**Engagement:** Worshippers of Slaanesh rely on their words and appearance to disorient their foes. Whether engaged normally or ambushed, they close the distance to where to where they can inflict the most harm.
+
+**Combat Tactics:** Slaanesh’s worshippers frequently possess incredible rhetorical skills, or at least the ability to leverage their unnatural charms to put their enemies off-guard. These alluring monstrosities also possess incredible grace, allowing them to weave between their foes, slashing out cruelly or goading them to give in to excess (or often both at the same time).
+
+_Source: OW Enemies of the Imperium, p. 121–122_
+
+### Chaos Rewards for Enemies
+
+When a champion of Chaos seeks to prove his devotion to the Ruinous Powers, they sometimes notice and grant him a boon, although these gifts do not always represent a benefit. At the GM’s discretion, a Chaos Space Marine, Dark Apostle, or similar leader can appeal to the Dark Gods during a pivotal moment and receive some sort of reward. He can choose a reward choose or roll on Table 3–1: Rewards of Chaos to determine the gift.
+
+**Table 3–1: Rewards of Chaos**
+
+| Roll | Result |
+|---|---|
+| 1–5 | **Unworthy Offering:** The character desiring the reward is left with nothing but the taste of failure. |
+| 6–10 | **Spawndom:** The character desiring the reward is transformed into a Chaos Spawn! For the profile of a Chaos Spawn, see page 118. This transformation takes one full Round, during which it uses its new profile but is Stunned. |
+| 11–15 | **Warp Frenzy:** This character desiring the reward gains the Frenzy Talent and immediately enters a Frenzy as per that Talent (see page 144 of the Only War Core Rulebook). While in a Frenzy, this character’s Melee Attacks inflict an additional 1d5 Damage. |
+| 16–20 | **Fragment of Immortality:** The character desiring the reward gains the Regeneration (4) and Undying Traits. If it already possessed the Regeneration Trait, increase the value of this Trait by 4 instead. |
+| 21–25 | **Strength of the Berzerker:** The character desiring the reward gains the Unnatural Strength (5) Trait. If it already possesses the Unnatural Strength Trait, increase the value of this Trait by 5 instead. |
+| 26–30 | **Arcane Occulum:** The character desiring the reward gains the Unnatural Senses (100) Trait or increase the value of this Trait to 100 if it already possessed it at a lower value. Its ranged attacks ignore any AP Targets gain from Cover. |
+| 31–35 | **Bloated Form:** The character desiring the reward increases its Wounds by twice its Toughness Bonus and immediately removes all Damage it is currently suffering. It can no longer take the Run Action. |
+| 36–40 | **Crystalline Body:** The character desiring the reward gains the Natural Armour (8) Trait. If it already possesses the Natural Armour Trait, increase the level of that Trait by 8 instead. Whenever it is hit with an attack, reduce the value of its Natural Armour Trait by 1 until the end of the encounter. |
+| 41–45 | **Shield of Force:** The character desiring the reward gains the effects of a Force Field with a Protection Rating of 35 that does not Overload. If it already possesses a Force Field, increase the value of its Protection Rating by +20. It can no longer Overload. |
+| 46–50 | **Mechanoid:** The character desiring the reward gains the Machine (4) Trait. If it already possessed the Machine Trait, increase the level of that Trait by 4 instead. |
+| 51–55 | **Blade of Annihilation:** The character desiring the reward selects one of his melee weapons. That weapon gains the Warp Weapon Quality. The weapon inflicts an additional 1d10 Damage. |
+| 56–60 | **Cosmic Fate:** The character desiring the reward gains the Touched by the Fates (2) Trait. If it already possesses this Trait, the level of that Trait is increased by 2 instead. |
+| 61–65 | **Venomous:** The character desiring the reward selects one of his weapons. That weapon gains the Toxic (4) Quality. If it already possesses a melee weapon with that Quality, increase the value of that Quality by 4 instead. |
+| 66–70 | **Unholy Crusader:** The character desiring the reward increases gains the Unnatural Agility (5) Trait. If it already possesses this Trait, increase the value of that Trait by 5 instead. |
+| 71–75 | **Meteoric Charge:** The character desiring the reward gains the Brutal Charge (7) Trait. If it already possesses this Trait, increase the value of this Trait by 7 instead. Additionally, it doubles the distance of his Charge Move. |
+| 76–80 | **Icy Aura:** The character desiring the reward gains the ability to shroud his form in icy vapours. At the end of each of the character’s turns, each enemy within 5 metres of it suffers 1d10+5 E Damage with a Penetration of 4. |
+| 81–85 | **All-Consuming Hatred:** The character desiring the reward gains the Hatred (All) Talent. Whenever it deals Critical Damage with a melee attack, increase the Damage it inflicts with Melee Attacks by +2 until the end of the encounter (to a maximum of +10). |
+| 86–90 | **Lifetaker:** The character desiring the reward’s melee attacks gain the Felling (4) Quality or increase this Quality by 4 if they already possess it. Whenever the character that receives this reward inflicts Damage upon an enemy (after reductions for Armour and Toughness Bonus), it gains the Regeneration (1d5) Trait until the end of its next Turn. |
+| 91–95 | **Multiple Rewards:** Roll another 1d5–1 (to a minimum of 0) times on Table 3–1: Rewards of Chaos and apply all of the results. |
+| 96–100 | **Dark Apotheosis:** The character desiring the reward is transformed into a mighty Daemon Prince (see page 119). This ascension takes 1d5 Rounds, during which time the character uses its new profile but is Stunned. |
+
+_Source: OW Enemies of the Imperium, p. 123_
 
 ## Dark Heresy (2nd ed.)
 

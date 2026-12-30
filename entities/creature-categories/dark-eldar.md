@@ -18,6 +18,8 @@ sources:
 
 # Dark Eldar
 
+**See also:** [Formations](../rules/formations.md) (OW)
+
 **Part of:** [Xenos](xenos.md)
 
 ## Creatures

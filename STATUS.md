@@ -7,8 +7,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 6025 pages in entities/. Lint: 6025 pages checked, 0 problems.
-- Waiting for the user's review: docs/ONLY_WAR_LAYOUT.md. Vehicles: done (pages, hull pages, rules).
+- 6033 pages in entities/. Lint: 6033 pages checked, 0 problems.
+- Vehicles: done (pages, hull pages, rules).
 
 ## Pages
 
@@ -57,6 +57,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Further RT rules | 8 (5 in rules/, 2 in starship-rules/, 1 in character-creation/) and 21 additions to other pages | build_rt_rules.py | Social Encounters, Meta and Background Endeavours, Criminal Reputation, Ready-Made Endeavours, Custom Equipment (fan-made), Ship Roles, Dark Eldar Starships, Xenos Characters; wider Acquisition rules, mass combat, sorcery, Astropath and Navigator ship actions, Astropathic Choirs, special abilities of the fan-made careers, two relics that act as ship Components |
 | Space Marine Chapters (DW) | 23, plus an index (entities/chapters/) | build_chapter_pages.py | 20 Chapters, Codex Chapters, smaller successors, Legion of the Damned: benefits, Demeanours, doctrine, Pasts, Curses, Oaths; histories, home worlds and notable members left out on purpose |
 | Further DW rules | 6 (5 in rules/, 1 in armour/) and 10 additions to other pages | build_dw_rules.py | Renown and Honours, Support Assets, Heroic Legacies, Oaths, Followers, Power Armour History; Hordes, massed battles, Requisition, Solo and Squad Mode, conversion, salient Demeanours, implants, Titan critical hits |
+| Further OW rules | 4 (3 in rules/, 1 in gear/) and 14 additions to other pages | build_ow_rules.py | Orders, Formations, Medals and Honours, Variant Equipment Patterns; mounts, Comrades, logistics, missions, massive battles, conversion, integrated weapons, Ork clans, Marks and Rewards of Chaos for enemies, crafting (OW, DH2); tables in data/ow_tables.json |
+| Using Skills, Talents and armour | 3 (skills/, talents/, armour/) | build_using_rules.py | the general rules of the six core rulebooks, one section per line |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |
@@ -64,7 +66,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Navigators and warp travel (RT) | 8, plus an index (entities/navigators/) | build_navigator_pages.py | Core Rulebook chapter VII, Into the Storm, The Navis Primer: 28 powers, mutations, lineages and Houses, both sets of warp travel rules, routes, duels; with errata |
 | General rules | 25, plus an index (entities/rules/) | build_rules_pages.py, read_rule_tables.py | the six core rulebooks: tests, Fate Points, movement, combat, injury, critical damage, Hordes, Comrades, Cohesion, missions, Profit Factor, Endeavours, Infamy, logistics, requisition, Influence and Subtlety, investigation, interaction and others; with errata; linked from running text |
 | Skills | 58, plus Mastered Skills, Crafting, Pursuits and an index | build_skill_pages.py, skill_links.py | six game lines, with the uses and skill groups of 13 other books and the errata; linked from skill lists, advance tables and text |
-| Vehicle rules | 2 | build_vehicle_pages.py, vehicle_rules.py | vehicle traits (BC, OW, DH2); driving, vehicle combat, critical damage and repair (RT, DW, BC, OW, DH2) |
+| Vehicle rules | 3 | build_vehicle_pages.py, vehicle_rules.py | mounts and mounted combat (BC, OW); vehicle traits (BC, OW, DH2); driving, vehicle combat, critical damage and repair (RT, DW, BC, OW, DH2) |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |

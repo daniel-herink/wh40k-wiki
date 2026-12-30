@@ -1,0 +1,1391 @@
+{
+ "ow-hammer-of-the-emperor 3-22": {
+  "page": 130,
+  "title": "General Equipment Pattern Positive",
+  "head": [
+   "1d10 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Wide Distribution:** Logistics Tests to acquire this item gain a +10 bonus in addition to any other modifiers."
+   ],
+   [
+    "2",
+    "**Light Construction:** Decrease the item’s weight by 1 kg (to a minimum of 0.5 kg)."
+   ],
+   [
+    "3",
+    "**Durable:** Whenever this item would be badly damaged or destroyed, roll 1d10. On a result of 6 or higher, it survives the event largely unscathed thanks to its rugged construction."
+   ],
+   [
+    "4",
+    "**Elegant Design:** Good Craftsmanship versions of this item count as being of Best Craftsmanship instead."
+   ],
+   [
+    "5",
+    "**Valuable:** For whatever reason, this item is particularly desired by many around the camp. Its owner can trade it away to gain a +20 bonus to the next Commerce Test he makes involving the individual who received it."
+   ],
+   [
+    "6",
+    "**Superior Pattern:** Logistics Tests to acquire Good and Best Craftsmanship versions of this item gain a +20 bonus in addition to any other modifiers."
+   ],
+   [
+    "7",
+    "**Devotional Engravings:** Once per game session, so long as it is in his possession, this item’s owner may re-roll a failed Willpower Test to resist the effects of Fear or Pinning."
+   ],
+   [
+    "8",
+    "**Badge of Status:** Thanks to its design or the connotations it carries, this item grants its owner a +5 bonus to Charm and Command Tests he makes while it is visible."
+   ],
+   [
+    "9",
+    "**Intimidating:** Thanks to its design or the connotations it carries, this item grants its owner a +5 bonus to Intimidate Tests he makes with while it is visible."
+   ],
+   [
+    "10",
+    "**Redoubtable:** Once per game session, this item’s owner may gain a +10 bonus to the next Test he makes using this item. If this item does not have any relevant uses, re-roll this result."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-23": {
+  "page": 130,
+  "title": "General Equipment Pattern Negative",
+  "head": [
+   "1d5 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Fixed Pattern:** Logistics Tests to acquire Good and Best Craftsmanship versions of this item suffer an additional –10 penalty."
+   ],
+   [
+    "2",
+    "**Unnecessary Features:** Increase the item’s weight by 2 kg."
+   ],
+   [
+    "3",
+    "**Forgotten Construction:** Characters suffer a –30 on Tech-Use or other Skill Tests to repair this item should it be broken or damaged."
+   ],
+   [
+    "4",
+    "**Corrupted Pattern:** Common Craftsmanship versions of this item count as being of Poor Craftsmanship instead."
+   ],
+   [
+    "5",
+    "**Capricious:** Any time a character uses this item for a Test, roll 1d10; on a result of 1, the device imposes a –10 penalty on the Test (in addition to any other modifiers it provides). If this item does not have any relevant uses, re-roll this result."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-24": {
+  "page": 131,
+  "title": "Ranged Weapon Pattern Positive",
+  "head": [
+   "1d10 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Longbarrel:** Increase the weapon’s Range by 10 metres."
+   ],
+   [
+    "2",
+    "**High Impact:** Apply a +2 modifier to the weapon’s Damage when it is fired with the benefit of an Aim Action."
+   ],
+   [
+    "3",
+    "**Venerable Design:** This weapon gains the Proven (2) Quality. If it has the Proven (X) Quality already, increase the value of X by 1."
+   ],
+   [
+    "4",
+    "**Lightweight Material:** Decrease the weapon’s weight by 2 kg (to a minimum of 0.5 kg). If it is a Basic weapon, its wielder reduces the penalty for firing it one-handed to –10. If it is a Pistol weapon, its wielder can draw it from its sheathe or holster as a Free Action."
+   ],
+   [
+    "5",
+    "**Exceptional Pattern:** Logistics Tests to acquire Good and Best Craftsmanship versions of this weapon gain a +20 bonus in addition to any other modifiers."
+   ],
+   [
+    "6",
+    "**Rapid Clip Ejection:** Reduce the Reload of the weapon by one Full Action (to a minimum of one Half Action)."
+   ],
+   [
+    "7",
+    "**Piercing:** This weapon gains the Felling (2) Quality when fired at a target within Short Range. If it already has the Felling (X) Quality, increase the value of X by 2 when this happens."
+   ],
+   [
+    "8",
+    "**Crippling Munitions:** This weapon gains the Crippling (2) Quality. If it has the Crippling (X) Quality already, increase the value of X by 1."
+   ],
+   [
+    "9",
+    "**Brutal Construction:** This weapon gains the Ogryn-Proof Quality. If used as an Improvised Weapon, it has the following profile: Melee; 1d10 I; Ogryn-Proof, Primitive (8)."
+   ],
+   [
+    "10",
+    "**Incredibly Lethal:** This weapon gains the Accurate Quality. If it has the Inaccurate Quality, it loses it instead. If it already has the Accurate Quality, it gains the Proven (2) Quality."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-25": {
+  "page": 131,
+  "title": "Ranged Weapon Pattern Negative",
+  "head": [
+   "1d10 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Inefficient Barrel:** Apply a –2 modifier to the weapon’s Damage when it is fired at targets outside of Short range."
+   ],
+   [
+    "2",
+    "**Heating Issues:** This weapon gains the Overheats Quality. If it has this Quality already, it loses the Reliable Quality if it has it."
+   ],
+   [
+    "3",
+    "**Erratic:** This weapon gains the Unreliable Quality. If it has the Reliable Quality, it loses it."
+   ],
+   [
+    "4",
+    "**Bulky:** Increase the weapon’s weight by 2 kg. If it is a Pistol weapon, it becomes a Basic weapon."
+   ],
+   [
+    "5",
+    "**Rare Model:** Logistics Tests to acquire this weapon outside of its place of manufacture suffer a –20 penalty in addition to any other modifiers."
+   ],
+   [
+    "6",
+    "**Small Clip:** Decrease the Clip Size of the weapon by 5 (to a minimum of 1)."
+   ],
+   [
+    "7",
+    "**Corrupted Pattern:** Common Craftsmanship versions of this weapon count as being of Poor Craftsmanship instead."
+   ],
+   [
+    "8",
+    "**Diffuse Spread:** Apply a –4 modifier to the weapon’s Penetration when it is fired at targets outside of Short Range."
+   ],
+   [
+    "9",
+    "**Recharge Cycle:** This weapon gains the Recharge Quality. If it has this Quality already, it loses the Reliable Quality if it has it."
+   ],
+   [
+    "10",
+    "**Delicate:** Whenever this weapon Jams, roll 1d10. On a result of 1, the weapon’s internal mechanisms seize up or snap, and it must be repaired with a Hard (–20) Tech-Use Test that requires at least several minutes before it can be fired again."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-26": {
+  "page": 132,
+  "title": "Melee Weapon Pattern Positive",
+  "head": [
+   "1d10 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Finetuned:** If this weapon has the Unbalanced Quality, remove it. If it has the Unwieldy Quality, it gains the Unbalanced Quality instead. If it has neither the Unwieldy nor Unbalanced Quality, it gains the Balanced Quality."
+   ],
+   [
+    "2",
+    "**Serrated:** Whenever this weapon’s wielder scores three or more Degrees of Success on a Weapon Skill Test to attack with this weapon, it gains the Tearing Quality for the attack. If it already has the Tearing Quality, apply a +1 modifier to its Damage when this happens instead."
+   ],
+   [
+    "3",
+    "**Venerable Design:** This weapon gains the Proven (2) Quality. If it has the Proven (X) Quality already, increase the value of X by 1."
+   ],
+   [
+    "4",
+    "**Lightweight Material:** Decrease the weapon’s weight by 2 kg (to a minimum of 0.5 kg). If it is a two-handed weapon, it becomes a one-handed weapon. If it is a one-handed weapon, its wielder can draw it from its sheathe or holster as a Free Action."
+   ],
+   [
+    "5",
+    "**Exceptional Pattern:** Logistics Tests to acquire Good and Best Craftsmanship versions of this weapon gain a +20 bonus in addition to any other modifiers."
+   ],
+   [
+    "6",
+    "**Shearing:** This weapon gains the Razor Sharp Quality. If it already has this Quality, or if its Penetration is 0, apply a +2 modifier to its Penetration instead."
+   ],
+   [
+    "7",
+    "**Symbols of Duty:** The wielder of this weapon gains a +5 bonus to Willpower Tests made to resist the effects of Fear and Pinning."
+   ],
+   [
+    "8",
+    "**Envenomed:** This weapon has the Toxic (1) Quality. If it already has the Toxic (X) Quality, increase the value of X by 1."
+   ],
+   [
+    "9",
+    "**Incredibly Dense:** This weapon is never destroyed when used to Parry a weapon with the Power Field Quality. It gains the Ogryn-Proof Quality."
+   ],
+   [
+    "10",
+    "**Precisely Weighted:** This weapon can be thrown. It counts as having a Thrown weapon profile that is identical to its Melee weapon profile, with a Range of 10 metres."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-27": {
+  "page": 132,
+  "title": "Melee Weapon Pattern Negative",
+  "head": [
+   "1d10 Roll",
+   "Pattern Modification"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Poor Grip:** If the wielder fails a Weapon Skill Test with this weapon by a number of Degrees of Failure greater than his Weapon Skill Bonus, he loses his hold on it. It travels 1d5 metres in a randomly determined direction before coming to rest."
+   ],
+   [
+    "2",
+    "**Sub-Optimal:** Apply a –2 modifier to the weapon’s Damage."
+   ],
+   [
+    "3",
+    "**Crude:** If this weapon has the Primitive (X) Quality, reduce the value of X by 1. Otherwise, it gains the Primitive (9) Quality."
+   ],
+   [
+    "4",
+    "**Leaden:** Increase the weapon’s weight by 2 kg. If its wielder fails a Weapon Skill Test made with this weapon by a number of Degrees of Failure greater than his Weapon Skill Bonus, it becomes lodged in the ground or another surface. It requires a Half Action and a Challenging (+0) Strength Test to dislodge it."
+   ],
+   [
+    "5",
+    "**Rare Model:** Logistics Tests to acquire this weapon outside of its place of manufacture suffer a –20 penalty in addition to any other modifiers."
+   ],
+   [
+    "6",
+    "**Shallow Cuts:** Apply a –1 modifier to Critical Damage that this weapon inflicts (including Critical Damage from Righteous Fury)."
+   ],
+   [
+    "7",
+    "**Corrupted Pattern:** Common Craftsmanship versions of this weapon count as being of Poor Craftsmanship instead."
+   ],
+   [
+    "8",
+    "**Imprecise:** This weapon gains the Inaccurate Quality. If it already has the Inaccurate Quality, it gains the Unwieldy Quality instead."
+   ],
+   [
+    "9",
+    "**Awkward:** If this weapon has the Balanced Quality, it loses it. Otherwise, it gains the Unbalanced Quality. If it already has the Unbalanced Quality, it gains the Unwieldy Quality instead."
+   ],
+   [
+    "10",
+    "**Brittle:** Whenever the attacker fails a Weapon Skill Test by a number of Degrees of Failure greater than his Weapon Skill Bonus, roll 1d10. On a result of 1, the weapon shatters."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-28": {
+  "page": 136,
+  "title": "Mount Critical Effects",
+  "head": [
+   "Critical Damage",
+   "Critical Effect"
+  ],
+  "rows": [
+   [
+    "1",
+    "The blow staggers the Mount, forcing the rider to hold on a little tighter and pull the reins a little harder in order to maintain control. The rider must make a Challenging (+0) Survival Test. If he fails, he cannot take Actions with the Concentration or Attack Subtype until the end of his next Turn."
+   ],
+   [
+    "2",
+    "The attack startles the Mount and it rises up onto its hind legs (or it might even jump if the Mount only has two legs). The Mount is otherwise unaffected, but the rider must take a Difficult (–10) Survival Test or be thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "3",
+    "The Mount collapses under the force of the impact. The Mount gains 1 Level of Fatigue and is now Prone. If the Mount moved farther than its Full Move distance during its last Turn, it must make a Routine (+20) Toughness Test or become Crippled, and its rider is must make a Difficult (–10) Survival Test or be thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "4",
+    "A deep wound cuts into the Mount’s flesh. The Mount must make a Challenging (+0) Toughness Test or gain 1d5 Levels of Fatigue. The Mount is also Stunned for 1 Round."
+   ],
+   [
+    "5",
+    "A tremendous hit punctures the Mount’s ribcage and it shrieks in pain. The Mount must pass a Difficult (–10) Toughness Test or permanently lose 1d10 Toughness. The Mount gains 1d5 Levels of Fatigue."
+   ],
+   [
+    "6",
+    "The attack glances off the creature’s head. As it cries out in pain and stumbles around the rider checks to see if his steed has been blinded. The Mount must make a Difficult (–10) Toughness Test or become Blinded for the remainder of the encounter. The rider must make a Hard (–20) Survival Test to avoid being thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "7",
+    "With a sickening crack, one of the Mount’s limbs snaps, and it tumbles to the ground with a cry of bestial agony. The Mount falls Prone and must make a Difficult (–10) Toughness Test or be Crippled. Its rider is thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "8",
+    "The attack rips the Mount open or causes significant burns, and the beast struggles to stay on its feet. The Mount must pass a Hard (–20) Toughness Test or be Crippled. If the attack caused Impact Damage the Mount is Stunned for 1 Round. If the attack caused Rending Damage the Mount now suffers from Blood Loss. If the attack caused Explosive or Energy Damage, the Mount catches fire. If it is Crippled by this result, its rider is thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "9",
+    "The blow kills the Mount instantly and the beast tumbles to the ground dead. The rider is thrown from the saddle (see the Thrown from the Saddle sidebar)."
+   ],
+   [
+    "10+",
+    "The attack kills the Mount in an extremely violent manner, rent apart in a spray of gore, burned to ash, or blasted apart. The Mount is killed instantly and the rider is thrown from the saddle (see the Thrown from the Saddle sidebar). If the attack that caused the fatal blow inflicted either an Energy or Explosive Damage, roll 1d10; on a result of 7 or higher, any explosive equipment, grenades, or ammunition on the Mount catch fire and detonate, causing 1d10+5 Explosive Damage to the rider and anyone within 1d5 metres. If the attack that caused the fatal blow inflicted Impact or Rending Damage, then the area is covered with gore and organs. For the rest of the encounter, anyone moving within 4 metres of the Mount’s corpse must make a Challenging (+0) Agility Test or fall Prone."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-shield-of-humanity 3-10": {
+  "page": 120,
+  "title": "Ogryn Demeanours",
+  "head": [
+   "1d10 Roll",
+   "Demeanour"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Aggressive:** The character has a taste for battle that exceeds even the general rowdiness common to Ogryns. He often picks fights with anyone who looks tough enough to hold his interest, and eagerly waits for the next assault on enemy lines."
+   ],
+   [
+    "2",
+    "**Boisterous:** While generally good natured, the character has an appetite for indulging in feats of physical strength that can cause significant damage to equipment or personnel. Nothing pleases him more than showing off how strong he is, and he rarely understands the limits of what he works with until something (or someone) has broken."
+   ],
+   [
+    "3",
+    "**Crude:** While Ogryns are hardly known for their discipline and self-restraint, this one is a bad example for all around him. He guzzles down any drink rations he can get his hands on, sings loud and poorly-pronounced ditties, and generally makes a great deal of trouble for his minders."
+   ],
+   [
+    "4",
+    "**Devoted:** Allegiance to the Imperium of Man has been thoroughly drilled into the character, and he shows a simplistic dedication to the God-Emperor that could impress even the strictest Drill Abbot. While his understanding of the Imperial Creed is minimal, he gladly performs any task he can be convinced serves it."
+   ],
+   [
+    "5",
+    "**Gentle:** The character is surprisingly placid for his strength and prowess. Although he fights for the Imperium as fervently as any other Ogryn, he takes on an entirely different manner outside of battle. He might develop attachments to the vermin in a camp as if they were beloved pets, or attempt to lead his squad in sing-alongs of battle hymns."
+   ],
+   [
+    "6",
+    "**Loyal:** The character is fiercely loyal to his friends in the squad, and trusts his brothers-in-arms without question. He may be especially close to only one or two other squad mates, or he could have a tendency to “adopt” others as honorary squad members."
+   ],
+   [
+    "7",
+    "**Noise-Loving:** Few things excite the character as much as the thunder of artillery or the rattle of automatic fire. When outside of battle, he has a tendency to bellow any messages, or simply shout to himself for the sheer joy of it. The regiment’s cooks live in dread of him getting his hands on any pots or pans they need."
+   ],
+   [
+    "8",
+    "**Recalcitrant:** Although Ogryns have a reputation for unquestioning dedication and obedience to orders, there are always exceptions to such rules. The character is one such exception, as he is convinced of his own simple wisdom, and rarely listens to any order he does not find appealing without first being threatened or cajoled to do so."
+   ],
+   [
+    "9",
+    "**Single-minded:** The character has an impressive stubborn streak, even for an Ogryn. His dense skull does not seem to have room for more than one idea at a time, and changing his course away from whatever currently fixates him requires incredible patience. Even the threat of punishment might not deter him, as the character often fails to pick up on such outside details."
+   ],
+   [
+    "10",
+    "**He’s a Clever ‘un!:** Roll again on Table 3–21: Demeanours in the Only War Core Rulebook."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-shield-of-humanity 3-11": {
+  "page": 121,
+  "title": "Ratling Demeanours",
+  "head": [
+   "1d10 Roll",
+   "Demeanour"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Adventurous:** The character is filled with one of the traits least favoured by the Imperial Creed—curiosity. Fortunately for both himself and the Imperial Guard, he is content to channel his interest in the unknown into reconnaissance and intelligence efforts whenever they are available, so long as he is able to travel somewhere new and view something he has not yet seen."
+   ],
+   [
+    "2",
+    "**Belligerent:** Whether he has been the butt of one too many jokes about his height or simply has a full-sized dose of aggression in his half-sized body, the character is always ready for a fight. He can be set off easily, and when people tread carefully around him, he goes looking for trouble instead."
+   ],
+   [
+    "3",
+    "**Crooked:** There is no greater delight for this character than fleecing some unsuspecting mark of all they had. Whether he gambles at bones with weighted dice or makes a habit of falsifying requisition forms with officers signatures, he dances gleefully on the precipice of serious disciplinary action. Usually his sharp wits keep him out of trouble, but sometimes he might need backup (or an alibi) from his squad mates."
+   ],
+   [
+    "4",
+    "**Daring:** No foe or battle seems to deter this character. He faces down charging xenos monstrosities as fearlessly as the drunken belligerence of Ogryns in his camp. If he has any reaction to danger, it is to volunteer for assignments that give him a chance to spit in its eye and pour las bolts into whatever deadly threat he must face."
+   ],
+   [
+    "5",
+    "**Gluttonous:** Even those familiar with the epicurean reputation of Ratlings are likely to be astounded by the characters boundless appetite for food and drink. He might linger long over a single morsel of his rations or devour them in moments, but the moment he is done eating, he is ready to seek out more. If the regiment has permission to indulge in alcoholic refreshments, he is frequently drunk, and he is likely to distil illicit liquor."
+   ],
+   [
+    "6",
+    "**Roamer:** Wherever the character might be one moment, he is unlikely to be there for long. Something between wanderlust and a restless energy drives him to stay in motion whenever possible. If assigned to a sniper’s perch, he is likely to spend hours or even days hunting for the best angle before he is willing to lay in wait. When assigned to scouting duties, he might stay out beyond the required time or roam farther afield than mission parameters dictate."
+   ],
+   [
+    "7",
+    "**Sharp:** Very little gets by this character. His eyes and his mind are both extraordinarily quick, and he is adept at using both to pick up on hidden details. Despite his natural gifts, the character is not lazy, and works hard to ensure that he has as much information as possible before deploying. Thanks to his clever mind, a good briefing can be as potent a weapon as his trusty lasgun."
+   ],
+   [
+    "8",
+    "**Slacker:** There are few who can make this character do more than the bare minimum of work. He attempts to pawn off whatever duties to which he has been assigned onto his squad mates, sometimes promising them future favours he never intends to repay. When he cannot avoid work, he does it as quickly as possible, although he is at least smart enough to do it adequately to avoid having to repeat the job."
+   ],
+   [
+    "9",
+    "**Sly:** Anyone interacting with the character typically gets the feeling of being laughed at, as he is always smiling at some private joke. Sometimes he is overcome with his own cleverness and it spills out into a more serious prank, although he stops short of anything that could trigger disciplinary action. Despite this, his squad mates are glad for his wry wit keeping their morale up in tense situations."
+   ],
+   [
+    "10",
+    "**Just One of the Lads:** Roll again on Table 3–21: Demeanours in the Only War Core Rulebook."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-shield-of-humanity 3-12": {
+  "page": 123,
+  "title": "Servitor Quirks",
+  "head": [
+   "1d10 Roll",
+   "Quirk"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Ancient Technology:** One or more of the servitor’s mechanical components shows signs of ancient and superior craftsmanship. These components have likely been installed on countless previous servitors, and should be preserved at all costs for continued use. Losing this ancient technology would be viewed most unfavourably by the upper echelons of the Adeptus Mechanicus."
+   ],
+   [
+    "2",
+    "**Blank Slate:** This servitor has little in the way of distinguishing features, appearing as an archetypal example of its kind. Despite the clear wear and tear of many years of use, it has not developed any irregularities, flaws or other distinguishing characteristics."
+   ],
+   [
+    "3",
+    "**Logis-Cortex Irregularity:** The logis-cortex that governs the servitor’s thoughts has developed or was constructed with anomalous behaviours. Certain biological behaviour remnants that should be suppressed by the logis-cortex are still active, causing the servitor to follow human activity with its gaze or engage in stuttered attempts at handshakes, waving, or other greetings when presented with new faces."
+   ],
+   [
+    "4",
+    "**Misshapen Grafts:** Whatever criminal or menial was sentenced to become this servitor was deficient in the necessary muscle mass, necessitating the addition of vat-grown augmentations. The grafts are obvious to even a casual inspection, and provide the servitor with a grotesque bulk more reminiscent of an Ork Nob than the condemned soul who provided its body."
+   ],
+   [
+    "5",
+    "**Ornate Craftsmanship:** Elaborate engravings and embellishments adorn every plate and motor on the servitor, demonstrating an unusual flair on the part of its creator. They may be etchings of the dogma of the Cult Mechanicus, or icons of victory and Imperial power to impress the soldiers serving in its presence. Its master must devote much of his maintenance time to preserving the careful artistry of these adornments unblemished, or risk angering the machine spirits housed within."
+   ],
+   [
+    "6",
+    "**Recent Manufacture:** The servitor was produced with components recently produced from a manufactorum in the current twilight days of the Imperium, rather than using reclaimed elements of older technology. While the complete set of purpose-built components is free of any degradation, it also lacks any of the sophistication common to older models."
+   ],
+   [
+    "7",
+    "**Servo-muscle Impulse Stutter:** A flaw deep in the servitor’s machine components induces an odd stuttering in the motions of its heavy servo-assisted muscle. These spasms and jerks make the servitor occasionally unreliable in particularly delicate work, but more typically amount only to a disturbingly halting motions and actions."
+   ],
+   [
+    "8",
+    "**Sturdy Construction:** The servitor was assembled with a solid, no-nonsense approach. Although squatly built and lacking in any sort of ornamentation beyond the most basic maker’s mark, it nonetheless demonstrates its creator’s methodical care with every snugly-fitting mechanism, as well as along every flawless seam of the solidly-installed plating. Maintenance rites for the servitor are inevitably quick and easy, as little short of heavy weapons fire mars its exceptional functioning."
+   ],
+   [
+    "9",
+    "**Unsettling Visage:** Sometimes a servitor slips through the assembly process with what would seem a glaring flaw to those more concerned with the trivialities of flesh than its Tech-Priest creator. The servitor may have enough of its face perfectly preserved to render it disturbingly human, with a visible expression of alarm or pain. Alternately, it may have little left of its face or skin at all, being crafted from the repurposed flesh of a careless manufactorum worker. The end result is a horror to behold for Guardsmen and their enemies alike."
+   ],
+   [
+    "10",
+    "**Vat-Grown:** Unlike many of its kind, this servitor’s flesh never originated with a true-born human body, but was grown in a nutrient tank for the express purpose of its current state. Its native forge world may specialise in such processes, or may have been undergoing a population shortage at its time of construction that temporarily required such measures. Imperfections in the vat-growth process may have marked the servitor, requiring greater cybernetic replacement or leading to peculiar deformities."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-enemies-of-the-imperium 3-1": {
+  "page": 123,
+  "title": "Rewards of Chaos",
+  "head": [
+   "Roll",
+   "Result"
+  ],
+  "rows": [
+   [
+    "1–5",
+    "**Unworthy Offering:** The character desiring the reward is left with nothing but the taste of failure."
+   ],
+   [
+    "6–10",
+    "**Spawndom:** The character desiring the reward is transformed into a Chaos Spawn! For the profile of a Chaos Spawn, see page 118. This transformation takes one full Round, during which it uses its new profile but is Stunned."
+   ],
+   [
+    "11–15",
+    "**Warp Frenzy:** This character desiring the reward gains the Frenzy Talent and immediately enters a Frenzy as per that Talent (see page 144 of the Only War Core Rulebook). While in a Frenzy, this character’s Melee Attacks inflict an additional 1d5 Damage."
+   ],
+   [
+    "16–20",
+    "**Fragment of Immortality:** The character desiring the reward gains the Regeneration (4) and Undying Traits. If it already possessed the Regeneration Trait, increase the value of this Trait by 4 instead."
+   ],
+   [
+    "21–25",
+    "**Strength of the Berzerker:** The character desiring the reward gains the Unnatural Strength (5) Trait. If it already possesses the Unnatural Strength Trait, increase the value of this Trait by 5 instead."
+   ],
+   [
+    "26–30",
+    "**Arcane Occulum:** The character desiring the reward gains the Unnatural Senses (100) Trait or increase the value of this Trait to 100 if it already possessed it at a lower value. Its ranged attacks ignore any AP Targets gain from Cover."
+   ],
+   [
+    "31–35",
+    "**Bloated Form:** The character desiring the reward increases its Wounds by twice its Toughness Bonus and immediately removes all Damage it is currently suffering. It can no longer take the Run Action."
+   ],
+   [
+    "36–40",
+    "**Crystalline Body:** The character desiring the reward gains the Natural Armour (8) Trait. If it already possesses the Natural Armour Trait, increase the level of that Trait by 8 instead. Whenever it is hit with an attack, reduce the value of its Natural Armour Trait by 1 until the end of the encounter."
+   ],
+   [
+    "41–45",
+    "**Shield of Force:** The character desiring the reward gains the effects of a Force Field with a Protection Rating of 35 that does not Overload. If it already possesses a Force Field, increase the value of its Protection Rating by +20. It can no longer Overload."
+   ],
+   [
+    "46–50",
+    "**Mechanoid:** The character desiring the reward gains the Machine (4) Trait. If it already possessed the Machine Trait, increase the level of that Trait by 4 instead."
+   ],
+   [
+    "51–55",
+    "**Blade of Annihilation:** The character desiring the reward selects one of his melee weapons. That weapon gains the Warp Weapon Quality. The weapon inflicts an additional 1d10 Damage."
+   ],
+   [
+    "56–60",
+    "**Cosmic Fate:** The character desiring the reward gains the Touched by the Fates (2) Trait. If it already possesses this Trait, the level of that Trait is increased by 2 instead."
+   ],
+   [
+    "61–65",
+    "**Venomous:** The character desiring the reward selects one of his weapons. That weapon gains the Toxic (4) Quality. If it already possesses a melee weapon with that Quality, increase the value of that Quality by 4 instead."
+   ],
+   [
+    "66–70",
+    "**Unholy Crusader:** The character desiring the reward increases gains the Unnatural Agility (5) Trait. If it already possesses this Trait, increase the value of that Trait by 5 instead."
+   ],
+   [
+    "71–75",
+    "**Meteoric Charge:** The character desiring the reward gains the Brutal Charge (7) Trait. If it already possesses this Trait, increase the value of this Trait by 7 instead. Additionally, it doubles the distance of his Charge Move."
+   ],
+   [
+    "76–80",
+    "**Icy Aura:** The character desiring the reward gains the ability to shroud his form in icy vapours. At the end of each of the character’s turns, each enemy within 5 metres of it suffers 1d10+5 E Damage with a Penetration of 4."
+   ],
+   [
+    "81–85",
+    "**All-Consuming Hatred:** The character desiring the reward gains the Hatred (All) Talent. Whenever it deals Critical Damage with a melee attack, increase the Damage it inflicts with Melee Attacks by +2 until the end of the encounter (to a maximum of +10)."
+   ],
+   [
+    "86–90",
+    "**Lifetaker:** The character desiring the reward’s melee attacks gain the Felling (4) Quality or increase this Quality by 4 if they already possess it. Whenever the character that receives this reward inflicts Damage upon an enemy (after reductions for Armour and Toughness Bonus), it gains the Regeneration (1d5) Trait until the end of its next Turn."
+   ],
+   [
+    "91–95",
+    "**Multiple Rewards:** Roll another 1d5–1 (to a minimum of 0) times on Table 3–1: Rewards of Chaos and apply all of the results."
+   ],
+   [
+    "96–100",
+    "**Dark Apotheosis:** The character desiring the reward is transformed into a mighty Daemon Prince (see page 119). This ascension takes 1d5 Rounds, during which time the character uses its new profile but is Stunned."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-21": {
+  "page": 129,
+  "title": "Number of Changes",
+  "head": [
+   "1d10 Roll",
+   "Positive",
+   "Negative"
+  ],
+  "rows": [
+   [
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "2–3",
+    "1",
+    "1"
+   ],
+   [
+    "4–6",
+    "2",
+    "2"
+   ],
+   [
+    "7–9",
+    "2",
+    "1"
+   ],
+   [
+    "10",
+    "3",
+    "2"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-hammer-of-the-emperor 3-4": {
+  "page": 107,
+  "title": "Order Costs",
+  "head": [
+   "Matching Aptitudes",
+   "Basic",
+   "Veteran"
+  ],
+  "rows": [
+   [
+    "Two",
+    "300",
+    "400"
+   ],
+   [
+    "One",
+    "450",
+    "600"
+   ],
+   [
+    "Zero",
+    "900",
+    "1,200"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-shield-of-humanity 3-4": {
+  "page": 111,
+  "title": "Order Costs",
+  "head": [
+   "Matching Aptitudes",
+   "Cost"
+  ],
+  "rows": [
+   [
+    "Two",
+    "300"
+   ],
+   [
+    "One",
+    "450"
+   ],
+   [
+    "Zero",
+    "900"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 4-2": {
+  "page": 116,
+  "title": "Crafting Items",
+  "head": [
+   "Type of Item",
+   "Time",
+   "Extended Test Successes"
+  ],
+  "rows": [
+   [
+    "Chem-Use: Natural Drugs/Poisons",
+    "1d5 hours",
+    "4"
+   ],
+   [
+    "Chem-Use: Synthetic Drugs/Poisons",
+    "2d10 hours",
+    "8"
+   ],
+   [
+    "Survival: Weapons",
+    "1d5 hours",
+    "5"
+   ],
+   [
+    "Survival: Armour",
+    "1d10 hours",
+    "6"
+   ],
+   [
+    "Survival: Gear",
+    "1d5 hours",
+    "3"
+   ],
+   [
+    "Tech-Use†: Weapons",
+    "1d5 days",
+    "8"
+   ],
+   [
+    "Tech-Use†: Armour",
+    "1d10 days",
+    "12"
+   ],
+   [
+    "Tech-Use†: Gear",
+    "1d5 days",
+    "8"
+   ]
+  ],
+  "notes": [
+   "†Note in the case of Tech-Use, characters cannot create items they do not have access to designs for."
+  ]
+ },
+ "dh2-core-rulebook 3-2": {
+  "page": 98,
+  "title": "Crafting Items",
+  "head": [
+   "Type of Item",
+   "Time",
+   "Extended Test Successes"
+  ],
+  "rows": [
+   [
+    "Medicae: Natural Drugs and Poisons",
+    "1d5 hours",
+    "4"
+   ],
+   [
+    "Medicae: Synthetic Drugs and Poisons",
+    "2d10 hours",
+    "8"
+   ],
+   [
+    "Survival: Weapons",
+    "1d5 hours",
+    "5"
+   ],
+   [
+    "Survival: Armour",
+    "1d10 hours",
+    "6"
+   ],
+   [
+    "Survival: Gear",
+    "1d5 hours",
+    "3"
+   ],
+   [
+    "Tech-Use†: Weapons",
+    "1d5 hours",
+    "8"
+   ],
+   [
+    "Tech-Use†: Armour",
+    "1d10 hours",
+    "12"
+   ],
+   [
+    "Tech-Use†: Gear",
+    "1d5 hours",
+    "8"
+   ],
+   [
+    "Trade: Small Art, Minor Projects",
+    "1d5 hours",
+    "4"
+   ],
+   [
+    "Trade: Large Art, Major Projects",
+    "1d10 hours",
+    "12"
+   ]
+  ],
+  "notes": [
+   "†Note in the case of Tech-Use, characters cannot create items they do not have access to designs for."
+  ]
+ },
+ "dh2-core-rulebook 3-1": {
+  "page": 97,
+  "title": "Skill Ranks",
+  "head": [
+   "Rank",
+   "Benefit"
+  ],
+  "rows": [
+   [
+    "1 (Known)",
+    "Use the skill without the –20 penalty for being untrained"
+   ],
+   [
+    "2 (Trained)",
+    "+10 on all tests with this skill†"
+   ],
+   [
+    "3 (Experienced)",
+    "+20 on all tests with this skill†"
+   ],
+   [
+    "4 (Veteran)",
+    "+30 on all tests with this skill†"
+   ]
+  ],
+  "notes": [
+   "†Characters only use the highest bonus"
+  ]
+ },
+ "bc-core-rulebook 3-1": {
+  "page": 93,
+  "title": "Skill Ranks",
+  "head": [
+   "Rank",
+   "Benefit"
+  ],
+  "rows": [
+   [
+    "One (Known)",
+    "Use the Skill without the –20 penalty for being untrained"
+   ],
+   [
+    "Two (Trained)",
+    "+10 on all Tests with this Skill†"
+   ],
+   [
+    "Three (Experienced)",
+    "+20 on all Tests with this Skill†"
+   ],
+   [
+    "Four (Veteran)",
+    "+30 on all Tests with this Skill†"
+   ]
+  ],
+  "notes": [
+   "†Characters only use the highest bonus."
+  ]
+ },
+ "ow-core-rulebook 4-1": {
+  "page": 115,
+  "title": "Skill Ranks",
+  "head": [
+   "Rank",
+   "Benefit"
+  ],
+  "rows": [
+   [
+    "1 (Known)",
+    "Use the Skill without the –20 penalty for being untrained"
+   ],
+   [
+    "2 (Trained)",
+    "+10 on all Tests with this Skill†"
+   ],
+   [
+    "3 (Experienced)",
+    "+20 on all Tests with this Skill†"
+   ],
+   [
+    "4 (Veteran)",
+    "+30 on all Tests with this Skill†"
+   ]
+  ],
+  "notes": [
+   "†Characters only use the highest bonus"
+  ]
+ },
+ "ow-core-rulebook 6-3": {
+  "page": 166,
+  "title": "Mission Assignment Logistics Modifiers",
+  "head": [
+   "Situation",
+   "Modifier"
+  ],
+  "rows": [
+   [
+    "War Conditions: Losing Badly",
+    "Very Hard (–30)"
+   ],
+   [
+    "War Conditions: Faltering",
+    "Hard (–20)"
+   ],
+   [
+    "War Conditions: Violent Impasse",
+    "Difficult (–10)"
+   ],
+   [
+    "War Conditions: Ceasefire",
+    "Easy (+30)"
+   ],
+   [
+    "War Conditions: Near Victorious",
+    "Ordinary (+10)"
+   ],
+   [
+    "War Conditions: Dominant",
+    "Routine (+20)"
+   ],
+   [
+    "Mission Importance: Routine",
+    "Difficult (–10)"
+   ],
+   [
+    "Mission Importance: Minor",
+    "Challenging (+0)"
+   ],
+   [
+    "Mission Importance: Important",
+    "Ordinary (+10)"
+   ],
+   [
+    "Mission Importance: Vital",
+    "Routine (+20)"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 6-4": {
+  "page": 167,
+  "title": "Mission Assignment Logistics Results",
+  "head": [
+   "Degree of Success or Failure",
+   "Result"
+  ],
+  "rows": [
+   [
+    "4+ Degrees of Failure",
+    "No Mission Assignment Gear is available. The supply depot demands that the characters each return one piece of equipment from their Standard Regimental Kit."
+   ],
+   [
+    "3 Degrees of Failure",
+    "No Mission Assignment Gear is available. Roll three times on Table 6–5: Random Issue Gear (with a –20 penalty) to determine what replacement gear is issued."
+   ],
+   [
+    "2 Degrees of Failure",
+    "Two important pieces of equipment, at the Game Master’s discretion, from the Mission Assignment Gear are unavailable. Roll twice on Table 6–5: Random Issue Gear (with a –10 penalty) to determine what replaces the gear."
+   ],
+   [
+    "1 Degree of Failure",
+    "One piece of equipment, at the Game Master’s discretion, from the Mission Assignment Gear is unavailable. Roll on Table 6–5: Random Issue Gear to determine what replaces the missing gear."
+   ],
+   [
+    "1 Degree of Success",
+    "All Mission Assignment Gear is available."
+   ],
+   [
+    "2 Degrees of Success",
+    "In addition to the listed Mission Assignment Gear, the characters receive a duplicate item, at the Game Master’s discretion."
+   ],
+   [
+    "3 Degrees of Success",
+    "In addition to the listed Mission Assignment Gear, the characters receive two additional items. Roll twice on Table 6–5: Random Issue Gear (with a +10 bonus) to determine what additional gear is issued."
+   ],
+   [
+    "4+ Degrees of Success",
+    "In addition to the listed Mission Assignment Gear, the characters receive two additional items. Roll twice on Table 6–5: Random Issue Gear (with a +20 bonus) to determine what additional gear is issued."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 6-5": {
+  "page": 168,
+  "title": "Random Issue Gear",
+  "head": [
+   "D100 Roll",
+   "Random Issue Gear"
+  ],
+  "rows": [
+   [
+    "<0",
+    "A duffel filled with uniforms in desperate need of laundering."
+   ],
+   [
+    "0–5",
+    "A case of finely tailored dress uniforms, sized for Ogryns."
+   ],
+   [
+    "6–10",
+    "A 200 litre drum filled with concentrated acid."
+   ],
+   [
+    "11–15",
+    "A case of 20 suits of survival clothing appropriate to a climate that is not present within their field of operations."
+   ],
+   [
+    "16–20",
+    "A case of 20 magazines of ammunition for a special weapon that neither the squad nor their regiment normally fields."
+   ],
+   [
+    "21–25",
+    "A case of 12 spare components used for routine servitor maintenance."
+   ],
+   [
+    "26–30",
+    "A case of 10 standard entrenching tools."
+   ],
+   [
+    "31–35",
+    "A case of 100 copies of The Imperial Infantryman’s Uplifting Primer."
+   ],
+   [
+    "36–40",
+    "A case of 10 lasguns identical with those in the Standard Regimental Kit."
+   ],
+   [
+    "41–45",
+    "A 200 litre fuel drum filled with promethium."
+   ],
+   [
+    "46–50",
+    "A case of 40 power packs sized to fit the lasguns in the Standard Regimental Kit."
+   ],
+   [
+    "51–55",
+    "A case of 50 Ration Packs."
+   ],
+   [
+    "56–60",
+    "A case of 100 servings of Recaf."
+   ],
+   [
+    "61–65",
+    "A case of 4 grav chutes."
+   ],
+   [
+    "66–70",
+    "A case of 20 grenades (Game Master’s choice for type)."
+   ],
+   [
+    "71–75",
+    "A file folder marked “High Command Only” containing extensive high-resolution orbital images of the battle front."
+   ],
+   [
+    "76–80",
+    "Inside of an unmarked wooden crate resides an ornately jeweled box that bears the seal of the Inquisition. (Contents of the box subject to the Game Master’s discretion.)"
+   ],
+   [
+    "81–85",
+    "A case containing a single Heavy Weapon (Game Master’s choice) and 6 standard magazines/missiles/shells of ammunition for it."
+   ],
+   [
+    "86–90",
+    "A case containing 2 suits of Storm Trooper Carapace Armour."
+   ],
+   [
+    "91–95",
+    "A case of 24 Demolition Charges."
+   ],
+   [
+    "96–100",
+    "A case of 24 servings of High Provender."
+   ],
+   [
+    "101–105",
+    "A case of 48 doses of Stimm."
+   ],
+   [
+    "106–110",
+    "A case of 144 packs of 20 lho-sticks."
+   ],
+   [
+    "111–115",
+    "A case of 12 bottles of amasec."
+   ],
+   [
+    "116–120",
+    "Any 1 item of the player’s choice of up to Very Rare Availability."
+   ],
+   [
+    "121+",
+    "Any 1 item of the player’s choice of up to Extremely Rare Availability."
+   ]
+  ],
+  "notes": [
+   "Note that characters are not officially responsible for any item received through this table. Because of the failure in the requisition process, the Departmento Munitorum is unaware that this gear has been issued."
+  ]
+ },
+ "ow-core-rulebook 9-2": {
+  "page": 302,
+  "title": "Battlefield Awareness Difficulty",
+  "head": [
+   "Roll",
+   "Difficulty",
+   "Opposing Tactical Acumen",
+   "Examples"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "+10",
+    "Mindless",
+    "Rampaging Ork horde, Termagants cut off from the Hive Mind"
+   ],
+   [
+    "21–40",
+    "+0",
+    "Unthinking",
+    "Bloodthirsty Warriors of Khorne, “cunning” Ork attack"
+   ],
+   [
+    "41–60",
+    "–10",
+    "Skilled",
+    "Imperial Guard Commander"
+   ],
+   [
+    "61–80",
+    "–20",
+    "Expert",
+    "Chaos Space Marines"
+   ],
+   [
+    "81–00",
+    "–30",
+    "Transcendent",
+    "Ancient Sorcerer of Tzeentch, Eldar Farseer"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 9-3": {
+  "page": 303,
+  "title": "Battlefield Manoeuvre Difficulty",
+  "head": [
+   "Roll",
+   "Difficulty",
+   "Battlefield Conditions",
+   "Examples"
+  ],
+  "rows": [
+   [
+    "1–20",
+    "+10",
+    "Clear",
+    "Open Ground, No Enemy in Sight"
+   ],
+   [
+    "21–40",
+    "+0",
+    "Difficult",
+    "Broken Ground, Ruins"
+   ],
+   [
+    "41–60",
+    "–10",
+    "Rough",
+    "Thick Foliage, Heavy Fighting"
+   ],
+   [
+    "61–80",
+    "–20",
+    "Gruelling",
+    "Fortified Bunkers, Elite Military Units"
+   ],
+   [
+    "81–00",
+    "–30",
+    "Dangerous",
+    "Lava Flows, Sandstorms, Millions Strong Armies"
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 9-11": {
+  "page": 311,
+  "title": "Skill Changes",
+  "head": [
+   "Only War Skill",
+   "Previous Warhammer 40,000 Roleplay Skill"
+  ],
+  "rows": [
+   [
+    "Acrobatics",
+    "Acrobatics, Contortionist"
+   ],
+   [
+    "Athletics",
+    "Climb, Swim"
+   ],
+   [
+    "Awareness",
+    "Awareness, Lip Reading, Search"
+   ],
+   [
+    "Charm",
+    "Charm, Performer"
+   ],
+   [
+    "Commerce",
+    "Barter, Commerce, Evaluate (with regard to an item’s worth only)"
+   ],
+   [
+    "Logic",
+    "Logic, Gambling, Tactics"
+   ],
+   [
+    "Linguistics",
+    "Ciphers, Literacy, Secret Tongue, Speak Language"
+   ],
+   [
+    "Medicae",
+    "Chem-Use, Medicae"
+   ],
+   [
+    "Operate",
+    "Drive, Pilot"
+   ],
+   [
+    "Parry",
+    "Not previously a Skill; any character with WS advances or a WS 50+ should have the Parry Skill"
+   ],
+   [
+    "Stealth",
+    "Concealment, Silent Move, Shadowing"
+   ],
+   [
+    "Survival",
+    "Survival, Tracking, Wrangling"
+   ],
+   [
+    "Tech-Use",
+    "Demolitions, Tech-Use"
+   ],
+   [
+    "Toughness†",
+    "Carouse"
+   ]
+  ],
+  "notes": [
+   "†Carouse has been removed and should now be resolved with a Toughness Characteristic Test."
+  ]
+ },
+ "ow-core-rulebook 9-12": {
+  "page": 312,
+  "title": "Talent Changes",
+  "head": [
+   "Only War Talent",
+   "Changes from Previous Systems"
+  ],
+  "rows": [
+   [
+    "Weapon Training",
+    "Pistol Weapon Training, Basic Weapon Training, Heavy Weapon Training; individual Weapon Training Talents in Only War cover a different range of weapons than those in previous games."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 9-13": {
+  "page": 312,
+  "title": "Trait Changes",
+  "head": [
+   "Only War Trait",
+   "Changes from Previous Systems"
+  ],
+  "rows": [
+   [
+    "Brutal Charge (X)",
+    "This Trait, rather than giving a flat +3 bonus to Damage, adds (X) Damage to attacks made in the same Round as the charge."
+   ],
+   [
+    "Daemonic",
+    "This Trait no longer multiplies Toughness Bonus, but rather increases the Toughness Bonus by a static value. A good rule of thumb is that a 3–5 point increase to Toughness Bonus is functionally equivalent to doubling the Characteristic Bonus."
+   ],
+   [
+    "Deadly Natural Weapons",
+    "Previously named Improved Natural Weapons."
+   ],
+   [
+    "Multiple Limbs (X)",
+    "Previously known as Multiple Arms, this gave a flat modifier. Now it varies depending on how many additional arms the creature possesses."
+   ],
+   [
+    "Quadruped",
+    "This Trait, rather than multiplying movement rates, adds a flat bonus of +2 for every pair of legs beyond the first. The movement values of creatures should be recalculated to take this into account."
+   ],
+   [
+    "Toxic (X)",
+    "This Trait now deals Damage to anyone who successfully attacks the creature, and the Toughness Test suffers a penalty equal to ten times (X)."
+   ],
+   [
+    "Unnatural Characteristics",
+    "These Traits no longer multiply Characteristic Bonuses, but rather increase them by a flat value. A good rule of thumb is that a 3–5 point increase to a Characteristic Bonus is functionally equivalent to the level of the old Unnatural Characteristics values."
+   ],
+   [
+    "Unnatural Speed",
+    "This Trait no longer exists. Unnatural Agility now increases movement values where it did not before, rendering Unnatural Speed redundant."
+   ]
+  ],
+  "notes": []
+ },
+ "ow-core-rulebook 9-14": {
+  "page": 313,
+  "title": "Weapon Quality Changes",
+  "head": [
+   "Only War Weapon Quality",
+   "Changes from Previous Systems"
+  ],
+  "rows": [
+   [
+    "Concussive (X)",
+    "Concussive previously had no variable value; Concussive weapons from previous books should be treated as Concussive (1)."
+   ],
+   [
+    "Felling (X)",
+    "Felling weapons no longer simply remove levels of Unnatural Toughness. The change to Unnatural Characteristics means that a value of 3–5 is appropriate for a weapon from a previous game with Felling (1)."
+   ],
+   [
+    "Flame, Spray",
+    "The old Flame Quality has now been split into two qualities—one covering the chance of igniting a target, the other covering the manner of attack. All weapons that had a chance of setting a target alight have the new Flame quality, while all weapons that previously had the Flame Quality should now have both Flame and Spray."
+   ],
+   [
+    "Primitive",
+    "Primitive has changed from a weapon type to a Quality (Primitive weapons are now Low-tech weapons). Old Primitive weapons should, as a rule of thumb, gain Primitive (8) instead, unless there is some compelling reason to have a higher or lower value."
+   ],
+   [
+    "Reliable",
+    "Reliable weapons now jam on an unmodified roll of 00."
+   ],
+   [
+    "Scatter",
+    "The change to this quality can be applied without difficulty to weapons from the previous games."
+   ],
+   [
+    "Unbalanced, Unwieldy",
+    "Weapons with these properties can no longer be used to make Lighting Attacks."
+   ]
+  ],
+  "notes": []
+ },
+ "orders": {
+  "ow-hammer-of-the-emperor": {
+   "page": 108,
+   "rows": {
+    "Breaching Drill": "Help Player Character clear a new area.",
+    "Bring It Down!": "Enhance Player Character’s attack against large targets.",
+    "Draw Away": "Lure the enemy away from the Player Character.",
+    "Distracting Strike": "Make a Feint Action for the Player Character in melee.",
+    "Eyes Up": "Warn squad mates of an imminent ambush.",
+    "Fight Through the Pain!": "Regain the ability to Run while Wounded.",
+    "Five Rounds Rapid": "Focus fire to overwhelm and suppress an enemy.",
+    "Forward to Glory!": "Improve the Player Character’s Charge.",
+    "Intervention": "Intercede to allow the Player Character to re-roll a failed Evasion Test.",
+    "Patch Me Up": "Cure the Player Character of the Blood Loss Condition.",
+    "Play Dead": "Pretend to be dead to avoid enemy attention.",
+    "Stand Watch": "Guard a chosen angle of approach for the Player Character.",
+    "Tactical Repositioning": "Allow squad mates to make a Disengage Action immediately."
+   }
+  },
+  "ow-shield-of-humanity": {
+   "page": 112,
+   "rows": {
+    "Attend the Machine Spirit": "Comrade assists in using advanced tech.",
+    "Honour the Weapon": "Comrade clears a Jammed weapon.",
+    "Preserve the Burning Chariot": "Comrade attempts to put out a fire within a vehicle.",
+    "Unwind the Machine-Cant Secrets": "Comrade assists in understanding ancient or unknown machinery.",
+    "Cleanse with Fire!": "Assists the Priest’s fiery attacks.",
+    "Cower Not Before the Enemy!": "Comrades recover from Fear and Pinning.",
+    "Do Not Wait for Death!": "Comrades take hits for the Player Characters.",
+    "Let the Creed Resound!": "The Priest’s words are relayed across the battlefield.",
+    "Cut Loose!": "Comrade sprays target with wild gunfire.",
+    "Get Behind Me!": "Player Character defends his Comrade.",
+    "Take ‘em Down!": "Comrade attempts to knock down a target.",
+    "Thump ‘em!": "Comrade assists Player Character’s attack.",
+    "Distance, Elevation, Wind Speed?": "Comrade helps compensate for long-distance shots.",
+    "Keep Them Off Balance!": "Comrade attempts to Stun an enemy the Player Character has hit.",
+    "Hostiles Detected!": "Comrades are warned of imminent danger.",
+    "They’ll Never Know What Hit Them!": "Comrade assists in efforts to escape notice.",
+    "Armour Negation Protocols": "Player Character’s attacks gain Penetration.",
+    "Attack Pattern Gladius Ultra": "Servitor strikes a foe with its electro-gladius.",
+    "Attack Pattern Pugnis Furioso": "Servitor assaults a target with servo-fists.",
+    "Barrier Removal Process": "Servitor drills through walls or other barriers.",
+    "Bastion Protocols": "Servitor intercepts attacks on its master.",
+    "Combat Mnemo-Analysis": "Player Character anticipates the target’s defences.",
+    "Emergency Overrides": "Servitor temporarily ignores some damage.",
+    "Flame Sweep Initiation": "Servitor fires integrated flamer.",
+    "Heavy Firepower Assault": "Servitor fires integrated heavy weapon.",
+    "Heavy Suppression Barrage": "Servitor lays down suppressing fire.",
+    "Interdiction Manoeuvre Pattern": "Servitor intercepts and attacks an approaching enemy.",
+    "Precision Firepower Delivery": "Servitor fires precise shot with heavy weapon."
+   }
+  }
+ }
+}

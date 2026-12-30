@@ -63,7 +63,7 @@ ADD = [
     ("rules/cohesion-and-modes", END, "### Advanced Solo and Squad Mode (DW)", 4, [(R, 226, "-Advanced Solo and Squad Mode", 228, None)]),
     ("rules/conversion-between-game-lines", BC_PART, "## Deathwatch", 3, [(R, 70, "Joint Operations", 73, "The Compact of Verronus")]),
     ("rules/missions", END, "### Mission Complication: Chapter Mystery (DW)", 4, [(N, 5, "-New Mission Complication: Chapter Mystery", 5, "An Enigma of the Flesh")]),
-    ("vehicle-rules/driving-and-vehicle-combat", BC_PART, "#### Titan Critical Hit Chart (Table 4-3, DW)", 5, [f"TABLE {R} 4-3"]),
+    ("vehicle-rules/driving-and-vehicle-combat", r"\n## Only War\n", "#### Titan Critical Hit Chart (Table 4-3, DW)", 5, [f"TABLE {R} 4-3"]),
     ("character-creation/demeanours-dw", END, "## Demeanours of the Salients and the Dead Cabal", 3, [
         (J, 23, "Acheros Demeanours", 25, "Acheros Solo Modes"), (J, 81, "Canis Demeanours", 83, "Canis Solo Modes"), (J, 143, "Orpheus Demeanours", 145, "Orpheus Solo Modes"), (O, 35, "Demeanour: Spectre of Death", 36, "Dead Cabal Relics")]),
     ("character-creation/character-creation-dw", r"\n## Stage 4: ", "## Space Marine Abilities", 3, [(C, 37, "-Space Marine Abilities", 38, None)]),
@@ -109,19 +109,22 @@ REVERSED = re.compile(r"”[^“”]*”")                             # The Emp
 LABELS = {"description": "Description", "benefits": "Benefits"}
 
 
-def repaired(rows, book):
+def repaired(rows, book, text=None, move=None):
+    """The paragraphs of a book after the repairs; build_ow_rules.py gives its own lists."""
+    text, move = TEXT if text is None else text, MOVE if move is None else move
+
     def at(page, start, what):
         n = [i for i, (p, x) in enumerate(rows) if p == page and x.startswith(start)]
         if len(n) != 1:
             raise SystemExit(f"{book} p. {page}: {what}: {start!r} found {len(n)} times")
         return n[0]
-    for b, page, rx, new in TEXT:
+    for b, page, rx, new in text:
         if b == book:
             n = [i for i, (p, x) in enumerate(rows) if p == page and re.search(rx, x)]
             if len(n) != 1:
                 raise SystemExit(f"{book} p. {page}: {rx!r} found {len(n)} times")
             rows[n[0]:n[0] + 1] = [(page, y.strip()) for y in re.sub(rx, new, rows[n[0]][1]).split("\n") if y.strip()]
-    for b, page, first, to, behind in MOVE:
+    for b, page, first, to, behind in move:
         if b == book:
             _, x = rows.pop(at(page, first, "move"))
             k = at(to, behind.lstrip("+"), "behind")
@@ -174,8 +177,9 @@ def shown_table(key, t, used):
     return out
 
 
-def section(rows, spec, tables, tag, used, left, base):
+def section(rows, spec, tables, tag, used, left, base, at=None, behind=None, shape=None):
     book, a, first, z, stop = spec
+    at, behind, shape = TABLE_AT if at is None else at, BEHIND if behind is None else behind, shape or paragraph
     bare, first = first.startswith("-"), first.lstrip("-")
     suffix, body, seen, parts = f" ({tag})" if tag else "", [], [], []
     for p, level, h, xs in stretch(rows, book, a, first, z, stop):
@@ -201,16 +205,16 @@ def section(rows, spec, tables, tag, used, left, base):
         if not (n == 0 and bare):
             body += [f"{'#' * min(6, base + (deeper if level > 2 and top <= 2 and n else 0))} {heading(h)}{suffix}", ""]
         for x in mended([x for _, x in keep]):
-            for y in paragraph(x):
+            for y in shape(x):
                 body += [y, ""]
-            for k in [k for k, s in TABLE_AT.items() if k.split()[0] == book and x.startswith(s) and k not in used]:
-                for key in [k, *BEHIND.get(k, [])]:
+            for k in [k for k, s in at.items() if k.split()[0] == book and x.startswith(s) and k not in used]:
+                for key in [k, *behind.get(k, [])]:
                     seen.append(tables[key]["page"])
                     body += shown_table(key, tables[key], used)
     return body, seen
 
 
-def cited(book, seen, meta):
+def cited(book, seen, meta, line="dw"):
     pages = sorted(set(seen))
     spans = [[pages[0], pages[0]]]
     for p in pages[1:]:
@@ -218,7 +222,7 @@ def cited(book, seen, meta):
             spans[-1][1] = p
         else:
             spans.append([p, p])
-    return f"_Source: {source_label({'slug': book, 'line': 'dw'}, meta)}, p. " + ", ".join(f"{a}–{z}" if z > a else str(a) for a, z in spans) + "_"
+    return f"_Source: {source_label({'slug': book, 'line': line}, meta)}, p. " + ", ".join(f"{a}–{z}" if z > a else str(a) for a, z in spans) + "_"
 
 
 def all_oaths():

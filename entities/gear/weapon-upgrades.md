@@ -40,6 +40,8 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**See also:** [Variant Equipment Patterns](variant-equipment-patterns.md) (OW)
+
 | Item | Lines |
 |---|---|
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |

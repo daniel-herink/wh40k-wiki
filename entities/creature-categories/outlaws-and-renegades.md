@@ -3,7 +3,7 @@ title: "Outlaws and renegades"
 slug: outlaws-and-renegades
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -12,6 +12,8 @@ sources:
 ---
 
 # Outlaws and renegades
+
+**See also:** [Formations](../rules/formations.md) (OW)
 
 ## Creatures
 

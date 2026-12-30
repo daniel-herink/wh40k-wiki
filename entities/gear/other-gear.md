@@ -55,6 +55,7 @@ sources:
   - "dw/dw-living-errata-v1-1 p9"
   - "dw/dw-living-errata-v1-1 p14"
   - "rt/rt-faithandcoin p107"
+  - "ow/ow-shield-of-humanity p126"
 ---
 
 # Other Gear
@@ -3286,6 +3287,36 @@ _Source: RT The Fringe is Yours, p. 125 (fan)_
 Part weapon system and part bionic, the integrated weapons of the Crimson Guard give them a clear advantage over most conventional forces. Each one is linked directly to a Potentia Coil, giving them a near-endless amount of energy to draw from, and allowing these ancient weapons to deliver punishing volleys of fire without pause. Thanks to this type of weapon, the Crimson Guard rarely have to worry about logistical trains or the vagaries of ammunition quality, but as a downside, the weapons are virtually useless when separated from a constant power supply. This means that there is little chance of fallen Venatorius’ weapon being taken and turned against the servants of the Machine God. To use Integrated Weapons the character must have Exotic Weapon Training (Integrated Ranged Weapon) and/or Exotic Weapon Training (Integrated Melee Weapon).
 
 _Source: DH1 The Lathe Worlds, p. 59 (described under “Integrated Weapons”)_
+
+### Rules for Integrated Weapons (OW)
+
+Integrated Weapons link to and draw power from the potentia coil (see the Mechanicus Implants Trait, page 156 of the Only War Core Rulebook), and as such only those that possess this implant may use this type of weapon. Whenever an integrated weapon would suffer a Jam the user instead takes 1 Level of Fatigue as the drain on their own potentia coil starts to wear them down.
+
+Integrated weapons are always physically linked to their user, and cannot be dropped or discarded without first being disconnected. Disconnecting and reconnecting requires an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test and is a Half Action with the Concentration Subtype.
+
+To use integrated weapons, a character must have Exotic Weapon Training (Integrated Weapon).
+
+#### Creating Integrated Weapons (OW)
+
+In addition to the effects listed above, certain kinds of weapons gain additional benefits when made into Integrated Weapons, as detailed below:
+
+- Integrated las weapons have unlimited ammunition and never need to reload.
+- Integrated flame, plasma, and melta weapons double their standard Clip Size. Additionally, integrated plasma weapons can still Overheat, but lose the [Recharge](../qualities/recharge-quality.md) Quality as long as they remain connected.
+- Integrated chain weapons gain the [Razor Sharp](../qualities/razor-sharp-quality.md) Quality.
+- Integrated shock weapons inflict an additional –30 Penalty on Toughness Tests to resist their effects.
+- Integrated power weapons increase their Damage and Penetration by +2.
+
+Upgrading a weapon to an integrated weapon follows the standard rules for weapon upgrades (see page 188 of the Only War Core Rulebook) except that the character attempting to upgrade the weapon must have the [Forbidden Lore](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) Skill before he can attempt the Test. The components required to create Integrated Weapons are typically only available on Forge Worlds.
+
+#### Disconnected Integrated Weapons (OW)
+
+Whenever an integrated weapon is disconnected it quickly loses the benefits of its power source. The weapon retains a residual charge, but this quickly fades. Ranged integrated weapons gain a clip size of 1d10+4, and once the remaining shots have been fired it cannot be fired again until it has been reconnected. Disconnected integrated weapons can Jam, and if this occurs they lose all their remaining ammunition immediately. Integrated melee weapons lose all power within 1d5+3 rounds and revert to a low-tech weapon of the same type (eg. an Integrated power sword will be treated as a standard sword once its power has drained). Integrated weapons only regain their special benefits once reconnected.
+
+#### Reconnecting Integrated Weapons (OW)
+
+Once a disconnected integrated weapon has been reconnected to a potentia coil it regains all its usual benefits. If an integrated weapon cannot be reconnected it can be manually charged if the character has access to an external power source. This requires a Hard (–20) [Tech Use](../skills/tech-use-skill.md) Test, and grants an integrated ranged weapon an additional 1d10+4 shots or gives an integrated melee weapon 1d5+3 additional rounds of power before they cease operating again. If the character attempting the Tech-Use Test fails by two or more Degrees of Failure, the attempt has damaged the weapon, rendering it useless.
+
+_Source: OW Shield of Humanity, p. 126_
 
 ## Intrusion Spirit
 

@@ -41,7 +41,9 @@ sources:
 | [Injury and Healing](injury-and-healing.md) | DH1, RT, DW, BC, OW, DH2 | damage, fatigue, conditions, fire, falling, suffocation, healing |
 | [Hordes](hordes.md) | DW, BC | large groups of enemies |
 | [Mass Combat](mass-combat.md) | BC | narrative and formation methods, Combat Skill, Pivotal Events, Victory Points |
+| [Formations](formations.md) | OW | enemy squads that act as one unit, their Commands and those of five factions |
 | [Comrades in Combat](comrades.md) | OW | Comrades, cohesion and orders |
+| [Orders](orders.md) | OW | Basic, Veteran, Sweeping and Attack Orders; Orders for Enginseers, Priests, Ogryns, Ratlings and Servitors |
 | [Cohesion, Solo Mode and Squad Mode](cohesion-and-modes.md) | DW | Kill-team Cohesion and how the modes work |
 | [Heroic Legacies](heroic-legacies.md) | DW | Roles, Formations and Manoeuvres for an experienced Kill-team; eight packages |
 
@@ -76,6 +78,7 @@ sources:
 | [Profit Factor and Acquisition](profit-factor-and-acquisition.md) | RT | Profit Factor, Acquisition and Upkeep Tests, Influence |
 | [Requisition](requisition.md) | DW, DH2 | Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2) |
 | [Renown and Honours](renown-and-honours.md) | DW | earning, losing and using Renown; the 12 Honours and new ones |
+| [Medals and Honours](medals-and-honours.md) | OW | Imperial and campaign honours, Kill Markers, regimental awards and their Squad bonuses |
 | [Logistics](logistics.md) | OW | Logistics Rating and Tests |
 | [Availability, Craftsmanship and Money](availability.md) | DH1, RT, BC | finding goods, how long it takes, what craftsmanship costs, income and currencies, passage on a ship |
 

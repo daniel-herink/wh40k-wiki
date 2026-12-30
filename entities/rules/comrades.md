@@ -3,16 +3,26 @@ title: "Comrades in Combat"
 slug: comrades
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [ow]
 tags: [rules, line-ow]
 sources:
   - "ow/ow-core-rulebook p270"
   - "ow/ow-core-rulebook p271"
   - "ow/ow-core-rulebook p272"
+  - "ow/ow-core-rulebook p111"
+  - "ow/ow-shield-of-humanity p119"
+  - "ow/ow-shield-of-humanity p120"
+  - "ow/ow-shield-of-humanity p121"
+  - "ow/ow-shield-of-humanity p122"
+  - "ow/ow-shield-of-humanity p123"
+  - "ow/ow-shield-of-humanity p124"
+  - "ow/ow-shield-of-humanity p125"
 ---
 
 # Comrades in Combat
+
+**See also:** [Orders](orders.md)
 
 ## Only War
 
@@ -101,3 +111,209 @@ Comrades do not track wounds as normal NPCs do. Instead, Comrades have three sta
 If a Comrade becomes wounded, it can take a long time for him to fully recover from his injuries. A wounded Comrade will return to the unharmed state seven days after receiving the original injury. A Player Character may speed this process up by making a single Difficult (–10) [Medicae](../skills/medicae-skill.md) Test at any point during the recovery. If he succeeds, reduce the Comrade’s recovery time by a number of days equal to the Degrees of Success on the Medicae Test.
 
 _Source: OW Core Rulebook, p. 270–272_
+
+### Creating a Comrade (OW)
+
+Generating Comrades occurs during character creation, and whenever the Squad needs to be restocked after a costly battle. Each Player who needs a new Comrade follows these steps:
+
+- Roll once on either Table 3–19: Example Male Names or Table 3–20: Example Female Names, to generate the Comrade’s name. The gender, age, and other physical characteristics of the Comrade are up to the player. However, the GM must approve all Comrades, and as with any other NPC, reserves the right to make any changes to a Comrade he deems necessary.
+- Roll once on Table 3–21: Demeanours to generate the Comrade’s personality. Once the Comrade has been generated, fill out the appropriate space on the Squad Sheet with the relevant information.
+
+### Losing and Replacing Comrades (OW)
+
+The battlefields of the 41st Millennium are dangerous places, and most Imperial Guardsmen are lucky to see the next fifteen hours, let alone the end of the battle. It is likely that sooner or later, a character’s Comrade is going to give his life for the God-Emperor on the field of battle. When this happens, the character crosses off his Comrade’s name on the Squad Sheet, records the cause of death, and no longer gains the benefits of any abilities or Orders that require a Comrade. To replace the lost Comrade, the Squad must request new recruits from Regimental Command or the Departmento Munitorum to replace their lost Squad members. This is not an instant process, however, and unless there are exceptional circumstances, as determined by the GM (such as coming across a lone member of their regiment, and bringing him into the Squad), the Squad will have to wait until they have downtime at an Imperial Guard base before they can replace their lost Comrades. Once the Squad has the time to request new Comrades, each player who has lost their Comrade can generate a new one using the rules for Creating a Comrade above.
+
+_Source: OW Core Rulebook, p. 111_
+
+### New Comrades (OW)
+
+The ranks of the Imperial Guard are not exclusive to the soldiery that hold its trenches and crew its vehicles. Entire regiments can be raised of irregular troops such as abhumans, which have a minimal presence of fully human troops, typically in the officer complement. These warriors fight and die alongside others of their own kind, trusting them just as fully as a human Guardsman relies on his more numerous brothers-in-arms. Auxiliary forces from the Adeptus Mechanicus are also known for their reliance on aid beyond what is typical of human flesh, and frequently employ Servitors in their practice of warfare. For a disciple of the Machine God, the cold logic of a Servitor is to be trusted even above the bonds of brotherhood that bind common Guardsmen.
+
+Rules for these non-standard Comrades are provided below. Each section contains the details on how such Comrades are acquired, how they differ from the rules presented in the Only War Core Rulebook, and a Table to provide more appropriate Demeanours for Comrades of the relevant type.
+
+### Ogryn Comrades (OW)
+
+Ogryn Comrades are typically only available if the Player Characters selects the Unusual Companion Talent, as detailed on page 108. In such a regiment, all standard Comrades are replaced with Ogryn Comrades, both at character creation and when replacing casualties in the squad. Ogryn Comrades follow all normal rules for Comrades except where listed below.
+
+- Ogryn Comrades are extremely robust, and have an additional Wound State. They can be Healthy, Lightly Wounded, Heavily Wounded, or Dead. Furthermore, they suffer no penalties for being Lightly Wounded, although they suffer the effects of being Heavily Wounded as normal.
+- Ogryn Comrades grant their controlling Player Character an additional +10 bonus to Weapon Skill Tests when using the Close Quarters Generic Order.
+- Player Characters with Ogryn Comrades must pass an Ordinary (+10) [Command](../skills/command-skill.md) Test to use the Take Cover! Generic Order. While such Comrades are typically willing to carry out the order, Ogryns are not very good at hiding!
+- Ogryn Comrades have the But It Dark In Dere Trait, as detailed on page 91 of the Only War Core Rulebook. Player Characters who have already entered an enclosed location receive a +20 bonus to the [Command](../skills/command-skill.md) Test to order their Comrades in after them, instead of the normal penalty, as the Comrade is more likely to trust the judgment of his own kind on whether he fits inside.
+- If anything ever happens to an Ogryn Comrade that requires information from a profile, refer to the Ogryn Profile on page 373 of the Only War Core Rulebook.
+- Ogryn Comrades roll for their Demeanour on Table 3–10: Ogryn Demeanours. At the GM’s discretion, a player may pick any Demeanour for his Comrade except for “He’s a Clever ‘un!” instead of rolling on the table.
+
+**Table 3–10: Ogryn Demeanours**
+
+| 1d10 Roll | Demeanour |
+|---|---|
+| 1 | **Aggressive:** The character has a taste for battle that exceeds even the general rowdiness common to Ogryns. He often picks fights with anyone who looks tough enough to hold his interest, and eagerly waits for the next assault on enemy lines. |
+| 2 | **Boisterous:** While generally good natured, the character has an appetite for indulging in feats of physical strength that can cause significant damage to equipment or personnel. Nothing pleases him more than showing off how strong he is, and he rarely understands the limits of what he works with until something (or someone) has broken. |
+| 3 | **Crude:** While Ogryns are hardly known for their discipline and self-restraint, this one is a bad example for all around him. He guzzles down any drink rations he can get his hands on, sings loud and poorly-pronounced ditties, and generally makes a great deal of trouble for his minders. |
+| 4 | **Devoted:** Allegiance to the Imperium of Man has been thoroughly drilled into the character, and he shows a simplistic dedication to the God-Emperor that could impress even the strictest Drill Abbot. While his understanding of the Imperial Creed is minimal, he gladly performs any task he can be convinced serves it. |
+| 5 | **Gentle:** The character is surprisingly placid for his strength and prowess. Although he fights for the Imperium as fervently as any other Ogryn, he takes on an entirely different manner outside of battle. He might develop attachments to the vermin in a camp as if they were beloved pets, or attempt to lead his squad in sing-alongs of battle hymns. |
+| 6 | **Loyal:** The character is fiercely loyal to his friends in the squad, and trusts his brothers-in-arms without question. He may be especially close to only one or two other squad mates, or he could have a tendency to “adopt” others as honorary squad members. |
+| 7 | **Noise-Loving:** Few things excite the character as much as the thunder of artillery or the rattle of automatic fire. When outside of battle, he has a tendency to bellow any messages, or simply shout to himself for the sheer joy of it. The regiment’s cooks live in dread of him getting his hands on any pots or pans they need. |
+| 8 | **Recalcitrant:** Although Ogryns have a reputation for unquestioning dedication and obedience to orders, there are always exceptions to such rules. The character is one such exception, as he is convinced of his own simple wisdom, and rarely listens to any order he does not find appealing without first being threatened or cajoled to do so. |
+| 9 | **Single-minded:** The character has an impressive stubborn streak, even for an Ogryn. His dense skull does not seem to have room for more than one idea at a time, and changing his course away from whatever currently fixates him requires incredible patience. Even the threat of punishment might not deter him, as the character often fails to pick up on such outside details. |
+| 10 | **He’s a Clever ‘un!:** Roll again on Table 3–21: Demeanours in the Only War Core Rulebook. |
+
+### Ratling Comrades (OW)
+
+Ratling Comrades are only available if the Player Characters selects the Unusual Companion Talent, as detailed on page 108. In such a regiment, all standard Comrades are replaced with Ratling Comrades, both at character creation and when replacing casualties in the squad. Ratling Comrades follow all normal rules for Comrades except where listed below.
+
+- Ratling Comrades are less inclined to deal with pain and injury than most Guardsman, as their smaller frames can only take so much punishment. When a Ratling Comrade becomes Wounded in combat, the controlling Player Character must make an Ordinary (+10) [Command](../skills/command-skill.md) Test. If he fails, the Ratling Comrade immediately goes to ground as he had received the Take Cover! Generic Order, and does not respond to any Orders or take any Actions that expose him to further danger for the rest of the encounter.
+
+- Ratling Comrades are adept at finding convenient nooks and crannies for shelter against incoming fire. When benefitting from the Take Cover! Generic Order, a Ratling Comrade is not Wounded unless the Damage of the attack exceeds 6 + the AP of the Comrade’s cover. This benefit also applies to Comrades who hide after being Wounded, as detailed above.
+- If anything ever happens to a Ratling Comrade that requires information from a profile, refer to the Ratling Profile on page 373 of the Only War Core Rulebook.
+- Ratling Comrades roll for their Demeanour on Table 3–11: Ratling Demeanours. At the GM’s discretion, a player may pick any Demeanour for his Comrade except for “Just One of the Lads” instead of rolling on the table.
+
+**Table 3–11: Ratling Demeanours**
+
+| 1d10 Roll | Demeanour |
+|---|---|
+| 1 | **Adventurous:** The character is filled with one of the traits least favoured by the Imperial Creed—curiosity. Fortunately for both himself and the Imperial Guard, he is content to channel his interest in the unknown into reconnaissance and intelligence efforts whenever they are available, so long as he is able to travel somewhere new and view something he has not yet seen. |
+| 2 | **Belligerent:** Whether he has been the butt of one too many jokes about his height or simply has a full-sized dose of aggression in his half-sized body, the character is always ready for a fight. He can be set off easily, and when people tread carefully around him, he goes looking for trouble instead. |
+| 3 | **Crooked:** There is no greater delight for this character than fleecing some unsuspecting mark of all they had. Whether he gambles at bones with weighted dice or makes a habit of falsifying requisition forms with officers signatures, he dances gleefully on the precipice of serious disciplinary action. Usually his sharp wits keep him out of trouble, but sometimes he might need backup (or an alibi) from his squad mates. |
+| 4 | **Daring:** No foe or battle seems to deter this character. He faces down charging xenos monstrosities as fearlessly as the drunken belligerence of Ogryns in his camp. If he has any reaction to danger, it is to volunteer for assignments that give him a chance to spit in its eye and pour las bolts into whatever deadly threat he must face. |
+| 5 | **Gluttonous:** Even those familiar with the epicurean reputation of Ratlings are likely to be astounded by the characters boundless appetite for food and drink. He might linger long over a single morsel of his rations or devour them in moments, but the moment he is done eating, he is ready to seek out more. If the regiment has permission to indulge in alcoholic refreshments, he is frequently drunk, and he is likely to distil illicit liquor. |
+| 6 | **Roamer:** Wherever the character might be one moment, he is unlikely to be there for long. Something between wanderlust and a restless energy drives him to stay in motion whenever possible. If assigned to a sniper’s perch, he is likely to spend hours or even days hunting for the best angle before he is willing to lay in wait. When assigned to scouting duties, he might stay out beyond the required time or roam farther afield than mission parameters dictate. |
+| 7 | **Sharp:** Very little gets by this character. His eyes and his mind are both extraordinarily quick, and he is adept at using both to pick up on hidden details. Despite his natural gifts, the character is not lazy, and works hard to ensure that he has as much information as possible before deploying. Thanks to his clever mind, a good briefing can be as potent a weapon as his trusty lasgun. |
+| 8 | **Slacker:** There are few who can make this character do more than the bare minimum of work. He attempts to pawn off whatever duties to which he has been assigned onto his squad mates, sometimes promising them future favours he never intends to repay. When he cannot avoid work, he does it as quickly as possible, although he is at least smart enough to do it adequately to avoid having to repeat the job. |
+| 9 | **Sly:** Anyone interacting with the character typically gets the feeling of being laughed at, as he is always smiling at some private joke. Sometimes he is overcome with his own cleverness and it spills out into a more serious prank, although he stops short of anything that could trigger disciplinary action. Despite this, his squad mates are glad for his wry wit keeping their morale up in tense situations. |
+| 10 | **Just One of the Lads:** Roll again on Table 3–21: Demeanours in the Only War Core Rulebook. |
+
+### Servitor Comrades (OW)
+
+Servitor Comrades are only available to characters with an appropriate Speciality or Advanced Speciality, such as the Tech-Priest Enginseer from the Only War Core Rulebook. Such Specialities detail whether they possess Servitor Comrades, along with any relevant details of their acquisition. Basic rules for Servitor Comrades can be found on page 99 of the Only War Core Rulebook. Further expansions to these rules and various customisation options for Servitor Comrades are listed below:
+
+- All Servitor Comrades are constructed along the principles of an ancient STC pattern that defines their role. When acquiring a new Servitor Comrade, whether through an Advance or when replacing casualties, a Player Character must select a Servitor Pattern from those listed below. Servitor Patterns require the Player Character to have a minimum Logistics Rating to be able to requisition such a Comrade. The Servitor Comrade granted at character creation to the characters in the Tech-Priest Enginseer Speciality is an exception to these rules, as it is always a Lathe-Pattern Multitask Servitor.
+- Servitor Comrades lack any sort of independent will, and never take any Actions without being directed to do so. The sole exception to this is that Servitor Comrades move to stay in Cohesion with their controlling Player Character unless directed to do otherwise.
+- Servitor Comrades automatically pass all Fear and Pinning Tests, although they follow a fleeing or Pinned Player Character as normal.
+- Servitor Comrades have a limited capacity for new information, and do not adapt well to circumstance. As such, they can only benefit from Generic Orders, Servitor Directives, or Orders that specifically mention Servitor Comrades. Certain Servitor Patterns are further restricted from specific Generic Orders due to limitations of their armament or combat protocols.
+- Although Servitor Comrades lack a mind or personality, they can pick up anomalous behaviours during their construction and maintenance rites. Servitor Comrades roll on Table 3–12: Servitor Quirks in place of selecting a Demeanour.
+
+**Table 3–12: Servitor Quirks**
+
+| 1d10 Roll | Quirk |
+|---|---|
+| 1 | **Ancient Technology:** One or more of the servitor’s mechanical components shows signs of ancient and superior craftsmanship. These components have likely been installed on countless previous servitors, and should be preserved at all costs for continued use. Losing this ancient technology would be viewed most unfavourably by the upper echelons of the Adeptus Mechanicus. |
+| 2 | **Blank Slate:** This servitor has little in the way of distinguishing features, appearing as an archetypal example of its kind. Despite the clear wear and tear of many years of use, it has not developed any irregularities, flaws or other distinguishing characteristics. |
+| 3 | **Logis-Cortex Irregularity:** The logis-cortex that governs the servitor’s thoughts has developed or was constructed with anomalous behaviours. Certain biological behaviour remnants that should be suppressed by the logis-cortex are still active, causing the servitor to follow human activity with its gaze or engage in stuttered attempts at handshakes, waving, or other greetings when presented with new faces. |
+| 4 | **Misshapen Grafts:** Whatever criminal or menial was sentenced to become this servitor was deficient in the necessary muscle mass, necessitating the addition of vat-grown augmentations. The grafts are obvious to even a casual inspection, and provide the servitor with a grotesque bulk more reminiscent of an Ork Nob than the condemned soul who provided its body. |
+| 5 | **Ornate Craftsmanship:** Elaborate engravings and embellishments adorn every plate and motor on the servitor, demonstrating an unusual flair on the part of its creator. They may be etchings of the dogma of the Cult Mechanicus, or icons of victory and Imperial power to impress the soldiers serving in its presence. Its master must devote much of his maintenance time to preserving the careful artistry of these adornments unblemished, or risk angering the machine spirits housed within. |
+| 6 | **Recent Manufacture:** The servitor was produced with components recently produced from a manufactorum in the current twilight days of the Imperium, rather than using reclaimed elements of older technology. While the complete set of purpose-built components is free of any degradation, it also lacks any of the sophistication common to older models. |
+| 7 | **Servo-muscle Impulse Stutter:** A flaw deep in the servitor’s machine components induces an odd stuttering in the motions of its heavy servo-assisted muscle. These spasms and jerks make the servitor occasionally unreliable in particularly delicate work, but more typically amount only to a disturbingly halting motions and actions. |
+| 8 | **Sturdy Construction:** The servitor was assembled with a solid, no-nonsense approach. Although squatly built and lacking in any sort of ornamentation beyond the most basic maker’s mark, it nonetheless demonstrates its creator’s methodical care with every snugly-fitting mechanism, as well as along every flawless seam of the solidly-installed plating. Maintenance rites for the servitor are inevitably quick and easy, as little short of heavy weapons fire mars its exceptional functioning. |
+| 9 | **Unsettling Visage:** Sometimes a servitor slips through the assembly process with what would seem a glaring flaw to those more concerned with the trivialities of flesh than its Tech-Priest creator. The servitor may have enough of its face perfectly preserved to render it disturbingly human, with a visible expression of alarm or pain. Alternately, it may have little left of its face or skin at all, being crafted from the repurposed flesh of a careless manufactorum worker. The end result is a horror to behold for Guardsmen and their enemies alike. |
+| 10 | **Vat-Grown:** Unlike many of its kind, this servitor’s flesh never originated with a true-born human body, but was grown in a nutrient tank for the express purpose of its current state. Its native forge world may specialise in such processes, or may have been undergoing a population shortage at its time of construction that temporarily required such measures. Imperfections in the vat-growth process may have marked the servitor, requiring greater cybernetic replacement or leading to peculiar deformities. |
+
+#### Praetorian Servitor Chassis (OW)
+
+**Minimum Logistics Rating:** +20
+
+**Default Servitor Directive:** Special
+
+**Servitor Directive Advances:** Special
+
+**Details:** The rare and powerful Praetorian Servitors are not a class or pattern unto themselves, but a classification for the most powerful and heavily armed combat servitors constructed by the Lathes. They are typically formed from the bodies of mind-scrubbed Ogryns or gene-bloated vat bulks rather than ordinary humans, and some have tracked units or wheels replacing their legs to assist in bearing the load of their heavy weapon systems.
+
+The Praetorian Servitor Chassis can be applied as an upgrade to any Pattern noted as a Combat Servitor or Gun Servitor. Acquiring a Praetorian as a Servitor Comrade increases the minimum Logistics Rating required by 20 (so a Praetorian version of a Pugnis-class Combat Servitor could not be acquired by any character with a Logistics Rating of less than 30). Praetorian Servitors gain the following benefits.
+
+- Praetorian Servitor Comrades are extremely robust, and have an additional Wound State. They can be Healthy, Lightly Wounded, Heavily Wounded, or Dead. Furthermore, they suffer no penalties for being Lightly Wounded, although they suffer the effects of being Heavily Wounded as normal.
+- Praetorian Servitor Comrades based on a Servitor Pattern designated as a Combat Servitor grant their controlling Player Character an additional +10 bonus to Weapon Skill Tests when using the Close Quarters Generic Order.
+- Praetorian Servitor Comrades based on a Servitor Pattern designated as a Gun Servitor grant their controlling Player Character an additional +10 bonus to Ballistic Skill Tests when using the Ranged Volley Generic Order.
+- Should the Game Master or a Player require a profile for a Servitor Comrade, refer to the Servitor Profile on page 373 of the Only War Core Rulebook, and apply the following adjustments: +15 WS, +15 BS, +15 S, +10 T, and add the Size (5) Trait.
+
+#### Servitor Patterns (OW)
+
+The Servitor Patterns available for Servitor Comrades are listed below, including the requirements to acquire each Pattern and the Servitor Directives used to control each Pattern. Servitor Directives listed as default are granted for no XP cost when the Comrade is acquired, while those listed as Advances must be purchased as normal.
+
+#### Clipaeus-Class Combat Servitor (OW)
+
+**Minimum Logistics Rating:** 50
+
+**Default Servitor Directive:** Attack Pattern Gladius Ultra
+
+**Servitor Directive Advances:** Interdiction Manoeuvre Pattern
+
+**Details:** The rare and valuable Clipaeus-class Combat Servitor is typically reserved for Tech-Priests who have proven their worth to the Lathes. The Lathes Mechanicum maintains limited reserves of these servitors to assign as protectors to those of those attached to the Imperial Guard who have similarly proven themselves as assets to the efforts of the war effort on the Spinward Front. The Tech-Priests granted the protection of a Clipaeus-class servitor find no better guardian for their work on the battlefield, as the whole of the pattern’s advanced construction is geared towards delivering lethal retribution upon would-be assailants. Although armed with a deadly electro-gladius, its greatest value is in the protective field generator that allows it to shrug off deadly blows again and again over the course of continued service. A serious assault can briefly overwhelm the field, but few enemies survive long enough to exploit this vulnerability.
+
+For the purpose of carrying out Attack Orders, a Clipaeus-class Combat Servitor has a Weapon Skill of 40, or a Weapon Skill of 55 if it has the Praetorian Servitor Chassis upgrade. The integrated electro-gladius used in its Attack Orders has the following profile (Melee; 1d10+10; Pen 5; Power Field, Shocking). Thanks to the protection of its integrated field generator, a Clipaeus-class Combat Servitor ignores the first hit it would suffer each combat encounter. Note that since the combat protocols of the Clipaeus-class dictate close attack patterns as its sole mode of engagement, a Clipaeus-class Combat Servitor cannot participate in the Ranged Volley Order.
+
+#### Incendio-Class Gun Servitor (OW)
+
+**Minimum Logistics Rating:** 25
+
+**Default Servitor Directive:** Flame Sweep Initiation
+
+**Servitor Directive Advances:** None
+
+**Details:** The Incendio-class Gun Servitor is a favourite of Enginseers assigned to the trenches of the Spinward Front, where a gout of burning promethium can turn the tide of a battle. It mounts a flamer integrated in place of its right arm, and stores the fuel in an armoured compartment in the lower torso—a design that limits the vulnerability of such a volatile fuel source to enemy fire. When directed to the fore of the squad, the Servitor can engage its flame to flush the enemy from cover or out of bunkers, or simply roast them where they stand.
+
+This Servitor pattern is equipped with an integrated flamer (detailed on page 175 of the Only War Core Rulebook). This weapon is used in the Flame Sweep Initiation directive detailed on page 117.
+
+#### Jovian-Pattern Gun Servitor (OW)
+
+**Minimum Logistics Rating:** 35+
+
+**Default Servitor Directive:** Heavy Firepower Assault
+
+**Servitor Directive Advances:** Heavy Suppression Barrage, Precision Firepower Delivery
+
+**Details:** The Jovian-pattern Gun Servitor has been a mainstay of the Lathe Worlds’ fighting forces for millennia, having been employed to defend Enginseers on the field of battle, and in a variety of other roles since the foundation of the Calyx Expanse. Its STC pattern is ancient and revered, and the heavy firepower of the Jovian-pattern fabricated in the Lathes has heralded victories throughout the Calixis Sector. The pattern is defined by its durable construction, heavy power supply, and massive integrated weapon systems. The entirety of the servitor is carefully constructed to optimise firepower for its main gun.
+
+When acquiring a Jovian-pattern Gun Servitor, the controlling Player Character must select a single weapon from the list below for its integrated main gun. Profiles for these weapons can be found in Chapter VI: Armoury of the Only War Core Rulebook. Some options stretch even the impressive versatility of the Jovian-pattern chassis, and require a greater minimum Logistics rating to acquire the appropriate upgrades.
+
+- Minimum Logistics Rating 35: M41 multi-laser
+- Minimum Logistics Rating 40: Multi-melta, Heavy bolter
+- Minimum Logistics Rating 50: Man portable lascannon, Plasma cannon For the purpose of carrying out Attack Orders with its main weapon, a Jovian-pattern Gun Servitor has a Ballistic Skill of 40, or a Ballistic Skill of 55 if it has the Praetorian Servitor Chassis upgrade.
+
+#### Lathe-Pattern Breacher Servitor (OW)
+
+**Minimum Logistics Rating:** 15
+
+**Default Servitor Directive:** Barrier Removal Process
+
+**Servitor Directive Advances:** Armour Negation Protocols
+
+**Details:** Although most commonly deployed to mining colonies, the Lathe-pattern Breacher Servitor also sees considerable combat use among sappers and siege regiments. The adamantium-tipped drills replacing its hands serve just as well in forcing entry to enemy strongholds as they do in unearthing ore deposits far from the front lines. Tech-Priests well-versed in the rites of servitor cogitation mechanisms sometimes find it appropriate to develop protocols for applying the drills to smaller-scale clashes as well, allowing them to direct the piercing bite of the drills at heavily armoured enemies. By this means, a Breacher Servitor can be the bane of not only a fortress wall, but the elite troops guarding it.
+
+This Servitor pattern is equipped with diamond-tipped breaching drills used in it’s Barrier Removal Process Directive detailed on page 116.
+
+#### Lathe-Pattern Multitask Servitor (OW)
+
+**Minimum Logistics Rating:** 5
+
+**Default Servitor Directive:** None
+
+**Servitor Directive Advances:** None
+
+**Details:** The Lathe-pattern Multitask Servitor is one example of a number of common varieties of servitors designed to serve as a general assistant to Enginseers in the field. Although it lacks the dedicated specialities of a more purpose-built servitor, its versatility is invaluable when dealing with the chaotic theatres of war that Adeptus Mechanicus personnel must endure in support of the Imperial Guard.
+
+This servitor pattern is imprinted with advanced cogitator functions that allow it to follow complex instructions and operate in a wide variety of circumstances. As such, a Lathe-Pattern Multitask Servitor can benefit from any Order that its controlling Player Character issues, rather than being restricted as normal for Servitor Comrades. Note that this is the basic Pattern of servitor acquired as a companion by the Tech-Priest Enginseer Speciality in the Only War Core Rulebook.
+
+#### Calyx-Pattern Task Servitor (OW)
+
+**Minimum Logistics Rating:** 5
+
+**Default Servitor Directive:** None
+
+**Servitor Directive Advances:** None
+
+**Details:** The Calyx-pattern Task Servitor is one of the most commonly seen pieces of technology in the Calixis Sector, possessing thousands of variants and sub-patterns produced on Forge Worlds across the region. At its essence, the design is for a servitor utterly devoted to performing a single technical task with the utmost specialisation. The Enginseers attached to combat regiments are often granted the use of one of a number of sub-patterns designed for maintenance and repair of military equipment.
+
+Player Characters making Tests to operate or repair the vehicles or equipment with the assistance of a Calyx-pattern Task Servitor gain an additional +10 Bonus. However, the servitor lacks any means of attacking enemies, and has next to no capacity for adapting to weaponry installations. The Calyx-pattern Task Servitor cannot participate in the Close Quarters or Ranged Volley Orders.
+
+#### Pugnis-Class Combat Servitor (OW)
+
+**Minimum Logistics Rating:** 10
+
+**Default Servitor Directive:** Attack Pattern Pugnis Furioso
+
+**Servitor Directive Advances:** None
+
+**Details:** Pugnis-class Combat Servitors are commonly used as a combination bodyguard and shock troop by the soldiers and auxiliaries of the Adeptus Mechanicus. Its robust frame is equipped with two massive servo-fists that can pummel apart even the hardiest enemies. Many Tech-Priests placed on the front lines of battle owe their lives to the impressive strength these Servitors wield in their defence. The most martially inclined among the Red Priesthood sometimes gather groups of these servitors together for assaults on enemy positions.
+
+The combat protocols of the Pugnis-class dictate close attack patterns as its sole mode of engagement, so a Pugnis-class Combat Servitor cannot participate in the Ranged Volley Order.
+
+_Source: OW Shield of Humanity, p. 119–125_

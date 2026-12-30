@@ -138,10 +138,19 @@ def heading(x):
     return {"Flying An Aircraft": "Flying an Aircraft", "Aerial Manoeuvre: Lock on": "Aerial Manoeuvre: Lock On", "Vehicles on Fire": "Vehicles on Fire", "Tacticaland Cruising Speed": "Tactical and Cruising Speed", "Attacking Inaerial Combat": "Attacking in Aerial Combat", "Vehicleacquisition": "Vehicle Acquisition"}.get(x, x).replace("&", "and")
 
 
-def rules_page(load, lines, short, cite):
+INTRO = ("Rules for driving, vehicle combat, damage and repair in each game line. The traits in the profiles: [Vehicle traits](vehicle-traits.md). The vehicles: [Vehicles](../vehicles/vehicles.md). "
+         "Bikes and riding animals: [Mounts and mounted combat](mounts-and-mounted-combat.md) (BC, OW).")
+INTRO_MOUNTS = ("Rules for riding bikes and living mounts, and for making new ones. In Dark Heresy (2nd ed.) living steeds follow the rules for vehicles: see [Movement and Living Steeds](driving-and-vehicle-combat.md#movement-and-living-steeds-dh2) "
+                "and [Rearing Strike](driving-and-vehicle-combat.md#rearing-strike-dh2).")
+MOUNT_BOOKS = ("bc-tome-of-blood", "bc-tome-of-excess")      # riding: vehicle-rules/mounts-and-mounted-combat.md
+
+
+def rules_page(load, lines, short, cite, mounts=False):
     """-> (body lines, sources). load(book) = [(page, paragraph)]"""
-    out, sources = ["Rules for driving, vehicle combat, damage and repair in each game line. The traits in the profiles: [Vehicle traits](vehicle-traits.md). The vehicles: [Vehicles](../vehicles/vehicles.md).", ""], []
+    out, sources = [INTRO_MOUNTS if mounts else INTRO, ""], []
     for book, spans, leave, move in BOOKS:
+        if (book in MOUNT_BOOKS) != mounts:
+            continue
         rows = [(p, y) for p, x in mend(book, load(book)) for y in split(x)]
         line = book.split("-")[0]
         charts, used = [], set()

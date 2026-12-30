@@ -440,10 +440,10 @@ def main() -> int:
     ih = paragraphs(args.raw_dir, meta[IH])
     for s, title, body, a, z, see in (("crafting", "Crafting", crafting(ih), 246, 249, "Trade"), ("pursuits", "Pursuits", pursuits(ih), 225, 225, "Acrobatics")):
         pages[f"{s}.md"] = "\n".join(["---", f"title: {title}", f"slug: {s}", "type: skill-rules", f"created: {today}", f"updated: {today}", "lines: [dh1]", "tags: [skill, line-dh1]", "sources:", *(f'  - "dh1/{IH} p{p}"' for p in range(a, z + 1)), "---", "",
-                                       f"# {title}", "", f"**See also:** {link(see)}", "", *body, cite(IH, a, z)])
+                                       f"# {title}", "", f"**See also:** {link(see)}", "", *(["The rules down to the first source line are for Dark Heresy (1st ed.); [Only War](#only-war) and [Dark Heresy (2nd ed.)](#dark-heresy-2nd-ed) have their own, further down.", ""] if s == "crafting" else []), *body, cite(IH, a, z)])
     lines = [x for x in LINE_ORDER if any(e["line"] == x for es in skills.values() for e in es)]
     out = ["---", "title: Skills", f"slug: {FOLDER}", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [skill, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in skill_reader.RANGE), "---", "", "# Skills", "",
-           "Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md). Rules for DH1: [Crafting](crafting.md), [Pursuits](pursuits.md).", "", "| Skill | Game lines | Characteristic | Later skill |", "|---|---|---|---|"]
+           "Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md). Rules: [Using Skills](using-skills.md), [Crafting](crafting.md) (DH1, OW, DH2), [Pursuits](pursuits.md) (DH1).", "", "| Skill | Game lines | Characteristic | Later skill |", "|---|---|---|---|"]
     out += [f"| {link(n)} | {', '.join(e['line'].upper() for e in es)} | {', '.join(dict.fromkeys(e['characteristic'] for e in es))} | {link(SUCCESSORS[n]) if n in SUCCESSORS else '—'} |" for n, es in sorted(skills.items())]
     pages[f"{FOLDER}.md"] = "\n".join(out)
     if args.check:

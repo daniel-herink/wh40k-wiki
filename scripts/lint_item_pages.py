@@ -21,6 +21,8 @@ from pathlib import Path
 
 import yaml
 
+# pages of rules in folders of items: their text names tables and chapters
+RULE_PAGES = {"skills/crafting.md", "skills/using-skills.md", "talents/using-talents.md", "armour/using-armour.md", "vehicle-rules/mounts-and-mounted-combat.md"}
 JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\bper)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)(?<!\bUse)(?<!\busing)(?<!\bwith)(?<!\bexhaustive list,)(?<!\btrying to discern;)(?<!\bextend its range\.)(?<!\bmodify appropriately\.)(?<!\ba look at)(?<!\bon table)(?<!: Under)(?<!the GM refers)\s\bTable \d+\s*[–—-]\s*\d+:(?![^.|]{3,110}?(?:\(see |,? (?:on )?page \d))"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<![Ss]ee )(?<!in )(?<!from )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),
@@ -73,7 +75,7 @@ def main() -> int:
         body = t[m.end():]
         quoted = "" if rel.parts[0] == "errata" else re.sub(r"<!-- errata -->.*?<!-- /errata -->", "", body, flags=re.S)      # errata name the tables they correct
         for rx, what in JUNK:
-            for hit in () if rel.parts[0] in ("rules", "starship-rules", "ground-wars", "colonies", "world-generator", "planetside-adventures", "navigators", "character-creation", "dark-arts", "inquisition") and what in ("table caption", "chapter footer") else rx.finditer(quoted if what == "table caption" else body):      # the rules refer to tables and chapters in running text
+            for hit in () if (rel.as_posix() in RULE_PAGES or rel.parts[0] in ("rules", "starship-rules", "ground-wars", "colonies", "world-generator", "planetside-adventures", "navigators", "character-creation", "dark-arts", "inquisition")) and what in ("table caption", "chapter footer") else rx.finditer(quoted if what == "table caption" else body):      # the rules refer to tables and chapters in running text
                 problems.append(f"{rel}: {what}: …{hit.string[max(0, hit.start() - 30):hit.end() + 10]!r}")
     for s, c in slugs.items():
         if c > 1:

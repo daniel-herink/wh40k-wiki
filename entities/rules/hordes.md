@@ -30,7 +30,7 @@ sources:
 
 # Hordes
 
-**See also:** [Mass Combat](mass-combat.md) (BC)
+**See also:** [Mass Combat](mass-combat.md) (BC), [Formations](formations.md) (OW)
 
 ## Deathwatch
 

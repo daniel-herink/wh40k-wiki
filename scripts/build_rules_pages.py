@@ -262,10 +262,10 @@ def profile(xs):
 # the index: topic -> pages; the pages of build_black_crusade.py, build_dh1_rules.py, build_rt_rules.py and build_dw_rules.py too
 GROUPS = {
     "Core rules": ["tests", "fate-points", "movement", "narrative-time", "conversion-between-game-lines"],
-    "Combat and injury": ["combat", "combat-actions", "attacks", "combat-circumstances", "weapon-profiles", "custom-equipment-fan", "critical-damage", "injury-and-healing", "hordes", "mass-combat", "comrades", "cohesion-and-modes", "heroic-legacies"],
+    "Combat and injury": ["combat", "combat-actions", "attacks", "combat-circumstances", "weapon-profiles", "custom-equipment-fan", "critical-damage", "injury-and-healing", "hordes", "mass-combat", "formations", "comrades", "orders", "cohesion-and-modes", "heroic-legacies"],
     "Social rules and investigation": ["interaction", "social-encounters", "social-conflict", "seduction", "exploration-and-investigation"],
     "Allies and contacts": ["contacts-and-alter-egos", "resources-dh1", "minions", "followers", "support-assets", "reinforcement-characters"],
-    "Standing and acquisition": ["influence-and-subtlety", "infamy", "criminal-reputation", "profit-factor-and-acquisition", "requisition", "renown-and-honours", "logistics", "availability"],
+    "Standing and acquisition": ["influence-and-subtlety", "infamy", "criminal-reputation", "profit-factor-and-acquisition", "requisition", "renown-and-honours", "medals-and-honours", "logistics", "availability"],
     "Missions and goals": ["missions", "oaths", "endeavours", "background-endeavours", "ready-made-endeavours", "compacts"],
     "Faith": ["the-power-of-faith", "relics-and-anointed-weapons"],
 }
@@ -414,10 +414,11 @@ def main() -> int:
     from build_black_crusade import FOLDER, SPEC as BC_SPEC
     from build_dh1_rules import INDEX as DH1_INDEX
     from build_dw_rules import INDEX as DW_INDEX
+    from build_ow_rules import INDEX as OW_INDEX
     from build_rt_rules import INDEX as RT_INDEX
     index = grouped({**{s: [f"[{t}]({s}.md)", ", ".join(x.upper() for x in of_page[s]), c] for s, (t, c, _) in SPEC.items()},
                      **{s: [f"[{t}]({s}.md)", "BC", c] for s, (t, c, _) in BC_SPEC.items() if FOLDER[s] == "rules"}, **{s: [f"[{t}]({s}.md)", "DH1", c] for s, (t, c) in DH1_INDEX.items()},
-                     **{s: [f"[{t}]({s}.md)", "RT", c] for s, (t, c) in RT_INDEX.items()}, **{s: [f"[{t}]({s}.md)", "DW", c] for s, (t, c) in DW_INDEX.items()}})
+                     **{s: [f"[{t}]({s}.md)", "RT", c] for s, (t, c) in RT_INDEX.items()}, **{s: [f"[{t}]({s}.md)", "DW", c] for s, (t, c) in DW_INDEX.items()}, **{s: [f"[{t}]({s}.md)", "OW", c] for s, (t, c) in OW_INDEX.items()}})
     pages["rules"] = "\n".join(["---", 'title: "General Rules"', "slug: rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                 "# General Rules", "", *index])
     if args.check:

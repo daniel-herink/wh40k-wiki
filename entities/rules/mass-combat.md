@@ -4,8 +4,8 @@ slug: mass-combat
 type: rules
 created: 2026-12-29
 updated: 2026-12-29
-lines: [rt, dw, bc]
-tags: [rules, line-bc, line-rt, line-dw]
+lines: [rt, dw, bc, ow]
+tags: [rules, line-bc, line-rt, line-dw, line-ow]
 sources:
   - "bc/bc-tome-of-blood p72"
   - "bc/bc-tome-of-blood p73"
@@ -20,6 +20,8 @@ sources:
   - "dw/dw-markofthexenos p143"
   - "dw/dw-jerichoreach p45"
   - "dw/dw-jerichoreach p48"
+  - "ow/ow-core-rulebook p302"
+  - "ow/ow-core-rulebook p303"
 ---
 
 # Mass Combat
@@ -299,3 +301,75 @@ The Victory Point total necessary for victory is based on the size of the battle
 Massed battles can be a major element of Compacts, particularly those dedicated to the Blood God. Such a battle can even form a Secondary Objective in itself. A Compact with a Primary Objective of conquering a planet, or even a star system, may include several such Secondary Objectives. When tracking the progress of such a campaign of conquest, the GM might wish to utilize the Victory Point system, appropriately adjusted for scale. Through further using Pivotal Events, Victory Points, and Compacts, a GM can track the Heretics’ success as skirmishes lead to battles, battles to wars, and perhaps to a galaxy-burning Black Crusade.
 
 _Source: BC Tome of Blood, p. 72–75_
+
+## Only War
+
+### Running Massive Battles (OW)
+
+Imperial history is rife with legendary conflicts that have been truly epic in scope, with hundred kilometre-long battle lines and throngs of units on either side. When two armies, thousands or millions strong, collide, the results can be chaotic, deadly, and disorienting. It takes skilled commanders, well-versed in tactics and battlefield command, to lead their side to victory. The Battle Event system is a set of rules that functions as an abstract method for determining the players’ actions in such battles narratively, but as the players gain more and more command experience and responsibility, they will be in charge of larger and larger forces, until they are heading up an entire regiment, battlegroup, or even eventually prosecuting their own full-scale campaigns. Rules for that level of battlefield command will be presented in future ONLY WAR supplements. The massive battle rules in a basic ONLY WAR campaign focus on the valour and heroism of a single Squad.
+
+#### Battle Events (OW)
+
+Battle Events are narrative situations that focus on the player’s actions when they are part of a much larger battle. They are windows of opportunity in a battle that can be taken advantage of by a wise and judicious commander. Fighting in a pitched battle is different to fighting in other encounters, and involves certain considerations to account for the difficulty of adjusting for enemy tactics and efficient troop movement while negotiating a raging battlefield. To account for this, there are two Tests that are used exclusively during massive battles in an ONLY WAR game:
+
+#### Battlefield Awareness and Battlefield Manoeuvres (OW)
+
+In the heat of a pitched battle, an Imperial Guardsman will be confronted with chaos and confusion. Multiple units on multiple fronts will be engaging one another, and depending on the enemy it may be difficult to tell friend from foe. In order to navigate in such a treacherous environment, the commanding officers must have two things: an understanding of tactics and the flow of battle to recognize the opportunities available, and a grasp of command and coordination to get his troops to a place where they can take advantage of these opportunities. These two abilities manifest themselves as Battlefield Awareness and Battlefield Manoeuvres.
+
+#### Battlefield Awareness (OW)
+
+In order to recognize the best place to strike, an officer must have an intuitive understanding of the flow of battle. Being able to second-guess the enemy commander, or to successfully predict the tactic that a given enemy is likely to utilise in a given situation, is vital to putting a Squad in a position to take advantage of a battle event. This manifests as a [Logic](../skills/logic-skill.md) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Tactica Imperialis) Test to notice the Battle Event. To determine the difficulty of a Battlefield [Awareness](../skills/awareness-skill.md) Test, the GM may use his own judgement, based on the ability of the opposing battlefield commander, or choose from or roll on Table 9–2: Battlefield Awareness Difficulty. In some cases, such as when the opposing force is being led by a known enemy commander, it may be appropriate to make the Logic or Scholastic Lore (Tactica Imperialis) Test an Opposed Test with that adversary. A Battlefield Awareness Test should only be necessary when the characters are attempting to take initiative in a battle, so the GM may use his discretion if he doesn’t believe that the situation warrants a Test, such as when the unit is being attacked by the enemy force. A Battlefield Awareness Test can also be used to mitigate or instigate a surprise attack, and may be used in place of both the [Stealth](../skills/stealth-skill.md) and Awareness Skills when in a Massive Battle, at the GM’s discretion.
+
+**Table 9–2: Battlefield Awareness Difficulty**
+
+| Roll | Difficulty | Opposing Tactical Acumen | Examples |
+|---|---|---|---|
+| 1–20 | +10 | Mindless | Rampaging Ork horde, Termagants cut off from the Hive Mind |
+| 21–40 | +0 | Unthinking | Bloodthirsty Warriors of Khorne, “cunning” Ork attack |
+| 41–60 | –10 | Skilled | Imperial Guard Commander |
+| 61–80 | –20 | Expert | Chaos Space Marines |
+| 81–00 | –30 | Transcendent | Ancient Sorcerer of Tzeentch, Eldar Farseer |
+
+#### Battlefield Manoeuvres (OW)
+
+Coordinating a unit in a pitched battle, and getting them safely from where they are to where they need to be, is an exercise in organisation and management that begins long before a battle has begun. It is instilled in every Guardsman during his training, to move and function as a unit. The battlefield, however, can be a terrifying and disorganized place, so it is up to the unit commander to make sure his troops are synchronized and prepared for battle, even as one rages around them. This requires a successful [Command](../skills/command-skill.md) Test. The difficulty of a Battlefield Manoeuvre should be based off of prevailing battlefield conditions. The GM may choose from or roll on Table 9–3: Battlefield Manoeuvre Difficulty.
+
+**Table 9–3: Battlefield Manoeuvre Difficulty**
+
+| Roll | Difficulty | Battlefield Conditions | Examples |
+|---|---|---|---|
+| 1–20 | +10 | Clear | Open Ground, No Enemy in Sight |
+| 21–40 | +0 | Difficult | Broken Ground, Ruins |
+| 41–60 | –10 | Rough | Thick Foliage, Heavy Fighting |
+| 61–80 | –20 | Gruelling | Fortified Bunkers, Elite Military Units |
+| 81–00 | –30 | Dangerous | Lava Flows, Sandstorms, Millions Strong Armies |
+
+### Battle Events Archetypes (OW)
+
+Anything that may conceivably happen in a large scale battle is suitable as the basis for a Battle Event. The Player Characters may notice a weakness in an enemy fortification and attempt to blow it up with explosives, or they may see an adversary from earlier in the campaign and try to take him out for revenge. Below are a few archetypes useful in creating unique Battle Events for a given campaign.
+
+#### Surprise Attack (OW)
+
+Flanking and surrounding enemy forces is an important battlefield advantage, and this archetype has the unit either making such a manoeuvre or defending against one.
+
+#### Charge! (OW)
+
+Sometimes the best course of action on the battlefield is to charge straight at the enemy line and break it. This Battle Event is one of the most harrowing and heroic battlefield actions a Squad can take, as they press straight into the enemy forces. Against a truly overwhelming force, a charge may require a [Command](../skills/command-skill.md) Test.
+
+#### Support (OW)
+
+This Battle Event has the Player Characters either defending or attacking a given support unit. Support units are any units not directly engaged in fighting. They may be defending or attacking a communication station or a triage unit, but most likely they are either guarding Imperial, or attempting to destroy the enemy’s, ordnance-scale weaponry, such as tanks or artillery.
+
+#### High Ground (OW)
+
+This archetype has the characters attempting to secure, or defend, an important battlefield objective. This could be a certain building on the battlefield, a high tower, an enemy bunker, or something as simple as a hill.
+
+#### Face Off (OW)
+
+A Face Off Battlefield Event occurs when the unit is facing an equal force without much backup, such as when the leader of an opposing unit challenges a member of the Squad to a duel. This Battle Event archetype may involve the characters facing off against some central component of the opposing army, and as such lends itself to the culmination of a campaign revolving around a central adversarial character.
+
+### Victory and Defeat (OW)
+
+The GM may wish to reach the end result of the battle completely narratively, with the ultimate victor on the battlefield being determined by the dictates of the story. However, the players will feel more involved if the GM sets up a massive battle with the Player Characters ultimately determining the winner. If the GM wishes to have the players be the deciding factor in a major battle, he should determine a set number of Battle Events (usually between three and five such events). If the PCs are able to recognize, get to, and win the majority of the Battle Events available to them, they have swayed the battle towards victory for the Imperium. If they have not, their adversaries have won the battle, and they must now deal with the consequences.
+
+_Source: OW Core Rulebook, p. 302–303_

@@ -3,7 +3,7 @@ title: "Advancement (BC)"
 slug: advancement-bc
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [bc]
 tags: [rules, character-creation, line-bc]
 sources:
@@ -18,6 +18,8 @@ sources:
 ---
 
 # Advancement (BC)
+
+**See also:** [Marks of Chaos for enemies](../creature-categories/chaos.md#marks-of-chaos-for-enemies) (OW), [Using Skills](../skills/using-skills.md), [Using Talents](../talents/using-talents.md)
 
 ## The Five Alignments
 
