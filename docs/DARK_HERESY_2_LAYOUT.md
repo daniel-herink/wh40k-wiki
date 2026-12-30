@@ -73,9 +73,9 @@ The Faith Talents are [Holy Light](../entities/talents/holy-light.md), [Seal of 
 
 | Page | Items from the old page | At the top |
 |---|---|---|
-| `gear/drugs.md` (new) | 68 | the general rules for drugs of every line (section 3); a table with a short effect and whether a book calls the drug addictive |
+| `gear/drugs.md` (new) | 69 | the general rules for drugs of every line (section 3); a table with a short effect and whether a book calls the drug addictive |
 | `gear/poisons.md` | 14 | the rules for poisons, as now |
-| `gear/consumables.md` (new) | 33 | a note that some lines treat alcohol, recaf and lho-sticks as drugs, with a link |
+| `gear/consumables.md` (new) | 32 | a note that some lines treat alcohol, recaf and lho-sticks as drugs, with a link |
 
 The old page goes away; links, errata and the sorting in the scripts are changed to the new pages.
 
@@ -85,7 +85,7 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 |---|---|
 | labelled "(Drug)" | Attention Spanner, Barkweed Juice, Barrage, Blue Fire, Cold Fire, D-dust, De-Tox, Dryas (per dose), Final Kiss, Frenzon, Geist, Glimmerdust, Haze, Manic, Mortis, Obscura, Plas, Rez, Rose, Satrophine, Scab, Slaught, Spook, Spur, Stimm, Sweep, White Void, Wideawake |
 | under a heading for drugs only (The Inquisitor's Handbook p. 130-131, The Radical's Handbook p. 160-161, Book of Judgement p. 71-72, The Soul Reaver p. 117-118) | Accelerai, Binary Agents, Clear, Corpse Obmulen, Eazille, Eviscerine, Explication Serum, Holdfast, Hyperexia, Karrikian Red-Eye, Leatherwort, Lho, Murder's Boon, Night Dust, Panimmune, Phetamote, Sandstone, Scav-Glysten, Scraper-Ripper, Shudderstep, Sisk-Ash, Slam, Somna, Soul Echo, Truth Revealed, Verita, Zumthorian Greyve |
-| mixed heading; placed by what it does | Aletheias Root, Azure Cap, Counterseptic Drugs, Deadfall, Desoleum Fungus, Ghostfire Extract, Glimmer, Halo, Kick, Pain Suppressant, Rainbow, Resuscitex, Rhodopis Juice |
+| mixed heading; placed by what it does | Aletheias Root, Azure Cap, Counterseptic Drugs, Cursewine, Deadfall, Desoleum Fungus, Ghostfire Extract, Glimmer, Halo, Kick, Pain Suppressant, Rainbow, Resuscitex, Rhodopis Juice |
 
 **Poisons**
 
@@ -99,7 +99,7 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 
 | Kind | Items |
 |---|---|
-| alcohol | Alcohol, Amasec, Blush, Cursewine, Gorsk White Gyn, Kataline Malmsey, Quaddis Wine (Golden Tokay), Quaddis Wine (Sorrowful Vintage), Raenka, Rotgut Booze, Spirit Tonic, Thosophist's Philtre, Tranq |
+| alcohol | Alcohol, Amasec, Blush, Gorsk White Gyn, Kataline Malmsey, Quaddis Wine (Golden Tokay), Quaddis Wine (Sorrowful Vintage), Raenka, Rotgut Booze, Spirit Tonic, Thosophist's Philtre, Tranq |
 | food, other drink, smokes | Belly-Churn, Coral Paste, High Provender, Lho Sticks, Ration Grubs, Ration Pack, Recaf, Styger Milk, Sweetmeats |
 | medical supplies | Cast Spray, Medicus Ministorum, Medikit (Advanced), Narthecium, Synth-Skin, Toxin Wands |
 | oils and materials | Ligature Oils, Polygum, Repair Cement, Sacred Machine Oil, Sacred Unguents |
@@ -118,7 +118,7 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 **Worth a look**
 
 - Final Kiss: Tome of Excess labels it a drug, but it counts as alcohol. Placed with the drugs, by its label.
-- Cursewine: the same page labels the drugs "(Drug)", but not this one. Placed with alcohol, although it is also poisonous to the drinker.
+- Cursewine: placed with the drugs (decided by the user), since it is taken for its effect: +30 to performing a Curse, at the price of Toxic (3) damage. Tome of Excess does not label it a drug.
 - Lho: the injected form from The Radical's Handbook, with rules for addiction. Placed with the drugs; Lho Sticks go to the consumables, and the two link to each other.
 - Delay Agent and Binary Agents change how a drug or a poison works. Each stays where its book has it, with a link from the other page.
 
