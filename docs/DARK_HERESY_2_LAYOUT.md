@@ -1,8 +1,8 @@
 # Dark Heresy (2nd ed.): remaining player-facing rules
 
-Step 7 of docs/ERRATA_AND_GAPS_PLAN.md, last line. For review; nothing is built yet.
+Step 7 of docs/ERRATA_AND_GAPS_PLAN.md, last line. Approved by the user; being built.
 
-There are 5 questions, in section 7. Reply "all defaults", or for example "1 yes, 2 no, 3 yes, 4 yes, 5 yes".
+The decisions are in section 7.
 
 Folders are by topic; there is no Dark Heresy folder.
 
@@ -73,9 +73,9 @@ The Faith Talents are [Holy Light](../entities/talents/holy-light.md), [Seal of 
 
 | Page | Items from the old page | At the top |
 |---|---|---|
-| `gear/drugs.md` (new) | 69 | the general rules for drugs of every line (section 3); a table with a short effect and whether a book calls the drug addictive |
+| `gear/drugs.md` (new) | 70 | the general rules for drugs of every line (section 3); a table with a short effect and whether a book calls the drug addictive |
 | `gear/poisons.md` | 14 | the rules for poisons, as now |
-| `gear/consumables.md` (new) | 32 | a note that some lines treat alcohol, recaf and lho-sticks as drugs, with a link |
+| `gear/consumables.md` (new) | 31 | a note that some lines treat alcohol, recaf and lho-sticks as drugs, with a link |
 
 The old page goes away; links, errata and the sorting in the scripts are changed to the new pages.
 
@@ -85,7 +85,7 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 |---|---|
 | labelled "(Drug)" | Attention Spanner, Barkweed Juice, Barrage, Blue Fire, Cold Fire, D-dust, De-Tox, Dryas (per dose), Final Kiss, Frenzon, Geist, Glimmerdust, Haze, Manic, Mortis, Obscura, Plas, Rez, Rose, Satrophine, Scab, Slaught, Spook, Spur, Stimm, Sweep, White Void, Wideawake |
 | under a heading for drugs only (The Inquisitor's Handbook p. 130-131, The Radical's Handbook p. 160-161, Book of Judgement p. 71-72, The Soul Reaver p. 117-118) | Accelerai, Binary Agents, Clear, Corpse Obmulen, Eazille, Eviscerine, Explication Serum, Holdfast, Hyperexia, Karrikian Red-Eye, Leatherwort, Lho, Murder's Boon, Night Dust, Panimmune, Phetamote, Sandstone, Scav-Glysten, Scraper-Ripper, Shudderstep, Sisk-Ash, Slam, Somna, Soul Echo, Truth Revealed, Verita, Zumthorian Greyve |
-| mixed heading; placed by what it does | Aletheias Root, Azure Cap, Counterseptic Drugs, Cursewine, Deadfall, Desoleum Fungus, Ghostfire Extract, Glimmer, Halo, Kick, Pain Suppressant, Rainbow, Resuscitex, Rhodopis Juice |
+| mixed heading; placed by what it does | Aletheias Root, Azure Cap, Counterseptic Drugs, Cursewine, Deadfall, Desoleum Fungus, Ghostfire Extract, Glimmer, Halo, Kick, Pain Suppressant, Rainbow, Resuscitex, Rhodopis Juice, Sweetmeats |
 
 **Poisons**
 
@@ -100,7 +100,7 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 | Kind | Items |
 |---|---|
 | alcohol | Alcohol, Amasec, Blush, Gorsk White Gyn, Kataline Malmsey, Quaddis Wine (Golden Tokay), Quaddis Wine (Sorrowful Vintage), Raenka, Rotgut Booze, Spirit Tonic, Thosophist's Philtre, Tranq |
-| food, other drink, smokes | Belly-Churn, Coral Paste, High Provender, Lho Sticks, Ration Grubs, Ration Pack, Recaf, Styger Milk, Sweetmeats |
+| food, other drink, smokes | Belly-Churn, Coral Paste, High Provender, Lho Sticks, Ration Grubs, Ration Pack, Recaf, Styger Milk |
 | medical supplies | Cast Spray, Medicus Ministorum, Medikit (Advanced), Narthecium, Synth-Skin, Toxin Wands |
 | oils and materials | Ligature Oils, Polygum, Repair Cement, Sacred Machine Oil, Sacred Unguents |
 
@@ -127,10 +127,10 @@ The old page goes away; links, errata and the sorting in the scripts are changed
 - **Step 8 (GM tools):** what the plan lists already, and new to it: the 25 investigation templates, building an Inquisitor (Core p. 355-357), daemons with Fate points (Core p. 418), and using Daemon Princes in a campaign (Enemies Beyond p. 128-129).
 - **Left out:** history and background of the Imperium, the Ordos and the worlds of Askellon; the text of the adventures, with hazards that belong to one scene, such as the glass storm in Forgotten Gods.
 
-## 7. Questions
+## 7. Decisions of the user
 
-1. **Put the appearance, superstition and memento tables on the home world and background pages?** Suggestion: yes. The other way is one long page with all of them, which is better for browsing but separates them from the home world they belong to.
-2. **Build section 3 now, for all six lines at once?** Suggestion: yes. The chapters are parallel, and doing DH2 alone would leave five gaps of the same kind.
-3. **Include the two sheets with random rolls for background and role, marked as fan material?** They are "Character Creation Tables" and "Random Character Background Tables", one page each. The project lists them as official, but they carry no publisher credits and were made in Writer and Word, and the DH2 books have no such roll. Suggestion: yes, on `backgrounds/backgrounds.md` and `roles/roles.md`, with the fan tag, and correct their entry in the list of sources.
-4. **Leave the 25 investigation templates for step 8?** Suggestion: yes. They are outlines for adventures, so they belong with the GM tools.
-5. **Is the sorting in section 5 right?** The split itself is agreed. Suggestion: yes, as listed; name any item that should go elsewhere.
+1. Tables of the supplements on the home world and background pages: yes.
+2. Section 3 now, for all six lines: yes.
+3. The two sheets with random rolls ("Character Creation Tables", "Random Character Background Tables"): no; leave both files out of the project.
+4. Investigation templates wait for step 8: yes.
+5. Sorting in section 5: yes, with Cursewine and Sweetmeats among the drugs.
