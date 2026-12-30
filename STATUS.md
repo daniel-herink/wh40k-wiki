@@ -8,6 +8,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
 - 6033 pages in entities/. Lint: 6033 pages checked, 0 problems.
+- Waiting for the user's review: docs/DARK_HERESY_2_LAYOUT.md.
 - Vehicles: done (pages, hull pages, rules).
 
 ## Pages
