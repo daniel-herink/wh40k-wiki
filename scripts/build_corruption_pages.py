@@ -339,10 +339,9 @@ def main() -> int:
         body = paras(between(text[DW], 280, h))
         out += [f"**{t}:** {body[0]}"] + body[1:]
     out += ["### Primarch’s Curse", ""] + paras(between(text[DW], 281, "PRIMARCH’S CURSE"))
-    for page, h, t in ((281, "BURN THE WITCH (BLACK TEMPLARS)", "Burn the Witch (Black Templars)"), (281, "BLACK RAGE (BLOOD ANGELS)", "Black Rage (Blood Angels)"), (281, "THE SECRET (DARK ANGELS)", "The Secret (Dark Angels)"),
-                       (281, "CURSE OF THE WULFEN (SPACE WOLVES)", "Curse of the Wulfen (Space Wolves)"), (282, "THIRST FOR GLORY (STORM WARDENS)", "Thirst for Glory (Storm Wardens)"), (282, "PRIDE OF ULTRAMAR (ULTRAMARINES)", "Pride of Ultramar (Ultramarines)")):
-        body = " ".join(between(text[DW], page, h, 282))
-        out += [f"#### {t}", ""] + paras(re.sub(r" ?(Level [123] \([^)]*\)):", r"\n\n**\1:**", body).strip().split("\n\n"))
+    from build_chapter_pages import CHAPTERS, curse_link     # the Curses stand on the pages of the Chapters
+    out += ["The Curse of each Chapter is on its page:", "", "| Chapter | Primarch’s Curse |", "|---|---|", *(f"| {n} | {curse_link(n)} |" for n in sorted(CHAPTERS)),
+            "| Codex Chapters | [The Strong Are Strongest Alone](../chapters/codex-chapters.md#primarchs-curse-the-strong-are-strongest-alone) |", ""]
     out += ["### Removing Insanity Points", ""] + paras([pick(DW, 283, "With the GM’s permission")]) + cite(DW, "279–283")
     out += [f"## {SHORT['bc']}", ""] + paras(between(text[BC], 279, "INSANITY")[:1])
     after = {"Tzeentch": None, "Nurgle": "Table 8–7", "Slaanesh": "Table 8–8", "Khorne": None}

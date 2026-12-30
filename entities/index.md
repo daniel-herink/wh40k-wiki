@@ -33,6 +33,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Character Creation and Advancement](character-creation/character-creation.md) | 19 | creation and advancement of all lines, names, Chapters, ascended characters |
+| [Space Marine Chapters](chapters/chapters.md) | 23 | the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW) |
 | [Home Worlds](home-worlds/) | 35 | where characters come from |
 | [Backgrounds](backgrounds/backgrounds.md) | 13 | backgrounds (DH2) |
 | [Roles](roles/roles.md) | 12 | roles (DH2) |

@@ -391,6 +391,11 @@ def main() -> int:
                     own[f"{m[1]}-{m[2]}"] = (f"**Table {m[1]}–{m[2]}: {m[3]}**\n\n" + "\n".join(rows), p)
         if set(own) != set(AT[book]):
             raise SystemExit(f"{book}: tables {set(own) ^ set(AT[book])}")
+        if book == DW:                                       # the Pasts stand on the pages of the Chapters
+            from build_chapter_pages import CHAPTERS, slug as chapter_slug
+            links = ", ".join(f"[{n}](../chapters/{chapter_slug(n)}.md#pasts)" for n in sorted(CHAPTERS))
+            for n in range(4, 10):
+                own[f"1-{n}"] = (f"The tables of Pasts are on the pages of the Chapters: {links}. For all others there are the [Codex Chapter Pasts](../chapters/codex-chapters.md#pasts)." if n == 4 else "", own[f"1-{n}"][1])
         extra = {(DH1, 41, "Getting Started"): "**Table 2–1: Careers**\n\n" + "\n".join(md(["Career", "Description", "Page"], CAREERS)).strip(),
                  (DH1, 42, "Ranks"): "**Guardsman Ranks**\n\n" + "\n".join(md(["XP Level", "Rank"], RANKS)).strip(),
                  (DH1, 30, "Quick Play Characters"): "\n".join(md(["Career", "Advances (100 xp each)"], [[k, ", ".join(v)] for k, v in QUICK.items()])).strip()}

@@ -1,6 +1,6 @@
 # Deathwatch: remaining player-facing rules, proposed layout
 
-Step 7 of docs/ERRATA_AND_GAPS_PLAN.md, fourth line. For review; nothing is built yet. This file is removed once the pages are built.
+Step 7 of docs/ERRATA_AND_GAPS_PLAN.md, fourth line. Approved by the user, with the suggestions in section 7; being built. This file is removed once the pages are built.
 
 Core = Deathwatch Core Rulebook, RoB = Rites of Battle, FF = First Founding, HtC = Honour the Chapter, EC = The Emperor's Chosen, JR = The Jericho Reach, OR = The Outer Reach, MoX = Mark of the Xenos, AA = The Achilus Assault, NI = The Nemesis Incident. Page numbers are PDF pages, as elsewhere in the wiki.
 "New" marks sections that the plan does not list. They were found by comparing every page of every Deathwatch book with the wiki.
@@ -34,7 +34,7 @@ The Pasts are handled the same way: those of the six Core Chapters move from `ch
 | `rules/renown-and-honours.md` (new) | earning, losing and using Renown; what Honours are; the 12 Honours, from the Aquila Token to the Skull and Motto; creating new ones | RoB p. 201-212 |
 | `rules/support-assets.md` | Navy, Guard, Inquisition and Astartes assets; the assets of the three salients | RoB p. 215-225; JR p. 32-33, 90-91, 169-170 |
 | `rules/heroic-legacies.md` | buying and using a Legacy, the Oath of Legacy, 18 squad Roles, 12 Manoeuvres, 8 packages | EC p. 79-97, 101-107 |
-| `rules/oaths.md` (new) | 21 Oaths: 12 of the salients, 2 of the Dead Cabal, 7 of single Chapters. The Oaths of the Core Rulebook stay on `rules/missions.md` and are linked | JR p. 30-31, 88-89, 150-151; OR p. 34; FF p. 46, 54, 57, 67, 75; HtC p. 17, 26 |
+| `rules/oaths.md` (new) | the 12 Oaths of the salients and the 2 of the Dead Cabal in full; a linked list of every Oath. The 7 Oaths of single Chapters go on the Chapter pages; those of the Core Rulebook stay on `rules/missions.md` | JR p. 30-31, 88-89, 150-151; OR p. 34; for the Chapter pages FF p. 46, 54, 57, 67, 75 and HtC p. 17, 26 |
 | `rules/followers.md` | background and frontline followers, creating, improving and replacing them, Hordes of followers | FF p. 106-113 |
 | `armour/power-armour-history.md` (new) | rolling the Mark of a suit, the three new history tables, going without a helmet, older Marks in play | RoB p. 153-155 |
 

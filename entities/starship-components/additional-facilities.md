@@ -3,7 +3,7 @@ title: "Additional Facilities"
 slug: additional-facilities
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:

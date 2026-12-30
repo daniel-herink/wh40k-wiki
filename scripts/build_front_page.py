@@ -16,7 +16,7 @@ TOPICS = {
         ("inquisition", "Inquisition Rules", "Inquests, Explications, relics, cults, clues (DH2)"), ("vehicle-rules", "Vehicle Rules", "driving, vehicle combat, vehicle traits"),
         ("starship-rules", "Starship Rules", "starship combat, crew, building a ship"), ("navigators", "Navigators and Warp Travel", "Navigator powers, warp travel"), ("errata", "Errata and FAQ", "the official errata, entry by entry")],
     "Characters": [
-        ("character-creation", "Character Creation and Advancement", "creation and advancement of all lines, names, Chapters, ascended characters"), ("home-worlds", "Home Worlds", "where characters come from"),
+        ("character-creation", "Character Creation and Advancement", "creation and advancement of all lines, names, Chapters, ascended characters"), ("chapters", "Space Marine Chapters", "the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW)"), ("home-worlds", "Home Worlds", "where characters come from"),
         ("backgrounds", "Backgrounds", "backgrounds (DH2)"), ("roles", "Roles", "roles (DH2)"), ("background-packages", "Background Packages", "extra background for a starting character"), ("origin-path", "Origin Path", "the steps of a Rogue Trader character"),
         ("careers", "Careers", "careers and career ranks"), ("alternate-ranks", "Alternate Ranks", "alternate and advanced ranks"), ("archetypes", "Archetypes", "archetypes (BC)"), ("specialities", "Specialities", "specialities (DW, OW)"),
         ("elite-advances", "Elite Advances", "elite advances"), ("campaign-packages", "Campaign Packages", "packages for a campaign"), ("mode-abilities", "Mode Abilities", "Solo and Squad Mode abilities (DW)"),

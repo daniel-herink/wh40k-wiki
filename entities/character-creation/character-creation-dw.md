@@ -3,7 +3,7 @@ title: "Character Creation (DW)"
 slug: character-creation-dw
 type: rules
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:
@@ -250,65 +250,7 @@ Due to the special nature of the zygotes that make up a Space Marine’s genesee
 
 Your past has had a strong influence on your character (unless, of course, your Space Marine has been mind-cleansed!). You may already have a great idea about what has happened to your character before he joined the Deathwatch. If this is the case, go ahead and write it all down. If you would like a little inspiration, use the tables below to figure out what happened before your Space Marine was chosen to attend Watch Fortress Erioch. To use these tables, find the corresponding one to your Space Marine’s chosen Chapter. Either select one of the choices or roll 1d5 and find the entry that matches the result. Note that these entries can be used to help flesh out your character’s background and personality. In addition, the GM can use these entries to craft additional encounters involving your character during the Deathwatch campaign.
 
-**Table 1–4: Black Templars Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Received a Vision:** On the eve of a great battle, you prayed for guidance from the Emperor and received it. This guidance took the form of a vision, the details of which are known only to you. Afterwards, you helped defeat a powerful enemy and proved the worth of your faith in the Emperor. |
-| 2 | **Established a Keep:** You lent your assistance to establishing a Chapter keep upon an isolated frontier world as part of the Black Templars’ eternal crusade. This grim fortress stands as a monument to your deeds and those of your fighting company. |
-| 3 | **The Geonide Crusade:** Alongside your fellow Black Templars, you recovered invaluable artefacts from the Adeptus Mechanicus laboratories under siege by rebellious forces on the planet of Geonide. You personally slew a handful of rogue psykers and resisted their unnatural powers. |
-| 4 | **Trained a Neophyte:** You upheld the traditions of the Black Templars by training and mentoring a young Neophyte through dozens of battles. Some Neophytes do not survive to become full Initiates in the Chapter. |
-| 5 | **Boarding Action:** The Black Templars are a fleet-based Chapter, and during a tense battle in space, you and a group of your fellow Space Marines launched a boarding action against an enemy ship (perhaps via a boarding torpedo or a Thunderhawk) destroying it from inside and turning the tide of the battle and preserving the fleet for later crusade. |
-
-**Table 1–5: Blood Angels Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Scouring of Ultramar:** Commander Dante dispatched several squads of Blood Angels, including your own, to assist the Ultramarines in cleansing several worlds of the Tyranid presence of Hive Fleet Behemoth. After three years, you and the other survivors of this mission returned with invaluable experience in fighting this particular xenos threat. |
-| 2 | **Assault on Baal:** You held the line with the rest of your Battle-Brothers against an Ork invasion of your homeworld, Baal. You were among the reinforcements who successfully defended the Blood Angel fortress-monastery against the greenskin tides. |
-| 3 | **A New Beginning:** The Blood Angels have had rocky alliances with their successor Chapters. However, you were there to witness a historic event when the Flesh Tearers (a successor Chapter of the Blood Angels) sealed a pact of brotherhood and ended centuries of strife and discord. |
-| 4 | **Golgotha Strike Force:** You were part of Strike Force Bloodhawk, deployed to the insurrectionist world of Golgotha. Perhaps you were in the armoured columns or amongst the Stormraven gunships that smashed through the outer fortress walls. |
-| 5 | **Purged a Space Hulk:** In support of Blood Angel Terminators from the First Company, you assisted in the cleansing of a massive space hulk, infested with dangerous xenos lifeforms, Chaos renegades, or worse. |
-
-**Table 1–6: Dark Angels Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Encountered the Fallen:** You have come face-to-face with (or have had a rare glimpse of) the black-armoured Space Marines who were once your brothers, the Fallen Dark Angels. These renegades are relentlessly hunted by your Chapter, and you have been sworn to secrecy regarding their existence. |
-| 2 | **Served in the Ravenwing:** You have joined your brothers on many lightning attacks as part of the Ravenwing. Either as gunner on a Land Speeder or an attack bike, your speed and precision against countless enemies of the Imperium is rivalled by few. You may have even been privy to secrets that few even in the chapter know. |
-| 3 | **Preserved the Secrets of the Chapter:** Your unquestioning loyalty has been proven in the trials of combat when you were part of a mission of utmost importance, purging heretical records forged by those who would spread vicious lies about the Dark Angels. What secrets you destroyed are a mystery even to you and will remain so for all time. |
-| 4 | **Thunderhawk Gunner:** You have served your Chapter as the gunner for one of the powerful Thunderhawk gunships. You have a unique perspective on the battlefield, having fought in the air, on the ground, and in space. |
-| 5 | **The Lion and the Wolf:** While serving alongside the Space Wolves chapter, you were chosen to fight a ritual duel against one of their members. You claimed distinction with your victory and at least one Space Wolf curses your name under his breath. |
-
-**Table 1–7: Space Wolves Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Bitter Vengeance:** You have fought face-to-face with Chaos Space Marines from the Thousand Sons Legion. These renegades are considered arch-enemies of the Space Wolves, and furious, no-quarter battles erupt whenever they meet. |
-| 2 | **Fenris Hunter:** You have hunted and slain one of the extremely dangerous creatures native to Fenris. Among these creatures are the mighty kraken, huge ice bears, and the ferocious Fenrisian wolf. |
-| 3 | **Service in the Fleet:** Most Space Marine Chapters maintain a number of strike cruisers, battle-barges, and smaller craft to support their operations on a planet’s surface. Having fought many battles amongst the stars, you may have commanded a rapid strike vessel, or perhaps served as an officer aboard a larger ship. |
-| 4 | **Wolf-Tamer:** Fenrisian Wolves have a unique bond with the Space Wolves Chapter, and often fought beside them. At one time, you had tamed such a powerful beast as a trusted battle companion. He may survive still back on Fenris, or he may have fallen to the weapons of the enemy in some previous combat. |
-| 5 | **The Great Hunt:** Many times, Space Wolves have left Fenris to sail upon the sea of stars, seeking out any sign of their long-vanished Primarch Leman Russ. These Great Hunts have not yet succeeded in locating the primarch, but often carve new legends of heroism from across the galaxy. You have been fortunate enough to have taken part in a Great Hunt, and there is no doubt you have dozens of stories about the wonders and terrors you have witnessed. |
-
-**Table 1–8: Storm Wardens Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Sole Survivor:** The Space Marines are mighty warriors, but they are not invincible. You learned this bitter lesson first-hand, as you are the only survivor of your squad, having encountered a particularly dangerous enemy; perhaps a Tyranid Hive Tyrant or Chaos daemon prince. |
-| 2 | **Tank Gunner:** You have served your Chapter as the gunner in one of the Chapter’s armoured vehicles, perhaps a Predator or Land Raider. You have fought in the vanguard of several armoured assaults, and the machine-spirits of such vehicles are well-known to you. |
-| 3 | **Service in the Fleet:** Most Space Marine Chapters maintain a number of strike cruisers, battle-barges, and smaller craft to support their operations on a planet’s surface. Having fought many battles amongst the stars, you may have commanded a rapid strike vessel, or perhaps served as an officer aboard a larger ship. |
-| 4 | **The Scouring of Vigil:** You bear the deep scars of the campaign upon Vigil against the foul alien Slaugth. These xenos maggot-men and their slave-constructs were defeated in a long series of savage close-quarter battles in the tunnels beneath Vigil. |
-| 5 | **Honour Preserved:** You have aided a fellow brother of your chapter in preserving his honour. Be it a promise he made that became complicated by fortune or simply a sequence of events that could have gone awry, you are well known within your chapter as a brother who respects his own honour as well as that of others. |
-
-**Table 1–9: Ultramarines Pasts**
-
-| 1d5 Result | Past Experiences |
-|---|---|
-| 1 | **Tyrannic War Veteran:** You fought in the Battle for Macragge, struggling against horrid Tyranid beasts from Hive Fleet Behemoth. Thanks in part to your efforts, the Ultramarines prevailed at great cost. |
-| 2 | **Cleansed Thrax:** You helped defeat countless daemons on the Chaos-corrupted Forge World of Thrax. Chapter Master Marneus Calgar issued the order for Exterminatus upon the mission’s completion. |
-| 3 | **Endured the Waaagh!:** You stood with your fellow Ultramarines against Waaagh! Gutshredda in the Forgoil system. Dozens of greenskin invaders died at your hands. |
-| 4 | **Banner Bearer:** You were once chosen to carry a standard, possibly a back banner for your squad or even the prestigious company banner. This selection was a great honour, and one not easily relinquished until you joined the Deathwatch. |
-| 5 | **Scout Sergeant:** For a time, you led a Scout squad in the Ultramarines Tenth Company. During this time, you mentored many young Scouts on their way to becoming full Battle-Brothers. |
+The tables of Pasts are on the pages of the Chapters: [Black Templars](../chapters/black-templars.md#pasts), [Blood Angels](../chapters/blood-angels.md#pasts), [Blood Ravens](../chapters/blood-ravens.md#pasts), [Carcharodons](../chapters/carcharodons.md#pasts), [Crimson Fists](../chapters/crimson-fists.md#pasts), [Dark Angels](../chapters/dark-angels.md#pasts), [Flesh Tearers](../chapters/flesh-tearers.md#pasts), [Howling Griffons](../chapters/howling-griffons.md#pasts), [Imperial Fists](../chapters/imperial-fists.md#pasts), [Iron Hands](../chapters/iron-hands.md#pasts), [Marines Errant](../chapters/marines-errant.md#pasts), [Novamarines](../chapters/novamarines.md#pasts), [Raptors](../chapters/raptors.md#pasts), [Raven Guard](../chapters/raven-guard.md#pasts), [Red Scorpions](../chapters/red-scorpions.md#pasts), [Salamanders](../chapters/salamanders.md#pasts), [Space Wolves](../chapters/space-wolves.md#pasts), [Storm Wardens](../chapters/storm-wardens.md#pasts), [Ultramarines](../chapters/ultramarines.md#pasts), [White Scars](../chapters/white-scars.md#pasts). For all others there are the [Codex Chapter Pasts](../chapters/codex-chapters.md#pasts).
 
 ### Power Armour History
 
