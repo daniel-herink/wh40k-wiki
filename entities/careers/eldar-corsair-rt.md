@@ -3,7 +3,7 @@ title: "Eldar Corsair (RT)"
 slug: eldar-corsair-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p30"
   - "rt/rt-fear-and-loathing-1-5-2 p31"
   - "rt/rt-fear-and-loathing-1-5-2 p32"
+  - "rt/rt-fear-and-loathing-1-5-2 p59"
 ---
 
 # Eldar Corsair (RT)
@@ -46,6 +47,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 28_
 **Starting Gear:** Corsair Jetpack, Corsair Armour, [Good Craftsmanship](../qualities/craftsmanship.md) Shuriken Pistol, Best Craftsmanship Eldar Chainsword or Common Quality Void Sabre, Good Craftsmanship Lasblaster or Common Craftsmanship Shuriken Catapult, 3 Eldar Plasma Grenades, Spirit Stone
 
 _Source: RT Fear and Loathing 1.5.2, p. 28_
+
+## Special ability
+
+**Mantling the Path:** The Eldar Corsair gains access to a number of Aspect Paths. These Paths follow all the normal rules for Alternate Career Ranks. Each contains Issued Gear, which the Corsair from then on is considered to own, and Aspect Gear, which must be returned at the mantling of a new Aspect. However, each contains an Exarch Talent. If this talent is taken, the Corsair may no longer mantle further aspects, having become locked to that Aspect, and is restricted to the default Corsair path from that point on.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 59_
 
 ## Characteristic advances
 

@@ -176,8 +176,9 @@ def main() -> int:
             body += [f"_Source: {source_label({'slug': b, 'line': 'rt'}, meta)}, p. {lo}" + (f"–{hi}" if hi > lo else "") + "_", ""]
             src += [f'  - "rt/{b} p{p}"' for p in sorted(set(seen))]
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [rules, starship, line-rt]", "sources:", *src, "---", "", f"# {title}", "", *body])
+    from build_rt_rules import STARSHIP_INDEX as RT_INDEX    # the pages of build_rt_rules.py
     pages["starship-rules"] = "\n".join(["---", 'title: "Starship Rules"', "slug: starship-rules", "type: index", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [rules, starship, index, line-rt]", "sources:", *(f'  - "rt/{b}"' for b in BOOKS), "---", "",
-                                         "# Starship Rules", "", *md(["Page", "Contents"], [[f"[{t}]({s}.md)", c] for s, (t, c, _) in SPEC.items()])])
+                                         "# Starship Rules", "", *md(["Page", "Contents"], [[f"[{t}]({s}.md)", c] for s, (t, c) in {**{s: (t, c) for s, (t, c, _) in SPEC.items()}, **RT_INDEX}.items()])])
     lost = {s for _, _, s, _ in MOVE} | {k[2] for k in (*BOX, *TAIL)} | {ELDAR, "when used"}
     if lost - done or set(TABLE_AT) - used:
         raise SystemExit(f"not found: {lost - done} {set(TABLE_AT) - used}")

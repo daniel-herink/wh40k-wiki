@@ -131,7 +131,7 @@ def dh1_core_rows(rows):
 DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-emperorschosen", "dw-fallingstar", "dw-finalsanction", "dw-firstfounding", "dw-jerichoreach", "dw-oblivionsedge", "dw-outerreach", "dw-risingtempest", "dw-ritesofbattle"]           # these print special rules without a dagger
 
 
-RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
+RT_LOOSE = ["rt-the-fringe-is-yours", "rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
 DH1_LOOSE = ["dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-game-master-s-kit", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-shattered-hope-big", "dh1-the-inquisitor-s-handbook", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
@@ -285,6 +285,34 @@ def rt_repairs(b, rows):
 
     def at(page, start, nth=0):
         return [n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start)][nth]
+    if b == "rt-the-fringe-is-yours":                        # name, characteristics and fields run together in one paragraph
+        out = []
+        for p, x in rows:
+            m = re.match(r"([A-Z][\w -]+?) WS BS S T Ag Int Per WP Fel ((?:(?:\d+|-) ){8}(?:\d+|-))(?: (?=Movement)|$)", x) if 114 <= p <= 120 else None
+            if m:
+                out += [(p, f"#### {m[1]} Profile"), (p, "#### WS BS S T Ag Int Per WP Fel"), (p, m[2].replace("-", "–"))]
+                x = x[m.end():]
+            if 114 <= p <= 120 and x:
+                x = re.sub(r"\bArmor: ", "Armour: ", x)
+                x = re.sub(r"(?<=Total TB: )(\d+) (Atomantic Shielding) \((PR35.*?)\)(?= Skills|$)", r"\1 †\2: \3.", x)
+                x = re.sub(r"^(Atomantic Shielding) \((PR35.*?)\)(?= Skills)", r"†\1: \2.", x)
+                x = x.replace("††Rad Furnace", "†Rad Furnace").replace("Rad Furnace††", "Rad Furnace†").replace("Berserk Charge ), ", "Berserk Charge, ").replace("(Melee) ,", "(Melee),").replace("Basicclass", "Basic-class")
+                x = x.replace("†Programmed Behavior (Stratos-Automata Augment):", "†Stratos-Automata Augment:")
+                x = re.sub(r"(Weapons: )(Twin-Linked Mauler Bolt Cannon, Hellex Plasma Mortar), (Two Big Fucking Fists) \(1d10\+18I, Pen 12\)", r"\1\3 (1d10+18 I; Pen 12), \2", x)      # the numbers belong to the fists only
+                x = re.sub(r"^(Thanatar-(?:Calix|Cynis) Siege Automata) (?=[A-Z])", r"**\1:** ", x)
+                x = re.sub(r"^Weapons: (?=.*Big Fucking Fist)", "**Weapons:** ", x)
+                if x.startswith("In addition, the Scyllax"):  # goes on with the Rad Furnace
+                    out[-1] = (p, out[-1][1] + " " + x)
+                    continue
+            if x:
+                out.append((p, x))
+        rows = out
+        for start, name, page in (("Scyllax Guardian Automata are often", "SCYLLAX", 120), ("Vorax Battle Automata, being", "VORAX", 118), ("Castellax Battle Automata are very", "CASTELLAX", 118),
+                                  ("Arlatax Automata can be", "ARLATAX", 119), ("Vultarax Stratos-Automata can equip", "VULTARAX", 120)):
+            x = rows.pop(at(121, start))[1]                  # weapon options, printed in front of the weapons
+            i = at(page, f"#### {name}-CLASS")
+            j = next(n for n in range(i + 1, len(rows)) if rows[n][1].startswith("#") and not re.search(r"Profile$|WS BS S T", rows[n][1]))
+            rows[j:j] = [(page, "#### Weapon Options (p. 121)"), (page, x)]
     if b == "rt-warpstorm-3-fallen-suns":                    # "GARVIN DERLETH More information on Garvin Derleth can be found on page 20."
         out = []
         for p, x in rows:
@@ -1393,7 +1421,11 @@ def main() -> int:
         lines = list(dict.fromkeys(lines))
         src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", []), *(p for p, _ in x.get("also", []))})]
         out = front(title, slug, e["kind"], [e["kind"], slugify(group)], lines, src, today)
-        out += [f"# {title}", "", f"**Group:** [{group}](../{creature_categories.FOLDER}/{slugify(group)}.md)", ""]
+        fan = all(meta[x["book"]]["authority"] == "fan" for x in es)
+        if fan:                                              # as on the other pages that only fan books have
+            out = [re.sub(r"^(tags: \[.*)\]$", r"\1, fan-made]\nauthority: fan", y) for y in out]
+        out += [f"# {title}", "", *([f"> **Fan-made:** this creature is not from an official rulebook. It appears only in {' and '.join(source_label({'slug': b, 'line': meta[b]['line']}, meta) for b in dict.fromkeys(x['book'] for x in es))}.", ""] if fan else []),
+                f"**Group:** [{group}](../{creature_categories.FOLDER}/{slugify(group)}.md)", ""]
         if len(es) > 1:
             out += ["## At a glance", "", "| Game line | " + " | ".join(CHARS) + " | Wounds | Movement | Armour | Threat Rating |", "|" + "---|" * 14]
             out += [f"| {lab(x['book']) if line_of[x['book']] in twice else line_of[x['book']].upper()} | " + " | ".join(x["row"] + [x["threat"]]) + " |" for x in es]

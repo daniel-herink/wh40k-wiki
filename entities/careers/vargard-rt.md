@@ -3,7 +3,7 @@ title: "Vargard (RT)"
 slug: vargard-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p51"
   - "rt/rt-fear-and-loathing-1-5-2 p52"
   - "rt/rt-fear-and-loathing-1-5-2 p53"
+  - "rt/rt-fear-and-loathing-1-5-2 p60"
 ---
 
 # Vargard (RT)
@@ -45,6 +46,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 50_
 **Starting Gear:** Good Quality Warscythe
 
 _Source: RT Fear and Loathing 1.5.2, p. 50_
+
+## Special ability
+
+**Death Incarnate:** The Vargard may add his Strength bonus to the distance he is allowed to charge. In addition, if an enemy attempts to leave combat via the Disengage action, [Acrobatics](../skills/acrobatics-skill.md) Skill, or other method, the Vargard may attempt a Challenging (+0) Weapon Skill test. If he passes, he may perform a free attack on the enemy. If he passes by three or more degrees, he performs a free attack, and the enemy fails to leave melee.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 60_
 
 ## Characteristic advances
 

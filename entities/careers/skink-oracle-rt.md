@@ -3,7 +3,7 @@ title: "Skink Oracle (RT)"
 slug: skink-oracle-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p29"
   - "rt/rt-the-fringe-is-yours p30"
   - "rt/rt-the-fringe-is-yours p31"
+  - "rt/rt-the-fringe-is-yours p52"
 ---
 
 # Skink Oracle (RT)
@@ -46,6 +47,12 @@ _Source: RT The Fringe is Yours, p. 27_
 **Starting Gear:** Good-Quality Club OR Common Quality Sword, 3 Common Quality Javelin, Common Quality Quilted Vest, Divining Rod (Psy Focus)
 
 _Source: RT The Fringe is Yours, p. 27_
+
+## Special ability
+
+**Psychic Powers:** The Skink Oracle begins play with access to techniques from the Discipline of High Psykana. Skink Oracle players begin with the two basic powers of the discipline, Drain Psykana and Soul Quench. The Skink Oracle begins with Psy Rating 2.
+
+_Source: RT The Fringe is Yours (fan), p. 52_
 
 ## Characteristic advances
 

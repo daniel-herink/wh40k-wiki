@@ -259,14 +259,14 @@ def profile(xs):
     return out
 
 
-# the index: topic -> pages; the pages of build_black_crusade.py and build_dh1_rules.py too
+# the index: topic -> pages; the pages of build_black_crusade.py, build_dh1_rules.py and build_rt_rules.py too
 GROUPS = {
     "Core rules": ["tests", "fate-points", "movement", "narrative-time", "conversion-between-game-lines"],
-    "Combat and injury": ["combat", "combat-actions", "attacks", "combat-circumstances", "weapon-profiles", "critical-damage", "injury-and-healing", "hordes", "mass-combat", "comrades", "cohesion-and-modes"],
-    "Social rules and investigation": ["interaction", "social-conflict", "seduction", "exploration-and-investigation"],
+    "Combat and injury": ["combat", "combat-actions", "attacks", "combat-circumstances", "weapon-profiles", "custom-equipment-fan", "critical-damage", "injury-and-healing", "hordes", "mass-combat", "comrades", "cohesion-and-modes"],
+    "Social rules and investigation": ["interaction", "social-encounters", "social-conflict", "seduction", "exploration-and-investigation"],
     "Allies and contacts": ["contacts-and-alter-egos", "resources-dh1", "minions", "reinforcement-characters"],
-    "Standing and acquisition": ["influence-and-subtlety", "infamy", "profit-factor-and-acquisition", "requisition", "logistics", "availability"],
-    "Missions and goals": ["missions", "endeavours", "compacts"],
+    "Standing and acquisition": ["influence-and-subtlety", "infamy", "criminal-reputation", "profit-factor-and-acquisition", "requisition", "logistics", "availability"],
+    "Missions and goals": ["missions", "endeavours", "background-endeavours", "ready-made-endeavours", "compacts"],
     "Faith": ["the-power-of-faith", "relics-and-anointed-weapons"],
 }
 
@@ -401,14 +401,22 @@ def main() -> int:
                 body[0:0] = [f"## {LINE_NAMES['dh1']}", "", *more]
                 lines = ["dh1", *lines]
             src = [*cited, *src]
+        from build_rt_rules import EXTRA as RT_EXTRA, extra_rules as rt_rules
+        if slug in RT_EXTRA:                                 # further RT rules: behind the RT part
+            more, cited = rt_rules(slug, args.raw_dir, meta, args.manifest.parent)
+            at = next((i for i, x in enumerate(body) if x.startswith("## ") and i > body.index(f"## {LINE_NAMES['rt']}")), len(body))
+            body[at:at] = more
+            src += [x for x in cited if x not in src]
         of_page[slug] = lines
         pages[slug] = "\n".join(["---", f"title: {json.dumps(title)}", f"slug: {slug}", "type: rules", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [rules, {', '.join('line-' + x for x in lines)}]",
                                  "sources:", *src, "---", "", f"# {title}", "", *([f"**See also:** {SEE[slug]}", ""] if slug in SEE else []), *body])
     lines = [meta[b]["line"] for b in BOOKS]
     from build_black_crusade import FOLDER, SPEC as BC_SPEC
     from build_dh1_rules import INDEX as DH1_INDEX
+    from build_rt_rules import INDEX as RT_INDEX
     index = grouped({**{s: [f"[{t}]({s}.md)", ", ".join(x.upper() for x in of_page[s]), c] for s, (t, c, _) in SPEC.items()},
-                     **{s: [f"[{t}]({s}.md)", "BC", c] for s, (t, c, _) in BC_SPEC.items() if FOLDER[s] == "rules"}, **{s: [f"[{t}]({s}.md)", "DH1", c] for s, (t, c) in DH1_INDEX.items()}})
+                     **{s: [f"[{t}]({s}.md)", "BC", c] for s, (t, c, _) in BC_SPEC.items() if FOLDER[s] == "rules"}, **{s: [f"[{t}]({s}.md)", "DH1", c] for s, (t, c) in DH1_INDEX.items()},
+                     **{s: [f"[{t}]({s}.md)", "RT", c] for s, (t, c) in RT_INDEX.items()}})
     pages["rules"] = "\n".join(["---", 'title: "General Rules"', "slug: rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                 "# General Rules", "", *index])
     if args.check:

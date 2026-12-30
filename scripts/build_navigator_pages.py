@@ -137,7 +137,7 @@ LAYOUT = {
         (3, NP, "Plying the Warp Without a Navigator")]),
     ("navigators", "warp-routes"): ("Warp Routes of the Koronus Expanse", "stability, charts and travel times by region", [(2, NP, "Warp Routes Through the Koronus Expanse"), *((2, NP, f"Navigating {x}") for x in (
         "the Koronus Passage", "Winterscale’s Realm", "the Foundling Worlds", "the Accursed Demesne", "the Heathen Stars", "the Unbeholden Reaches", "the Rifts of Hecaton"))]),
-    ("navigators", "duels-and-shipboard-actions"): ("Navigator Duels and Shipboard Actions", "duels between Houses; actions for starship combat; Navigators in shifts", [
+    ("navigators", "duels-and-shipboard-actions"): ("Navigator and Astropath Shipboard Actions", "duels between Houses; actions of Navigators and Astropaths in starship combat; Navigators in shifts", [
         (2, NP, "Navigator Duels"), (3, NP, "Playing a Duel"), (2, NP, "New Navigator Shipboard Actions"), (3, NP, "Emergency Jump"), (3, NP, "Scanning the Aether"), (3, NP, "Warp Interference"), (2, IS, "Shipboard Navigators")]),
     ("psychic-rules", "astropathic-dedications"): ("Astropathic Dedications", "", [
         (2, NP, "Choirs of the Astropaths"), (2, NP, "Using Astropathic Dedications"), (2, NP, "Port Wander"), (3, NP, "Port Wander Choir Package"), (2, NP, "The Pit of Voices"), (3, NP, "Pit of Voices Choir Package"), (2, NP, "Explorator Choir"),

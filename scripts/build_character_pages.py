@@ -467,7 +467,7 @@ def main() -> int:
         done[slug] = [*front(titled(slug), slug, "rules", lines, [f'  - "{LINE[b]}/{b} p{p}"' for b, p in src] + [f'  - "dw/{ROB} p{p}"' for p in more_pages]), *see, *body]
     rows = []
     for ln in LONG:
-        more = {"dh1": "[Ascended Characters](ascended-characters-dh1.md)", "dw": "[Demeanours](demeanours-dw.md), [Chapter Creation](chapter-creation-dw.md), [Trials of the Aspirant](trials-of-the-aspirant-dw.md)", "bc": "[Paths of the Dark Gods](paths-of-the-dark-gods-bc.md)"}.get(ln, "")
+        more = {"dh1": "[Ascended Characters](ascended-characters-dh1.md)", "dw": "[Demeanours](demeanours-dw.md), [Chapter Creation](chapter-creation-dw.md), [Trials of the Aspirant](trials-of-the-aspirant-dw.md)", "bc": "[Paths of the Dark Gods](paths-of-the-dark-gods-bc.md)", "rt": "[Xenos Characters](xenos-characters-rt.md)"}.get(ln, "")
         rows.append([LONG[ln], f"[Character Creation](character-creation-{ln}.md)", f"[Advancement](advancement-{ln}.md)", more])
     done["character-creation"] = [*front("Character Creation and Advancement", "character-creation", "index", list(LONG), [f'  - "{LINE[b]}/{b}"' for b in BOOKS]),
                                   *md(["Line", "Creation", "Advancement", "More"], rows), "", "Name tables of all lines: [Character Names](names.md)."]

@@ -32,6 +32,8 @@ sources:
 | [Rak’Gol Starships](rakgol-starships.md) | Components, weapons, special rules |
 | [Chaos Starships](chaos-starships.md) | reavers in the Expanse, Karrad Vall, the Saynay Clan |
 | [Yu’vath Starships](yuvath-starships.md) | gravity sails, energy-arc, rupture cannon |
+| [Ship Roles](ship-roles.md) | who does what aboard, from Lord-Captain to Ship's Steward: careers, Skills, benefits |
+| [Dark Eldar Starships](dark-eldar-starships.md) | shadowfields, mimic engines, weapons, special rules |
 
 ## Fan-made
 

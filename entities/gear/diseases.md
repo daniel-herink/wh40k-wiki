@@ -3,7 +3,7 @@ title: "Diseases"
 slug: gear/diseases
 type: gear-category
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 lines: [bc]
 tags: [gear, diseases] 
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Diseases
 
-Diseases that Black Crusade treats as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a [Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md).
+Diseases that Black Crusade treats as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a [Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md). A disease of Rogue Trader: [the Grasping Rot](other-gear.md#the-grasping-rot).
 
 | Item | Lines |
 |---|---|

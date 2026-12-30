@@ -3,7 +3,7 @@ title: "Archeotech Components"
 slug: archeotech-components
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [starship-component, archeotech, line-rt]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "rt/rt-intothestorm p163"
   - "rt/rt-errata-v-1-4-hq p10"
   - "rt/rt-errata-v-1-4-hq p11"
+  - "rt/rt-faithandcoin p106"
 ---
 
 # Archeotech Components
@@ -77,6 +78,7 @@ _Source: RT Hostile Acquisitions, p. 73_
 | [Suspension Chambers](#suspension-chambers) | Transports, Raiders, Frigates | 2 | 1 | 2 | – | – | – | – | RT Hostile Acquisitions, p. 74 |
 | [Suspension Chambers](#suspension-chambers) | Light Cruisers, Cruisers | 3 | 2 | 3 | – | – | – | – | RT Hostile Acquisitions, p. 74 |
 | [Witch Augur](#witch-augur) | All Ships | 1 | 0 | 2 | – | – | – | – | RT Hostile Acquisitions, p. 74 |
+| [“Ubertas” Device](#ubertas-device) | – | 3 | 1 | N/A, Unique | – | – | – | – | RT Faith and Coin, p. 106 |
 
 ## Ancient Life Sustainer
 
@@ -391,3 +393,13 @@ This Component may not be selected more than once per vessel.
 An accessory Component to the vessel’s augur array, the Witch Augur grants the vessel the capacity to sense objects in the warp nearby. Though its range is limited, the device can offer an enormous strategic advantage. Plumb the Immaterium: A Navigator may use this device to make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test. If successful, the Navigator can identify nearby vessels (or other large objects) and estimate when and where they are likely to transition out of the warp. For every degree of success, the Navigator can sense objects within a range of about one hour’s travel. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
 
 _Source: RT Hostile Acquisitions, p. 74_
+
+## “Ubertas” Device
+
+| Source | Page | Hull types | Power | Space | SP |
+|---|---|---|---|---|---|
+| RT Faith and Coin | 106 | – | 3 | 1 | N/A, Unique |
+
+Few of the discoveries that Keefe made during his years on Everharvest can compare with the “Ubertas” device. An extraordinarily complicated machine approximately the size of a planetary shuttle, this unwieldy contraption is capable of causing any plant life within a focused area to grow at an extraordinary rate, up to many hundred of times faster than standard growth. Unfortunately, merely fixing the device nearly exhausted his resources, and Keefe never discovered a way to replicate its techno-arcane miracles. After his death, the device was declared a sacred relic by the Adeptus Mechanicus. However, when they arrived on Everharvest to claim the device, it had vanished into a deadly jungle of its own creation. Though the acolytes of the Machine God made numerous attempts to reclaim the device, all of the Explorators sent to retrieve it perished in the attempt. The XED1.11178e “Ubertas” device acts as a Ship Component that requires one day and a Hard (–20) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test to install on a ship. As long as it is in working order, it completely provides for all of a single ship’s food supply, and the crew never suffers from Starvation or other consequences of malnutrition. Having a source of good, fresh food for the entire ship increases Morale permanently by 5. Finally, a healthy and well-fed crew is less likely to spread disease. The device grants a +10 bonus to any [Medicae](../skills/medicae-skill.md) Tests to Diagnose and Contain Shipborne Sicknesses. Of course, such an ancient—and useful—component is liable to attract attention, both from fellow Rogue Traders and other characters more unsavoury still.
+
+_Source: RT Faith and Coin, p. 106_

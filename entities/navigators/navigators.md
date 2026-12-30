@@ -3,7 +3,7 @@ title: "Navigators and Warp Travel"
 slug: navigators
 type: index
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [rules, navigators, index, line-rt]
 sources:
@@ -23,6 +23,6 @@ sources:
 | [Warp Navigation (Core Rulebook)](warp-navigation.md) | the five stages of a voyage, durations, the Astronomican, encounters |
 | [Plying the Warp (The Navis Primer)](plying-the-warp.md) | the detailed rules for warp travel: charts, route stability, auguries, omens, hallucinations, incursions, re-entry, travel without a Navigator |
 | [Warp Routes of the Koronus Expanse](warp-routes.md) | stability, charts and travel times by region |
-| [Navigator Duels and Shipboard Actions](duels-and-shipboard-actions.md) | duels between Houses; actions for starship combat; Navigators in shifts |
+| [Navigator and Astropath Shipboard Actions](duels-and-shipboard-actions.md) | duels between Houses; actions of Navigators and Astropaths in starship combat; Navigators in shifts |
 
 See also: the career [Navigator (RT)](../careers/navigator-rt.md), the talents [Navigator](../talents/navigator.md) and [Navigator Power](../talents/navigator-power.md).

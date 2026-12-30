@@ -3,7 +3,7 @@ title: "Deathmark (RT)"
 slug: deathmark-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p47"
   - "rt/rt-fear-and-loathing-1-5-2 p48"
   - "rt/rt-fear-and-loathing-1-5-2 p49"
+  - "rt/rt-fear-and-loathing-1-5-2 p60"
 ---
 
 # Deathmark (RT)
@@ -43,6 +44,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 46_
 **Starting Gear:** Good Quality Synaptic Disintegrator
 
 _Source: RT Fear and Loathing 1.5.2, p. 46_
+
+## Special ability
+
+**The Deathmark:** The Deathmark can cast its namesake upon a chosen target, requiring a Half Action, and affects one target within 100m, who may attempt a Hard (–20) [Dodge](../skills/dodge-skill.md) Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to Aim provides a +10 bonus. A Deathmark can only have one marked target at a time, and a mark lasts for about one hour.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 60_
 
 ## Characteristic advances
 

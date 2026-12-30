@@ -79,7 +79,7 @@ GEAR_CATEGORIES = [
 OTHER_GEAR = ("other-gear", "Other Gear")
 # lines under the title of a gear page
 GEAR_INTRO = {"diseases": "Diseases that Black Crusade treats as equipment: they have an Availability and are loaded into weapons and other items. Related rules: Nurgle's Rot as a "
-                          "[Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md)."}
+                          "[Gift of the Gods](../corruption-and-mutation/gifts-of-the-gods.md#nurgles-rot) and as a [psychic power](../psychic-powers/nurgles-rot.md), and the psychic power [Disease](../psychic-powers/disease.md). A disease of Rogue Trader: [the Grasping Rot](other-gear.md#the-grasping-rot)."}
 GRENADE_NAME_RE = re.compile(r"\b(grenade|missile|bomb|charge|round|shell)s?\b", re.I)
 
 

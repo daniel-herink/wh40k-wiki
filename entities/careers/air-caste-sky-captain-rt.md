@@ -3,7 +3,7 @@ title: "Air Caste Sky Captain (RT)"
 slug: air-caste-sky-captain-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p44"
   - "rt/rt-the-fringe-is-yours p45"
   - "rt/rt-the-fringe-is-yours p46"
+  - "rt/rt-the-fringe-is-yours p52"
 ---
 
 # Air Caste Sky Captain (RT)
@@ -46,6 +47,12 @@ _Source: RT The Fringe is Yours, p. 42_
 **Starting Gear:** T’au Recon Armor, Good Quality Pulse Pistol Void Suit, Rebreather Note: An Air Caste Sky Captain may field a maximum of ONE drone during missions.
 
 _Source: RT The Fringe is Yours, p. 42_
+
+## Special ability
+
+**Ace Style:** The Air Caste Sky Captain may choose an Ace Style that defines him through his career. Mercenary Ace: Gain a +10 bonus to Ballistic Skill against Ground Vehicles and Emplacements. Soldier Ace: Gain a +10 bonus to dodging while in a Vehicle. Knight Ace: Gain a +10 bonus to Ballistic Skill against enemy Aircraft.
+
+_Source: RT The Fringe is Yours (fan), p. 52_
 
 ## Characteristic advances
 

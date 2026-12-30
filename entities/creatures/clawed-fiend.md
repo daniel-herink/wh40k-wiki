@@ -3,13 +3,14 @@ title: "Clawed Fiend"
 slug: clawed-fiend
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p9"
   - "rt/rt-thekoronusbestiary p10"
   - "rt/rt-the-soul-reaver p135"
+  - "rt/rt-the-fringe-is-yours p114"
   - "ow/ow-core-rulebook p359"
 ---
 
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT The Koronus Bestiary | 43 | — | 59 (10) | 53 (10) | 47 | 16 | 54 (10) | 23 | 04 | 48 | 5/10/15/30 | Toughened Skin (All 4) | — |
 | RT The Soul Reaver | 48 | 05 | 35 (6) | 43 (8) | 47 | 20 | 32 | 23 | 05 | 38 | 5/10/15/30 | Toughened Skin (All 4) | — |
+| RT The Fringe is Yours (fan) | 43 | — | 59 | 53 | 47 | 16 | 54 | 23 | 04 | 48 | 5/10/15/30 | Toughened Skin (All 4) | — |
 | OW | 38 | — | 35 (6) | 43 (8) | 47 | 20 | 28 | 23 | — | 38 | 5/10/15/30 | Toughened Skin (All 4) | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -116,6 +118,47 @@ _Source: RT The Soul Reaver, p. 135_
 Of all the unpleasant creatures in the pens of the Dark Eldar, none can surpass the raw animal ferocity of the Clawed Fiend. A Clawed Fiend is a mound of corded muscle, covered by durable grey fur. Every one of its extremities is lethal, from its shredding talons, to its bonebladed tail, to its great, red head set, with slavering jaws and far too many beady eyes. Perhaps even more startling than the creature’s physique is the savagery with which it pursues prey. Terrors in their own right, Clawed Fiends hardly need to feel the indelicate touch of a Beastmaster’s lash to be hunters of the highest calibre. When harmed, however, this beast enters a slashing madness, converting its assailants into a gruesome red slurry as it tears and bellows at everything and anything around it. The Dark Eldar delight in such violence, of course, and so Clawed Fiends are prized by many Beastmasters, including those of the Cult of the Withered Blade, both as creatures to fight in the Shadowspine Pits and as extra muscle for the realspace raids that drag new fodder back to the arenas. More information on Clawed Fiends in the Koronus Expanse is available in THE KORONUS BESTIARY.
 
 _Source: RT The Soul Reaver, p. 135_
+
+## Rogue Trader – The Fringe is Yours (fan)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 43 | — | 59 | 53 | 47 | 16 | 54 | 23 | 04 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 48
+
+**Armour:** Toughened Skin (All 4)
+
+**Total TB:** 10
+
+**Skills:** [Awareness](../skills/awareness-skill.md), [Climb](../skills/climb-skill.md) +10
+
+**Talents:** [Berserk Charge](../talents/berserk-charge.md), Bestial Fury, [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark-Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), Natural Armor, [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2)
+
+**Availability:** Very Rare
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws | 1d10+10 R | 1 | [Razor Sharp](../qualities/razor-sharp-quality.md), [Tearing](../qualities/tearing-quality.md) |
+| Tail Spike | 1d10+2 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+
+#### Special rules
+
+**Bestial Fury:** If the Fiend suffers one or more Wounds in a previous Round, it automatically gains the Frenzy and Lightning Attack Talents for the remainder of the combat.
+
+_Source: RT The Fringe is Yours (fan), p. 114_
+
+### Description
+
+A tremendous mass of muscle and claw, with almost preternatural speed, the Clawed Fiend is tamed by Drukhari Beastmasters for its horrific ability to go bugfuck berzerk the more it its wounded.
+
+_Source: RT The Fringe is Yours (fan), p. 114_
 
 ## Only War
 

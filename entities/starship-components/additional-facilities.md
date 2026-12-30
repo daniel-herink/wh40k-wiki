@@ -16,6 +16,7 @@ sources:
   - "rt/rt-intothestorm p162"
   - "rt/rt-errata-v-1-4-hq p7"
   - "rt/rt-errata-v-1-4-hq p10"
+  - "rt/rt-faithandcoin p108"
 ---
 
 # Additional Facilities
@@ -71,6 +72,7 @@ _Source: RT Hostile Acquisitions, p. 73_
 | [Laboratorium](#laboratorium) | All Ships | 2 | 1 | 3 | RT Hostile Acquisitions, p. 73 |
 | [Pharmacia](#pharmacia) | All Ships | 1 | 2 | 2 | RT Hostile Acquisitions, p. 73 |
 | [Sensorium](#sensorium) | All Ships | 1 | 1 | 2 | RT Hostile Acquisitions, p. 73 |
+| [The Grand Compendium](#the-grand-compendium) | – | 1 | 3 | N/A, Unique | RT Faith and Coin, p. 106 |
 
 ## Crew Reclamation Facility
 
@@ -384,6 +386,16 @@ This Component may not be selected more than once per vessel.
 A Sensorium provides a pleasant refuge for any crew members that can partake of its services. Within its chambers, the voidfarers may select from a broad array of pleasures or a combination to satisfy their wildest desires. The presence of this Component on a vessel is often viewed by official Imperial Bureaucracies as a sign of moral failing, which may lead to legal difficulties. Appease the Masses: Increase Morale permanently by 2. Extremely Persuasive: The Explorers receive +10 to all [Charm](../skills/charm-skill.md) and [Commerce](../skills/commerce-skill.md) tests conducted on the vessel if the subjects use the Sensorium.
 
 _Source: RT Hostile Acquisitions, p. 73_
+
+## The Grand Compendium
+
+| Source | Page | Hull types | Power | Space | SP |
+|---|---|---|---|---|---|
+| RT Faith and Coin | 106 | – | 1 | 3 | N/A, Unique |
+
+Few individuals were nearly so well travelled or so well informed about the planets, cultures, and motivations of Winterscale’s Realm as Jollus Marquette. His enormous library of writings on this subject, later called his “Grand Compendium,” is the sum of everything he learned in his travels—or at least, everything he would openly admit to knowing. The topics range from the general to the extremely specific, and cover an enormous number of different subjects. Additionally, legend has it that the Compendium includes the single greatest collection of information regarding Saint Cognatius that has ever existed in the Imperium. Supposedly Marquette left its location hidden throughout other works placing it under careful encryption as a final test to any who would seek to follow in his footsteps. While locating and compiling all of this hidden information would be a project of incredible magnitude, nigh-impossible challenge notwithstanding, the Grand Compendium itself is a priceless treasure trove of information that any Rogue Trader would do well to seek out. Unfortunately, only fragmented pieces of the compendium have been found thus far.. Much too large to be carried by even hundreds of people, the full Grand Compendium acts as a Ship’s Component that augments an Explorer’s Lore Skills. Once per game session, a character with access to the Compendium for an hour or longer may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt). If he does so, he counts all [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills as Basic Skills until the end of the game session. At the Game Master’s discretion, the Explorers can also use the Compendium as one means by which they might justify acquire Common Lore and Scholastic Lore Skills not normally available to their Careers as Elite Advances.
+
+_Source: RT Faith and Coin, p. 108_
 
 <!-- errata -->
 

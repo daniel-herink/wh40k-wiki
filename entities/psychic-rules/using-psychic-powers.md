@@ -3,7 +3,7 @@ title: "Using Psychic Powers"
 slug: using-psychic-powers
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -46,6 +46,8 @@ sources:
   - "dw/dw-living-errata-v1-1 p9"
   - "bc/bc-errata-english-cs3-hq p5"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p12"
+  - "rt/rt-intothestorm p200"
+  - "rt/rt-intothestorm p201"
 ---
 
 # Using Psychic Powers
@@ -242,6 +244,26 @@ Once a psyker has purchased 8 psychic techniques from a single Discipline, he ha
 The relative strength of a psyker’s mind affects the way his techniques function. Divination becomes clearer and adds more information, Telepathy allows for differing forms of communication, and so forth. All descriptions of effect are based on the Unfettered Strength level of the psyker, regardless of what Psychic Strength (see Table 6–1: Psychic Strength) he is actually manifesting at a given moment.
 
 _Source: RT Core Rulebook, p. 157–160_
+
+### Astropathic Choirs (RT)
+
+An Astropathic Choir can provide ships with much-needed range and extended abilities that wouldn’t normally be possible with a single Astropath. The most common use of the Astropathic Choir is to boost astropathic signals across space. This might be done in order for a message to be able to reach a far-off Astropathic Relay, or to send a clearer, more complex message.
+
+To form an Astropathic Choir, there needs to be at least two Astropaths—however, this is an extreme minimum and only provides a minimal boost to the Choir Leader’s abilities. The Adeptus Astra Telepathica of the Calixis Sector considers an optimal Astropathic Choir to consist of at least five Astropaths in addition to the Choir Leader. On worlds like sector capitals, an Astropathic Choir would consist of dozens if not hundreds of Astropaths. Many of these choir members are weaker psykers who can only function effectively within a choir—these souls are usually the first to have their minds fracture and suffer burn-out.
+
+When using an Astropathic Choir, the Astropath ‘leading’ the choir has his Psy Rating boosted by +1 per additional choir member (not including the Choir Leader), to a maximum of +5. In addition, certain psychic power can be enhanced with the use of a choir. Pushing powers while making use of a choir can cause strain and burn-out lesser Astropaths. As the choir diminishes in number, their effectiveness is reduced, and there’s a chance of a Psychic Phenomena occurring as the members lose their hold on the powers they’re trying to control. The optional rules for determining Astropath burn-out are detailed below.
+
+#### Astropath Burn-Out (Optional) (RT)
+
+Being a conduit for the powers of the warp, an Astropath enjoys the protection of the soul-bond. However, this protection isn’t total and eventually the mind of the Astropath can fracture. At first, they might begin to show signs of premature ageing and eccentric behaviour. Madness soon follows, then death.
+
+It’s the duty of the Mind-Speaker, the leader of the choir, to monitor the other Astropaths on board for signs of stress and mind-fracture—those who walk too close to burnout. When using the choir to enhance psychic powers, if a power is used at the Push Psychic Strength, there’s a risk of at least one of the choir members suffering burnout. To determine this, whenever a result of 60 or greater comes up on the Psychic Phenomena table, there’s a 10% chance for each member of the Choir (except for the Choir Leader) to suffer burnout and collapse from the shock. Those Astropaths affected suffer 1d5 wounds (ignoring Armour and Toughness) and are knocked gibbering and convulsing on the floor. They cannot use any psychic powers for 1d5 hours (if they survive). In addition to this risk, should the Choir Leader use any power through the Choir at the Push Psychic Strength, he suffers a +20 on any rolls on Table 6-2: Psychic Phenomena or Table 6-3: Perils of the Warp in ROGUE TRADER.
+
+#### How Many on the Ship? (RT)
+
+For those wishing to make use of Astropathic Choirs, it might be important to know how many Astropaths are available and if there are enough to form a choir aboard the Explorer’s vessel. The GM can take either a narrative approach to this (there are simply enough on board to get the job done) or he can determine the number through some method of his choosing. Rolling 1d10 is probably the best and easiest approach to determine how many Astropaths are on board (aside from any Astropath Transcendent Explorers used by players). Any casualties would have to be replaced as soon as the ship is able to, according to the GM’s needs, and whatever mechanics the GM sees fit to use (acquisition tests, etc.).
+
+_Source: RT Into the Storm, p. 200–201_
 
 ### Errata (RT)
 

@@ -3,7 +3,7 @@ title: "Beasts and monsters"
 slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -39,6 +39,7 @@ sources:
 - [Carrion Feeder Swarm](../creatures/carrion-feeder-swarm.md) (DW)
 - [Carrion Hunter](../creatures/carrion-hunter.md) (BC)
 - [Cerapede](../creatures/cerapede.md) (DH1)
+- [Cold One](../creatures/cold-one.md) (RT)
 - [Corpse Crawler](../creatures/corpse-crawler.md) (DH2)
 - [Creeping Stalker](../creatures/creeping-stalker.md) (RT)
 - [Crimson Stingers](../creatures/crimson-stingers.md) (RT)
@@ -139,6 +140,7 @@ sources:
 - [Thermodrake](../creatures/thermodrake.md) (RT)
 - [Thornmaw](../creatures/thornmaw.md) (RT)
 - [Toxic Dweller](../creatures/toxic-dweller.md) (DW)
+- [Troglodon](../creatures/troglodon.md) (RT)
 - [Tunnel Horror](../creatures/tunnel-horror.md) (RT)
 - [Twilight Stalker](../creatures/twilight-stalker.md) (DH1)
 - [Ucernox](../creatures/ucernox.md) (OW)

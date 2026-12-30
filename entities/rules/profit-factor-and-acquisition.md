@@ -3,7 +3,7 @@ title: "Profit Factor and Acquisition"
 slug: profit-factor-and-acquisition
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -14,6 +14,10 @@ sources:
   - "rt/rt-corerulebook p275"
   - "rt/rt-corerulebook p276"
   - "rt/rt-corerulebook p277"
+  - "rt/rt-intothestorm p222"
+  - "rt/rt-intothestorm p223"
+  - "rt/rt-intothestorm p224"
+  - "rt/rt-intothestorm p225"
   - "rt/rt-errata-v-1-4-hq p7"
   - "rt/rt-errata-v-1-4-hq p13"
 ---
@@ -263,3 +267,84 @@ Scale is not always appropriate for all acquisitions, especially those that are 
 **Example:** Lady Fane is seeking to gain the favour of one of the High Houses of Scintilla. Approaching representatives of the house with her own representatives, she begins a delicate social dance in an attempt to win favour. Lady Fane’s Profit Factor is 60, while that of the noble house she seeks to influence is 80. Making an Opposed Test, she rolls against her Profit Factor and gets a 37, beating it by 23. Meanwhile, the GM rolls for the noble house, getting a 69, beating its value by 11. This means that Lady Fane has scored two degrees of success compared to the noble house’s one degree of success—thus winning the Opposed Test by one degree and gaining a +5 on Interaction Skill Tests for the remainder of her immediate business with the house.
 
 _Source: RT Core Rulebook, p. 271–277_
+
+### Expanded Acquisition Rules (RT)
+
+As befits the spirit of a Rogue Trader game, Explorers are commonly the holders of incredible amounts of wealth and power, and are constantly looking for ways to acquire more. As stated in ROGUE TRADER page 270, this wealth isn’t simply hard currency, although there is plenty of that. A Rogue Trader’s wealth, and that of his select officers, also comes from his ship, residuals from trade routes, standing in Imperial society, investments on a hundred worlds, and countless other sources. This seemingly endless supply of wealth tends to engender a rather imprudent attitude among Explorers, wherein they take Profit Factor for granted. They get to believing that every problem can be solved by throwing money at it, and that everything is theirs for the asking, or the taking. The expanded Acquisition rules presented here are designed as a way for Game Masters to help curb this by applying consequences to an Explorers’ tendency toward unbridled spending. This spending can put undue strain on their finances and reputation, as well as attract the attention of thieves, con-men and other undesirables.
+
+While it’s true that one has to spend money to make money, and that all influence ultimately flows from wealth, it’s always a dangerous thing to take one’s wealth for granted. Assuming that the Thrones or the influence or the favours will be there every time all the time has been the death of more than one over-confident Rogue Trader. Amongst the labyrinthine Imperial bureaucracy and decentralised and sometimes incompatible banking systems of interstellar commerce, sometimes a Rogue Trader’s access to his wealth can be inconsistent. Lines of credit can suddenly dry up, contacts disappear, banking houses go bankrupt, investments fail, liens can be put on resources or one can find his wealth several star systems away with no means of reaching it. Commonplace mishaps like these should, and often do, make Rogue Traders and their companions careful with their money. They see money, power and influence as a strategic resource to be carefully husbanded and used in such a way that it is always there and provides the maximum benefit. Those that don’t, those who take it for granted and don’t pay their wealth the attention it deserves, can easily end up debt-ridden, confined to an enforcers’ gaol, pressed into servitude, or worse.
+
+The following rules for Acquisitions and Profit Factor do change and elaborate the Acquisition Rules. The GM should make it clear to the players that he intends to use these rules before a game begins.
+
+### Making Multiple Acquisition Tests (RT)
+
+The most common way that young or imprudent Rogue Traders abuse their wealth is by spending it wildly and without regard to the consequences. While it is true that keeping up appearances—looking and acting the part of a dashing, well-heeled intergalactic tradesman in charge of a powerful shipping concern—is an important part of being that dashing, well-heeled intergalactic tradesman, keeping things in perspective is also important. Not every trading ship needs gold-plated macrobatteries, and not every retinue needs to be dressed in the finest fabrics and rarest armour.
+
+Acquisition Tests aren’t used for typical day-to-day purchases, such as a meal or glass of amasec. Instead, they should be used for fine weapons, rare items, or equipping dozens or hundreds of men. The complication arises when too many Acquisition Tests are made in a single game session, and “buying stuff ” takes the place of exploring and good roleplaying. To help remedy this situation, Game Masters have the option of imposing a series of modifiers to multiple Acquisition tests made in the same session or night of gaming. These modifiers reflect the strain put on the Explorers’ Profit Factor from these massive outlays of wealth, and are outlined in Table 7–8: Multiple Acquisition Test Modifiers. Once a player makes an Acquisition Test in a session (successful or not), every subsequent test by that player has a cumulative –10 modifier. This is on top of any modifiers already applied for an item or service’s availability, quality and scale.
+
+**Table 7–8: Multiple Acquisition Test Modifiers**
+
+| Number of Tests | Penalty | Possibility of Attracting Unwanted Attention |
+|---|---|---|
+| 1 | –0 | 0% |
+| 2 | –10 | 10% |
+| 3 | –20 | 20% |
+| 4 | –30 | 30% |
+| 5 | –40 | 40% |
+| 6 | –50 | 50% |
+| 7 | –60 | 60% |
+
+An additional optional rule the GM can introduce is: if a player ever fails an Acquisition Test by more than five degrees, the player must roll on Table 9–41: Misfortunes to see if his reckless spending has permanently crippled his resources.
+
+The Game Master should have a good explanation for why the funds are unavailable. For example, a credit line has dried up, Grox Futures are collapsing, or communications with the money house are currently down. Aside from being potentially embarrassing for everyone involved, a complication such as this could be a good opening for a side adventure or random encounter.
+
+**Example:** Lidiah is buying expensive new systems for upgrading the Litvyak. Eventually, with enough cumulative use penalties to give her a –50 modifier, her effective Profit Factor after this and all other modifiers are tallied is 0 before rolling, an automatic failure. She has put entirely too much strain on her Profit Factor, and the Game Master decides that the bank whose promissory notes Lidiah is paying with has collapsed, and her notes are worthless. With a condescending tone, the shipwright informs her in front of her officers that he cannot accept this payment, but would be more than happy to accept another form of payment if she happens to have one. She does not, as she doesn’t have access to much of her wealth in this system, and is turned out of the shipwright’s office empty-handed—an embarrassing situation, indeed.
+
+#### Location, Influence and Availability (RT)
+
+Although nearly anything can be had for the right price in the Imperium, the availability of goods and services can vary wildly depending on where the Explorers are located in the galaxy. The game Master should feel free to impose further modifiers on the player’s Acquisition Tests that reflect the chances of finding a given item, service or hireling in a specific location. For example, finding a crate of demolition charges on a Feudal world should be next to impossible, but finding an extremely finely-crafted blade weapon should be as easy as walking into the nearest smithy.
+
+### Attracting Unwanted Attention (RT)
+
+When a player throws Profit Factor around, people are going to notice. Often times this attention is harmless, even desired. Rogue Traders and their select officers like others to see them play the high roller. These kinds of conspicuous displays of wealth give them an aura of power and authority which can come in extremely handy in all manner of social and business interactions. Many negotiations have concluded before they really started due to a Rogue Trader’s reputation preceding him, and doors are always open to a wealthy ship captain known to be free with his Thrones and favours. When this sort of free- wheeling lifestyle works against the Explorers however, is when it attracts the attention of less savoury individuals.
+
+People are attracted to the rich and powerful as moths are to flame, and this has never been more true than in the Imperium. In a society run on bribes, kick-backs and favours, and where the line between the haves and the have-nots is so distinct as in the Imperium of Man, there are countless ways to attract unwanted attention to oneself when spending money. Everyone from beggars, small-time hustlers, pick pockets and donation seekers, to petty warlords, crooked members of the Administratum, pirates, and gangsters would be more than willing to relieve an unwary Rogue Trader of his wealth, his ship, or even his life.
+
+Similar to the increasing penalties to Acquisition Tests for their overuse in a session, there’s also an ever increasing chance of attracting unwanted attention. Every time a player makes more than one Acquisition Test in a game session, there’s a chance they’ll attract the attention of someone powerful or cunning enough to separate them from their money. Once the Acquisition Test is made and penalties for multiple use added, the Game Master then rolls on Table 7–8: Multiple Acquisition Test Modifiers to see if anyone takes an interest in the Explorers. If the Explorers have attracted attention, the Game Master is encouraged to create some problem, either by creating some complications related to the Explorers’ current Endeavour, or by rolling on Table 7–9: Unwanted Attention.
+
+**Table 7–9: Unwanted Attention**
+
+| Roll | Attention Attracted |
+|---|---|
+| 01–10 | A pickpocket hits one of the Explorers and he loses any one item carried on his person. (Game Master’s Choice) The player can make a Difficult Scrutiny Test to catch the thief. |
+| 11–20 | The Explorers’ lodgings have been burgled. The rooms are tossed and their belongings are strewn around as if someone was searching for something. Anything of value in the room that the Explorers did not conceal well is gone. They may be able to recover their stolen goods at the Game Master’s discretion and with some good roleplaying. |
+| 21–30 | An extremely skilled confidence man or grifter has set his sights on the Explorers offering some sort of plausible-sounding but ultimately phoney deal. He could be a lone wolf operating for his own benefit, or a representative of a larger criminal organisation. |
+| 31–40 | The Explorers are attacked in the street by a gang of cutthroats intent on taking their weapons, armour, folding money and any other items of value they may be carrying. The Game Master should make sure that this encounter is relatively challenging for the Explorers. |
+| 41–50 | A minor clerk at a banking house that the Explorers frequent has decided that they have enough money and would never miss just a little bit. The clerk has begun skimming money from the Explorers’ accounts and hiding the funds in a number of blind accounts. This will cause a –10 penalty on any Acquisition Tests using Profit Factor drawn from this source. It is up to the Game Master to determine when this happens, and when to apply the penalty. |
+| 51–60 | A local criminal organisation believes that the Explorers are moving in on their operations and will take the proper actions to see that this doesn’t happen. |
+| 61–70 | The Port Master of the station or shipyard where the Explorers have put in has impounded their ship for being delinquent on a number of suspicious and previously unknown “Berthing Fees.” Numerous bribes will have to be paid before the Explorers can leave. |
+| 71–80 | The Explorers have attracted the attention of a ring of ship thieves. These are extremely dangerous pirates with years of experience, and will go to great lengths to relieve the Explorers of their ship. It is up to the Game Master to determine how and where these pirates will make their move on the Explorers. |
+| 81–90 | Purposefully or not, the Explorers have set themselves at odds with a rival trading dynasty. The Explorers may have underbid them on a lucrative contract or pressed thousands of their merchant ship’s voidmen from the taverns and bawdy houses of Port Wander. However it happened, these powerful new rivals will stop at nothing to put the Rogue Trader and his people into the poor house. |
+| 91–00 | A powerful member of the Administratum, Inquisition, or local military or government sets their sights on the Explorers’ wealth. They will demand bribes and free services, and threaten very real consequences if the Explorers don’t go along with what they want. |
+
+**Example:** Litvyak has put in at Port Wander and Yuriy, the ship’s Executive Officer, is acquiring fresh stores for the ship. They spend the afternoon arranging for ammunition, provisions and other consumables to be delivered to the ship, as well as paying a number of bribes and maintaining contacts along the way. All told, Yuriy makes five Acquisition Tests and word starts to get around that there’s a flash bunch of coves from a Rogue Trader ship spending a lot of money around the docks. The GM has rolled to see if he attracts notice after each test, but after his fifth Acquisition Test, where he spends a couple of hours successfully haggling for a dry-dock bay and some repair crews, the GM rolls again. Since this is Yuriy’s fifth Acquisition Test of the session, there’s a 40% chance of someone taking notice of him. The GM rolls a 35, and sure enough, someone has his eyes on the Void-master. Since the Game Master doesn’t have any particular mishap in mind for Yuriy, he rolls on Table 7–9: Unwanted Attention and gets a result of 33, indicating a group of cutthroats will be visiting Yuriy to relieve them of their weapons, armour and valuables. As the officers conclude their business and head back to the ship to report, half a dozen thugs slip out of an alley and follow them.
+
+### Using Profit Factor (RT)
+
+The following are several rules to use Profit Factor to accomplish different activities.
+
+#### Cost is No Object (RT)
+
+There are times when a Rogue Trader simply must have something. Whether it’s emergency repairs to his ship, a rare and wondrous artefact at an auction or purchasing all of a certain commodity in a system to stymie rival traders, sometimes a Trader must stretch his wealth quite thin indeed to get what he wants. In a situation where a player doesn’t have the luxury of waiting, haggling or being outbid, he can permanently burn Profit Factor to ensure that he is successful on an Acquisition Test. For every one point of Profit Factor burned, a player receives +10 to his Acquisition test. Unlike overstretching your Profit Factor for an Upkeep Test, where the loss is temporary and exists until the player unloads, downgrades or downsizes an acquisition, Profit Factor used to ensure success is gone permanently. This permanent loss could be explained in a number of ways, from the selling off of investments to calling in favours, and reflects an outlay of wealth and influence so great that it reduces a player’s purchasing power until he can find new sources of income.
+
+**Example:** Lidiah limps her ship Litvyak back to Port Wander after a tangle with an Ork raiding ship. Holed in numerous places, leaking fuel and oxygen, half-blind and with thousands of crewmen dead, the Litvyak is in terribly sorry shape and looking at least six months in dry dock to complete repairs. This is completely unacceptable to Lidiah, as it means the almost certain loss of two lucrative trade routes to a rival Rogue Trader. She decided that Cost is No Object in ensuring that her ship gets into and out of dry dock in record time so as not to lose a single Throne from her threatened trade routes. Lidiah permanently burns five points of Profit Factor for a +50 modifier to her Acquisition Test to acquire repair services, resupply and new crew members. Thrones are spread liberally around, favours called in, heads broken and press gangs run day and night to get the Litvyak back on her feet. Lidiah succeeds on her Acquisition Test with a number of degrees of success, and within two months the Litvyak is back in the spacelanes, good as new and with a full complement.
+
+#### Influence, Reputation, and Location (RT)
+
+Influence and Reputation are just as important to a Rogue Trader as are his ship and lucky side arm. Indeed, these are large parts of what make up his Profit Factor. Aside from the raw currency, investments and other such things, a Rogue Trader’s reputation and his ability to leverage both money and reputation into influence is what allows him to get ahead in the cut throat world of pan-galactic commerce. What happens when a Rogue Trader is outside of his usual sphere of operations, though? With as vast as the Imperium is, a player simply cannot expect to be recognised everywhere he goes. When operating in dark and heathen corners of the Galaxy where the light of the God-Emperor has only recently reached, or perhaps not reached at all, how often can a Rogue Trader expect to hear the correct answer to the question, “Do you know who I am?”
+
+When operating outside of their usual territory, Game Masters should consider adding negative modifiers to Explorers’ Influence tests. This could reflect the fact that the Rogue Trader is a newcomer on the galactic scene and word of his exploits hasn’t spread all that far, or that the part of space he’s operating in is so isolated and backwards that the inhabitants continually ask the Explorers for news of the wider Imperium. Whatever the case, the Explorers will be unable to use their Profit Factor to make friends and influence people as easily as they could in, say, Port Wander. Modifiers between –10 and –30 should be sufficient, but as always the amount of the modifier and when it’s applied is solely up to the Game Master.
+
+**Example:** Lidiah has made contact with an isolated world in the Calixis Sector that happens to be home to a rare breed of Grox that could fetch quite a bit of money at market. Lidiah and her officers brush and shine their best uniforms, and present themselves to the planet’s governor. Since the planet is so isolated and benighted, the Game Master declares that Lidiah is –30 to any Influence Tests in dealing with the governor and his ministers. She and her officers make a grand entrance to the governor’s audience chamber, broadcasting a palpable air of confidence and importance. Aware of her penalty, Lidiah decides to take the chance and make an Influence Test to give the introductions the proper gravity. She begins her introductions, making sure to linger on her association with her trading dynasty and their storied history, and makes her Influence Test. She rolls poorly, with one level of failure, and notices that the governor is staring into space with a smug, patronising look on his face. He turns to say something to one of his advisors as Lidiah is talking, and when she completes her introductions the governor looks back to her and with a bored tone in his voice asks, “I’m sorry, who did you say you were again?”
+
+_Source: RT Into the Storm, p. 222–225_

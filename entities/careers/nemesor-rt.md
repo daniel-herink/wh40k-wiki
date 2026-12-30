@@ -3,7 +3,7 @@ title: "Nemesor (RT)"
 slug: nemesor-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p39"
   - "rt/rt-fear-and-loathing-1-5-2 p40"
   - "rt/rt-fear-and-loathing-1-5-2 p41"
+  - "rt/rt-fear-and-loathing-1-5-2 p59"
 ---
 
 # Nemesor (RT)
@@ -43,6 +44,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 38_
 **Starting Gear:** Good Quality Staff of Light, Phylactery OR Phase Shifter OR Resurrection Orb
 
 _Source: RT Fear and Loathing 1.5.2, p. 38_
+
+## Special ability
+
+**Predictive Strategist:** At the beginning of an encounter, the Nemesor may make a Challenging (+0) [Tactics](../skills/tactics-skill.md) Test (Pertaining to the situation). If he passes, not only does he grant Hatred of the current enemy to himself and his Royal Court, but he also allows Hatred to apply to Ballistic Skill tests as well.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 59_
 
 ## Characteristic advances
 

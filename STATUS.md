@@ -1,13 +1,13 @@
 # Status
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 What is built, what is open and what comes next. Decisions and page layouts are in docs/PLAN.md; the December 17-18 overnight log is docs/OVERNIGHT.md.
 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 5977 pages in entities/. Lint: 5977 pages checked, 0 problems.
+- 5995 pages in entities/. Lint: 5995 pages checked, 0 problems.
 - Nothing is waiting for the user's review. Vehicles: done (pages, hull pages, rules).
 
 ## Pages
@@ -54,6 +54,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Colonies (RT) | 7, plus an index (entities/colonies/) | build_campaign_rules.py, read_rule_tables.py | Stars of Inequity, chapter III: founding, Characteristics and types, leaders, upgrades, events, outsourcing; with errata |
 | Character creation and advancement | 17, plus an index (entities/character-creation/) | build_character_pages.py, build_chapter_creation.py, read_rule_tables.py | Chapter creation and Trials of the Aspirant (DW, Rites of Battle p. 9-44); the six core rulebooks: creation and advancement per line, names of all lines, Demeanours (DW), Paths of the Dark Gods (BC); with errata; home worlds, careers, archetypes, specialities and elite advances are linked, not repeated |
 | Further DH1 rules | 6 (rules/, character-creation/, gear/) and 12 additions to other pages | build_dh1_rules.py | Contacts and Alter Egos, Resources, the Power of Faith, Relics and Anointed Weapons, Ascended Characters, Poisons; Influence, investigations and passage in space are in rules/ |
+| Further RT rules | 8 (5 in rules/, 2 in starship-rules/, 1 in character-creation/) and 21 additions to other pages | build_rt_rules.py | Social Encounters, Meta and Background Endeavours, Criminal Reputation, Ready-Made Endeavours, Custom Equipment (fan-made), Ship Roles, Dark Eldar Starships, Xenos Characters; wider Acquisition rules, mass combat, sorcery, Astropath and Navigator ship actions, Astropathic Choirs, special abilities of the fan-made careers, two relics that act as ship Components |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |

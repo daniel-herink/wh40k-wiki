@@ -3,7 +3,7 @@ title: "Saurus Scar Veteran (RT)"
 slug: saurus-scar-veteran-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p22"
   - "rt/rt-the-fringe-is-yours p23"
   - "rt/rt-the-fringe-is-yours p24"
+  - "rt/rt-the-fringe-is-yours p52"
 ---
 
 # Saurus Scar Veteran (RT)
@@ -46,6 +47,12 @@ _Source: RT The Fringe is Yours, p. 20_
 **Starting Gear:** Best-Quality Club OR Good Quality Sword OR Common Quality Great Weapon, Good Quality Combat Shield, Common Quality Chainmail.
 
 _Source: RT The Fringe is Yours, p. 20_
+
+## Special ability
+
+**Attuned to the Beast:** The Scar Veteran has an innate ability to ride creatures into battle. The Scar Veteran gains a +10 to [Wrangling](../skills/wrangling-skill.md) tests to tame and break in potential mounts.
+
+_Source: RT The Fringe is Yours (fan), p. 52_
 
 ## Characteristic advances
 

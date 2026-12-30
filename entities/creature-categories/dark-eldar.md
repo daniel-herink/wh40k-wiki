@@ -3,7 +3,7 @@ title: "Dark Eldar"
 slug: dark-eldar
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -26,7 +26,7 @@ sources:
 - [Beastmaster (Dark Eldar)](../creatures/beastmaster-dark-eldar.md) (RT, OW)
 - [Beastmaster Hunter](../creatures/beastmaster-hunter.md) (BC)
 - [Chronos Parasite Engine](../creatures/chronos-parasite-engine.md) (RT, OW)
-- [Clawed Fiend](../creatures/clawed-fiend.md) (RT, RT, OW)
+- [Clawed Fiend](../creatures/clawed-fiend.md) (RT, RT, RT, OW)
 - [Crimson Woe Raider](../creatures/crimson-woe-raider.md) (DH1)
 - [Grotesque](../creatures/grotesque.md) (RT, OW, DH2)
 - [Haemonculus](../creatures/haemonculus.md) (OW, DH2)

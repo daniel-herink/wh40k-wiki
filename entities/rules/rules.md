@@ -36,6 +36,7 @@ sources:
 | [Attacks](attacks.md) | DH1, RT, DW, BC, OW, DH2 | making an attack, hit locations, damage, Righteous Fury and Zealous Hatred, unarmed and two-weapon fighting |
 | [Combat Circumstances](combat-circumstances.md) | DH1, RT, DW, BC, OW, DH2 | cover, range, size, darkness, pinning, weapon jams |
 | [Weapon Classes and Profiles](weapon-profiles.md) | DH1, RT, DW, BC, OW, DH2 | what the columns of the weapon tables mean, and the rules of each weapon class |
+| [Custom Equipment (Fan-Made)](custom-equipment-fan.md) | RT | creating drones, weapons, armour, force fields and vehicles |
 | [Critical Damage](critical-damage.md) | DH1, RT, DW, BC, OW, DH2 | the critical effect tables: energy, explosive, impact and rending |
 | [Injury and Healing](injury-and-healing.md) | DH1, RT, DW, BC, OW, DH2 | damage, fatigue, conditions, fire, falling, suffocation, healing |
 | [Hordes](hordes.md) | DW, BC | large groups of enemies |
@@ -48,6 +49,7 @@ sources:
 | Page | Game lines | Contents |
 |---|---|---|
 | [Interaction](interaction.md) | DW, BC, DH2 | Interaction Skills, disposition, personalities |
+| [Social Encounters](social-encounters.md) | RT | Interaction and Lore Skills in social situations, dispositions, Interaction Challenges |
 | [Social Conflict](social-conflict.md) | BC | opposition, rounds, Overawe, several participants, crowds |
 | [Seduction](seduction.md) | BC | Seduction Tests, when to use them, seducing fellow Heretics |
 | [Exploration and Investigation](exploration-and-investigation.md) | DH1, RT, BC, DH2 | Exploration Challenges, investigations, clues and leads |
@@ -67,6 +69,7 @@ sources:
 |---|---|---|
 | [Influence and Subtlety](influence-and-subtlety.md) | DH1, DH2 | Influence, requisitioning and the Rosette, Talents of Influence (DH1); gaining, losing and using Influence and Subtlety (DH2) |
 | [Infamy](infamy.md) | BC | Infamy Points, obtaining items and services, hordes of followers |
+| [Criminal Reputation](criminal-reputation.md) | RT | five reputations and their Achievement Points, consequences of crimes, wanted criminals and Acquisition |
 | [Profit Factor and Acquisition](profit-factor-and-acquisition.md) | RT | Profit Factor, Acquisition and Upkeep Tests, Influence |
 | [Requisition](requisition.md) | DW, DH2 | Requisition and Renown (DW); availability, craftsmanship, damaged items and the Requisition test (DH2) |
 | [Logistics](logistics.md) | OW | Logistics Rating and Tests |
@@ -78,6 +81,8 @@ sources:
 |---|---|---|
 | [Missions](missions.md) | DW | briefings, oaths, objectives, complications, Requisition, Renown and other rewards |
 | [Endeavours](endeavours.md) | RT | Endeavours, Achievement Points and Misfortunes |
+| [Meta and Background Endeavours](background-endeavours.md) | RT | Endeavours that span a campaign; Endeavours left to subordinates |
+| [Ready-Made Endeavours](ready-made-endeavours.md) | RT | a Meta Endeavour, criminal Endeavours, Endeavours and components for factions of the Expanse, Labours of Faith |
 | [Compacts](compacts.md) | BC | preparing, executing and completing a Compact; objectives, complications, rewards |
 
 ## Faith

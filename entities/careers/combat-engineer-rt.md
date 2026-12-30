@@ -3,7 +3,7 @@ title: "Combat Engineer (RT)"
 slug: combat-engineer-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p21"
   - "rt/rt-fear-and-loathing-1-5-2 p22"
   - "rt/rt-fear-and-loathing-1-5-2 p23"
+  - "rt/rt-fear-and-loathing-1-5-2 p59"
 ---
 
 # Combat Engineer (RT)
@@ -50,6 +51,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 19_
 **Starting Gear:** Tau Recon Armor, Graviton Data Codec, Good Quality Wal’Ther PPK, Drone Slot (1), DX-4 Technical Drone Note: If an Engineer takes a Certification talent, that gear immediately becomes part of her standard Gear. Note: An Engineer may buy as many drones as she wants, but can field only as many as she has Drone Slots. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
 
 _Source: RT Fear and Loathing 1.5.2, p. 19_
+
+## Special ability
+
+**Drone Controller:** The bearer of a drone controller may control as many drones as she has slots for. In addition, the drones use the bearer’s Ballistic Skill for the purposes of all shooting. The Drone Controller grants the bearer’s drones their own two half actions (in addition to the drone’s normal Reaction), separate from the bearer. These may be Move Actions, Full Actions, etc, with the limitation that a maximum of two Attack actions may be performed between the bearer and their drones (for example, the bearer and one drone, or two drones). These actions are determined by the owner with a Free Action (which may be verbal, tapped into dataslate, etc).
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 59_
 
 ## Characteristic advances
 

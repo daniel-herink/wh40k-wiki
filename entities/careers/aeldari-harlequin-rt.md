@@ -3,7 +3,7 @@ title: "Aeldari Harlequin (RT)"
 slug: aeldari-harlequin-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p12"
   - "rt/rt-the-fringe-is-yours p13"
   - "rt/rt-the-fringe-is-yours p14"
+  - "rt/rt-the-fringe-is-yours p52"
 ---
 
 # Aeldari Harlequin (RT)
@@ -44,6 +45,12 @@ _Source: RT The Fringe is Yours, p. 10_
 **Starting Gear:** Holo-suit, Flip Belt, [Best Craftsmanship](../qualities/craftsmanship.md) Shuriken Pistol or common quality Fusion Pistol, Best Craftsmanship Mono-Sword or Common Quality Harlequin’s Kiss, 2 Aeldari Plasma Grenades, 2 Haywire Grenades, 2 Tanglefoot Grenades
 
 _Source: RT The Fringe is Yours, p. 10_
+
+## Special ability
+
+**Luck of the Laughing God:** The Harlequin gains a number of Luck rerolls equal to half their Rank, rounded down. These Luck rerolls may be used to reroll failed Characteristic tests, Skill tests, or Damage rolls, the second result standing in all cases. Used Luck rerolls refresh at the completion of a mission.
+
+_Source: RT The Fringe is Yours (fan), p. 52_
 
 ## Characteristic advances
 

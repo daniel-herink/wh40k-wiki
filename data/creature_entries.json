@@ -32629,6 +32629,100 @@
    "kind": "creature",
    "stop": "Conclusion and Final Notes",
    "split": true
+  },
+  {
+   "title": "Clawed Fiend",
+   "book": "rt-the-fringe-is-yours",
+   "page": 114,
+   "start": "DONORIAN CLAWED FIEND",
+   "profile": "Clawed Fiend",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "stop": "KHYMERAE"
+  },
+  {
+   "title": "Cold One",
+   "book": "rt-the-fringe-is-yours",
+   "page": 115,
+   "start": "COLD ONE",
+   "profile": "Cold One",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "CARNOSAUR"
+  },
+  {
+   "title": "Troglodon",
+   "book": "rt-the-fringe-is-yours",
+   "page": 116,
+   "start": "TROGLODON",
+   "profile": "Troglodon",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "CARP"
+  },
+  {
+   "title": "Vorax-class Battle Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 118,
+   "start": "VORAX-CLASS BATTLE AUTOMATA",
+   "profile": "Vorax",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Castellax-class Battle Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 118,
+   "start": "CASTELLAX-CLASS BATTLE AUTOMATA",
+   "profile": "Castellax",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Domitar-class Battle Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 118,
+   "start": "DOMITAR-CLASS BATTLE AUTOMATA",
+   "profile": "Domitar",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Arlatax-class Battle Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 119,
+   "start": "ARLATAX-CLASS BATTLE AUTOMATA",
+   "profile": "Arlatax",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Thanatar-class Siege Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 119,
+   "start": "THANATAR-CLASS SIEGE AUTOMATA",
+   "profile": "Thanatar",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Scyllax-class Guardian Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 120,
+   "start": "SCYLLAX-CLASS GUARDIAN AUTOMATA",
+   "profile": "Scyllax",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Vultarax-class Stratos Automata",
+   "book": "rt-the-fringe-is-yours",
+   "page": 120,
+   "start": "VULTARAX-CLASS STRATOS AUTOMATA",
+   "profile": "Vultarax",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "stop": "BATTLE AUTOMATA WEAPONRY"
   }
  ],
  "maxims": [

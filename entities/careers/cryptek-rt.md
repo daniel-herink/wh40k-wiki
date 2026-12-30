@@ -3,7 +3,7 @@ title: "Cryptek (RT)"
 slug: cryptek-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p43"
   - "rt/rt-fear-and-loathing-1-5-2 p44"
   - "rt/rt-fear-and-loathing-1-5-2 p45"
+  - "rt/rt-fear-and-loathing-1-5-2 p60"
 ---
 
 # Cryptek (RT)
@@ -49,6 +50,50 @@ _Source: RT Fear and Loathing 1.5.2, p. 42_
 **Starting Gear:** Good Quality Staff of Light, Aetheroscope
 
 _Source: RT Fear and Loathing 1.5.2, p. 42_
+
+## Special ability
+
+**Technosorcery:** At Chargen, a Cryptek must select which Conclave he belongs to. This will grant him certain bonuses, as detailed below. Note that when the Cryptek buys access to a second conclave, he will NOT gain the bonuses below.
+
+**Harbinger of Transmogrification:**
+
+**Characteristics:** +10 T, +5 Per, -5 BS
+
+**Skill:** [Chem Use](../skills/chem-use-skill.md)
+
+**Harbinger of the Storm:**
+
+**Characteristics:** +10 S, +5 Ag, -5 WS
+
+**Skill:** [Intimidate](../skills/intimidate-skill.md)
+
+**Harbinger of Eternity:**
+
+**Characteristics:** +10 Per, +5 Int, -5 Ag
+
+**Talent:** Foresight
+
+**Harbinger of Destruction:**
+
+**Characteristics:** +10 BS, +5 WS, -5 WP
+
+**Skill:** [Demolition](../skills/demolition-skill.md)
+
+**Harbinger of Despair:**
+
+**Characteristics:** +10 WP, +5 Per, -5 Fel
+
+**Trait:** Fear (2)
+
+**Harbinger of Harmonization:**
+
+**Characteristics:** +10 WP, +5 Fel, -5 S
+
+**Skill:** [Perform](../skills/performer-skill.md) (Any Instrument) as a WP based skill
+
+**Special:** Access to Perform +10 at Rank 2 and Perform +20 at Rank 4
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 60_
 
 ## Characteristic advances
 

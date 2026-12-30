@@ -3,7 +3,7 @@ title: "Creatures"
 slug: creatures
 type: index
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [bc, dh1, dh2, dw, ow, rt]
 tags: [creature, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
@@ -76,6 +76,7 @@ sources:
   - "rt/rt-lure-of-the-expanse-traitor-s-nexus"
   - "rt/rt-shedding-light"
   - "rt/rt-stars-of-inequity"
+  - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-thegamemasterskit-sourcebook"
@@ -98,6 +99,7 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 |---|---|---|---|---|---|
 | [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
 | [Clawed Fiend](clawed-fiend.md) | RT | — | 38 | 5/10/15/30 | RT The Soul Reaver, p. 135 |
+| [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Fringe is Yours (fan), p. 114 |
 | [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Soul Reaver, p. 135 |
@@ -293,6 +295,8 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Urvogel](urvogel.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19 |
 | [Vapour Rat](vapour-rat.md) | DH1 | — | 3 | 4/8/12/24 | DH1 Edge of Darkness, p. 42 |
 | [Kalf Sand Devil](kalf-sand-devil.md) | DH1 | Xenos Minima | 7 | 1/2/3/6 | DH1 Game Master's Kit, p. 30 |
+| [Cold One](cold-one.md) | RT | — | 20 | 8/16/24/48 | RT The Fringe is Yours (fan), p. 115 |
+| [Troglodon](troglodon.md) | RT | — | 60 | 4/8/12/24 | RT The Fringe is Yours (fan), p. 116 |
 | [Glassteed](glassteed.md) | DH2 | Troop, 3 | 12 | 8/16/24/48 | DH2 Core Rulebook, p. 191 |
 | [Corpse Crawler](corpse-crawler.md) | DH2 | Troop, 5 | 8 | 3/6/9/18 | DH2 Core Rulebook, p. 401 |
 | [Skargaul](skargaul.md) | DH2 | Elite, 8 | 8 | 4/8/12/24 | DH2 Core Rulebook, p. 402 |
@@ -766,6 +770,13 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Logician Agent](logician-agent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 42 |
 | [Homonculite](homonculite.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Edge of Darkness, p. 45 |
 | [Body Snatcher](body-snatcher.md) | DH1 | — | 14 | 2/2/6/– | DH1 Edge of Darkness, p. 45 |
+| [Vorax-class Battle Automata](vorax-class-battle-automata.md) | RT | — | 30 | 6/12/18/36 | RT The Fringe is Yours (fan), p. 118 |
+| [Castellax-class Battle Automata](castellax-class-battle-automata.md) | RT | — | 40 | 5/10/15/30 | RT The Fringe is Yours (fan), p. 118 |
+| [Domitar-class Battle Automata](domitar-class-battle-automata.md) | RT | — | 45 | 6/12/18/36 | RT The Fringe is Yours (fan), p. 118 |
+| [Arlatax-class Battle Automata](arlatax-class-battle-automata.md) | RT | — | 45 | 6/12/18/36 | RT The Fringe is Yours (fan), p. 119 |
+| [Thanatar-class Siege Automata](thanatar-class-siege-automata.md) | RT | — | 50 | 5/10/15/30 | RT The Fringe is Yours (fan), p. 119 |
+| [Scyllax-class Guardian Automata](scyllax-class-guardian-automata.md) | RT | — | 20 | 4/8/12/24 | RT The Fringe is Yours (fan), p. 120 |
+| [Vultarax-class Stratos Automata](vultarax-class-stratos-automata.md) | RT | — | 45 | 15/30/45/60 | RT The Fringe is Yours (fan), p. 120 |
 
 ## Other xenos
 

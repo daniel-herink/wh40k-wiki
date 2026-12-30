@@ -18,13 +18,13 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [General Rules](rules/rules.md) | 35 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
+| [General Rules](rules/rules.md) | 40 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
 | [Psychic Rules](psychic-rules/psychic-rules.md) | 8 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
 | [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
 | [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |
 | [Vehicle Rules](vehicle-rules/) | 2 | driving, vehicle combat, vehicle traits |
-| [Starship Rules](starship-rules/starship-rules.md) | 15 | starship combat, crew, building a ship |
+| [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
 | [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
 
@@ -32,7 +32,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Character Creation and Advancement](character-creation/character-creation.md) | 18 | creation and advancement of all lines, names, Chapters, ascended characters |
+| [Character Creation and Advancement](character-creation/character-creation.md) | 19 | creation and advancement of all lines, names, Chapters, ascended characters |
 | [Home Worlds](home-worlds/) | 35 | where characters come from |
 | [Backgrounds](backgrounds/backgrounds.md) | 13 | backgrounds (DH2) |
 | [Roles](roles/roles.md) | 12 | roles (DH2) |
@@ -90,7 +90,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Creatures](creatures/creatures.md) | 1002 | every creature |
+| [Creatures](creatures/creatures.md) | 1011 | every creature |
 | [Creature Categories](creature-categories/) | 30 | creatures by kind |
 | [Named Characters](npcs/npcs.md) | 482 | named characters with a profile |
 

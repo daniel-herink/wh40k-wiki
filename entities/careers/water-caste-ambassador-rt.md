@@ -3,7 +3,7 @@ title: "Water Caste Ambassador (RT)"
 slug: water-caste-ambassador-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p49"
   - "rt/rt-the-fringe-is-yours p50"
   - "rt/rt-the-fringe-is-yours p51"
+  - "rt/rt-the-fringe-is-yours p52"
 ---
 
 # Water Caste Ambassador (RT)
@@ -42,6 +43,12 @@ _Source: RT The Fringe is Yours, p. 47_
 **Starting Gear:** T’au Recon Armor, Good Quality Pulse Pistol, Autoquill, Dataslate, Chrono, DX-1 Translator Drone NOTE: A Water Caste Ambassador may field a maximum of ONE drone during missions.
 
 _Source: RT The Fringe is Yours, p. 47_
+
+## Special ability
+
+**Persuasion and Diplomacy:** The Water Caste can break down the willpower and resistance of his targets over many long hours of negotiation. The Water Caste Ambassador gains a +10 bonus to Fellowship-based tests against targets he has successfully interacted with in the past.
+
+_Source: RT The Fringe is Yours (fan), p. 52_
 
 ## Characteristic advances
 

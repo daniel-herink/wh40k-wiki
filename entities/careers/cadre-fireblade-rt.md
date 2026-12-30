@@ -3,7 +3,7 @@ title: "Cadre Fireblade (RT)"
 slug: cadre-fireblade-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p11"
   - "rt/rt-fear-and-loathing-1-5-2 p12"
   - "rt/rt-fear-and-loathing-1-5-2 p13"
+  - "rt/rt-fear-and-loathing-1-5-2 p59"
 ---
 
 # Cadre Fireblade (RT)
@@ -48,6 +49,20 @@ _Source: RT Fear and Loathing 1.5.2, p. 9_
 **Starting Gear:** Common Quality Tau Combat Armor, Graviton Data Codec, [Good Craftsmanship](../qualities/craftsmanship.md) Wal’Ther PPK, Common Craftsmanship Pulse Rifle, Photon Grenade x3 Note: If a Fireblade takes a Certification talent, that gear immediately becomes part of his standard Gear. Note: A Fireblade may field a maximum of ONE Drone.
 
 _Source: RT Fear and Loathing 1.5.2, p. 9_
+
+## Special ability
+
+**Shas’nel Commander:** Gain access to Sweeping Orders. All Orders are cast with a Challenging (+0) [Command](../skills/command-skill.md) Test. The Cadre Fireblade begins with one Order of his choice, and may buy more according to his career path. Only one Free Action Order may be cast per round. A Reaction Order CAN be cast the same round as a Free Action Order. Orders CAN be transmitted through micro-bead or vox. Orders from multiple sources over-write each other (only one order may be active at a time).
+
+**Volley Fire (Free):** The Fireblade and his team may immediately each make a single-shot ranged attack at a target of their choice with their currently equipped weapon. This attack may be taken even if the team member has already attacked or has yet to attack.
+
+**Supporting Fire (Reaction):** If a member of the Fireblade’s team is the target of a charge (or some dumb fucker tries to be cute and WALK into melee), The Fireblade and his team may take the [Suppressing Fire](../rules/combat-actions.md#combat-actions-table-rt) action as a Free Action at the charging enemy. If a team member cannot use the Suppressing Fire action (single shot weapon, for instance) they may make a Standard single shot attack at a -20 penalty.
+
+**Cover Fire (Free):** Casting this Order allows the Fireblade and his team to take a free Full Move after firing a Full / Semi Auto Burst. All normal restrictions for movement apply.
+
+**Focus Fire (Free):** Until the beginning of the Fireblade’s next turn, all ranged attacks deal an additional +4 Damage.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 59_
 
 ## Characteristic advances
 

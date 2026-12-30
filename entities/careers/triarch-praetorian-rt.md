@@ -3,7 +3,7 @@ title: "Triarch Praetorian (RT)"
 slug: triarch-praetorian-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p55"
   - "rt/rt-fear-and-loathing-1-5-2 p56"
   - "rt/rt-fear-and-loathing-1-5-2 p57"
+  - "rt/rt-fear-and-loathing-1-5-2 p60"
 ---
 
 # Triarch Praetorian (RT)
@@ -47,6 +48,12 @@ _Source: RT Fear and Loathing 1.5.2, p. 54_
 **Starting Gear:** Good Quality Rod of Covenant, Gravity Displacement Pack
 
 _Source: RT Fear and Loathing 1.5.2, p. 54_
+
+## Special ability
+
+**Fire of the Heavens:** At the beginning of an encounter, the Triarch Praetorian may make a Challenging (+0) Intelligence Test. If he passes, he may select one ranged weapon in the Royal Court. If it is a personal weapon, it gains tearing. If the weapon already has Tearing, it gains Proven (Int Bonus). If it is a vehicle weapon, it gains an extra 1d10 damage and auto-confirms Fury.
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 60_
 
 ## Characteristic advances
 

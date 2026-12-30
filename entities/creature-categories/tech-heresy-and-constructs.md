@@ -3,7 +3,7 @@ title: "Tech-heresy and constructs"
 slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -18,17 +18,20 @@ sources:
 - [Apostate Mechanicus](../creatures/apostate-mechanicus.md) (DW)
 - [Arch-Heretek](../creatures/arch-heretek.md) (DH1)
 - [Archivid](../creatures/archivid.md) (DH1)
+- [Arlatax-class Battle Automata](../creatures/arlatax-class-battle-automata.md) (RT)
 - [Ashen Tear Assassin](../creatures/ashen-tear-assassin.md) (DH1)
 - [Beast House Murder Gholam](../creatures/beast-house-murder-gholam.md) (DH1)
 - [Body Snatcher](../creatures/body-snatcher.md) (DH1)
 - [Bronze Malifect](../creatures/bronze-malifect.md) (DH1, DH1)
 - [Caste Necrosis Tech-Priest](../creatures/caste-necrosis-tech-priest.md) (DH1)
+- [Castellax-class Battle Automata](../creatures/castellax-class-battle-automata.md) (RT)
 - [Chaos Heretek](../creatures/chaos-heretek.md) (RT)
 - [Chrono-gladiator](../creatures/chrono-gladiator.md) (RT)
 - [Corrupt Skitarii](../creatures/corrupt-skitarii.md) (DW)
 - [Corrupted Skitarii Tribune](../creatures/corrupted-skitarii-tribune.md) (DW)
 - [Dark Cherub](../creatures/dark-cherub.md) (RT)
 - [Defence Turret](../creatures/defence-turret.md) (DH1)
+- [Domitar-class Battle Automata](../creatures/domitar-class-battle-automata.md) (RT)
 - [Dreaming Dead](../creatures/dreaming-dead.md) (DH1)
 - [Expunged](../creatures/expunged.md) (DH1)
 - [False-Man of Nomen Ryne](../creatures/false-man-of-nomen-ryne.md) (DH1)
@@ -51,6 +54,7 @@ sources:
 - [Samech Praetorian](../creatures/samech-praetorian.md) (DW)
 - [Samech Redemption Servitor](../creatures/samech-redemption-servitor.md) (DW)
 - [Schismatical Convert](../creatures/schismatical-convert.md) (DH1)
+- [Scyllax-class Guardian Automata](../creatures/scyllax-class-guardian-automata.md) (RT)
 - [Secretive Magos](../creatures/secretive-magos.md) (RT)
 - [Seedworld Custodian Construct](../creatures/seedworld-custodian-construct.md) (DH1)
 - [Service Tender](../creatures/service-tender.md) (DH1)
@@ -58,7 +62,10 @@ sources:
 - [Slinnar War Machine](../creatures/slinnar-war-machine.md) (DW)
 - [Spire Slayer](../creatures/spire-slayer.md) (DW)
 - [Tech-Assassin](../creatures/tech-assassin.md) (BC)
+- [Thanatar-class Siege Automata](../creatures/thanatar-class-siege-automata.md) (RT)
 - [Velocireaper](../creatures/velocireaper.md) (BC)
+- [Vorax-class Battle Automata](../creatures/vorax-class-battle-automata.md) (RT)
+- [Vultarax-class Stratos Automata](../creatures/vultarax-class-stratos-automata.md) (RT)
 - [Warp-Animated Statue](../creatures/warp-animated-statue.md) (DW)
 - [Warp-tainted Servitor](../creatures/warp-tainted-servitor.md) (DH1)
 

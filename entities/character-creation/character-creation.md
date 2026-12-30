@@ -20,7 +20,7 @@ sources:
 | Line | Creation | Advancement | More |
 |---|---|---|---|
 | Dark Heresy (1st ed.) | [Character Creation](character-creation-dh1.md) | [Advancement](advancement-dh1.md) | [Ascended Characters](ascended-characters-dh1.md) |
-| Rogue Trader | [Character Creation](character-creation-rt.md) | [Advancement](advancement-rt.md) |  |
+| Rogue Trader | [Character Creation](character-creation-rt.md) | [Advancement](advancement-rt.md) | [Xenos Characters](xenos-characters-rt.md) |
 | Deathwatch | [Character Creation](character-creation-dw.md) | [Advancement](advancement-dw.md) | [Demeanours](demeanours-dw.md), [Chapter Creation](chapter-creation-dw.md), [Trials of the Aspirant](trials-of-the-aspirant-dw.md) |
 | Black Crusade | [Character Creation](character-creation-bc.md) | [Advancement](advancement-bc.md) | [Paths of the Dark Gods](paths-of-the-dark-gods-bc.md) |
 | Only War | [Character Creation](character-creation-ow.md) | [Advancement](advancement-ow.md) |  |

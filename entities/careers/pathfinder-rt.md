@@ -3,7 +3,7 @@ title: "Pathfinder (RT)"
 slug: pathfinder-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-29
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2 p16"
   - "rt/rt-fear-and-loathing-1-5-2 p17"
   - "rt/rt-fear-and-loathing-1-5-2 p18"
+  - "rt/rt-fear-and-loathing-1-5-2 p59"
 ---
 
 # Pathfinder (RT)
@@ -48,6 +49,16 @@ _Source: RT Fear and Loathing 1.5.2, p. 14_
 **Starting Gear:** Tau Recon Armor, Graviton Data Codec, Good Quality Wal’Ther PPK, Common Quality Pathfinder Pulse Carbine, Photon Grenade x3 Note: If a Pathfinder takes a Certification talent, that gear immediately becomes part of his standard Gear. Note: A Pathfinder may buy as many drones as he wants, but can field only one at a time during missions. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
 
 _Source: RT Fear and Loathing 1.5.2, p. 14_
+
+## Special ability
+
+**Structural Analyzer:** At the beginning of an encounter, the Pathfinder may make a Challenging (+0) Intelligence Test. If he passes, when firing his weapon, the Pathfinder may choose to use the Structural Analyzer in addition to attacking, which inflicts one of the following effects on the target of the Pathfinder’s next attack (chosen by the Pathfinder). The effect lasts until the beginning of the Pathfinder’s next turn.
+
+- Treat enemy’s Toughness Bonus as 2 lower than it actually is for the purpose of damage soak
+- Reduce the enemy’s Unnatural toughness by one level
+- Reduce vehicle Armor value by 4
+
+_Source: RT Fear and Loathing 1.5.2 (fan), p. 59_
 
 ## Characteristic advances
 
