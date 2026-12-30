@@ -47,7 +47,7 @@ New pages have one section per line, in the words of the book, like `armour/usin
 | `weapons/using-weapons.md` (new) | using weapons without the Talent; recharging power packs; duds and fumbled grenades; standard and custom ammunition; weapon noise; combi-weapons; fitting, removing and reusing upgrades; Ork weapons in other hands, xenos weapons and their repair | DH1 p. 131, 142; RT p. 117-118, 127; DW p. 152, 159-160; BC p. 149, 161, 170-173; OW p. 185, 191, 193; DH2 Core p. 149-166; Enemies Without p. 44, 88 |
 | `force-fields/using-force-fields.md` (new) | what a field does, one field at a time | DW p. 167; BC p. 179; OW p. 197; DH2 p. 169 |
 | `gear/cybernetics.md` | general rules at the top: craftsmanship, attaching | DH1 p. 154; RT p. 148, 153; DW p. 177; BC p. 189-190; OW p. 205, 210; DH2 p. 181, 185 |
-| `gear/drugs-and-consumables.md` | excessive use and addiction (DH1 and RT have it already) | BC p. 183; OW p. 200; DH2 p. 174 |
+| `gear/drugs-and-consumables.md` | general rules at the top, one section per line (only DH1 is there now): excessive use (RT, the same rule as DH1); excessive use and addiction (BC, OW, DH2); Astartes drugs used on normal humans (DW) | RT p. 143; DW p. 173; BC p. 183; OW p. 200; DH2 p. 174 |
 | `armour/using-armour.md` | damaged power armour; customising power armour | DW p. 164; BC p. 176-177 |
 | `traits/using-traits.md` (new) | how a character gets Traits, and what they cost | DW p. 131; BC p. 140; OW p. 155; DH2 p. 135 |
 
