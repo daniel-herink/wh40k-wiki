@@ -1,8 +1,6 @@
 # GM tools: proposed scope and layout (step 8)
 
-Status: proposed, for review. Nothing is built yet.
-
-There are **6 questions**, in section 6. Reply with "all defaults", or only with the ones you want changed, for example "2 no, 5 yes".
+Status: approved by the user, being built. All six defaults accepted, except question 4: the short star system generator gets a page of its own, and the two systems link to each other.
 
 The sizes come from a scan of the books' text against the present wiki. "Missing" means that almost none of the text (0 to about 5%) is in the wiki now.
 
@@ -60,6 +58,7 @@ Correction: I said earlier that Only War has no GM material. It does: campaign d
 | `primitive-xenos-generator.md` | RT: links to the species traits |
 | `space-hulk-generator.md` | DW: steps 1-5 (scale, objectives, sub-plots, calamities, encounters) |
 | `space-hulk-interiors.md` | DW: steps 6-11 (life forms, hulls, architecture, environments, warp effects, discoveries) |
+| `quick-star-system-generator.md` | RT: the short generator of the Game Master's Kit; links to `world-generator/system-creation.md` and back |
 | `starship-encounter-generator.md` | RT |
 | `xenos-remnants.md` | DH2 |
 | `sub-plots.md` | DH2 |
@@ -93,7 +92,7 @@ The index also links to generators that are elsewhere already: the World Generat
 | `navigators/warp-routes.md` | durations of warp routes, travel within a system (Enemies Without p. 134-136) |
 | `psychic-rules/psychic-phenomena.md` | psykers near the Hadex Anomaly (The Achilus Assault p. 84) |
 | `rules/support-assets.md` | using the Eyes of Wrath (The Achilus Assault p. 107) |
-| `world-generator/system-creation.md` | the short star system generator (question 4) |
+| `world-generator/system-creation.md` | a link to `generators/quick-star-system-generator.md` |
 
 ## 5. Sample: `campaigns/experience-awards.md`
 
@@ -140,7 +139,7 @@ The sample is shortened. The built page has the books' own text, with a source l
 1. **Leave out the general advice?** Default: yes. It is essay text, not something to look up at the table. Rules inside those sections still go in.
 2. **Include the 25 investigation templates and the 13 Deathwatch missions?** Default: yes, on pages of their own and marked as GM material, because they spoil the plot for players. They are short outlines meant to be fitted into any campaign. Full published adventures stay out.
 3. **Leave out the adventure seeds?** Default: yes. There are 187 headings for them across the books, mostly a few sentences tied to one creature or place.
-4. **Put the short star system generator (RT Game Master's Kit) on the World Generator page, as a quick alternative?** Default: yes. Stars of Inequity has the full version, which is in the wiki already.
+4. **Put the short star system generator (RT Game Master's Kit) on the World Generator page, as a quick alternative?** Decided: on a separate page, linked both ways.
 5. **Include "Treasures of the Expanse" (Hostile Acquisitions p. 138-145)?** Default: only the treasures that have rules, such as the Quills of Kangak and the Astrarium Koronus, on `gear/other-gear.md`. The rest is background.
 6. **Are the two folder names, `generators/` and `campaigns/`, right?** Default: yes. Both are topics, not books or lines.
 
