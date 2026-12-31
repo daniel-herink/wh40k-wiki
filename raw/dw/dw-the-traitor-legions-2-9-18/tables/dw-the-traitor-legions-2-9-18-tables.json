@@ -1,0 +1,149 @@
+{
+ "source_path": "Deathwatch/Fan Content/The Traitor Legions (2-9-18).pdf",
+ "slug": "dw-the-traitor-legions-2-9-18",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 65,
+   "kind": "weapon-ranged",
+   "title": "Traitor Legion Specialist Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Berserker Axe",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing",
+      "Wt": "15",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blastmaster (Hail of Noise)",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+12 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Devastating (1), Storm",
+      "Wt": "75",
+      "Req": "70",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blastmaster (Explosive Crescendo)",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (5), Devastating (2)",
+      "Wt": "75",
+      "Req": "70",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Doom Siren",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Flame",
+      "Wt": "15",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sonic Blaster",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+9 E",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Storm, Tearing",
+      "Wt": "25",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plague Knife",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Toxic",
+      "Wt": "3",
+      "Req": "6",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blight Grenades",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10+5 I",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (1d5 from initial victim), Devastating (3), Toxic",
+      "Wt": "2",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

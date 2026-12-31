@@ -35,6 +35,7 @@ step build_navigator_pages.py $IN --out entities
 step build_character_pages.py $IN --out entities
 step build_chapter_creation.py $IN --out entities
 step build_chapter_pages.py $IN --out entities
+step build_traitor_legions.py $IN --out entities
 step build_dark_arts.py $IN --out entities
 step build_inquisition.py $IN --out entities
 step build_black_crusade.py $IN --out entities

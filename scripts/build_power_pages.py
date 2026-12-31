@@ -20,7 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key as plain_key, title as nice, whole_sentences  # noqa: E402
-from page_io import heading_anchor, snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, page_title, snapshot, write_page  # noqa: E402
 import familiar_rules  # noqa: E402
 from build_corruption_pages import between, by_starts, paragraphs as load  # noqa: E402
 from rule_links import talents_and_traits  # noqa: E402
@@ -251,6 +251,7 @@ ACCESS |= {
     ("rt-lure-of-the-expanse", "Eldar Warlock"): "Not for player characters: Eldar Warlocks (p. 134).",
     ("dw-emperorschosen", "Chaos Psychic Powers"): "Not for player characters: the Chaos sorcerer described there (p. 142).",
     ("dw-achilusassault", "Chaos Psychic Powers"): "Not for player characters: the Daemon Prince Mephidast the Plaguereaver (p. 98).",
+    ("dw-the-traitor-legions-2-9-18", "Chaos Psychic Powers"): "Traitor Marine Sorcerers; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md) (p. 63).",
     ("dw-firstfounding", "Chaos Psychic Powers"): "Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (p. 86).",
     ("dh1-disciples-of-the-dark-gods", "Minor Arcana"): "Characters with the [Sorcerer](../talents/sorcerer.md) talent (p. 118).",
     ("dh1-disciples-of-the-dark-gods", "Major Arcana"): "Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (p. 118).",
@@ -289,6 +290,7 @@ FIX = {
     "dh1-ascension": [(127, "#### Unnatural Willpower and\n\n#### Ascended", "#### Unnatural Willpower and Ascended")],
     "bc-tome-of-fate": [(63, "At least four other\n\npyromancy powers Action", "At least four other pyromancy powers\n\nAction")],
     "rt-lure-of-the-expanse": [(134, "Willlpower", "Willpower")],
+    "dw-the-traitor-legions-2-9-18": [(63, "Battlerother", "Battle-Brother"), (63, "initially-hosen", "initially-chosen")],      # letters lost at line ends
     "dw-ritesofbattle": [(52, "Sustained: x ", "Sustained: not given (the book prints “x”) ")],
 }
 # headings in a font without a letter map: (book, page) -> (how the heading starts, what it says)
@@ -769,7 +771,7 @@ class Linker:
     def __init__(self, out, powers):
         self.t = {}
         for f in sorted((out / "talents").glob("*.md")):
-            self.t[key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1]))] = f"../talents/{f.name}"
+            self.t[key(page_title(f.read_text()))] = f"../talents/{f.name}"
         self.t |= {k: f"{p['slug']}.md" for k, p in powers.items()}
 
     def __call__(self, v):

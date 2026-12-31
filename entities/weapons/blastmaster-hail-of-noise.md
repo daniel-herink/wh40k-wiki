@@ -9,6 +9,7 @@ tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p127"
   - "bc/bc-core-rulebook p162"
+  - "dw/dw-the-traitor-legions-2-9-18 p65"
 aliases: ["Noise Marine Blastmaster (Hail of Noise)"]
 class: ["Basic"]
 ---
@@ -17,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | — | — |
-| BC Core Rulebook (as “Noise Marine Blastmaster (Hail of Noise)”) | 162 | official | Basic | 150m | S/2/– | 1d10+12E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | 41 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Mark of the Xenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | — | — | — | — |
+| BC Core Rulebook (as “Noise Marine Blastmaster (Hail of Noise)”) | 162 | official | Basic | 150m | S/2/– | 1d10+12E | 6 | — | — | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | 41 kg | Near Unique | — | — |
+| DW The Traitor Legions (2-9-18) | 65 | fan | Basic | 150m | S/2/– | 1d10+12 E | 6 | – | – | [Devastating](../qualities/devastating-quality.md) (1), [Storm](../qualities/storm-quality.md) | 75 kg | — | 70 | Famed |
 
 ## Description
 
@@ -29,6 +31,8 @@ class: ["Basic"]
 Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault. The Blastmaster has two settings: by altering the frequency being used, the weapon can either fire off a withering hail of discordant noise, or a single, massive infernal blast.
 
 _Source: DW Mark of the Xenos, p. 126 (described under “Blastmaster”)_
+
+Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 ### Black Crusade
 

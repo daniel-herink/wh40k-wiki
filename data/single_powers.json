@@ -345,5 +345,45 @@
    "range": "75 metres",
    "sustained": "No"
   }
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-the-traitor-legions-2-9-18",
+  "page": 63,
+  "name": "Bolt of Change",
+  "first": "Action: Half Action Range: 50m x PR",
+  "last": "there is no additional effect."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-the-traitor-legions-2-9-18",
+  "page": 63,
+  "name": "Doombolt",
+  "first": "Action: Half Action Opposed: No Range: 20 metres x",
+  "last": "Pen 8."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-the-traitor-legions-2-9-18",
+  "page": 63,
+  "name": "Nurgle's Rot",
+  "first": "Action: Half Action Opposed: No Range: 5 metres +",
+  "last": "normal Psychic Phenomena."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-the-traitor-legions-2-9-18",
+  "page": 63,
+  "name": "Warp Time",
+  "first": "Action: Half Action Range: You",
+  "last": "one damage die every Round."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-the-traitor-legions-2-9-18",
+  "page": 63,
+  "name": "Wind of Chaos",
+  "first": "Action: Half Action Opposed: Yes Range: 5 metres x",
+  "last": "gains the Tearing quality."
  }
 ]

@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import page_title, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER, INDEX = "background-packages", "background-packages"
@@ -47,8 +47,7 @@ def names(folder):
     for f in folder.glob("*.md"):
         head = f.read_text().split("\n---", 1)[0]
         if "\ntype: rules\n" not in head:
-            title = re.search(r"(?m)^title: (.*)$", head)[1]
-            out[json.loads(title) if title.startswith('"') else title] = f"../{folder.name}/{f.name}"
+            out[page_title(head)] = f"../{folder.name}/{f.name}"
     return out
 
 

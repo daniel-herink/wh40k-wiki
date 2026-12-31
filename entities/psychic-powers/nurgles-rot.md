@@ -3,13 +3,14 @@ title: "Nurgle's Rot"
 slug: nurgles-rot
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc, dh2]
 tags: [psychic-power, chaos-psychic-powers, nurgle-powers, line-dw, line-bc, line-dh2]
 sources:
   - "dw/dw-firstfounding p86"
   - "dw/dw-achilusassault p98"
   - "dw/dw-markofthexenos p128"
+  - "dw/dw-the-traitor-legions-2-9-18 p63"
   - "bc/bc-core-rulebook p217"
   - "dh2/dh2-core-rulebook p407"
 aliases: ["The Destroyer Hive", "Heart of Contagion", "Pandemic’s Herald"]
@@ -26,6 +27,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 | DW First Founding | 86 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
 | DW The Achilus Assault | 98 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
 | DW Mark of the Xenos | 128 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
+| DW The Traitor Legions (2-9-18) | 63 | fan | 1,000 | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
 | BC Core Rulebook | 217 | official | 400 | Corruption 30+, Aligned Nurgle | Half Action | Challenging (+0) Corruption | 5 metres x Psy Rating radius | Half Action | Attack, Concentration |
 | DH2 Core Rulebook | 407 | official | — | — | Half Action | Difficult (–10) Willpower | 2 metres x Psy Rating | No | Attack |
 
@@ -34,6 +36,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 - **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
 - **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW The Achilus Assault, p. 98).
 - **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
+- **DW:** Traitor Marine Sorcerers; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md) (DW The Traitor Legions (2-9-18) (fan), p. 63).
 - **BC:** Heretics Aligned to Nurgle; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
 - **DH2:** Not for player characters: a psyker of a Nurgle cult (DH2 Core Rulebook, p. 407).
 
@@ -45,7 +48,7 @@ The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known
 
 _Source: DW First Founding, p. 86_
 
-Same text in: DW Mark of the Xenos, p. 128.
+Same text in: DW Mark of the Xenos, p. 128; DW The Traitor Legions (2-9-18) (fan), p. 63.
 
 ### Deathwatch: The Achilus Assault
 

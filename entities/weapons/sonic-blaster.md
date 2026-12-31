@@ -9,6 +9,7 @@ tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p127"
   - "bc/bc-core-rulebook p162"
+  - "dw/dw-the-traitor-legions-2-9-18 p65"
 aliases: ["Noise Marines Sonic Blaster"]
 class: ["Basic"]
 ---
@@ -17,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — |
-| BC Core Rulebook (as “Noise Marines Sonic Blaster”) | 162 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | 21 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Mark of the Xenos | 127 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — | — | — |
+| BC Core Rulebook (as “Noise Marines Sonic Blaster”) | 162 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | 21 kg | Extremely Rare | — | — |
+| DW The Traitor Legions (2-9-18) | 65 | fan | Basic | 100m | S/2/4 | 1d10+9 E | 4 | – | – | [Storm](../qualities/storm-quality.md), [Tearing](../qualities/tearing-quality.md) | 25 kg | — | 40 | Distinguished |
 
 ## Description
 
@@ -29,6 +31,8 @@ class: ["Basic"]
 A Sonic Blaster unleashes wave after wave of crippling and distorted harmonics of sound to rip targets apart. Many Noise Marines equipped with such weapons use them with manic intensity. They run up and down through the various chords and sliding scales so that these devices perpetually howl with a mixture of agony and ecstasy.
 
 _Source: DW Mark of the Xenos, p. 126_
+
+Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 ### Black Crusade
 

@@ -6,9 +6,9 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 ## At a glance
 
-- 303 files in the manifest, 121 included (102 official, 6 errata, 13 fan).
-- 6062 pages in entities/. Lint: 6062 pages checked, 0 problems.
-- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles is done; next is The Traitor Legions, then The Emperor's Angels, Legends of the Expanse and the Necron Character Guide.
+- 304 files in the manifest, 122 included (102 official, 6 errata, 14 fan).
+- 6082 pages in entities/. Lint: 6082 pages checked, 0 problems.
+- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles and The Traitor Legions are done; next is The Emperor's Angels, then Legends of the Expanse and the Necron Character Guide.
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -20,12 +20,12 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
-| Talents | 857 | build_talent_pages.py | done |
+| Talents | 858 | build_talent_pages.py | done |
 | Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
 | Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
 | Alternate ranks and packages | 210 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
-| Solo and Squad Mode abilities | 25 | build_mode_pages.py | done; 2 abilities are flagged as cut short |
+| Solo and Squad Mode abilities | 25, plus 9 of the Traitor Legions (fan) | build_mode_pages.py, build_traitor_legions.py | done; 2 abilities are flagged as cut short |
 | Psychic powers | 562 | build_power_pages.py | done, official and fan books |
 | Psychic disciplines | 58 | build_power_pages.py | done |
 | Psychic rules | 6, plus an index | build_power_pages.py, build_psychic_rules_pages.py | using powers, Psychic Phenomena and Perils of the Warp, kinds of psyker (six game lines, with errata); Psychic Attacks, Psychic Familiars |
@@ -54,10 +54,10 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | World Generator (RT) | 7, plus an index (entities/world-generator/) | build_campaign_rules.py, read_rule_tables.py | Stars of Inequity, chapter I: systems, planets, territories and landmarks, resources, native species, inhabitants |
 | Planetside adventures (RT) | 5, plus an index (entities/planetside-adventures/) | build_campaign_rules.py, read_rule_tables.py | Stars of Inequity, chapter II: profit motives, encounter sites, local phenomena, complications, Treasure Generator; profiles and gear are on their own pages |
 | Colonies (RT) | 7, plus an index (entities/colonies/) | build_campaign_rules.py, read_rule_tables.py | Stars of Inequity, chapter III: founding, Characteristics and types, leaders, upgrades, events, outsourcing; with errata |
-| Character creation and advancement | 17, plus an index (entities/character-creation/) | build_character_pages.py, build_chapter_creation.py, read_rule_tables.py | Chapter creation and Trials of the Aspirant (DW, Rites of Battle p. 9-44); the six core rulebooks: creation and advancement per line, names of all lines, Demeanours (DW), Paths of the Dark Gods (BC); with errata; home worlds, careers, archetypes, specialities and elite advances are linked, not repeated |
+| Character creation and advancement | 17, plus Traitor Marines (DW, fan) and an index (entities/character-creation/) | build_character_pages.py, build_chapter_creation.py, build_traitor_legions.py, read_rule_tables.py | Chapter creation and Trials of the Aspirant (DW, Rites of Battle p. 9-44); the six core rulebooks: creation and advancement per line, names of all lines, Demeanours (DW), Paths of the Dark Gods (BC); with errata; home worlds, careers, archetypes, specialities and elite advances are linked, not repeated |
 | Further DH1 rules | 6 (rules/, character-creation/, gear/) and 12 additions to other pages | build_dh1_rules.py | Contacts and Alter Egos, Resources, the Power of Faith, Relics and Anointed Weapons, Ascended Characters, Poisons; Influence, investigations and passage in space are in rules/ |
 | Further RT rules | 8 (5 in rules/, 2 in starship-rules/, 1 in character-creation/) and 21 additions to other pages | build_rt_rules.py | Social Encounters, Meta and Background Endeavours, Criminal Reputation, Ready-Made Endeavours, Custom Equipment (fan-made), Ship Roles, Dark Eldar Starships, Xenos Characters; wider Acquisition rules, mass combat, sorcery, Astropath and Navigator ship actions, Astropathic Choirs, special abilities of the fan-made careers, two relics that act as ship Components |
-| Space Marine Chapters (DW) | 23, plus an index (entities/chapters/) | build_chapter_pages.py | 20 Chapters, Codex Chapters, smaller successors, Legion of the Damned: benefits, Demeanours, doctrine, Pasts, Curses, Oaths; histories, home worlds and notable members left out on purpose |
+| Space Marine Chapters (DW) | 23, plus 9 Traitor Legions (fan) and an index (entities/chapters/) | build_chapter_pages.py, build_traitor_legions.py | 20 Chapters, Codex Chapters, smaller successors, Legion of the Damned: benefits, Demeanours, doctrine, Pasts, Curses, Oaths; histories, home worlds and notable members left out on purpose |
 | Further DW rules | 6 (5 in rules/, 1 in armour/) and 10 additions to other pages | build_dw_rules.py | Renown and Honours, Support Assets, Heroic Legacies, Oaths, Followers, Power Armour History; Hordes, massed battles, Requisition, Solo and Squad Mode, conversion, salient Demeanours, implants, Titan critical hits |
 | Further OW rules | 4 (3 in rules/, 1 in gear/) and 14 additions to other pages | build_ow_rules.py | Orders, Formations, Medals and Honours, Variant Equipment Patterns; mounts, Comrades, logistics, missions, massive battles, conversion, integrated weapons, Ork clans, Marks and Rewards of Chaos for enemies, crafting (OW, DH2); tables in data/ow_tables.json |
 | Using Skills, Talents and armour | 3 (skills/, talents/, armour/) | build_using_rules.py | the general rules of the six core rulebooks, one section per line |
@@ -83,7 +83,7 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 ## Checks
 
 - Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
-- Table validator: 2852 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
+- Table validator: 2859 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
 - Internal links on the psychic pages: none broken.
 
 ## Psychic powers

@@ -3,12 +3,13 @@ title: "Doombolt"
 slug: doombolt
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dw, bc]
 tags: [psychic-power, chaos-psychic-powers, unaligned-powers, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p128"
   - "dw/dw-emperorschosen p142"
+  - "dw/dw-the-traitor-legions-2-9-18 p63"
   - "bc/bc-core-rulebook p214"
   - "bc/bc-broken-chains-additional-characters-high-res p2"
 aliases: ["Shards of Malice", "Fist of Ruin"]
@@ -24,6 +25,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 |---|---|---|---|---|---|---|---|---|---|
 | DW Mark of the Xenos | 128 | official | — | — | Half Action | Not opposed | 20 metres x Psy Rating | No | — |
 | DW The Emperor's Chosen | 142 | official | — | — | Half Action | Not opposed | 20 metres x Psy Rating | No | — |
+| DW The Traitor Legions (2-9-18) | 63 | fan | 1,000 | — | Half Action | Not opposed | 20 metres x Psy Rating | No | — |
 | BC Core Rulebook | 214 | official | 200 | — | Half Action | Challenging (+0) Willpower | 20 metres x Psy Rating | No | Attack, Concentration |
 | BC Broken Chains: Additional Characters | 2 | official | — | — | Half Action | Challenging (+0) Willpower | 80m | — | Attack, Concentration |
 
@@ -31,6 +33,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 - **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
 - **DW:** Not for player characters: the Chaos sorcerer described there (DW The Emperor's Chosen, p. 142).
+- **DW:** Traitor Marine Sorcerers; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md) (DW The Traitor Legions (2-9-18) (fan), p. 63).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 - **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains: Additional Characters, p. 2).
 
@@ -42,7 +45,7 @@ Doombolt is a common destructive power utilised by a great many Sorcerers to str
 
 _Source: DW Mark of the Xenos, p. 128_
 
-Same text in: DW The Emperor's Chosen, p. 142.
+Same text in: DW The Emperor's Chosen, p. 142; DW The Traitor Legions (2-9-18) (fan), p. 63.
 
 ### Black Crusade: Core Rulebook
 

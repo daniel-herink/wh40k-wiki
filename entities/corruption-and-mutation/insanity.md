@@ -345,6 +345,20 @@ The Curse of each Chapter is on its page:
 | White Scars | [Chogorian Savagery](../chapters/white-scars.md#primarchs-curse-chogorian-savagery) |
 | Codex Chapters | [The Strong Are Strongest Alone](../chapters/codex-chapters.md#primarchs-curse-the-strong-are-strongest-alone) |
 
+The Traitor Legions (fan-made, DW The Traitor Legions (2-9-18)) have Curses too:
+
+| Legion | Primarch’s Curse |
+|---|---|
+| Alpha Legion | [The Best Laid Plans](../chapters/alpha-legion.md#primarchs-curse-the-best-laid-plans) |
+| Black Legion | [Chosen Few](../chapters/black-legion.md#primarchs-curse-chosen-few) |
+| Death Guard | [Indomitable](../chapters/death-guard.md#primarchs-curse-indomitable) |
+| Emperor's Children | [Physical Perfection](../chapters/emperors-children.md#primarchs-curse-physical-perfection) |
+| Iron Warriors | [Suffer Not Weakness](../chapters/iron-warriors.md#primarchs-curse-suffer-not-weakness) |
+| Night Lords | [Subversive Nature](../chapters/night-lords.md#primarchs-curse-subversive-nature) |
+| Thousand Sons | [Unnatural Visions](../chapters/thousand-sons.md#primarchs-curse-unnatural-visions) |
+| Word Bearers | [Alert for Divergence](../chapters/word-bearers.md#primarchs-curse-alert-for-divergence) |
+| World Eaters | [Unquenchable Fury](../chapters/world-eaters.md#primarchs-curse-unquenchable-fury) |
+
 ### Removing Insanity Points
 
 With the GM’s permission, a character may use XP to remove Insanity Points. It costs 100 xp to remove a single Insanity Point. A character may never go down a degree of madness (as indicated by Table 9–8: The Insanity Track) and so will never lose his Primarch’s Curse—though he may forestall it getting worse. All buying back of Insanity Points should be properly represented as time and effort spent by the character in game. For a Battle-Brother this means long hours of prayer and the attention from the Deathwatch Chaplains as he contemplates his duty and service to the Imperium.

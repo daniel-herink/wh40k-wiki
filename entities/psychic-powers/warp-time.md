@@ -3,7 +3,7 @@ title: "Warp Time"
 slug: warp-time
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh1, dw, bc]
 tags: [psychic-power, ascended-powers, chaos-psychic-powers, unaligned-powers, line-dh1, line-dw, line-bc]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "dw/dw-firstfounding p89"
   - "dw/dw-markofthexenos p128"
   - "dw/dw-emperorschosen p142"
+  - "dw/dw-the-traitor-legions-2-9-18 p63"
   - "bc/bc-core-rulebook p215"
 aliases: ["Swift as Karanak", "Gods’ Speed"]
 ---
@@ -27,6 +28,7 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Chaos
 | DW First Founding | 89 | official | — | — | Half Action | Not opposed | Self | Yes | — |
 | DW Mark of the Xenos | 128 | official | — | — | Half Action | — | You | Yes | — |
 | DW The Emperor's Chosen | 142 | official | — | — | Half Action | — | You | Yes | — |
+| DW The Traitor Legions (2-9-18) | 63 | fan | 1,000 | — | Half Action | — | You | Yes | — |
 | BC Core Rulebook | 215 | official | 400 | Psy Rating 4 | Half Action | Difficult (–10) Willpower | Self | Free Action | Concentration |
 
 ## Who can take it
@@ -35,6 +37,7 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Chaos
 - **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
 - **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
 - **DW:** Not for player characters: the Chaos sorcerer described there (DW The Emperor's Chosen, p. 142).
+- **DW:** Traitor Marine Sorcerers; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md) (DW The Traitor Legions (2-9-18) (fan), p. 63).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -59,7 +62,7 @@ The Sorcerer surrounds himself with a field of dimensional instability, warping 
 
 _Source: DW Mark of the Xenos, p. 128_
 
-Same text in: DW The Emperor's Chosen, p. 142.
+Same text in: DW The Emperor's Chosen, p. 142; DW The Traitor Legions (2-9-18) (fan), p. 63.
 
 ### Black Crusade
 

@@ -9,7 +9,8 @@ tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p127"
   - "bc/bc-core-rulebook p165"
-aliases: ["Berzerker Axe"]
+  - "dw/dw-the-traitor-legions-2-9-18 p65"
+aliases: ["Berserker Axe", "Berzerker Axe"]
 class: ["Melee"]
 ---
 
@@ -17,10 +18,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos (as “Berzerker Axe”) | 127 | official | Melee | — | — | 1d10+4 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md) | — | — |
-| BC Core Rulebook | 165 | official | Melee | — | — | 1d10+5 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) | 14 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Mark of the Xenos (as “Berzerker Axe”) | 127 | official | Melee | — | — | 1d10+4 R | 4 | — | — | [Tearing](../qualities/tearing-quality.md) | — | — | — | — |
+| BC Core Rulebook | 165 | official | Melee | — | — | 1d10+5 R | 3 | — | — | [Tearing](../qualities/tearing-quality.md) | 14 kg | Extremely Rare | — | — |
+| DW The Traitor Legions (2-9-18) (as “Berserker Axe”) | 65 | fan | Melee | – | – | 1d10+4 R | 4 | – | – | [Tearing](../qualities/tearing-quality.md) | 15 kg | — | 10 | – |
 
 ## Description
 
@@ -29,6 +31,8 @@ class: ["Melee"]
 Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
 
 _Source: DW Mark of the Xenos, p. 127_
+
+Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 ### Black Crusade
 

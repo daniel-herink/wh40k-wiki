@@ -1,0 +1,13 @@
+{
+ "slug": "dw-the-traitor-legions-2-9-18",
+ "talents": [
+  {
+   "name": "Strike from Darkness",
+   "page": 50,
+   "text": [
+    "The Traitor Marine has mastered the art of moving stealthily in even the most cumbersome of protection. This talent removes all concealment and silent move penalties normally suffered when wearing power armour or artificer armor. This talent does not apply to Terminator Armor."
+   ],
+   "prerequisites": "Concealment +20, Silent Move +20"
+  }
+ ]
+}

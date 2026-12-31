@@ -1,0 +1,21 @@
+{
+ "slug": "dw-the-traitor-legions-2-9-18",
+ "pages": 70,
+ "chars": 237537,
+ "avg_chars": 3393,
+ "empty_pages": [
+  65
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 238489,
+ "dup_dropped": 0,
+ "rotated_dropped": 1174,
+ "table_dropped": 0,
+ "running_dropped": 69,
+ "drop_caps": 0,
+ "tables_rendered": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 14.2,
+ "error": null
+}

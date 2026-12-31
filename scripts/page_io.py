@@ -22,6 +22,12 @@ def heading_anchor(heading: str) -> str:
     return re.sub(r"[^\w\- ]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", heading).strip().lower()).replace(" ", "-")
 
 
+def page_title(text: str) -> str:
+    """The title in the front matter of a page. Entries have it in quotes, some general rules pages (using-talents.md) do not."""
+    title = re.search(r"(?m)^title: (.*)$", text)[1]
+    return json.loads(title) if title.startswith('"') else title
+
+
 DATE_RE = re.compile(r"^(created|updated): (\S+)$", re.M)
 
 

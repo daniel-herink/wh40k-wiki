@@ -33,8 +33,8 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Character Creation and Advancement](character-creation/character-creation.md) | 19 | creation and advancement of all lines, names, Chapters, ascended characters |
-| [Space Marine Chapters](chapters/chapters.md) | 23 | the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW) |
+| [Character Creation and Advancement](character-creation/character-creation.md) | 20 | creation and advancement of all lines, names, Chapters, ascended characters |
+| [Space Marine Chapters](chapters/chapters.md) | 32 | the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW) |
 | [Home Worlds](home-worlds/) | 35 | where characters come from |
 | [Backgrounds](backgrounds/backgrounds.md) | 13 | backgrounds (DH2) |
 | [Roles](roles/roles.md) | 12 | roles (DH2) |
@@ -46,7 +46,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
 | [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
 | [Campaign Packages](campaign-packages/) | 1 | packages for a campaign |
-| [Mode Abilities](mode-abilities/) | 25 | Solo and Squad Mode abilities (DW) |
+| [Mode Abilities](mode-abilities/) | 34 | Solo and Squad Mode abilities (DW) |
 | [Deeds](deeds/deeds.md) | 31 | Deeds (DW) |
 | [Distinctions](distinctions/distinctions.md) | 1 | Distinctions (DW) |
 | [Chapter Trappings](chapter-trappings/chapter-trappings.md) | 1 | trappings of the Chapters (DW) |
@@ -63,7 +63,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 858 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Talents](talents/) | 859 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
 | [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |

@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import slugify  # noqa: E402
 from build_item_pages import source_label as book_label  # noqa: E402
-from page_io import heading_anchor, snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, page_title, snapshot, write_page  # noqa: E402
 import vehicle_rules  # noqa: E402
 from vehicle_profile import missing, parse, weapons  # noqa: E402
 
@@ -153,7 +153,7 @@ def main() -> int:
     sq = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())                                                          # noqa: E731
     names = {}
     for p in (args.out / "weapons").glob("*.md"):
-        names[sq(json.loads(re.search(r"(?m)^title: (.*)$", p.read_text())[1]))] = f"../weapons/{p.name}"
+        names[sq(page_title(p.read_text()))] = f"../weapons/{p.name}"
 
     def link(name):
         k = sq(re.sub(r" \(.*", "", name))

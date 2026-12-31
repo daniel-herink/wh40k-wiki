@@ -3281,6 +3281,33 @@
   "error": null
  },
  {
+  "path": "Deathwatch/Fan Content/The Traitor Legions (2-9-18).pdf",
+  "size_mb": 9.5,
+  "line": "dw",
+  "book_type": "fan",
+  "include": true,
+  "authority": "fan",
+  "tags": [
+   "fan-made"
+  ],
+  "priority": 9,
+  "slug": "dw-the-traitor-legions-2-9-18",
+  "pages": 70,
+  "avg_chars": 3071,
+  "sample_chars": [
+   5070,
+   2469,
+   3811,
+   2683,
+   2575,
+   1819
+  ],
+  "text_category": "TEXT",
+  "creator": "Draw",
+  "producer": "LibreOffice 5.3",
+  "error": null
+ },
+ {
   "path": "Deathwatch/Source Books/Deathwatch - Jericho Reach Map.pdf",
   "size_mb": 1.0,
   "line": "dw",

@@ -23,6 +23,7 @@ sources:
   - "dw/dw-finalsanction"
   - "dw/dw-markofthexenos"
   - "dw/dw-ritesofbattle"
+  - "dw/dw-the-traitor-legions-2-9-18"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -746,10 +747,11 @@ _Source: DW Living Errata v1.1, p. 12_
 
 ## Blight Grenade
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos (as “Blight Grenades”) | 127 | official | Thrown | SBx3 | 3d10+5 I | 0 | [Blast](../qualities/blast-quality.md) (), [Devastating](../qualities/devastating-quality.md) (3), [Toxic](../qualities/toxic-quality.md)† | — | — |
-| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 E | 0 | [Toxic](../qualities/toxic-quality.md) (2), [Blast](../qualities/blast-quality.md) (6) | .5 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Mark of the Xenos (as “Blight Grenades”) | 127 | official | Thrown | SBx3 | 3d10+5 I | 0 | [Blast](../qualities/blast-quality.md) (), [Devastating](../qualities/devastating-quality.md) (3), [Toxic](../qualities/toxic-quality.md)† | — | — | — | — |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 E | 0 | [Toxic](../qualities/toxic-quality.md) (2), [Blast](../qualities/blast-quality.md) (6) | .5 kg | Scarce | — | — |
+| DW The Traitor Legions (2-9-18) (as “Blight Grenades”) | 65 | fan | Thrown | SBx3 | 3d10+5 I | 0 | [Blast](../qualities/blast-quality.md) (1d5 from initial victim), [Devastating](../qualities/devastating-quality.md) (3), [Toxic](../qualities/toxic-quality.md) | 2 kg | — | 40 | Distinguished |
 
 ### Description
 
@@ -758,6 +760,8 @@ _Source: DW Living Errata v1.1, p. 12_
 Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads.
 
 _Source: DW Mark of the Xenos, p. 127_
+
+Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 #### Black Crusade
 

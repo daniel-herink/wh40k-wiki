@@ -24,7 +24,7 @@ from build_background_pages import links as package_links  # noqa: E402
 from build_dh2_pages import option_links  # noqa: E402
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
-from page_io import heading_anchor, snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, page_title, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STAGES = ["Home World", "Birthright", "Lure of the Void", "Trials and Travails", "Motivation", "Career"]
@@ -108,7 +108,7 @@ class Links:
     def __init__(self, out):
         self.t = {}
         for f in (out / "talents").glob("*.md"):
-            self.t[json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])] = f"../talents/{f.name}"
+            self.t[page_title(f.read_text())] = f"../talents/{f.name}"
         self.re = re.compile(r"(?<![\w\[])(" + "|".join(re.escape(n) for n in sorted(self.t, key=len, reverse=True)) + r")(?![\w\]])")
 
     def __call__(self, text):

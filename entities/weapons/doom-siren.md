@@ -9,6 +9,7 @@ tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p127"
   - "bc/bc-core-rulebook p162"
+  - "dw/dw-the-traitor-legions-2-9-18 p65"
 aliases: ["Noise Marine Doom Siren"]
 class: ["Basic"]
 ---
@@ -17,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Mark of the Xenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Flame](../qualities/flame-quality.md)†† | — | — |
-| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Spray](../qualities/spray-quality.md) | 18 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Mark of the Xenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Flame](../qualities/flame-quality.md)†† | — | — | — | — |
+| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | [Spray](../qualities/spray-quality.md) | 18 kg | Extremely Rare | — | — |
+| DW The Traitor Legions (2-9-18) | 65 | fan | Basic | 30m | S/–/– | 1d10+12 E | 9 | – | – | [Flame](../qualities/flame-quality.md) | 15 kg | — | 40 | Distinguished |
 
 ## Description
 
@@ -29,6 +31,8 @@ class: ["Basic"]
 The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.
 
 _Source: DW Mark of the Xenos, p. 126_
+
+Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 ### Black Crusade
 

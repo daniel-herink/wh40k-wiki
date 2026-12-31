@@ -25,7 +25,7 @@ import creature_categories  # noqa: E402
 import familiar_rules  # noqa: E402
 import dh2_creatures  # noqa: E402
 from creature_profile import assemble, parse, split_rows  # noqa: E402
-from page_io import heading_anchor, snapshot, write_page  # noqa: E402
+from page_io import heading_anchor, page_title, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER = "creatures"
@@ -613,7 +613,7 @@ def power_pages():
     for folder in ("psychic-powers", "psychic-disciplines"):
         for g in sorted((ROOT / "entities" / folder).glob("*.md")):
             t = g.read_text()
-            names = [json.loads(re.search(r"(?m)^title: (.*)$", t)[1])]
+            names = [page_title(t)]
             if m := re.search(r"(?m)^aliases: (\[.*\])$", t):
                 names += json.loads(m[1])
             for n in names:

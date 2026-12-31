@@ -10,6 +10,7 @@ sources:
   - "dw/dw-ritesofbattle"
   - "dw/dw-firstfounding"
   - "dw/dw-honourthechapter"
+  - "dw/dw-the-traitor-legions-2-9-18"
 ---
 
 # Chapters
@@ -77,6 +78,22 @@ These 30 smaller Chapters share one page, [Successor Chapters](successor-chapter
 | [Star Phantoms](successor-chapters.md#star-phantoms) | [Codex Chapters](codex-chapters.md) | DW Honour the Chapter, p. 118 |
 | [Subjugators](successor-chapters.md#subjugators) | [Imperial Fists](imperial-fists.md) | DW Rites of Battle, p. 69 |
 | [White Consuls](successor-chapters.md#white-consuls) | [Ultramarines](ultramarines.md) | DW Rites of Battle, p. 57 |
+
+## Traitor Legions (fan-made)
+
+For playing a Chaos Space Marine with the Deathwatch rules; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md).
+
+| Legion | Starting abilities | Primarch’s Curse | Source |
+|---|---|---|---|
+| [Alpha Legion](alpha-legion.md) | +5 Intelligence, +5 Fellowship, [Mimic](../talents/mimic.md) | The Best Laid Plans | DW The Traitor Legions (2-9-18), p. 34 (fan) |
+| [Black Legion](black-legion.md) | +5 Intelligence, +5 Fellowship, [Air of Authority](../talents/air-of-authority.md) | Chosen Few | DW The Traitor Legions (2-9-18), p. 37 (fan) |
+| [Death Guard](death-guard.md) | +5 Toughness, +5 Weapon Skill or Ballistic Skill, [Autosanguine](../talents/autosanguine.md) | Indomitable | DW The Traitor Legions (2-9-18), p. 40 (fan) |
+| [Emperor's Children](emperors-children.md) | +5 Ballistic Skill, +5 Perception, [Heightened Senses (Smell, Taste, Touch)](../talents/heightened-senses.md) | Physical Perfection | DW The Traitor Legions (2-9-18), p. 43 (fan) |
+| [Iron Warriors](iron-warriors.md) | +5 Toughness, +5 Intelligence, [Technical Knock](../talents/technical-knock.md) | Suffer Not Weakness | DW The Traitor Legions (2-9-18), p. 46 (fan) |
+| [Night Lords](night-lords.md) | +5 Strength, +5 Agility, [Dark Sight](../traits/dark-sight.md) | Subversive Nature | DW The Traitor Legions (2-9-18), p. 49 (fan) |
+| [Thousand Sons](thousand-sons.md) | +5 Intelligence, +5 Willpower, [Psy Rating (+1)](../talents/psy-rating.md) | Unnatural Visions | DW The Traitor Legions (2-9-18), p. 52 (fan) |
+| [Word Bearers](word-bearers.md) | +5 Willpower, +5 Fellowship, [Air of Authority](../talents/air-of-authority.md) | Alert for Divergence | DW The Traitor Legions (2-9-18), p. 55 (fan) |
+| [World Eaters](world-eaters.md) | +5 Weapon Skill, +5 Strength, [Brutal Charge](../traits/brutal-charge.md) | Unquenchable Fury | DW The Traitor Legions (2-9-18), p. 58 (fan) |
 
 ## Other Chapters
 

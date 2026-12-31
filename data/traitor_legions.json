@@ -1,0 +1,33 @@
+{
+ "_comment": "DW The Traitor Legions (fan): the advance tables, which are images in the book; read from the page images. ranks: a Skill with its cost at trained, +10 and +20, each needing the step before; rows: [advance, cost, type, prerequisite] as printed. Page: where the table stands; modes: the page of the Solo and Squad Mode abilities; curse: page and name of the Primarch's Curse.",
+ "book": "dw-the-traitor-legions-2-9-18",
+ "legions": [
+  {"name": "Alpha Legion", "page": 34, "modes": 35, "curse": [66, "The Best Laid Plans"], "start": "+5 Intelligence, +5 Fellowship, Mimic",
+   "ranks": [["Deceive", 200, 300, 400], ["Disguise", 200, 300, 400], ["Scrutiny", 200, 300, 400], ["Tactics (Any)", 200, 300, 400]],
+   "rows": [["Combat Formation", "500", "Talent", "Int 40"], ["Foresight", "500", "Talent", "Int 30"]]},
+  {"name": "Black Legion", "page": 37, "modes": 38, "curse": [66, "Chosen Few"], "start": "+5 Intelligence, +5 Fellowship, Air of Authority",
+   "ranks": [["Command", 100, 100, 100], ["Tactics (Any)", 200, 200, 200]],
+   "rows": [["Bolter Drill", "500", "Talent", "Traitor Legion Weapon Training"], ["Duty unto Death", "500", "Talent", "WP 35"], ["Into the Jaws of Hell", "500", "Talent", "Iron Discipline"], ["Iron Discipline", "500", "Talent", "WP 30, Command"], ["Master Orator", "500", "Talent", "Fel 30"], ["Thunder Charge", "500", "Talent", "Traitor Marine"], ["Unbowed and Unbroken", "500", "Talent", "Traitor Marine, Fel 40"]]},
+  {"name": "Death Guard", "page": 40, "modes": 41, "curse": [66, "Indomitable"], "start": "+5 Toughness, +5 Weapon Skill or Ballistic Skill, Autosanguine",
+   "ranks": [["Chem-Use", 200, 300, 400], ["Medicae", 200, 300, 400], ["Scholastic Lore (Chymistry)", 200, 300, 400]],
+   "rows": [["Sound Constitution (x5)", "400", "Talent", "-"], ["Prosanguine", "500", "Talent", "Autosanguine"], ["Armour Plating", "1500", "Trait", "Death Guard Traitor Marine"]]},
+  {"name": "Emperor's Children", "page": 43, "modes": 44, "curse": [67, "Physical Perfection"], "start": "+5 Ballistic Skill, +5 Perception, Heightened Senses (Smell, Taste, Touch)",
+   "ranks": [["Intimidate", 200, 300, 400]],
+   "rows": [["Awareness +10", "200", "Skill", "Awareness"], ["Awareness +20", "300", "Skill", "Awareness +10"], ["Deadeye Shot", "500", "Talent", "BS 30"], ["Hip Shooting", "500", "Talent", "BS 40, AG 40"], ["Marksman", "500", "Talent", "BS 35"], ["Mighty Shot", "500", "Talent", "BS 40"], ["Rapid Reload", "500", "Talent", "-"], ["Sharpshooter", "500", "Talent", "BS 40, Deadeye Shot"]]},
+  {"name": "Iron Warriors", "page": 46, "modes": 47, "curse": [67, "Suffer Not Weakness"], "start": "+5 Toughness, +5 Intelligence, Technical Knock",
+   "ranks": [["Tactics (Assault Doctrine)", 200, 300, 400], ["Tech-Use", 200, 300, 400], ["Trade (Armorer)", 200, 300, 400]],
+   "rows": [["Common Lore (Tech)", "300", "Skill", "-"], ["Forbidden Lore (Archeotech)", "300", "Skill", "-"], ["Speak Language (Techna-Lingua)", "300", "Skill", "-"], ["Armour Monger", "500", "Talent", "Iron Warriors Traitor Marine"], ["Weapon Tech", "500", "Talent", "Iron Warriors Traitor Marine"]]},
+  {"name": "Night Lords", "page": 49, "modes": 50, "curse": [68, "Subversive Nature"], "start": "+5 Strength, +5 Agility, Dark Sight",
+   "ranks": [["Concealment", 200, 300, 400], ["Silent Move", 200, 300, 400], ["Tactics (Recon and Stealth)", 200, 300, 400]],
+   "rows": [["Double Team", "500", "Talent", "-"], ["Strike from Darkness", "1500", "Talent", "Concealment +20, Silent Move +20"]]},
+  {"name": "Thousand Sons", "page": 52, "modes": 53, "curse": [68, "Unnatural Visions"], "start": "+5 Intelligence, +5 Willpower, Psy Rating (+1)",
+   "ranks": [],
+   "rows": [["Lore (Any) (x3)", "200", "Skill", "-"], ["Lore (Any) +10 (x3)", "300", "Skill", "Lore (Any) (x3)"], ["Lore (Any) +20 (x3)", "400", "Skill", "Lore (Any) +10 (x3)"], ["Infused Knowledge", "500", "Talent", "Int 40"], ["Psychic Technique (x2)", "Varies", "Talent", "Reference Selected Psychic Technique"]]},
+  {"name": "Word Bearers", "page": 55, "modes": 56, "curse": [69, "Alert for Divergence"], "start": "+5 Willpower, +5 Fellowship, Air of Authority",
+   "ranks": [["Command", 200, 300, 400], ["Charm", 200, 300, 400], ["Forbidden Lore (Daemonology)", 200, 300, 400], ["Scrutiny", 200, 300, 400]],
+   "rows": [["Iron Discipline", "500", "Talent", "WP 30, Command"], ["Master Orator", "500", "Talent", "Fel 30"]]},
+  {"name": "World Eaters", "page": 58, "modes": 59, "curse": [69, "Unquenchable Fury"], "start": "+5 Weapon Skill, +5 Strength, Brutal Charge",
+   "ranks": [["Acrobatics", 200, 200, 200], ["Tactics (Assault Doctrine)", 200, 200, 200]],
+   "rows": [["Battle Rage", "500", "Talent", "Frenzy"], ["Berserk Charge", "500", "Talent", "-"], ["Flesh Render", "500", "Talent", "Traitor Marine"], ["Frenzy", "500", "Talent", "-"], ["Furious Assault", "500", "Talent", "WS 35"], ["Resistance (Psychic Powers)", "500", "Talent", "-"]]}
+ ]
+}

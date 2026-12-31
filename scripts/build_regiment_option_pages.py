@@ -20,7 +20,7 @@ from build_background_pages import linker, names  # noqa: E402
 from build_item_pages import not_official, slugify, source_label  # noqa: E402
 from build_origin_pages import front, join, load, section, spaced  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
-from page_io import snapshot, write_page  # noqa: E402
+from page_io import page_title, snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE, HAMMER, SHIELD, ERRATA = "ow-core-rulebook", "ow-hammer-of-the-emperor", "ow-shield-of-humanity", "ow-only-war-living-errata-v1-0-hqfin"
@@ -199,7 +199,7 @@ def main() -> int:
 
     # index with the general rules
     worlds = sorted((f for f in (args.out / "home-worlds").glob("*.md") if re.search(r"(?m)^lines: \[.*\bow\b", f.read_text()) and "type: home-world\n" in f.read_text()), key=lambda f: f.name)
-    title_of = lambda f: json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])                               # noqa: E731
+    title_of = lambda f: page_title(f.read_text())                               # noqa: E731
     out = ["A new regiment has 12 points to spend. Points left over add 2 points each to the 30 for additional standard kit.", "", "| Step | Options | Cost | Rule |", "|---|---|---|---|"]
     out.append(f"| 1. Home world or origin | {', '.join(f'[{title_of(f)}](../home-worlds/{f.name})' for f in worlds)} | see the page | Choose one. |")
     for n, (s, (t, hint, count, lo, hi)) in enumerate(index.items(), 2):

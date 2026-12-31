@@ -3,7 +3,7 @@ title: "Chaos Psychic Powers"
 slug: chaos-psychic-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "dw/dw-emperorschosen p142"
   - "dw/dw-firstfounding p86"
   - "dw/dw-achilusassault p98"
+  - "dw/dw-the-traitor-legions-2-9-18 p63"
 ---
 
 # Chaos Psychic Powers
@@ -34,6 +35,7 @@ sources:
 - **DW:** Not for player characters: the Chaos sorcerer described there (DW The Emperor's Chosen, p. 142).
 - **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
 - **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW The Achilus Assault, p. 98).
+- **DW:** Traitor Marine Sorcerers; see [Traitor Marines (DW)](../character-creation/traitor-marines-dw.md) (DW The Traitor Legions (2-9-18) (fan), p. 63).
 
 ## What each book says
 
