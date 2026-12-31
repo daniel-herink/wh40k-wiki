@@ -8,8 +8,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 - 307 files in the manifest, 125 included (102 official, 6 errata, 17 fan).
 - 6260 pages in entities/. Lint: 6260 pages checked, 0 problems.
-- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions, The Emperor's Angels, Legends of the Expanse and the Necron Character Guide are done; next is the Necron/Tau/Eldar overlap (docs/PLAN.md).
-- GM tools (step 8): done. Nothing is waiting for the user's review.
+- New fan documents: Aces and Eagles, The Traitor Legions, The Emperor's Angels, Legends of the Expanse and the Necron Character Guide are done. The Necron/Tau/Eldar overlap is waiting for the user's review: docs/XENOS_OVERLAP.md, 4 questions.
+- GM tools (step 8): done.
 - Vehicles: done (pages, hull pages, rules).
 
 ## Pages
