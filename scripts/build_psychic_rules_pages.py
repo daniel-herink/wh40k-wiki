@@ -8,6 +8,7 @@ import datetime
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -15,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_corruption_pages import paragraphs  # noqa: E402
 from build_item_pages import LINE_NAMES, source_label  # noqa: E402
 from build_skill_pages import mended  # noqa: E402
-from page_io import write_page  # noqa: E402
+from page_io import page_title, write_page  # noqa: E402
 
 DH1, RT, DW, BC, OW, DH2 = BOOKS = ["dh1-core-rulebook", "rt-corerulebook", "dw-corerulebook", "bc-core-rulebook", "ow-core-rulebook", "dh2-core-rulebook"]
 sq = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())                                                              # noqa: E731
@@ -317,6 +318,47 @@ def waaagh(rows, tables):
     return text.split("\n")
 
 
+EXCESS = "bc-tome-of-excess"
+RANDOM = [(DH1, 150, "Table 5–15: Random Psychic Powers", 36), (EXCESS, 43, "Table 2–7: Random Psychic Powers", 18), (OW, 200, "Table 6–22: Spook Effects", 25), (DH2, 175, "Table 5–16: Spook Effects", 25)]
+NO_POWER = {(DH1, "Enhance Phenomena"), (DH1, "Time Skip")}      # in the table, but the book describes no such power
+
+
+def random_powers(text, meta, folder, cite):
+    """The tables that give a random power (Spook, Wyrds) -> markdown lines; every power is linked to its page."""
+    plain = lambda n: sq(unicodedata.normalize("NFKD", n))                                 # noqa: E731  "Déjà vu"
+    at = {}
+    for f in sorted(folder.glob("*.md")):
+        t = f.read_text()
+        lines = re.search(r"(?m)^lines: \[(.*)\]$", t)[1].split(", ")
+        also = re.search(r"(?m)^aliases: (\[.*\])$", t)
+        for n in [re.sub(r" \(.*\)$", "", page_title(t)), *(json.loads(also[1]) if also else [])]:
+            for x in lines:
+                at.setdefault((x, plain(n)), set()).add(f.name)
+    out = []
+    for b, p, title, count in RANDOM:
+        on = [x for q, x in text[b] if q == p]
+        i = next(n for n, x in enumerate(on) if sq(x) == sq(title))
+        end = next((n for n in range(i + 1, len(on)) if on[n].startswith("#")), len(on))
+        rows = re.findall(r"(\d+)[–-](\d+) (.+?)(?= \d+[–-]\d+ |$)", " ".join(on[i + 1:end]))
+        last = 0
+        for a, z, _ in rows:                                 # the ranges have to follow each other from 1 to 100
+            if int(a) != last + 1:
+                raise SystemExit(f"{b} {title}: {a} after {last}")
+            last = int(z) or 100
+        if len(rows) != count or last != 100:
+            raise SystemExit(f"{b} {title}: {len(rows)} rows, up to {last}")
+        table, line = [["Roll", "Power"]], meta[b]["line"]
+        for a, z, n in rows:
+            hit = at.get((line, plain(n)), set())
+            if len(hit) != 1 and not re.match(r"Roll |Pick |Gain ", n) and (b, n) not in NO_POWER:
+                raise SystemExit(f"{b} {title}: {n!r} has the pages {hit}")
+            table.append([f"{a}–{z}", f"[{n}](../psychic-powers/{hit.pop()})" if len(hit) == 1 else n + "†" * ((b, n) in NO_POWER)])
+        out += [f"## {LINE_NAMES[line]}", "", f"### {title.split(': ')[1]} ({line.upper()})", "", f"**{title}**", "", *md(table)]
+        out += ["† The book has no description of this power.", ""] if any(b == x for x, _ in NO_POWER) else []
+        out += [cite(b, p, p), ""]
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -325,7 +367,7 @@ def main() -> int:
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
-    text = {b: paragraphs(args.raw_dir, meta[b]) for b in [*BOOKS, *{e[0] for v in ERRATA.values() for e in v}]}
+    text = {b: paragraphs(args.raw_dir, meta[b]) for b in [*BOOKS, EXCESS, *{e[0] for v in ERRATA.values() for e in v}]}
     today, folder = datetime.date.today().isoformat(), args.out / "psychic-rules"
     cite = lambda b, a, z: f"_Source: {source_label({'slug': b, 'line': meta[b]['line']}, meta)}, p. {a}" + (f"–{z}" if z > a else "") + "_"      # noqa: E731
     pages = {}
@@ -372,9 +414,14 @@ def main() -> int:
                                              "**See also:** [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md), [Da Power of Waaagh!](../talents/da-power-of-waaagh.md), [Psychic Phenomena and Perils of the Warp](psychic-phenomena.md)", "",
                                              f"Other game lines: Only War has [one table of its own]({OW_PERILS}), which replaces only Perils of the Warp. Black Crusade has no table; doubles cause [‘Eadbang](../creatures/weirdboy.md#black-crusade), a hit to the head.", "",
                                              "## Rogue Trader", "", *waaagh(paragraphs(args.raw_dir, meta[NAVIS]), json.loads((args.manifest.parent / "waaagh_tables.json").read_text())), cite(NAVIS, 59, 60)])
+    pages["random-psychic-powers"] = "\n".join(["---", 'title: "Random Psychic Powers"', "slug: random-psychic-powers", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [dh1, bc, ow, dh2]",
+                                               "tags: [psychic-rules, line-dh1, line-bc, line-ow, line-dh2]", "sources:", *(f'  - "{meta[b]["line"]}/{b} p{p}"' for b, p, _, _ in RANDOM), "---", "", "# Random Psychic Powers", "",
+                                               "Tables for a randomly gained power. The drug [Spook](../gear/drugs.md#spook) uses all four; a [Wyrd](../background-packages/wyrd.md) (DH1) rolls on the first.", "",
+                                               *random_powers(text, meta, args.out / "psychic-powers", cite)])
     lines = [meta[b]["line"] for b in BOOKS]
     index = [("Using Psychic Powers", "using-psychic-powers", "DH1, RT, DW, BC, OW, DH2", "Psy Rating, Focus Power, power levels, sustaining, detecting"), ("Psychic Phenomena and Perils of the Warp", "psychic-phenomena", "DH1, RT, DW, BC, OW, DH2", "both tables of each game line"),
              ("Perils of Da Waaagh!", "perils-of-da-waaagh", "RT", "the tables Ork Weirdboyz roll on, from The Navis Primer"),
+             ("Random Psychic Powers", "random-psychic-powers", "DH1, BC, OW, DH2", "tables for the drug Spook and for Wyrds"),
              ("Psychic Attacks", "psychic-attacks", "BC, OW, DH2", "Bolt, Barrage, Storm and Blast"), ("Psychic Familiars", "psychic-familiars", "RT", "familiars from The Navis Primer"), ("Astropathic Messages", "astropathic-messages", "RT", "sending, intercepting and deciphering messages, from The Navis Primer"), ("Astropathic Dedications", "astropathic-dedications", "RT", "choirs an Astropath has served in, options at character creation, from The Navis Primer"), ("Psykers", "psykers", "DH1, RT, DW, BC, OW, DH2", "kinds of psyker")]
     pages["psychic-rules"] = "\n".join(["---", 'title: "Psychic Rules"', "slug: psychic-rules", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [psychic-rules, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in BOOKS), "---", "",
                                         "# Psychic Rules", "", *md([["Page", "Game lines", "Contents"], *([f"[{t}]({s}.md)", g, c] for t, s, g, c in index)])])

@@ -190,7 +190,10 @@ def general(text, folder):
 
 
 HALL = "../qualities/hallucinogenic-quality.md"
-NAMED = [(r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
+RANDOM = PSY + "random-psychic-powers.md#"
+NAMED = [(r"Table 5[–-]15: ?Random Psychic Powers", RANDOM + "random-psychic-powers-dh1"), (r"Table 2[–-]7: ?Random Psychic Powers", RANDOM + "random-psychic-powers-bc"),
+         (r"Table 6[–-]22: ?Spook Effects", RANDOM + "spook-effects-ow"), (r"Table 5[–-]16: ?Spook Effects", RANDOM + "spook-effects-dh2"),
+         (r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
           (r"Table 4[–-]5: ?Pow(?:a’|er) Burst Effects", "../psychic-powers/powa-burst.md"),
           (r"(?:Table 5[–-]8: ?Hallucinogen Effects|Hallucinogen Effects Table)", HALL + "#hallucinogen-effects-dh1"), (r"Table 5[–-]5: ?Hallucinogen Effects", HALL + "#hallucinogen-effects-rt"),
           (r"Table 5[–-]3: ?Hallucinogen(?:ic)? Effects", HALL + "#dark-heresy-2nd-ed"), (r"(?:Table (?:5[–-]1|6[–-]7): ?Hallucinogen(?:ic)? Effects|Hallucinogenic Effects(?= \(see page 150))", HALL)]
@@ -209,7 +212,7 @@ def named(text, folder):
 
 
 def add(text, folder):
-    if re.search(r"Weird Fings|Eadbang|Burst Effects|Hallucinogen(?:ic)? Effects", text):
+    if re.search(r"Weird Fings|Eadbang|Burst Effects|Random Psychic Powers|Spook Effects|Hallucinogen(?:ic)? Effects", text):
         text = named(text, folder)
     text = general(psychic(text, folder), folder)
     if folder == FOLDER:

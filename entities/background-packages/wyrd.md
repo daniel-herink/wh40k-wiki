@@ -3,7 +3,7 @@ title: "Wyrd"
 slug: wyrd
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -23,7 +23,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Corruption:** You start the game with 1d5 Corruption Points.
 
-**Wyrd Power:** You have a single psychic power that is randomly generated at the point of character creation (use Table 5–15: Random Psychic Powers on page 149 of the Dark Heresy Rulebook). You have no psy rating. Instead, you always roll 1d10 and add your Willpower bonus to use the power. You generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) as normal, but may re-roll a result of 9 on the power roll. You may never gain additional psychic powers except by metamorphosing into a full nascent psyker (see pages 89-90 in The Inquistors Handbook). You are, however, a psyker for the purposes of rules that relate to psykers.
+**Wyrd Power:** You have a single psychic power that is randomly generated at the point of character creation (use [Table 5–15: Random Psychic Powers](../psychic-rules/random-psychic-powers.md#random-psychic-powers-dh1) on page 149 of the Dark Heresy Rulebook). You have no psy rating. Instead, you always roll 1d10 and add your Willpower bonus to use the power. You generate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) as normal, but may re-roll a result of 9 on the power roll. You may never gain additional psychic powers except by metamorphosing into a full nascent psyker (see pages 89-90 in The Inquistors Handbook). You are, however, a psyker for the purposes of rules that relate to psykers.
 
 ## Background
 
