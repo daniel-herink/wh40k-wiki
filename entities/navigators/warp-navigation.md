@@ -16,6 +16,8 @@ sources:
 
 # Warp Navigation (Core Rulebook)
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 ## Navigating the Warp
 
 The primary role of all Navigators is guiding ships into, through, and out of the warp. Whilst the rest of the ship’s crew and the ship’s captain maintain the systems of the ship, keeping the vessel’s plasma and warp drives functioning and its Gellar Field strong, the Navigator carefully studies the currents and fluctuations of the warp as well as the distance and strength of the Astronomican. Using this information, he tells the captain to make course corrections and when it is wise to leave or enter the warp. The actual Translation—as entering and exiting the warp is known—from real space to warp space or vice versa is relatively simple and does not require the skill of a Navigator, though his input can be invaluable lest the vessel find itself immediately assailed by an empyreal storm, warp rift, or worse. Once the vessel is in the warp, however, not having a Navigator would leave a captain with no idea as to the vessel’s position relative to real space, the distance they have travelled, or where they will end up when the ship exits the warp except crude guesswork based on existing warp charts.

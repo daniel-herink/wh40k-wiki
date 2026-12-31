@@ -3,7 +3,7 @@ title: "Xenos-tech Components"
 slug: xenos-tech-components
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [starship-component, xenos-tech, line-rt]
 sources:
@@ -53,9 +53,9 @@ _Source: RT Hostile Acquisitions, p. 75_
 |---|---|---|---|---|---|
 | RT Core Rulebook | 207 | All ships | 8 | 4 | 3 |
 
-A wondrous and terrible mechanism used on the ships of the enigmatic Eldar. To possess it is to invite damnation, but even crudely and imperfectly installed aboard a ship, the ghost Components Availability Supplemental Components costing 1 SP, Essential Components Scarce Supplemental Components costing 2 SP, Essential Components costing +1 SP Rare Supplemental Components costing 3 SP, Essential Components costing +2 SP Very Rare Archeotech Components Extremely Rare Xenotech Components Near Unique
+A wondrous and terrible mechanism used on the ships of the enigmatic Eldar. To possess it is to invite damnation, but even crudely and imperfectly installed aboard a ship, the ghost field’s powers create phantoms of its ship to confound enemy auger arrays. Ghostly Echoes: All ships firing at a ship with a functioning Ghost Field suffer –20 to their Ballistic Skill Tests. If the ship is firing a lance weapon, it suffers a –30 instead. Any piloting tests to perform [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run) suffer a –30. Energetic Interference: A ship with a Ghost Field must choose whether it is using its Void Shields or Ghost Field at the beginning of combat.
 
-_Source: RT Core Rulebook, p. 208_
+_Source: RT Core Rulebook, p. 208–209_
 
 ## Shard Cannon Battery
 
@@ -173,7 +173,7 @@ _Source: RT Hostile Acquisitions, p. 75–76_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 76 | All Ships | 8 | 4 | 4 |
 
-A defence found upon some Eldar vessels, the Shadowfield protects a vessel by concealing it within a cloud-like fog of darkness and false shapes. Even if a vessel is able to identify the presence of such a shielded starship, little information about its Components or its precise location can be identified. Installing this Component in an Imperial vessel is a clear sign of heresy. Of course, the consequences of heresy may be much less severe for some explorers than the threat of being identified. Darkened Craft: This Component grants a +20 bonus to the [Silent Running](../starship-rules/starship-combat.md#silent-running) Manoeuvre. Any Active Augury or Focused Augury Extended Action attempted against the vessel suffers a –20 penalty. Rolling Fog: All ships firing at a ship with a functioning Shadowfield suffer a –20 to their Ballistic Skill Tests. Any [Pilot](../skills/pilot-skill.md) Tests to perform [Hit and Run attacks](../starship-rules/starship-combat.md#hit-and-run) suffer a –30. Energetic Interference: A ship with a Shadowfield must choose whether it is using its Void Shields or Shadowfield at the beginning of combat.
+A defence found upon some Eldar vessels, the Shadowfield protects a vessel by concealing it within a cloud-like fog of darkness and false shapes. Even if a vessel is able to identify the presence of such a shielded starship, little information about its Components or its precise location can be identified. Installing this Component in an Imperial vessel is a clear sign of heresy. Of course, the consequences of heresy may be much less severe for some explorers than the threat of being identified. Darkened Craft: This Component grants a +20 bonus to the [Silent Running](../starship-rules/starship-combat.md#silent-running) Manoeuvre. Any Active Augury or Focused Augury Extended Action attempted against the vessel suffers a –20 penalty. Rolling Fog: All ships firing at a ship with a functioning Shadowfield suffer a –20 to their Ballistic Skill Tests. Any [Pilot](../skills/pilot-skill.md) Tests to perform Hit and Run attacks suffer a –30. Energetic Interference: A ship with a Shadowfield must choose whether it is using its Void Shields or Shadowfield at the beginning of combat.
 
 _Source: RT Hostile Acquisitions, p. 76_
 

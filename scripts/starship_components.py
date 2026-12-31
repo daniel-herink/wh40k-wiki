@@ -18,7 +18,7 @@ GROUP = re.compile(rf"^(?:{'|'.join(GROUPS)})(?= |$)", re.I)
 HEADER = re.compile(r"^(?:(?:Essential|Supplemental|Archeotech|Xeno-tech|Xenos-tech) Components?) Appropriate Hull Types? Power Space SP ", re.I)
 RANGES = {"rt-corerulebook": (200, 209), "rt-intothestorm": (157, 165), "rt-battlefleetkoronus": (32, 43), "rt-hostileacquisitions": (70, 79)}
 CAPTION = re.compile(r"^(?:#+ )?Table (\d+)\s*[–—-]\s*(\d+)")
-FRAGMENT = re.compile(r"^(?:Crit Rating Range|Appropriate Hull Types|Xenos-tech Components$|Upgrade Rarity|Gellar Fields$|†? ?This component may not)", re.I)
+FRAGMENT = re.compile(r"^(?:Crit Rating Range|(?:Supplemental Components )?Appropriate Hull Types|Components Availability|Supplemental Components costing|Archeotech Components Extremely Rare|Xenotech Components Near Unique|Raiders, Frigates, Light Gryphonne|2 6 1 4 – – –|Xenos-tech Components$|Upgrade Rarity|Gellar Fields$|†? ?This component may not)", re.I)
 
 
 def group_of(s):
@@ -216,6 +216,12 @@ def components(text):
         if s["name"] == "Single Void Shield Array":          # the next one has no heading in the text layer
             x = s["text"].pop()
             secs.append(dict(s, name="Multiple Void Shield Array", text=[x[len("Multiple Void Shield Array "):]], pages=s["pages"][-1:]))
+        if s["name"] == "Ghost Field":                       # goes on behind the next heading, on p. 209
+            rest = [(p, x) for p, x in text[s["book"]] if x.startswith("field’s powers create phantoms")]
+            if len(rest) != 1:
+                raise SystemExit("Ghost Field: second half not found")
+            s["text"].append(rest[0][1])
+            s["pages"].append(rest[0][0])
         if s["name"] == "salvage systems":                   # a letter printed in between
             s["text"] = [x for x in s["text"] if not x.startswith("Fleet Communiqué")]
         if not s["name"]:

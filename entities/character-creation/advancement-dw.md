@@ -15,6 +15,8 @@ sources:
 
 # Advancement (DW)
 
+**Variant rules (fan-made):** [Deathwatch House Rules](../variant-rules/deathwatch-house-rules.md)
+
 **See also:** [Using Skills](../skills/using-skills.md), [Using Talents](../talents/using-talents.md)
 
 ## Specialities

@@ -7,8 +7,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 304 files in the manifest, 122 included (102 official, 6 errata, 14 fan).
-- 6082 pages in entities/. Lint: 6082 pages checked, 0 problems.
-- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles and The Traitor Legions are done; next is The Emperor's Angels, then Legends of the Expanse and the Necron Character Guide.
+- 6160 pages in entities/. Lint: 6160 pages checked, 0 problems.
+- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions and The Emperor's Angels are done; next is Legends of the Expanse, then the Necron Character Guide.
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -16,14 +16,14 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 | Category | Pages | Script | State |
 |---|---|---|---|
-| Weapons | 1103 | build_item_pages.py | done, official and fan books |
+| Weapons | 1105 | build_item_pages.py | done, official and fan books |
 | Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
-| Talents | 858 | build_talent_pages.py | done |
+| Talents | 905 | build_talent_pages.py | done |
 | Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
 | Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
-| Alternate ranks and packages | 210 | build_rank_pages.py | done |
+| Alternate ranks and packages | 220 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
 | Solo and Squad Mode abilities | 25, plus 9 of the Traitor Legions (fan) | build_mode_pages.py, build_traitor_legions.py | done; 2 abilities are flagged as cut short |
 | Psychic powers | 562 | build_power_pages.py | done, official and fan books |
@@ -42,10 +42,10 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
 | Weapon and armour qualities | 81, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
 | Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 805 also stand on the pages they concern, 16 stay on the errata pages only (misprints, adventure text); 105 optional DW weapon profiles on the weapons' pages |
-| Deeds (DW) | 31, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach; with errata |
+| Deeds (DW) | 41, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach, with errata; ten fan-made training packages (build_emperors_angels.py) |
 | Chapter Trappings (DW) | 1 page, 33 trappings of 20 Chapters (entities/chapter-trappings/) | build_deed_pages.py | Core Rulebook, Rites of Battle, First Founding, Honour the Chapter; with errata |
 | Distinctions (DW) | 1 page, 27 Marks and 5 example Distinctions (entities/distinctions/) | build_deed_pages.py | Rites of Battle p. 90-98; with errata |
-| Starship hulls (RT) | 59, plus an index (entities/starship-hulls/) | build_starship_pages.py, starship_hulls.py | 36 official (Core Rulebook, Into the Storm, Battlefleet Koronus), 23 fan-made; with errata |
+| Starship hulls (RT) | 64, plus an index (entities/starship-hulls/) | build_starship_pages.py, starship_hulls.py | 36 official (Core Rulebook, Into the Storm, Battlefleet Koronus), 28 fan-made, of these 5 from build_emperors_angels.py; with errata |
 | Starship Components (RT) | 19, plus an index (entities/starship-components/) | build_starship_pages.py, starship_components.py | 212 official Components and upgrades, one page per type; with errata |
 | Fan-made starship material (RT) | 2 (fan-made-components, fan-made-starship-rules) | build_starship_fan_pages.py | 33 Components and 11 attack craft; Eldar ship construction, abilities by race, custom ships |
 | Starships, ready-made (RT) | 99, plus an index (entities/starships/) | build_starship_pages.py, starship_vessels.py, starship_vessel_pages.py | 101 entries from 13 official books; Aegis and Ordained Destiny are in two books each; linked to hulls and Components |
@@ -65,7 +65,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Generators | 11, plus an index (entities/generators/) | build_generators.py | daemons, xenos, flora and fauna, space hulks, quick star systems, starship encounters, xenos remnants, sub-plots, adversary upgrades; 58 tables in data/generator_tables.json |
 | Campaigns | 11, plus an index (entities/campaigns/) | build_campaigns.py | nemeses, launching a Black Crusade, experience awards, encounters, warp breaches, military campaigns, mission complications, 25 investigation templates, 13 Deathwatch missions; tables in data/campaign_tables.json |
 | Additions of the GM tools | 8 additions to other pages | build_gm_additions.py | diseases, daemonic names, sacred numbers, Daemon Princes, returning daemons, warp routes, Hadex Anomaly, Eyes of Wrath |
-| Variant rules | 3, plus an index (entities/variant-rules/) | build_variant_rules.py, build_flyer_rules.py | fan rules that replace the official las and bolt weapons (swap tables in data/variant_rules.json), and aerial combat for Only War |
+| Variant rules | 5, plus an index (entities/variant-rules/) | build_variant_rules.py, build_flyer_rules.py, build_emperors_angels.py | fan rules that replace the official las and bolt weapons (swap tables in data/variant_rules.json), aerial combat for Only War, starships and house rules for Deathwatch |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |
@@ -83,7 +83,7 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 ## Checks
 
 - Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
-- Table validator: 2859 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
+- Table validator: 2863 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
 - Internal links on the psychic pages: none broken.
 
 ## Psychic powers

@@ -20,6 +20,8 @@ sources:
 
 # Building a Starship
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 ## RT Core Rulebook
 
 ### Anatomy of a Starship

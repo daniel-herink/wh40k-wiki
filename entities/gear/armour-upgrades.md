@@ -4,7 +4,7 @@ slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
 updated: 2026-12-30
-lines: [dh1, rt, bc, dh2]
+lines: [dh1, rt, dw, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
   - "bc/bc-core-rulebook"
@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-power-armour3"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-the-emperor-s-angels-8-10-2018"
   - "rt/rt-hostileacquisitions"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
@@ -23,15 +24,19 @@ sources:
 | [Ablative](#ablative) | BC |
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Advanced Materials](#advanced-materials) | RT |
+| [Armor Restoration](#armor-restoration) | DW |
+| [Armor Synchronization](#armor-synchronization) | DW |
 | [Auto-Senses](#auto-senses) | DH2 |
 | [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
 | [Ceramite](#ceramite) | BC |
 | [Ceramite Plating](#ceramite-plating) | DH2 |
+| [Ceramite Refinement](#ceramite-refinement) | DW |
+| [Ceramite Reinforcement](#ceramite-reinforcement) | DW |
 | [Concealed Weapon](#concealed-weapon) | RT |
 | [Deflective Construction](#deflective-construction) | RT |
 | [Devotional Iconography](#devotional-iconography) | DH2 |
 | [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour) | DH1 |
-| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
+| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2, DW |
 | [Impact Gel Cells](#impact-gel-cells) | RT |
 | [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour) | DH1 |
 | [Insulated](#insulated) | BC |
@@ -40,6 +45,7 @@ sources:
 | [Lumen-heraldry](#lumen-heraldry) | RT |
 | [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour) | DH1 |
 | [Nightshroud Layer](#nightshroud-layer) | RT |
+| [Omniscope](#omniscope) | DW |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
 | [Power Assisted](#power-assisted) | RT |
 | [Reflec Coating](#reflec-coating) | RT |
@@ -56,6 +62,7 @@ sources:
 | [Vac-Sealed](#vac-sealed) | BC |
 | [Void Thrusters (Power Armour)](#void-thrusters-power-armour) | DH1 |
 | [Vox Caster (Power Armour)](#vox-caster-power-armour) | DH1 |
+| [“Explosive” Armor Release](#explosive-armor-release) | DW |
 
 ## Ablative
 
@@ -110,6 +117,38 @@ _Source: DH2 Errata and FAQ v1.2, p. 6_
 Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours. However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical. Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
+
+## Armor Restoration
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | 25 | Respected |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+A comprehensive set of overhauls that restore untold functionality to a suit of Mark VII Power Armor. This unlocks untold abilities and records from wearers past. Armor Restoration allows the Space Marine to roll or select (GM Discretion) one additional Power Armor History and apply the benefits to their armor. Special: One time cost, applies to armor permanently. (As with cybernetics purchased with Requisition) Requisition: 25 Renown: Respected
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
+
+## Armor Synchronization
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | 25 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+A procedure which brings forth traits in a suit of Power Armor most well suited to the Marine who wears it. Armor Synchronization allows the Space Marine to remove their rolled Armor History and select a new one of their choosing. This may (at GM Discretion) be allowed for free during character creation to allow the Marines to choose the armor history of their choice. This may be taken multiple times, (provided the GM allows it), and each time the requisition cost must be paid. This may be used to change the result from the Armor Restoration Armor Modification if it is rolled. New Armor Histories selected must make sense for the character and be tailored to their strengths. Requisition: 25 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
 ## Auto-Senses
 
@@ -166,6 +205,38 @@ _Source: BC Core Rulebook, p. 178_
 Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the [Flame](../qualities/flame-quality.md) or [Melta](../qualities/melta-quality.md) qualities and other heat-based attacks. Used With: Carapace and power armour.
 
 _Source: DH2 Enemies Within, p. 50_
+
+## Ceramite Refinement
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | 15 | Respected |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+The plates on the Space Marine’s Mark VII armor are refined and perfected, granting additional protection on all locations. This upgrade increases the Space Marine’s Mark VII armor to [Master Craftsmanship](../qualities/craftsmanship.md), granting +1 armor to all locations and decreasing weight by half. Requisition: 15 Renown: Respected
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
+
+## Ceramite Reinforcement
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | 25 | Respected |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+A series of plates that improve the effectiveness of the thinner plates Space Marine’s standard Mark VII Power Armor. Increase the armor rating of the standard Mark VII Power Armor to 10 points on all locations (where applicable). Special: One time cost, applies to armor permanently. (As with cybernetics purchased with Requisition) Requisition: 25 Renown: Respected
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
 ## Concealed Weapon
 
@@ -227,9 +298,10 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Hexagrammatic Wards
 
-| Source | Page | Authority | Wt | Availability |
-|---|---|---|---|---|
-| DH2 Enemies Within | 50 | official | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH2 Enemies Within | 50 | official | — | Extremely Rare | — | — |
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | — | — | 30 | Respected |
 
 ### Description
 
@@ -238,6 +310,12 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The [Warp Weapon](../qualities/warp-weapon-quality.md) quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
 
 _Source: DH2 Enemies Within, p. 50_
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage and keeps its value against attacks made with the Warp Weapon effect. Requisition: 30 Renown: Respected
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
 ## Impact Gel Cells
 
@@ -356,6 +434,22 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released. Effect: Armour with this upgrade grants the user a +30 bonus to [Concealment](../skills/concealment-skill.md) Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion. Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
+
+## Omniscope
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 31 | fan | 30 | Distinguished |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+Source Disclaimer: below from www.wh40k.lexicanum.com The Omniscope is a piece of Space Marine technology used by Centurions, which make use of Omniscopes to better direct their firepower. Omniscopes grant a +10 to all Weapon Skill and Ballistic Skill tests while in Centurion Armor Requisition: 30 Renown: Distinguished Special: Centurion Specific
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 31 (fan)_
 
 ## Pentagramatic Wards
 
@@ -588,3 +682,19 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 The suit has an integral vox caster (p151).
 
 _Source: DH1 Power Armour, p. 7 (fan)_
+
+## “Explosive” Armor Release
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 28 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+A series of charged electromagnetic plates that, when given the command, will invert their polarity and allow a Space Marine to rapidly open the release plates of their armor and step out of it immediately. This does not damage the armor, but it must be re-equipped as normally donned. The plates are powered by the standard Power Armor Backpack Power Supply. This upgrade may be applied to any type of armor (Standard Variants, Terminator or Centurion) Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_

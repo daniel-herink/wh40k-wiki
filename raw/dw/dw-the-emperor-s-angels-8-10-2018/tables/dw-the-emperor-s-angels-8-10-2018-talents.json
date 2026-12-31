@@ -1,0 +1,366 @@
+{
+ "slug": "dw-the-emperor-s-angels-8-10-2018",
+ "talents": [
+  {
+   "name": "Void Accustomed",
+   "page": 6,
+   "text": [
+    "Characters with this talent do not suffer the penalties for fighting in zero-gravity and are considered able to move around without needing to make a test to avoid flying off into space (particularly risky maneuvers and extenuating circumstances still require a roll) (See Deathwatch page 210)."
+   ]
+  },
+  {
+   "name": "Brothers in Spirit",
+   "page": 7,
+   "text": [
+    "Cost: 500XP Benefit: Those who are not gifted with the impressive biology of the Space Marines may still be taught their tactics. A Marine with this advance may treat a number of Non-Space Marine Allies equal to Fellowship Bonus as Space Marines for the purposes of Cohesion and Squad Mode. Cohesion may now be spent to engage the various general Squad Modes, but not Chapter Squad Modes or Solo Modes. The cost of Squad Modes when humans are included is increased by 2 Cohesion."
+   ]
+  },
+  {
+   "name": "Walking With Angels",
+   "page": 7,
+   "text": [
+    "Cost: 1,000XP Benefit: After significant time spent learning the tactics and fighting alongside the Adeptus Astartes, these humans have learned to mimic them to an almost perfect degree. Those who take this advance may now benefit from the Chapter Squad modes of their Marine counterparts. They may also now benefit from Solo Modes based on their experience level as detailed in the Deathwatch Core Rulebook, but they may use them half as often as Space Marines (minimum once)."
+   ],
+   "prerequisites": "Non-Space Marine"
+  },
+  {
+   "name": "Way of the Crusader",
+   "page": 7,
+   "text": [
+    "Cost: 1,000 XP Benefit: Those who take this Talent have grown exceptionally adept at hunting down that which is Heretical and Unclean, channeling their fury and allowing devastating hits to land with increased frequency. Those who take this Talent no longer need to re-roll to confirm Righteous Fury on Traitor Marines and Heretics."
+   ]
+  },
+  {
+   "name": "Way of the Daemonslayer",
+   "page": 7,
+   "text": [
+    "Cost: 1,000 XP Benefit: Those who take this talent have grown exceptionally adept at hunting down Immaterial threats from beyond the veil of our reality, channeling their fury and allowing devastating hits to land with increased frequency. Those who take this Talent no longer need to re-roll to confirm Righteous Fury on Daemons and other Warp Entities."
+   ]
+  },
+  {
+   "name": "Vanguard of Destruction",
+   "page": 7,
+   "text": [
+    "Cost: 1,000 XP Benefit: So skilled in the art of assault has the Battle Brother become that they now gain the benefits of both the Angel of Death and Wings of Angels Special Abilities (Deathwatch Core Rulebook page 73)."
+   ],
+   "prerequisites": "Assault Marine"
+  },
+  {
+   "name": "Geneticae Sciolo",
+   "page": 10,
+   "text": [
+    "The Apothecary Primaris may remove impurities from the bodies of humans. Make a Challenging (+0) Medicae test, remove a number of Corruption points equal to 1+Degrees of success from the patient. If this brings them below a Threshold for Mutations, that mutation is removed. This talent may be used once per week per patient."
+   ]
+  },
+  {
+   "name": "Medicinae Mirare",
+   "page": 10,
+   "text": [
+    "The Apothecary Primaris gains the benefit of all three Apothecary Special Abilities (Guardian of Purity, Create Toxins, and Enhance Healing)."
+   ]
+  },
+  {
+   "name": "Mentis Peritum",
+   "page": 10,
+   "text": [
+    "The Apothecary Primaris can treat the mental trauma of those who spend their live facing the unknowable. By making a Challenging (+0) Medicae Test the Apothecary Primaris may remove a number of Insanity points equal to 1+Degrees of Success from the patient. If this brings them beneath an Insanity threshold, they lose the Disorder that it previously called or lessen the effects of the Primarch’s curse by one level. This talent may be used once per week per patient."
+   ]
+  },
+  {
+   "name": "Venenum Fortissimum",
+   "page": 10,
+   "text": [
+    "The Apothecary Primaris has become so skilled at creating toxins that theirs have a potency unmatched by any others in the Imperium. The Toxins manufactured by the Apothecary Primaris now instill a penalty of -(5*Intelligence Bonus of creator) to all creatures attempting to resist the extra damage."
+   ],
+   "prerequisites": "Create Toxins or Medicinae Mirare"
+  },
+  {
+   "name": "Venenum Nubes",
+   "page": 10,
+   "text": [
+    "The Apothecary Primaris has learned to distill his toxins into an aerosol cartridge that dispenses its payload on contact. The Apothecary Primaris may create a number of cartridges for ranged weapons equal to Twice his Intelligence Bonus, allowing the toxic quality to the enemy targeted plus all those within Blast(2). This effect does not stack, but may be re-applied with a second shot if resisted. If applied to a Melee weapon, the toxin affects all enemies adjacent to the wielder, then function as Create Toxins normally does for Melee weapons."
+   ],
+   "prerequisites": "Create Toxins or Medicinae Mirare"
+  },
+  {
+   "name": "Trick Shot",
+   "page": 12,
+   "text": [
+    "The Astartes Marksman has mastered the art of landing hits on a target, even ones around corners. They may make an appropriate difficulty Awareness Test to discern where a target is, then may make a called shot to hit them at an additional -20 penalty. On a successful hit, damage is rolled normally."
+   ]
+  },
+  {
+   "name": "Piercing Shot",
+   "page": 12,
+   "text": [
+    "The Astartes Marksman has learned where best to hit targets en masse to fell the greatest number of them. When attacking a Horde with a weapon with the Accurate quality , the Marksman does an additional point of damage to the Horde for every two degrees of success scored on the attack roll."
+   ]
+  },
+  {
+   "name": "Precise Targeting",
+   "page": 12,
+   "text": [
+    "The Astartes Marksman has learned how to cause damage done by their weapons by targeting weak points in armor.. When wielding a weapon with the Accurate quality, the weapon gains 3 Penetration in the Marksman’s hands."
+   ]
+  },
+  {
+   "name": "Linear Penetration (X)",
+   "page": 12,
+   "text": [
+    "When wielding a weapon with the Accurate quality, the Astartes Marksman treats the weapon as having the Devastating (X) quality, where X is the number of times this talent has been taken."
+   ],
+   "prerequisites": "Previous Linear Penetration (If Applicable)"
+  },
+  {
+   "name": "Master Defender",
+   "page": 14,
+   "text": [
+    "The Bastion has learned to treat their combat shield as an extension of themselves. The additional armor from a shield now extends to all armor locations instead of just the arm and body."
+   ]
+  },
+  {
+   "name": "Powerful Riposte",
+   "page": 14,
+   "text": [
+    "The Bastion’s skill has grown such that they are able to strike at the most vulnerable points of foes after parrying with their Shield. The Bastion gains an additional 3 Armor Penetration if they successfully hit with a Counter Attack."
+   ],
+   "prerequisites": "Shield Bash"
+  },
+  {
+   "name": "Shield Bash",
+   "page": 14,
+   "text": [
+    "The Bastion has learned to follow up their strikes with devastating blows from their melee weapons. After a successful Parry with a shield, the Bastion may use the Counter Attack talent with either the Shield or their wielded weapon."
+   ],
+   "prerequisites": "Counter Attack"
+  },
+  {
+   "name": "Unbreakable Defense",
+   "page": 14,
+   "text": [
+    "The Bastion learns to catch the mightiest blows on even the slightest bit of their shield. The Bastion may reroll one failed Parry attempt per round."
+   ]
+  },
+  {
+   "name": "Ace Pilot",
+   "page": 17,
+   "text": [
+    "The Combat Pilot may now combine up to two maneuvers as part of the same action without the additional -10 penalty. They no longer apply vehicle size penalties on maneuver actions."
+   ]
+  },
+  {
+   "name": "Balls to the Wall!",
+   "page": 17,
+   "text": [
+    "The Combat Pilot excels in operating at high speeds. They may now move twice (make a full move) and attack as part of one action, turning in between as craft rules permit. Additionally, attacks made against their craft suffer a -20 Penalty due to their rapid transit."
+   ]
+  },
+  {
+   "name": "Best Foot Forward",
+   "page": 17,
+   "text": [
+    "The Combat Pilot has learned the benefit of taking hits on the sturdiest part of their craft, and is now able to perform maneuvers to present that side first out of reflex. The Combat Pilot treats the highest",
+    "Armor rating of the craft as the Armor rating on all parts of the craft. Additionally, they add their Rank as a bonus to Armor on all locations of any craft they pilot (Not including Capital-Sized Voidships)."
+   ]
+  },
+  {
+   "name": "Do a Barrel Roll!",
+   "page": 17,
+   "text": [
+    "The Combat Pilot may now make a Challenging (+0) Pilot Check to negate any damage their vehicle suffers from one source once per round."
+   ]
+  },
+  {
+   "name": "Stay on Target",
+   "page": 17,
+   "text": [
+    "The Combat Pilot may aid those firing onboard weapons (including themselves). By taking a half action and making a Challenging (+0) Pilot Test appropriate to the vehicle they are piloting, they may grant a 5+(5*Degrees of Succes) Bonus to the next Ballistic Skill Test of one of the vehicle’s weapons as they bring it into optimal firing arc."
+   ]
+  },
+  {
+   "name": "Adapted Ammunition",
+   "page": 19,
+   "text": [
+    "The Devastator Dominus has mastered the art of using volatile and dangerous ammunition. When the Devastator Dominus uses ammunition that has a drawback, they ignore the drawback but gain the benefits."
+   ]
+  },
+  {
+   "name": "Eviscerating Shots (X)",
+   "page": 19,
+   "text": [
+    "When fighting Hordes, the ranged weapons wielded by the Devastator Dominus are treated as having the Devastating (X) Trait, where X is the number of times the talent has been taken, or increase the Devastating Trait of a weapon by the number of times the trait has been taken."
+   ]
+  },
+  {
+   "name": "Sweeping Arc",
+   "page": 19,
+   "text": [
+    "When the Devastator Dominus fells a foe with a semi-auto or full-auto burst, they may allocate the remaining hits to any target in range, no longer limited to 2 meters."
+   ]
+  },
+  {
+   "name": "Hold The Line",
+   "page": 19,
+   "text": [
+    "The Devastator Dominus has mastered the art of wielding their Heavy Weapons, and may now use them when engaged in Melee, albeit at a - 40 Penalty. Note that if they are within the blast of the weapon (as with a Plasma Cannon) they will take damage if in the blast radius. They may also attempt to Parry with their Heavy Weapons, though they count as Unbalanced. Heavy weapons used to parry do not suffer the risk of being destroyed by Power Weapons."
+   ]
+  },
+  {
+   "name": "Master of Devastation",
+   "page": 19,
+   "text": [
+    "The Devastator Dominus gains the benefit of both Devastator Marine Special Abilities (Immovable Warrior and Unrelenting Devastation)"
+   ]
+  },
+  {
+   "name": "Catch Blows",
+   "page": 21,
+   "text": [
+    "The Martial Artist is now able to parry strikes while Unarmed by catching limbs and redirecting weapons. This does not function in Centurion Armor."
+   ]
+  },
+  {
+   "name": "Combat Throw",
+   "page": 21,
+   "text": [
+    "The Martial Artist is able to catch blows and throw those who attempted to deliver them into others. When the Martial Artist successfully makes a Counterattack, they immediately make an opposed strength test with the enemy. If successful, they may make an additional attack against an enemy within Strength Bonus meters. If this successful, the additional target must make an opposed Strength test against the Marine or be knocked down. The enemy thrown this way is automatically prone, and may simply be dropped adjacent to the Martial Artist without a test. If thrown over a precipice, they take falling damage as detailed in the Deathwatch Core Rulebook."
+   ],
+   "prerequisites": "Catch Blows"
+  },
+  {
+   "name": "Devastating Form",
+   "page": 21,
+   "text": [
+    "Whenever this talent is taken, choose one weapon trait to from the list below. The Martial Artist’s unarmed strikes are treated as though they have this quality.",
+    "● Balanced",
+    "● Felling (1)",
+    "● Devastating (1)",
+    "● Proven (3)",
+    "● Tearing"
+   ]
+  },
+  {
+   "name": "Piercing Blows",
+   "page": 21,
+   "text": [
+    "The Martial Artist gains additional 3 Penetration to their Unarmed Strikes."
+   ]
+  },
+  {
+   "name": "Cohesive Mastery",
+   "page": 23,
+   "text": [
+    "The Master Tactician is able to issue orders with precision and expedience, reducing the cohesion cost of all Squad Modes and Solo Modes for the entire squad by 1 (minimum 1). Additionally, the Master Tactician may call for entry into Squad Mode as a Reaction by passing a Challenging (+0) Command Test."
+   ]
+  },
+  {
+   "name": "Commanding Presence",
+   "page": 23,
+   "text": [
+    "Once per round as a free action, the Tactical Master may grant an ally of their choice a +20 to one roll for no cost. This may be used an additional two times each round for one Cohesion point per use. This talent may not be used on the Master Tactician themselves."
+   ]
+  },
+  {
+   "name": "Endure and Retaliate",
+   "page": 23,
+   "text": [
+    "The Hordeslayer may now dodge and parry Hordes with a penalty equal to ¼ the Horde’s magnitude (round down) and may confer this benefit to their squad in the same manner as detailed in Weather the Onslaught."
+   ],
+   "prerequisites": "Rank 4, Weather the Onslaught"
+  },
+  {
+   "name": "Tactical Mastery",
+   "page": 23,
+   "text": [
+    "The Master Tactician gains the benefit of both Tactical Marine Special Abilities. (Bolter Mastery and Tactical Expertise)"
+   ]
+  },
+  {
+   "name": "Undaunted and Unbroken",
+   "page": 23,
+   "text": [
+    "The Hordeslayer may now dodge and parry hordes without any penalty and confer this bonus to their squad in the same manner as detailed in Weather the Onslaught."
+   ],
+   "prerequisites": "Rank 6, Endure and Retaliate"
+  },
+  {
+   "name": "Weather the Onslaught",
+   "page": 23,
+   "text": [
+    "The Hordeslayer may now dodge and parry Hordes with a penalty equal to half the Horde’s magnitude (round down). By taking a full round action and spending a point of cohesion they may confer this benefit to the rest of their squad. By spending 2 point of Cohesion they may confer this benefit as a Half Action. By spending 3 Points of Cohesion they may confer this benefit as a Free Action. By spending 4 points of Cohesion they may confer this benefit as a Reaction. The Squad must be in Squad Mode to benefit from this ability."
+   ]
+  },
+  {
+   "name": "Concealed in Shadow",
+   "page": 25,
+   "text": [
+    "The Siegebreaker has become adept at infiltrating behind enemy lines to properly place demolitions. They no longer take any penalties to Hide or Move Silently due to Power Armor. This talent does not apply to Terminator or Centurion Armor."
+   ],
+   "prerequisites": "Concealment +20, Silent Move +20"
+  },
+  {
+   "name": "Channeled Blast",
+   "page": 25,
+   "text": [
+    "The Siegebreaker is incredibly skilled at maximizing the destructive potential for Demolitions. They now add +2 to the Blast of all explosives that they use (including Grenades and Missiles.)"
+   ]
+  },
+  {
+   "name": "Demolition Expert",
+   "page": 25,
+   "text": [
+    "When the Siegebreaker attacks, they may choose to deal damage directly to cover instead of those behind it. If they deal damage in excess of the Armor’s AP value, it is destroyed and those behind it no longer benefit from the increased AP."
+   ]
+  },
+  {
+   "name": "Piercing Shrapnel",
+   "page": 25,
+   "text": [
+    "The Siegebreaker has learned how to direct the results of explosions to pierce even the toughest armor. The Siegebreaker’s explosives gain an additional 3 Penetration."
+   ]
+  },
+  {
+   "name": "Wide-Reaching Devastation (X)",
+   "page": 25,
+   "text": [
+    "The Siegebreaker has become adept at placing explosives in masses of enemies to do the most possible damage. The Siegebreaker’s explosives are treated as having the Devastating (X) trait, where X is the number of times that this talent has been taken."
+   ]
+  },
+  {
+   "name": "Machine Spirit’s Herald",
+   "page": 27,
+   "text": [
+    "The Tank Commander has grown to anticipate the flow and needs of the passengers and vehicles as a whole. At the start of their turn as a free action, the Tank Commander may make a Challenging (+0) Drive Test appropriate to the vehicle they are driving. On a success they remove any penalties the occupants might suffer with performing actions while in a vehicle, regardless of what maneuvers may be performed. On a failure the penalties stay but do not increase."
+   ]
+  },
+  {
+   "name": "One With the Chassis",
+   "page": 27,
+   "text": [
+    "The Tank Commander has grown so familiar with the weight and handling of the various Astartes Vehicles that they no longer apply the vehicle’s Size Modifier as a penalty on any maneuver actions."
+   ]
+  },
+  {
+   "name": "Precision Collision",
+   "page": 27,
+   "text": [
+    "When the Tank Commander performs the Ram action, they are able to minimize the damage to the vehicle they are in while",
+    "dealing out more to whatever hapless victim now lies beneath the treads. The Ramming action now does an additional damage per degree of success on the Drive Test and (barring a failure) will not damage the vehicle that does the ramming."
+   ]
+  },
+  {
+   "name": "Shot on the Fly",
+   "page": 27,
+   "text": [
+    "The Tank Commander has grown so adept with the operation of their vehicle that they may now attempt an attack roll with one of their weapons as a free action while performing a nonattack maneuver, provided they are able to get a line of sight on their target and their weapon is appropriate. This attack may be Single Shot, Semi-Auto, Full Auto."
+   ]
+  },
+  {
+   "name": "Swerving Redirection",
+   "page": 27,
+   "text": [
+    "The Tank Commander knows that the best way to survive is to take hits on the strongest armor they have, and is able to redirect fire to it out of reflex. The Tank Commander treats all armor locations of their vehicle as having the highest armor value of the vehicle. Additionally, they add their Rank as additional Armor Value to all locations on any vehicle they drive."
+   ]
+  }
+ ]
+}

@@ -20,6 +20,8 @@ sources:
 
 # Fate Points
 
+**Variant rules (fan-made):** [Deathwatch House Rules](../variant-rules/deathwatch-house-rules.md)
+
 **See also:** [Experience Awards](../campaigns/experience-awards.md)
 
 ## Dark Heresy (1st ed.)

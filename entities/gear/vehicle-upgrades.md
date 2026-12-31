@@ -4,9 +4,10 @@ slug: gear/vehicle-upgrades
 type: gear-category
 created: 2026-12-26
 updated: 2026-12-30
-lines: [rt, ow]
+lines: [rt, dw, ow]
 tags: [gear, vehicle-upgrades] 
 sources:
+  - "dw/dw-the-emperor-s-angels-8-10-2018"
   - "ow/ow-aces-and-eagles"
   - "ow/ow-shield-of-humanity"
   - "rt/rt-the-fringe-is-yours"
@@ -17,12 +18,15 @@ sources:
 | Item | Lines |
 |---|---|
 | [Ablative Armour](#ablative-armour) | OW |
+| [Ablative Plating](#ablative-plating) | DW |
+| [Additional Sponson](#additional-sponson) | DW |
 | [Anbaric Claw](#anbaric-claw) | RT |
 | [Anti-Grenade Mesh](#anti-grenade-mesh) | OW |
 | [Armored Ceramite](#armored-ceramite) | RT |
 | [Armored Cockpit](#armored-cockpit) | OW |
 | [Artificer Hull](#artificer-hull) | OW |
 | [Auxiliary Drive](#auxiliary-drive) | RT |
+| [Battery Enhancement](#battery-enhancement) | DW |
 | [Blessed Autosimulacra (Vehicle)](#blessed-autosimulacra-vehicle) | RT |
 | [Bomb Scope](#bomb-scope) | OW |
 | [Bubble Canopy](#bubble-canopy) | OW |
@@ -35,6 +39,7 @@ sources:
 | [Distributed Ammunition Storage System](#distributed-ammunition-storage-system) | OW |
 | [‘Dozer Blade](#dozer-blade) | OW |
 | [Eagle-sense Augur](#eagle-sense-augur) | OW |
+| [Enhanced Sensor Suite](#enhanced-sensor-suite) | DW |
 | [Explorator Adaptions](#explorator-adaptions) | RT |
 | [Explorator Augury Web](#explorator-augury-web) | RT |
 | [Extended Wing](#extended-wing) | OW |
@@ -45,31 +50,39 @@ sources:
 | [Frag Defender](#frag-defender) | OW |
 | [Ghost Plating](#ghost-plating) | OW |
 | [Gunnery Network](#gunnery-network) | OW |
+| [Gyro-Stabilized Chassis](#gyro-stabilized-chassis) | DW |
 | [Hawk-sight Augur](#hawk-sight-augur) | OW |
 | [High Angle Elevators](#high-angle-elevators) | OW |
 | [Holo-Grid](#holo-grid) | OW |
 | [Illumination Flares](#illumination-flares) | OW |
+| [Increased Armor](#increased-armor) | DW |
 | [Infrared Targeting Equipment](#infrared-targeting-equipment) | OW |
 | [Intricate Camouflage](#intricate-camouflage) | OW |
 | [Lathe Pattern Chaff Launcher](#lathe-pattern-chaff-launcher) | OW |
 | [Loyalty Spirit](#loyalty-spirit) | OW |
 | [Mark of Daring](#mark-of-daring) | OW |
 | [Mine Sweeper](#mine-sweeper) | OW |
+| [Modified Engine](#modified-engine) | DW |
 | [Overdrive](#overdrive) | OW |
 | [Plasma Flares](#plasma-flares) | OW |
+| [Power Field (Ryza Pattern)](#power-field-ryza-pattern) | DW |
 | [Power Field Generator](#power-field-generator) | OW |
 | [Ramjet Diffraction Grid](#ramjet-diffraction-grid) | RT |
 | [Recalibrated Cross Point](#recalibrated-cross-point) | OW |
 | [Refractor Field Generator](#refractor-field-generator) | OW |
+| [Remote Operation Vehicle Cogitator](#remote-operation-vehicle-cogitator) | DW |
 | [Rough Terrain Modifications](#rough-terrain-modifications) | OW |
 | [Screaming Knell](#screaming-knell) | OW |
 | [Searchlight (Vehicle)](#searchlight-vehicle) | OW |
 | [Sign of Fate](#sign-of-fate) | OW |
+| [Signum Cogitator](#signum-cogitator) | DW |
 | [Smoke Launcher](#smoke-launcher) | OW |
+| [Solar Powered Backup Drive](#solar-powered-backup-drive) | DW |
 | [Superior Plating](#superior-plating) | OW |
 | [Symbol of Faith](#symbol-of-faith) | OW |
 | [Target Disruptor](#target-disruptor) | OW |
 | [Taunt](#taunt) | OW |
+| [Teleport Homer (Vehicle)](#teleport-homer-vehicle) | DW |
 | [Track Guards](#track-guards) | OW |
 
 ## Ablative Armour
@@ -85,6 +98,38 @@ sources:
 A crude and somewhat rudimentary method of enhancing a vehicle’s armoured protection, ablative armour often takes the forms of large sections of plasteel welded or in some cases hooked onto exposed areas of a vehicle’s sides. These types of modifications add to a vehicle’s staying power, but often slow it down due to the excess weight. Ablative armour adds +4 Armour to each of the vehicle’s Facings, but reduces the vehicle’s Tactical and Cruising Speed by 5 metres and reduce its Manoeuvrability by –10. Any [Critical Damage](../rules/critical-damage.md) (including Critical Damage caused by [Righteous Fury](../rules/attacks.md)) to a location that has ablative armour destroys the ablative armour but does not cause any other Critical Effects. Ablative armour cannot be repaired and must be replaced.
 
 _Source: OW Shield of Humanity, p. 133_
+
+## Ablative Plating
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+Adds an additional allotment of Wounds to the vehicle’s total. This modification may only be taken once and it’s effects do not stack, apply the highest number of additional wounds. This modification may be upgraded over time. Common: +10 Wounds Exceptional: +20 Wounds Master: +30 Wounds Requisition: 20
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
+
+## Additional Sponson
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+Allows for the placement of an additional sponson mounted weapon on a vehicle, including hatch to access it. Additional weapon not included. Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
 
 ## Anbaric Claw
 
@@ -177,6 +222,22 @@ _Source: OW Shield of Humanity, p. 133_
 Some vehicles contain extra drive motors in the event of malfunction or difficult terrain. [Tech Use](../skills/tech-use-skill.md) tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
 
 _Source: RT The Fringe is Yours, p. 148 (fan)_
+
+## Battery Enhancement
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 25 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+All Energy weapons connected to the power systems of the vehicle gain the Proven (3) Trait. This modification may only be taken once. Requisition: 25 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
 
 ## Blessed Autosimulacra (Vehicle)
 
@@ -364,6 +425,22 @@ Eagle sense augurs draw more power than the standard augur arrays, allowing them
 
 _Source: OW Aces and Eagles, p. 41 (fan)_
 
+## Enhanced Sensor Suite
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This grants +20 bonus to [Awareness](../skills/awareness-skill.md) Tests and allows the user to make a [Tech-Use](../skills/tech-use-skill.md) test to spot thing not normally detectable to the human senses, such as invisible gasses, nearby bio-signs, or ambient radiation. The Sensor Suite has a range of 250m but will encounter interference from barriers more than 1m thick and certain shielding materials can block the suite. This modification may only be taken once. Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
+
 ## Explorator Adaptions
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
@@ -522,6 +599,22 @@ Normally gunners rely on solely their innate shooting skill to defend against as
 
 _Source: OW Aces and Eagles, p. 40 (fan)_
 
+## Gyro-Stabilized Chassis
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This modification may only be taken once per vehicle, and only the highest bonus to Drive Checks applies. It may be upgraded over time. [Common Craftsmanship](../qualities/craftsmanship.md): +5 to Drive Checks Exceptional Craftsmanship: +10 to Drive Checks Master Craftsmanship: +15 to Drive Checks Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
+
 ## Hawk-sight Augur
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
@@ -585,6 +678,22 @@ _Source: OW Aces and Eagles, p. 42 (fan)_
 Illumination flares replace the standard chaff rounds to light up battlefields even under the darkest conditions. They grant only a +20 to dodge guided missile attacks but can fully illuminate up to a square kilometer for 10 minutes. Availability: Common Weight: -
 
 _Source: OW Aces and Eagles, p. 40 (fan)_
+
+## Increased Armor
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 25 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This modification may only be taken once per vehicle, and only the highest bonus to Armor applies. The Increased Armor applies to all locations on the vehicle. It may be upgraded over time by purchasing the next available Craftsmanship. [Common Craftsmanship](../qualities/craftsmanship.md): +10 Armor Exceptional Craftsmanship: +15 Armor Master Craftsmanship: +20 Armor Requisition: 25 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
 
 ## Infrared Targeting Equipment
 
@@ -680,6 +789,22 @@ Mines represent a tremendous threat to armoured vehicles. Often undetectable, mi
 
 _Source: OW Shield of Humanity, p. 134_
 
+## Modified Engine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 32 | fan | 15 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+Refining the parts to new tolerances and maximizing the ability of the combustion chambers to convert Promethium into Kinetic Energy allows the vehicles engine to produce much more velocity, increasing the vehicle’s speed +25% (round down). This modification may only be taken once per vehicle. Requisition: 15 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 32 (fan)_
+
 ## Overdrive
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
@@ -711,6 +836,22 @@ _Source: OW Aces and Eagles, p. 45 (fan)_
 Plasma flares not only burn hotter than the standard chaff rounds, but give out electromagnetic impulses that can further confuse and disrupt guided missiles. When used in a chaff launcher, they grant +40 to tests to evade a weapon with the guided trait. Availability: Very Rare Weight: -
 
 _Source: OW Aces and Eagles, p. 40 (fan)_
+
+## Power Field (Ryza Pattern)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 33 | fan | 30 | Distinguished |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+As personal shields protect the individual Space Marine, so do Power Fields protect their mighty vehicles. This functions as a shield with Protection Rating 80, but may only be used for one hour of continuous operation before it needs to cool down. The field also causes the air to visibly ripple and crackle with static discharge, imposing a -40 penalty on all tests requiring Stealth to succeed. This functions against all Ranged attacks but due to the limited area of effect nature of the shield only confers a Protection Rating of 40 versus Melee Attacks. The field otherwise functions as Shields do as detailed in the Deathwatch Core Rulebook, with the same overload values (shown below). [Common Craftsmanship](../qualities/craftsmanship.md): Overload 1-10 Exceptional Craftsmanship: Overload 1-5 Master Craftsmanship: Overload 1 Requisition: 30 Renown: Distinguished
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 33 (fan)_
 
 ## Power Field Generator
 
@@ -776,6 +917,22 @@ The refractor field is similar to the power field but is miniaturized and more s
 
 _Source: OW Aces and Eagles, p. 41 (fan)_
 
+## Remote Operation Vehicle Cogitator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 33 | fan | 30 | Distinguished |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This Cogitator allows the remote operation of a vehicle via standard Datapad and MIU or Signum Link at range. The Operator can perform all the normal actions of Vehicle Operation, but uses Tech-Use instead of Vehicle Operation and suffers a -20 penalty. If the Operator has both skills, the difficulty of tests does not change. Requisition: 30 Renown: Distinguished
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 33 (fan)_
+
 ## Rough Terrain Modifications
 
 | Source | Page | Authority | Upgrade Type | Can Upgrade | Install/Repair |
@@ -836,6 +993,22 @@ Fighter pilots have a tendency to be fatalistic. The quest to become an ace is a
 
 _Source: OW Aces and Eagles, p. 46 (fan)_
 
+## Signum Cogitator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 33 | fan | 30 | Respected |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This modification may only be taken once per vehicle. The Signum Cogitator performs same functions as a Signum and Signum Link for the entire squad, though it requires team to stay in range of vehicle (250m) Requisition: 30 Renown: Respected
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 33 (fan)_
+
 ## Smoke Launcher
 
 | Source | Page | Authority | Upgrade Type | Can Upgrade | Install/Repair |
@@ -849,6 +1022,22 @@ _Source: OW Aces and Eagles, p. 46 (fan)_
 A concept that stretches back to ancient Terra, smoke launchers blanket an area in thick impenetrable smoke, shielding vehicles from incoming fire and allowing for hasty retreats or sudden assaults. As a Half Action or Reaction, the vehicle’s commander or driver may trigger its smoke launchers. This creates a cloud of obscuring smoke with a radius of 15 metres, centred on the vehicle (see Fog, Mist, Shadow, or Smoke on page 253 of the Only War Core Rulebook). Smoke launchers are singleuse items, and must be replaced when expended.
 
 _Source: OW Shield of Humanity, p. 134_
+
+## Solar Powered Backup Drive
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 33 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This secondary drive system allows the vehicle to function even without traditional fuel. The vehicle’s speed is treated as 50% Base Value while using this drive, which may recharge by spending 4 hours in sunlight (or equivalent luminescence). Using this drive does not consume any stores of fuel. Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 33 (fan)_
 
 ## Superior Plating
 
@@ -911,6 +1100,22 @@ _Source: OW Aces and Eagles, p. 41 (fan)_
 The insignia is obnoxious and aggravating to the Imperium’s enemies. In fact, its sole purpose is to provoke them into entering a fight they cannot win. This could take the form of bright colors or insults inscribed on the flyer. The character gains +10 to deceive tests but all enemies gain +5 to ballistic skill tests to hit the flyer.
 
 _Source: OW Aces and Eagles, p. 46 (fan)_
+
+## Teleport Homer (Vehicle)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DW The Emperor's Angels (8-10-2018).
+
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW The Emperor's Angels (8-10-2018) | 33 | fan | 20 | — |
+
+### Description
+
+#### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
+
+This functions as an integrated Teleport Beacon centered on the vehicle. See page 178 of the Deathwatch Core Rulebook for more details on the function of Teleport Homers. Must be activated to send coordinates. Requisition: 20 Renown: -
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 33 (fan) (described under “Teleport Homer”)_
 
 ## Track Guards
 

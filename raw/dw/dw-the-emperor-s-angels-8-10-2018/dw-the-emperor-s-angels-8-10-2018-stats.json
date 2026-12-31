@@ -1,0 +1,28 @@
+{
+ "slug": "dw-the-emperor-s-angels-8-10-2018",
+ "pages": 106,
+ "chars": 287264,
+ "avg_chars": 2710,
+ "empty_pages": [
+  43,
+  46,
+  50,
+  54,
+  73,
+  85,
+  92,
+  97
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 283138,
+ "dup_dropped": 0,
+ "rotated_dropped": 1187,
+ "table_dropped": 0,
+ "running_dropped": 101,
+ "drop_caps": 0,
+ "tables_rendered": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 19.5,
+ "error": null
+}

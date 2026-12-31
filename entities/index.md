@@ -26,7 +26,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Vehicle Rules](vehicle-rules/) | 3 | driving, vehicle combat, mounts, vehicle traits |
 | [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
-| [Variant Rules](variant-rules/variant-rules.md) | 3 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons, aerial combat |
+| [Variant Rules](variant-rules/variant-rules.md) | 5 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons, aerial combat, Astartes starships, Deathwatch house rules |
 | [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
 
 ## Characters
@@ -41,13 +41,13 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Background Packages](background-packages/background-packages.md) | 64 | extra background for a starting character |
 | [Origin Path](origin-path/) | 48 | the steps of a Rogue Trader character |
 | [Careers](careers/) | 61 | careers and career ranks |
-| [Alternate Ranks](alternate-ranks/) | 210 | alternate and advanced ranks |
+| [Alternate Ranks](alternate-ranks/) | 220 | alternate and advanced ranks |
 | [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
 | [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
 | [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
 | [Campaign Packages](campaign-packages/) | 1 | packages for a campaign |
 | [Mode Abilities](mode-abilities/) | 34 | Solo and Squad Mode abilities (DW) |
-| [Deeds](deeds/deeds.md) | 31 | Deeds (DW) |
+| [Deeds](deeds/deeds.md) | 41 | Deeds (DW) |
 | [Distinctions](distinctions/distinctions.md) | 1 | Distinctions (DW) |
 | [Chapter Trappings](chapter-trappings/chapter-trappings.md) | 1 | trappings of the Chapters (DW) |
 
@@ -63,7 +63,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 859 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Talents](talents/) | 906 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
 | [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
@@ -72,9 +72,9 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1104 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
+| [Weapons](weapons/) | 1106 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
 | [Weapon Qualities](qualities/qualities.md) | 82 | weapon qualities and craftsmanship |
-| [Armour](armour/) | 180 | every armour; general rules: [Using Armour](armour/using-armour.md) |
+| [Armour](armour/) | 182 | every armour; general rules: [Using Armour](armour/using-armour.md) |
 | [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
 | [Gear](gear/) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 192 | every vehicle |
@@ -83,7 +83,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Starship Hulls](starship-hulls/starship-hulls.md) | 59 | hulls |
+| [Starship Hulls](starship-hulls/starship-hulls.md) | 64 | hulls |
 | [Starship Components](starship-components/starship-components.md) | 20 | Components |
 | [Starships](starships/starships.md) | 99 | ready-made ships |
 | [Ship and Warrant Path](ship-and-warrant-path/ship-and-warrant-path.md) | 36 | origins of a ship and its Warrant of Trade |

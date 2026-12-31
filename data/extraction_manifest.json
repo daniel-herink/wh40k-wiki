@@ -3281,6 +3281,33 @@
   "error": null
  },
  {
+  "path": "Deathwatch/Fan Content/The Emperor's Angels (8-10-2018).pdf",
+  "size_mb": 17.6,
+  "line": "dw",
+  "book_type": "fan",
+  "include": true,
+  "authority": "fan",
+  "tags": [
+   "fan-made"
+  ],
+  "priority": 9,
+  "slug": "dw-the-emperor-s-angels-8-10-2018",
+  "pages": 106,
+  "avg_chars": 2787,
+  "sample_chars": [
+   858,
+   1906,
+   12,
+   4525,
+   4367,
+   5059
+  ],
+  "text_category": "TEXT",
+  "creator": "Draw",
+  "producer": "LibreOffice 6.0",
+  "error": null
+ },
+ {
   "path": "Deathwatch/Fan Content/The Traitor Legions (2-9-18).pdf",
   "size_mb": 9.5,
   "line": "dw",

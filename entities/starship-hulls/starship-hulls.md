@@ -4,8 +4,8 @@ slug: starship-hulls
 type: index
 created: 2026-12-27
 updated: 2026-12-27
-lines: [rt]
-tags: [starship-hull, index, line-rt]
+lines: [rt, dw]
+tags: [starship-hull, index, line-rt, line-dw]
 sources:
   - "rt/rt-battlefleetkoronus p21"
   - "rt/rt-battlefleetkoronus p22"
@@ -34,6 +34,7 @@ sources:
   - "rt/rt-intothestorm p152"
   - "rt/rt-intothestorm p153"
   - "rt/rt-intothestorm p154"
+  - "dw/dw-the-emperor-s-angels-8-10-2018"
 ---
 
 # Starship Hulls
@@ -236,6 +237,20 @@ _Fan-made material._
 | [Dirge](dirge.md) | Raider | 16 | +35 | +25 | 35 | 20 | 1 | 32 | 38 | 1 Prow | RT Fear and Loathing 1.5.2, p. 117 |
 | [Shroud](shroud.md) | Light Cruiser | 12 | +15 | +50 | 60 | 22 | 1 | 60 | 65 | 2 Prow | RT Fear and Loathing 1.5.2, p. 117 |
 | [Scythe](scythe-hull.md) | Cruiser | 10 | +10 | +25 | 75 | 25 | 3 | 75 | 80 | 1 Prow, 1 Port, 1 Starboard, 1 Keel | RT Fear and Loathing 1.5.2, p. 118 |
+
+### Space Marine
+
+| Hull | Hull type | Speed | Man. | Det. | Hull Int. | Armour | Turrets | Space | SP | Weapon capacity | Source |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [Space Marine Battle Barge](space-marine-battle-barge.md) | Grand Cruiser | 5 | +10 | +10 | 100 | 21 | 3 | 100 | 100 | Port 1, Starboard 1, Prow 2, Dorsal 1 | DW The Emperor's Angels (8-10-2018), p. 39 |
+| [Space Marine Strike Cruiser](space-marine-strike-cruiser.md) | Cruiser | 7 | +15 | +20 | 60 | 20 | 2 | 60 | 75 | Port 1, Starboard 1, Prow 2 | DW The Emperor's Angels (8-10-2018), p. 39 |
+| [Hunter-class Destroyer](hunter-class-destroyer.md) | Raider | 11 | +30 | +10 | 35 | 15 | 1 | 35 | 45 | Prow 1, Dorsal 1 | DW The Emperor's Angels (8-10-2018), p. 40 |
+| [Gladius-class Frigate](gladius-class-frigate.md) | Frigate | 8 | +20 | +15 | 40 | 18 | 2 | 40 | 50 | Dorsal 1 | DW The Emperor's Angels (8-10-2018), p. 40 |
+| [Nova-class Frigate](nova-class-frigate.md) | Frigate | 9 | +30 | +10 | 40 | 18 | 1 | 40 | 50 | Dorsal 2 | DW The Emperor's Angels (8-10-2018), p. 41 |
+
+Chapters also use the [Sword-class Frigate](sword-class-frigate.md), [Cobra-class Destroyer](cobra-class-destroyer.md), [Firestorm-class Frigate](firestorm-class-frigate.md). With an Astartes crew these too gain Servitor Assisted Systems: reduce all Crew Population and Morale losses by 2, minimum 0.
+
+_Source: DW The Emperor's Angels (8-10-2018), p. 41 (fan)_
 
 ### Special rules of fan-made hulls
 

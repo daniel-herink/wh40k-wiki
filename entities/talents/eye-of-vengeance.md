@@ -15,6 +15,8 @@ sources:
 
 # Eye of Vengeance
 
+**Variant rules (fan-made):** [Deathwatch House Rules](../variant-rules/deathwatch-house-rules.md)
+
 ## Requirements by game line
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |

@@ -17,6 +17,8 @@ sources:
 
 # Crew Population and Morale
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 ## RT Core Rulebook
 
 ### Crew Population and Morale

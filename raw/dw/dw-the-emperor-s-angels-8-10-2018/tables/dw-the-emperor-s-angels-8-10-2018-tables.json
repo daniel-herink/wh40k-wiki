@@ -1,0 +1,339 @@
+{
+ "source_path": "Deathwatch/Fan Content/The Emperor's Angels (8-10-2018).pdf",
+ "slug": "dw-the-emperor-s-angels-8-10-2018",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 28,
+   "kind": "gear",
+   "title": "Armour Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Armor Restoration",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Armor Synchronization",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ceramite Refinement",
+      "Req": "15",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ceramite Reinforcement",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "“Explosive” Armor Release",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hexagrammatic Wards",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 29,
+   "kind": "armour",
+   "title": "Centurion Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Centurion Armor (Assault Configuration)",
+      "Locations": "All",
+      "AP": "16",
+      "Req": "100",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 30,
+   "kind": "armour",
+   "title": "Centurion Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Centurion Armor (Devastator Configuration)",
+      "Locations": "All",
+      "AP": "16",
+      "Req": "100",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 31,
+   "kind": "weapon-ranged",
+   "title": "Centurion Equipment",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ironclad Assault Launcher",
+      "Class": "—",
+      "Range": "60m",
+      "RoF": "S/3/6",
+      "Dam": "As grenade",
+      "Pen": "As grenade",
+      "Clip": "12",
+      "Rld": "2 Full",
+      "Special": "Centurion Specific",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 31,
+   "kind": "weapon-melee",
+   "title": "Centurion Equipment",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Siege Drill",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "5d10 R",
+      "Pen": "15",
+      "Special": "Tearing, Unwieldy, Centurion Specific",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 31,
+   "kind": "gear",
+   "title": "Armour Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Can Upgrade",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Omniscope",
+      "Can Upgrade": "Centurion Armor",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 32,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ablative Plating",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Additional Sponson",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Battery Enhancement",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Enhanced Sensor Suite",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gyro-Stabilized Chassis",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Increased Armor",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Modified Engine",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 33,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Signum Cogitator",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Solar Powered Backup Drive",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Teleport Homer (Vehicle)",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Field (Ryza Pattern)",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Remote Operation Vehicle Cogitator",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

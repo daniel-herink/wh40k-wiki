@@ -17,6 +17,7 @@ sources:
   - "dw/dw-ritesofbattle p97"
   - "dw/dw-ritesofbattle p98"
   - "dw/dw-living-errata-v1-1 p8"
+  - "dw/dw-the-emperor-s-angels-8-10-2018"
 ---
 
 # Distinctions and Marks of Distinction
@@ -260,6 +261,8 @@ Fear is largely a foreign emotion to the Adpetus Astartes, a weakness of lesser 
 **Cost:** 500 xp
 
 A well-trained Battle-Brother is always aware of his surroundings and misses nothing that might give him an edge in battle or hint at impending danger. Some are more gifted than others, however, and their ability to process and understand their surroundings is astounding indeed. More than simple senses however (like the enhanced sight and smell possessed by Space Wolves) this Mark of Distinction reflects the Battle-Brother’s ability not only to sense danger but also interpret it swiftly and understand what it means before those around him. A Battle-Brother with this Mark of Distinction gains a +10 to all Perception Tests and a +1 to their Perception Bonus. The GM may also allow them to make tests to notice things even when he is not actively looking for danger or anything unusual (such as to spot unusual ‘silent’ communication between ‘allies’ in a formal ceremony or notice a foe is carrying a wound from the subtle way it moves). The Battle-Brother can also aid others in their understanding of their surrounding and once per encounter can give a fellow Battle-Brother (provided they are in Support Range) a re-roll on any Intelligence or Perception Test (including Skill Tests based on these Characteristics).
+
+**Fan-made:** ten [training packages](../deeds/deeds.md#training-packages-fan-made) can be bought as Distinctions.
 
 ## Creating New Marks of Distinction
 

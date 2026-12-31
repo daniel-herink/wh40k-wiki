@@ -11,7 +11,6 @@ sources:
   - "rt/rt-battlefleetkoronus p36"
   - "rt/rt-corerulebook p204"
   - "rt/rt-intothestorm p159"
-  - "rt/rt-intothestorm p160"
   - "rt/rt-lure-of-the-expanse p140"
   - "rt/rt-errata-v-1-4-hq p7"
   - "rt/rt-errata-v-1-4-hq p9"
@@ -124,9 +123,7 @@ The two tables of the book do not agree; both are given as printed.
 
 A single Sunhammer lance proved successful enough that they have also been constructed in batteries.
 
-Supplemental Components Appropriate Hull Types Power Space SP Strength Damage
-
-_Source: RT Into the Storm, p. 159–160_
+_Source: RT Into the Storm, p. 159_
 
 <!-- errata -->
 
@@ -157,9 +154,7 @@ _Source: RT Living Errata v1.4, p. 9_
 
 The Godsbane lance is a near archeotech relic-weapon. The lengthened focus apertures and quad lense-arrays give the weapon extreme range, to the point that beam dispersion becomes a problem. The technological demands of these weapons is intense, and only the older grand cruisers or the most powerful warships possess the structural requirements to mount them. In fact, similar weapons are more often found amongst the forces of the Archenemy, as they tend to possess older vessels. Beam Dispersion Effect: When firing at targets over 20 VUs away, the damage of this weapon decreases to 1d10.
 
-Raiders, Frigates, Light Gryphonne-pattern Torpedo Tubes 2 6 1 4 – – – Cruisers, Cruisers
-
-_Source: RT Battlefleet Koronus, p. 35–36_
+_Source: RT Battlefleet Koronus, p. 35_
 
 ## Godsbane Lance Battery
 

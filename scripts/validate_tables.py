@@ -48,6 +48,7 @@ FAN_FORMS = {
     "dh1-bolters-v2-2": {"Dam": r"by bolt", "Pen": r"by bolt"},                       # set by the ammunition
     "dh1-las-weapons3": {"Dam": r"by magazine", "Pen": r"by magazine", "Clip": r".*(?:[Ll]aspack|Sabot-rack|[Ll]asgenerator|micro-charge)(?: \(MP\))?"},
     "dh1-power-armour3": {"AP": r"\d+ \([a-z, ]+\)(?:; \d+ \([a-z, ]+\))*"},
+    "dw-the-emperor-s-angels-8-10-2018": {"Dam": r"As grenade", "Pen": r"As grenade"},      # Ironclad Assault Launcher
     "ow-aces-and-eagles": {"Range": r"\d+m \(\d+ AU\)|10km", "RoF": r"S/–/X", "Clip": r"X|—", "Dam": r"†|6d10 E††", "Pen": r"†"},      # X: any number of bombs
     "rt-eldar-character-guide": {"Class": r"Special", "Range": r"Psy Rating x2"},
     "rt-fear-and-loathing-1-5-2": {"Class": r"(?:Crisis|Hazard|Riptide|Riptide Secondary|Primary|Missile)(?:, Riptide Secondary)?", "Range": r"Melee", "RoF": r"\d/-/-",

@@ -25,6 +25,7 @@ sources:
   - "dw/dw-ritesofbattle p87"
   - "dw/dw-ritesofbattle p88"
   - "dw/dw-ritesofbattle p89"
+  - "dw/dw-the-emperor-s-angels-8-10-2018"
 ---
 
 # Deeds
@@ -101,6 +102,23 @@ It is rare that a Battle-Brother fails in his charged duties. When it does happe
 | [The Lord Militant’s Favour](the-lord-militants-favour-deed.md) | 400 xp | Member of a Space Marine Chapter taking part in the Achilus Crusade, Fel 40+ | see page |
 | [Scout of the Reach](scout-of-the-reach-deed.md) | 500 xp | Adeptus Astartes | see page |
 | [Commended by General Curas](commended-by-general-curas-deed.md) | 100 xp | — | see page |
+
+## Training packages (fan-made)
+
+Each can be bought as a Deed at character creation or later as a Distinction. They stand for basic training; Alternate Ranks give more.
+
+| Package | Cost | Skills | Talents | Source |
+|---|---|---|---|---|
+| [1st Company Veteran Training](1st-company-veteran-training-deed.md) | 500 xp | Command, Tactics (Choose One) | [Air of Authority](../talents/air-of-authority.md) | DW The Emperor's Angels (8-10-2018), p. 4 (fan) |
+| [2nd, 3rd, 4th, or 5th Battle Company Training](2nd-3rd-4th-or-5th-battle-company-training-deed.md) | 500 xp | Survival, Tracking | [Hip Shooting](../talents/hip-shooting.md) | DW The Emperor's Angels (8-10-2018), p. 4 (fan) |
+| [6th and 7th Reserve Company Training](6th-and-7th-reserve-company-training-deed.md) | 500 xp | Drive (Ground Vehicle or Skimmer/Hover), Tactics (Choose One) | [Leap Up](../talents/leap-up.md) | DW The Emperor's Angels (8-10-2018), p. 5 (fan) |
+| [8th Company Assault Training](8th-company-assault-training-deed.md) | 500 xp | Acrobatics, Tactics (Assault Doctrine) | [Assassin Strike](../talents/assassin-strike.md) | DW The Emperor's Angels (8-10-2018), p. 5 (fan) |
+| [9th Company Devastator Training](9th-company-devastator-training-deed.md) | 500 xp | Demolition, Tactics (Assault Doctrine) | [Rapid Reload](../talents/rapid-reload.md) | DW The Emperor's Angels (8-10-2018), p. 5 (fan) |
+| [10th Company Scout Training](10th-company-scout-training-deed.md) | 500 xp | Concealment, Silent Move, Tactics (Recon and Stealth) | [Catfall](../talents/catfall.md) | DW The Emperor's Angels (8-10-2018), p. 5 (fan) |
+| [Armory Training](armory-training-deed.md) | 500 xp | Common Lore (Tech), Trade (Armourer) | [Technical Knock](../talents/technical-knock.md) | DW The Emperor's Angels (8-10-2018), p. 6 (fan) |
+| [Librarius Training](librarius-training-deed.md) | 500 xp | Forbidden Lore (Psykers), Forbidden Lore (Warp) | [Resistance (Warp)](../talents/resistance.md) | DW The Emperor's Angels (8-10-2018), p. 6 (fan) |
+| [Marine Battlefleet Officer Training](marine-battlefleet-officer-training-deed.md) | 500 xp | Command, Tactics (Air Combat or Orbital Drop Procedures or Void Combat) | [Void Accustomed](../talents/void-accustomed.md) | DW The Emperor's Angels (8-10-2018), p. 6 (fan) |
+| [Marine Battlefleet Support Training](marine-battlefleet-support-training-deed.md) | 500 xp | Trade (Shipwright) or Pilot (Choose One); Tactics (Air Combat or Orbital Drop Procedure or Void Combat) | [Void Accustomed](../talents/void-accustomed.md) | DW The Emperor's Angels (8-10-2018), p. 6 (fan) |
 
 ## About Deeds
 

@@ -12,6 +12,8 @@ sources:
 
 # Cobra-class Destroyer
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 **Hull type:** [Raider](starship-hulls.md)
 
 ## Profile

@@ -41,8 +41,9 @@ RANGES = {      # slug: [(first page, last page, "all" | "label")]
     "ow-enemies-of-the-imperium": [(137, 139, "label")],
     "ow-aces-and-eagles": [(18, 25, "label")],
     "dw-the-traitor-legions-2-9-18": [(50, 50, "label")],
+    "dw-the-emperor-s-angels-8-10-2018": [(6, 6, "label"), (7, 7, "all"), *((p, p, "all") for p in (10, 12, 14, 17, 19, 21, 23, 25, 27))],
 }
-SKIP = {"talent descriptions", "specialist talents", "powers within and without", "the powers of askellon", "talents",
+SKIP = {"talent descriptions", "new talents", "specialist talents", "powers within and without", "the powers of askellon", "talents",
         "the pillars of the imperium", "untouchable talents", "emperor's sign", "emperor's mercy", "emperor's wrath",
         "sister of battle talents", "sister of battle special rules", "experience cost", "prerequisites",
         "instant changes", "equipment", "unlocked advances", "new elite advance: sister of battle",

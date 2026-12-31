@@ -12,6 +12,8 @@ sources:
 
 # Sword-class Frigate
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 **Hull type:** [Frigate](starship-hulls.md)
 
 ## Profile

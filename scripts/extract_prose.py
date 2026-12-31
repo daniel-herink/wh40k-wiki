@@ -506,11 +506,12 @@ LABEL_RE = re.compile(r"\W?(Tier|Prerequisites?|Pre-?[Rr]equisites?|Requirements
 
 
 # books whose headings stand in the bold body font on a line of their own, many at body size
-HEAD_FONT = {"ow-aces-and-eagles": "Cambria-Bold"}
+HEAD_FONT = {"ow-aces-and-eagles": ("Cambria-Bold",), "dw-the-emperor-s-angels-8-10-2018": ("TimesNewRomanPS-BoldMT", "TimesNewRomanPS-BoldItal")}
+TWO_LINE_HEADS = {"dw-the-emperor-s-angels-8-10-2018"}      # a heading line right below another one goes on with it
 
 
-def split_bold_heads(ordered: list[dict], font: str) -> list[dict]:
-    """Each line set wholly in the heading font becomes a block of its own ("head": True); the rest keeps its order. Labels
+def split_bold_heads(ordered: list[dict], fonts: tuple[str, ...], two_lines: bool = False) -> list[dict]:
+    """Each line set wholly in a heading font becomes a block of its own ("head": True); the rest keeps its order. Labels
     ("Prerequisites:"), pull-out sentences and table heads are not headings."""
     keys = ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends")
     out = []
@@ -519,14 +520,16 @@ def split_bold_heads(ordered: list[dict], font: str) -> list[dict]:
         if "table" in b or not n or any(len(b[k]) != n for k in keys):
             out.append(b)
             continue
-        is_head = [b["line_fonts"][i] == [font] and re.match(r"[A-Z]", ln) and not re.search(r"[:.,;]$|\.{4}", ln) and len(ln) <= 60
+        is_head = [len(b["line_fonts"][i]) == 1 and b["line_fonts"][i][0] in fonts and re.match(r"[A-Z“]", ln) and not re.search(r"[:.,;]$|\.{4}", ln) and len(ln) <= 60
                    for i, ln in enumerate(b["lines"])]
         cut = 0
         for i in range(n + 1):
             if i == n or is_head[i]:
                 if i > cut:
                     out.append({**b, **{k: b[k][cut:i] for k in keys}})
-                if i < n:
+                if two_lines and 0 < i < n and is_head[i - 1]:
+                    out[-1]["lines"] = [out[-1]["lines"][0] + " " + b["lines"][i]]
+                elif i < n:
                     out.append({**b, **{k: b[k][i:i + 1] for k in keys}, "size": b["line_max"][i], "bold": True, "head": True})
                 cut = i + 1
     return out
@@ -913,7 +916,7 @@ def extract_book(job: dict) -> dict:
                             b[key] = [b[key][j] for j in keep]
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
             if job["slug"] in HEAD_FONT:
-                ordered = split_bold_heads(ordered, HEAD_FONT[job["slug"]])
+                ordered = split_bold_heads(ordered, HEAD_FONT[job["slug"]], job["slug"] in TWO_LINE_HEADS)
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
         page_texts = [drop_coded_folio(x, i) for i, x in enumerate(page_texts, 1)]

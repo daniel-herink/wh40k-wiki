@@ -100,8 +100,6 @@ _Source: RT Core Rulebook, p. 203_
 
 These laser batteries are common on Naval frigates, providing a balance between power used and damage inflicted.
 
-Supplemental Components Appropriate Hull Types Power Space SP Strength Damage
-
 _Source: RT Core Rulebook, p. 203_
 
 ## Ryza Pattern Plasma Battery

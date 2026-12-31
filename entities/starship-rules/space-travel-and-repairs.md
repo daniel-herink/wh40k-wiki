@@ -14,6 +14,8 @@ sources:
 
 # Space Travel and Repairs
 
+**Variant rules (fan-made):** [Astartes Starships](../variant-rules/astartes-starships.md)
+
 ## RT Core Rulebook
 
 ### Space Travel Outside of Combat
