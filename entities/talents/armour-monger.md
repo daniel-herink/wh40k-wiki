@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p141"
   - "dh2/dh2-core-rulebook p124"
   - "rt/rt-legends-of-the-expanse-2-9-18 p62"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
@@ -28,6 +29,7 @@ sources:
 | OW Core Rulebook | 141 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
 | DH2 Core Rulebook | 124 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
 | RT Legends of the Expanse (2-9-18) | 62 | fan | — | Intelligence 35, Tech-Use, Trade (Armourer) | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | Intelligence 35, Tech-Use, Trade (Armourer) | — |
 
 ## Rules text
 
@@ -56,6 +58,10 @@ _Source: DH2 Core Rulebook, p. 124_
 The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, the Explorer can learn to enhance these protections, or use them in their optimum fashion. The Explorer increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Explorer.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 62 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 71 (fan).
+
+In RT Necron Character Guide (6-22-17) (fan): the bonus also applies to the Necron’s Living Metal Armour Bonus.
 
 <!-- errata -->
 

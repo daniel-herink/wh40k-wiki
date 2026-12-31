@@ -507,7 +507,8 @@ LABEL_RE = re.compile(r"\W?(Tier|Prerequisites?|Pre-?[Rr]equisites?|Requirements
 
 # books whose headings stand in the bold body font on a line of their own, many at body size
 HEAD_FONT = {"ow-aces-and-eagles": ("Cambria-Bold",), "dw-the-emperor-s-angels-8-10-2018": ("TimesNewRomanPS-BoldMT", "TimesNewRomanPS-BoldItal"),
-             "rt-legends-of-the-expanse-2-9-18": ("TimesNewRomanPS-BoldMT", "TimesNewRomanPS-BoldItal")}
+             "rt-legends-of-the-expanse-2-9-18": ("TimesNewRomanPS-BoldMT", "TimesNewRomanPS-BoldItal"),
+             "rt-necron-character-guide-6-22-17": ("TimesNewRomanPS-BoldMT", "TimesNewRomanPS-BoldItal")}
 TWO_LINE_HEADS = {"dw-the-emperor-s-angels-8-10-2018"}      # a heading line right below another one goes on with it
 
 

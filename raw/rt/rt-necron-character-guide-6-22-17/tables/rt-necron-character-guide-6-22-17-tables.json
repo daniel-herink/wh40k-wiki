@@ -1,0 +1,435 @@
+{
+ "source_path": "Rogue Trader/Fan-Made/Necron Character Guide (6-22-17).pdf",
+ "slug": "rt-necron-character-guide-6-22-17",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 38,
+   "kind": "weapon-ranged",
+   "title": "Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Abyssal Staff",
+      "Class": "Basic",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "See Entry",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldritch Lance (Ranged)",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Accurate, Felling (1)",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauntlets of Fire (Ranged)",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+9 E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Flame, Special",
+      "Wt": "8",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauss Blaster",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/4/–",
+      "Dam": "2d10+2 E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Gauss",
+      "Wt": "10",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauss Cannon",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/4/6",
+      "Dam": "1d10+12 E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Gauss",
+      "Wt": "45",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauss Cannon (Heavy)",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/2/–",
+      "Dam": "4d10+10 E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Proven (4)",
+      "Wt": "55",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauss Flayer (Ranged)",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+8 E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Gauss",
+      "Wt": "8",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Harp of Dissonance",
+      "Class": "Basic",
+      "Range": "700m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+3 E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, See Entry",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rod of the Covenant (Ranged)",
+      "Class": "Basic",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "–",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Staff of Light (Ranged)",
+      "Class": "Basic",
+      "Range": "25m",
+      "RoF": "S/4/–",
+      "Dam": "1d10+6 E",
+      "Pen": "7",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "–",
+      "Wt": "10",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Synaptic Disintegrator",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+7 E",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Accurate, See Entry",
+      "Wt": "8",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Tesla Carbine",
+      "Class": "Basic",
+      "Range": "75m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+1 E",
+      "Pen": "3",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Shocking, Tesla",
+      "Wt": "8",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Voltaic Staff (Ranged)",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+10 E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Haywire (1), Shocking",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 38,
+   "kind": "weapon-melee",
+   "title": "Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Aeonstave",
+      "Class": "Melee",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Special": "See Entry",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dispersion Shield",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Defensive, See Entry",
+      "Wt": "15",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldritch Lance (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "6",
+      "Special": "Felling (1), Power Field",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauss Flayer (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+8 R",
+      "Pen": "2",
+      "Special": "Unwieldy",
+      "Wt": "8",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gauntlets of Fire",
+      "Class": "Melee",
+      "Dam": "1d10+5 E",
+      "Pen": "5",
+      "Special": "Tearing, Special",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hyperphase Sword",
+      "Class": "Melee",
+      "Dam": "1d10+8 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "6",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rod of the Covenant (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "8",
+      "Special": "Concussive, Power Field",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Staff of Light (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+9 I",
+      "Pen": "4",
+      "Special": "Balanced, Power Field",
+      "Wt": "10",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Voidblade",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "4",
+      "Special": "Felling (1), Razor Sharp, Tearing, Unbalanced",
+      "Wt": "6",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Voltaic Staff (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+5 E",
+      "Pen": "0",
+      "Special": "Haywire (1), Shocking",
+      "Wt": "10",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Warscythe",
+      "Class": "Melee",
+      "Dam": "2d10+6 E",
+      "Pen": "9",
+      "Special": "Felling (2), Power Field, Unwieldy",
+      "Wt": "8",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 38,
+   "kind": "gear",
+   "title": "Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anti-Gravity Pack",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phylactery",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phase Shifter",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Resurrection Orb",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Tomb Blade",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

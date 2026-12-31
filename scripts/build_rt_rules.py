@@ -66,7 +66,7 @@ SPEC = {
         "## Eldar Corsairs", FAN, "Career: [Eldar Corsair](../careers/eldar-corsair-rt.md).", (FL, 25, "Craftworld Origin", 26, "Corsair Traits"),
         "## Eldar Outcasts", FAN, "Careers: [Path of the Outcast](../careers/path-of-the-outcast-rt.md), [Path of the Seer](../careers/path-of-the-seer-rt.md).", (EC, 24, "Chapter 3: Eldar Explorers", 27, None),
         "## Harlequins", FAN, "Career: [Aeldari Harlequin](../careers/aeldari-harlequin-rt.md).", (FY, 7, "The Saedaths", 8, "Harlequin Traits"),
-        "## Necrons", FAN, "Careers: [Nemesor](../careers/nemesor-rt.md), [Cryptek](../careers/cryptek-rt.md), [Deathmark](../careers/deathmark-rt.md), [Vargard](../careers/vargard-rt.md), [Triarch Praetorian](../careers/triarch-praetorian-rt.md).", (FL, 34, "Dynasty Fealty", 35, "Necron Traits"),
+        "## Necrons", FAN, "Careers: [Nemesor](../careers/nemesor-rt.md), [Cryptek](../careers/cryptek-rt.md), [Deathmark](../careers/deathmark-rt.md), [Vargard](../careers/vargard-rt.md), [Triarch Praetorian](../careers/triarch-praetorian-rt.md); with rules of its own for making a character, [Reawakened Necron](../careers/reawakened-necron-rt.md).", (FL, 34, "Dynasty Fealty", 35, "Necron Traits"),
         "## Old Slann", FAN, f"Careers: [Saurus Scar Veteran](../careers/saurus-scar-veteran-rt.md), [Skink Oracle](../careers/skink-oracle-rt.md). Traits: [Cold Blooded]({T}cold-blooded.md), [Scaly Skin]({T}scaly-skin.md).",
         (FY, 17, "Sacred Spawnings", 18, "Old Slann Traits"), (FY, 18, "Alien Biology, Alien Mind", 18, "Scar Veteran Talents"), (FY, 25, "Skink Oracle Characteristics", 25, "Old Slann Traits")]),
 }

@@ -3,7 +3,7 @@ title: "Common Lore"
 slug: common-lore-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -22,6 +22,7 @@ sources:
   - "rt/rt-intothestorm p64"
   - "rt/rt-taucharacterguide p9"
   - "rt/rt-eldar-character-guide p41"
+  - "rt/rt-necron-character-guide-6-22-17 p30"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p2"
 ---
 
@@ -135,6 +136,14 @@ _Fan-made material._
 Knowledge of the social and political structures of Eldar society. This also comes with an understanding of Eldar nature and history.
 
 _Source: RT Eldar Character Guide, p. 41_
+
+### Common Lore (Necron) (RT)
+
+_Fan-made material._
+
+Knowledge of the various types of Necron, their traditional weapons, and traditional purpose in the Dynasty. Also comes with an understanding of Necron social protocols.
+
+_Source: RT Necron Character Guide (6-22-17), p. 30_
 
 ## Deathwatch
 

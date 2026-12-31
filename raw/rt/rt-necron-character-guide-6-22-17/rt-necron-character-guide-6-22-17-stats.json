@@ -1,0 +1,21 @@
+{
+ "slug": "rt-necron-character-guide-6-22-17",
+ "pages": 75,
+ "chars": 213500,
+ "avg_chars": 2846,
+ "empty_pages": [
+  38
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 193933,
+ "dup_dropped": 0,
+ "rotated_dropped": 0,
+ "table_dropped": 0,
+ "running_dropped": 74,
+ "drop_caps": 0,
+ "tables_rendered": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 11.1,
+ "error": null
+}

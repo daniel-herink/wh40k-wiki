@@ -11,6 +11,7 @@ sources:
   - "bc/bc-core-rulebook p132"
   - "ow/ow-core-rulebook p152"
   - "rt/rt-legends-of-the-expanse-2-9-18 p73"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
 ---
 
 # Storm of Iron
@@ -23,6 +24,7 @@ sources:
 | BC Core Rulebook | 132 | official | 2 | Ballistic Skill 40, Weapon Training (any ranged) | — |
 | OW Core Rulebook | 152 | official | 2 | Ballistic Skill 45, Weapon Training (any ranged) | Ballistic Skill, Offence |
 | RT Legends of the Expanse (2-9-18) | 73 | fan | — | Ballistic Skill 45 | — |
+| RT Necron Character Guide (6-22-17) | 73 | fan | — | Ballistic Skill 45 | — |
 
 ## Rules text
 
@@ -44,4 +46,4 @@ When facing massed enemies on the battlefield, the character lays down a storm o
 
 _Source: OW Core Rulebook, p. 152_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 73 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 73 (fan); RT Necron Character Guide (6-22-17), p. 73 (fan).

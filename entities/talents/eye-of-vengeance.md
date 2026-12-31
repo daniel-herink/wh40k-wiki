@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p145"
   - "dh2/dh2-core-rulebook p128"
   - "rt/rt-legends-of-the-expanse-2-9-18 p65"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
 ---
 
 # Eye of Vengeance
@@ -27,6 +28,7 @@ sources:
 | OW Core Rulebook | 145 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
 | DH2 Core Rulebook | 128 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
 | RT Legends of the Expanse (2-9-18) | 65 | fan | — | Ballistic Skill 50 | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | Ballistic Skill 50 | — |
 
 ## Rules text
 
@@ -42,9 +44,11 @@ The character can focus his intent on where it is likely to do most damage to hi
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook, p. 145; RT Legends of the Expanse (2-9-18), p. 65 (fan).
+Same text in: OW Core Rulebook, p. 145; RT Legends of the Expanse (2-9-18), p. 65 (fan); RT Necron Character Guide (6-22-17), p. 71 (fan).
 
 In RT Legends of the Expanse (2-9-18) (fan): costs a [Fate Point](../rules/fate-points.md), not an Infamy Point.
+
+In RT Necron Character Guide (6-22-17) (fan): costs a Fate Point, not an Infamy Point.
 
 ### Dark Heresy (2nd ed.)
 

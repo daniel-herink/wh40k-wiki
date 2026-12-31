@@ -364,12 +364,14 @@ def main() -> int:
             skills.setdefault(e["name"], []).append(shaped(e))
     more, side = expanded(paragraphs(args.raw_dir, meta[IH]), skill_reader.OLD)
     text_of = {b: paragraphs(args.raw_dir, meta[b]) for b in {e["book"] for e in SUPP["entries"] + SUPP["new"]} | {"dh1-ascension"}}
-    extra = {}
+    extra, same = {}, {}
     for e in SUPP["entries"]:
         xs, last = supplement(text_of[e["book"]], e)
         if not any(q["line"] == meta[e["book"]]["line"] for q in skills[e["skill"]]):
             raise SystemExit(f"{e['skill']}: no section for {e['book']}")
         extra.setdefault((e["skill"], meta[e["book"]]["line"]), {}).setdefault(e["book"], []).append((e.get("title") or e["start"], xs, e["page"], last))
+        if e.get("same"):
+            same[e["book"], e.get("title") or e["start"]] = ["", f"Same text in: {e['same']}."]
     for e in SUPP["new"]:
         xs, last = supplement(text_of[e["book"]], e)
         xs[0] = xs[0].removeprefix(e["lead"])
@@ -423,7 +425,7 @@ def main() -> int:
             for b, us in extra.get((name, e["line"]), {}).items():
                 fan = ["_Fan-made material._", ""] if meta[b]["authority"] == "fan" else []
                 for u, xs, a, z in us:
-                    out += [f"### {u} ({e['line'].upper()})", ""] + fan + [y for x in xs for y in (x, "")] + [cite(b, a, z), ""]
+                    out += [f"### {u} ({e['line'].upper()})", ""] + fan + [y for x in xs for y in (x, "")] + [cite(b, a, z), *same.get((b, u), []), ""]
         pages[f"{slug(name)}.md"] = "\n".join(out)
     known = {skill_reader.sq(n): n for n in skills} | {"slightofhand": "Sleight of Hand", "driving": "Drive"}
     to = lambda m: f"[{m[0]}]({slug(known[skill_reader.sq(m[0])])}.md)" if skill_reader.sq(m[0]) in known else m[0]           # noqa: E731

@@ -3,7 +3,7 @@ title: "Vehicles"
 slug: vehicles
 type: index
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt, dw, bc, ow, dh2]
 tags: [vehicle, index, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -245,10 +245,14 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | Vehicle | Game line | Type | Structural integrity | Source |
 |---|---|---|---|---|
 | [Annihilation Barge](annihilation-barge.md) | DW | Skimmer | 30 | DW The Outer Reach, p. 139 |
+| [Annihilation Barge](annihilation-barge.md) | RT | Skimmer | 30 | RT Necron Character Guide (6-22-17), p. 39–40 (fan) |
 | [Catacomb Command Barge](catacomb-command-barge.md) | RT | Skimmer | 30 | RT Fear and Loathing 1.5.2, p. 95 |
 | [Catacomb Command Barge](catacomb-command-barge.md) | DW | Skimmer | 30 | DW The Outer Reach, p. 139 |
+| [Catacomb Command Barge](catacomb-command-barge.md) | RT | Skimmer | 30 | RT Necron Character Guide (6-22-17), p. 40–41 (fan) |
 | [Doomsday Ark](doomsday-ark.md) | DW | Skimmer | 35 | DW The Outer Reach, p. 141 |
+| [Doomsday Ark](doomsday-ark.md) | RT | Skimmer | 35 | RT Necron Character Guide (6-22-17), p. 42 (fan) |
 | [Ghost Ark](ghost-ark.md) | DW | Skimmer | 30 | DW The Outer Reach, p. 142 |
+| [Ghost Ark](ghost-ark.md) | RT | Skimmer | 30 | RT Necron Character Guide (6-22-17), p. 43 (fan) |
 | [Triarch Stalker](triarch-stalker.md) | RT | Walker | 45 | RT Fear and Loathing 1.5.2, p. 95 |
 
 ## Orks

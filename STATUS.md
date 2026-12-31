@@ -6,9 +6,9 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 ## At a glance
 
-- 306 files in the manifest, 124 included (102 official, 6 errata, 16 fan).
-- 6236 pages in entities/. Lint: 6236 pages checked, 0 problems.
-- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions, The Emperor's Angels and Legends of the Expanse are done; next is the Necron Character Guide, then the Necron/Tau/Eldar overlap (docs/PLAN.md).
+- 307 files in the manifest, 125 included (102 official, 6 errata, 17 fan).
+- 6260 pages in entities/. Lint: 6260 pages checked, 0 problems.
+- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions, The Emperor's Angels, Legends of the Expanse and the Necron Character Guide are done; next is the Necron/Tau/Eldar overlap (docs/PLAN.md).
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -20,15 +20,15 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Armour | 180 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
-| Talents | 967 | build_talent_pages.py | done |
-| Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
-| Careers | 64 | build_career_pages.py | done for DH1, RT and DW; Legends of the Expanse (fan) adds three RT careers and ranks 9–11 for 14 others |
-| Alternate ranks and packages | 220 | build_rank_pages.py | done |
+| Talents | 978 | build_talent_pages.py | done |
+| Traits | 336 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
+| Careers | 65 | build_career_pages.py | done for DH1, RT and DW; Legends of the Expanse (fan) adds three RT careers and ranks 9–11 for 14 others, the Necron Character Guide (fan) one RT career with ranks 1–11 |
+| Alternate ranks and packages | 228 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
 | Solo and Squad Mode abilities | 25, plus 9 of the Traitor Legions (fan) | build_mode_pages.py, build_traitor_legions.py | done; 2 abilities are flagged as cut short |
 | Psychic powers | 562 | build_power_pages.py | done, official and fan books |
 | Psychic disciplines | 58 | build_power_pages.py | done |
-| Psychic rules | 6, plus an index | build_power_pages.py, build_psychic_rules_pages.py | using powers, Psychic Phenomena and Perils of the Warp, kinds of psyker (six game lines, with errata); Psychic Attacks, Psychic Familiars |
+| Psychic rules | 9, plus an index | build_power_pages.py, build_psychic_rules_pages.py | using powers, Psychic Phenomena and Perils of the Warp, kinds of psyker (six game lines, with errata); Psychic Attacks, Psychic Familiars, Random Psychic Powers (tables for Spook and Wyrds) |
 | Corruption and mutation | 9 | build_corruption_pages.py | mutations, malignancies, Corruption Points, Gifts of the Gods, Daemon Princes, Daemonic Gifts, Path of Damnation, Fear Tests, insanity |
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
 | DH2 backgrounds, roles, elite advances | 13, 12, 5, plus 3 indexes | build_dh2_pages.py | done |
@@ -39,13 +39,13 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Creatures | 1002 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 129 span several game lines | build_creature_pages.py | layout approved, other books to follow |
 | Named characters | 482 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
-| Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py, build_legends_vehicles.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
+| Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py, build_legends_vehicles.py, build_necron_guide.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
 | Weapon and armour qualities | 81, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
 | Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 805 also stand on the pages they concern, 16 stay on the errata pages only (misprints, adventure text); 105 optional DW weapon profiles on the weapons' pages |
 | Deeds (DW) | 41, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach, with errata; ten fan-made training packages (build_emperors_angels.py) |
 | Chapter Trappings (DW) | 1 page, 33 trappings of 20 Chapters (entities/chapter-trappings/) | build_deed_pages.py | Core Rulebook, Rites of Battle, First Founding, Honour the Chapter; with errata |
 | Distinctions (DW) | 1 page, 27 Marks and 5 example Distinctions (entities/distinctions/) | build_deed_pages.py | Rites of Battle p. 90-98; with errata |
-| Starship hulls (RT) | 64, plus an index (entities/starship-hulls/) | build_starship_pages.py, starship_hulls.py | 36 official (Core Rulebook, Into the Storm, Battlefleet Koronus), 28 fan-made, of these 5 from build_emperors_angels.py; with errata |
+| Starship hulls (RT) | 65, plus an index (entities/starship-hulls/) | build_starship_pages.py, starship_hulls.py | 36 official (Core Rulebook, Into the Storm, Battlefleet Koronus), 29 fan-made, of these 5 from build_emperors_angels.py; with errata |
 | Starship Components (RT) | 19, plus an index (entities/starship-components/) | build_starship_pages.py, starship_components.py | 212 official Components and upgrades, one page per type; with errata |
 | Fan-made starship material (RT) | 2 (fan-made-components, fan-made-starship-rules) | build_starship_fan_pages.py | 33 Components and 11 attack craft; Eldar ship construction, abilities by race, custom ships |
 | Starships, ready-made (RT) | 99, plus an index (entities/starships/) | build_starship_pages.py, starship_vessels.py, starship_vessel_pages.py | 101 entries from 13 official books; Aegis and Ordained Destiny are in two books each; linked to hulls and Components |

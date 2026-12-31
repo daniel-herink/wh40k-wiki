@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
   - "rt/rt-the-fringe-is-yours p71"
+  - "rt/rt-necron-character-guide-6-22-17 p74"
   - "rt/rt-legends-of-the-expanse-2-9-18 p75"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | OW Core Rulebook | 154 | official | 1 | Tech Use +10, Intelligence 40 | Intelligence, Tech |
 | DH2 Core Rulebook | 134 | official | 1 | Intelligence 40, Tech Use +10 | Intelligence, Tech |
 | RT The Fringe is Yours | 71 | fan | — | — | — |
+| RT Necron Character Guide (6-22-17) | 74 | fan | — | Tech-Use +10, Intelligence 40 | — |
 | RT Legends of the Expanse (2-9-18) | 75 | fan | — | Tech-Use +10, Intelligence 40 | — |
 
 ## Rules text
@@ -56,8 +58,10 @@ For one Round per combat encounter, a weapon personally wielded by the Flash Git
 
 _Source: RT The Fringe is Yours, p. 71 (fan)_
 
-### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+### Rogue Trader – Necron Character Guide (6-22-17) (fan)
 
 The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum, or click. Once per combat, the character can enhance his weapon, increasing its firepower and deadliness. For one Round per combat encounter, a weapon personally wielded by the character from the Las, Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
 
-_Source: RT Legends of the Expanse (2-9-18), p. 75 (fan)_
+_Source: RT Necron Character Guide (6-22-17), p. 74 (fan)_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 75 (fan).

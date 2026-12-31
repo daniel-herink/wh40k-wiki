@@ -9,6 +9,7 @@ tags: [talent, talent-group, line-rt, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p126"
   - "rt/rt-legends-of-the-expanse-2-9-18 p64"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
 ---
 
 # Deathdealer
@@ -19,6 +20,7 @@ sources:
 |---|---|---|---|---|---|
 | DH2 Core Rulebook | 126 | official | 3 | Ballistic Skill 45 or Weapon Skill 45 | Perception, Finesse |
 | RT Legends of the Expanse (2-9-18) | 64 | fan | — | Weapon Skill 45, Ballistic Skill 45 | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | Weapon Skill 45, Ballistic Skill 45 | — |
 
 ## Specialisations
 
@@ -37,3 +39,5 @@ _Source: DH2 Core Rulebook, p. 126_
 The Explorer can place his hits where they inflict maximum harm, such as gaps or joints in armour. When the character’s attack in that combat type inflicts Critical damage, he adds his unmodified Perception bonus to the damage result.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 64 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 71 (fan).

@@ -19,7 +19,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [General Rules](rules/rules.md) | 48 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
-| [Psychic Rules](psychic-rules/psychic-rules.md) | 8 | using psychic powers, phenomena, astropaths |
+| [Psychic Rules](psychic-rules/psychic-rules.md) | 9 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
 | [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
 | [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |
@@ -40,8 +40,8 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Roles](roles/roles.md) | 12 | roles (DH2) |
 | [Background Packages](background-packages/background-packages.md) | 64 | extra background for a starting character |
 | [Origin Path](origin-path/) | 48 | the steps of a Rogue Trader character |
-| [Careers](careers/) | 64 | careers and career ranks |
-| [Alternate Ranks](alternate-ranks/) | 220 | alternate and advanced ranks |
+| [Careers](careers/) | 65 | careers and career ranks |
+| [Alternate Ranks](alternate-ranks/) | 228 | alternate and advanced ranks |
 | [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
 | [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
 | [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
@@ -63,8 +63,8 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 968 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
-| [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
+| [Talents](talents/) | 979 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Traits](traits/) | 337 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
 
@@ -83,7 +83,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Starship Hulls](starship-hulls/starship-hulls.md) | 64 | hulls |
+| [Starship Hulls](starship-hulls/starship-hulls.md) | 65 | hulls |
 | [Starship Components](starship-components/starship-components.md) | 20 | Components |
 | [Starships](starships/starships.md) | 99 | ready-made ships |
 | [Ship and Warrant Path](ship-and-warrant-path/ship-and-warrant-path.md) | 36 | origins of a ship and its Warrant of Trade |

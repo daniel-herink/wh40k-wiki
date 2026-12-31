@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p147"
   - "dh2/dh2-core-rulebook p130"
   - "rt/rt-legends-of-the-expanse-2-9-18 p67"
+  - "rt/rt-necron-character-guide-6-22-17 p72"
 ---
 
 # Killing Strike
@@ -25,6 +26,7 @@ sources:
 | OW Core Rulebook | 147 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
 | DH2 Core Rulebook | 130 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
 | RT Legends of the Expanse (2-9-18) | 67 | fan | — | Weapon Skill 50 | — |
+| RT Necron Character Guide (6-22-17) | 72 | fan | — | Weapon Skill 50 | — |
 
 ## Rules text
 
@@ -34,7 +36,7 @@ Space Marines are amongst the deadliest warriors in the galaxy, and they have le
 
 _Source: DW Core Rulebook, p. 122_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 67 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 67 (fan); RT Necron Character Guide (6-22-17), p. 72 (fan).
 
 ### Black Crusade
 

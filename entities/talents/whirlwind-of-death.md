@@ -11,6 +11,7 @@ sources:
   - "bc/bc-core-rulebook p135"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "rt/rt-necron-character-guide-6-22-17 p74"
   - "rt/rt-legends-of-the-expanse-2-9-18 p75"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
@@ -27,6 +28,7 @@ sources:
 | BC Core Rulebook | 135 | official | 2 | Weapon Skill 40, Weapon Training (any melee) | — |
 | OW Core Rulebook | 154 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
 | DH2 Core Rulebook | 134 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
+| RT Necron Character Guide (6-22-17) | 74 | fan | — | Weapon Skill 40 | — |
 | RT Legends of the Expanse (2-9-18) | 75 | fan | — | Weapon Skill 40 | — |
 
 ## Rules text
@@ -49,7 +51,7 @@ When facing massed opponents in combat, the character becomes a whirlwind of dea
 
 _Source: OW Core Rulebook, p. 154_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 75 (fan).
+Same text in: RT Necron Character Guide (6-22-17), p. 74 (fan); RT Legends of the Expanse (2-9-18), p. 75 (fan).
 
 ### Dark Heresy (2nd ed.)
 

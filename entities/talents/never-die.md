@@ -11,6 +11,7 @@ sources:
   - "ow/ow-core-rulebook p150"
   - "dh2/dh2-core-rulebook p131"
   - "rt/rt-legends-of-the-expanse-2-9-18 p70"
+  - "rt/rt-necron-character-guide-6-22-17 p72"
 ---
 
 # Never Die
@@ -23,6 +24,7 @@ sources:
 | OW Core Rulebook | 150 | official | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
 | DH2 Core Rulebook | 131 | official | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
 | RT Legends of the Expanse (2-9-18) | 70 | fan | — | Toughness 50, Willpower 50 | — |
+| RT Necron Character Guide (6-22-17) | 72 | fan | — | Toughness 50, Willpower 50 | — |
 
 ## Rules text
 
@@ -32,9 +34,11 @@ The character’s will or devotion to the gods can sustain him when his flesh fa
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook, p. 150; RT Legends of the Expanse (2-9-18), p. 70 (fan).
+Same text in: OW Core Rulebook, p. 150; RT Legends of the Expanse (2-9-18), p. 70 (fan); RT Necron Character Guide (6-22-17), p. 72 (fan).
 
 In RT Legends of the Expanse (2-9-18) (fan): costs a [Fate Point](../rules/fate-points.md), not an Infamy Point.
+
+In RT Necron Character Guide (6-22-17) (fan): costs a Fate Point, not an Infamy Point.
 
 ### Dark Heresy (2nd ed.)
 

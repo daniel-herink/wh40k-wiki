@@ -56,9 +56,10 @@ NO_TABLE = {
     "rt-the-navis-primer": [("Hexicar", 84, 84, None), ("Void-Mad Prophet", 85, 85, None), ("Untouchable", 85, 86, None)],
     "rt-intothestorm": [("Rite of Duplessence", 107, 108, None), ("Sanctioned Xenos", 108, 109, "9ogue")],
     "rt-the-fringe-is-yours": [("C’tand Master", 78, 80, None)],
+    "rt-necron-character-guide-6-22-17": [("Restored Protocols", 66, 66, None), ("Destroyer Lord", 67, 67, None), ("Flayed One", 67, 68, "chapter9")],
 }
 # entries that go on after the page of their table: (last page, heading where they end)
-LAST = {("dw-ritesofbattle", "Black Shield"): (104, None), ("dw-ritesofbattle", "Deathwatch Dreadnought"): (113, None),
+LAST = {("rt-necron-character-guide-6-22-17", "Cryptek"): (59, None), ("dw-ritesofbattle", "Black Shield"): (104, None), ("dw-ritesofbattle", "Deathwatch Dreadnought"): (113, None),
         ("dw-ritesofbattle", "Deathwatch Kill-Marine"): (126, None), ("dw-ritesofbattle", "Deathwatch Watch Captain"): (130, None),
         ("dw-outerreach", "Dead Station Vigilant"): (31, None), ("dw-firstfounding", "Furioso Dreadnought"): (43, None),
         ("dh1-the-lathe-worlds", "Calixian Malatek"): (39, None), ("rt-the-fringe-is-yours", "Magos Dominus"): (82, None),
@@ -95,6 +96,8 @@ def letters(s):
 
 
 def tidy(h):
+    if re.match(r"Ability: |Harbinger of ", h.lstrip("# ")):          # names, as printed
+        return h.lstrip("# ")
     h = re.sub(r"\s*\((talent|trait)\)", "", h.lstrip("# "), flags=re.I)
     return h[:1].upper() + h[1:].lower()
 
@@ -211,7 +214,8 @@ def give_titles(entries, taken):
     seen = {}
     for e in sorted(entries, key=lambda e: e["book"]["authority"] == "fan"):
         if e["title"] in seen or slugify(e["title"]) in taken:
-            what = "fan" if e["book"]["authority"] == "fan" else e["kind"].replace("-", " ")
+            fan = e["book"]["authority"] == "fan" and slugify(e["title"]) not in taken      # a career of that name: say what this is
+            what = "fan" if fan else e["kind"].replace("-", " ")
             e["title"] = f"{e['name']} ({e['book']['line'].upper()}, {what})"
         seen[e["title"]] = e
         e["slug"] = slugify(e["title"])
@@ -369,7 +373,7 @@ def main() -> int:
                 body += ["## Profile", "", "| WS | BS | S | T | Ag | Int | Per | WP | Fel |", "|" + "---|" * 9,
                          "| " + " | ".join(z.replace("*", "\\*").replace("––", "–") for z in v) + " |", "", "\\* Uses the pilot's own characteristics. The number in brackets is the Strength Bonus (Unnatural Strength).", ""]
                 continue
-            body += [f"## {h}", ""] + [z for x in xs for z in (x, "")]
+            body += [f"{'###' if h.startswith('Ability: ') else '##'} {h}", ""] + [z for x in xs for z in (x, "")]
         for c in e["chars"]:
             body += ["## Characteristic advances", ""] + characteristic_table(c) + [""]
         if e["table"]:

@@ -3,7 +3,7 @@ title: "Speak Language"
 slug: speak-language-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "rt/rt-the-soul-reaver p101"
   - "rt/rt-the-navis-primer p55"
   - "rt/rt-taucharacterguide p9"
+  - "rt/rt-necron-character-guide-6-22-17 p30"
 ---
 
 # Speak Language
@@ -95,6 +96,14 @@ _Source: RT The Navis Primer, p. 55_
 The language of the Tau shares little with most human tongues, and can be difficult to master. Many Kroot learn it during their services as auxiliaries, just as they often learn Low Gothic when serving as mercenaries in the Koronus Expanse.
 
 _Source: RT Tau Character Guide, p. 9_
+
+### Speak Language (Necrontyr) (RT)
+
+_Fan-made material._
+
+This skill represents proficiency with the Necrontyr Language spoken by the Necrons. Odd sounding to those who speak Gothic, it follows similar grammatic principles. This language can be mimicked by the masses of Humanity fairly well, perhaps due to the original biology of the Necrontyr.
+
+_Source: RT Necron Character Guide (6-22-17), p. 30_
 
 ## Deathwatch
 

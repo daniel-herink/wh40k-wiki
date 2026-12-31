@@ -1,0 +1,39 @@
+{
+ "slug": "rt-necron-character-guide-6-22-17",
+ "traits": [
+  {
+   "name": "Living Metal X",
+   "page": 31,
+   "text": [
+    "This trait provides the all the benefits of the Machine Trait described in the Rogue Trader Core Rulebook. The amount of armor granted is indicated by the number that follows the trait. (Ex: Living Metal 2 grants Machine Trait 2). Living metal is unable to respond properly if ensconced within armour, so if the Necron decides to wear armour they use the Armour Bonus of what they are wearing instead of their Living Metal bonus."
+   ],
+   "kind": "creature",
+   "prerequisites": "Necron"
+  },
+  {
+   "name": "Non-Imperial",
+   "page": 31,
+   "text": [
+    "This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Speak Not Unto the Alien",
+   "page": 31,
+   "text": [
+    "This character is a member of an alien species,viewed with a mixture of fear and loathing by those of other species, and so is essentially different in form and thought that any kind of social interaction is a significant challenge. This creature counts all Fellowship-based tests as being two steps more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being two steps more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the xenos player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any xenos aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien in their midst becomes noticeable. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Resurrection Protocols",
+   "page": 31,
+   "text": [
+    "At the end of every Turn where the Necron has been killed, roll a Hard (–20) Toughness Test. This test benefits from any rules that grant a bonus to Regeneration Tests, such as a Resurrection Orb. If the Test is passed, the Necron immediately rises to its feet with a number of Wounds remaining equal to the value of its Regeneration Trait. A Necron that fails the test simply rolls again the following Turn with a -10 penalty, cumulative for previous rounds failed and times resurrected. If this test is failed by three or more degrees, the Necron’s self-repair protocols have been overcome by damage and it teleports away in a blaze of green light. Fate may be burned as normal to prevent death."
+   ],
+   "kind": "creature",
+   "prerequisites": "Regeneration (7), Living Metal 10"
+  }
+ ]
+}

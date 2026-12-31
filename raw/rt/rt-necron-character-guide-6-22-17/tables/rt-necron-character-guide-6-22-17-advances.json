@@ -1,0 +1,2177 @@
+{
+ "book": "rt-necron-character-guide-6-22-17",
+ "tables": [
+  {
+   "page": 26,
+   "kind": "characteristics",
+   "title": "Reawakened Necron Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    }
+   ]
+  },
+  {
+   "page": 26,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 1",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Necron)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (War in Heaven)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Low Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Necrontyr)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Chem-Geld",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Resistance (Any)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Size (Hulking)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Toughness (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Living Metal 3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 2"
+    },
+    {
+     "Advance": "Nobility Protocols",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Character Creation Only"
+    }
+   ]
+  },
+  {
+   "page": 26,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 2",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Legends)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Any)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Living Metal 4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 3"
+    }
+   ]
+  },
+  {
+   "page": 27,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 3",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Necron) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Necron)"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (War in Heaven) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (War in Heaven)"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Pilot (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Resistance (Any)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Hardy"
+    },
+    {
+     "Advance": "Living Metal 5",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 4"
+    }
+   ]
+  },
+  {
+   "page": 27,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 4",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Koronus Expanse"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Scholastic Lore (Legends) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Legends)"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Trade (Any) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Any)"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30, Fel 30"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Living Metal 6",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 5"
+    }
+   ]
+  },
+  {
+   "page": 28,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 5",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Common Lore (Necron) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Necron) +10"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Forbidden Lore (War in Heaven) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (War in Heaven) +10"
+    },
+    {
+     "Advance": "Interrogate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training (Any)"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 45"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, AG 40"
+    },
+    {
+     "Advance": "Living Metal 7",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 6"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Autosanguine"
+    },
+    {
+     "Advance": "Unnatural Strength (x2)",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": "Size (Hulking)"
+    }
+   ]
+  },
+  {
+   "page": 28,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 6",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse) +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech) +20"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos) +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Legends) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Legends) +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Trade (Any) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Any) +10"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Talented (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Living Metal 8",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 7"
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 7",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Drive (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Any) +10 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Any)"
+    },
+    {
+     "Advance": "Drive (Any) +20 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Any) +10"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, AG 45"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 35"
+    },
+    {
+     "Advance": "Regeneration (1) (Replaces Prereqs)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Autosanguine, Hardy, Prosanguine"
+    },
+    {
+     "Advance": "Regeneration (2)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (1)"
+    },
+    {
+     "Advance": "Regeneration (3)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (2)"
+    },
+    {
+     "Advance": "From Beyond",
+     "Cost": "1,000",
+     "Type": "Trait",
+     "Prerequisites": "Fearless"
+    },
+    {
+     "Advance": "Living Metal 9",
+     "Cost": "1,000",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 8"
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 8",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Pilot (Any)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Any) +10 (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Pilot (Any)"
+    },
+    {
+     "Advance": "Pilot (Any) +20 (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Pilot (Any) +10"
+    },
+    {
+     "Advance": "Exotic Weapon Training (All Necron)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Exotic Weapon Training (Necron) x7"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40, Dodge"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, AG 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Hoverer (6)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Regeneration (4)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (3)"
+    },
+    {
+     "Advance": "Regeneration (5)",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (4)"
+    },
+    {
+     "Advance": "Regeneration (6)",
+     "Cost": "1,000",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (5)"
+    },
+    {
+     "Advance": "Regeneration (7)",
+     "Cost": "1,000",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (6)"
+    },
+    {
+     "Advance": "Living Metal 10",
+     "Cost": "1,000",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 9"
+    },
+    {
+     "Advance": "Resurrection Protocols",
+     "Cost": "2,000",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (7), Living Metal 10"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Cryptek",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Chem-Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use +10"
+    },
+    {
+     "Advance": "Common Lore (Necron) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Necron) +10"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech) +10"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) x3",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +10 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any)"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +20 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any) +10"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Cryptek Ability (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Cryptek"
+    },
+    {
+     "Advance": "Living Metal 6",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 5"
+    },
+    {
+     "Advance": "Living Metal Metamorphosis (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Cryptek"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Deathmark",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Dimensional Oubliette",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Deathmark, Deadeye Shot, Sharpshooter, Marksman"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Living Metal 6",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 5"
+    },
+    {
+     "Advance": "Marked for Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Deathmark, Deadeye Shot, Sharpshooter, Marksman"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Dark Sight",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Harvestmaster",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Drive (Any) (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Any) +10 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Any)"
+    },
+    {
+     "Advance": "Drive (Any) +20 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Any) +10"
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar)"
+    },
+    {
+     "Advance": "Navigate (Stellar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar) +10"
+    },
+    {
+     "Advance": "Navigate (Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Warp) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Warp)"
+    },
+    {
+     "Advance": "Navigate (Warp) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Warp) +10"
+    },
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway)"
+    },
+    {
+     "Advance": "Navigate (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway) +10"
+    },
+    {
+     "Advance": "Pilot (Any) (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Any) +10 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Any)"
+    },
+    {
+     "Advance": "Pilot (Any) +20 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Any) +10"
+    },
+    {
+     "Advance": "Living Metal 5",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 4"
+    },
+    {
+     "Advance": "Living Metal Interface",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Necron Operator"
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pilot (Any), Ag 40"
+    },
+    {
+     "Advance": "Talented (Drive) (Any) (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented Pilot (Any) (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Lychguard",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Blademaster",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training (Any)"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Hyperphase Sword)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Dispersion Shield)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Indomitable Bulwark",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Devastating Riposte",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Counter Attack"
+    },
+    {
+     "Advance": "Living Metal 6",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 5"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Necrontyr Merchant",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Barter",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Barter +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Barter +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter +10"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse)"
+    },
+    {
+     "Advance": "Commerce",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Commerce +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Commerce"
+    },
+    {
+     "Advance": "Commerce +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Commerce +10"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Evaluate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate +10"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Speak Language (Any) x4",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Bargain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Rank 7"
+    },
+    {
+     "Advance": "Living Metal 6",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 5"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "characteristics",
+   "title": "Necron Additional Attribute Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 9",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Any) (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Skill (Any) (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Armour Monger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Tech-Use, Trade (Armourer)"
+    },
+    {
+     "Advance": "Cold Hearted",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Common Lore (Any) +20 (x3)"
+    },
+    {
+     "Advance": "Deny the Witch",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Forbidden Lore (Any) +20 (x3)"
+    },
+    {
+     "Advance": "Good Reputation (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Any)"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Crushing Blow"
+    },
+    {
+     "Advance": "Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Skill (Any) +20"
+    },
+    {
+     "Advance": "Meditative Frenzy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy, Battle Rage, WP 45"
+    },
+    {
+     "Advance": "Never Die",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 50, WP 50"
+    },
+    {
+     "Advance": "Peer (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Speed Reading",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Literacy, Total Recall"
+    },
+    {
+     "Advance": "Street Fighting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Unpowered Weapon Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Melee Weapon Training (Universal)"
+    },
+    {
+     "Advance": "Weapon Tech",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Tech-Use +10, Int 40"
+    },
+    {
+     "Advance": "Living Metal 11",
+     "Cost": "1,500",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 10"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 10",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Any) +10 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any)"
+    },
+    {
+     "Advance": "Skill (Any) +10 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Skill (Any)"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Deflect Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 50"
+    },
+    {
+     "Advance": "Eye of Vengeance",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Good Reputation (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Any)"
+    },
+    {
+     "Advance": "Killing Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Peer (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Stalwart Defense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50, Fearless"
+    },
+    {
+     "Advance": "Thunder Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 50"
+    },
+    {
+     "Advance": "Whirlwind of Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Necrodermic Adaptation",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Necron, Living Metal 10"
+    },
+    {
+     "Advance": "Regeneration (8)",
+     "Cost": "1,500",
+     "Type": "Trait",
+     "Prerequisites": "Regeneration (7)"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Reawakened Necron Rank 11",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Any) +20 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any) +10"
+    },
+    {
+     "Advance": "Skill (Any) +20 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Skill (Any) +10"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Death Dealer",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, BS 45"
+    },
+    {
+     "Advance": "Good Reputation (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Any)"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two-Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Skill (Any) +20"
+    },
+    {
+     "Advance": "Miraculous Survival",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peerless Marksmanship",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter"
+    },
+    {
+     "Advance": "Scholastic Lore Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Scholastic Lore (Any) +20 (x3)"
+    },
+    {
+     "Advance": "Sidearm",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee)"
+    },
+    {
+     "Advance": "Storm of Iron",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 45"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Necrodermic Mastery",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Living Metal 12, Necrodermic Adaptation"
+    },
+    {
+     "Advance": "Strength of the Ancients",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Necrodermic Mastery, Living Metal 12"
+    },
+    {
+     "Advance": "Living Metal 12",
+     "Cost": "1,500",
+     "Type": "Trait",
+     "Prerequisites": "Living Metal 11"
+    }
+   ]
+  }
+ ]
+}

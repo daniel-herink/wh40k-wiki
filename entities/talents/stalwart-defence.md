@@ -9,6 +9,7 @@ tags: [talent, line-rt, line-dw]
 sources:
   - "dw/dw-corerulebook p127"
   - "rt/rt-legends-of-the-expanse-2-9-18 p73"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
   - "dw/dw-living-errata-v1-1 p3"
 aliases: ["Stalwart Defense"]
 ---
@@ -23,6 +24,7 @@ aliases: ["Stalwart Defense"]
 |---|---|---|---|
 | DW Core Rulebook | 127 | official | Adeptus Astartes |
 | RT Legends of the Expanse (2-9-18) (as Stalwart Defense) | 73 | fan | Weapon Skill 50, Fearless |
+| RT Necron Character Guide (6-22-17) (as Stalwart Defense) | 73 | fan | Weapon Skill 50, Fearless |
 
 ## Rules text
 
@@ -37,6 +39,8 @@ _Source: DW Core Rulebook, p. 127_
 The Explorer stands immovable and indomitable, as if he were made of rock and iron against which foes break like water against a cliff. The Explorer may spend a Fate Point as a Full Action to adopt a Stalwart Defense. While adopting this condition, the Explorer may not move and may not Dodge. He may make a Parry reaction against all successful strikes against him, and all Damage he suffers is reduced by –2. Furthermore, the character’s enemies gain no benefits for outnumbering the Explorer in close combat. These effects last until the Explorer chooses to end his Stalwart Defense or until he is rendered incapable of fighting.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 73 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 73 (fan).
 
 <!-- errata -->
 

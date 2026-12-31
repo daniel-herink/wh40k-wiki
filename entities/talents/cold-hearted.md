@@ -11,6 +11,7 @@ sources:
   - "bc/bc-tome-of-excess p65"
   - "ow/ow-core-rulebook p142"
   - "rt/rt-legends-of-the-expanse-2-9-18 p63"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
 ---
 
 # Cold Hearted
@@ -23,6 +24,7 @@ sources:
 | BC Tome of Excess | 65 | official | 1 | None | — |
 | OW Core Rulebook | 142 | official | 1 | None | Willpower, Defence |
 | RT Legends of the Expanse (2-9-18) | 63 | fan | — | None | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | None | — |
 
 ## Rules text
 
@@ -49,3 +51,5 @@ _Source: OW Core Rulebook, p. 142_
 Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and [Charm](../skills/charm-skill.md) Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point. If the Explorer possesses the Chem Geld talent, they instead gain the benefits of the difficulty increase to any skill with the Interaction descriptor, not just charm.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 63 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 71 (fan).

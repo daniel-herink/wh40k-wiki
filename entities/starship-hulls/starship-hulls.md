@@ -3,7 +3,7 @@ title: "Starship Hulls"
 slug: starship-hulls
 type: index
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt, dw]
 tags: [starship-hull, index, line-rt, line-dw]
 sources:
@@ -34,6 +34,9 @@ sources:
   - "rt/rt-intothestorm p152"
   - "rt/rt-intothestorm p153"
   - "rt/rt-intothestorm p154"
+  - "rt/rt-necron-character-guide-6-22-17 p50"
+  - "rt/rt-necron-character-guide-6-22-17 p51"
+  - "rt/rt-necron-character-guide-6-22-17 p52"
   - "dw/dw-the-emperor-s-angels-8-10-2018"
 ---
 
@@ -234,9 +237,14 @@ _Fan-made material._
 | Hull | Hull type | Speed | Man. | Det. | Hull Int. | Armour | Turrets | Space | SP | Weapon capacity | Source |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [Jackal](jackal.md) | Raider | 14 | +30 | +27 | 35 | 20 | 1 | 35 | 40 | 1 Prow | RT Fear and Loathing 1.5.2, p. 117 |
+| [Jackal](jackal.md) | Raider | 10 | +25 | +20 | 30 | 16 | 1 | 35 | 30 | Prow 1, Dorsal 1 | RT Necron Character Guide (6-22-17), p. 52 |
 | [Dirge](dirge.md) | Raider | 16 | +35 | +25 | 35 | 20 | 1 | 32 | 38 | 1 Prow | RT Fear and Loathing 1.5.2, p. 117 |
+| [Dirge](dirge.md) | Raider | 10 | +30 | +10 | 30 | 15 | 1 | 35 | 30 | Prow 1, Dorsal 1 | RT Necron Character Guide (6-22-17), p. 52 |
 | [Shroud](shroud.md) | Light Cruiser | 12 | +15 | +50 | 60 | 22 | 1 | 60 | 65 | 2 Prow | RT Fear and Loathing 1.5.2, p. 117 |
+| [Shroud](shroud.md) | Light Cruiser | 7 | +15 | +20 | 60 | 19 | 1 | 60 | 55 | Port 1, Starboard 1, Prow 1 | RT Necron Character Guide (6-22-17), p. 51 |
 | [Scythe](scythe-hull.md) | Cruiser | 10 | +10 | +25 | 75 | 25 | 3 | 75 | 80 | 1 Prow, 1 Port, 1 Starboard, 1 Keel | RT Fear and Loathing 1.5.2, p. 118 |
+| [Scythe](scythe-hull.md) | Cruiser | 5 | +10 | +10 | 70 | 20 | 2 | 75 | 60 | Port 1, Starboard 1, Prow 1, Dorsal 1 | RT Necron Character Guide (6-22-17), p. 50–51 |
+| [Cairn-class Tombship](cairn-class-tombship.md) | Grand Cruiser | 5 | +5 | +10 | 90 | 21 | 4 | 90 | 70 | Port 2, Starboard 2, Prow 1, Dorsal 1 | RT Necron Character Guide (6-22-17), p. 50 |
 
 ### Space Marine
 

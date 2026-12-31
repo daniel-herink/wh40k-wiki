@@ -3,7 +3,7 @@ title: "Non-Imperial"
 slug: non-imperial
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt]
 tags: [trait, creature-trait, line-dh1, line-rt]
 sources:
@@ -12,6 +12,7 @@ sources:
   - "rt/rt-the-soul-reaver p98"
   - "dh1/dh1-humanity-s-shield-5-6-17 p23"
   - "rt/rt-the-fringe-is-yours p5"
+  - "rt/rt-necron-character-guide-6-22-17 p31"
 ---
 
 # Non-Imperial
@@ -25,6 +26,7 @@ sources:
 | RT The Soul Reaver | 98 | official |
 | DH1 Humanity's Shield (5-6-17) | 23 | fan |
 | RT The Fringe is Yours | 5 | fan |
+| RT Necron Character Guide (6-22-17) | 31 | fan |
 
 ## Rules text
 
@@ -36,4 +38,4 @@ The character suffers a –10 penalty on all [Common Lore](../skills/common-lore
 
 _Source: RT Tau Character Guide, p. 11_
 
-Same text in: RT Into the Storm, p. 47; RT The Soul Reaver, p. 98; DH1 Humanity's Shield (5-6-17), p. 23 (fan); RT The Fringe is Yours, p. 5 (fan).
+Same text in: RT Into the Storm, p. 47; RT The Soul Reaver, p. 98; DH1 Humanity's Shield (5-6-17), p. 23 (fan); RT The Fringe is Yours, p. 5 (fan); RT Necron Character Guide (6-22-17), p. 31 (fan).

@@ -9,6 +9,7 @@ tags: [talent, line-rt, line-dh2]
 sources:
   - "dh2/dh2-core-rulebook p126"
   - "rt/rt-legends-of-the-expanse-2-9-18 p64"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
 ---
 
 # Deny the Witch
@@ -19,6 +20,7 @@ sources:
 |---|---|---|---|---|---|
 | DH2 Core Rulebook | 126 | official | 2 | Willpower 35 | Willpower, Defence |
 | RT Legends of the Expanse (2-9-18) | 64 | fan | — | Willpower 35 | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | Willpower 35 | — |
 
 ## Rules text
 
@@ -28,4 +30,4 @@ The Acolyte draws on his faith and mental fortitude to act as his shield against
 
 _Source: DH2 Core Rulebook, p. 126_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 64 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 64 (fan); RT Necron Character Guide (6-22-17), p. 71 (fan).

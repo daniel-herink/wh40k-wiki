@@ -3,7 +3,7 @@ title: "Fan-Made Starship Rules"
 slug: fan-made-starship-rules
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt]
 tags: [rules, starship, fan-made, line-rt]
 sources:
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-the-fringe-is-yours p158"
   - "rt/rt-the-fringe-is-yours p159"
   - "rt/rt-the-fringe-is-yours p160"
+  - "rt/rt-necron-character-guide-6-22-17 p47"
 ---
 
 # Fan-Made Starship Rules
@@ -93,6 +94,38 @@ Note that if a Necron vessel is pummeled to -10 or lower Hull before it can phas
 | 6+ | The bridge has taken a heavy hit, disrupting command protocols. No actions of any kind can be taken until repaired. |
 
 _Source: RT Fear and Loathing 1.5.2, p. 121_
+
+## Necron ships (Necron Character Guide)
+
+_Fan-made material._
+
+Hulls: [Cairn](../starship-hulls/cairn-class-tombship.md), [Scythe](../starship-hulls/scythe-hull.md), [Shroud](../starship-hulls/shroud.md), [Jackal](../starship-hulls/jackal.md), [Dirge](../starship-hulls/dirge.md). Components: [Necron Character Guide](../starship-components/fan-made-components.md#necron-character-guide).
+
+All Necron ships are subject to these rules:
+
+**Necrodermic Interface:** Necron vessels are piloted with an incredibly close connection forged with the Living Metal that composes the ship. Necron vessels may re-roll any piloting tests for Manoeuvre actions.
+
+**Accellerated Communications:** Necron vessels are able to transfer data and communications to those onboard them with incredible speed and accuracy. Necron vessels gain a +10 to Command for all Boarding and Hit and Run actions undertaken, and inflict one additional point of Crew Population and Morale damage due to the more precise nature of their strikes.
+
+**Necrodermic Maintenance:** Equipped with incredible repair and revival systems, Necron vessels can repair catastrophic damage suffered by those onboard. Necron vessels reduce any Crew Population losses by 1 (to a minimum of 1).
+
+**Ship Status Protocols:** Necron crew members are able to benefit from constant updates regarding ship status reports and needs to keep it functioning optimally, which eases the minds of those on board with sentience. Necron vessels reduce any Morale Damage by 2 (to a minimum of 1).
+
+**Reactive Necrodermis:** Necron vessels are capable of recovering from incredible amounts of damage and adapting to the needs of a variety of combat situations. All [Tech-Use](../skills/tech-use-skill.md) tests made aboard Necron vessels receive a +10 bonus, and all critical results applied to Necron Vessels are halved.
+
+**Reactionless Drives:** A far cry from the traditional Imperial drives, Necron Vessels utilize the more advanced Reactionless Drives. These produce a much higher signature, and as such Necron vessels suffer a -20 penalty to any attempts to Run Silently.
+
+**Phase Generators:** Only partially functional out in this section of the galaxy, Phase Generators grant a +10 bonus to any attempts to Disengage from combat. Phase Generators will unfortunately activate as normal when Necron Vessels would normally be destroyed, but are unable to return to a safe location.
+
+Necron Vessels are destroyed under the same condition as Imperial vessels.
+
+### Traversing the Webway (Necrons)
+
+Necrons do not usually travel by way of the Warp, but by that of the Webway, a series of interconnected gates located throughout the immaterium. The Webway is a comparatively safer method of traversing the void, and lessens the chance of incursions while en route. To travel through the Webway, utilize the same method detailed in the Rogue Trader Core Rulebook for traversing the warp, but utilize the [Navigate](../skills/navigate-skill.md) (Webway) skill instead. Should the initial location or entry into the Webway check fail, the rest of the process continues utilizing the standard rolls and modifiers presented in the Rogue Trader Core Rulebook as the ship passes through a breached section of Webway, and is subjected to standard rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table. Should the initial checks be successful, the process continues as detailed, but apply a +20 bonus to all rolls made on the Perils of the Warp table due to the Webway's relatively safer nature. If utilizing the Perils of the Warp chart presented in The Navis Primer, this would become a -20 (Whichever is most beneficial to Explorers). Modifiers from components or high skill checks add together with this bonus, reflecting the relatively safer nature of the Webway.
+
+**Conventional Warp Travel:** Necron Dolmen gate Generators may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
+
+_Source: RT Necron Character Guide (6-22-17), p. 47 (fan)_
 
 ## Custom starships
 

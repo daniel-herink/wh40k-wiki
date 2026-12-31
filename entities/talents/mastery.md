@@ -11,6 +11,7 @@ sources:
   - "ow/ow-core-rulebook p149"
   - "dh2/dh2-core-rulebook p131"
   - "rt/rt-legends-of-the-expanse-2-9-18 p69"
+  - "rt/rt-necron-character-guide-6-22-17 p72"
 ---
 
 # Mastery
@@ -23,6 +24,7 @@ sources:
 | OW Core Rulebook | 149 | official | 3 | Rank 4 in Selected Skill | Intelligence, Knowledge |
 | DH2 Core Rulebook | 131 | official | 3 | Rank 4 in selected skill | Intelligence, Knowledge |
 | RT Legends of the Expanse (2-9-18) | 69 | fan | — | Any Skill +20 | — |
+| RT Necron Character Guide (6-22-17) | 72 | fan | — | Any Skill +20 | — |
 
 ## Specialisations
 
@@ -51,3 +53,5 @@ _Source: DH2 Core Rulebook, p. 131_
 The character has become a consummate master of a single Skill and can perform feats with it that would baffle lesser men. The character may spend a Fate Point to automatically pass a Skill Test with his chosen Skill (which must be at +20), provided the final modifier to his Skill Test is 0 or better. In addition to simply passing the Test, the character will pass it by a number of Degrees of Success equal to it's associated Characteristic Bonus. This Talent may be taken more than once, each time for a different Skill.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 69 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 72 (fan).

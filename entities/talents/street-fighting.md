@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p132"
   - "ow/ow-core-rulebook p152"
   - "rt/rt-legends-of-the-expanse-2-9-18 p73"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
 ---
 
 # Street Fighting
@@ -25,6 +26,7 @@ sources:
 | BC Core Rulebook | 132 | official | 1 | Weapon Skill 30 | — |
 | OW Core Rulebook | 152 | official | 1 | Weapon Skill 30 | Weapon Skill, Offence |
 | RT Legends of the Expanse (2-9-18) | 73 | fan | — | Weapon Skill 30 | — |
+| RT Necron Character Guide (6-22-17) | 73 | fan | — | Weapon Skill 30 | — |
 
 ## Rules text
 
@@ -46,6 +48,8 @@ The character is adept at close and dirty fighting, favouring small weapons or e
 
 _Source: BC Core Rulebook, p. 132_
 
-Same text in: OW Core Rulebook, p. 152; RT Legends of the Expanse (2-9-18), p. 73 (fan).
+Same text in: OW Core Rulebook, p. 152; RT Legends of the Expanse (2-9-18), p. 73 (fan); RT Necron Character Guide (6-22-17), p. 73 (fan).
 
 In RT Legends of the Expanse (2-9-18) (fan): adds half the Weapon Skill Bonus, not all of it.
+
+In RT Necron Character Guide (6-22-17) (fan): adds half the Weapon Skill Bonus, not all of it.

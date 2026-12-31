@@ -92,6 +92,8 @@ LEGENDS_RANKS = {"Rogue Trader": 30, "Arch-militant": 32, "Astropath Transcenden
                  "Seneschal": 42, "Void-master": 44, "Kabalite Warrior": 48, "Wych": 50, "Kroot Mercenary": 52, "Ork Freebooter": 54,
                  "Ork Weirdboy": 56, "Fire Warrior": 58}
 LEGENDS_XP = ["35,000–39,999", "40,000–44,999", "45,000–49,999"]
+# Necron Character Guide (fan): one career with ranks 1-11; the base values of p. 25 are a picture
+NECRON, NECRON_BASE = "rt-necron-character-guide-6-22-17", [25, 25, 30, 30, 20, 25, 20, 25, 25]
 # DH1 Ascension careers (ranks 9-16): name -> first page; the Palatine is in Heresy Begets Retribution
 ASCENDED = {"Crusader": 51, "Death Cult Assassin": 55, "Desperado": 59, "Hierophant": 63, "Interrogator": 67, "Judge": 71,
             "Magos": 75, "Primaris Psyker": 79, "Sage": 83, "Storm Trooper": 87, "Vindicare Assassin": 91, "Inquisitor": 95}
@@ -121,7 +123,7 @@ MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Se
             "Minor Daemonym": "Daemonym", "Lesser Daemonym": "Daemonym", "Greater Daemonym": "Daemonym",
             "Scourge Augmentations": "Scourge Augmentation", "Street Fighter": "Street Fighting", "Sicarius Training": "Sicarius Tutoring",
             "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised",
-            "Reistance": "Resistance", "Da Orkier Da Origins...": "Da Orkier Da Originz...", "Sound Constution": "Sound Constitution", "Additional Pilot Mastery": "Additional Pilot Mastery (x3)",
+            "Talented Pilot": "Talented", "Reistance": "Resistance", "Da Orkier Da Origins...": "Da Orkier Da Originz...", "Sound Constution": "Sound Constitution", "Additional Pilot Mastery": "Additional Pilot Mastery (x3)",
             "Additional Reaction": "Additional Reaction (X)", "Persistent Pain": "Persistent Pain (X)",
             "Wisdom of the Greater Good": "Wisdom of the Greater Good (X)"}
 # printed name -> the talent meant; the tables show the right name (user decision 2026-12-23)
@@ -500,6 +502,42 @@ def main() -> int:
         a, z = text.split("---\n\n# ", 1)
         a += "".join(f'  - "rt/{LEGENDS} p{q}"\n' for q in ([*span, 46] if p < 46 else span))
         made[k] = (slug, a + "---\n\n# " + z.rstrip() + "\n" + "\n".join(body).rstrip() + "\n")
+
+    # ---- Necron Character Guide
+    nec, name = book(NECRON), "Reawakened Necron"
+
+    def under(p, start, stop=None):
+        """The paragraphs of a page behind the heading start, up to the heading stop; halves joined."""
+        xs = [x for x in nec.prose(p) if not x.startswith(("<!--", "|"))]
+        a = next(i for i, x in enumerate(xs) if x.lstrip("# ") == start) + 1
+        z = next(i for i, x in enumerate(xs) if x.lstrip("# ") == stop) if stop else len(xs)
+        out = []
+        for x in xs[a:z]:
+            if out and not x.startswith("#") and not out[-1].startswith("#") and not re.search(r"[.!?:”)]$", out[-1]):
+                out[-1] += " " + x
+            else:
+                out.append(x)
+        return out
+
+    def fields_of(xs, names):
+        rx = "|".join(names)
+        return [z for x in xs for y in re.split(rf"(?<!\w)(?=(?:{rx}): )", x) if y.strip() for z in (re.sub(rf"^({rx}):", r"**\1:**", y.strip()), "")]
+
+    head, make = "Chapter 4: Creating Reawakened Necron Explorers", "Creating Reawakened Necron Explorers"
+    body = ["## Description", "", *(z for x in under(23, head, make) for z in (x, "")), src(nec, [23]), "", "## Creating a Reawakened Necron", ""]
+    body += [z for x in under(23, make) for y in re.split(r" (?=3\. Finally)", x) for z in (y, "")] + [src(nec, [23]), "", "## Long Forgotten Memories", ""]
+    body += [z for x in under(24, "Long Forgotten Memories") for z in ("### " + x.lstrip("# ") if x.startswith("#") else x, "")] + [src(nec, [24]), ""]
+    xs = under(25, "Reawakened Necron Characteristics", "Unacclimatized Sentience")
+    k = next(i for i, x in enumerate(xs) if x.startswith("Starting Wounds:"))
+    body += ["## Starting characteristics", "", *(z for x in xs[:k] for z in (x, "")), "| WS | BS | S | T | Ag | Int | Per | WP | Fel |", "|" + "---|" * 9,
+             "| " + " | ".join(map(str, NECRON_BASE)) + " |", "", *fields_of(xs[k:k + 2], ["Starting Wounds", "Starting Fate Points"]), "## Starting package", ""]
+    body += fields_of(xs[k + 2:], ["Skills", "Talents", "Traits", "Gear"]) + ["## Unacclimatized Sentience", ""]
+    body += fields_of(under(25, "Unacclimatized Sentience"), ["Insanity Points", "Corruption Points", "Ambulatory Metal"]) + [src(nec, [25]), ""]
+    body += ["## Characteristic advances", ""] + characteristic_table(nec.table("characteristics", f"{name} Characteristic Advances", [26]))
+    body += ["", "At ranks 9–11, each a further +5:", ""] + characteristic_table(nec.table("characteristics", "Necron Additional Attribute Advances", [69]))
+    titles = [[{"find": f"{name} Rank {n}", "head": f"Rank {n}"}] for n in range(1, 12)]
+    body += ["", src(nec, [26, 69]), "", "## Ranks", ""] + ranks(nec, titles, RT_XP + LEGENDS_XP, [26, 27, 28, 29, 69, 70], f"{name} (RT)") + [src(nec, ["26–29", "69–70"]), ""]
+    made.append(page(name, nec, "career-path", [*range(23, 30), 69, 70], body, today, meta))
 
     trait_pages = {key(page_title(t).removesuffix(" (Ascended)")): f.name for f in sorted((args.out / "traits").glob("*.md"))
                    for t in [f.read_text()] if "ascended-trait" in t}

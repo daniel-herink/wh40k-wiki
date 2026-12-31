@@ -9,6 +9,7 @@ tags: [talent, line-dh1, line-rt]
 sources:
   - "dh1/dh1-daemon-hunter p50"
   - "rt/rt-legends-of-the-expanse-2-9-18 p72"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
 ---
 
 # Speed Reading
@@ -19,6 +20,7 @@ sources:
 |---|---|---|---|
 | DH1 Daemon Hunter | 50 | official | — |
 | RT Legends of the Expanse (2-9-18) | 72 | fan | Literacy, Total Recall |
+| RT Necron Character Guide (6-22-17) | 73 | fan | Literacy, Total Recall |
 
 ## Rules text
 
@@ -28,4 +30,4 @@ Through years of practice the character has developed the ability read text at a
 
 _Source: DH1 Daemon Hunter, p. 50_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 72 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 72 (fan); RT Necron Character Guide (6-22-17), p. 73 (fan).

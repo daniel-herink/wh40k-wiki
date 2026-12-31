@@ -95,8 +95,8 @@ def read(rows, book, intros=None):
     return out
 
 
-GUIDE, LOATHING = "rt-eldar-character-guide", "rt-fear-and-loathing-1-5-2"
-FAN = {GUIDE: (75, 78, 11), LOATHING: (107, 118, 21)}
+GUIDE, LOATHING, NECRON = "rt-eldar-character-guide", "rt-fear-and-loathing-1-5-2", "rt-necron-character-guide-6-22-17"
+FAN = {GUIDE: (75, 78, 11), LOATHING: (107, 118, 21), NECRON: (50, 52, 5)}
 SPELT = {"Arconite": "Aconite", "Hellbore": "Hellebore"}                                 # Eldar Character Guide -> the other books
 FAN_PROFILE = re.compile(r"Speed: ?(\d+) Man(?:oeuvre|euver): ?([+–-]\d+) Detection: ?([+–-]\d+) Hull Integrity: ?(\d+) Armor: ?(\d+) Turret Rating: ?(\d+) Space: ?(\d+) (?:SP|Ship Points): ?(\d+) "
                          rf"Weapon Capacity: ?({SLOT}(?:, {SLOT})*)\s*(.*)$", re.S)
@@ -112,6 +112,10 @@ def fan(rows, book):
             continue
         if x.startswith("#"):
             h = x.lstrip("# ").strip()
+            if book == NECRON and (m := re.fullmatch(r"(\w+) Class (.+)", h)):      # "Scythe" is the ship of Fear and Loathing
+                cur = dict(name=f"{m[1]}-class {m[2]}" if m[1] == "Cairn" else m[1], printed=h, race="Necron", type=None, pages=[], text="")
+                out.append(cur)
+                continue
             if "COMPONENTS" in h.upper():
                 kind = cur = None
             elif group(h):
@@ -129,6 +133,10 @@ def fan(rows, book):
                 elif cur and y:
                     cur["text"] += " " + y
                     cur["pages"].append(p)
+        elif book == NECRON:
+            if cur:
+                cur["text"] += " " + x
+                cur["pages"].append(p)
         elif kind:
             if x.isupper() or re.fullmatch(r"[A-Z]+ \([A-Z’']+\)", x):
                 cur = dict(name=re.sub(r"[a-z’]+", lambda m: m[0].capitalize(), x.lower()), printed=x, race="Dark Eldar" if x in ("CORSAIR ESCORT", "TORTURE CRUISER") else RACE(p), type=kind, pages=[], text="")
@@ -145,6 +153,11 @@ def fan(rows, book):
             if not m:
                 raise SystemExit(f"{book}: {h['name']}: size not read: {t[:200]!r}")
             h["type"], size, t = m[1], [m[2], m[3], "", m[4]], m[5]
+        if book == NECRON:
+            m = re.match(r"Hull: (Raider|Light Cruiser|Cruiser|Grand Cruiser) \(Equivalent\) Dimensions: ?(.+?) Mass: ?(.+?) Crew: ?(.+?) Accel: ?(.+? Max Sustainable) (.*)$", t, re.S)
+            if not m:
+                raise SystemExit(f"{book}: {h['name']}: size not read: {t[:200]!r}")
+            h["type"], size, t = m[1], [y if re.search(r"\d|GM", y) else "left blank in the book" for y in m.groups()[1:5]], m[6]
         b = FAN_PROFILE.search(t)
         if not b:
             raise SystemExit(f"{book}: {h['name']}: profile not read: {t[-300:]!r}")

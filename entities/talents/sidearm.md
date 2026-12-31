@@ -11,6 +11,7 @@ sources:
   - "ow/ow-core-rulebook p152"
   - "rt/rt-fear-and-loathing-1-5-2 p27"
   - "rt/rt-legends-of-the-expanse-2-9-18 p72"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
 ---
 
 # Sidearm
@@ -23,6 +24,7 @@ sources:
 | OW Core Rulebook | 152 | official | 3 | WS 40, BS 40, Two Weapon Wielder (Ranged and Melee) | Weapon Skill, Ballistic Skill |
 | RT Fear and Loathing 1.5.2 | 27 | fan | — | — | — |
 | RT Legends of the Expanse (2-9-18) | 72 | fan | — | Weapon Skill 40, Ballistic Skill 40, Two Weapon Wielder (Ballistic, Melee) | — |
+| RT Necron Character Guide (6-22-17) | 73 | fan | — | Weapon Skill 40, Ballistic Skill 40, Two Weapon Wielder (Ballistic, Melee) | — |
 
 ## Rules text
 
@@ -38,7 +40,7 @@ Many Sergeants among the ranks of the Imperial Guard favour fighting with both b
 
 _Source: OW Core Rulebook, p. 152_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 72 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 72 (fan); RT Necron Character Guide (6-22-17), p. 73 (fan).
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

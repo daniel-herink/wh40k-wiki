@@ -41,6 +41,7 @@ RANGES = {      # slug: [(first page, last page, "all" | "label")]
     "ow-enemies-of-the-imperium": [(137, 139, "label")],
     "ow-aces-and-eagles": [(18, 25, "label")],
     "rt-legends-of-the-expanse-2-9-18": [(61, 75, "all")],
+    "rt-necron-character-guide-6-22-17": [(71, 74, "all")],
     "dw-the-traitor-legions-2-9-18": [(50, 50, "label")],
     "dw-the-emperor-s-angels-8-10-2018": [(6, 6, "label"), (7, 7, "all"), *((p, p, "all") for p in (10, 12, 14, 17, 19, 21, 23, 25, 27))],
 }
@@ -224,6 +225,8 @@ def extract(slug: str, md: Path) -> list[dict]:
             if bare_heading(ps, i) or (named and STOP.match(q2)):
                 break
             if q2.startswith(("|", "<!--")) or re.match(r"Table [\dA-Z]+\s*[–—-]\s*\d+", q2) or p2 > page + 1:
+                break
+            if i + 1 < len(ps) and ps[i + 1][1].startswith("<!-- table: ocr"):      # the caption of a pictured table
                 break
             i += 1
             if not JUNK.match(q2):

@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p142"
   - "rt/rt-the-fringe-is-yours p9"
   - "rt/rt-legends-of-the-expanse-2-9-18 p62"
+  - "rt/rt-necron-character-guide-6-22-17 p71"
 ---
 
 # Blade Dancer
@@ -25,6 +26,7 @@ sources:
 | OW Core Rulebook | 142 | official | 3 | Weapon Skill 40, Two Weapon Wielder (Melee) | Weapon Skill, Finesse | — |
 | RT The Fringe is Yours | 9 | fan | — | WS 40, TWW(Melee) | — | — |
 | RT Legends of the Expanse (2-9-18) | 62 | fan | — | Weapon Skill 40, Two Weapon Wielder (Melee) | — | — |
+| RT Necron Character Guide (6-22-17) | 71 | fan | — | Weapon Skill 40, Two Weapon Wielder (Melee) | — | — |
 
 ## Rules text
 
@@ -40,7 +42,7 @@ The character has mastered the difficult ability to wield a blade or other melee
 
 _Source: BC Core Rulebook, p. 120_
 
-Same text in: OW Core Rulebook, p. 142; RT Legends of the Expanse (2-9-18), p. 62 (fan).
+Same text in: OW Core Rulebook, p. 142; RT Legends of the Expanse (2-9-18), p. 62 (fan); RT Necron Character Guide (6-22-17), p. 71 (fan).
 
 ### Rogue Trader – The Fringe is Yours (fan)
 

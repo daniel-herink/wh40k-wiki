@@ -3,7 +3,7 @@ title: "Forbidden Lore"
 slug: forbidden-lore-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -21,6 +21,7 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p232"
   - "dh1/dh1-ascension p104"
   - "rt/rt-the-soul-reaver p101"
+  - "rt/rt-necron-character-guide-6-22-17 p30"
   - "dw/dw-nemesisincident p7"
   - "dw/dw-outerreach p31"
 ---
@@ -110,6 +111,14 @@ _Source: RT Core Rulebook, p. 82–83_
 Knowledge of the secrets and hidden nature of the labyrinth dimension of the Eldar, typically known only to the mysterious Harlequins of the Laughing God and to a select few extremely learned Eldar.
 
 _Source: RT The Soul Reaver, p. 101_
+
+### Forbidden Lore (War in Heaven) (RT)
+
+_Fan-made material._
+
+This skill represents knowledge of the true origins of the Necron race. The sordid details of how they were transformed into the Living Metal they now wear, as well as an understanding of the society of the Necrontyr they were before.
+
+_Source: RT Necron Character Guide (6-22-17), p. 30_
 
 ## Deathwatch
 

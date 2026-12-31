@@ -11,6 +11,7 @@ sources:
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
   - "rt/rt-legends-of-the-expanse-2-9-18 p74"
+  - "rt/rt-necron-character-guide-6-22-17 p74"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | OW Core Rulebook | 154 | official | 3 | Psy Rating, Strong Minded, Willpower 50 | Willpower, Psyker |
 | DH2 Core Rulebook | 134 | official | 3 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
 | RT Legends of the Expanse (2-9-18) | 74 | fan | — | Willpower 50, Psy Rating, Strong Minded | — |
+| RT Necron Character Guide (6-22-17) | 74 | fan | — | Willpower 50, Psy Rating, Strong Minded | — |
 
 ## Rules text
 
@@ -41,7 +43,7 @@ The character has learned to swiftly cut himself off from the Warp to protect hi
 
 _Source: OW Core Rulebook, p. 154_
 
-Same text in: RT Legends of the Expanse (2-9-18), p. 74 (fan).
+Same text in: RT Legends of the Expanse (2-9-18), p. 74 (fan); RT Necron Character Guide (6-22-17), p. 74 (fan).
 
 ### Dark Heresy (2nd ed.)
 

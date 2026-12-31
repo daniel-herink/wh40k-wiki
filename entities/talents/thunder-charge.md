@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
   - "rt/rt-legends-of-the-expanse-2-9-18 p73"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
@@ -28,6 +29,7 @@ sources:
 | OW Core Rulebook | 153 | official | 3 | Strength 50 | Strength, Offence |
 | DH2 Core Rulebook | 133 | official | 3 | Strength 50 | Strength, Offence |
 | RT Legends of the Expanse (2-9-18) | 73 | fan | — | Strength 50 | — |
+| RT Necron Character Guide (6-22-17) | 73 | fan | — | Strength 50 | — |
 
 ## Rules text
 
@@ -56,6 +58,8 @@ _Source: DH2 Core Rulebook, p. 133_
 The Explorer charges into combat using his armoured body as an additional weapon. Driven by his armour and the Explorer’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Explorer makes a Charge Action, first make an unarmed attack against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Explorer had used the Knock Down Action. Once this attack has been resolved, the Explorer may make his normal Charge Attack as normal.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 73 (fan)_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 73 (fan).
 
 <!-- errata -->
 

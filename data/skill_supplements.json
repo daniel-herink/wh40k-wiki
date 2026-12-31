@@ -1,5 +1,5 @@
 {
- "_note": "Skill rules outside the skill chapters, for build_skill_pages.py. start: heading (inline: first words of a paragraph); cut: the text starts behind these words; only: number of paragraphs; also: page and first words of a paragraph that goes on behind a sidebar. tables: read from the page images, checked letter by letter against the page text.",
+ "_note": "Skill rules outside the skill chapters, for build_skill_pages.py. start: heading (inline: first words of a paragraph); cut: the text starts behind these words; only: number of paragraphs; also: page and first words of a paragraph that goes on behind a sidebar. tables: read from the page images, checked letter by letter against the page text. same: another book with the same text.",
  "entries": [
   {
    "skill": "Charm",
@@ -177,7 +177,8 @@
    "page": 101,
    "start": "NAVIGATION (ADVANCED, EXPLORATION)",
    "title": "Navigation (Webway)",
-   "cut": "unchanged. Webway: "
+   "cut": "unchanged. Webway: ",
+   "same": "RT Necron Character Guide (6-22-17), p. 30 (fan)"
   },
   {
    "skill": "Speak Language",
@@ -307,6 +308,33 @@
    "start": "Special Uses for Survival sidebar",
    "title": "Errata",
    "inline": true
+  },
+  {
+   "skill": "Common Lore",
+   "book": "rt-necron-character-guide-6-22-17",
+   "page": 30,
+   "start": "Skill Group: Necron",
+   "inline": true,
+   "title": "Common Lore (Necron)",
+   "cut": "New Skill: Common Lore (Necron) "
+  },
+  {
+   "skill": "Forbidden Lore",
+   "book": "rt-necron-character-guide-6-22-17",
+   "page": 30,
+   "start": "Skill Group: War in Heaven",
+   "inline": true,
+   "title": "Forbidden Lore (War in Heaven)",
+   "cut": "New Skill: Forbidden Lore (War in Heaven) "
+  },
+  {
+   "skill": "Speak Language",
+   "book": "rt-necron-character-guide-6-22-17",
+   "page": 30,
+   "start": "Skill Groups: Necrontyr",
+   "inline": true,
+   "title": "Speak Language (Necrontyr)",
+   "cut": "New Skill: Speak Language (Necrontyr) "
   }
  ],
  "new": [

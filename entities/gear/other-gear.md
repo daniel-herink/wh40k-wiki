@@ -42,6 +42,7 @@ sources:
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
   - "rt/rt-legends-of-the-expanse-2-9-18"
+  - "rt/rt-necron-character-guide-6-22-17"
   - "rt/rt-stars-of-inequity"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-fringe-is-yours"
@@ -72,6 +73,7 @@ sources:
 | [Aleynikov's Star Chart](#aleynikovs-star-chart) | RT |
 | [Almace's Tactica](#almaces-tactica) | RT |
 | [Amputator Shell](#amputator-shell) | DH2, RT, BC, OW |
+| [Anti-Gravity Pack](#anti-gravity-pack) | RT |
 | [Anti-Tank Shell](#anti-tank-shell) | OW |
 | [Arco-Flagellant](#arco-flagellant) | DH1 |
 | [Argent Guide](#argent-guide) | DW |
@@ -477,6 +479,7 @@ sources:
 | [Thorian Missal](#thorian-missal) | RT |
 | [Thurible](#thurible) | DH1 |
 | [Timesplinter Cloak](#timesplinter-cloak) | RT |
+| [Tomb Blade](#tomb-blade) | RT |
 | [Tool Kit](#tool-kit) | DH1 |
 | [Totem](#totem) | RT |
 | [Totem of Subetai](#totem-of-subetai) | DW |
@@ -699,6 +702,22 @@ _Source: BC Core Rulebook, p. 173_
 These bullets are filled with explosive micro-shrapnel, shearing flesh and shattering bone in each limb-tearing hit. Effect: Amputator shells add 2 to the weapon’s damage. Used With: Stub revolvers, stub automatics, shotguns (all types), sniper rifles, hand cannons, autopistols, and autoguns.
 
 _Source: DH2 Core Rulebook, p. 166_
+
+## Anti-Gravity Pack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Necron Character Guide (6-22-17).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Necron Character Guide (6-22-17) | 38 | fan | Near Unique |
+
+### Description
+
+#### Rogue Trader – Necron Character Guide (6-22-17) (fan)
+
+This arcane device emits localized gravitational distortions that allow the wearer to move with an almost preturnatural speed. This functions the same way a Jump Pack does in the Rogue Trader Core Rulebook, but can be utilized for twice as long before needing to cool down.
+
+_Source: RT Necron Character Guide (6-22-17), p. 37 (fan)_
 
 ## Anti-Tank Shell
 
@@ -5001,13 +5020,20 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ## Phase Shifter
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Necron Character Guide (6-22-17).
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
+| RT Necron Character Guide (6-22-17) | 38 | fan | Unique |
 | RT Fear and Loathing 1.5.2 | 96 | fan | Extremely Rare |
 
 ### Description
+
+#### Rogue Trader – Necron Character Guide (6-22-17) (fan)
+
+The Necron is equipped with a Force Field with a Protection Rating of 45 that never Overloads. Additionally, if the Necron Overlord scores three or more Degrees of Success when rolling to hit with a melee attack, the attack cannot be Parried and Damage from the attack is not reduced by the target’s Armour.
+
+_Source: RT Necron Character Guide (6-22-17), p. 37 (fan)_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
@@ -5017,19 +5043,26 @@ _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ## Phylactery
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Necron Character Guide (6-22-17).
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
+| RT Necron Character Guide (6-22-17) | 38 | fan | Unique |
 | RT Fear and Loathing 1.5.2 | 96 | fan | Very Rare |
 
 ### Description
+
+#### Rogue Trader – Necron Character Guide (6-22-17) (fan)
+
+This small cylinder, normally worn by only the highest members of the Necron nobility, contains a swarm of sophisticated nanoscarabs. The bearer of a phylactery may use it with a successful Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test as a full round action, releasing the nanoscarabs to swarm over its body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For a number of rounds equal to one plus the degrees of success on the test, the Necron
+
+_Source: RT Necron Character Guide (6-22-17), p. 37 (fan)_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
 The Phylactery is a small tube, containing the most powerful repair nanoscarabs available. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over his body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.
 
-_Source: RT Fear and Loathing 1.5.2, p. 94 (fan) (described under “Phylactery”)_
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ## Pict Fly
 
@@ -5509,13 +5542,20 @@ _Source: DH1 The Lathe Worlds, p. 68 (described under “Remidium-Pattern Medica
 
 ## Resurrection Orb
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Necron Character Guide (6-22-17).
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
+| RT Necron Character Guide (6-22-17) | 38 | fan | Unique |
 | RT Fear and Loathing 1.5.2 | 96 | fan | Extremely Rare |
 
 ### Description
+
+#### Rogue Trader – Necron Character Guide (6-22-17) (fan)
+
+This mysterious Necron artifact takes the form of a glowing, green sphere of unknown material. It focuses energy into the living metal bodies of nearby Necrons, enhancing their self-repair functions. All Necrons within 50m of a Resurrection Orb (including the bearer) re-roll all failed Toughness Tests.
+
+_Source: RT Necron Character Guide (6-22-17), p. 37 (fan)_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
@@ -7089,6 +7129,22 @@ _Source: DH1 The Inquisitor's Handbook, p. 194 (from the surrounding text; the b
 A Timesplinter Cloak is a Field with a Protection Rating of 70 and an Overload Roll of 01. In addition, whenever a Timesplinter Cloak successfully stops a Melee Attack, the attacker must make an Agility Test or be disarmed as his weapon is caught in another time stream and thrown slightly forward or backward in time. If the test results in two or more Degrees of Failure, the weapon cannot be retrieved for 1d5 Rounds, as it is thrown several moments into the future and hence does not exist during the interim.
 
 _Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
+
+## Tomb Blade
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Necron Character Guide (6-22-17).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Necron Character Guide (6-22-17) | 38 | fan | Near Unique |
+
+### Description
+
+#### Rogue Trader – Necron Character Guide (6-22-17) (fan)
+
+Tomb Blades are sleek, crescent-shaped attack craft crewed by a single Necron. With anti-gravity engines, Tomb Blades are beyond maneuverable, defying gravity and inertia as mere suggestions to their movement. Tomb Blades grant their rider the Flyer (12) trait, and require Pilot (Skimmer) to operate. One Heavy Weapon or Two Basic weapons may be mounted on the frame, and if they are two of the same weapon they may be twin-linked, otherwise the pilot chooses which one to use each round.
+
+_Source: RT Necron Character Guide (6-22-17), p. 37 (fan)_
 
 ## Tool Kit
 

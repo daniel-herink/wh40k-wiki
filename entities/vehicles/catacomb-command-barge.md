@@ -3,13 +3,15 @@ title: "Catacomb Command Barge"
 slug: catacomb-command-barge
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt, dw]
 tags: [vehicle, necrons, fan-made, line-rt, line-dw]
 sources:
   - "rt/rt-fear-and-loathing-1-5-2 p95"
   - "dw/dw-outerreach p139"
   - "dw/dw-outerreach p140"
+  - "rt/rt-necron-character-guide-6-22-17 p40"
+  - "rt/rt-necron-character-guide-6-22-17 p41"
 ---
 
 # Catacomb Command Barge
@@ -112,3 +114,22 @@ _Source: RT Fear and Loathing 1.5.2, p. 95_
 Similar in basic appearance to the Annihilation Barge, the Catacomb Command Barge serves a very different purpose. While Annihilation Barges bring ruination upon the living from a distance, Catacomb Command Barges close on the foe as quickly in possible, so that they may be struck down by sword and scythe. These vehicles serve solely as conveyors for Necron nobility, particularly those with a propensity for melee combat. Catacomb Command Barges are far swifter than Annihilation Barges or Arks, so that the barge’s master might be conducted to wherever he is most needed, and to ensure that no foes escape their fate. It is a near-universal truth that nobility take every opportunity to showcase their status, and the Necrons are no exception. Catacomb Command Barges are first and foremost a way to show how (literally) far above their servants and enemies a Necron Lord or Overlord is. In more practical terms, it allows a Necron royal to swiftly engage his foes in close combat, as many Lords prefer. A Lord can even fight effectively from his seat atop the Command Barge, lashing out at foes as it sails overhead. With the momentum of a Catacomb Command Barge moving at speed behind the swing of his warscythe, an Overlord can even remove a Space Marine’s head from his shoulders as he passes. For those Lords who prefer to keep their skeletal hands clean, a Command Barge can hover above the battlefield, allowing them to survey the combat and issue orders while avoiding the swirl of melee and all but the most dedicated of ranged attackers. To this end, Catacomb Command Barges are equipped with sophisticated subfrequency broadcasting equipment, omnivoxes, and hyperspace transmitters. These allow the Lord or Overlord, who is directly linked to his Barge, to issue orders to any Necron forces in the vicinity and in orbit, regardless of conditions or interference that would render Imperial vox-operators deaf and mute. These systems do not require the Necron Lord to actually speak his orders, though many tend to shout above the din of battle, regardless. Whether this is out of vanity, nostalgia for the time of flesh, or a damaged synthapse, depends on the individual Lord. While Catacomb Command Barges are typically employed in large-scale engagements, they might also be utilised whenever a Necron noble requires speed and manoeuvrability to accomplish his goals. The transmitters can be useful for a Lord who wishes to conduct a more delicate operation from a safe distance. For a Lord taking a more personal involvement, the Barge’s speed ensures that no fleeing witnesses escape with their lives.
 
 _Source: DW The Outer Reach, p. 139–140_
+
+## Rogue Trader – Necron Character Guide (fan)
+
+_Fan-made material._
+
+The Deathwatch profile, for use in Rogue Trader, except:
+
+- **Carrying Capacity:** One Hulking, not One Necron Lord or Overlord
+- **Availability:** Unique
+
+### Special rules in this book
+
+**Open-topped**, further: For every Semi or Full Auto Attack that hits this vehicle, each third hit hits an exposed part of the operators instead.
+
+**Living Metal**, further: Destroyed levels of critical hits still eliminate the vehicle, which phases out and counts as destroyed.
+
+**Symbiotic Repair:** As a Full Round Action, an embarked Necron may voluntarily suffer any amount of Damage (but not Critical Damage) in order to remove half that amount of Damage (including Critical Damage) from the vehicle.
+
+_Source: RT Necron Character Guide (6-22-17), p. 40–41 (fan)_

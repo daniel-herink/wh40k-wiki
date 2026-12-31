@@ -3,11 +3,12 @@ title: "Harp of Dissonance"
 slug: harp-of-dissonance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
   - "dw/dw-outerreach p125"
+  - "rt/rt-necron-character-guide-6-22-17 p38"
   - "rt/rt-fear-and-loathing-1-5-2 p97"
 class: ["Basic"]
 ---
@@ -16,10 +17,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW The Outer Reach | 125 | official | — | Basic | 700m | S/–/– | 2d10+3I | 0 | [Concussive](../qualities/concussive-quality.md), Special |
-| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | – | S/-/- | 2d10+3I | 0 | [Concussive](../qualities/concussive-quality.md) |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW The Outer Reach | 125 | official | — | Basic | 700m | S/–/– | 2d10+3I | 0 | — | — | [Concussive](../qualities/concussive-quality.md), Special | — | — |
+| RT Necron Character Guide (6-22-17) | 38 | fan | — | Basic | 700m | S/–/– | 2d10+3 E | 0 | – | – | [Concussive](../qualities/concussive-quality.md), See Entry | 10 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 97 | fan | – | Basic | – | S/-/- | 2d10+3I | 0 | — | — | [Concussive](../qualities/concussive-quality.md) | — | — |
 
 ## Description
 
@@ -29,4 +31,4 @@ Many an enemy has underestimated the power of this strange, alchemical weapon, m
 
 _Source: DW The Outer Reach, p. 126_
 
-Same text in: RT Fear and Loathing 1.5.2 p. 98 (fan).
+Same text in: RT Necron Character Guide (6-22-17) p. 34 (fan); RT Fear and Loathing 1.5.2 p. 98 (fan).

@@ -1,0 +1,318 @@
+{
+ "slug": "rt-necron-character-guide-6-22-17",
+ "talents": [
+  {
+   "name": "Nobility Protocols",
+   "page": 31,
+   "text": [
+    "The Necron is gifted with the command protocols for leadership, whether they were inherent to them or placed within them by some other means. The Necron may now purchase Fellowship Advances at a cost of Simple: 100, Intermediate: 250, Trained: 500, and Expert: 750. If using the Ascendant Rules (see Chapter 9) the new advances may be purchased for Heroic: 1000 and Master: 1500."
+   ],
+   "prerequisites": "Must be taken at Character Creation"
+  },
+  {
+   "name": "Cryptek Ability",
+   "page": 56,
+   "text": [
+    "Gain one of the Cryptek Abilities listed under the Cryptek Discipline chosen upon entering this Alternate Rank, detailed on the following pages. You may only ever have and purchase abilities from one Cryptek Discipline."
+   ]
+  },
+  {
+   "name": "Living Metal Metamorphosis",
+   "page": 56,
+   "text": [
+    "Choose one of the following talent for which you meet all prerequisites but Mechanicus Implants. You gain the benefits of that talent: Ferric Lure, Ferric Summons, Lumien Blast, Lumien Shock, Maglev Grace, Maglev Transcendence"
+   ]
+  },
+  {
+   "name": "Dimensional Oubliette",
+   "page": 61,
+   "text": [
+    "As a Half Action with a successful Challenging (+0) Tech-Use Test, a Deathmark can open a portal to a pocket dimension, which appears within 10m. It can be closed with a Free Action. Any creature can pass through an open portal, but the dimension beyond is not intended to support life, and creatures that enter are subject to the effects of suffocation and vacuum as well as a –30 penalty to all tests relying on sensory perception of their surroundings. This talent may also be used to travel a number of kilometers equal to the Deathmark's Willpower Bonus, but may only be used in this fashion a number of times per day equal to half the Deathmark's Willpower Bonus."
+   ]
+  },
+  {
+   "name": "Marked for Death",
+   "page": 61,
+   "text": [
+    "With a gesture of its skeletal hand, a Deathmark can cast its namesake upon a chosen target. This requires a Full Round Action and a successful Challenging (+0) Ballistic Skill Test (with appropriate modifiers for aiming, range, etc), and affects one target within 100m, who may attempt a Hard (–20) Dodge Test to avoid the mark. Deathmarks suffer no penalties to hit a marked target due to range, darkness, fog, or even complete concealment such as a solid wall (though cover provides AP as usual). In addition, the time required to Aim is halved, rounding down. Therefore, a Half Action taken to Aim provides a +20 bonus To Hit, while a Free Action taken to Aim provides a +10 bonus. A Deathmark can only have one marked target at a time, and a mark lasts for a number of rounds equal to their Ballistic Skill Bonus."
+   ]
+  },
+  {
+   "name": "Living Metal Interface",
+   "page": 63,
+   "text": [
+    "Due to the impossibly close connection that can be made with Living Metal, operated vehicles can be maniuplated as though they are a second skin. The Explorer gains +10 to any Drive and Pilot tests with Necron Vehicles."
+   ]
+  },
+  {
+   "name": "Indomitable Bulwark",
+   "page": 64,
+   "text": [
+    "The Necron has become incredibly skilled at using a shield as cover. When wielding a shield that adds armor to one arm and body, they instead add this bonus to all locations. When wielding a Hyperphase Shield the Lychguard adds 2 Armor to all locations."
+   ]
+  },
+  {
+   "name": "Devastating Riposte",
+   "page": 64,
+   "text": [
+    "The Lychguard has become a master of defending and striking back after creating an opening. They may now parry with their shield and attack with a weapon wielded in their other hand."
+   ],
+   "prerequisites": "Counter Attack"
+  },
+  {
+   "name": "Might of the Necrontyr",
+   "page": 67,
+   "text": [
+    "The Destroyer Lord may use Intimidate as though it were the Command Skill and uses Strength instead of Fellowship for all Interaction Skills with other Necrons, signifying their ability to force Command Protocols into other Necrons"
+   ]
+  },
+  {
+   "name": "Armour Monger",
+   "page": 71,
+   "text": [
+    "The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, the Explorer can learn to enhance these protections, or use them in their optimum fashion. The Explorer increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Explorer or the Necron's Living Metal Armour Bonus."
+   ],
+   "prerequisites": "Intelligence 35, Tech-Use, Trade (Armourer)"
+  },
+  {
+   "name": "Blade Dancer",
+   "page": 71,
+   "text": [
+    "The character has mastered the difficult ability to wield a blade or other melee weapon in either hand, making expert simultaneous attacks as they weave a deadly pattern of steel. When armed with two singlehanded melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0."
+   ],
+   "prerequisites": "Weapon Skill 40, Two Weapon Wielder (Melee)"
+  },
+  {
+   "name": "Cold Hearted",
+   "page": 71,
+   "text": [
+    "Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and Charm Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point. If the Explorer possesses the Chem Geld talent, they instead gain the benefits of the difficulty increase to any skill with the Interaction descriptor, not just charm."
+   ],
+   "prerequisites": "None"
+  },
+  {
+   "name": "Common Lore Mastery",
+   "page": 71,
+   "text": [
+    "The Explorer has experienced much of the universe and is now able to recall countless facts about it. The Explorer now treats all Common Lore skills as though they are at a level of Trained (+20)."
+   ],
+   "prerequisites": "Common Lore (Any) +20 (x3)"
+  },
+  {
+   "name": "Death Dealer",
+   "page": 71,
+   "text": [
+    "The Explorer can place his hits where they inflict maximum harm, such as gaps or joints in armour. When the character’s attack in that combat type inflicts Critical damage, he adds his unmodified Perception bonus to the damage result."
+   ],
+   "prerequisites": "Weapon Skill 45, Ballistic Skill 45"
+  },
+  {
+   "name": "Deflect Shot",
+   "page": 71,
+   "text": [
+    "The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon, they add their Weapon Skill Bonus to their Armour Points on all locations (even unarmoured locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons. This bonus armor does not apply to Blast weapons."
+   ],
+   "prerequisites": "Agility 50"
+  },
+  {
+   "name": "Deny the Witch",
+   "page": 71,
+   "text": [
+    "The Explorer draws on his faith and mental fortitude to act as his shield against those tainted by the Warp. The character may use his Willpower characteristic when making an Evasion Reaction against ranged or melee attacks against him made with psychic powers. When successfully evading an attack with an area of effect, the character does not move but instead is simply unaffected by the psychic power."
+   ],
+   "prerequisites": "Willpower 35"
+  },
+  {
+   "name": "Eye of Vengeance",
+   "page": 71,
+   "text": [
+    "The character can focus their intent on where it is likely to do most damage to their enemy and then strike them down with a single shot. Before making a ranged Standard Attack Action, the character may spend a Fate Point. If he does so, his attack deals +X Damage and gains +X Pen, where X equals the number of Degrees of Success scored on the attack"
+   ],
+   "prerequisites": "Ballistic Skill 50"
+  },
+  {
+   "name": "Forbidden Lore Mastery",
+   "page": 71,
+   "text": [
+    "The Explorer's knowlege of things mysterious and arcane is respected by their peers and they have made cross-discipline connections concerning them. The Explorer now treats all Forbidden Lore skills as though they are Trained (+20). roll."
+   ],
+   "prerequisites": "Forbidden Lore (Any) +20 (x3)"
+  },
+  {
+   "name": "Hammer Blow",
+   "page": 72,
+   "text": [
+    "The character strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the character uses an All Out Attack manoeuvre to make a single melee attack, they may add half their Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Concussive Special Quality to represent the shocking force of the blow’s impact."
+   ],
+   "prerequisites": "Crushing Blow"
+  },
+  {
+   "name": "Killing Strike",
+   "page": 72,
+   "text": [
+    "Certain Explorers are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, an Explorer may spend a Fate Point (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge."
+   ],
+   "prerequisites": "Weapon Skill 50"
+  },
+  {
+   "name": "Mastery",
+   "page": 72,
+   "text": [
+    "The character has become a consummate master of a single Skill and can perform feats with it that would baffle lesser men. The character may spend a Fate Point to automatically pass a Skill Test with his chosen Skill (which must be at +20), provided the final modifier to his Skill Test is 0 or better. In addition to simply passing the Test, the character will pass it by a number of Degrees of Success equal to it's associated Characteristic Bonus. This Talent may be taken more than once, each time for a different Skill."
+   ],
+   "prerequisites": "Any Skill +20"
+  },
+  {
+   "name": "Meditative Frenzy",
+   "page": 72,
+   "text": [
+    "So practiced is the character in the art of fury and destruction that is has become a natural state for them. The character no longer suffers a -20 to Ballistic Skills and Willpower Tests. So focused is their fury that they are able to act more freely under it's influence, and as such are no longer required to move closer to their target or utilize the All-Out Attack action."
+   ],
+   "prerequisites": "Frenzy, Battle Rage, Willpower 45"
+  },
+  {
+   "name": "Miraculous Survival",
+   "page": 72,
+   "text": [
+    "The Explorer is not merely protected by their faith in the Emperor, it is clear to all that He has plans for them and they will not die until He ordains it. When the Explorer burns a Fate Point to avoid death, they stands up (or climbs their way out of the rubble, etc.) at the beginning of their next action completely unharmed in any way. They have full wounds, no fatigue and are cured of any critical effects that they had sustained, even if the damage was incurred before the event that would have caused their death."
+   ],
+   "prerequisites": "n/a"
+  },
+  {
+   "name": "Necrodermic Adaptation",
+   "page": 72,
+   "text": [
+    "The Necron has learned how to utilize their Necrodermic protection in addition to worn protection. The Necron may now add the armor granted by the Living Metal trait to one half (round down) the Armor Value of any armor worn for the purpose of determining total armor value."
+   ],
+   "prerequisites": "Necron, Living Metal 10"
+  },
+  {
+   "name": "Necrodermic Mastery",
+   "page": 72,
+   "text": [
+    "The Necron has learned to treat worn armor as a second skin. The Necron now adds the full Armor Value of any worn Armor to the armor granted by the Living Metal trait for the purposes of determining total armor value."
+   ],
+   "prerequisites": "Necron, Living Metal 12, Necrodermic Adaptation"
+  },
+  {
+   "name": "Never Die",
+   "page": 72,
+   "text": [
+    "The character’s will or devotion to the Emperor can sustain him when his mortal body fails him. The character can spend one Fate Point to ignore the effects of injury, Fatigue, and Stunning for a single combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally."
+   ],
+   "prerequisites": "Toughness 50, Willpower 50"
+  },
+  {
+   "name": "Peerless Marksmanship",
+   "page": 72,
+   "text": [
+    "The character has perfected the art of leading and adjusting for atmospheric conditions so frequently that it has become second nature. So great is the character's skill with firearms that they may now utilize the Called Shot special action as a half action."
+   ],
+   "prerequisites": "Deadeye Shot, Marksman, Sharpshooter, Ballistic Skill 40, Perception 40"
+  },
+  {
+   "name": "Scholastic Lore Mastery",
+   "page": 73,
+   "text": [
+    "The Explorer has spent an incredible amount of time studying the various scholastic pursuits of the galaxy. The Explorer now treats all Scholastic Lore skills as though they are Trained (+20)."
+   ],
+   "prerequisites": "Scholastic Lore (Any) +20 (x3)"
+  },
+  {
+   "name": "Sidearm",
+   "page": 73,
+   "text": [
+    "Many Rogue Traders among the stars of the Koronus Expanse favour fighting with both blade and pistol. When armed with a pistol in one hand and melee weapon in the other (both of which the character could normally use single-handed), the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to 0."
+   ],
+   "prerequisites": "Weapon Skill 40, Ballistic Skill 40, Two Weapon Wielder (Ballistic, Melee)"
+  },
+  {
+   "name": "Speed Reading",
+   "page": 73,
+   "text": [
+    "Through years of practice the character has developed the ability read text at an astonishing rate. The character may make a Challenging (+0) Literacy Test to read text at the rate of 20 pages per minute, plus an additional 5 pages per minute per degree of success. The character automatically passes any Total Recall Tests required of him to recall the information within the book."
+   ],
+   "prerequisites": "Literacy, Total Recall"
+  },
+  {
+   "name": "Stalwart Defense",
+   "page": 73,
+   "text": [
+    "The Explorer stands immovable and indomitable, as if he were made of rock and iron against which foes break like water against a cliff. The Explorer may spend a Fate Point as a Full Action to adopt a Stalwart Defense. While adopting this condition, the Explorer may not move and may not Dodge. He may make a Parry reaction against all successful strikes against him, and all Damage he suffers is reduced by –2. Furthermore, the character’s enemies gain no benefits for outnumbering the Explorer in close combat. These effects last until the Explorer chooses to end his Stalwart Defense or until he is rendered incapable of fighting."
+   ],
+   "prerequisites": "Weapon Skill 50, Fearless"
+  },
+  {
+   "name": "Storm of Iron",
+   "page": 73,
+   "text": [
+    "When facing massed enemies on the battlefield, the character lays down a storm of firepower that even the most foolhardy cannot push through. When the character deals Damage to a target with a semi-auto burst or a full-auto burst, the character may allocate his extra hits to any other target within five metres, instead of the usual two metres."
+   ],
+   "prerequisites": "Ballistic Skill 45"
+  },
+  {
+   "name": "Street Fighting",
+   "page": 73,
+   "text": [
+    "The character is adept in close and dirty fighting, favouring small weapons or even his bare hands to take down his foes. When armed with a knife (powered, chain or otherwise), similar small weapon, or simply armed with his bare hands, he adds half his Weapon Skill Bonus to any Critical Damage he inflicts."
+   ],
+   "prerequisites": "Weapon Skill 30"
+  },
+  {
+   "name": "Strength of the Ancients",
+   "page": 73,
+   "text": [
+    "The Necron's frame has restored so many additional protocols that it has become almost unsurpassed it its ability to meet foes head on. The Necron gains the Auto Stabilised, Brutal Charge, and Sturdy Traits."
+   ],
+   "prerequisites": "Necrodermic Mastery, Living Metal 12"
+  },
+  {
+   "name": "Target Selection",
+   "page": 73,
+   "text": [
+    "The character’s dread gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets."
+   ],
+   "prerequisites": "Ballistic Skill 50"
+  },
+  {
+   "name": "Thunder Charge",
+   "page": 73,
+   "text": [
+    "The Explorer charges into combat using his armoured body as an additional weapon. Driven by his armour and the Explorer’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Explorer makes a Charge Action, first make an unarmed attack against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Explorer had used the Knock Down Action. Once this attack has been resolved, the Explorer may make his normal Charge Attack as normal."
+   ],
+   "prerequisites": "Strength 50"
+  },
+  {
+   "name": "Unpowered Weapon Mastery",
+   "page": 74,
+   "text": [
+    "The Explorer has learned the art of deflecting power weapons on the field of battle in such a fashion as to preserve non powered ones meeting them by swatting them aside and catching hilt and haft instead of the power field directly. Explorers with this talent ignore the chance that power weapons have to destroy non-powered weapons when parrying or being parried."
+   ],
+   "prerequisites": "Melee Weapon Training (Universal)"
+  },
+  {
+   "name": "Warp Lock",
+   "page": 74,
+   "text": [
+    "The character has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, the character may ignore a Psychic Phenomenon result he has rolled (including a result that would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the Warp, through, is stressful and traumatic to the character’s mind and they will suffer 1d5 Energy Damage to the Head location (not reduced by Armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn."
+   ],
+   "prerequisites": "Willpower 50, Psy Rating, Strong Minded"
+  },
+  {
+   "name": "Weapon Tech",
+   "page": 74,
+   "text": [
+    "The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum, or click. Once per combat, the character can enhance his weapon, increasing its firepower and deadliness. For one Round per combat encounter, a weapon personally wielded by the character from the Las, Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus."
+   ],
+   "prerequisites": "Tech-Use +10, Intelligence 40"
+  },
+  {
+   "name": "Whirlwind of Death",
+   "page": 74,
+   "text": [
+    "When facing massed opponents in combat, the character becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking more than one foe in close combat, the character may make one melee attack for each foe he is facing, up to a maximum equal to his Weapon Skill Bonus. Each additional attack beyond the first counts as a Free Action, but cannot be combined with any other Talents or abilities which would grant extra attacks or hits (i.e. Lightning Attack, Furious Charge, etc.). The character may choose in which order he attacks his opponents."
+   ],
+   "prerequisites": "Weapon Skill 40"
+  }
+ ]
+}

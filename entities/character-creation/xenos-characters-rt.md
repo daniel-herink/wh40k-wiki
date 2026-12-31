@@ -3,7 +3,7 @@ title: "Xenos Characters (RT)"
 slug: xenos-characters-rt
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -940,7 +940,7 @@ _Source: RT The Fringe is Yours (fan), p. 7–8_
 
 _Fan-made material._
 
-Careers: [Nemesor](../careers/nemesor-rt.md), [Cryptek](../careers/cryptek-rt.md), [Deathmark](../careers/deathmark-rt.md), [Vargard](../careers/vargard-rt.md), [Triarch Praetorian](../careers/triarch-praetorian-rt.md).
+Careers: [Nemesor](../careers/nemesor-rt.md), [Cryptek](../careers/cryptek-rt.md), [Deathmark](../careers/deathmark-rt.md), [Vargard](../careers/vargard-rt.md), [Triarch Praetorian](../careers/triarch-praetorian-rt.md); with rules of its own for making a character, [Reawakened Necron](../careers/reawakened-necron-rt.md).
 
 ### Dynasty Fealty
 

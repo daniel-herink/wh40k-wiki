@@ -5,7 +5,7 @@ Attribute | Simple | ... | Master), such as rt-legends-of-the-expanse-2-9-18. In
 Output: data/ocr_tables/SLUG.md, one "## pNNN | title" section per table, read by extract_advances.py. Columns come from the header
 line, so no positions are needed per table. Prints every row that looks wrong and every box no table used.
 Misreads settled on the page image go into data/ocr_tables/SLUG-fixes.json: [page, wrong cell, right cell], which must be used, or
-[page, table title, [first row, last row], [new rows]].
+[page, table title, [first row, last row], [new rows]]; {"page": N, "title": T} names a table with a requirements line above it.
 """
 import argparse
 import difflib
@@ -49,10 +49,13 @@ def main() -> int:
     ap.add_argument("out", type=Path)
     ap.add_argument("--title", required=True)
     ap.add_argument("--last", type=int, default=9999, help="last page to read")
+    ap.add_argument("--centred", action="store_true", help="headers are centred: all left of Cost/Type is the name, all right of them the prerequisites")
     args = ap.parse_args()
     fixfile = args.out.with_name(args.out.stem + "-fixes.json")
-    fixes = {(x[0], x[1]): x[2] for x in json.loads(fixfile.read_text()) if len(x) == 3} if fixfile.exists() else {}
-    rowfix = [x for x in json.loads(fixfile.read_text()) if len(x) == 4] if fixfile.exists() else []
+    given = json.loads(fixfile.read_text()) if fixfile.exists() else []
+    names = {x["page"]: x["title"] for x in given if isinstance(x, dict)}
+    fixes = {(x[0], x[1]): x[2] for x in given if isinstance(x, list) and len(x) == 3}
+    rowfix = [x for x in given if isinstance(x, list) and len(x) == 4]
     used, tables, odd = set(), [], []
     for f in sorted(args.ocr_dir.glob("p*.json"), key=lambda f: int(f.stem[1:])):
         page, table, prev, right = int(f.stem[1:]), None, [], 0
@@ -71,15 +74,19 @@ def main() -> int:
                 cols = [(b["x0"], h) for b, h in zip(line, heads) if h]
                 if [h for _, h in cols] == ["Advance", "Type", "Prerequisites"]:       # "Cost" not read
                     cols.insert(2, (cols[2][0] - 40, "Cost"))
-                title = " ".join(b["text"] for b in prev if b["x0"] > cols[0][0] - 90 and b["y1"] - b["y0"] < 30)
+                if args.centred and cols[0][1] == "Advance":
+                    ends = [b["x1"] for b, h in zip(line, heads) if h in ("Cost", "Type")]
+                    cols = [(0, "Advance"), *[(x - 6, h) for x, h in cols[1:-1]], (max(ends) - 8, "Prerequisites")]
+                title = names.get(page) or " ".join(b["text"] for b in prev if b["x0"] > cols[0][0] - 90 and b["y1"] - b["y0"] < 30)
                 table = {"page": page, "title": tidy(title), "cols": cols, "rows": [], "bottom": line[0]["y1"],
                          "margin": 60 if cols[0][1] == "Characteristic" else 12}         # names start left of their centred header
                 tables.append(table)
                 right = 560
                 prev = line
                 continue
+            line = [b for b in line if b["text"].strip() != str(page)] if args.centred else line
             inside = [b for b in line if b["x0"] < right and b["y1"] - b["y0"] < 30 and (not table or b["x0"] > table["cols"][0][0] - table["margin"]) and b["y0"] < 765]
-            if table and inside and inside[0]["y0"] - table["bottom"] < 9 and not re.search(r"Rank ?\d+$|Advances$", inside[0]["text"]):
+            if table and inside and inside[0]["y0"] - table["bottom"] < 9 and not re.search(r"Rank ?\d+$|Advances$|^New Talent", inside[0]["text"]):
                 row = {h: "" for _, h in table["cols"]}
                 for b in inside:
                     h = [h for x, h in table["cols"] if x <= b["x0"] + 8] or [table["cols"][0][1]]
@@ -88,6 +95,8 @@ def main() -> int:
                         if b["score"] < 0.9 and h[-1] != "Type":
                             odd.append(f"p{page} low confidence {b['score']}: {b['text']!r}")
                 row = {h: tidy(v) for h, v in row.items()}
+                if args.centred and (m := re.match(r"(S\w*l|T\w*t) (.+)$", row.get("Type", ""))):      # two cells read as one box
+                    row["Type"], row["Prerequisites"] = m[1], (m[2] + " " + row["Prerequisites"]).strip()
                 table["bottom"] = max(b["y1"] for b in inside)
                 if "Cost" in row and not row["Cost"] and not row["Type"] and table["rows"]:      # a wrapped cell
                     odd.append(f"p{page} wrapped: {row}")
@@ -113,6 +122,8 @@ def main() -> int:
                     r[h] = fixes[t["page"], v]
             if "Type" in r:
                 hit = difflib.get_close_matches(r["Type"], TYPES, 1, 0.5)
+                if " " in r["Type"]:
+                    odd.append(f"p{t['page']} {t['title']}: more than a type in {r}")
                 r["Type"] = hit[0] if hit else r["Type"]
                 if not hit or not re.fullmatch(r"\d{3,4}|\d,\d{3}", r["Cost"]) or not r["Advance"] or r["Advance"].count("(") != r["Advance"].count(")") or r["Prerequisites"].count("(") != r["Prerequisites"].count(")"):
                     odd.append(f"p{t['page']} {t['title']}: {r}")

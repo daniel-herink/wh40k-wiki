@@ -13,6 +13,7 @@ sources:
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
   - "rt/rt-legends-of-the-expanse-2-9-18 p73"
+  - "rt/rt-necron-character-guide-6-22-17 p73"
 ---
 
 # Target Selection
@@ -27,6 +28,7 @@ sources:
 | OW Core Rulebook | 153 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
 | DH2 Core Rulebook | 133 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
 | RT Legends of the Expanse (2-9-18) | 73 | fan | — | Ballistic Skill 50 | — |
+| RT Necron Character Guide (6-22-17) | 73 | fan | — | Ballistic Skill 50 | — |
 
 ## Rules text
 
@@ -44,7 +46,7 @@ The character’s dread gaze marks out his chosen victim, and not even the rioto
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook, p. 153; RT Legends of the Expanse (2-9-18), p. 73 (fan).
+Same text in: OW Core Rulebook, p. 153; RT Legends of the Expanse (2-9-18), p. 73 (fan); RT Necron Character Guide (6-22-17), p. 73 (fan).
 
 ### Dark Heresy (2nd ed.)
 

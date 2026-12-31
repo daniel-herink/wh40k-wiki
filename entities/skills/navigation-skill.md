@@ -3,7 +3,7 @@ title: "Navigation"
 slug: navigation-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -68,6 +68,8 @@ _Source: RT Core Rulebook, p. 84–85_
 This Skill permits an Explorer to determine the safest and quickest route to a location using the myriad passages and pathways between worlds known as the webway. As many routes through the webway are blocked, sealed or simply closely guarded secrets, and because the webway itself does not connect to every world, there may be many destinations that simply cannot be reached in a single trip, if at all.
 
 _Source: RT The Soul Reaver, p. 101_
+
+Same text in: RT Necron Character Guide (6-22-17), p. 30 (fan).
 
 ## Deathwatch
 
