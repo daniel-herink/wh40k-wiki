@@ -3,7 +3,7 @@ title: "Regiment Types (OW)"
 slug: regiment-types
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -13,6 +13,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor p42"
   - "ow/ow-shield-of-humanity p33"
   - "ow/ow-shield-of-humanity p34"
+  - "ow/ow-aces-and-eagles p4"
 ---
 
 # Regiment Types (OW)
@@ -41,6 +42,7 @@ Part of [regiment creation](regiment-creation.md). Choose one. It counts as one 
 | [Rapid Reconnaissance Regiment](#rapid-reconnaissance-regiment) | 8 | +3 Agility, –3 Toughness; Operate (Surface), Tech-Use; [Combat Sense](../talents/combat-sense.md) or [Accelerated Repairs](../talents/accelerated-repairs.md); standard kit | OW Shield of Humanity, p. 33 |
 | [Salvage and Recovery Regiment](#salvage-and-recovery-regiment) | 3 | +3 Intelligence, –3 Strength; Operate (Surface); [Nerves of Steel](../talents/nerves-of-steel.md) or [Battlefield Tech-Wright](../talents/battlefield-tech-wright.md); standard kit | OW Shield of Humanity, p. 34 |
 | [Super-Heavy Armoured Regiment](#super-heavy-armoured-regiment) | 7 | –3 Weapon Skill, +3 Willpower; Operate (Surface); [Technical Knock](../talents/technical-knock.md); standard kit | OW Shield of Humanity, p. 34 |
+| [Fighter-Wing](#fighter-wing) | 8 | +5 Ag, –5 WS; Awareness, Operate(Aeronautica); [Resistance (G-Force)](../talents/resistance-g-force.md); standard kit; special rule | OW Aces and Eagles, p. 4 (fan) |
 
 ## OW Core Rulebook
 
@@ -345,3 +347,23 @@ _Source: OW Shield of Humanity, p. 34_
 To be entrusted with the care of a hallowed superheavy tank is one of the greatest honours that might befall a squad. Super-heavy armoured regiments are rare in comparison to other types of armoured regiments, and tend to come only from worlds with close ties to the Adeptus Mechanicus. While an honour, the duty of shepherding a super-heavy tank comes with great weight of responsibility. These mighty engines of war are no mere vehicles, but divine instruments of Omnissiah’s wrath. The crew of these vehicles must always respect the fearsome machine spirits within. Such regiments must also strive to protect these mighty adamantine beasts from harm; no small feat, seeing as super-heavy tanks such as Baneblades, Stormlords, and Shadowswords are likely to be deployed in the thickest and most dangerous fighting.
 
 _Source: OW Shield of Humanity, p. 34_
+
+## OW Aces and Eagles (fan)
+
+### Fighter-Wing
+
+**Cost:** 8
+
+**Characteristics:** +5 Ag, –5 WS
+
+**Starting Skills:** [Awareness](../skills/awareness-skill.md), [Operate](../skills/operate-skill.md)(Aeronautica)
+
+**Starting Talents:** [Resistance (G-Force)](../talents/resistance-g-force.md)
+
+**Aces High:** Fighter wing characters begin play with +1 fate-points.
+
+**Starting Kit:** 1 Flight-suit, 1 re-breather, and 1 grav-chute per player character.
+
+The pilots of the imperium are a lucky few indeed, spared the horrors of the combat below them. Though many regard the air war as a cleaner, more honorable form of warfare, veteran pilots know the skies are no place for refuge. The aerial front is a vicious, unforgiving tempest that will tear the wings off those unable to climb the vertical learning curve.
+
+_Source: OW Aces and Eagles, p. 4 (fan)_

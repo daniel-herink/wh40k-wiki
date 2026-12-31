@@ -3,7 +3,7 @@ title: "Heldrake"
 slug: heldrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, bc]
 tags: [creature, daemons-unaligned, line-rt, line-bc]
 sources:

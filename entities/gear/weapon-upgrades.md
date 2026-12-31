@@ -17,6 +17,7 @@ sources:
   - "dw/dw-corerulebook"
   - "dw/dw-firstfounding"
   - "dw/dw-ritesofbattle"
+  - "ow/ow-aces-and-eagles"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -79,11 +80,14 @@ sources:
 | [Fluid Action](#fluid-action) | DH1, DH2 |
 | [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW |
 | [Grapnel Mounting](#grapnel-mounting) | OW |
+| [Guided (Bomb Upgrade)](#guided-bomb-upgrade) | OW |
 | [Gun Carriage](#gun-carriage) | OW |
 | [Gun Shield](#gun-shield) | OW |
 | [Hellgun Capacitor](#hellgun-capacitor) | DH1 |
+| [High Density Fuel](#high-density-fuel) | OW |
 | [Home Materials](#home-materials) | DH1 |
 | [Homemade Rounds](#homemade-rounds) | BC |
+| [Infernus (Bomb Upgrade)](#infernus-bomb-upgrade) | OW |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
@@ -828,6 +832,22 @@ Grapnels are an incredibly useful tool, allowing soldiers to climb sheer surface
 
 _Source: OW Hammer of the Emperor, p. 122_
 
+## Guided (Bomb Upgrade)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
+
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| OW Aces and Eagles | 38 | fan | Bombs |
+
+### Description
+
+#### Only War – Aces and Eagles (fan)
+
+By reducing the availability by two steps, a bomb can replace the indirect trait with the Guided (2) trait.
+
+_Source: OW Aces and Eagles, p. 38 (fan) (described under “Guided”)_
+
 ## Gun Carriage
 
 | Source | Page | Authority | Wt | Availability |
@@ -880,6 +900,22 @@ _Source: DH1 Errata v3.0, p. 14_
 
 <!-- /errata -->
 
+## High Density Fuel
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
+
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| OW Aces and Eagles | 39 | fan | Missiles |
+
+### Description
+
+#### Only War – Aces and Eagles (fan)
+
+At the cost of +20 kg. of weight and 1 step of availability, a missile can double its range.
+
+_Source: OW Aces and Eagles, p. 39 (fan)_
+
 ## Home Materials
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
@@ -909,6 +945,22 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the [Unreliable](../qualities/unreliable-quality.md) Quality, or loses the [Reliable](../qualities/reliable-quality.md) Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
 
 _Source: BC Core Rulebook, p. 172_
+
+## Infernus (Bomb Upgrade)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
+
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| OW Aces and Eagles | 38 | fan | Bombs |
+
+### Description
+
+#### Only War – Aces and Eagles (fan)
+
+By reducing the availability by one step, a bomb can be upgraded to carry an infernus payload. It changes its damage to energy and gains the Flame trait.
+
+_Source: OW Aces and Eagles, p. 38 (fan) (described under “Infernus”)_
 
 ## Loyalty Spirit (Arcane)
 

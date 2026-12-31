@@ -3,7 +3,7 @@ title: "Highborn"
 slug: highborn
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:

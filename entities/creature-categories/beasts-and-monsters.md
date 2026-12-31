@@ -3,7 +3,7 @@ title: "Beasts and monsters"
 slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:

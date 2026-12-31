@@ -424,9 +424,17 @@ def reading_order(blocks: list[dict], width: float, cols3: list[float] = ()) -> 
     return out + leftovers
 
 
+# books set without automatic hyphenation: a hyphen at a line end belongs to the word ("air-to-air", "Lock-On")
+REAL_HYPHENS = {"ow-aces-and-eagles"}
+keep_hyphens = False      # set by extract_book() for the book at hand
+
+
 def dehyphenate(lines: list[str]) -> str:
     text = lines[0]
     for nxt in lines[1:]:
+        if keep_hyphens and re.search(r"\w-$", text) and re.match(r"\w", nxt):
+            text += nxt
+            continue
         m = re.search(r"([a-z])[-\u00ad]$", text)
         first = nxt.split(" ", 1)[0]
         if m and nxt[:1].islower() and first.strip(".,;:") not in NO_JOIN_WORDS:
@@ -497,6 +505,33 @@ LABEL_RE = re.compile(r"\W?(Tier|Prerequisites?|Pre-?[Rr]equisites?|Requirements
                       r"Replaces|Alignment|Career)\s*:")
 
 
+# books whose headings stand in the bold body font on a line of their own, many at body size
+HEAD_FONT = {"ow-aces-and-eagles": "Cambria-Bold"}
+
+
+def split_bold_heads(ordered: list[dict], font: str) -> list[dict]:
+    """Each line set wholly in the heading font becomes a block of its own ("head": True); the rest keeps its order. Labels
+    ("Prerequisites:"), pull-out sentences and table heads are not headings."""
+    keys = ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends")
+    out = []
+    for b in ordered:
+        n = len(b.get("lines", []))
+        if "table" in b or not n or any(len(b[k]) != n for k in keys):
+            out.append(b)
+            continue
+        is_head = [b["line_fonts"][i] == [font] and re.match(r"[A-Z]", ln) and not re.search(r"[:.,;]$|\.{4}", ln) and len(ln) <= 60
+                   for i, ln in enumerate(b["lines"])]
+        cut = 0
+        for i in range(n + 1):
+            if i == n or is_head[i]:
+                if i > cut:
+                    out.append({**b, **{k: b[k][cut:i] for k in keys}})
+                if i < n:
+                    out.append({**b, **{k: b[k][i:i + 1] for k in keys}, "size": b["line_max"][i], "bold": True, "head": True})
+                cut = i + 1
+    return out
+
+
 def label_breaks(lines: list[str], ends: list[tuple[float, float]], right: float) -> set[int]:
     """Indexes of lines that start a new paragraph after a talent's label lines ("Prerequisites: Agility 40"). A label
     goes on over the next line only if that line's first word would not have fitted on this one."""
@@ -522,6 +557,9 @@ def render_block(b: dict, body_size: float, book_body_font: str | None = None,
     """Split leading heading-sized lines (run-in headings like 'BREAKING A HORDE When...') from body text."""
     if "table" in b:
         return render_table(page_tables[b["table"]]) if page_tables else ""
+    if b.get("head"):
+        text = clean(b["lines"][0])
+        return f"{'#' * (heading_level(b['size'], True, body_size, text) or 5)} {text}"
     lines, sizes = b["lines"], b["line_sizes"]
     n_head = 0
     while n_head < len(lines) and sizes[n_head] >= body_size + 2.5:
@@ -791,6 +829,8 @@ def drop_scrambled(text: str, right: str) -> str:
 
 
 def extract_book(job: dict) -> dict:
+    global keep_hyphens
+    keep_hyphens = job["slug"] in REAL_HYPHENS
     import fitz
     src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
     t0 = time.time()
@@ -872,6 +912,8 @@ def extract_book(job: dict) -> dict:
                         if key in b:
                             b[key] = [b[key][j] for j in keep]
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
+            if job["slug"] in HEAD_FONT:
+                ordered = split_bold_heads(ordered, HEAD_FONT[job["slug"]])
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
         page_texts = [drop_coded_folio(x, i) for i, x in enumerate(page_texts, 1)]
@@ -884,7 +926,7 @@ def extract_book(job: dict) -> dict:
                 names = [n.strip() for n in names.split(" | ")]
                 own = page_texts[pno - 1].split("\n\n")
                 bare = [re.sub(r"\s", "", q) for q in own]             # stray spaces are repaired later: compare without them
-                hit = [j for j, q in enumerate(bare) if any(q == n if len(n) < 6 else q.startswith(n) for n in names)]
+                hit = [j for j, q in enumerate(bare) if any(q == n.rstrip("$") if len(n) < 6 or n.endswith("$") else q.startswith(n) for n in names)]      # "$": the whole paragraph
                 if len(hit) != len(names):
                     raise ValueError(f"p{pno}: {len(hit)} of {len(names)} paragraphs found for data/ocr_text")
                 own[hit[0]] = right.strip()

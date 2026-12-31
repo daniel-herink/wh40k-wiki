@@ -3,7 +3,7 @@ title: "Hive World"
 slug: hive-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:

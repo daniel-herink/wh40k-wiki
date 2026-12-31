@@ -48,6 +48,7 @@ FAN_FORMS = {
     "dh1-bolters-v2-2": {"Dam": r"by bolt", "Pen": r"by bolt"},                       # set by the ammunition
     "dh1-las-weapons3": {"Dam": r"by magazine", "Pen": r"by magazine", "Clip": r".*(?:[Ll]aspack|Sabot-rack|[Ll]asgenerator|micro-charge)(?: \(MP\))?"},
     "dh1-power-armour3": {"AP": r"\d+ \([a-z, ]+\)(?:; \d+ \([a-z, ]+\))*"},
+    "ow-aces-and-eagles": {"Range": r"\d+m \(\d+ AU\)|10km", "RoF": r"S/–/X", "Clip": r"X|—", "Dam": r"†|6d10 E††", "Pen": r"†"},      # X: any number of bombs
     "rt-eldar-character-guide": {"Class": r"Special", "Range": r"Psy Rating x2"},
     "rt-fear-and-loathing-1-5-2": {"Class": r"(?:Crisis|Hazard|Riptide|Riptide Secondary|Primary|Missile)(?:, Riptide Secondary)?", "Range": r"Melee", "RoF": r"\d/-/-",
                                    "AP": r"Head, Body 8 Arms, Legs 7", "Dam": r"210\+5E"},      # Dam: misprint for 2d10+5E, noted in the table file

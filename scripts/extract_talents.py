@@ -39,6 +39,7 @@ RANGES = {      # slug: [(first page, last page, "all" | "label")]
     "ow-hammer-of-the-emperor": [(97, 106, "label")],
     "ow-shield-of-humanity": [(103, 110, "label")],
     "ow-enemies-of-the-imperium": [(137, 139, "label")],
+    "ow-aces-and-eagles": [(18, 25, "label")],
 }
 SKIP = {"talent descriptions", "specialist talents", "powers within and without", "the powers of askellon", "talents",
         "the pillars of the imperium", "untouchable talents", "emperor's sign", "emperor's mercy", "emperor's wrath",

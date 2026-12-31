@@ -18,6 +18,7 @@ sources:
   - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-ascension"
+  - "ow/ow-aces-and-eagles"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-twilight-crusade"
@@ -131,6 +132,7 @@ The words in the Special column of a weapon. A number in brackets, as in Blast (
 | [Fleshbane](fleshbane-quality.md) | RT |
 | [Ghostlight](ghostlight-quality.md) | RT |
 | [Graviton Wave](graviton-wave-quality.md) | RT |
+| [Guided](guided-quality.md) | OW |
 | [Hefty](hefty-quality.md) | DH1 |
 | [Homing](homing-quality.md) | RT |
 | [Murderous Strike](murderous-strike-quality.md) | RT |

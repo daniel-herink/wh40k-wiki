@@ -3,7 +3,7 @@ title: "Outcast (DH2)"
 slug: outcast-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [background, line-dh2]
 sources:

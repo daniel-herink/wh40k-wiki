@@ -42,7 +42,14 @@ def links(out, kind, name):
 
 
 def names(folder):
-    return {json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1]): f"../{folder.name}/{f.name}" for f in folder.glob("*.md")}
+    """{title: link} of the entries in a folder; general rules pages (using-talents.md, title without quotes) are not entries"""
+    out = {}
+    for f in folder.glob("*.md"):
+        head = f.read_text().split("\n---", 1)[0]
+        if "\ntype: rules\n" not in head:
+            title = re.search(r"(?m)^title: (.*)$", head)[1]
+            out[json.loads(title) if title.startswith('"') else title] = f"../{folder.name}/{f.name}"
+    return out
 
 
 def linker(table):

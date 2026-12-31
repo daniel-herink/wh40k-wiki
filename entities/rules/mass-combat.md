@@ -3,7 +3,7 @@ title: "Mass Combat"
 slug: mass-combat
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt, dw, bc, ow]
 tags: [rules, line-bc, line-rt, line-dw, line-ow]
 sources:

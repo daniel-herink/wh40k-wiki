@@ -3,7 +3,7 @@ title: "Character Creation (DH2)"
 slug: character-creation-dh2
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [rules, character-creation, line-dh2]
 sources:

@@ -3,7 +3,7 @@ title: "Exploration and Investigation"
 slug: exploration-and-investigation
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, bc, dh2]
 tags: [rules, line-dh1, line-rt, line-bc, line-dh2]
 sources:

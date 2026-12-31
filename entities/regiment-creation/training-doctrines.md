@@ -3,7 +3,7 @@ title: "Training Doctrines (OW)"
 slug: training-doctrines
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -12,6 +12,8 @@ sources:
   - "ow/ow-hammer-of-the-emperor p43"
   - "ow/ow-shield-of-humanity p34"
   - "ow/ow-shield-of-humanity p35"
+  - "ow/ow-aces-and-eagles p4"
+  - "ow/ow-aces-and-eagles p5"
 ---
 
 # Training Doctrines (OW)
@@ -41,6 +43,10 @@ Part of [regiment creation](regiment-creation.md). Optional. No more than three 
 | [Demolitionists](#demolitionists) | 4 | +2 Intelligence; Tech-Use, Operate (Surface); [Nerves of Steel](../talents/nerves-of-steel.md); standard kit; special rule | OW Shield of Humanity, p. 35 |
 | [Sappers](#sappers) | 3 | +2 Intelligence; Security, Tech-Use, Trade (Technomat); [Technical Knock](../talents/technical-knock.md); standard kit; special rule | OW Shield of Humanity, p. 35 |
 | [Snipers](#snipers) | 2 | +2 Ballistic Skill; [Marksman](../talents/marksman.md); standard kit | OW Shield of Humanity, p. 35 |
+| [Anti-Armor](#anti-armor) | 4 | Common-Lore(Tech); [Tank Hunter](../talents/tank-hunter.md); special rule | OW Aces and Eagles, p. 4 (fan) |
+| [Interceptors](#interceptors) | 3 | Stealth or Deceive; [Quick-Lock](../talents/quick-lock.md); standard kit | OW Aces and Eagles, p. 5 (fan) |
+| [Reconnaissance](#reconnaissance) | 2 | Survival; [Heightened Senses](../talents/heightened-senses.md) (Sight) | OW Aces and Eagles, p. 5 (fan) |
+| [Night Operations](#night-operations) | 3 | [Machine Guidance](../talents/machine-guidance.md); standard kit | OW Aces and Eagles, p. 5 (fan) |
 
 ## OW Core Rulebook
 
@@ -309,3 +315,61 @@ _Source: OW Shield of Humanity, p. 35_
 Some light infantry or reconnaissance regiments specialise in eliminating their enemies from a distance. Utilising the long las or sniper rifle, the soldiers of this regiment hone their abilities to strike at range, preferably neutralising their targets without ever revealing their own presence. Regiments raised from Ratling home worlds are almost invariably trained and equipped as snipers rather than with the lasguns of normal infantry regiments.
 
 _Source: OW Shield of Humanity, p. 35_
+
+## OW Aces and Eagles (fan)
+
+A number of training and equipment doctrines are also presented to reflect the variation in roles among the fighter corps. While it is still possible to select doctrines from the other books, most of them will seem irrelevant. Due to the already high point cost of fighter regiment to begin with, it is not necessary to select either a training or equipment doctrine. On the other hand, a few regimental drawbacks such as Honor Bound and Cult of Chivalry from Hammer of the Emperor are particularly apt.
+
+_Source: OW Aces and Eagles, p. 4 (fan)_
+
+### Anti-Armor
+
+**Cost:** 4
+
+**Starting Skills:** [Common-Lore](../skills/common-lore-skill.md)(Tech)
+
+**Starting Talents:** [Tank Hunter](../talents/tank-hunter.md)
+
+**Special:** Add an additional amount of penetration equal to degrees of success on the attack when attacking ground vehicles.
+
+This is the same training doctrine as in Hammer of the Emperor but is listed here because of its special relevance to a fighter-bomber role.
+
+_Source: OW Aces and Eagles, p. 4–5 (fan)_
+
+### Interceptors
+
+**Cost:** 3
+
+**Starting Skills:** [Stealth](../skills/stealth-skill.md) or [Deceive](../skills/deceive-skill.md)
+
+**Starting Talents:** [Quick-Lock](../talents/quick-lock.md)
+
+**Standard Equipment:** Lathe pattern chaff launcher.
+
+Interceptor squadrons specialize in chasing down and eliminating enemy aircraft. Unsurprisingly, they are regarded as expert dog-fighters. Their skills are often also utilized as escorts for other craft. This is the aerial version of Anti-Air from Hammer of the Emperor.
+
+_Source: OW Aces and Eagles, p. 5 (fan)_
+
+### Reconnaissance
+
+**Cost:** 2
+
+**Starting Skills:** [Survival](../skills/survival-skill.md)
+
+**Starting Talents:** [Heightened Senses](../talents/heightened-senses.md) (Sight)
+
+On worlds where orbital imagery is unavailable, aircraft are often the best means of collecting information on enemy movements and positions. These pilots are accustomed to flying well behind enemy lines and they seldom neglect vulnerable targets of opportunity.
+
+_Source: OW Aces and Eagles, p. 5 (fan)_
+
+### Night Operations
+
+**Cost:** 3
+
+**Starting Talents:** [Machine Guidance](../talents/machine-guidance.md)
+
+**Standard Equipment:** 1 set of Infrared Targeting Equipment per player-character.
+
+This wing specializes in carrying out their sorties in the blackness of night. While the dark may hide them from the worst of enemy ground fire and aerial interception, the indistinguishable nature of the ground and the sky has turned more than one flyer into a smoking crater.
+
+_Source: OW Aces and Eagles, p. 5 (fan)_

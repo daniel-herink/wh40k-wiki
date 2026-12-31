@@ -3,7 +3,7 @@ title: "Native Species"
 slug: native-species
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, world-generator, line-rt]
 sources:

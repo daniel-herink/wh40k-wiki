@@ -3,7 +3,7 @@ title: "Vehicles"
 slug: vehicles
 type: index
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [rt, dw, bc, ow, dh2]
 tags: [vehicle, index, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -17,6 +17,7 @@ sources:
   - "dw/dw-outerreach"
   - "dw/dw-risingtempest"
   - "dw/dw-ritesofbattle"
+  - "ow/ow-aces-and-eagles"
   - "ow/ow-core-rulebook"
   - "ow/ow-enemies-of-the-imperium"
   - "ow/ow-final-testament"
@@ -56,6 +57,7 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | [Arvus Lighter](arvus-lighter.md) | RT | Spacecraft | 30 | RT Warpstorm 2: Citadel of Skulls, p. 67 |
 | [Arvus Lighter](arvus-lighter.md) | RT | Spacecraft | 30 | RT Into the Storm, p. 181 |
 | [Arvus Lighter](arvus-lighter.md) | DH2 | Aircraft | 25 | DH2 Enemies Without, p. 57 |
+| [Avenger Strike Fighter](avenger-strike-fighter.md) | OW | Flyer | 25 | OW Aces and Eagles, p. 26 |
 | [Barracuda Fighter](barracuda-fighter.md) | DW | Spacecraft | 30 | DW Rites of Battle, p. 193 |
 | [Calixis-Pattern Fury Interceptor](calixis-pattern-fury-interceptor.md) | RT | Spacecraft | 35 | RT Into the Storm, p. 182 |
 | [Calixis-Pattern Starhawk Bomber](calixis-pattern-starhawk-bomber.md) | RT | Spacecraft | 45 | RT Battlefleet Koronus, p. 141 |
@@ -74,15 +76,21 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | [Iniquity-Pattern Swiftdeath Fighter](iniquity-pattern-swiftdeath-fighter.md) | RT | Spacecraft | 30 | RT Battlefleet Koronus, p. 142 |
 | [Iron Eagle Gyrocopter](iron-eagle-gyrocopter.md) | RT | Skimmer | 40 | RT Fear and Loathing 1.5.2, p. 101 |
 | [Lathe-Pattern Shark Assault Boat](lathe-pattern-shark-assault-boat.md) | RT | Sapcecraft | 50 | RT Battlefleet Koronus, p. 141 |
+| [Lightning Interceptor](lightning-interceptor.md) | OW | Flyer | 20 | OW Aces and Eagles, p. 27 |
+| [Marauder Bomber](marauder-bomber.md) | OW | Flyer | 35 | OW Aces and Eagles, p. 29 |
+| [Marauder Colossus](marauder-colossus.md) | OW | Flyer | 35 | OW Aces and Eagles, p. 30 |
+| [Marauder Destroyer](marauder-destroyer.md) | OW | Flyer | 35 | OW Aces and Eagles, p. 30 |
 | [Orca Dropship](orca-dropship.md) | DW | Spacecraft | 80 | DW Rites of Battle, p. 196 |
 | [Ork Bommer](ork-bommer.md) | OW | Aircraft | 25 | OW Final Testament, p. 145 |
 | [Rak’gol Bloodfury Assault Craft](rakgol-bloodfury-assault-craft.md) | RT | Spacecraft | 40 | RT Battlefleet Koronus, p. 144 |
 | [Razorwing Jetfighter](razorwing-jetfighter.md) | RT | Flyer | 25 | RT The Soul Reaver, p. 141 |
 | [Remora Stealth Drone Fighter](remora-stealth-drone-fighter.md) | DW | Flyer | 20 | DW Rites of Battle, p. 196 |
 | [Stormraven Gunship](stormraven-gunship.md) | DW | Spacecraft | 35 | DW Rites of Battle, p. 184 |
+| [Thunderbolt Heavy Fighter](thunderbolt-heavy-fighter.md) | OW | Flyer | 25 | OW Aces and Eagles, p. 28 |
 | [Thunderhawk Gunship](thunderhawk-gunship.md) | DW | Spacecraft | 90 | DW Rites of Battle, p. 184 |
 | [Tiger Shark Fighter-Bomber](tiger-shark-fighter-bomber.md) | DW | Spacecraft | 75 | DW Rites of Battle, p. 198 |
 | [Valkyrie Skytalon](valkyrie-skytalon.md) | RT | Flyer | 30 | RT Warpstorm 2: Citadel of Skulls, p. 67 |
+| [Voss Pattern Lightning Fighter](voss-pattern-lightning-fighter.md) | OW | Flyer | 20 | OW Aces and Eagles, p. 28 |
 
 ## Chaos
 

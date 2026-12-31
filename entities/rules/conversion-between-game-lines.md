@@ -3,7 +3,7 @@ title: "Conversion between Game Lines"
 slug: conversion-between-game-lines
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw, bc, ow]
 tags: [rules, line-bc, line-dw, line-ow]
 sources:

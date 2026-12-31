@@ -3682,6 +3682,33 @@
   "error": null
  },
  {
+  "path": "Only War/Fan Content/Aces and Eagles.pdf",
+  "size_mb": 9.7,
+  "line": "ow",
+  "book_type": "fan",
+  "include": true,
+  "authority": "fan",
+  "tags": [
+   "fan-made"
+  ],
+  "priority": 9,
+  "slug": "ow-aces-and-eagles",
+  "pages": 46,
+  "avg_chars": 2208,
+  "sample_chars": [
+   1917,
+   2246,
+   2320,
+   2516,
+   2110,
+   2140
+  ],
+  "text_category": "TEXT",
+  "creator": "Word",
+  "producer": "Mac OS X 10.12.6 Quartz PDFContext",
+  "error": null
+ },
+ {
   "path": "Only War/IGP03_Only War Living Errata v1_0 HQFIN.pdf",
   "size_mb": 10.5,
   "line": "ow",

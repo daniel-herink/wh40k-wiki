@@ -3,7 +3,7 @@ title: "Soul Grinder"
 slug: soul-grinder
 type: creature
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:

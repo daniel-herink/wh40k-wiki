@@ -3,7 +3,7 @@ title: "Quarantine World"
 slug: quarantine-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:

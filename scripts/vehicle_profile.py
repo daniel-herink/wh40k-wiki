@@ -7,6 +7,7 @@ import re
 NAMES = {"Type": "Type", "Vehicle Type": "Type", "Tactical Speed": "Tactical Speed", "Cruising Speed": "Cruising Speed", "Manoeuvrability": "Manoeuvrability", "Maneuverability": "Manoeuvrability",
          "Structural Integrity": "Structural Integrity", "Size": "Size", "Armour": "Armour", "Armor": "Armour", "Vehicle Traits": "Vehicle Traits", "Traits": "Vehicle Traits", "Crew": "Crew",
          "Carrying Capacity": "Carrying Capacity", "Carry Capacity": "Carrying Capacity", "Renown": "Renown", "Requisition": "Requisition", "Availability": "Availability",
+         "Payload Weight": "Payload Weight", "Mounts": "Mounts", "Standard Armament": "Standard Armament",      # flyers of OW Aces and Eagles
          "Weapons": "Weapons", "Options": "Options", "Special Rules": "Special Rules"}
 LABEL = re.compile(r"(?<![\w-])(" + "|".join(sorted(map(re.escape, NAMES), key=len, reverse=True)) + r") ?: ?")
 CORE = ["Tactical Speed", "Cruising Speed", "Manoeuvrability", "Structural Integrity", "Size", "Armour"]

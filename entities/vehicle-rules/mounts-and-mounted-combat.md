@@ -3,7 +3,7 @@ title: "Mounts and mounted combat"
 slug: mounts-and-mounted-combat
 type: vehicle-rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc, ow]
 tags: [vehicle-rules, line-bc, line-ow]
 sources:

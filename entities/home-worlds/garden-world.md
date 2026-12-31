@@ -3,7 +3,7 @@ title: "Garden World"
 slug: garden-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:

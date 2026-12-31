@@ -1,0 +1,21 @@
+{
+ "slug": "ow-aces-and-eagles",
+ "pages": 46,
+ "chars": 85741,
+ "avg_chars": 1863,
+ "empty_pages": [
+  33
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 88012,
+ "dup_dropped": 20,
+ "rotated_dropped": 0,
+ "table_dropped": 3054,
+ "running_dropped": 45,
+ "drop_caps": 0,
+ "tables_rendered": 6,
+ "lig_joins": 0,
+ "dup_ratio": 0.0002,
+ "seconds": 6.4,
+ "error": null
+}

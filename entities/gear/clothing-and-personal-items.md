@@ -14,6 +14,7 @@ sources:
   - "dh2/dh2-enemies-without"
   - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
+  - "ow/ow-aces-and-eagles"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -46,6 +47,7 @@ sources:
 | [Explosive collar](#explosive-collar) | DH1, DH2, OW |
 | [Explosive Collar & Controller](#explosive-collar--controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, DH2, RT, BC, OW |
+| [Flight-Suit](#flight-suit) | OW |
 | [Gloom Eyes](#gloom-eyes) | DH1 |
 | [Harlequin Mask](#harlequin-mask) | DH2 |
 | [Heretic's Wake Deck](#heretics-wake-deck) | DH1 |
@@ -509,6 +511,22 @@ _Source: OW Core Rulebook, p. 198_
 Worn in each nostril, filtration plugs screen out most pollutants and hazardous gases. A character wearing filtration plugs gains a +20 bonus to any Toughness test made to resist the effects of damaging gases. [Good craftsmanship](../qualities/craftsmanship.md) models add another +10 bonus, while Poor models must be replaced after five hours of usage as the filter becomes clogged and unusable.
 
 _Source: DH2 Core Rulebook, p. 172_
+
+## Flight-Suit
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in OW Aces and Eagles.
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Aces and Eagles | 39 | fan | 8 kg | Plentiful |
+
+### Description
+
+#### Only War – Aces and Eagles (fan)
+
+Flight suits are full body garments worn by virtually all Imperial Navy pilots. The many different patterns serve a multitude of functions, from collecting biological waste to keeping the pilot warm should his canopy be compromised. Their most famous function, however, is helping their wearer resist the intense g-forces incurred in aerial combat. By including a fluid-filled layer, flight-suits apply pressure to help keep blood in the pilot’s head (or prevent it from surging there). This grants +30 to toughness tests made to resist g-forces. The flight suit also grants +10 to toughness tests to resist cold and +10 to survival tests. Availability: Plentiful Weight: 8 kg.
+
+_Source: OW Aces and Eagles, p. 39 (fan)_
 
 ## Gloom Eyes
 

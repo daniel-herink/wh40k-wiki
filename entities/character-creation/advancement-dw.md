@@ -3,7 +3,7 @@ title: "Advancement (DW)"
 slug: advancement-dw
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:

@@ -1,0 +1,1277 @@
+{
+ "source_path": "Only War/Fan Content/Aces and Eagles.pdf",
+ "slug": "ow-aces-and-eagles",
+ "line": "ow",
+ "tables": [
+  {
+   "page": 33,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Long Barrel Lascannon",
+      "Class": "Heavy",
+      "Range": "600m (6 AU)",
+      "RoF": "S/–/–",
+      "Dam": "5d10+10 E",
+      "Pen": "10",
+      "Clip": "15",
+      "Special": "Proven (3)",
+      "Wt": "110 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Barrel Lascannon Pair",
+      "Class": "Heavy",
+      "Range": "600m (6 AU)",
+      "RoF": "S/–/–",
+      "Dam": "5d10+10 E",
+      "Pen": "10",
+      "Clip": "30",
+      "Special": "Proven (3), Twin-Linked",
+      "Wt": "220 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Barrel Multi-Laser",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/5",
+      "Dam": "2d10+10 E",
+      "Pen": "4",
+      "Clip": "250",
+      "Special": "Reliable",
+      "Wt": "70 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Laser Pair",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/5",
+      "Dam": "2d10+10 E",
+      "Pen": "4",
+      "Clip": "500",
+      "Special": "Reliable, Twin-Linked",
+      "Wt": "140 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Laser Quad",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/10",
+      "Dam": "2d10+10 E",
+      "Pen": "4",
+      "Clip": "1000",
+      "Special": "Reliable, Twin-Linked, Tearing",
+      "Wt": "300 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 37.5,
+    "x1": 568.2,
+    "baselines": [
+     102.5,
+     120.0,
+     133.0,
+     155.5,
+     168.0,
+     183.5,
+     209.5,
+     235.0,
+     280.0,
+     297.5,
+     323.5
+    ]
+   }
+  },
+  {
+   "page": 33,
+   "kind": "weapon-ranged",
+   "title": "Solid Projectile Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Long Barrel M34 Autocannon",
+      "Class": "Heavy",
+      "Range": "500m (5 AU)",
+      "RoF": "S/3/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "40",
+      "Special": "Reliable",
+      "Wt": "100 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Barrel M34 Autocannon Pair",
+      "Class": "Heavy",
+      "Range": "500m (5 AU)",
+      "RoF": "S/3/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "80",
+      "Special": "Reliable, Twin-Linked",
+      "Wt": "220 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Quad-Linked M34 Autocannons",
+      "Class": "Heavy",
+      "Range": "500m (5 AU)",
+      "RoF": "–/–/8",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "200",
+      "Special": "Reliable, Twin-Linked",
+      "Wt": "450 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Assault Cannon",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/10",
+      "Dam": "2d10+12 I",
+      "Pen": "4",
+      "Clip": "250",
+      "Special": "Inaccurate, Storm",
+      "Wt": "240 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Assault Cannon Pair",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/10",
+      "Dam": "2d10+12 I",
+      "Pen": "4",
+      "Clip": "500",
+      "Special": "Inaccurate, Storm, Twin-Linked",
+      "Wt": "550 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Agrippa Autocannon",
+      "Class": "Heavy",
+      "Range": "400m (4 AU)",
+      "RoF": "S/2/4",
+      "Dam": "3d10+6 I",
+      "Pen": "6",
+      "Clip": "60",
+      "Special": "Reliable",
+      "Wt": "90 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Agrippa Autocannon Pair",
+      "Class": "Heavy",
+      "Range": "400m (4 AU)",
+      "RoF": "S/2/4",
+      "Dam": "3d10+6 I",
+      "Pen": "6",
+      "Clip": "120",
+      "Special": "Reliable, Twin-Linked",
+      "Wt": "190 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 37.5,
+    "x1": 574.2,
+    "baselines": [
+     102.5,
+     120.0,
+     155.5,
+     168.0,
+     183.5,
+     209.5,
+     235.0,
+     280.0,
+     297.5,
+     310.5,
+     323.5,
+     349.0,
+     375.0,
+     387.5,
+     400.5,
+     413.5,
+     439.0,
+     452.0,
+     465.0,
+     510.0,
+     527.5,
+     540.0,
+     553.0,
+     579.0,
+     623.0,
+     648.5
+    ]
+   }
+  },
+  {
+   "page": 33,
+   "kind": "weapon-ranged",
+   "title": "Bolt Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Avenger Bolt Cannon",
+      "Class": "Heavy",
+      "Range": "400m (4 AU)",
+      "RoF": "–/–/6",
+      "Dam": "2d10+12 X",
+      "Pen": "8",
+      "Clip": "160",
+      "Special": "Tearing, Storm",
+      "Wt": "260 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Barrel Heavy Bolter",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/6",
+      "Dam": "1d10+12 X",
+      "Pen": "5",
+      "Clip": "120",
+      "Special": "Tearing",
+      "Wt": "80 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Barrel Heavy Bolter Pair",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "–/–/6",
+      "Dam": "1d10+12 X",
+      "Pen": "5",
+      "Clip": "240",
+      "Special": "Tearing, Twin-Linked",
+      "Wt": "180 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 37.5,
+    "x1": 574.2,
+    "baselines": [
+     510.0,
+     527.5,
+     540.0,
+     553.0,
+     566.0,
+     579.0,
+     623.0,
+     648.5
+    ]
+   }
+  },
+  {
+   "page": 33,
+   "kind": "weapon-ranged",
+   "title": "Plasma Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Long Barrel Plasma Cannon",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Clip": "16",
+      "Special": "Maximal, Blast (3)",
+      "Wt": "95 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Cannon Pair",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Clip": "32",
+      "Special": "Maximal, Blast (3), Twin-Linked",
+      "Wt": "210 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 37.5,
+    "x1": 574.2,
+    "baselines": [
+     510.0,
+     540.0,
+     579.0,
+     623.0,
+     648.5
+    ]
+   }
+  },
+  {
+   "page": 34,
+   "kind": "weapon-ranged",
+   "title": "Flyer Ordnance",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hunter Killer A-A",
+      "Class": "Heavy",
+      "Range": "500m (5 AU)",
+      "RoF": "S/–/–",
+      "Dam": "3d10+7 X",
+      "Pen": "10",
+      "Clip": "1",
+      "Special": "Guided (3)",
+      "Wt": "85 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Skystrike A-A",
+      "Class": "Heavy",
+      "Range": "1000m (10 AU)",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "10",
+      "Clip": "1",
+      "Special": "Guided (3), Blast (5)",
+      "Wt": "110 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scourge Missile",
+      "Class": "Heavy",
+      "Range": "1500m (15 AU)",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "8",
+      "Clip": "1",
+      "Special": "Guided (2), Accurate",
+      "Wt": "115 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellstrike A-G",
+      "Class": "Heavy",
+      "Range": "1000m (10 AU)",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "15",
+      "Clip": "1",
+      "Special": "Guided (2), Blast (10), Concussive (2)",
+      "Wt": "120 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cyclops A-G",
+      "Class": "Heavy",
+      "Range": "2500m (25 AU)",
+      "RoF": "S/–/–",
+      "Dam": "4d10+20 X",
+      "Pen": "10",
+      "Clip": "1",
+      "Special": "Blast (10), Concussive (3), Guided (2)",
+      "Wt": "150 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Jovian Plasma Missile",
+      "Class": "Heavy",
+      "Range": "1000m (10 AU)",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "16",
+      "Clip": "—",
+      "Special": "Guided (3), Blast (3), Unreliable",
+      "Wt": "130 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fury Rocket Pods (Frag)",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "S/–/5",
+      "Dam": "2d10+4 X",
+      "Pen": "4",
+      "Clip": "30",
+      "Special": "Inaccurate, Twin-Linked, Blast (5)",
+      "Wt": "250 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fury Rocket Pods (Krak)",
+      "Class": "Heavy",
+      "Range": "300m (3 AU)",
+      "RoF": "S/–/5",
+      "Dam": "3d10+8 X",
+      "Pen": "8",
+      "Clip": "30",
+      "Special": "Inaccurate, Twin-Linked, Blast (1)",
+      "Wt": "250 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 37.5,
+    "x1": 574.2,
+    "baselines": [
+     102.5,
+     120.0,
+     138.0,
+     151.0,
+     164.0,
+     177.0,
+     190.0,
+     202.5,
+     215.5,
+     228.5,
+     241.5,
+     254.0,
+     267.0,
+     280.0,
+     293.0,
+     306.0,
+     318.5,
+     331.5,
+     344.5,
+     357.5,
+     370.5,
+     402.0,
+     419.5,
+     445.5,
+     458.0,
+     484.0,
+     497.0,
+     522.5,
+     535.5,
+     561.5,
+     587.5,
+     613.0
+    ]
+   }
+  },
+  {
+   "page": 34,
+   "kind": "weapon-ranged",
+   "title": "Flyer Ordnance (Bombs)",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Colossus Bomb",
+      "Class": "Heavy",
+      "Range": "10km",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "1",
+      "Special": "Guided (2)",
+      "Wt": "10,000 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Godfall Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "8d10+20 X",
+      "Pen": "8",
+      "Clip": "X",
+      "Special": "Blast (50), Concussive (5), Indirect (5)",
+      "Wt": "1,000 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Doomfall Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "6d10+20 X",
+      "Pen": "6",
+      "Clip": "X",
+      "Special": "Blast (25), Concussive (3), Indirect (5)",
+      "Wt": "500 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hammerfall Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "4d10+20 X",
+      "Pen": "4",
+      "Clip": "X",
+      "Special": "Blast (20), Concussive (2), Indirect (5)",
+      "Wt": "250 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deathbringer Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "3d10+10 X",
+      "Pen": "2",
+      "Clip": "X",
+      "Special": "Blast (10), Indirect (5)",
+      "Wt": "100 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Anti-Plant Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "6d10 E††",
+      "Pen": "0",
+      "Clip": "X",
+      "Special": "Blast (20), Indirect (5)",
+      "Wt": "140 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vraks Siege Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "2d10+20 E",
+      "Pen": "16",
+      "Clip": "X",
+      "Special": "Blast (4), Indirect (5)",
+      "Wt": "250 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Virus Bomb",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/X",
+      "Dam": "4d10 I",
+      "Pen": "0",
+      "Clip": "X",
+      "Special": "Blast (20), Toxic (4), Indirect (5)",
+      "Wt": "180 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The Colossus bomb deals more damage than can realistically be described by the standard 40k RPG rules. In game terms, it incinerates everything within 100m. Everything within 1 km takes 4d10+20 X at Pen 10.",
+    "†† Only affects plants."
+   ],
+   "zone": {
+    "x0": 37.5,
+    "x1": 572.5,
+    "baselines": [
+     402.0,
+     419.5,
+     432.5,
+     445.5,
+     458.0,
+     471.0,
+     484.0,
+     497.0,
+     510.0,
+     522.5,
+     535.5,
+     548.5,
+     561.5,
+     574.5,
+     587.5,
+     600.0,
+     613.0,
+     626.0,
+     639.0,
+     651.5,
+     664.5
+    ]
+   }
+  },
+  {
+   "page": 38,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Guided (Bomb Upgrade)",
+      "Upgrades": "Bombs"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infernus (Bomb Upgrade)",
+      "Upgrades": "Bombs"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 39,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chaff Launcher",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "100 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flame Suppressors",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "250 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 39,
+   "kind": "gear",
+   "title": "Clothing and Personal Items",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Flight-Suit",
+      "Wt": "8 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 39,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "High Density Fuel",
+      "Upgrades": "Missiles"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 40,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Gunnery Network",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "100 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ghost Plating",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "100 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Illumination Flares",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lathe Pattern Chaff Launcher",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "120 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flares",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 41,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Power Field Generator",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "200 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Refractor Field Generator",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "100 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Target Disruptor",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "50 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bomb Scope",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eagle-sense Augur",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "50 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 42,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Infrared Targeting Equipment",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hawk-sight Augur",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "70 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Holo-Grid",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "40 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Screaming Knell",
+      "Upgrade Type": "Flight gear",
+      "Upgrades": "Flyers",
+      "Wt": "150 kg",
+      "Availability": "Average"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 43,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Armored Cockpit",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bubble Canopy",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cooled Exhaust",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Custom Joystick",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deactivated Ejector Seat",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 44,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Extended Wing",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extra Armor",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extra Mounts",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "High Angle Elevators",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Loyalty Spirit",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 45,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Overdrive",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Recalibrated Cross Point",
+      "Upgrade Type": "Customization",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 45,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Charm (Insignia)",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Intricate Camouflage",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 46,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mark of Daring",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sign of Fate",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Symbol of Faith",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Taunt",
+      "Upgrade Type": "Insignia",
+      "Upgrades": "Flyers"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

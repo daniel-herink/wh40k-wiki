@@ -422,6 +422,84 @@
         "Mk7 “Aquila” Armour",
         "Mk8 “Errant” Armour"
       ]
+    },
+    {
+      "title": "Long Barrel Lascannon",
+      "group": "weapon",
+      "members": [
+        "Long Barrel Lascannon",
+        "Long Barrel Lascannon Pair"
+      ]
+    },
+    {
+      "title": "Long Barrel Multi-Laser",
+      "group": "weapon",
+      "members": [
+        "Long Barrel Multi-Laser",
+        "Multi-Laser Pair",
+        "Multi-Laser Quad"
+      ]
+    },
+    {
+      "title": "Long Barrel M34 Autocannon",
+      "group": "weapon",
+      "members": [
+        "Long Barrel M34 Autocannon",
+        "Long Barrel M34 Autocannon Pair",
+        "Quad-Linked M34 Autocannons"
+      ]
+    },
+    {
+      "title": "Agrippa Autocannon",
+      "group": "weapon",
+      "members": [
+        "Agrippa Autocannon",
+        "Agrippa Autocannon Pair"
+      ]
+    },
+    {
+      "title": "Long Barrel Heavy Bolter",
+      "group": "weapon",
+      "members": [
+        "Long Barrel Heavy Bolter",
+        "Long Barrel Heavy Bolter Pair"
+      ]
+    },
+    {
+      "title": "Long Barrel Plasma Cannon",
+      "group": "weapon",
+      "members": [
+        "Long Barrel Plasma Cannon",
+        "Plasma Cannon Pair"
+      ]
+    },
+    {
+      "title": "Flyer Missiles and Rockets",
+      "group": "weapon",
+      "members": [
+        "Hunter Killer A-A",
+        "Skystrike A-A",
+        "Scourge Missile",
+        "Hellstrike A-G",
+        "Cyclops A-G",
+        "Jovian Plasma Missile",
+        "Fury Rocket Pods (Frag)",
+        "Fury Rocket Pods (Krak)"
+      ]
+    },
+    {
+      "title": "Flyer Bombs",
+      "group": "weapon",
+      "members": [
+        "Colossus Bomb",
+        "Godfall Bomb",
+        "Doomfall Bomb",
+        "Hammerfall Bomb",
+        "Deathbringer Bomb",
+        "Anti-Plant Bomb",
+        "Vraks Siege Bomb",
+        "Virus Bomb"
+      ]
     }
   ]
 }

@@ -12,6 +12,7 @@ sources:
   - "ow/ow-shield-of-humanity p44"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p6"
+  - "ow/ow-aces-and-eagles p6"
 ---
 
 # Specialities (OW)
@@ -66,6 +67,16 @@ sources:
 | [Praecentor of Penance](praecentor-of-penance-ow.md) | [Ministorum Priest](ministorum-priest-ow.md) | Fellowship, Intelligence or Willpower, Leadership, Offence, Toughness, Weapon Skill | Gather the Penitents (300 xp), Annihilate Them! (500 xp) | OW Shield of Humanity, p. 87 |
 | [Prelate-at-Arms](prelate-at-arms-ow.md) | [Ministorum Priest](ministorum-priest-ow.md) | Ballistic Skill, Defence, Fellowship, Leadership, Strength, Toughness, Willpower | Do Not Falter! (300 xp), Piety’s Reward (300 xp) | OW Shield of Humanity, p. 91 |
 | [Rector Erudite](rector-erudite-ow.md) | [Ministorum Priest](ministorum-priest-ow.md) | Fellowship, Intelligence, Knowledge, Perception, Social, Weapon Skill, Willpower | Walking Archive (400 xp), Record Keeper (300 xp), Know the Heretic; Kill the Heretic! (500 xp) | OW Shield of Humanity, p. 95 |
+
+## Fan-made specialities
+
+For pilots, see [Aerial Combat](../variant-rules/aerial-combat.md).
+
+| Speciality | Bonus | Aptitudes | Wounds | Talents | Source |
+|---|---|---|---|---|---|
+| [Flight Leader](flight-leader-ow.md) | +5 Fel | Defense, Fieldcraft, Finesse, Knowledge, Leadership, Perception, Fellowship | 8+1d5 | Get Him Off Me! (250 xp), De-briefing (300 xp), Aquila Formation (250 xp), Wolfpack Formation (300 xp) | OW Aces and Eagles, p. 6 (fan) |
+| [Hotshot Ace](hotshot-ace-ow.md) | +5 Ag | Agility, Ballistics Skill, Fieldcraft, Finesse, Tech, Offense, Social | 7+1d5 | Top Gun (300 xp), Shake ‘n Bake! (300 xp) | OW Aces and Eagles, p. 8 (fan) |
+| [Support Pilot](support-pilot-ow.md) | +5 Int | Ballistic Skill, Defense, Fieldcraft, General, Intelligence, Tech, Offense | 9+1d5 | Transfer Lock (250 xp), Hold It Together! (300 xp) | OW Aces and Eagles, p. 9 (fan) |
 
 ## General rules
 

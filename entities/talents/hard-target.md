@@ -13,6 +13,7 @@ sources:
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "ow/ow-aces-and-eagles p22"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
@@ -30,6 +31,7 @@ sources:
 | BC Core Rulebook | 126 | official | 2 | Agility 40 | — |
 | OW Core Rulebook | 146 | official | 2 | Agility 40 | Agility, Defence |
 | DH2 Core Rulebook | 129 | official | 2 | Agility 40 | Agility, Defence |
+| OW Aces and Eagles | 22 | fan | 2 | Ag 40 | Agility, Defense |
 
 ## Rules text
 
@@ -39,7 +41,7 @@ The best way to stay alive is to keep on moving, no matter what might come your 
 
 _Source: DH1 Core Rulebook, p. 117_
 
-### Rogue Trader, Deathwatch, Only War
+### Rogue Trader, Deathwatch, Only War – Core Rulebook
 
 Light on his feet, the Explorer dodges and weaves as he moves, skills learned from long years in the line of fire. When he selects the Charge or Run Actions, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the Explorer’s next Turn.
 
@@ -58,6 +60,12 @@ _Source: BC Core Rulebook, p. 126_
 Light on his feet, the Acolyte dodges and weaves as he moves, skills learned from long years in the line of fire. When he performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill tests made to hit him with ranged attacks. This penalty continues until the start of his next turn.
 
 _Source: DH2 Core Rulebook, p. 129_
+
+### Only War – Aces and Eagles (fan)
+
+Constantly banking and rolling his flyer, the pilot makes it difficult for a pursuer to line up a straight shot. When an enemy uses the “On His Tail” action against a character with this talent, they only gain +10 to their Ballistic Skill instead of +20.
+
+_Source: OW Aces and Eagles, p. 22 (fan)_
 
 <!-- errata -->
 

@@ -48,6 +48,7 @@ step build_generators.py $IN --out entities
 step build_campaigns.py $IN --out entities
 step build_gm_additions.py $IN --out entities
 step build_variant_rules.py $IN --out entities
+step build_flyer_rules.py $IN --out entities
 step build_errata.py $IN --out entities
 step build_front_page.py --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

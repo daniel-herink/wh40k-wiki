@@ -3,7 +3,7 @@ title: "Regiment Creation (OW)"
 slug: regiment-creation
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -20,9 +20,9 @@ A new regiment has 12 points to spend. Points left over add 2 points each to the
 |---|---|---|---|
 | 1. Home world or origin | [Agri-World](../home-worlds/agri-world.md), [Death World](../home-worlds/death-world.md), [Feral World](../home-worlds/feral-world.md), [Feudal World](../home-worlds/feudal-world.md), [Forge World](../home-worlds/forge-world.md), [Fortress World](../home-worlds/fortress-world.md), [Frontier World](../home-worlds/frontier-world.md), [Highborn](../home-worlds/highborn.md), [Hive World](../home-worlds/hive-world.md), [Imperial World](../home-worlds/imperial-world.md), [Lathe Worlds](../home-worlds/lathe-worlds.md), [Mining Colony](../home-worlds/mining-colony.md), [Ogryn World](../home-worlds/ogryn-world.md), [Penal Colony](../home-worlds/penal-colony.md), [Penitent](../home-worlds/penitent.md), [Post-Cataclysmic World](../home-worlds/post-cataclysmic-world.md), [Ratling World](../home-worlds/ratling-world.md), [Schola Progenium](../home-worlds/schola-progenium.md), [Shrine World](../home-worlds/shrine-world.md), [Void Born](../home-worlds/void-born.md) | see the page | Choose one. |
 | 2. Commanding Officers | [9 options](commanding-officers.md) | 1–2 | Choose one. |
-| 3. Regiment Types | [18 options](regiment-types.md) | 2–8 | Choose one. It counts as one of the three doctrines. |
-| 4. Training Doctrines | [19 options](training-doctrines.md) | 2–5 | Optional. No more than three doctrines in total, the regiment type included. |
-| 5. Special Equipment Doctrines | [20 options](special-equipment-doctrines.md) | 1–6 | Optional. No more than three doctrines in total, the regiment type included. |
+| 3. Regiment Types | [19 options](regiment-types.md), 1 of them fan-made | 2–8 | Choose one. It counts as one of the three doctrines. |
+| 4. Training Doctrines | [23 options](training-doctrines.md), 4 of them fan-made | 2–5 | Optional. No more than three doctrines in total, the regiment type included. |
+| 5. Special Equipment Doctrines | [22 options](special-equipment-doctrines.md), 2 of them fan-made | 1–6 | Optional. No more than three doctrines in total, the regiment type included. |
 | 6. Regimental Drawbacks | [19 options](drawbacks.md) | gives 2–7 | Optional. One drawback, which gives extra points. |
 | 7. Standard kit | [Standard Regimental Kit](standard-kit.md) | 30 points of its own | Universal kit, kit from doctrines, one favoured basic and one favoured heavy weapon, additional items. |
 

@@ -203,7 +203,7 @@ def main() -> int:
             if meta[b]["line"] != "bc" and missing(f):
                 problems.append(f"{where}: fields missing: {missing(f)}")
             for k, v in f.items():
-                if len(v) > (330 if k in ("Crew", "Vehicle Traits", "Carrying Capacity") else 60):
+                if len(v) > (330 if k in ("Crew", "Vehicle Traits", "Carrying Capacity", "Mounts", "Standard Armament") else 60):
                     problems.append(f"{where}: long {k}: {v[:90]!r}")
             table, rest = weapon_table(w, link)
             more, rest2 = weapon_table(o, link)
@@ -386,14 +386,14 @@ def section(e, deep, line, many, traits, by, slug, fan):
         for x in re.split(r", ?(?![^(\[]*[)\]])", f["Vehicle Traits"]):
             k = re.sub(r"[^a-z]", "", re.sub(r"[(\[].*", "", x).lower())
             k += "".join(re.findall(r"rudimentary|advanced", x.lower())) if k == "antiair" else ""
-            k = {"tracked": "trackedvehicle", "wheeled": "wheeledvehicle", "enhancedmotivesystem": "enhancedmotivesystems"}.get(k, k)
+            k = {"reinforcedarmor": "reinforcedarmour", "tracked": "trackedvehicle", "wheeled": "wheeledvehicle", "enhancedmotivesystem": "enhancedmotivesystems"}.get(k, k)
             to = next((traits[c] for c in (k + e["line"], k + "x" + e["line"]) if c in traits), None)
             plain = slugify(re.sub(r"[(\[].*", "", x).strip())
             if not to and e["line"] == "bc" and plain and (TRAITS / f"{plain}.md").exists():
                 to = f"../traits/{plain}.md"
             ts.append(f"[{x}]({to})" if to else x)
         out += [f"**Vehicle traits:** {', '.join(ts)}", ""]
-    out += [y for k in ("Crew", "Carrying Capacity", "Renown", "Requisition", "Availability", "Threat") if f.get(k) for y in (f"**{k}:** {f[k]}", "")]
+    out += [y for k in ("Crew", "Carrying Capacity", "Payload Weight", "Mounts", "Standard Armament", "Renown", "Requisition", "Availability", "Threat") if f.get(k) for y in (f"**{k}:** {f[k]}", "")]
     if e["table"] or e.get("no_weapons") or e["notes"]:
         out += [f"{deep}### Weapons", ""] + (["None", ""] if e.get("no_weapons") and not e["table"] else []) + e["table"] + [y for x in e["notes"] for y in (x[0].upper() + x[1:] + ("" if x[-1] in ".:)" else "."), "")]
     if e["options"]:

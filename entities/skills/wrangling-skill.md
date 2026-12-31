@@ -3,7 +3,7 @@ title: "Wrangling"
 slug: wrangling-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:

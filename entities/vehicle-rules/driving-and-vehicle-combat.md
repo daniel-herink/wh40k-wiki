@@ -71,6 +71,8 @@ sources:
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**Variant rules (fan-made):** [Aerial Combat](../variant-rules/aerial-combat.md)
+
 Rules for driving, vehicle combat, damage and repair in each game line. The traits in the profiles: [Vehicle traits](vehicle-traits.md). The vehicles: [Vehicles](../vehicles/vehicles.md). Bikes and riding animals: [Mounts and mounted combat](mounts-and-mounted-combat.md) (BC, OW).
 
 ## Rogue Trader

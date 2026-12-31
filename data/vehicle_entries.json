@@ -1184,6 +1184,56 @@
    "title": "Ork Warbike",
    "group": "Orks",
    "stop": "NEW "
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 26,
+   "nth": 1,
+   "title": "Avenger Strike Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 27,
+   "nth": 1,
+   "title": "Lightning Interceptor",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 28,
+   "nth": 1,
+   "title": "Voss Pattern Lightning Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 28,
+   "nth": 2,
+   "title": "Thunderbolt Heavy Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 29,
+   "nth": 1,
+   "title": "Marauder Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 30,
+   "nth": 1,
+   "title": "Marauder Colossus",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-aces-and-eagles",
+   "page": 30,
+   "nth": 2,
+   "title": "Marauder Destroyer",
+   "group": "Aircraft and attack craft",
+   "stop": "Air superiority is a prized"
   }
  ],
  "repairs": [

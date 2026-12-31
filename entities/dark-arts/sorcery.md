@@ -3,7 +3,7 @@ title: "Sorcery"
 slug: sorcery
 type: rules
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, rt]
 tags: [rules, dark-arts, line-dh1, line-rt]
 sources:

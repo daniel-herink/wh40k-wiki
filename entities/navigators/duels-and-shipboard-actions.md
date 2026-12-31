@@ -3,7 +3,7 @@ title: "Navigator and Astropath Shipboard Actions"
 slug: duels-and-shipboard-actions
 type: rules
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:

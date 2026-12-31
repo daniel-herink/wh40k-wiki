@@ -3,7 +3,7 @@ title: "True Names and Sacred Numbers"
 slug: true-names-and-sacred-numbers
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 lines: [bc, dh2]
 tags: [rules, dark-arts, line-bc, line-dh2]
 sources:

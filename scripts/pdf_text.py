@@ -108,10 +108,32 @@ def _restore_wide_ligatures(raw: dict) -> None:
                     c["c"] = next((lig for least, lig in WIDE[c["c"]] if w >= least), c["c"])
 
 
+# OW Aces and Eagles: the space and the hyphen are mapped to other characters, but keep their own width (units of the font
+# size, measured over the book): Cambria "!" 0.22 is a space, 0.29 a real one; Cambria-Bold "G" 0.34 is a hyphen, 0.65 a real one.
+NARROW = {"Cambria": {"!": (0.25, " "), "=": (0.40, "-")}, "Cambria-Bold": {")": (0.30, " "), "G": (0.45, "-")},
+          "Cambria-Italic": {'"': (0.30, " "), "G": (0.45, "-"), "=": (0.40, "-")}, "Calibri-Bold": {"&": (0.30, " ")}}
+
+
+def _restore_narrow_glyphs(raw: dict) -> None:
+    for b in raw["blocks"]:
+        for l in b.get("lines", []):
+            for s in l["spans"]:
+                if (table := NARROW.get(s["font"])) is None or abs(l["dir"][1]) > 0.01:
+                    continue
+                for c in s["chars"]:
+                    if c["c"] in table and 0.01 < (c["bbox"][2] - c["bbox"][0]) / s["size"] < table[c["c"]][0]:
+                        c["c"] = table[c["c"]][1]
+                cs = s["chars"]
+                for a, c, z in zip([None, *cs], cs, cs[1:]):       # "-10" is a minus, "5-10" is not
+                    if c["c"] == "-" and z["c"].isdigit() and (a is None or a["c"] in " ("):
+                        c["c"] = "–"
+
+
 def page_rawdict(page, flags: int = fitz.TEXTFLAGS_TEXT) -> dict:
-    """The page's text with both repairs: unmapped glyph ids, and ligatures mapped to one letter."""
+    """The page's text with all repairs: unmapped glyph ids, ligatures mapped to one letter, spaces and hyphens mapped to other characters."""
     raw = _mapped_rawdict(page, flags)
     _restore_wide_ligatures(raw)
+    _restore_narrow_glyphs(raw)
     return raw
 
 

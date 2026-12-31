@@ -3,7 +3,7 @@ title: "XV88 Broadside Battlesuit"
 slug: xv88-broadside-battlesuit
 type: armour
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

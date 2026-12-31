@@ -3,7 +3,7 @@ title: "Blood Slaughterer"
 slug: blood-slaughterer
 type: creature
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:

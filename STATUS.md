@@ -6,8 +6,9 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 ## At a glance
 
-- 302 files in the collection, 120 included (102 official, 6 errata, 12 fan).
-- 6016 pages in entities/. Lint: 6016 pages checked, 0 problems.
+- 303 files in the manifest, 121 included (102 official, 6 errata, 13 fan).
+- 6062 pages in entities/. Lint: 6062 pages checked, 0 problems.
+- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles is done; next is The Traitor Legions, then The Emperor's Angels, Legends of the Expanse and the Necron Character Guide.
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -15,11 +16,11 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 | Category | Pages | Script | State |
 |---|---|---|---|
-| Weapons | 1142 | build_item_pages.py | done, official and fan books |
+| Weapons | 1103 | build_item_pages.py | done, official and fan books |
 | Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
-| Talents | 833 | build_talent_pages.py | done |
+| Talents | 857 | build_talent_pages.py | done |
 | Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
 | Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
 | Alternate ranks and packages | 210 | build_rank_pages.py | done |
@@ -33,13 +34,13 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | DH2 backgrounds, roles, elite advances | 13, 12, 5, plus 3 indexes | build_dh2_pages.py | done |
 | Archetypes (BC) | 26, plus an index with the starting abilities | build_archetype_pages.py | done |
 | Regiments (OW) | 23, plus an index | build_regiment_pages.py | done; printed point totals checked against the options |
-| Regiment creation (OW) | 8 pages: 9 officers, 18 regiment types, 39 doctrines, 19 drawbacks, kit, mixed regiments, rules | build_regiment_option_pages.py | done |
-| Specialities (OW) | 12, plus 22 advanced and an index | build_speciality_pages.py | done |
+| Regiment creation (OW) | 8 pages: 9 officers, 19 regiment types, 45 doctrines, 19 drawbacks, kit, mixed regiments, rules | build_regiment_option_pages.py, build_flyer_rules.py | done |
+| Specialities (OW) | 12, plus 22 advanced, 3 fan-made and an index | build_speciality_pages.py, build_flyer_rules.py | done |
 | Creatures | 1002 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 129 span several game lines | build_creature_pages.py | layout approved, other books to follow |
 | Named characters | 482 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
-| Vehicles | 175, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
-| Weapon and armour qualities | 80, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
+| Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
+| Weapon and armour qualities | 81, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
 | Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 805 also stand on the pages they concern, 16 stay on the errata pages only (misprints, adventure text); 105 optional DW weapon profiles on the weapons' pages |
 | Deeds (DW) | 31, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach; with errata |
 | Chapter Trappings (DW) | 1 page, 33 trappings of 20 Chapters (entities/chapter-trappings/) | build_deed_pages.py | Core Rulebook, Rites of Battle, First Founding, Honour the Chapter; with errata |
@@ -64,7 +65,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Generators | 11, plus an index (entities/generators/) | build_generators.py | daemons, xenos, flora and fauna, space hulks, quick star systems, starship encounters, xenos remnants, sub-plots, adversary upgrades; 58 tables in data/generator_tables.json |
 | Campaigns | 11, plus an index (entities/campaigns/) | build_campaigns.py | nemeses, launching a Black Crusade, experience awards, encounters, warp breaches, military campaigns, mission complications, 25 investigation templates, 13 Deathwatch missions; tables in data/campaign_tables.json |
 | Additions of the GM tools | 8 additions to other pages | build_gm_additions.py | diseases, daemonic names, sacred numbers, Daemon Princes, returning daemons, warp routes, Hadex Anomaly, Eyes of Wrath |
-| Variant rules | 2, plus an index (entities/variant-rules/) | build_variant_rules.py | fan rules that replace the official las and bolt weapons; swap tables in data/variant_rules.json |
+| Variant rules | 3, plus an index (entities/variant-rules/) | build_variant_rules.py, build_flyer_rules.py | fan rules that replace the official las and bolt weapons (swap tables in data/variant_rules.json), and aerial combat for Only War |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |
@@ -82,7 +83,7 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 ## Checks
 
 - Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
-- Table validator: 2819 rows, 0 flagged. The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
+- Table validator: 2852 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
 - Internal links on the psychic pages: none broken.
 
 ## Psychic powers

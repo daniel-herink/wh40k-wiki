@@ -80,7 +80,8 @@
   "Volatile",
   "Warp Weapon",
   "Witch-Edge",
-  "Wrecker"
+  "Wrecker",
+  "Guided"
  ],
  "aliases": {
   "Overheat": "Overheats",
@@ -637,6 +638,18 @@
    "book": "rt-corerulebook",
    "page": 139,
    "start": "Armour with the Primitive quality"
+  },
+  {
+   "name": "Guided",
+   "book": "ow-aces-and-eagles",
+   "page": 31,
+   "start": "Slower moving projectiles"
+  },
+  {
+   "name": "Twin-Linked",
+   "book": "ow-aces-and-eagles",
+   "page": 31,
+   "start": "Twin-Linked weapons are far more effective"
   }
  ]
 }

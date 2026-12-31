@@ -3,7 +3,7 @@ title: Crafting
 slug: crafting
 type: skill-rules
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 lines: [dh1, dh2, ow]
 tags: [skill, line-dh1, line-ow, line-dh2]
 sources:

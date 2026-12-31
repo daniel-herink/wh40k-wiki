@@ -43,7 +43,7 @@ RULES = [
     (r"jericho reach map|shattered-hope-map", "map", False),
     (r"official-rt-names|mementos|timeline", "handout", False),
     (r"\.(exe|jar|xls|xlsm|png|txt)$", "tool", False),
-    (r"fan-made/", "fan", True),
+    (r"fan-made/|fan content/", "fan", True),
     (r"errata|faq", "errata", True),
     (r"core ?rulebook|corerulebook", "core", True),
     (r"adventures/|scenarios/|additional characters|extra characters|"
@@ -64,6 +64,8 @@ OVERRIDES = {
     # home-made sheets without publisher credits, left out on the user's decision
     "Dark Heresy - Second Edition/DH 2E - Character Creation Tables.pdf": {"authority": "fan", "include": False},
     "Dark Heresy - Second Edition/DH 2E - Random Character Background Tables.pdf": {"authority": "fan", "include": False},
+    # reprints of Rogue Trader tables, page images only (user, 2026-12-30)
+    "Rogue Trader/Fan-Made/Gamemaster Screen Additional Tables (5-16-17).pdf": {"book_type": "gm-screen", "authority": "fan", "include": False},
     "Warhammer-40k-Bible.pdf": {"line": "misc", "book_type": "lore", "authority": "fan", "include": False},
     # In-universe lore/background only, no game material (user checked the book) — skip
     "Only War/Sheets and Supplements/The_Imperial_Infantryman_s_Uplifting_Primer.pdf": {"book_type": "lore", "include": False},

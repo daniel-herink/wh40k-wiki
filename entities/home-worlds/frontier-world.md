@@ -3,7 +3,7 @@ title: "Frontier World"
 slug: frontier-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 lines: [rt, ow, dh2]
 tags: [home-world, line-rt, line-ow, line-dh2]
 sources:

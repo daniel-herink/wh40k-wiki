@@ -13,6 +13,7 @@ sources:
   - "bc/bc-core-rulebook p129"
   - "bc/bc-tome-of-excess p66"
   - "ow/ow-core-rulebook p150"
+  - "ow/ow-aces-and-eagles p24"
 ---
 
 # Nerves of Steel
@@ -27,6 +28,7 @@ sources:
 | BC Core Rulebook | 129 | official | 2 | None | — |
 | BC Tome of Excess | 66 | official | 2 | None | — |
 | OW Core Rulebook | 150 | official | 2 | None | Willpower, Defence |
+| OW Aces and Eagles | 24 | fan | 2 | - | Willpower, Defense |
 
 ## Rules text
 
@@ -48,7 +50,7 @@ Long years on the battlefield enable the character to remain calm as fire impact
 
 _Source: DW Core Rulebook, p. 124_
 
-### Black Crusade – Core Rulebook, Only War
+### Black Crusade – Core Rulebook, Only War – Core Rulebook
 
 Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy [Intimidation](../skills/intimidate-skill.md) Skill attempts.
 
@@ -61,3 +63,9 @@ Same text in: OW Core Rulebook, p. 150.
 The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the [Intimidate](../skills/intimidate-skill.md) Skill.
 
 _Source: BC Tome of Excess, p. 66_
+
+### Only War – Aces and Eagles (fan)
+
+The pilot can keep a cool head under the most stressful circumstances. In addition to being able to re-roll pinning tests, they can also re-roll tests to avoid and recover from stalls.
+
+_Source: OW Aces and Eagles, p. 24 (fan)_

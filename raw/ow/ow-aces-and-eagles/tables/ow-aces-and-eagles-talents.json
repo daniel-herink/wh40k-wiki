@@ -1,0 +1,278 @@
+{
+ "slug": "ow-aces-and-eagles",
+ "talents": [
+  {
+   "name": "Adrenaline Rush",
+   "page": 18,
+   "text": [
+    "An intense dog-fight or strafing run can be a heart-pounding experience for pilots of all skill levels, even more so when they see their shots find their mark. If a character with this talent deals damage on their turn, they may ignore the effects of fatigue on their next turn."
+   ],
+   "tier": "1",
+   "aptitudes": "Offense, General",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Blind Spot",
+   "page": 18,
+   "text": [
+    "This pilot’s familiarity with the blind spots of various aircraft allows them to hide just beyond the corners of his enemy’s vision whether or not the sun, clouds, or terrain are in his favor. The pilot may take stealth tests even in plain view of his enemy, but at a –20 penalty."
+   ],
+   "tier": "1",
+   "aptitudes": "Knowledge, Fieldcraft",
+   "prerequisites": "Stealth, Scholastic-Lore (Tactica Imperialis)"
+  },
+  {
+   "name": "Coffin Corner",
+   "page": 20,
+   "text": [
+    "Through modification or sheer guts, the pilot is able to pull corners that lesser men would hesitate to even imagine. When using the “Tight Turn” action this talent allows the character to decrease the movement requirement before turning down to just 1 AU. They must test for G-force(3) as normal."
+   ],
+   "tier": "2",
+   "aptitudes": "Toughness, Finesse",
+   "prerequisites": "Operate (Aeronautica)+10, Resistance (G-Force), Toughness 35"
+  },
+  {
+   "name": "Double Tap",
+   "page": 20,
+   "text": [
+    "With skill, it is possible to compensate for the recoil of one weapon in order to fire another. This character can do just that. As part of the “Multiple Attacks” action the character can fire two different weapons (such as a missile and then an autocanon or two missiles) at a –10 penalty to each attack."
+   ],
+   "tier": "2",
+   "aptitudes": "Ballistic Skill, Offence",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Electro-Flares",
+   "page": 20,
+   "text": [
+    "While normal flares can only fool the hotheaded machine-spirits of guided missiles, most are nothing but a trivial nuisance to a flyer’s augers. The pilot has acquired or learned to modify their flares to give out an electrical discharge in addition to mere heat, temporarily blinding the sensors of any flyer locked on to them. Whenever the character deploys flares as part of a dodge action, any flyers locked on to them must immediately re-roll their lock. If they succeed, their lock is unperturbed. If they fail, the lock ends."
+   ],
+   "tier": "1",
+   "aptitudes": "Defense, Tech",
+   "prerequisites": "Trade (Armorer)"
+  },
+  {
+   "name": "Extinguishing Dive",
+   "page": 20,
+   "text": [
+    "Fire on an aircraft is a very bad thing. Left unchecked, a flaming engine or a burning fuel-line will invariably bring down the entire flyer. But desperate circumstances require desperate measures. By entering a steep nose dive, shutting down electrical",
+    "systems, and giving the flyer ample rudder, it is possible to put out a fire. A character with this talent can spend their full turn to make a Challenging (+0) Operate test with their flyer. Each degree of success applies a –1 to their next roll for the vehicle fire (see the “On Fire!” sidebar in the core rulebook). If the result on this roll is 0 or less, the fire is extinguished. This has no affect on fires inside the vehicle."
+   ],
+   "tier": "1",
+   "aptitudes": "Defense, Fieldcraft",
+   "prerequisites": "Wp 30"
+  },
+  {
+   "name": "Eye of the Machine",
+   "page": 21,
+   "text": [
+    "The character sees through his machine’s instruments as if they were his own eyes. He does not take any penalty to operate, navigation, and awareness tests for having his vision obscured."
+   ],
+   "tier": "2",
+   "aptitudes": "Intelligence, Tech",
+   "prerequisites": "Machine Guidance, Common-Lore (Tech)"
+  },
+  {
+   "name": "Famed Flyer",
+   "page": 21,
+   "text": [
+    "Only about 1 in 20 pilots will ever walk the halls of ace-hood during their career. This pilot is well on the road to becoming one of those few. New pilots flock to them for instruction and their wing considers it an honor to fly with them. The character grants +10 to willpower tests taken by members of his wing so long as he or she is visible to them. This does not include the character him or herself. They also gain +10 on Charm tests when interacting with those who understand the glories of a fighter ace."
+   ],
+   "tier": "2",
+   "aptitudes": "Fellowship, Social",
+   "prerequisites": "Renowned Pilot and at least 10 kills to their credit"
+  },
+  {
+   "name": "Fighter Frenzy",
+   "page": 21,
+   "text": [
+    "Fuming with rage and desperation, the pilot death-grips the trigger and fills the sky with shots. As a free action, the character may declare he is entering a frenzy in which case any full-auto weapons gain the Spray quality. The character may not exit this mode of fire or use any non-full auto weapons until a Routine (+20) Willpower test is passed. They also spend twice as much ammo each time they shoot."
+   ],
+   "tier": "1",
+   "aptitudes": "Offense, General",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Flying Circus",
+   "page": 22,
+   "text": [
+    "The pilot can string together loops and twists in endless form and variety, making it maddeningly difficult to land shots on their flyer. When the character makes a dodge test with their flyer, they also impose a –5 penalty on all attacks against them later that round per degree of success. Do not count bonuses from chaff launchers."
+   ],
+   "tier": "3",
+   "aptitudes": "Agility, Defense",
+   "prerequisites": "Smooth Operator, Hard Target"
+  },
+  {
+   "name": "Flying Fortress",
+   "page": 22,
+   "text": [
+    "Due to the flyer’s loyal and vigilant gunners, no enemy can approach without having to first face down the barrel of a defense turret. Whenever an enemy flyer comes within the listed range and arc of at least one of the flyer’s turrets, one gunner may fire at it."
+   ],
+   "tier": "2",
+   "aptitudes": "Ballistic Skill, Defense",
+   "prerequisites": "Command, Gunnery Platform."
+  },
+  {
+   "name": "Gunnery Platform",
+   "page": 22,
+   "text": [
+    "The pilot tailors his flight path to the needs of his gunners, helping them line up the perfect shot. If the character makes only the basic move on their turn, all gunners on their flyer gain a +10 bonus to ballistic skill."
+   ],
+   "tier": "1",
+   "aptitudes": "Ballistic Skill, Defense",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Hard Target",
+   "page": 22,
+   "text": [
+    "Constantly banking and rolling his flyer, the pilot makes it difficult for a pursuer to line up a straight shot. When an enemy uses the “On His Tail” action against a character with this talent, they only gain +10 to their Ballistic Skill instead of +20."
+   ],
+   "tier": "2",
+   "aptitudes": "Agility, Defense",
+   "prerequisites": "Ag 40"
+  },
+  {
+   "name": "Heroic Ace",
+   "page": 23,
+   "text": [
+    "There are some whose careers as a fighter pilot are far out of scale with the rest of their comrades; ones who were seemingly born for the hunt. Such individuals invariably possess nearly transcendent skill and the mere sight of their colors is enough to instill panic in their enemies. Any time the character’s flyer is identifiable to his enemies, he gains a fear rating of 1."
+   ],
+   "tier": "3",
+   "aptitudes": "Fellowship, Social",
+   "prerequisites": "Famed Flyer, at least 25 kills to their credit, Ag 50, BS 50"
+  },
+  {
+   "name": "Machine Guidance",
+   "page": 23,
+   "text": [
+    "Human senses can be deceiving and the disorienting nature of air-to-air combat can utterly invert a pilot’s sense of up and down. Though every pilot is taught to utilize their instruments to some extent, this pilot has forged a particular bond of trust with his machine. They only take –10 instead of –20 to operate, navigation, and awareness tests when their vision is obscured."
+   ],
+   "tier": "1",
+   "aptitudes": "Intelligence, Tech",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Map Sense",
+   "page": 23,
+   "text": [
+    "The pilot possesses an intuitive sense of direction and can accurately estimate his position even when no landmarks are visible. When making Navigation (Surface) tests, the character may use his perception stat instead of intelligence."
+   ],
+   "tier": "1",
+   "aptitudes": "Perception, Fieldcraft",
+   "prerequisites": "Perception 35"
+  },
+  {
+   "name": "Master Enginseers",
+   "page": 23,
+   "text": [
+    "The pilot’s flyer is personally serviced by a high-ranking tech-priest. From now on, all repairs to his flyer count as Careful Repairs (+30 bonus) but without the 50% increase in repair time."
+   ],
+   "tier": "2",
+   "aptitudes": "Fellowship, Tech",
+   "prerequisites": "Peer(Adeptus Mechanicus)"
+  },
+  {
+   "name": "Multi-Lock",
+   "page": 23,
+   "text": [
+    "Through modified augurs or a knack for keeping track of multiple telemetry feeds at once, the pilot can maintain a coherent lock on multiple targets at once. Using the",
+    "“Lock-On” action, the character can maintain a lock on a number of targets equal to their intelligence bonus. They may still lock only one target per action."
+   ],
+   "tier": "1",
+   "aptitudes": "Intelligence, Tech",
+   "prerequisites": "Int 35, Scrutiny"
+  },
+  {
+   "name": "Nerves of Steel",
+   "page": 24,
+   "text": [
+    "The pilot can keep a cool head under the most stressful circumstances. In addition to being able to re-roll pinning tests, they can also re-roll tests to avoid and recover from stalls."
+   ],
+   "tier": "2",
+   "aptitudes": "Willpower, Defense",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Over G",
+   "page": 24,
+   "text": [
+    "By mastering muscle contraction and breathing rate the pilot is able to stave off tunnel vision and grey-out far beyond the limits of a usual person. They gain +20 to their toughness test to resist g-forces. This replaces the +10 granted by resistance (G-force)."
+   ],
+   "tier": "2",
+   "aptitudes": "Toughness, Defense",
+   "prerequisites": "Resistance (G-Force), Toughness 35"
+  },
+  {
+   "name": "Quick-Lock",
+   "page": 24,
+   "text": [
+    "Who gets the first target lock can be a matter of life and death in a dogfight. A pilot with this talent is able to direct his machine’s scanners quickly and efficiently so as to achieve a rapid target lock. They treat the “Lock-On” action as a half-action rather than a full action."
+   ],
+   "tier": "1",
+   "aptitudes": "Intelligence, Tech",
+   "prerequisites": "Scrutiny"
+  },
+  {
+   "name": "Renowned Pilot",
+   "page": 24,
+   "text": [
+    "The character is well known among their comrades for their audacity and daring. Fellow pilots seldom turn down the opportunity to share stories and trade tactics over a drink. They gain a +10 to any interaction tests with other members of their regiment."
+   ],
+   "tier": "1",
+   "aptitudes": "Fellowship, Social",
+   "prerequisites": "Fel 30, at least 5 sorties"
+  },
+  {
+   "name": "Resistance (G-Force)",
+   "page": 24,
+   "text": [
+    "The pilot is well practiced in the various methods of maintaining consciousness in despite the strain of high-g aerial combat. They gain a +10 to their toughness test to resist g-forces."
+   ],
+   "tier": "1",
+   "aptitudes": "Toughness, Defense",
+   "prerequisites": "-"
+  },
+  {
+   "name": "Rite of Speed",
+   "page": 25,
+   "text": [
+    "Whereas most novice pilots think of their armor as their only line of defense in the air, this character knows that speed is an armor all of its own. Whenever they use the “Speed-up/stall” action to increase their speed, they gain +1 armor to all sides of their flyer for every AU they increase their speed by."
+   ],
+   "tier": "2",
+   "aptitudes": "Agility, Defense",
+   "prerequisites": "Operate (Aeronautica)+10, Hard Target"
+  },
+  {
+   "name": "Ruse",
+   "page": 25,
+   "text": [
+    "The pilot is able to lure his enemies into a trap even in the midst of combat. On his turn, instead of taking a maneuver or a basic move, the character may take an Opposed Challenging (+0) Deceive vs Scrutiny test with one enemy that used the “On His Tail” action against him (regardless of whether it passed or failed). This enemy must be within his Fellowship bonus of AU. If he succeeds, the two flyers swap places and the character may then take his action. This counts as the character’s movement for his turn and they also count as being “On His Tail”."
+   ],
+   "tier": "3",
+   "aptitudes": "Fellowship, Social",
+   "prerequisites": "Deceive+20, Fel 40"
+  },
+  {
+   "name": "Smooth Operator",
+   "page": 25,
+   "text": [
+    "The character is so familiar with his flyer that it operates as if it were an extension of his body. The pilot can always modify the tactical speed of his flyer by 1 AU up or down before beginning a maneuver. This does not count as a maneuver itself."
+   ],
+   "tier": "2",
+   "aptitudes": "Agility, Finesse",
+   "prerequisites": "Operate (Aeronautica)+20, Ag 40"
+  },
+  {
+   "name": "Tech-Wrights",
+   "page": 25,
+   "text": [
+    "The character (or more likely his machine) has attracted the attention of loyal priests drawn from the ranks of the Adeptus Mechanicus. These tech adepts have",
+    "usurped the role of servicing his flyer from the normal ground crew and they tend to it day and night. All repair times are halved. However, making any personal modifications can be tough. Trade (Armorer) tests to perform aircraft customizations are made one step more difficult."
+   ],
+   "tier": "1",
+   "aptitudes": "Fellowship, Tech",
+   "prerequisites": "-"
+  }
+ ]
+}

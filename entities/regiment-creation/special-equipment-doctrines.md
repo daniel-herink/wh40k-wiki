@@ -3,7 +3,7 @@ title: "Special Equipment Doctrines (OW)"
 slug: special-equipment-doctrines
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-30
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -12,6 +12,8 @@ sources:
   - "ow/ow-only-war-living-errata-v1-0-hqfin p4"
   - "ow/ow-shield-of-humanity p36"
   - "ow/ow-shield-of-humanity p37"
+  - "ow/ow-aces-and-eagles p5"
+  - "ow/ow-aces-and-eagles p6"
 ---
 
 # Special Equipment Doctrines (OW)
@@ -42,6 +44,8 @@ Part of [regiment creation](regiment-creation.md). Optional. No more than three 
 | [Reliquary](#reliquary) | 1 | standard kit | OW Shield of Humanity, p. 37 |
 | [Sabre Battery](#sabre-battery) | 3 | standard kit | OW Shield of Humanity, p. 37 |
 | [Servitor Accompaniment](#servitor-accompaniment) | 2 | standard kit | OW Shield of Humanity, p. 37 |
+| [Ground Attack](#ground-attack) | 3 | standard kit; special rule | OW Aces and Eagles, p. 5 (fan) |
+| [Stealth](#stealth) | 4 | standard kit; special rule | OW Aces and Eagles, p. 6 (fan) |
 
 ## OW Core Rulebook
 
@@ -264,3 +268,33 @@ _Source: OW Shield of Humanity, p. 37_
 Regiments with close ties to the Adeptus Mechanicus are sometimes known to make extensive use of servitors, bolstering squads with these hardy and fearless soldiers. Such regiments might also rely on their Tech-Priest Enginseers to ensure that mortally wounded Guardsmen continue to fight on in the Emperor’s name, although fighting alongside a lobotomised cyborg with the face of a former friend can inevitably cause morale problems.
 
 _Source: OW Shield of Humanity, p. 37_
+
+## OW Aces and Eagles (fan)
+
+A number of training and equipment doctrines are also presented to reflect the variation in roles among the fighter corps. While it is still possible to select doctrines from the other books, most of them will seem irrelevant. Due to the already high point cost of fighter regiment to begin with, it is not necessary to select either a training or equipment doctrine. On the other hand, a few regimental drawbacks such as Honor Bound and Cult of Chivalry from Hammer of the Emperor are particularly apt.
+
+_Source: OW Aces and Eagles, p. 4 (fan)_
+
+### Ground Attack
+
+**Cost:** 3
+
+**Standard Equipment:** 1 Marauder bomber per squad or 1 Avenger Strike fighter per player character, 1 bomb-scope per player character or 1 set of Fury Rocket Pods (player’s choice).
+
+**Special:** Each time a member of this wing takes a logistics test to acquire bombs or air-to-ground missiles, they gain 1d10 per successful test instead of just 1.
+
+Fighter squadrons are often called upon to provide air-support to their comrades on the ground. Such fighter wings commonly borrow Marauder bombers from their bombardier cousins to crack even the toughest enemy fortifications.
+
+_Source: OW Aces and Eagles, p. 5–6 (fan)_
+
+### Stealth
+
+**Cost:** 4
+
+**Standard Equipment:** 1-ghost-plating per player character.
+
+**Special:** All members of this wing gain +10 on their logistics when attempting to acquire ghost-plating, target disruptors as well as to the “Cooled Exhaust” customization.
+
+Whereas some pilots try to evade their enemies by flying into the sun or clouds, stealth pilots are equipped to hide in plain sight. Employing a combination of near-heretical technologies, these wings are able to infiltrate the deepest corners of enemy airspace.
+
+_Source: OW Aces and Eagles, p. 6 (fan)_

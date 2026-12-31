@@ -26,7 +26,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Vehicle Rules](vehicle-rules/) | 3 | driving, vehicle combat, mounts, vehicle traits |
 | [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
-| [Variant Rules](variant-rules/variant-rules.md) | 2 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons |
+| [Variant Rules](variant-rules/variant-rules.md) | 3 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons, aerial combat |
 | [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
 
 ## Characters
@@ -43,7 +43,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Careers](careers/) | 61 | careers and career ranks |
 | [Alternate Ranks](alternate-ranks/) | 210 | alternate and advanced ranks |
 | [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
-| [Specialities](specialities/specialities.md) | 34 | specialities (DW, OW) |
+| [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
 | [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
 | [Campaign Packages](campaign-packages/) | 1 | packages for a campaign |
 | [Mode Abilities](mode-abilities/) | 25 | Solo and Squad Mode abilities (DW) |
@@ -63,7 +63,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 834 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Talents](talents/) | 858 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
 | [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
@@ -72,12 +72,12 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1094 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
-| [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
+| [Weapons](weapons/) | 1104 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
+| [Weapon Qualities](qualities/qualities.md) | 82 | weapon qualities and craftsmanship |
 | [Armour](armour/) | 180 | every armour; general rules: [Using Armour](armour/using-armour.md) |
 | [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
 | [Gear](gear/) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
-| [Vehicles](vehicles/vehicles.md) | 185 | every vehicle |
+| [Vehicles](vehicles/vehicles.md) | 192 | every vehicle |
 
 ## Starships
 
