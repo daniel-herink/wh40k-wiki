@@ -1,14 +1,14 @@
 # Status
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 What is built, what is open and what comes next. Decisions and page layouts are in docs/PLAN.md; the December 17-18 overnight log is docs/OVERNIGHT.md.
 
 ## At a glance
 
-- 304 files in the manifest, 122 included (102 official, 6 errata, 14 fan).
-- 6160 pages in entities/. Lint: 6160 pages checked, 0 problems.
-- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions and The Emperor's Angels are done; next is Legends of the Expanse, then the Necron Character Guide.
+- 306 files in the manifest, 124 included (102 official, 6 errata, 16 fan).
+- 6236 pages in entities/. Lint: 6236 pages checked, 0 problems.
+- New fan documents (docs/NEW_FAN_BOOKS.md): Aces and Eagles, The Traitor Legions, The Emperor's Angels and Legends of the Expanse are done; next is the Necron Character Guide, then the Necron/Tau/Eldar overlap (docs/PLAN.md).
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -16,13 +16,13 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 | Category | Pages | Script | State |
 |---|---|---|---|
-| Weapons | 1105 | build_item_pages.py | done, official and fan books |
-| Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
+| Weapons | 1114 | build_item_pages.py | done, official and fan books |
+| Armour | 180 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 11 category pages, plus Services and Variant Equipment Patterns | build_item_pages.py | done, official and fan books; drugs, poisons and consumables are sorted by data/drug_pages.json, items described only in the text come from data/items_without_table.json |
-| Talents | 905 | build_talent_pages.py | done |
+| Talents | 967 | build_talent_pages.py | done |
 | Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
-| Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
+| Careers | 64 | build_career_pages.py | done for DH1, RT and DW; Legends of the Expanse (fan) adds three RT careers and ranks 9–11 for 14 others |
 | Alternate ranks and packages | 220 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
 | Solo and Squad Mode abilities | 25, plus 9 of the Traitor Legions (fan) | build_mode_pages.py, build_traitor_legions.py | done; 2 abilities are flagged as cut short |
@@ -39,7 +39,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Creatures | 1002 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 129 span several game lines | build_creature_pages.py | layout approved, other books to follow |
 | Named characters | 482 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
-| Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
+| Vehicles | 182, plus 10 hull pages and an index | build_vehicle_pages.py, build_legends_vehicles.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
 | Weapon and armour qualities | 81, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
 | Errata and FAQ | 6, plus an index (entities/errata/) | build_errata.py, errata_reader.py, errata_overlay.py | all 821 entries of the six official documents; 805 also stand on the pages they concern, 16 stay on the errata pages only (misprints, adventure text); 105 optional DW weapon profiles on the weapons' pages |
 | Deeds (DW) | 41, plus an index (entities/deeds/) | build_deed_pages.py | Rites of Battle, two from The Achilus Assault, one from The Jericho Reach, with errata; ten fan-made training packages (build_emperors_angels.py) |
@@ -83,7 +83,7 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 ## Checks
 
 - Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
-- Table validator: 2863 rows, 0 flagged (2026-12-30). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
+- Table validator: 2921 rows, 0 flagged (2026-12-31). The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
 - Internal links on the psychic pages: none broken.
 
 ## Psychic powers

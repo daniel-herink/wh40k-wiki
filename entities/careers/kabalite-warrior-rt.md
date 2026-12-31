@@ -3,7 +3,7 @@ title: "Kabalite Warrior (RT)"
 slug: kabalite-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,8 @@ sources:
   - "rt/rt-the-soul-reaver p105"
   - "rt/rt-the-soul-reaver p106"
   - "rt/rt-the-soul-reaver p107"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p48"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p49"
 ---
 
 # Kabalite Warrior (RT)
@@ -276,6 +278,103 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Agility (x3)](../traits/unnatural-characteristic.md) | 1000 | Trait | WS 45, Ag 40, Unarmed Warrior |
 
 _Source: RT The Soul Reaver, p. 104–107_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,000 | 1,500 |
+| Ballistic Skill | 1,000 | 1,500 |
+| Strength | 1,500 | 2,000 |
+| Toughness | 3,000 | 3,500 |
+| Agility | 1,000 | 1,500 |
+| Intelligence | 1,500 | 2,000 |
+| Perception | 1,500 | 2,000 |
+| Willpower | 3,000 | 3,500 |
+| Fellowship | 3,000 | 3,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Accrue Pain](../talents/accrue-pain.md) | 500 | Talent | Dark Eldar, Siphon Pain |
+| [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Dark Eldar Weapon Mastery](../talents/dark-eldar-weapon-mastery.md) | 500 | Talent | Dark Eldar, Exotic Weapon Training (Any Dark Eldar) x5 |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Frenzy](../talents/frenzy.md) | 500 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Persistent Pain (1)](../talents/persistent-pain-x.md) | 500 | Talent | Dark Eldar, Dark Eldar Talent (Any 5) |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two Weapon Wielder (Melee, Ranged) |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye Shot |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constution (x4)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Distant Pain](../talents/distant-pain.md) | 500 | Talent | Dark Eldar, Accrue Pain |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 50, Per 50, Deadeye Shot, Marksman, Sharpshooter |
+| [Persistent Pain (2)](../talents/persistent-pain-x.md) | 500 | Talent | Persistent Pain (1) |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | WS 50, Fearless |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Lore (Any) | 200 | Skill | — |
+| Lore (Any) +10 | 200 | Skill | Lore (Any) |
+| Lore (Any) +20 | 200 | Skill | Lore (Any) +10 |
+| Skill (Any) | 200 | Skill | — |
+| Skill (Any) +10 | 200 | Skill | Skill (Any) |
+| Skill (Any) +20 | 200 | Skill | Skill (Any) +10 |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Deflect Shot](../talents/deflect-shot.md) | 500 | Talent | Ag 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Meditative Frenzy](../talents/meditative-frenzy.md) | 500 | Talent | WP 45, Frenzy, Battle Rage |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Persistent Pain (3)](../talents/persistent-pain-x.md) | 500 | Talent | Persistent Pain |
+| [Preturnatural Speed](../talents/preternatural-speed.md) | 500 | Talent | WS 40, Ag 50 |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+| [Tormentor’s Indestructibility](../talents/tormentors-indestructibility.md) | 500 | Talent | Dark Eldar, Tormentor’s Might, Tormentor’s Vigour |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | WS 40 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 48–49_
 
 ## Alternate ranks
 

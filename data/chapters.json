@@ -2900,5 +2900,25 @@
    "end": 147,
    "source": "whole book"
   }
+ ],
+ "rt-legends-of-the-expanse-2-9-18": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 75,
+   "source": "front matter"
+  },
+  {
+   "chapter": 5,
+   "start": 76,
+   "source": "heading",
+   "end": 99
+  },
+  {
+   "chapter": 6,
+   "start": 100,
+   "source": "heading",
+   "end": 131
+  }
  ]
 }

@@ -4,10 +4,11 @@ slug: tauros-venator
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p142"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p125"
 ---
 
 # Tauros Venator
@@ -53,3 +54,17 @@ The Venator follows the same special rules for its motive systems as the Tauros 
 A further modification of the Tauros Assault Vehicle, the Venator is larger and more heavily armed, featuring a powered turret and an additional set of independently powered wheels. The increased size also allows for slightly thicker frontal armour, making the Venator capable of withstanding more punishment whilst engaging in flanking or hit and fade attacks. Designed to give Elysian regiments a form of fast-moving heavy weapon support, the Venator’s turret and missile hard points allow it to excel at both anti-infantry and anti-tank duty.
 
 _Source: OW Shield of Humanity, p. 142_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Very Rare
+
+### Special rules in this book
+
+**Reliable:** [Tech-Use](../skills/tech-use-skill.md) tests made to repair this vehicle gain a +10 bonus
+
+_Source: RT Legends of the Expanse (2-9-18), p. 125 (fan)_

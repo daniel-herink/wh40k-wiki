@@ -296,7 +296,7 @@ def image_tables(slug):
             g = [[c.strip() for c in l.strip().strip("|").split("|")] for l in m[3].split("\n")
                  if l.startswith("|") and not l.startswith("|---")]
             head = [WORDS.get(squash(h), h) for h in g[0]] if g else []
-            kind = "advances" if head[:2] == ADV[:2] else "characteristics" if head[:2] == CHAR[:2] else None
+            kind = "advances" if head[:2] == ADV[:2] else "characteristics" if head[:2] in (CHAR[:2], ASCENDED[:2]) else None
             if kind:
                 note = re.search(r"(?m)^[*†‡][^\n]+$", m[3])
                 out.append({"page": int(m[1]), "kind": kind, "title": m[2], "image": True,

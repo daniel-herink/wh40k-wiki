@@ -50,6 +50,14 @@ LINE_NAMES = {"dh1": "Dark Heresy (1st ed.)", "dh2": "Dark Heresy (2nd ed.)", "r
 BOOK_TITLES = json.loads((Path(__file__).resolve().parent.parent / "data/book_titles.json").read_text())
 LINE_SHORT = {"dh1": "DH1", "dh2": "DH2", "rt": "RT", "dw": "DW", "bc": "BC", "ow": "OW"}
 REPRINT = 0.90
+SAME_NOTES = json.loads((Path(__file__).resolve().parent.parent / "data/same_text_notes.json").read_text())
+
+
+def same_notes(apps, name, meta) -> list[str]:
+    """What a source listed under "Same text in" changes after all (data/same_text_notes.json)."""
+    return [y for a in apps if (x := SAME_NOTES.get(a["slug"], {}).get(a[name])) for y in (f"In {source_label(a, meta)}{not_official(a, meta)}: {x}", "")]
+
+
 
 # stat columns shown per page kind, in order; values missing in a line show as "—"
 COLUMNS = {
@@ -591,7 +599,7 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
         out += [f"{level} Description", "", f"{level}# {heads[0]}", ""] + desc_lines(base["desc"]) + own
         if same:
             out += ["Same text in: " + "; ".join(f"{source_label(a, book_meta)} p. {a['desc_page']}{not_official(a, book_meta)}"
-                                                 for a, _ in same) + ".", ""]
+                                                 for a, _ in same) + ".", ""] + same_notes([a for a, _ in same], "name_in_book", book_meta)
         sub = "#" * (len(level) + 1)
         for (a, sim), head in zip(differs, heads[1:]):
             out += [f"{sub} {head}", ""] + desc_lines(a["desc"]) + ["",

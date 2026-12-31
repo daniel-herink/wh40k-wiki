@@ -3,7 +3,7 @@ title: "Proven"
 slug: proven-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -18,6 +18,7 @@ sources:
   - "bc/bc-core-rulebook p151"
   - "ow/ow-core-rulebook p173"
   - "dh2/dh2-core-rulebook p149"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p76"
   - "dw/dw-living-errata-v1-1 p10"
 ---
 
@@ -40,6 +41,7 @@ Quality of: weapons.
 | BC Core Rulebook | 151 | official |
 | OW Core Rulebook | 173 | official |
 | DH2 Core Rulebook | 149 | official |
+| RT Legends of the Expanse (2-9-18) | 76 | fan |
 | DW Living Errata v1.1 | 10 | errata |
 
 ## Rules text
@@ -73,6 +75,8 @@ Same text in: RT Twilight Crusade, p. 114.
 Weapons with the Proven Quality always inflict significant injuries and treat any die roll for Damage lower than the value in parenthesis as if it were that number instead. For instance, a Proven (3) weapon treats any die roll of 1 or 2 as 3 for the purposes of calculating Damage.
 
 _Source: RT The Soul Reaver, p. 109_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 76 (fan).
 
 ### Dark Heresy (2nd ed.)
 

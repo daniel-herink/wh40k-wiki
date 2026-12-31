@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -14,6 +14,7 @@ sources:
   - "dh2/dh2-enemies-within"
   - "dw/dw-the-emperor-s-angels-8-10-2018"
   - "rt/rt-hostileacquisitions"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p6"
 ---
 
@@ -36,7 +37,7 @@ sources:
 | [Deflective Construction](#deflective-construction) | RT |
 | [Devotional Iconography](#devotional-iconography) | DH2 |
 | [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour) | DH1 |
-| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2, DW |
+| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2, RT, DW |
 | [Impact Gel Cells](#impact-gel-cells) | RT |
 | [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour) | DH1 |
 | [Insulated](#insulated) | BC |
@@ -44,6 +45,7 @@ sources:
 | [Lathe-wrought](#lathe-wrought) | RT |
 | [Lumen-heraldry](#lumen-heraldry) | RT |
 | [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour) | DH1 |
+| [Microfusion Power Supply](#microfusion-power-supply) | RT |
 | [Nightshroud Layer](#nightshroud-layer) | RT |
 | [Omniscope](#omniscope) | DW |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
@@ -301,6 +303,7 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 | Source | Page | Authority | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|
 | DH2 Enemies Within | 50 | official | — | Extremely Rare | — | — |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | – | Extremely Rare | — | — |
 | DW The Emperor's Angels (8-10-2018) | 28 | fan | — | — | 30 | Respected |
 
 ### Description
@@ -310,6 +313,12 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The [Warp Weapon](../qualities/warp-weapon-quality.md) quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
 
 _Source: DH2 Enemies Within, p. 50_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage (such as the Psychic Blade or Fire Bolt powers), and keeps its value against attacks made with the Warp Weapon effect. Upgrades: Any fully encompassing suit of armour.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 94 (fan)_
 
 #### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
 
@@ -420,6 +429,22 @@ _Source: RT Hostile Acquisitions, p. 64_
 The suit is upgraded with magnetic boot soles that can be turned on or off at will. They allow the wearer to walk across metal surfaces (such as the outside of a starship) as normal.
 
 _Source: DH1 Power Armour, p. 7 (fan)_
+
+## Microfusion Power Supply
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | – | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This power supply is constructed utilizing the same methods as the power packs utilized by the Adeptus Sororitas and the Adeptus Astartes. Utilizing an arcane power source not fully understood, this allows suits of Powered Armour to function indefinitely. Limitations on oxygen and other consumable concerns do not change. Microfusion generator backpacks can sustain power forever with proper care, however it is possible for the power unit to be damaged, hindering or even disabling the suit. If the wearer takes [Critical Damage](../rules/critical-damage.md) to the Body from behind, consult the Power Unit Critical Effects chart below (in addition to normal Critical Effects). The problems continue until the unit can be repaired with a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test. Upgrades: Any Power Armor Power Unit Critical Effects, by Critical Damage: 1–3, Unaffected: The power unit continues functioning normally. 4–5, Damaged: The power flow is diminished, causing system failures and difficulty moving. All benefits granted by the armour (except its inherent AP) are lost. All physical actions suffer a –10 penalty. Decrease Base Movement by 2. 6+, Unpowered: The suit completely shuts down. All benefits granted by the armour (but not its inherent AP) are lost. The wearer must make an Hard (–20) Strength Test simply to move. If he passes the test, his Base Movement is still reduced to 1, and all physical actions suffer a –20 penalty.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 94 (fan) (described under “Power Armor Microfusion Power Supply”)_
 
 ## Nightshroud Layer
 

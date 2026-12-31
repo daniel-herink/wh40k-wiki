@@ -3,15 +3,15 @@ title: "Chimera"
 slug: chimera
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-30
-lines: [ow, dh2]
-tags: [vehicle, imperial-guard, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, ow, dh2]
+tags: [vehicle, imperial-guard, line-ow, line-dh2, line-rt, fan-made]
 sources:
   - "ow/ow-core-rulebook p218"
   - "ow/ow-core-rulebook p219"
   - "dh2/dh2-core-rulebook p192"
-  - "dh2/dh2-core-rulebook p193"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p4"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p107"
 ---
 
 # Chimera
@@ -129,17 +129,29 @@ _Source: OW Core Rulebook, p. 218–219_
 
 #### Special rules
 
-**Passenger Weaponry:** A Chimera has several firing ports running along its flanks (3 per side) through which passengers can fire personal weapons (Basic or Pistol only). These may be replaced with mounted lasguns, also for passenger use. Passengers can also use the large hatch on top of the hull as a method of entry and exit as well as a firing point (if the Chimera is stationary, Heavy weapons can also be used). ertain humans are born with the innate ability to access the power of the Warp, drawing on it to achieve an array of impossible feats. These individuals, gifted or cursed, might be called witches, shamans, necromancers, wyrds, or any number of terms according to local custom, but are most commonly known as psykers.
-
-Most psykers first exhibit their unnatural powers at a young age, but psychic ability can also reveal itself later in life. In many cases, they first manifest powers when under great duress or threat; this is particularly true for those who discover their abilities at a more advanced age.
-
-Psykers evince a bewildering array of abilities, for the source of their power is bound to no law or rule. Indeed, the Warp-spawned powers of psykers can break the very laws of physics: defying gravity, creating flame from nothing, and halting bolter rounds in mid-air. This power does not come without a price, however. The Warp is unpredictable, and home to malign intelligences and beings drawn to the soul-light of a psyker, like ravenous moths to a luminous morsel.
+**Passenger Weaponry:** A Chimera has several firing ports running along its flanks (3 per side) through which passengers can fire personal weapons (Basic or Pistol only). These may be replaced with mounted lasguns, also for passenger use. Passengers can also use the large hatch on top of the hull as a method of entry and exit as well as a firing point (if the Chimera is stationary, Heavy weapons can also be used).
 
 ### Description
 
 A commonly-used military vehicle, the Chimera is found on battlefields across the galaxy, where it acts as the mainstay Imperial Guard personnel carrier. Each features a hull-mounted gun along with a turret-mounted weapon, both designed to soften up foes before the passengers attack. Its ancient design is versatile enough to act as the basic chassis for a number of other tanks, and many other Imperial agencies such as the Adeptus Arbites use it as well. The Desoleum Involute Cadres use them in combat training in the surrounding wastelands. In especially violent uprisings, Chimeras can also be found inside the hive, eradicating all those who would disturb the bonded order.
 
-_Source: DH2 Core Rulebook, p. 192–193_
+_Source: DH2 Core Rulebook, p. 192_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Very Rare
+
+### Special rules in this book
+
+**Firing Ports:** This vehicles has ports (3 per side) that the occupants of the vehicle may use to shoot at enemies outside of the vehicle.
+
+**Reliable:** Tech-use tests to repair the vehicle gain a +20 bonus
+
+_Source: RT Legends of the Expanse (2-9-18), p. 107 (fan)_
 
 <!-- errata -->
 

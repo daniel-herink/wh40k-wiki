@@ -3,11 +3,12 @@ title: "Leman Russ Exterminator"
 slug: leman-russ-exterminator
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p135"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p116"
 ---
 
 # Leman Russ Exterminator
@@ -38,7 +39,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Exterminator cannon | Turret | — | 500m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Exterminator cannon](../weapons/exterminator-cannon.md) | Turret | — | 500m | S/6/– | 3d10+8 I | 6 | 120 | 2 Full | [Reliable](../qualities/reliable-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 | [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Lascannon](../weapons/lascannon.md) † | Hull | Front | — | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 | [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
@@ -72,3 +73,22 @@ The rest of the Exterminator’s chassis remains almost identical to that of the
 Although unsuited to the task, Exterminators can be pressed into ad-hoc anti-aircraft duty when more dedicated AA assets are unavailable. Their main armament is perfect for bringing down enemy fliers, but the Exterminator lacks the sophisticated targeting equipment needed to properly track and eliminate fast-moving airborne targets. Nevertheless squadrons of Exterminators can, at a pinch, mimic the effect of a single Hydra battery.
 
 _Source: OW Shield of Humanity, p. 135_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Extremely Rare
+- Not named in the book: Anti-Air
+
+### Special rules in this book
+
+**Gyroscopic Stabilization:** This vehicle does not take penalties for firing while moving
+
+**Reinforced Turret:** Any hits against the turret of this vehicle count as having armor 42
+
+**Reliable:** [Tech-Use](../skills/tech-use-skill.md) tests made to repair this vehicle gain a +10 bonus.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 116 (fan)_

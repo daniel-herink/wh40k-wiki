@@ -4,10 +4,11 @@ slug: salamander-reconnaissance-vehicle
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p140"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p121"
 ---
 
 # Salamander Reconnaissance Vehicle
@@ -49,3 +50,13 @@ sources:
 Mostly seen in pairs ranging ahead of Imperial lines, the Salamander Reconnaissance Vehicle is a lightly armed and armoured variant of the Chimera chassis. Used in a similar role to the Sentinel, Salamanders use their high speed to move beyond the main advance and identify important targets. Outside of reconnaissance, Salamanders act as sentries and guards for supply depots where their thin armour and limited armaments make them less of a liability. Crews are trained to withdraw to friendly lines rather than engage in pitched battles as the Salamander is neither designed for nor capable of protracted engagements. Capable of covering more terrain types at a greater rate than their walker cousins, Salamanders give Imperial Guard commanders a real edge when scouting uneven ground.
 
 _Source: OW Shield of Humanity, p. 140_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Very Rare
+
+_Source: RT Legends of the Expanse (2-9-18), p. 121 (fan)_

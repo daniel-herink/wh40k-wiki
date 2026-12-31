@@ -53,6 +53,7 @@ FAN_FORMS = {
     "rt-eldar-character-guide": {"Class": r"Special", "Range": r"Psy Rating x2"},
     "rt-fear-and-loathing-1-5-2": {"Class": r"(?:Crisis|Hazard|Riptide|Riptide Secondary|Primary|Missile)(?:, Riptide Secondary)?", "Range": r"Melee", "RoF": r"\d/-/-",
                                    "AP": r"Head, Body 8 Arms, Legs 7", "Dam": r"210\+5E"},      # Dam: misprint for 2d10+5E, noted in the table file
+    "rt-legends-of-the-expanse-2-9-18": {"Range": r"500|Melee", "Dam": r"-"},      # printed without m; launchers whose damage is that of the ammunition
     "rt-the-fringe-is-yours": {"Class": r"Knight|Armiger|Moirax|Missile", "Range": r"Melee|(?:\d+m < )?Target(?: < \d+m)?|\d+m < Target|30m - 300m"},
 }
 

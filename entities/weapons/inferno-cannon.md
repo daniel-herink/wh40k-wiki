@@ -3,11 +3,12 @@ title: "Inferno Cannon"
 slug: inferno-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
-lines: [ow]
-tags: [weapon, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [weapon, line-rt, line-ow]
 sources:
   - "ow/ow-core-rulebook p176"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p126"
 class: ["Vehicle"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Vehicle"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 176 | official | Vehicle | 50m | S/–/– | 2d10+15 E | 8 | 50 | — | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) | 600 kg | Rare |
+| RT Legends of the Expanse (2-9-18) | 126 | fan | — | 50m | S/–/– | 2d10+15 E | 8 | 100 | – | [Flame](../qualities/flame-quality.md) | — | — |
 
 ## Description
 
@@ -26,6 +28,8 @@ class: ["Vehicle"]
 Specifically designed as part of the Hellhound Flame Tank, the inferno cannon has a limited number of other uses within the Tactica Imperialis. These enormous flamers send huge gouts of white hot flames over an extended portion of the battlefield. Their accelerated pumping mechanisms grant the turreted weapons the abilities to shoot massive jets of destruction at a range that drastically exceeds that of a traditional flamer. Because of this, when calculating the weapon’s spray area, the cannon’s wielder may choose to begin the spray at a point up to half the weapon’s range away from the firing point. Due to the inferno cannon’s power, other vehicles do not add their Armour value when making the [Operate](../skills/operate-skill.md) Test to avoid catching on fire from the [Flame](../qualities/flame-quality.md) Quality. The inferno cannon draws fuel from a large storage tank, and can’t be easily reloaded on the battlefield. Reloading one requires at least thirty minutes at a properly equipped facility.
 
 _Source: OW Core Rulebook, p. 182_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 129 (fan).
 
 ## Category notes
 

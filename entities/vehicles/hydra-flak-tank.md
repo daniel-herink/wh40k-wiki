@@ -3,11 +3,12 @@ title: "Hydra Flak Tank"
 slug: hydra-flak-tank
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p137"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p112"
 ---
 
 # Hydra Flak Tank
@@ -36,7 +37,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Hydra autocannons | Turret | — | 1500m | S/–/6 | 3d10+8 I | 6 | 200 | 4 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
+| [Hydra autocannons](../weapons/hydra-autocannons.md) | Turret | — | 1500m | S/–/6 | 3d10+8 I | 6 | 200 | 4 Full | [Reliable](../qualities/reliable-quality.md), [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
 | [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
 
@@ -62,3 +63,20 @@ The Hydra Flak Tank is one of the most sought-after vehicles in the Imperial Gua
 Much like the Manticore, the Hydra features highly sophisticated targeting equipment, and the turret is capable of locking onto a single airborne target and tracking it automatically without the need for manual readjustment by the crew. Combined with its prodigious rate of fire most aircraft that find themselves in a Hydra’s sights do not leave in one piece. Deployed by the thousands across the entire Spinward Front, most Hydra crews find their versatile guns pressed into a variety of tasks from standard AA operations, to infantry suppression and even rapid emergency forest clearing. There are few targets they cannot handle, and all Guardsmen feel safer when there’s a Hydra or two backing their lines.
 
 _Source: OW Shield of Humanity, p. 137_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Crew:** Commander, Driver, 2 Gunners, Loader
+- **Availability:** Extremely Rare
+
+### Special rules in this book
+
+**Anti-Air:** This vehicle is designed to eliminate threats in the air. It suffers a -20 to Ballistic Skill against any Ground Targets.
+
+**Sustained Fire:** As long as the Hydra continues to target the same Aerial vehicle with both Autocannons they count as having benefited from a Half Action Aim. This benefit ends if the cannons target different enemies or the target is destroyed. This benefit never applies to Ground Vehicles.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 112 (fan)_

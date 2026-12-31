@@ -3,14 +3,15 @@ title: "Hammer Blow"
 slug: hammer-blow
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p120"
   - "bc/bc-core-rulebook p126"
   - "ow/ow-core-rulebook p146"
   - "dh2/dh2-core-rulebook p129"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p66"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | BC Core Rulebook | 126 | official | 3 | Crushing Blow | — |
 | OW Core Rulebook | 146 | official | 3 | Crushing Blow | Strength, Offence |
 | DH2 Core Rulebook | 129 | official | 3 | Crushing Blow | Strength, Offence |
+| RT Legends of the Expanse (2-9-18) | 66 | fan | — | Crushing Blow | — |
 
 ## Rules text
 
@@ -42,6 +44,10 @@ Same text in: BC Core Rulebook, p. 126.
 The character strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the character uses an All Out Attack manoeuvre to make a single melee attack, they may add half their Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the [Concussive](../qualities/concussive-quality.md) (2) Special Quality to represent the shocking force of the blow’s impact
 
 _Source: OW Core Rulebook, p. 146_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 66 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): Concussive, not Concussive (2).
 
 ### Dark Heresy (2nd ed.)
 

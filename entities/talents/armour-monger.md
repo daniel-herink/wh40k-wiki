@@ -3,14 +3,15 @@ title: "Armour-Monger"
 slug: armour-monger
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p114"
   - "bc/bc-core-rulebook p119"
   - "ow/ow-core-rulebook p141"
   - "dh2/dh2-core-rulebook p124"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p62"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p9"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | BC Core Rulebook | 119 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | — |
 | OW Core Rulebook | 141 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
 | DH2 Core Rulebook | 124 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
+| RT Legends of the Expanse (2-9-18) | 62 | fan | — | Intelligence 35, Tech-Use, Trade (Armourer) | — |
 
 ## Rules text
 
@@ -48,6 +50,12 @@ Same text in: OW Core Rulebook, p. 141.
 The Acolyte is a skilled armourer, and constantly tinkers and improves his armour, or keeps it in pristine shape by repairing the slightest damage it sustains. With years of training, he has even learned to enhance the protection afforded by his armour and how to use it to its optimum. The character gains an extra amount of Armour points equal to his Intelligence bonus, which he can distribute to any locations that his armour would normally cover, as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour when the Acolyte is wearing it, as it combines his training with his skill at armoury.
 
 _Source: DH2 Core Rulebook, p. 124_
+
+### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, the Explorer can learn to enhance these protections, or use them in their optimum fashion. The Explorer increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Explorer.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 62 (fan)_
 
 <!-- errata -->
 

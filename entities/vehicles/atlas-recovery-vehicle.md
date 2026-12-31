@@ -4,11 +4,12 @@ slug: atlas-recovery-vehicle
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-27
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p142"
   - "ow/ow-shield-of-humanity p143"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p101"
 ---
 
 # Atlas Recovery Vehicle
@@ -60,3 +61,21 @@ Atlas Recovery Vehicles may tow a single vehicle up to Massive in size. It requi
 The Atlas is a heavily stripped down variant of the Leman Russ used for towing immobilised or damaged vehicles to safety. The Atlas’ engine is powerful enough to tow a fully-loaded Leman Russ, and can even tow something as large as a Baneblade when matched with three or four other recovery vehicles. The Atlas performs its tasks by means of its heavy duty winch and hydraulic spade, both of which allow the Atlas to stay steady during recovery operations and pull even the most crippled vehicles from ditches or craters. Atlas Recovery Vehicles also assist with field repairs as their ability to lift stricken vehicles gives Enginseers the chance to restore what would normally require a full repair facility. With no turret and little armour to speak of, the Atlas is extremely vulnerable to enemy attack and thus tends to wait in reserve until called upon.
 
 _Source: OW Shield of Humanity, p. 142–143_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Very Rare
+
+### Special rules in this book
+
+**Reliable:** All tests made to repair this vehicle gain a +10 bonus
+
+**Repair Winch:** Decreases the difficulty of repairing other vehicles by one step (ex: A Hard (-20) test would become Difficult (-10))
+
+**Towing:** May tow a single vehicle up to Massive Size, two may move an Immense, four may move Monumental or Larger. When more than one Atlas tows in unison their speeds are halved and they suffer an additional -10 to Manoeuvrability. Attaching the winch takes 24 Full Actions (2 minutes) and the Atlas must remain stationary.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 101 (fan)_

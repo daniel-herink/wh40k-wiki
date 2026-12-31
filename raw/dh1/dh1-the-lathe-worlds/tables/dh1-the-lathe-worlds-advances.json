@@ -4,7 +4,7 @@
   {
    "page": 33,
    "kind": "advances",
-   "title": "Acuitor MechAssassin Advances",
+   "title": "Acuitor Mech-Assassin Advances",
    "rows": [
     {
      "Advance": "Concealment",
@@ -155,7 +155,7 @@
   {
    "page": 36,
    "kind": "advances",
-   "title": "Agent of the LordsDragon Advances",
+   "title": "Agent of the Lords Dragon Advances",
    "rows": [
     {
      "Advance": "Common Lore (Machine Cult)",
@@ -354,7 +354,7 @@
   {
    "page": 38,
    "kind": "advances",
-   "title": "Calixian MalatekAdvances",
+   "title": "Calixian Malatek Advances",
    "rows": [
     {
      "Advance": "Deceive",
@@ -482,7 +482,7 @@
   {
    "page": 41,
    "kind": "characteristics",
-   "title": "Table 21:CrimsonGuardCharacteristicAdvances",
+   "title": "Table 2-1: Crimson Guard Characteristic Advances",
    "rows": [
     {
      "Characteristic": "Weapon Skill",
@@ -824,7 +824,7 @@
   {
    "page": 45,
    "kind": "advances",
-   "title": "Cult of the Pure FormAdvances",
+   "title": "Cult of the Pure Form Advances",
    "rows": [
     {
      "Advance": "Blather",
@@ -957,7 +957,7 @@
   {
    "page": 47,
    "kind": "advances",
-   "title": "Factor of the LathesAdvances",
+   "title": "Factor of the Lathes Advances",
    "rows": [
     {
      "Advance": "Blather",
@@ -1108,7 +1108,7 @@
   {
    "page": 51,
    "kind": "characteristics",
-   "title": "Table 22: Lathesmaster CharacteristicAdvances",
+   "title": "Table 2-2: Lathesmaster Characteristic Advances",
    "rows": [
     {
      "Characteristic": "Weapon Skill",
@@ -1178,7 +1178,7 @@
   {
    "page": 51,
    "kind": "advances",
-   "title": "LathesmasterAdvances",
+   "title": "Lathesmaster Advances",
    "rows": [
     {
      "Advance": "Intimidate",

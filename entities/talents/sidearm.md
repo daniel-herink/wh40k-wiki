@@ -3,13 +3,14 @@ title: "Sidearm"
 slug: sidearm
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt, bc, ow]
 tags: [talent, line-rt, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook p132"
   - "ow/ow-core-rulebook p152"
   - "rt/rt-fear-and-loathing-1-5-2 p27"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p72"
 ---
 
 # Sidearm
@@ -21,6 +22,7 @@ sources:
 | BC Core Rulebook | 132 | official | 3 | Two-Weapon Wielder | — |
 | OW Core Rulebook | 152 | official | 3 | WS 40, BS 40, Two Weapon Wielder (Ranged and Melee) | Weapon Skill, Ballistic Skill |
 | RT Fear and Loathing 1.5.2 | 27 | fan | — | — | — |
+| RT Legends of the Expanse (2-9-18) | 72 | fan | — | Weapon Skill 40, Ballistic Skill 40, Two Weapon Wielder (Ballistic, Melee) | — |
 
 ## Rules text
 
@@ -35,6 +37,8 @@ _Source: BC Core Rulebook, p. 132_
 Many Sergeants among the ranks of the Imperial Guard favour fighting with both blade and pistol. When armed with a pistol in one hand and melee weapon in the other (both of which the character could normally use single-handed), the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to 0.
 
 _Source: OW Core Rulebook, p. 152_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 72 (fan).
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

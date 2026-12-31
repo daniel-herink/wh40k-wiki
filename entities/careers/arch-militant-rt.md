@@ -3,7 +3,7 @@ title: "Arch-militant (RT)"
 slug: arch-militant-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p47"
   - "rt/rt-corerulebook p48"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p32"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p33"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p2"
   - "rt/rt-errata-v-1-4-hq p12"
 ---
@@ -279,6 +282,115 @@ Rank 8, 30,000–34,999 xp.
 | [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | Ag 35 |
 
 _Source: RT Core Rulebook, p. 46–48_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,500 | 2,000 |
+| Ballistic Skill | 1,000 | 1,500 |
+| Strength | 1,000 | 1,500 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 1,000 | 1,500 |
+| Intelligence | 3,000 | 3,500 |
+| Perception | 3,000 | 3,500 |
+| Willpower | 3,000 | 3,500 |
+| Fellowship | 1,500 | 2,000 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
+| [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Drill Instruction](../talents/drill-instruction.md) | 500 | Talent | Arch-Militant |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Meditative Frenzy](../talents/meditative-frenzy.md) | 500 | Talent | Willpower 45, Frenzy, Battle Rage |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Versatile Weapon Mastery](../talents/versatile-weapon-mastery.md) | 500 | Talent | Arch-Militant |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| Armour Monger | 200 | Skill | Int 35, Tech-Use, Trade (Armourer) |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Deflect Shot](../talents/deflect-shot.md) | 500 | Talent | Ag 50 |
+| [Firing Solutions](../talents/firing-solutions.md) | 500 | Talent | Arch-Militant |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Strong Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | Weapon Skill 50, Fearless |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 500 | Talent | WS 35, Ag 35 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+| [Versatile Weapon Mastery](../talents/versatile-weapon-mastery.md) | 500 | Talent | Arch-Militant |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Devastating Weapon Mastery](../talents/devastating-weapon-mastery.md) | 500 | Talent | Arch-Militant |
+| [Exotic Weapon Mastery](../talents/exotic-weapon-mastery.md) | 500 | Talent | Arch-Militant, Exotic Weapon Training (Any) (x4) |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | WS 50, Fearless |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+| [Versatile Weapon Mastery](../talents/versatile-weapon-mastery.md) | 500 | Talent | Arch-Militant |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 32–33_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Strength (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 11 | [Unnatural Agility (x2)](../traits/unnatural-characteristic.md) | 2000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

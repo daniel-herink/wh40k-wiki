@@ -3,13 +3,14 @@ title: "Warp Lock"
 slug: warp-lock
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [bc, ow, dh2]
-tags: [talent, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, bc, ow, dh2]
+tags: [talent, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook p134"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p74"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
@@ -24,6 +25,7 @@ sources:
 | BC Core Rulebook | 134 | official | 3 | Psy Rating, Strong Minded, Willpower 50 | — |
 | OW Core Rulebook | 154 | official | 3 | Psy Rating, Strong Minded, Willpower 50 | Willpower, Psyker |
 | DH2 Core Rulebook | 134 | official | 3 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
+| RT Legends of the Expanse (2-9-18) | 74 | fan | — | Willpower 50, Psy Rating, Strong Minded | — |
 
 ## Rules text
 
@@ -38,6 +40,8 @@ _Source: BC Core Rulebook, p. 134_
 The character has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, the character may ignore a [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md) result he has rolled (including a result that would indicate rolling on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md) Table) completely negating its effects. Such rapid dislocation from the Warp, through, is stressful and traumatic to the character’s mind and they will suffer 1d5 Energy Damage to the Head location (not reduced by Armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn.
 
 _Source: OW Core Rulebook, p. 154_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 74 (fan).
 
 ### Dark Heresy (2nd ed.)
 

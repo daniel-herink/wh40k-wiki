@@ -3,15 +3,16 @@ title: "Target Selection"
 slug: target-selection
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dh1, dw, bc, ow, dh2]
-tags: [talent, line-dh1, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-ascension p123"
   - "dw/dw-corerulebook p128"
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p73"
 ---
 
 # Target Selection
@@ -25,6 +26,7 @@ sources:
 | BC Core Rulebook | 133 | official | 3 | Ballistic Skill 50 | — |
 | OW Core Rulebook | 153 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
 | DH2 Core Rulebook | 133 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
+| RT Legends of the Expanse (2-9-18) | 73 | fan | — | Ballistic Skill 50 | — |
 
 ## Rules text
 
@@ -42,7 +44,7 @@ The character’s dread gaze marks out his chosen victim, and not even the rioto
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook, p. 153.
+Same text in: OW Core Rulebook, p. 153; RT Legends of the Expanse (2-9-18), p. 73 (fan).
 
 ### Dark Heresy (2nd ed.)
 

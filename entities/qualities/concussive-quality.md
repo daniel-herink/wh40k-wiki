@@ -3,14 +3,15 @@ title: "Concussive"
 slug: concussive-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [quality, weapon-quality, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [quality, weapon-quality, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p143"
   - "bc/bc-core-rulebook p149"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p76"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
@@ -28,6 +29,7 @@ Quality of: weapons.
 | BC Core Rulebook | 149 | official |
 | OW Core Rulebook | 170 | official |
 | DH2 Core Rulebook | 146 | official |
+| RT Legends of the Expanse (2-9-18) | 76 | fan |
 
 ## Rules text
 
@@ -36,6 +38,8 @@ Quality of: weapons.
 The weapon causes a barrage of sound and force upon impact. When you strike an opponent with a Concussive weapon, he must make a Toughness Test at a Difficulty of –10 per degree of success by which the attack succeeded or be [Stunned](../rules/injury-and-healing.md) for 1 Round. Auditory protection confers a +10 bonus to this Test, but does not negate the kinetic energy of the blast. Additionally, any target taking Damage greater than his Strength Bonus from a Concussive weapon is automatically knocked down.
 
 _Source: DW Core Rulebook, p. 143_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 76 (fan).
 
 ### Black Crusade, Only War
 

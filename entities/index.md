@@ -3,7 +3,7 @@ title: "Warhammer 40,000 Roleplay Wiki"
 slug: index
 type: index
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [index]
 sources:
@@ -40,7 +40,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Roles](roles/roles.md) | 12 | roles (DH2) |
 | [Background Packages](background-packages/background-packages.md) | 64 | extra background for a starting character |
 | [Origin Path](origin-path/) | 48 | the steps of a Rogue Trader character |
-| [Careers](careers/) | 61 | careers and career ranks |
+| [Careers](careers/) | 64 | careers and career ranks |
 | [Alternate Ranks](alternate-ranks/) | 220 | alternate and advanced ranks |
 | [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
 | [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
@@ -63,7 +63,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 906 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Talents](talents/) | 968 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
 | [Traits](traits/) | 335 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
 | [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
 | [Psychic Powers](psychic-powers/) | 562 | every power |
@@ -72,9 +72,9 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1106 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
+| [Weapons](weapons/) | 1115 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
 | [Weapon Qualities](qualities/qualities.md) | 82 | weapon qualities and craftsmanship |
-| [Armour](armour/) | 182 | every armour; general rules: [Using Armour](armour/using-armour.md) |
+| [Armour](armour/) | 184 | every armour; general rules: [Using Armour](armour/using-armour.md) |
 | [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
 | [Gear](gear/) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 192 | every vehicle |

@@ -3,14 +3,15 @@ title: "Deflect Shot"
 slug: deflect-shot
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dh1, dw, bc, ow]
-tags: [talent, line-dh1, line-dw, line-bc, line-ow]
+updated: 2026-12-31
+lines: [dh1, rt, dw, bc, ow]
+tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p115"
   - "dw/dw-corerulebook p116"
   - "bc/bc-core-rulebook p123"
   - "ow/ow-core-rulebook p143"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p64"
 ---
 
 # Deflect Shot
@@ -23,6 +24,7 @@ sources:
 | DW Core Rulebook | 116 | official | — | Agility 50 | — |
 | BC Core Rulebook | 123 | official | 2 | Agility 50 | — |
 | OW Core Rulebook | 143 | official | 2 | Agility 50 | Weapon Skill, Defence |
+| RT Legends of the Expanse (2-9-18) | 64 | fan | — | Agility 50 | — |
 
 ## Rules text
 
@@ -45,3 +47,9 @@ The character’s weapons move with such speed that they can deflect thrown weap
 _Source: BC Core Rulebook, p. 123_
 
 Same text in: OW Core Rulebook, p. 143.
+
+### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon, they add their Weapon Skill Bonus to their Armour Points on all locations (even unarmoured locations) when calculating Damage from hits from ranged weapons with the [Primitive](../qualities/primitive-quality.md) Special Quality or Thrown weapons. This bonus armor does not apply to Blast weapons.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 64 (fan)_

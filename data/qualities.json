@@ -650,6 +650,43 @@
    "book": "ow-aces-and-eagles",
    "page": 31,
    "start": "Twin-Linked weapons are far more effective"
+  },
+  {
+   "name": "Concussive",
+   "book": "rt-legends-of-the-expanse-2-9-18",
+   "page": 76,
+   "start": "The weapon causes a barrage of sound and force"
+  },
+  {
+   "name": "Crippling",
+   "book": "rt-legends-of-the-expanse-2-9-18",
+   "page": 76,
+   "start": "Particularly cruel or deadly weapons sometimes include"
+  },
+  {
+   "name": "Felling",
+   "book": "rt-legends-of-the-expanse-2-9-18",
+   "page": 76,
+   "start": "Designed to puncture and to mangle"
+  },
+  {
+   "name": "Proven",
+   "book": "rt-legends-of-the-expanse-2-9-18",
+   "page": 76,
+   "start": "Weapons with the Proven Quality always inflict",
+   "whole": true,
+   "more": [
+    [
+     76,
+     "Damage lower than the value"
+    ]
+   ]
+  },
+  {
+   "name": "Sanctified",
+   "book": "rt-legends-of-the-expanse-2-9-18",
+   "page": 76,
+   "start": "Damage inflicted by a sanctified weapon counts as Holy Damage"
   }
  ]
 }

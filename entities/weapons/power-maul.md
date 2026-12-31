@@ -3,7 +3,7 @@ title: "Power Maul"
 slug: power-maul
 type: weapon
 created: 2026-12-21
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -11,7 +11,8 @@ sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
-aliases: ["Agni-pattern Power Maul", "Agni-pattern Power Maul (High power)", "Agni-pattern Power Maul (Low power)", "Cyclopea-pattern Power Maul", "Lathe pattern Power Maul (High Power)", "Lathe-pattern Power Maul", "Lathe-pattern Power Maul (Low power)", "Power Maul (High)", "Power Maul (Low)"]
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
+aliases: ["Agni Pattern Power Maul (High Power)", "Agni Pattern Power Maul (Low Power)", "Agni-pattern Power Maul", "Agni-pattern Power Maul (High power)", "Agni-pattern Power Maul (Low power)", "Cyclopea-Pattern Power Maul", "Cyclopea-pattern Power Maul", "Lathe Pattern Power Maul (High Power)", "Lathe Pattern Power Maul (Low Power)", "Lathe pattern Power Maul (High Power)", "Lathe-pattern Power Maul", "Lathe-pattern Power Maul (Low power)", "Power Maul (High)", "Power Maul (Low)"]
 ---
 
 # Power Maul
@@ -57,10 +58,12 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ## Agni-pattern Power Maul
 
-| Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Low | Melee | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | .75 kg | 1,500 | Rare |
-| DH1 Book of Judgement | 63 | official | High | Melee | 1d10 +4 E | 4 | [Power Field](../qualities/power-field-quality.md) | .75 kg | 1,500 | Rare |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Low | Melee | — | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | .75 kg | 1,500 | Rare |
+| DH1 Book of Judgement | 63 | official | High | Melee | — | 1d10 +4 E | 4 | [Power Field](../qualities/power-field-quality.md) | .75 kg | 1,500 | Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Low | Melee | – | 1d10 I | 0 | [Shocking](../qualities/shocking-quality.md) | 0.75 kg | — | Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | High | Melee | – | 1d10+4 E | 4 | [Power Field](../qualities/power-field-quality.md) | 0.75 kg | — | Rare |
 
 ### Description
 
@@ -70,11 +73,14 @@ A relatively small and inexpensively manufactured model of power maul, this weap
 
 _Source: DH1 Book of Judgement, p. 62 (described under “Agni-pattern Power Maul”)_
 
+Same text in: RT Legends of the Expanse (2-9-18) p. 76 (fan).
+
 ## Cyclopea-pattern Power Maul
 
-| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Melee | 2D10 I | 5 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Shocking](../qualities/shocking-quality.md), Special | 8.5 kg | 4,000 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Melee | — | 2D10 I | 5 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Shocking](../qualities/shocking-quality.md), Special | 8.5 kg | 4,000 | Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Melee | – | 2d10 I | 5 | [Power Field](../qualities/power-field-quality.md), [Unwieldy](../qualities/unwieldy-quality.md), [Shocking](../qualities/shocking-quality.md), Special | 8.5 kg | — | Rare |
 
 ### Description
 
@@ -84,12 +90,16 @@ A huge and intimidating two-handed weapon unique to the Calixis Sector, this pow
 
 _Source: DH1 Book of Judgement, p. 62_
 
+Same text in: RT Legends of the Expanse (2-9-18) p. 77 (fan).
+
 ## Lathe-pattern Power Maul
 
-| Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | official | Low | Melee | 1d10-1 I | 0 | [Shocking](../qualities/shocking-quality.md) | .5 kg | 2,100 | Very Rare |
-| DH1 Book of Judgement | 63 | official | High | Melee | 1d10 +5 I | 5 | [Power Field](../qualities/power-field-quality.md) | .5 kg | 2,100 | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Low | Melee | — | 1d10-1 I | 0 | [Shocking](../qualities/shocking-quality.md) | .5 kg | 2,100 | Very Rare |
+| DH1 Book of Judgement | 63 | official | High | Melee | — | 1d10 +5 I | 5 | [Power Field](../qualities/power-field-quality.md) | .5 kg | 2,100 | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Low | Melee | – | 1d10-1 I | 0 | [Shocking](../qualities/shocking-quality.md) | 0.5 kg | — | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | High | Melee | – | 1d10+5 E | 5 | [Power Field](../qualities/power-field-quality.md) | 0.5 kg | — | Very Rare |
 
 ### Description
 
@@ -98,3 +108,5 @@ _Source: DH1 Book of Judgement, p. 62_
 A light, slender, and elegant model of power maul, this unusual weapon (crafted only on demand in the Calixis Sector) has a spiked handguard and a long, straight, un-weighted haft. It must be handled more like a sword than a club, which some users find frustrating, and critics have labelled the weapon fussy and difficult to master. However, the Arbitrators manning the Precinct Fortresses of the Lathe Worlds find that the slender profile is highly effective in the dense manufactorum corridors. Those who take the time to familiarise themselves with the pattern’s idiosyncrasies declare it one of the finest examples of a power maul. The apparent fragility of the design is misleading, and the versatile power field is more than capable of inflicting the same damage against opponents as models with a more brutal heft. The user may switch settings once per turn as a Free Action. This weapon is so well made and finely balanced that it adds +5 to the user’s Weapon Skill when attempting to Parry.
 
 _Source: DH1 Book of Judgement, p. 62 (described under “Lathe-pattern Power Maul”)_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 77 (fan).

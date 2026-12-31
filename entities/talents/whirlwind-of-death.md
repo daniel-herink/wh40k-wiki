@@ -3,14 +3,15 @@ title: "Whirlwind of Death"
 slug: whirlwind-of-death
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p130"
   - "bc/bc-core-rulebook p135"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p75"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p11"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | BC Core Rulebook | 135 | official | 2 | Weapon Skill 40, Weapon Training (any melee) | — |
 | OW Core Rulebook | 154 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
 | DH2 Core Rulebook | 134 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
+| RT Legends of the Expanse (2-9-18) | 75 | fan | — | Weapon Skill 40 | — |
 
 ## Rules text
 
@@ -46,6 +48,8 @@ _Source: BC Core Rulebook, p. 135_
 When facing massed opponents in combat, the character becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking more than one foe in close combat, the character may make one melee attack for each foe he is facing, up to a maximum equal to his Weapon Skill Bonus. Each additional attack beyond the first counts as a Free Action, but cannot be combined with any other Talents or abilities which would grant extra attacks or hits (i.e. Lightning Attack, Furious Charge, etc.). The character may choose in which order he attacks his opponents.
 
 _Source: OW Core Rulebook, p. 154_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 75 (fan).
 
 ### Dark Heresy (2nd ed.)
 

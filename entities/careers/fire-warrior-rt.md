@@ -3,7 +3,7 @@ title: "Fire Warrior (RT)"
 slug: fire-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -13,6 +13,8 @@ sources:
   - "rt/rt-taucharacterguide p15"
   - "rt/rt-taucharacterguide p16"
   - "rt/rt-taucharacterguide p17"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p58"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p59"
 ---
 
 # Fire Warrior (RT)
@@ -290,6 +292,103 @@ Rank 8, 30,000–34,999 xp.
 | [Through Unity, Devastation](../talents/through-unity-devastation.md) | 1000 | Talent | BS 45, Furious Fusillade, Command +20 |
 
 _Source: RT Tau Character Guide, p. 13–17_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 3,000 | 3,500 |
+| Ballistic Skill | 1,000 | 1,500 |
+| Strength | 3,000 | 3,500 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 1,500 | 2,000 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 1,000 | 1,500 |
+| Willpower | 1,500 | 2,000 |
+| Fellowship | 1,500 | 2,000 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Skill (Any) | 200 | Skill | — |
+| Skill (Any) +10 | 200 | Skill | Skill (Any) |
+| Skill (Any) +20 | 200 | Skill | Skill (Any) +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Sound Constitution (x4)](../talents/sound-constitution.md) | 500 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Constant Training](../talents/constant-training.md) | 500 | Talent | Tau |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 50, Per 50, Deadeye Shot, Marksman, Sharpshooter |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Two-Weapon Wielder](../talents/two-weapon-wielder.md) | 500 | Talent | WS or BS 35, Ag 35 |
+| [Wisdom of the Greater Good (1)](../talents/wisdom-of-the-greater-good-x.md) | 500 | Talent | Tau |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Common Lore](../skills/common-lore-skill.md) (Any) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +10 | 200 | Skill | Common Lore (Any) |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +20 | 200 | Skill | Common Lore (Any) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 200 | Skill | Forbidden Lore (Any) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 200 | Skill | Forbidden Lore (Any) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 | 200 | Skill | Scholastic Lore (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 | 200 | Skill | Scholastic Lore (Any) +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Adaptable Assault](../talents/adaptable-assault.md) | 500 | Talent | Tau, Fire Caste Weapon Training |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40, Unarmed Warrior |
+| [Unified Cooperation](../talents/unified-cooperation.md) | 500 | Talent | Tau, Constant Training |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Skill (Any) | 200 | Skill | — |
+| Skill (Any) +10 | 200 | Skill | Skill (Any) |
+| Skill (Any) +20 | 200 | Skill | Skill (Any) +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Reliable Assault](../talents/reliable-assault.md) | 500 | Talent | Tau, Adaptable Assault |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two Weapon Wielder (Melee, Ranged) |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | WS 50, Fearless |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | WS 40 |
+| [Wisdom of the Greater Good (2)](../talents/wisdom-of-the-greater-good-x.md) | 500 | Talent | Tau, Wisdom of the Greater Good (1) |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 58–59_
 
 ## Alternate ranks
 

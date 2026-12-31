@@ -3,11 +3,12 @@ title: "Leman Russ Executioner"
 slug: leman-russ-executioner
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p136"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p115"
 ---
 
 # Leman Russ Executioner
@@ -38,7 +39,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Plasma destroyer | Turret | — | 180m | S/3/– | 2d10+12 E | 9 | 50 | 5 Full | [Blast](../qualities/blast-quality.md) [2], [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
+| [Plasma destroyer](../weapons/plasma-destroyer.md) | Turret | — | 180m | S/3/– | 2d10+12 E | 9 | 50 | 5 Full | [Blast](../qualities/blast-quality.md) [2], [Maximal](../qualities/maximal-quality.md), [Overheat](../qualities/overheats-quality.md) |
 | [Heavy bolter](../weapons/heavy-bolter.md) † | Hull | Front | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md) |
 | [Lascannon](../weapons/lascannon.md) † | Hull | Front | 300m | S/–/– | 5d10+10 E | 10 | 30 | 2 Full | [Proven](../qualities/proven-quality.md) [3] |
 | [Heavy flamer](../weapons/heavy-flamer.md) † | Hull | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | [Flame](../qualities/flame-quality.md), [Spray](../qualities/spray-quality.md) |
@@ -67,3 +68,13 @@ The Leman Russ Executioner has all but disappeared from the battlefields of the 
 However this power comes at a price, and the Executioner has a number of serious drawbacks. Such ancient tech-secrets require dedicated Enginseer support. Prone to massive overheating, the plasma destroyer’s troubles only get worse if errant small arms fire or explosive shrapnel cut the external coolant lines. Overtaxed main guns have led to catastrophic detonations, meaning only the most skilled tank crews ever pilot these formidable, if unpredictable, tanks to their full potential.
 
 _Source: OW Shield of Humanity, p. 136_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Unique
+
+_Source: RT Legends of the Expanse (2-9-18), p. 115 (fan)_

@@ -3,12 +3,13 @@ title: "Baneblade"
 slug: baneblade
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-core-rulebook p220"
   - "ow/ow-core-rulebook p221"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p103"
 ---
 
 # Baneblade
@@ -37,7 +38,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| Baneblade Cannon | Turret | — | 750m | S/–/– | 3d10+15 X | 10 | 12 | 3 Full | [Blast](../qualities/blast-quality.md) [12], [Concussive](../qualities/concussive-quality.md) [3], [Reliable](../qualities/reliable-quality.md) |
+| [Baneblade Cannon](../weapons/baneblade-cannon.md) | Turret | — | 750m | S/–/– | 3d10+15 X | 10 | 12 | 3 Full | [Blast](../qualities/blast-quality.md) [12], [Concussive](../qualities/concussive-quality.md) [3], [Reliable](../qualities/reliable-quality.md) |
 | M34 Auto-cannon | Co-axial | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Ogryn-Proof](../qualities/ogryn-proof-quality.md), [Reliable](../qualities/reliable-quality.md) |
 | [Demolisher Cannon](../weapons/demolisher-cannon.md) | Hull | Front | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | [Blast](../qualities/blast-quality.md) [10], [Concussive](../qualities/concussive-quality.md) [3] |
 | [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) | Turret | — | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | [Tearing](../qualities/tearing-quality.md), [Twin-Linked](../qualities/twin-linked-quality.md) |
@@ -62,3 +63,25 @@ Baneblades have weapon mountings across their entire hull. To further clarify th
 The Baneblade is easily one of the most dangerous vehicles on the battlefields of the 41st Millennium. Colossal vehicles, Baneblades make Leman Russ battle tanks look tiny and pathetic in comparison, and the morale boost from seeing one of these metal leviathans can never be underestimated. Baneblades are bristling with weapons and can engage more targets by themselves than most vehicle squadrons. Their armour is nigh on impenetrable to small arms fire and they can shrug off hits that would core even a Leman Russ Demolisher. A Baneblade’s main weapon is the huge baneblade cannon. Firing a specially designed rocket-propelled warhead, it can remove entire chunks of the battlefield in fiery plumes of death and destruction. An autocannon is slaved to the main cannon in a co-axial mount, mainly used to guide the larger gun’s shots. However, unlike some superheavy vehicles, the Baneblade’s arsenal does not end with its primary weapon. A hull-mounted demolisher cannon gives the Baneblade added punch at shorter ranges and a trio of twin-linked heavy bolters give it the defensive firepower of an entire squadron of Leman Russ. Finally, two strategically placed lascannon turrets give the Baneblade protection against flanking vehicles, especially walkers, who can often turn the Baneblade’s sluggish speed against it. To be the commander of a Baneblade is to be a god among other tank crews. Baneblades are always in high demand and most Imperial Guard armies will be lucky to have one in their service, let alone a full squadron. However, even one Baneblade can turn the tide of a losing battle, or make the break in a vital siege—there is almost nothing that can stand in a Baneblade’s way.
 
 _Source: OW Core Rulebook, p. 220–221_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Unique
+
+### Special rules in this book
+
+**Command and Control:** +10 to command tests while in this vehicle
+
+**Damage Control:** When this vehicle takes critical damage the result may be re-rolled, but the second result stands. Putting out fires in this vehicle is a free action.
+
+**Problematic Targeting:** The Baneblade's size is so great that any All Facing weapon may have difficulties targeting certain enemies as their line of site will be blocked.
+
+**Improved Reinforced Hull:** When a vehicle with Reinforced Hull receives a critical hit, halve the result rounding up. This does not affect rolls on the critical hit chart from [Righteous Fury](../rules/attacks.md). If a Mechanic is stationed onboard this rule applies to Righteous Fury rolls as well and provides a +20 bonus to put out all fires.
+
+**Super-Heavy:** This vehicle may drive over obstacles 5 meters high or bulldoze it's way through walls, forests, or medium size buildings with no negative effects.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 103 (fan)_

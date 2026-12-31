@@ -3,7 +3,7 @@ title: "Navigator (RT)"
 slug: navigator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p63"
   - "rt/rt-corerulebook p64"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p40"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p41"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p2"
   - "rt/rt-errata-v-1-4-hq p13"
 ---
@@ -279,6 +282,115 @@ Rank 8, 30,000–34,999 xp.
 | [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
 
 _Source: RT Core Rulebook, p. 62–64_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 3,000 | 3,500 |
+| Ballistic Skill | 1,500 | 2,000 |
+| Strength | 1,500 | 2,000 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 3,000 | 3,500 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 1,000 | 1,500 |
+| Willpower | 1,000 | 1,500 |
+| Fellowship | 3,000 | 3,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) | 200 | Skill | — |
+| [Survival](../skills/survival-skill.md) +20 | 200 | Skill | Survival +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
+| [Heightened Senses (Any)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Burning Light of the Astronomican](../talents/burning-light-of-the-astronomican.md) | 500 | Talent | Navigator |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Material Emergence](../talents/material-emergence.md) | 500 | Talent | Navigator |
+| [Navigator Power](../talents/navigator-power.md) | 500 | Talent | Navigator |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Quantifying the Immaterial](../talents/quantifying-the-immaterial.md) | 500 | Talent | Navigator |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
+| [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 500 | Talent | WS 35, Ag 35 |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Gunslinger](../talents/gunslinger.md) | 500 | Talent | BS 40, Two-Weapon Wielder (Ballistic) |
+| [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
+| [Navigator Power](../talents/navigator-power.md) | 500 | Talent | Navigator |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Perceiving The Currents](../talents/perceiving-the-currents.md) | 500 | Talent | Navigator |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye Shot |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +10 | 200 | Skill | Forbidden Lore (Daemonology) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) +20 | 200 | Skill | Forbidden Lore (Daemonology) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Navigating the Eddies](../talents/navigating-the-eddies.md) | 500 | Talent | Navigator |
+| [Navigator Power](../talents/navigator-power.md) | 500 | Talent | Navigator |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 40–41_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Perception (x2)](../traits/unnatural-characteristic.md) | 1000 |
+| 11 | [Unnatural Willpower (x2)](../traits/unnatural-characteristic.md) | 3000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

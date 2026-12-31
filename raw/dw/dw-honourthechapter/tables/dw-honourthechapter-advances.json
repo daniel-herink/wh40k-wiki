@@ -4,7 +4,7 @@
   {
    "page": 13,
    "kind": "advances",
-   "title": "Table 1–1:SwordBrotherAdvances",
+   "title": "Table 1–1: Sword Brother Advances",
    "rows": [
     {
      "Advance": "Command",
@@ -119,7 +119,7 @@
   {
    "page": 25,
    "kind": "advances",
-   "title": "Table 1–3:TempestBladeAdvances",
+   "title": "Table 1–3: Tempest Blade Advances",
    "rows": [
     {
      "Advance": "Dodge +10",
@@ -246,7 +246,7 @@
   {
    "page": 32,
    "kind": "advances",
-   "title": "Table 1–7:BloodRavens Chapter Advancement",
+   "title": "Table 1–7: Blood Ravens Chapter Advancement",
    "rows": [
     {
      "Advance": "Lore: Common (any two)",
@@ -326,7 +326,7 @@
   {
    "page": 40,
    "kind": "advances",
-   "title": "Table 1–11:RedScorpionsChapter Advancement",
+   "title": "Table 1–11: Red Scorpions Chapter Advancement",
    "rows": [
     {
      "Advance": "Tactics (Armoured Tactics)",
@@ -405,7 +405,7 @@
   {
    "page": 48,
    "kind": "advances",
-   "title": "Table 1–15:Marines ErrantChapterAdvancement",
+   "title": "Table 1–15: Marines Errant Chapter Advancement",
    "rows": [
     {
      "Advance": "Command",
@@ -484,7 +484,7 @@
   {
    "page": 56,
    "kind": "advances",
-   "title": "Table 1–19:FleshTearersChapter Advancement",
+   "title": "Table 1–19: Flesh Tearers Chapter Advancement",
    "rows": [
     {
      "Advance": "Frenzy",
@@ -533,7 +533,7 @@
   {
    "page": 64,
    "kind": "advances",
-   "title": "Table 1–23:Crimson Fists Chapter Advancement",
+   "title": "Table 1–23: Crimson Fists Chapter Advancement",
    "rows": [
     {
      "Advance": "Lore: Forbidden (Xenos)",
@@ -594,7 +594,7 @@
   {
    "page": 72,
    "kind": "advances",
-   "title": "Table 1–27:HowlingGriffonsChapterAdvancement",
+   "title": "Table 1–27: Howling Griffons Chapter Advancement",
    "rows": [
     {
      "Advance": "Lore: Scholastic (Codex Astartes) +10",
@@ -655,7 +655,7 @@
   {
    "page": 80,
    "kind": "advances",
-   "title": "Table 1–31:Novamarines Chapter Advancement",
+   "title": "Table 1–31: Novamarines Chapter Advancement",
    "rows": [
     {
      "Advance": "Lore: Common (any two)",
@@ -692,7 +692,7 @@
   {
    "page": 88,
    "kind": "advances",
-   "title": "Table 1–35:RaptorsChapter Advancement",
+   "title": "Table 1–35: Raptors Chapter Advancement",
    "rows": [
     {
      "Advance": "Acrobatics",
@@ -777,7 +777,7 @@
   {
    "page": 96,
    "kind": "advances",
-   "title": "Table 1–39:CarcharodonsAdvances",
+   "title": "Table 1–39: Carcharodons Advances",
    "rows": [
     {
      "Advance": "Swim",
@@ -850,7 +850,7 @@
   {
    "page": 102,
    "kind": "advances",
-   "title": "Table 2–2:CodexAdvances",
+   "title": "Table 2–2: Codex Advances",
    "rows": [
     {
      "Advance": "Awareness",

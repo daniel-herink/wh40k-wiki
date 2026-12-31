@@ -3,12 +3,13 @@ title: "Flames of Faith"
 slug: flames-of-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dh1]
-tags: [talent, faith-talent, line-dh1]
+updated: 2026-12-31
+lines: [dh1, rt]
+tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
   - "dh1/dh1-daemon-hunter p58"
   - "dh1/dh1-blood-of-martyrs p111"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p66"
 ---
 
 # Flames of Faith
@@ -19,6 +20,7 @@ sources:
 |---|---|---|---|
 | DH1 Daemon Hunter | 58 | official | — |
 | DH1 Blood of Martyrs | 111 | official | Pure Faith, Wrath of the Righteous |
+| RT Legends of the Expanse (2-9-18) | 66 | fan | Missionary, Flame Weapon Training (Universal) |
 
 ## Rules text
 
@@ -27,6 +29,8 @@ sources:
 The Acolyte’s faith in both the God-Emperor of Mankind and his trusted weapon causes Psyflame ammunition to burn even brighter. The acolyte is treated as having a Psy Rating of 3 when using weapons loaded with Psyflame Ammunition.
 
 _Source: DH1 Daemon Hunter, p. 58_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 66 (fan).
 
 ### Dark Heresy (1st ed.) – Blood of Martyrs
 

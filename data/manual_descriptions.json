@@ -2686,5 +2686,71 @@
   "name": "Plague Knife",
   "page": 64,
   "heading": "Plague Knives"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Agni Pattern Power Maul (Low Power)",
+  "page": 76,
+  "heading": "Agni-Pattern Power Maul"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Agni Pattern Power Maul (High Power)",
+  "page": 76,
+  "heading": "Agni-Pattern Power Maul"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Lathe Pattern Power Maul (Low Power)",
+  "page": 77,
+  "heading": "Lathe-Pattern Power Maul"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Lathe Pattern Power Maul (High Power)",
+  "page": 77,
+  "heading": "Lathe-Pattern Power Maul"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Executor Pistol (Bolt)",
+  "page": 78,
+  "heading": "Executor Pistol"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Executor Pistol (Needle)",
+  "page": 78,
+  "heading": "Executor Pistol"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Raffir “Pax Factotem” Rifle",
+  "page": 80,
+  "heading": "Raffir 'Pax Factotem' Rifle"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Vox-Legi Pattern Shotgun",
+  "page": 81,
+  "heading": "Vox-Legi Pattern Arbites Combat Shotgun"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Synford-Pattern Lockshield",
+  "page": 86,
+  "heading": "Synford Pattern “Lockshield”"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Extra Large Duplex Mag",
+  "page": 93,
+  "heading": "Extra-Large Duplex Magazine"
+ },
+ {
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "name": "Siege Shell (Mortar)",
+  "page": 129,
+  "heading": "Seige Shell (Mortar)"
  }
 ]

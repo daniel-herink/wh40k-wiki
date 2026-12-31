@@ -85,6 +85,13 @@ OTHER = {
     "Air Caste Sky Captain": ("rt-the-fringe-is-yours", [42], 42, (43, 46), None),
     "Water Caste Ambassador": ("rt-the-fringe-is-yours", [47], 47, (48, 51), None),
 }
+# Legends of the Expanse (fan): careers with ranks 1-11, name -> first page; and ranks 9-11 for careers of other books, name -> page
+LEGENDS = "rt-legends-of-the-expanse-2-9-18"
+LEGENDS_NEW = {"Adepta Sororitas": 5, "Arbitrator": 13, "Assassin": 21}
+LEGENDS_RANKS = {"Rogue Trader": 30, "Arch-militant": 32, "Astropath Transcendent": 34, "Explorator": 36, "Missionary": 38, "Navigator": 40,
+                 "Seneschal": 42, "Void-master": 44, "Kabalite Warrior": 48, "Wych": 50, "Kroot Mercenary": 52, "Ork Freebooter": 54,
+                 "Ork Weirdboy": 56, "Fire Warrior": 58}
+LEGENDS_XP = ["35,000–39,999", "40,000–44,999", "45,000–49,999"]
 # DH1 Ascension careers (ranks 9-16): name -> first page; the Palatine is in Heresy Begets Retribution
 ASCENDED = {"Crusader": 51, "Death Cult Assassin": 55, "Desperado": 59, "Hierophant": 63, "Interrogator": 67, "Judge": 71,
             "Magos": 75, "Primaris Psyker": 79, "Sage": 83, "Storm Trooper": 87, "Vindicare Assassin": 91, "Inquisitor": 95}
@@ -113,7 +120,10 @@ MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Se
             "Gravity Wave Projector": "Gravity Wave Projection", "Master and Commander": "Master & Commander", "Hulking": "Size",
             "Minor Daemonym": "Daemonym", "Lesser Daemonym": "Daemonym", "Greater Daemonym": "Daemonym",
             "Scourge Augmentations": "Scourge Augmentation", "Street Fighter": "Street Fighting", "Sicarius Training": "Sicarius Tutoring",
-            "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised"}
+            "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised",
+            "Reistance": "Resistance", "Da Orkier Da Origins...": "Da Orkier Da Originz...", "Sound Constution": "Sound Constitution", "Additional Pilot Mastery": "Additional Pilot Mastery (x3)",
+            "Additional Reaction": "Additional Reaction (X)", "Persistent Pain": "Persistent Pain (X)",
+            "Wisdom of the Greater Good": "Wisdom of the Greater Good (X)"}
 # printed name -> the talent meant; the tables show the right name (user decision 2026-12-23)
 RENAMED = {"Ferocious Assault": "Furious Assault"}
 TYPES = {"S": "Skill", "T": "Talent"}
@@ -238,9 +248,7 @@ def advance_table(t, talents, where):
 
 
 def characteristic_table(t):
-    head = ["Characteristic", "Simple", "Intermediate", "Trained", "Expert"]
-    if "Heroic" in t["rows"][0]:
-        head = ["Characteristic", "Heroic", "Master"]
+    head = [h for h in ("Characteristic", "Simple", "Intermediate", "Trained", "Expert", "Heroic", "Master") if h in t["rows"][0]]
     return ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + \
         ["| " + " | ".join(md_cell(r[h]) for h in head) + " |" for r in t["rows"]]
 
@@ -435,6 +443,63 @@ def main() -> int:
                     "head": f"Rank {n}"}] for n in range(1, 9)]
         body += ["## Ranks", ""] + ranks(b, titles, RT_XP, pages, f"{name} (RT)") + [src(b, [f"{span[0]}–{span[1]}"])]
         made.append(page(name, b, "career-path", sorted({*desc, pack, *pages}), body, today, meta))
+
+    # ---- Legends of the Expanse
+    leg = book(LEGENDS)
+
+    def optional_advances(name):
+        """The Unnatural Characteristics of p. 46, sold at ranks 9-11 if the GM allows them."""
+        text = " ".join(re.sub(r"^#+ ", "", x) for x in leg.prose(46))
+        m = re.search(rf"(?i)\b{re.escape(name)}(?: Optional Advances)?:? (Rank 9: .*?Rank 11: [^)]*\) ?\d+)", text)
+        rows = re.findall(r"Rank (\d+): (.*?\)) ?(\d+)", m[1]) if m else []
+        if [r[0] for r in rows] != ["9", "10", "11"]:
+            raise SystemExit(f"{name}: optional advances of p. 46 not read")
+        return ["#### Optional advances", "", "Only if the GM allows them: the book warns that they may unbalance the game.", "",
+                "| Rank | Advance | Cost |", "|---|---|---|"] + \
+            [f"| {n} | {talents.link(a, f'{name} (RT)')} | {c} |" for n, a, c in rows] + ["", src(leg, [46]), ""]
+
+    for name, first in LEGENDS_NEW.items():
+        paras = leg.prose(first) + leg.prose(first + 1)
+        cut = next(i for i, x in enumerate(paras) if "begin play with the following" in x)
+        body = ["## Description", ""]
+        for x in description(paras[:cut], re.compile(r"$^")):
+            body += [x, ""]
+        fields, special = paras[cut + 1].split("Special Ability:")
+        body += [src(leg, [first, first + 1]), "", "## Starting package", ""]
+        for x in start_fields([fields]):
+            body += [x, ""]
+        body += [src(leg, [first + 1]), "", "## Special abilities", "", re.sub(r"^([^:]+:)", r"**\1**", special.strip()), "", src(leg, [first + 1]), ""]
+        span = range(first + 2, first + 8)
+        body += ["## Characteristic advances", ""] + characteristic_table(leg.table("characteristics", f"{name} Characteristic Advances", span))
+        titles = [[{"find": f"{name} Rank {n}", "head": f"Rank {n}"}] for n in range(1, 12)]
+        body += ["", "## Ranks", ""] + ranks(leg, titles, RT_XP + LEGENDS_XP, span, f"{name} (RT)") + [src(leg, [f"{span[0]}–{span[-1]}"]), ""]
+        body += [x.replace("#### ", "## ") for x in optional_advances(name)]
+        made.append(page(name, leg, "career-path", [*range(first, first + 8), 46], body, today, meta))
+
+    for name, p in LEGENDS_RANKS.items():
+        k = next(i for i, (_, text) in enumerate(made) if page_title(text) == f"{name} (RT)")
+        slug, text = made[k]
+        span = [p, p + 1]
+        char = [t for t in leg.tables if t["kind"] == "characteristics" and t["page"] == p]
+        if len(char) != 1:
+            raise SystemExit(f"{name}: {len(char)} characteristic tables on p. {p}")
+        leg.used.add(leg.tables.index(char[0]))
+        label = source_label({"slug": LEGENDS, "line": "rt"}, meta)
+        body = ["", "## Ranks 9–11 (fan)", "", f"> **Fan-made:** these ranks are not from an official rulebook. They appear only in {label}.", "",
+                "### Additional characteristic advances", "", "Each gives a further +5, bought after those above.", ""]
+        body += characteristic_table(char[0]) + [""]
+        for n, xp in zip((9, 10, 11), LEGENDS_XP):
+            tab = leg.table("advances", f"{name} Rank {n}", span)
+            body += [f"### Rank {n}", "", f"Rank {n}, {xp} xp.", ""] + advance_table(tab, talents, f"{name} (RT)") + [""]
+        if name == "Missionary":                             # a note on the page image, p. 39
+            body += ["**Special Rule:** the Missionary qualifies for the [Augmenticist](../alternate-ranks/augmenticist-rt.md) Alternate Career Rank (see Into the Storm) "
+                     "at the normal Rank Restrictions and Prerequisites. This is in effect even before Expanded Ranks.", ""]
+        body += [src(leg, [f"{p}–{p + 1}"]), ""]
+        if p < 46:
+            body += [x.replace("#### ", "### ") for x in optional_advances(name)]
+        a, z = text.split("---\n\n# ", 1)
+        a += "".join(f'  - "rt/{LEGENDS} p{q}"\n' for q in ([*span, 46] if p < 46 else span))
+        made[k] = (slug, a + "---\n\n# " + z.rstrip() + "\n" + "\n".join(body).rstrip() + "\n")
 
     trait_pages = {key(page_title(t).removesuffix(" (Ascended)")): f.name for f in sorted((args.out / "traits").glob("*.md"))
                    for t in [f.read_text()] if "ascended-trait" in t}

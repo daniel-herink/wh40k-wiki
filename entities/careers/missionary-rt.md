@@ -3,7 +3,7 @@ title: "Missionary (RT)"
 slug: missionary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p59"
   - "rt/rt-corerulebook p60"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p38"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p39"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p2"
 ---
 
@@ -275,6 +278,121 @@ Rank 8, 30,000–34,999 xp.
 | [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40 Unarmed Warrior |
 
 _Source: RT Core Rulebook, p. 58–60_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,000 | 1,500 |
+| Ballistic Skill | 3,000 | 3,500 |
+| Strength | 1,500 | 2,000 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 1,500 | 2,000 |
+| Intelligence | 3,000 | 3,500 |
+| Perception | 1,500 | 2,000 |
+| Willpower | 1,000 | 1,500 |
+| Fellowship | 1,000 | 1,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Drive](../skills/drive-skill.md) (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
+| [Pilot](../skills/pilot-skill.md) (Flyers) +20 | 200 | Skill | Pilot (Flyers) +10 |
+| [Wrangling](../skills/wrangling-skill.md) +20 | 200 | Skill | Wrangling +10 |
+| [Heightened Senses (Any)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Aura of Faith](../talents/aura-of-faith.md) | 500 | Talent | Missionary |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Deflect Shot](../talents/deflect-shot.md) | 500 | Talent | Ag 50 |
+| [Flames of Faith](../talents/flames-of-faith.md) | 500 | Talent | Missionary, Flame Weapon Training (Universal) |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Meditative Frenzy](../talents/meditative-frenzy.md) | 500 | Talent | Willpower 45, Frenzy, Battle Rage |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Tests of Faith (1)](../talents/tests-of-faith.md) | 500 | Talent | Missionary, Pure Faith |
+| [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Tech Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Flame Weapon Expert](../talents/flame-weapon-expert.md) | 500 | Talent | Missionary, Flame Weapon Training (Universal) |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Rite of Inspiration](../talents/rite-of-inspiration.md) | 500 | Talent | Missionary |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Speed Reading](../talents/speed-reading.md) | 500 | Talent | Literacy, Total Recall |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | Weapon Skill 50, Fearless |
+| [Tests of Faith (2)](../talents/tests-of-faith.md) | 500 | Talent | Tests of Faith (1) |
+| [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 35 |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +10 | 200 | Skill | Scholastic Lore (Chymistry) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) +20 | 200 | Skill | Scholastic Lore (Chymistry) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Emperor’s Blessing](../talents/emperors-blessing.md) | 500 | Talent | — |
+| [Furious Litanies](../talents/furious-litanies.md) | 500 | Talent | Missionary |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Holy Purging](../talents/holy-purging.md) | 500 | Talent | Missionary, Flame Weapon Training (Universal) |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Preturnatural Speed](../talents/preternatural-speed.md) | 500 | Talent | WS 40, Ag 50 |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Tests of Faith (3)](../talents/tests-of-faith.md) | 500 | Talent | Tests of Faith (2) |
+
+**Special Rule:** the Missionary qualifies for the [Augmenticist](../alternate-ranks/augmenticist-rt.md) Alternate Career Rank (see Into the Storm) at the normal Rank Restrictions and Prerequisites. This is in effect even before Expanded Ranks.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 38–39_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Strength (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 11 | [Unnatural Willpower (x2)](../traits/unnatural-characteristic.md) | 3000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

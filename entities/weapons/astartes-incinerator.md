@@ -3,11 +3,12 @@ title: "Astartes Incinerator"
 slug: astartes-incinerator
 type: weapon
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dh1]
-tags: [weapon, line-dh1]
+updated: 2026-12-31
+lines: [dh1, rt]
+tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-daemon-hunter p133"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
 class: ["Basic"]
 ---
 
@@ -15,9 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 133 | official | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 65 kg | 3 |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Min. Rank |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 133 | official | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 65 kg | — | 3 |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Basic | 30m | S/–/– | 1d10+11 E | 6 | 10 | 2 Full | [Flame](../qualities/flame-quality.md), [Sanctified](../qualities/sanctified-quality.md) | 65 kg | Unique | — |
 
 ## Description
 
@@ -26,6 +28,10 @@ class: ["Basic"]
 Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more fierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating
 
 _Source: DH1 Daemon Hunter, p. 133_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 78 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): the damage also ignores any Toughness Bonus granted by the Daemonic Trait.
 
 ## Man's Reach Exceeds His Grasp
 

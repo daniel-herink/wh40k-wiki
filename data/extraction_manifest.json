@@ -4254,6 +4254,33 @@
   "error": null
  },
  {
+  "path": "Rogue Trader/Fan-Made/Legends of the Expanse (2-9-18).pdf",
+  "size_mb": 17.9,
+  "line": "rt",
+  "book_type": "fan",
+  "include": true,
+  "authority": "fan",
+  "tags": [
+   "fan-made"
+  ],
+  "priority": 9,
+  "slug": "rt-legends-of-the-expanse-2-9-18",
+  "pages": 132,
+  "avg_chars": 1663,
+  "sample_chars": [
+   1887,
+   72,
+   18,
+   3314,
+   2611,
+   2077
+  ],
+  "text_category": "TEXT",
+  "creator": "Draw",
+  "producer": "LibreOffice 5.3",
+  "error": null
+ },
+ {
   "path": "Rogue Trader/Fan-Made/Rogue Trader - Converted Dark Heresy Psychic Powers.pdf",
   "size_mb": 2.1,
   "line": "rt",

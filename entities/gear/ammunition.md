@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -24,6 +24,7 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "dw/dw-living-errata-v1-1 p3"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p3"
 ---
@@ -57,11 +58,11 @@ sources:
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
 | [Dragonfire Shells](#dragonfire-shells) | DW |
 | [Envenomed Ammunition](#envenomed-ammunition) | OW |
-| [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
-| [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1 |
-| [Exitus Rounds](#exitus-rounds) | DH1 |
-| [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1 |
-| [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1 |
+| [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1, RT |
+| [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1, RT |
+| [Exitus Rounds](#exitus-rounds) | DH1, RT |
+| [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1, RT |
+| [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1, RT |
 | [Exotic](#exotic) | DH1, RT, DW, OW |
 | [Expander Rounds](#expander-rounds) | DH2, RT, OW |
 | [Explosive Arrows/Quarrels](#explosive-arrowsquarrels) | DH2, RT, OW |
@@ -76,8 +77,8 @@ sources:
 | [Fyceline-tipped Rounds](#fyceline-tipped-rounds) | RT |
 | [Gas Rounds](#gas-rounds) | RT |
 | [Glittershells](#glittershells) | BC |
-| [Heavy Frag Shell](#heavy-frag-shell) | OW |
-| [Heavy Minefield Shell](#heavy-minefield-shell) | OW |
+| [Heavy Frag Shell](#heavy-frag-shell) | RT, OW |
+| [Heavy Minefield Shell](#heavy-minefield-shell) | RT, OW |
 | [Hellfire Bolts](#hellfire-bolts) | RT |
 | [Hellfire Rounds](#hellfire-rounds) | DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
@@ -85,9 +86,9 @@ sources:
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Implosion Shells](#implosion-shells) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
-| [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
+| [Infernus Mortar Shell](#infernus-mortar-shell) | RT, OW |
 | [Kraken Rounds](#kraken-rounds) | RT, DW |
-| [Manticore Missile](#manticore-missile) | OW |
+| [Manticore Missile](#manticore-missile) | RT, OW |
 | [Melta Canister](#melta-canister) | DW |
 | [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
@@ -120,7 +121,7 @@ sources:
 | [Shot](#shot) | DH1, RT, OW |
 | [Shredder Rounds](#shredder-rounds) | DW |
 | [Shrieker Ammunition](#shrieker-ammunition) | RT |
-| [Siege Shell](#siege-shell) | OW |
+| [Siege Shell](#siege-shell) | RT, OW |
 | [Silver Stakes](#silver-stakes) | DH2 |
 | [Sky Eagle Rocket](#sky-eagle-rocket) | OW |
 | [Slug Rounds](#slug-rounds) | DW |
@@ -538,6 +539,7 @@ _Source: OW Hammer of the Emperor, p. 124_
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | DH1 Ascension | 148 | official | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Very Rare |
 
 ### Description
 
@@ -547,11 +549,16 @@ These rare and specialised shells (whose use is often limited to the upper echel
 
 _Source: DH1 Ascension, p. 148_
 
+Same text in: RT Legends of the Expanse (2-9-18) p. 90 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): for any shotgun.
+
 ## Exitus Hellfire Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | DH1 Ascension | 148 | official | Near Unique |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Near Unique |
 
 ### Description
 
@@ -560,6 +567,12 @@ _Source: DH1 Ascension, p. 148_
 The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict [Righteous Fury](../rules/attacks.md) on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality.
 
 _Source: DH1 Ascension, p. 149 (described under “Hellfire Round”)_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality. These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+
+_Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
@@ -572,6 +585,7 @@ _Source: DH1 Ascension, p. 149 (described under “Hellfire Round”)_
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | DH1 Ascension | 148 | official | Near Unique |
+| RT Legends of the Expanse (2-9-18) (as “Exitus Ammunition”) | 99 | fan | Near Unique |
 
 ### Description
 
@@ -581,11 +595,18 @@ All Exitus ammunition (including all special rounds) contain miniaturised cogita
 
 _Source: DH1 Ascension, p. 148 (described under “Exitus Ammunition”)_
 
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+All Exitus ammunition (including all special rounds) contain miniaturised cogitator targetingspirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to selfdestruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind. Used With: Exitus Pistol and Exitus Rifle
+
+_Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
+
 ## Exitus Shield-Breaker Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | DH1 Ascension | 148 | official | Unique |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Unique |
 
 ### Description
 
@@ -594,6 +615,12 @@ _Source: DH1 Ascension, p. 148 (described under “Exitus Ammunition”)_
 This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.
 
 _Source: DH1 Ascension, p. 149 (described under “Shield-breaker Round”)_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round. These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+
+_Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
@@ -606,6 +633,7 @@ _Source: DH1 Ascension, p. 149 (described under “Shield-breaker Round”)_
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | DH1 Ascension | 148 | official | Unique |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Unique |
 
 ### Description
 
@@ -614,6 +642,12 @@ _Source: DH1 Ascension, p. 149 (described under “Shield-breaker Round”)_
 The turbo-penetrator round is a hypervelocity, adamantinejacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait).
 
 _Source: DH1 Ascension, p. 149 (described under “Turbo-penetrator Round”)_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The turbo-penetrator round is a hypervelocity, adamantine jacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait). These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+
+_Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
@@ -890,6 +924,7 @@ _Source: BC Tome of Excess, p. 39_
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | OW Shield of Humanity | 130 | official | 3d10 X | 5 | [Concussive](../qualities/concussive-quality.md) (3), [Blast](../qualities/blast-quality.md) (8) | 3 kg | Common |
+| RT Legends of the Expanse (2-9-18) (as “Heavy Frag Shell (Mortar)”) | 126 | fan | 3d10 X | – | [Blast](../qualities/blast-quality.md) (8), [Concussive](../qualities/concussive-quality.md) | — | — |
 
 ### Description
 
@@ -898,6 +933,8 @@ _Source: BC Tome of Excess, p. 39_
 The standard shell of the heavy mortar, the heavy frag shell lacks the punch of the bigger Earthshaker shell, but covers a much wider area than the standard frag shells used by regular mortars.
 
 _Source: OW Shield of Humanity, p. 130_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 128 (fan).
 
 ### Category notes
 
@@ -908,6 +945,7 @@ _Source: OW Shield of Humanity, p. 130_
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | OW Shield of Humanity | 130 | official | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | 3 kg | Rare |
+| RT Legends of the Expanse (2-9-18) (as “Heavy Minefield Shell (Mortar)”) | 126 | fan | 2d10 X | 1 | [Blast](../qualities/blast-quality.md) (1) | — | — |
 
 ### Description
 
@@ -916,6 +954,8 @@ _Source: OW Shield of Humanity, p. 130_
 Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.
 
 _Source: OW Shield of Humanity, p. 130_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 128 (fan).
 
 ### Category notes
 
@@ -1024,6 +1064,7 @@ _Source: RT Hostile Acquisitions, p. 61_
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | OW Shield of Humanity | 130 | official | 2d10+4 E | 2 | [Blast](../qualities/blast-quality.md) (8), [Flame](../qualities/flame-quality.md) | 3 kg | Rare |
+| RT Legends of the Expanse (2-9-18) (as “Infernus Mortar Shell (Mortar)”) | 126 | fan | 2d10+4 E | 2 | [Blast](../qualities/blast-quality.md) (8), [Flame](../qualities/flame-quality.md) | — | — |
 
 ### Description
 
@@ -1032,6 +1073,8 @@ _Source: RT Hostile Acquisitions, p. 61_
 Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.
 
 _Source: OW Shield of Humanity, p. 130_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 129 (fan).
 
 ### Category notes
 
@@ -1080,6 +1123,7 @@ _Source: DW Living Errata v1.1, p. 3_
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | [Blast](../qualities/blast-quality.md) (15+1d10), [Concussive](../qualities/concussive-quality.md) (5) | 4000 kg | Rare |
+| RT Legends of the Expanse (2-9-18) | 126 | fan | 4d10+12 X | 12 | [Blast](../qualities/blast-quality.md) (15+1d10), [Concussive](../qualities/concussive-quality.md) | — | — |
 
 ### Description
 
@@ -1088,6 +1132,8 @@ _Source: DW Living Errata v1.1, p. 3_
 Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.
 
 _Source: OW Shield of Humanity, p. 130_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 129 (fan).
 
 ### Category notes
 
@@ -1606,6 +1652,7 @@ _Source: RT Hostile Acquisitions, p. 62_
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | OW Shield of Humanity | 130 | official | 2d10+6 X | 10 | [Concussive](../qualities/concussive-quality.md) (2), [Blast](../qualities/blast-quality.md) (3) | 3 kg | Very Rare |
+| RT Legends of the Expanse (2-9-18) (as “Siege Shell (Mortar)”) | 126 | fan | 2d10+6 X | 10 | [Blast](../qualities/blast-quality.md) (3), [Concussive](../qualities/concussive-quality.md) | — | — |
 
 ### Description
 
@@ -1614,6 +1661,8 @@ _Source: RT Hostile Acquisitions, p. 62_
 A shell unique to the griffon, the siege shell contains a specialised fuse that detonates only after it has punctured the hard exterior of an enemy fortification or building. This makes the round excellent at destroying bunkers, but limits its use against standard targets. When fired at buildings or other fortifications the siege shell increases its Penetration to 20 and inflicts an extra 2d10 Damage.
 
 _Source: OW Shield of Humanity, p. 130_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 129 (fan).
 
 ### Category notes
 

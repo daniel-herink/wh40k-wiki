@@ -3,7 +3,7 @@ title: "Astropath Transcendent (RT)"
 slug: astropath-transcendent-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p51"
   - "rt/rt-corerulebook p52"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p34"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p35"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p2"
   - "rt/rt-errata-v-1-4-hq p5"
 ---
@@ -279,6 +282,115 @@ Rank 8, 30,000–34,999 xp.
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
 
 _Source: RT Core Rulebook, p. 50–52_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 3,000 | 3,500 |
+| Ballistic Skill | 3,000 | 3,500 |
+| Strength | 1,500 | 2,000 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 1,500 | 2,000 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 1,500 | 2,000 |
+| Willpower | 1,000 | 1,500 |
+| Fellowship | 3,000 | 3,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Chem-Use](../skills/chem-use-skill.md) +20 | 200 | Skill | Chem-Use +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) | 200 | Skill | — |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 200 | Skill | Forbidden Lore (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Heightened Senses (Any)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Marksman](../talents/marksman.md) | 500 | Talent | Any Skill +20 |
+| [Mastery](../talents/mastery.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Psychic Discipline](../talents/psychic-discipline.md) | 500 | Talent | — |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 35 |
+| [Warp Lock](../talents/warp-lock.md) | 500 | Talent | WP 50, Psy Rating. Strong Minded |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 200 | Skill | Forbidden Lore (Any) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Heightened Senses (Any)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Psy Rating 9](../talents/psy-rating.md) | 500 | Talent | Psy Rating 8 |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye Shot |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 500 | Talent | — |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 500 | Talent | WS 35, AG 35 |
+| [Speed Reading](../talents/speed-reading.md) | 500 | Talent | Literacy, Total Recall |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Gunslinger](../talents/gunslinger.md) | 500 | Talent | BS 40, Two-Weapon Wielder (Ballistic) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Psy Rating 10](../talents/psy-rating.md) | 500 | Talent | Psy Rating 9 |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 34–35_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Perception (x2)](../traits/unnatural-characteristic.md) | 1000 |
+| 11 | [Unnatural Willpower (x2)](../traits/unnatural-characteristic.md) | 3000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

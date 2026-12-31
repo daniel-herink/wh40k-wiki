@@ -1,0 +1,1314 @@
+{
+ "source_path": "Rogue Trader/Fan-Made/Legends of the Expanse (2-9-18).pdf",
+ "slug": "rt-legends-of-the-expanse-2-9-18",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 98,
+   "kind": "weapon-melee",
+   "title": "Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Wt",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Agni Pattern Power Maul (Low Power)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Wt": "0.75",
+      "Special": "Shocking",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Agni Pattern Power Maul (High Power)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 E",
+      "Pen": "4",
+      "Wt": "0.75",
+      "Special": "Power Field",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bakka-Pattern Power Ram",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10 I",
+      "Pen": "6",
+      "Wt": "25",
+      "Special": "Power Field, Unwieldy",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cyclopea-Pattern Power Maul",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10 I",
+      "Pen": "5",
+      "Wt": "8.5",
+      "Special": "Power Field, Unwieldy, Shocking, Special",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lathe Pattern Power Maul (Low Power)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10-1 I",
+      "Pen": "0",
+      "Wt": "0.5",
+      "Special": "Shocking",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lathe Pattern Power Maul (High Power)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "5",
+      "Wt": "0.5",
+      "Special": "Power Field",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Stakes",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+7 E",
+      "Pen": "5",
+      "Wt": "1",
+      "Special": "Power Field, Unbalanced, Sanctified",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Neuro Gauntlet",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "8",
+      "Wt": "2.5",
+      "Special": "Tearing, Toxic",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 98,
+   "kind": "weapon-ranged",
+   "title": "Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Incinerator",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+11 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame, Sanctified",
+      "Wt": "65",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Autocannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/3/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "40",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Digital Explosive",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10 X",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (3)",
+      "Wt": "0.1",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Executor Pistol (Bolt)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+9 X",
+      "Pen": "5",
+      "Clip": "16",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "5.5",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Executor Pistol (Needle)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 R",
+      "Pen": "3",
+      "Clip": "16",
+      "Rld": "Full",
+      "Special": "Toxic",
+      "Wt": "–",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+2 I",
+      "Pen": "9",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "5",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Rifle",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 I",
+      "Pen": "9",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "9",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ius Automatic",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "11",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "1.7",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Laser",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "–/–/10",
+      "Dam": "3d10+3 E",
+      "Pen": "4",
+      "Clip": "100",
+      "Rld": "3 Full",
+      "Special": "–",
+      "Wt": "35",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Raffir Ringleader Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "0.25",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Raffir “Pax Factotem” Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+3 I",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "6.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Triplex Pattern Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "4.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Legi Pattern Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+9 I",
+      "Pen": "0",
+      "Clip": "14",
+      "Rld": "2 Full",
+      "Special": "Reliable, Scatter",
+      "Wt": "7",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 98,
+   "kind": "armour",
+   "title": "Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arbites Carapace Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "14",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hospitaller Carapace",
+      "Locations": "All",
+      "AP": "5",
+      "Wt": "20",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infiltrator Mask",
+      "Locations": "Head",
+      "AP": "3",
+      "Wt": "2",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infiltrator Suit",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2",
+      "Wt": "5",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Judge Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "16.5",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sanctified Carapace",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "18",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shield Robes",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sororitas Power Armour",
+      "Locations": "All",
+      "AP": "7",
+      "Wt": "35",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Verispex Armour",
+      "Locations": "Arms, Body",
+      "AP": "2",
+      "Wt": "5.5",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Verispex Helm",
+      "Locations": "Head",
+      "AP": "4",
+      "Wt": "2.5",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 98,
+   "kind": "weapon-melee",
+   "title": "Shields",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Wt",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Synford-Pattern Lockshield",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Wt": "4",
+      "Special": "Defensive",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Enforcer Riot Shield",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Wt": "1.5",
+      "Special": "Defensive, Primitive",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 99,
+   "kind": "gear",
+   "title": "Gear and Tools",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chaplet Ecclesiasticus",
+      "Wt": "1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cilice",
+      "Wt": "Var",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dialogous Staff",
+      "Wt": "4",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gene Printer",
+      "Wt": "15",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hospitaller Medicae Tools",
+      "Wt": "10",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Liber Heresius",
+      "Wt": "10",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Litanies of Faith",
+      "Wt": "10",
+      "Availability": "Uncommon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lock-Punch",
+      "Wt": "0.2",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Magnacles",
+      "Wt": "1.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Magnetic Harness",
+      "Wt": "10",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pinner",
+      "Wt": "5",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psyocculum",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rule of Sororitas",
+      "Wt": "5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sarissa",
+      "Wt": "2",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Teleportarium Beacon",
+      "Wt": "5",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vertical Spindle Set",
+      "Wt": "20",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Pickup",
+      "Wt": "0.01",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Privacy Field",
+      "Wt": "1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Witch Cage",
+      "Wt": "15",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 99,
+   "kind": "gear",
+   "title": "Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Executioner Shotgun Shells",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Ammunition",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Hellfire Rounds",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Shield-Breaker Rounds",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exitus Turbo-Penetrator Rounds",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "High Grade Promethium",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psybolt Ammunition",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psyflame Ammunition",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 99,
+   "kind": "gear",
+   "title": "Cybernetics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cranial Armour",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Enhanced Potentia Coil",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Karrikan Lock-Arm",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Landrian Revealer",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Malfian Dermaguise",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mechadendrite Stabilizers",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Perinetus-Pattern Servo-Harness",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Servo Claw",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 99,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Combi-Weapon Mounting",
+      "Wt": "Per Weapon",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Customization Kit",
+      "Wt": "0",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Devastating Heraldry",
+      "Wt": "4",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dipole Mag-Lock",
+      "Wt": "0.5",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Electromagnetic Enhancement",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extra Large Duplex Mag",
+      "Wt": "Base x1.5",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgun Variable Setting",
+      "Wt": "1",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Laud Hailer Attachment",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Precision Barrel",
+      "Wt": "2.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Field Emitter",
+      "Wt": "2",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shock Emitters",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Targeter",
+      "Wt": "1.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 99,
+   "kind": "gear",
+   "title": "Armour Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ecclesiarchal Overlay",
+      "Wt": "2",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hexagrammatic Wards",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Microfusion Power Supply",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 126,
+   "kind": "weapon-ranged",
+   "title": "Vehicle Weapons and Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Baneblade Cannon",
+      "Range": "750m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+15 X",
+      "Pen": "10",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Concussive, Reliable"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Battle Cannon",
+      "Range": "750m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "8",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Blast (10), Concussive, Reliable"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chem Cannon",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 E",
+      "Pen": "9",
+      "Clip": "100",
+      "Rld": "Full",
+      "Special": "Blast (1d5), Felling (1), Toxic, Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cyclops Demolition Charge",
+      "Range": "–",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 X",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (1d10+10), Concussive, Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Demolisher Cannon",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+20 X",
+      "Pen": "10",
+      "Clip": "2",
+      "Rld": "Full",
+      "Special": "Blast (10), Concussive"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Earthshaker Cannon",
+      "Range": "3500m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 X",
+      "Pen": "8",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Blast (20), Concussive, Inaccurate"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exterminator Cannon",
+      "Range": "500",
+      "RoF": "S/6/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "120",
+      "Rld": "2 Full",
+      "Special": "Reliable, Twin Linked"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fixed Rotary Power/Melta Cutters",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "3d10+20 R",
+      "Pen": "16",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Felling (1), Tearing, Unwieldy"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Griffon Heavy Mortar",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Reliable, Fires Ordinance"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Frag Shell (Mortar)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "3d10 X",
+      "Pen": "–",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Blast (8), Concussive"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Minefield Shell (Mortar)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10 X",
+      "Pen": "1",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (1)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellstrike Missile",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+7 X",
+      "Pen": "7",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Blast (5)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hunter-Killer Missiles",
+      "Range": "350m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+6 X",
+      "Pen": "6",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hydra Autocannons",
+      "Range": "1500m",
+      "RoF": "S/–/6",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "200",
+      "Rld": "4 Full",
+      "Special": "Reliable, Tearing, Twin-Linked"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Inferno Cannon",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+15 E",
+      "Pen": "8",
+      "Clip": "100",
+      "Rld": "–",
+      "Special": "Flame"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infernus Mortar Shell (Mortar)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+4 E",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (8), Flame"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Manticore Missile",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "4d10+12 X",
+      "Pen": "12",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Blast (15+1d10), Concussive"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multiple Rocket Launcher",
+      "Range": "4000m",
+      "RoF": "S/2/4",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "4",
+      "Rld": "–",
+      "Special": "Fires Ordinance"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Destroyer",
+      "Range": "180m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+12 E",
+      "Pen": "9",
+      "Clip": "50",
+      "Rld": "5 Full",
+      "Special": "Blast (2), Maximal, Overheats"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Siege Shell (Mortar)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+6 X",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (3), Concussive"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Storm Eagle Rocket (Manticore)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "6d10 X",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (10), Concussive"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sky Eagle Rocket (Manticore)",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "4d10+12 X",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Proven (4)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Tauros Grenade Launcher",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Fires Grenades"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vanquisher Cannon",
+      "Range": "900m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+5 X",
+      "Pen": "16",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Accurate"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volcano Cannon",
+      "Range": "3000m",
+      "RoF": "S/–/–",
+      "Dam": "10d10+20",
+      "Pen": "20",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (8), Felling (2), Overheats, Recharge"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

@@ -4,11 +4,12 @@ slug: tarantula-sentry-gun
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p144"
   - "ow/ow-shield-of-humanity p145"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p123"
 ---
 
 # Tarantula Sentry Gun
@@ -57,3 +58,20 @@ The rules here represent the more common Metalica-pattern Tarantula, however if 
 The Tarantula Sentry Gun comes from an ancient design lost to the vagaries of time. Found throughout the Imperium, the Tarantula is a short multi-legged turret that features two heavy weapons and no crew. Within the armoured shell of each Tarantula lies a simple logis engine capable of guarding defined areas and approach paths far more effectively than living sentries. Tarantulas never sleep, never waver in their duty and relentlessly hammer their targets until their ammunition bays run dry.
 
 _Source: OW Shield of Humanity, p. 144–145_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Rare
+- **Weapons:** Weapons are assumed to have a Preysense Sight and a Targeter.
+
+### Special rules in this book
+
+**Automated Logis Engine:** This weapon has a logis engine that has the follow statistics: Ballistic Skill 45, Agility 40, Perception 35, and Awareness +10.
+
+**Sentry:** Once put in a position and activated this vehicle will automatically target and attack any enemies that pass within it's sensor range. A successful [Tech-Use](../skills/tech-use-skill.md) test can assign more specific Targeting Parameters.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 123 (fan)_

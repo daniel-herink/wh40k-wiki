@@ -3,7 +3,7 @@ title: "Felling"
 slug: felling-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "bc/bc-core-rulebook p150"
   - "ow/ow-core-rulebook p170"
   - "dh2/dh2-core-rulebook p146"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p76"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p5"
 ---
 
@@ -36,6 +37,7 @@ Quality of: weapons.
 | BC Core Rulebook | 150 | official |
 | OW Core Rulebook | 170 | official |
 | DH2 Core Rulebook | 146 | official |
+| RT Legends of the Expanse (2-9-18) | 76 | fan |
 
 ## Rules text
 
@@ -45,7 +47,7 @@ Designed to puncture and to mangle, this weapon is capable of toppling even the 
 
 _Source: DH1 Daemon Hunter, p. 67_
 
-Same text in: RT The Soul Reaver, p. 109.
+Same text in: RT The Soul Reaver, p. 109; RT Legends of the Expanse (2-9-18), p. 76 (fan).
 
 ### Rogue Trader – Tau Character Guide
 

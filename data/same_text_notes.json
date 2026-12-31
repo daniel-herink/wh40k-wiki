@@ -1,0 +1,19 @@
+{
+ "_comment": "A book whose text is listed as \"Same text in\" but changes a rule: book -> {name in the book: what differs}. Checked by hand.",
+ "rt-legends-of-the-expanse-2-9-18": {
+  "Servo Claw": "1d10+12 Damage, not 1d10+10; Strength 60, not 50; needs Mechadendrite Use (Utility), not (Manipulator).",
+  "Perinetus-Pattern Servo-Harness": "needs Mechadendrite Use (Weapon) and (Utility), not (Manipulator) and (Utility).",
+  "Enhanced Potentia Coil": "the benefit for an Integrated Weapon is left out.",
+  "Executioner Shotgun Shells": "for any shotgun.",
+  "Witch Cage": "the –40 penalty applies to all Willpower and Willpower based Tests, not to Invocation Tests.",
+  "Astartes Incinerator": "the damage also ignores any Toughness Bonus granted by the Daemonic Trait.",
+  "Chem Cannon": "the cloud has Felling (1) and Toxic, not Crippling (2), Felling (2) and Toxic (4); a character in it “begins to suffocate”, without the Only War condition.",
+  "Triplex Pattern Lasgun": "burst mode gives Felling (1), not Felling (4).",
+  "Volcano Cannon": "destroys anything “with a Size of Hulking or below”, not with a Size Trait of 5 or below.",
+  "Flame Weapon Expert": "Flame weapons also gain the Proven (4) Quality.",
+  "Hammer Blow": "Concussive, not Concussive (2).",
+  "Street Fighting": "adds half the Weapon Skill Bonus, not all of it.",
+  "Eye of Vengeance": "costs a Fate Point, not an Infamy Point.",
+  "Never Die": "costs a Fate Point, not an Infamy Point."
+ }
+}

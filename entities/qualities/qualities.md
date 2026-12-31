@@ -3,7 +3,7 @@ title: Weapon and armour qualities
 slug: qualities
 type: index
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -19,6 +19,7 @@ sources:
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-ascension"
   - "ow/ow-aces-and-eagles"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-twilight-crusade"
@@ -61,7 +62,7 @@ The words in the Special column of a weapon. A number in brackets, as in Blast (
 | [Balanced](balanced-quality.md) | DH1, RT, DW, BC, OW, DH2 |
 | [Blast](blast-quality.md) | DH1, RT, DW, BC, OW, DH2 |
 | [Cleansing Fire](cleansing-fire-quality.md) | RT |
-| [Concussive](concussive-quality.md) | DW, BC, OW, DH2 |
+| [Concussive](concussive-quality.md) | RT, DW, BC, OW, DH2 |
 | [Corrosive](corrosive-quality.md) | BC, OW, DH2 |
 | [Crippling](crippling-quality.md) | RT, BC, OW, DH2 |
 | [Customised](customised-quality.md) | RT |

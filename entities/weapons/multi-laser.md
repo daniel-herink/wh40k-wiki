@@ -3,7 +3,7 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "rt/rt-the-fringe-is-yours p95"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["M41 Multi-laser", "M41 Multilaser"]
 ---
@@ -33,6 +34,7 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/5 | 2d10+10E | 2 | — | — | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | — | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 100 | 3 Full | – | 35 kg | — | Very Rare |
 
 ### Description
 
@@ -49,6 +51,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 174_
 A rapid-firing heavy laser weapon that can bring a tear to the eye of even the most hardened of black irish lepers.
 
 _Source: RT The Fringe is Yours, p. 97 (fan)_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Often found mounted on vehicles as a counter to infantry and light vehicles, the multilaser is a multi-barrelled gatling laser with an impressive rate of fire. However, its blasts lack the penetration of the lascannon, making it less effective against heavy armour.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 80 (fan)_
 
 ### Table notes
 

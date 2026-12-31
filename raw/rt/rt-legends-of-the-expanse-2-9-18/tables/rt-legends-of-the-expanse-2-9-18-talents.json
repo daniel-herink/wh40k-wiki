@@ -1,0 +1,773 @@
+{
+ "slug": "rt-legends-of-the-expanse-2-9-18",
+ "talents": [
+  {
+   "name": "A Leaf on the Wind",
+   "page": 61,
+   "text": [
+    "Countless hours of practice have honed a truly remarkable skill with vehicle operations. The Void Master now adds an additional +10 to all Drive and Pilot checks, and is considered to be Trained at Master Level (+20) with all Drive and Pilot Skills. This means that the Void Master now treats all Pilot and Drive Skills as though they are at +30 before any other modifiers. They may also now re-roll any failed Pilot (Personal) tests."
+   ],
+   "prerequisites": "Drive (Ground Vehicle) +20, Drive (Skimmer/Hover) +20, Drive (Walker) +20, Pilot (Aeronautica) +20, Pilot (Personal) +20, Pilot (Spacecraft) +20"
+  },
+  {
+   "name": "Accrue Pain",
+   "page": 61,
+   "text": [
+    "The Dark Eldar's need for suffering grows and they grasp further and further afield to sate their vile hunger. The Dark Eldar adds five times the first digit of their corruption points in meters to the range at which they can gain pain tokens."
+   ],
+   "prerequisites": "Dark Eldar, Siphon Pain"
+  },
+  {
+   "name": "Adaptable Assault",
+   "page": 61,
+   "text": [
+    "The Tau has learned how to drill and teach the operation of weapons to their fellows with such reliable results that they can rapidly instruct those who have no experience in operating with them. As a full round action the Tau may spend a Fate Point to confer the Fire Caste Weapon Training Talent to a number of allies (including themselves) equal to their fellowship bonus for the duration of the encounter. If the character already has the Fire Caste Weapon Training Talent they instead gain a +5 bonus to all tests to utilize those weapons."
+   ],
+   "prerequisites": "Tau"
+  },
+  {
+   "name": "Additional Pilot Mastery (x3)",
+   "page": 61,
+   "text": [
+    "This talent may be taken up to three times. Each time it is taken, the Void Master selects an additional Mastery aspect from the Void-Master Special Ability list located on page 72 of the Rogue Trader Core Rulebook."
+   ],
+   "prerequisites": "Void Master"
+  },
+  {
+   "name": "Additional Reaction (X)",
+   "page": 61,
+   "text": [
+    "The Assassin has perfected their skill in avoiding dangers to complete the goal of",
+    "removing a target. The Assassin gains an additional reaction per round equal to the number in parentheses. This reaction is in addition to the standard reaction per round, Step Aside, and Wall of Steel and can be used to either Parry or Dodge."
+   ],
+   "prerequisites": "Assassin, Additional Reaction (X-1)"
+  },
+  {
+   "name": "All O Da Dakka",
+   "page": 61,
+   "text": [
+    "The Ork has practiced with the many practical and impractical weapons in the Ork arsenal, and has learned the intricacies of their operation. The Ork is considered to be proficient with all Ork Weapons."
+   ],
+   "prerequisites": "Ork, Exotic Weapon Training (Any Ork) x5"
+  },
+  {
+   "name": "Astounding Leader",
+   "page": 61,
+   "text": [
+    "The Rogue Trader has learned how to direct an astounding number of subordinates in a coherent and productive manner, a feat not to be taken lightly. The Rogue Trader may now use the Exceptional Leader Special Ability a number of times per round equal to one-half their unmodified Fellowship Bonus."
+   ],
+   "prerequisites": "Rogue Trader"
+  },
+  {
+   "name": "Armour Monger",
+   "page": 62,
+   "text": [
+    "The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, the Explorer can learn to enhance these protections, or use them in their optimum fashion. The Explorer increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Explorer."
+   ],
+   "prerequisites": "Intelligence 35, Tech-Use, Trade (Armourer)"
+  },
+  {
+   "name": "Aura of Faith",
+   "page": 62,
+   "text": [
+    "Daemonic entities reel from the Missionary, their daemonic powers cleansed in their presence. Any Daemon within a radius equal to the Missionary's Willpower Bonus in meters suffers 1d5 damage if it fails a Warp Instability Test plus an additional 1d5 damage per degree of failure. This damage is not affected by armour or Toughness Bonus."
+   ],
+   "prerequisites": "Missionary"
+  },
+  {
+   "name": "Biggest 'n Baddest",
+   "page": 62,
+   "text": [
+    "The Ork has become even tougher and more resilient than almost any other creature in the galaxy. The Ork subtracts their unmodified",
+    "toughness bonus from the critical effects table. This in effect gives them an additional number of levels of critical damage equal to their unmodified Toughness bonus. Ex: An Ork with an Unmodified Toughness Bonus of 7 would move the effects of a -1 Critical Effect to a -8 Critical Effect, and a -10 Critical Effect to a -17. The additional critical levels granted to not have any penalties associated with them."
+   ],
+   "prerequisites": "Ork, Da 'Ardest Eva"
+  },
+  {
+   "name": "Blade Dancer",
+   "page": 62,
+   "text": [
+    "The character has mastered the difficult ability to wield a blade or other melee weapon in either hand, making expert simultaneous attacks as they weave a deadly pattern of steel. When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0."
+   ],
+   "prerequisites": "Weapon Skill 40, Two Weapon Wielder (Melee)"
+  },
+  {
+   "name": "Blessed Bolt Weapons",
+   "page": 62,
+   "text": [
+    "The Adepta Sororitas has become so proficient with the often preferred Bolt Weapons of the order that they have begun to ring with the blessings of the Emperor. The character now adds their unmodified Willpower Bonus to the Damage and Pen of all Bolt Weapons."
+   ],
+   "prerequisites": "Adepta Sororitas"
+  },
+  {
+   "name": "Blessed Bolts",
+   "page": 62,
+   "text": [
+    "The Explorer's faith in both the God-Emperor of Mankind and his trusted weapon causes Psybolt ammunition to burn even brighter. The Explorer is treated as having a Psy Rating of 3 when using weapons loaded with Psybolt Ammunition."
+   ],
+   "prerequisites": "Bolt Weapon Training (Any)"
+  },
+  {
+   "name": "Bulwark Mastery",
+   "page": 62,
+   "text": [
+    "The Arbitrator has become so skilled in the art of protecting themselves with their shield that they can use even smaller variants of shield to the same effect as large. The Arbitrator now adds the AP provided by a shield to all locations regardless of what size the shield may be."
+   ],
+   "prerequisites": "Arbitrator"
+  },
+  {
+   "name": "Burning Light of the Astronomican",
+   "page": 63,
+   "text": [
+    "The Navigator has become incredibly adept at locating the Astronomicon, and gains a +20 to all tests to Locate the Astronomicon (See page 184 of the Rogue Trader Core Rulebook.)"
+   ],
+   "prerequisites": "Navigator"
+  },
+  {
+   "name": "Cold Hearted",
+   "page": 63,
+   "text": [
+    "Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and Charm Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point. If the Explorer possesses the Chem Geld talent, they instead gain the benefits of the difficulty increase to any skill with the Interaction descriptor, not just charm."
+   ],
+   "prerequisites": "None"
+  },
+  {
+   "name": "Commerce Savant",
+   "page": 63,
+   "text": [
+    "The Seneschal now adds an additional bonus degrees of success on any successful Commerce, Inquiry, or Evaluate test. This stacks with the Seeker of Lore ability for a total of two bonus degrees of success to these skills."
+   ],
+   "prerequisites": "Seneschal"
+  },
+  {
+   "name": "Common Lore Mastery",
+   "page": 63,
+   "text": [
+    "The Seneschal is treated as though they have all Common Lore Skills at the Mastered (+20) level."
+   ],
+   "prerequisites": "Seneschal, Common Lore (Any 3), Total Recall"
+  },
+  {
+   "name": "Constant Training",
+   "page": 63,
+   "text": [
+    "The Tau has learned how to best direct the skills of their team. As a full round action the Tau may spend a Fate Point to confer the benefits of any Tau Talent to a number of allies equal to their Fellowship Bonus for the duration of the encounter."
+   ],
+   "prerequisites": "Tau"
+  },
+  {
+   "name": "Crime Scene Investigator",
+   "page": 63,
+   "text": [
+    "The Arbitrator has witnessed so many crime scenes that they begin to quickly identify important elements of any scene. The Arbitrator may make an Intelligence Test in place of any skill Test with the Investigation skill descriptor."
+   ],
+   "prerequisites": "Arbitrator, Any Investigation Skill +20 (x5)"
+  },
+  {
+   "name": "Da 'Ardest Eva",
+   "page": 63,
+   "text": [
+    "The Ork's resilience has become legendary even amongst their own kind and they are able to stand until completely decimated. The Ork also becomes immune to the effects of Critical Hits that do not cause death. While tougher than most creatures in the galaxy they still fall to critical effects that cause death."
+   ],
+   "prerequisites": "Ork, 'Ard, Dead 'Ard, Too 'Ard to Care"
+  },
+  {
+   "name": "Da Orkier Da Originz...",
+   "page": 63,
+   "text": [
+    "The Ork has embraced their origins, be they the Klan or their Know Wotz. They gain the Peer and Good Reputation Talents for their Klan, and treat the skills they gained from the Klan and Know Wotz are treated as being at Trained (+20)."
+   ],
+   "prerequisites": "Ork"
+  },
+  {
+   "name": "Dark Eldar Weapon Mastery",
+   "page": 64,
+   "text": [
+    "The Dark Eldar has trained with such a wide variety of exotic Dar Eldar weapons that they have learned the fundamentals of their operation. The Dark Eldar is considered proficient with all Dark Eldar Weapons."
+   ],
+   "prerequisites": "Dark Eldar, Exotic Weapon Training (Any Dark Eldar) x5"
+  },
+  {
+   "name": "Deadly Beak",
+   "page": 64,
+   "text": [
+    "The Kroot has spent much time perfecting the assault with their naturally sharp beak, and has honed it to deadly effect. They now treats their beak as an Improved Natural Weapon with the following profile: 1d10+SB, Pen 2"
+   ],
+   "prerequisites": "Kroot"
+  },
+  {
+   "name": "Death Dealer",
+   "page": 64,
+   "text": [
+    "The Explorer can place his hits where they inflict maximum harm, such as gaps or joints in armour. When the character’s attack in that combat type inflicts Critical damage, he adds his unmodified Perception bonus to the damage result."
+   ],
+   "prerequisites": "Weapon Skill 45, Ballistic Skill 45"
+  },
+  {
+   "name": "Deflect Shot",
+   "page": 64,
+   "text": [
+    "The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon, they add their Weapon Skill Bonus to their Armour Points on all locations (even unarmoured locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons. This bonus armor does not apply to Blast weapons."
+   ],
+   "prerequisites": "Agility 50"
+  },
+  {
+   "name": "Deny the Witch",
+   "page": 64,
+   "text": [
+    "The Explorer draws on his faith and mental fortitude to act as his shield against those tainted by the Warp. The character may use his Willpower characteristic when making an Evasion Reaction against ranged or melee attacks against him made with psychic powers. When successfully evading an attack with an area of effect, the character does not move but instead is simply unaffected by the psychic power."
+   ],
+   "prerequisites": "Willpower 35"
+  },
+  {
+   "name": "Devastating Weapon Mastery",
+   "page": 64,
+   "text": [
+    "The Arch Militant's mastery of their chosen weapons becomes so devastating that few can stand in their way. The Arch Militant now adds an additional +10 to hit, +2 to damage, and +2 initiative when wielding any weapon with which they have the Weapon Master Special Ability. These benefits stack with those provided by Weapon Master."
+   ],
+   "prerequisites": "Arch-Militant"
+  },
+  {
+   "name": "Distant Pain",
+   "page": 64,
+   "text": [
+    "The Dark Eldar's need for suffering grows and they grasp still further afield to sate their vile hunger. The Dark Eldar adds ten times the first digit of their corruption points in meters to the range at which they can get pain tokens."
+   ],
+   "prerequisites": "Dark Eldar, Accrue Pain"
+  },
+  {
+   "name": "Drill Instruction",
+   "page": 65,
+   "text": [
+    "The Arch-Militant bellows instructions about the use of weaponry to those around him, giving a crash course in their use. The character chooses a single weapon training skill that he has and makes a Challenging (+0) Command Test. If successful, anyone under his command or who chooses to obey (including other Explorers) are treated as if they too have that weapon training talent until the end of the encounter or until this talent is used again."
+   ],
+   "prerequisites": "Arch-Militant"
+  },
+  {
+   "name": "Embracing the Order",
+   "page": 65,
+   "text": [
+    "While there are many orders within the Adepta Sororitas, there are those who embody the skills that their order traditionally follows. When taking this talent, choose one skill descriptor (Crafting, Exploration, Interaction, Investigation, Movement, or Operator). The Sororitas gains a +10 bonus to all skills from the group of their choice, reflecting their superior training and use of these skills."
+   ],
+   "prerequisites": "Adepta Sororitas, Skill from related descriptor group +20 (x4)"
+  },
+  {
+   "name": "Emperor's Blessing",
+   "page": 65,
+   "text": [
+    "Only those Adepta Sororitas who have learned to channel the true power of that which protects humanity ever receive this potent blessing. Once per session, the Sororitas may treat a Faith Talent that has been activated by spending a Fate Point as though it were spent by Burning a Fate Point, with all the benefits that entails."
+   ],
+   "prerequisites": "Adepta Sororitas or Missionary, Pure Faith, Tests of Faith (1)"
+  },
+  {
+   "name": "Encompassing Hatred",
+   "page": 65,
+   "text": [
+    "Bringing down their wrath so strongly on some enemies has led them to understand all available means of dealing with a particular group of foes. The character now adds the bonus from hatred to all tests versus the foe of their choice, including Ballistic Skill and Skill Tests involving these foes, representing an all encompassing knowledge of how best to deal with them. This bonus also applies to allies if using the Litany of Hate talent."
+   ],
+   "prerequisites": "Adepta Sororitas, Hatred (Any) (x3)"
+  },
+  {
+   "name": "Eye of Vengeance",
+   "page": 65,
+   "text": [
+    "The character can focus their intent on where it is likely to do most damage to their enemy and then strike them down with a single shot. Before making a ranged Standard Attack Action, the character may spend a Fate Point. If he does so, his attack deals +X Damage and gains +X Pen, where X equals the number of Degrees of Success scored on the attack roll."
+   ],
+   "prerequisites": "Ballistic Skill 50"
+  },
+  {
+   "name": "Exotic Weapon Mastery",
+   "page": 65,
+   "text": [
+    "Having become familiar with the various Exotic weapons of the Koronus Expanse, the Arch Militant is now treated as proficient in all Exotic Weaponry, and can use it without penalty."
+   ],
+   "prerequisites": "Arch-Militant, Exotic Weapon Training (Any) (x4)"
+  },
+  {
+   "name": "Firing Solutions",
+   "page": 65,
+   "text": [
+    "The Arch-Militant has become incredibly adept at the art of precision fire and instructing others in their use. The Arch-Militant may reroll any failed Ballistic Skill Test once per round, or may grant any other Explorer a re-roll on a Ballistic Skill Test once per round."
+   ],
+   "prerequisites": "Arch-Militant"
+  },
+  {
+   "name": "Flame Weapon Expert",
+   "page": 65,
+   "text": [
+    "When wielding a Flame Weapon, the character knows exactly when to release the trigger to avoid jamming the weapon or when to push its functions in the glorious name of the God-Emperor. A Missionary with this talent may treat all Flame weapons as reliable and gain the Proven (4) Quality."
+   ],
+   "prerequisites": "Missionary, Flame Weapon Training (Universal)"
+  },
+  {
+   "name": "Flames of Faith",
+   "page": 66,
+   "text": [
+    "The Explorer's faith in both the God-Emperor of Mankind and his trusted weapon causes Psyflame ammunition to burn even brighter. The Explorer is treated as having a Psy Rating of 3 when using weapons loaded with Psyflame Ammunition."
+   ],
+   "prerequisites": "Missionary, Flame Weapon Training (Universal)"
+  },
+  {
+   "name": "Forbidden Lore Mastery",
+   "page": 66,
+   "text": [
+    "The Seneschal is treated as though they have all Forbidden Lore Skills at the Mastered (+20) level."
+   ],
+   "prerequisites": "Seneschal, Forbidden Lore (Any 3), Total Recall"
+  },
+  {
+   "name": "Furious Litanies",
+   "page": 66,
+   "text": [
+    "By inscribing powerful litanies and prayers onto weapons, the Missionary can instill the fervor of the Emperor into the weapons of their allies. The Missionary may grant the Sanctified trait to a number of weapons equal to their Willpower Bonus. Sanctified weapons ignore the toughness bonus granted by the Daemonic trait. If the weapon already possesses the Sanctified Trait or is treated as having it, the weapon instead gains the Felling quality against any creature with the Daemonic trait. This lasts for one day or until the Missionary grants the benefit to a different weapon."
+   ],
+   "prerequisites": "Missionary"
+  },
+  {
+   "name": "Hammer Blow",
+   "page": 66,
+   "text": [
+    "The character strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the character uses an All Out Attack manoeuvre to make a single melee attack, they may add half their Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Concussive Special Quality to represent the shocking force of the blow’s impact."
+   ],
+   "prerequisites": "Crushing Blow"
+  },
+  {
+   "name": "Holy Purging",
+   "page": 66,
+   "text": [
+    "When wielding a Flame Weapon, the character knows how to infuse the very spirit of their faith into cleansing fire. Any Flame Weapon wielded by the Missionary gains additional Damage and Pen equal to the",
+    "Missionary's Willpower Bonus, and treats all Flame Weapons as though they were Sanctified. Sanctified weapons ignore toughness bonus granted by the Daemonic trait."
+   ],
+   "prerequisites": "Missionary, Flame Weapon Training (Universal)"
+  },
+  {
+   "name": "Intellectualization",
+   "page": 66,
+   "text": [
+    "The Arbitrator has memorized such a large number of regulations, statues, and information that they have become skilled at rationalizing words, text, and undesirable situations and stripping them of their power over themselves. If called to make a Test against Fear, Insanity or Corruption, the character may re-roll any failed Willpower Tests substituting his Intelligence for Willpower on the re-roll."
+   ],
+   "prerequisites": "Arbitrator"
+  },
+  {
+   "name": "Interaction Mastery",
+   "page": 66,
+   "text": [
+    "The Rogue Trader has become incredibly adept at interacting with others and getting what they want from them. The Rogue Trader now treats all skills with the Interaction descriptor as being Mastered (+20)."
+   ],
+   "prerequisites": "Rogue Trader, Interaction Skills +20 (Any 3)"
+  },
+  {
+   "name": "Investigation Mastery",
+   "page": 67,
+   "text": [
+    "The Rogue Trader has refined their abilities to uncover the truth as they have traversed the expanse and grown quite adept at uncovering it. The Rogue Trader now treats all skills with the Investigation descriptor as being Mastered (+20)."
+   ],
+   "prerequisites": "Rogue Trader, Investigation Skills +20 (Any 3)"
+  },
+  {
+   "name": "Killing Strike",
+   "page": 67,
+   "text": [
+    "Certain Explorers are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, an Explorer may spend a Fate Point (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge."
+   ],
+   "prerequisites": "Weapon Skill 50"
+  },
+  {
+   "name": "Land Vehicle Operation Mastery",
+   "page": 67,
+   "text": [
+    "This talent represents a true mastery of vehicle operation. The Void Master may now re-roll all tests associated with operating land vehicles. This extends to all Drive (Ag) Skill Tests."
+   ],
+   "prerequisites": "Additional Pilot Mastery"
+  },
+  {
+   "name": "Land Vehicle Systems Mastery",
+   "page": 67,
+   "text": [
+    "This talent allows the Void Master to re-roll",
+    "all Gunnery and Augury checks that involve vehicle mounted or integrated systems."
+   ],
+   "prerequisites": "Land Vehicle Operation Mastery"
+  },
+  {
+   "name": "Leaping Dash",
+   "page": 67,
+   "text": [
+    "The Kroot may now utilize the Kroot Leap talent in spaces where there is not sufficient overhead space by leaping off of walls or other obstructions. They may also land in the same square as an enemy with a successful Acrobatics Test."
+   ],
+   "prerequisites": "Kroot, Kroot Leap, Strength 45+, Agility 45+"
+  },
+  {
+   "name": "Legendary Leader",
+   "page": 67,
+   "text": [
+    "Able to bring order to even the most chaotic of voidships, the Rogue Trader has become a paragon of efficiency and direction. The Rogue Trader may now utilize the Exceptional Leader a number of times per round equal to their Fellowship Bonus."
+   ],
+   "prerequisites": "Rogue Trader, Masterful Leader"
+  },
+  {
+   "name": "Lore Savant",
+   "page": 67,
+   "text": [
+    "The Seneschal gains a +10 bonus to the Ciphers, Commerce, Common Lore, Evaluate, Forbidden Lore, Inquiry, Lore, Logic, and Scholastic Lore skills. In the even that a skill has multiple specializations (in particular the Ciphers or Lore skills), this bonus applies to all specializations."
+   ],
+   "prerequisites": "Seneschal"
+  },
+  {
+   "name": "Luminen Barrier",
+   "page": 68,
+   "text": [
+    "Much like the celebrated Electro-Priests, the Explorator can draw upon all of his power to create a shimmering barrier of pure energy, one capable of deflecting any attack. As a Full Action, the player can activate a Luminen Barrier which remains active for a number of Rounds equal to the Explorators’s base Willpower Bonus. The barrier has a Rating equal to the Explorators’s base Willpower Characteristic. As long as the barrier is active, the Explorator can attempt to stop incoming Ranged and Melee attacks by rolling a 1d100 and comparing it to the barrier’s Rating. If the roll is equal to or under the Rating, the attack is stopped completely. If the roll is over the Rating, the attack penetrates the barrier and causes Damage as normal. This roll is made before reductions for Armour and Toughness Bonus. If the 1d100 roll ever results in a 01-05, the barrier stops the attack, but is overloaded in the process. It instantly collapses, and the Explorator must pass a Challenging (+0) Toughness Test or gain 1 level of Fatigue. An Explorator can use Luminen Barrier a number of times equal to his Willpower Bonus every 24 hours; however, upon the second activation of the ability within 24 hours, and upon each subsequent activation in that time, he gains 1 level of Fatigue."
+   ],
+   "prerequisites": "Luminen Shield, Electoo Inductors, Potentia Coil."
+  },
+  {
+   "name": "Luminen Flare",
+   "page": 68,
+   "text": [
+    "The Explorator has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Explorator’s Willpower Bonus. This counts as a Half Action, and each time the Explorator uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue."
+   ],
+   "prerequisites": "Luminen Blast, Mechanicus Implants"
+  },
+  {
+   "name": "Luminen Shield",
+   "page": 68,
+   "text": [
+    "Focusing his energy in all directions at once, the Explorator is capable of creating a hazy",
+    "field of static, strong enough to turn aside incoming blows and stop weapons fire in its tracks. As a Full Action, he may activate a Luminen Shield which remains active for a number of Rounds equal to the Explorator’s base Willpower Bonus. The shield has a rating equal to the half the Explorator's Willpower Characteristic, rounded up (e.g. an Explorator with a Willpower of 43 would have a Luminen Shield with a Rating of 22). As long as the shield is active, the Explorator may attempt to stop incoming Ranged and Melee attacks by rolling a 1d100 and comparing it to the shield’s Rating. If the roll is equal to or under the Rating, the attack is stopped completely. If the roll is over the Rating, the attack penetrates the shield and causes Damage as normal. This roll is made before reductions for Toughness/Armour. If the 1d100 roll ever results in a 01-04, the shield stops the attack, but is overloaded in the process. It instantly collapses, and the Explorator must pass a Challenging (+0) Toughness Test or gain 1 level of Fatigue. An Explorator can use Luminen Shield a number of times equal to his Willpower Bonus every 24 hours; however, upon the second activation of the ability within 24 hours, and upon each subsequent activation in that time, he gains 1 level of Fatigue."
+   ],
+   "prerequisites": "Mechanicus Implants"
+  },
+  {
+   "name": "Luminen Surge",
+   "page": 69,
+   "text": [
+    "The Explorator is able to channel even more power through his hands, sheathing them in a glowing torrent of power that can rend armour and bone alike. He must touch his enemy for this ability to work. In combat, he must either make a successful Challenging (+0) Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Surge deals 2d10+3 points of Energy Damage. This counts as a Half Action, and each time the Explorator uses this Talent, he must pass a Challenging (+0) Toughness Test or gain a level of Fatigue."
+   ],
+   "prerequisites": "Luminen Shock, Mechanicus Implants"
+  },
+  {
+   "name": "Master of Blades",
+   "page": 69,
+   "text": [
+    "The Assassin has trained with bladed implements for so long that they have become an extension of their arms. The Assassin may now re-roll any weapon skill test with any bladed weapon, successful or not. They may select which roll is the one used."
+   ],
+   "prerequisites": "Assassin, Blademaster"
+  },
+  {
+   "name": "Master of Death",
+   "page": 69,
+   "text": [
+    "The Assassin has perfected the art of death with weapons of both close range and long. The Assassin gains the benefit of the Deliverer of Death Special Ability with all weapons."
+   ],
+   "prerequisites": "Assassin"
+  },
+  {
+   "name": "Masterful Leader",
+   "page": 69,
+   "text": [
+    "So adept has the Rogue Trader become at leading and directing their fellows that they can coax even more out of their crew. Whenever the Rogue Trader utilizes the Exceptional Leader Special Ability (See page 72 of the Rogue Trader Core Rulebook), they grant a +20 bonus instead of the normal +10"
+   ],
+   "prerequisites": "Rogue Trader"
+  },
+  {
+   "name": "Mastery",
+   "page": 69,
+   "text": [
+    "The character has become a consummate master of a single Skill and can perform feats with it that would baffle lesser men. The character may spend a Fate Point to automatically pass a Skill Test with his chosen Skill (which must be at +20), provided the final modifier to his Skill Test is 0 or better. In addition to simply passing the Test, the",
+    "character will pass it by a number of Degrees of Success equal to it's associated Characteristic Bonus. This Talent may be taken more than once, each time for a different Skill."
+   ],
+   "prerequisites": "Any Skill +20"
+  },
+  {
+   "name": "Material Emergence",
+   "page": 69,
+   "text": [
+    "The Navigator has learned to locate with incredible accuracy the points that connect the Immaterium back to real space. The Navigator now treats the Perception test to leave the Warp (See page 186 of the Rogue Trader Core Rulebook) as a Challenging (+0) instead of a Hard (-20) test."
+   ],
+   "prerequisites": "Navigator"
+  },
+  {
+   "name": "Meditative Frenzy",
+   "page": 69,
+   "text": [
+    "So practiced is the character in the art of fury and destruction that is has become a natural state for them. The character no longer suffers a -20 to Ballistic Skills and Willpower Tests. So focused is their fury that they are able to act more freely under it's influence, and as such are no longer required to move closer to their target or utilize the All-Out Attack action."
+   ],
+   "prerequisites": "Frenzy, Battle Rage, Willpower 45"
+  },
+  {
+   "name": "Mercenary's Avarice",
+   "page": 70,
+   "text": [
+    "The Kroot has fully devoted themselves to the payment and favors of their benefactor. They may now utilize Profit Factor in place of Willpower for any Willpower test they may be required to make. This does not allow them to replace Willpower for the purpose of utilizing skills."
+   ],
+   "prerequisites": "Kroot, Mercenary"
+  },
+  {
+   "name": "Miraculous Survival",
+   "page": 70,
+   "text": [
+    "The Explorer is not merely protected by their faith in the Emperor, it is clear to all that He has plans for them and they will not die until He ordains it. When the Explorer burns a Fate Point to avoid death, they stands up (or climbs their way out of the rubble, etc.) at the beginning of their next action completely unharmed in any way. They have full wounds, no fatigue and are cured of any critical effects that they had sustained, even if the damage was incurred before the event that would have caused their death."
+   ],
+   "prerequisites": "n/a"
+  },
+  {
+   "name": "Movement Mastery",
+   "page": 70,
+   "text": [
+    "The Assassin's movements have become a thing of almost unnatural grace with no movements wasted in the application of physicality. The Assassin gains a +10 bonus to all skills with the Movement descriptor."
+   ],
+   "prerequisites": "Assassin, Any Movement Skill +20 (x3)"
+  },
+  {
+   "name": "Navigating the Eddies",
+   "page": 70,
+   "text": [
+    "The Navigator has become skilled at perceiving the interaction between the material of a Voidship and the immaterial of the Empyrean. The Navigator gains a +20 bonus to the Steering the Vessel stage of Warp Travel (See page 184 of the Rogue Trader Core Rulebook). In addition, they become incredibly attuned to any possible incursions that may happen aboard the vessel. Add a +20 bonus to all rolls made during the Encounters in the Warp test (See page 185 of the Rogue Trader Core Rulebook)."
+   ],
+   "prerequisites": "Navigator"
+  },
+  {
+   "name": "Never Die",
+   "page": 70,
+   "text": [
+    "The character’s will or devotion to the Emperor can sustain him when his mortal body fails him. The character can spend one Fate Point to ignore the effects of injury, Fatigue, and Stunning for a single combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally."
+   ],
+   "prerequisites": "Toughness 50, Willpower 50"
+  },
+  {
+   "name": "Nymune Equilibrium",
+   "page": 70,
+   "text": [
+    "The Kroot's Nymune Organs have been utilized and exercised enough that they have grown accustomed to use. The Kroot may now utilize the Hyperactive Nymune Organ Talent indefinitely without fear of gaining Fatigue or needing a Toughness Test."
+   ],
+   "prerequisites": "Kroot, Hyperactive Nymune Organ"
+  },
+  {
+   "name": "Orky Enuf",
+   "page": 70,
+   "text": [
+    "The Ork has become used to the strange non-orky companions that they travel with, and has grown to respect their contributions in a fight. The Ork gains gains the full benefit of Mob Rule from their non-ork companions instead of half. They still do not gain a bonus from lesser orkoids such as Gretchins/Squigs."
+   ],
+   "prerequisites": "Ork, Mob Rule, Da Nekst Best Fing"
+  },
+  {
+   "name": "Peerless Marksmanship",
+   "page": 71,
+   "text": [
+    "The character has perfected the art of leading and adjusting for atmospheric conditions so frequently that it has become second nature. So great is the character's skill with firearms that they may now utilize the Called Shot special action as a half action. If wielding 2 weapons, they may perform a Called Shot with each."
+   ],
+   "prerequisites": "Deadeye Shot, Marksman, Sharpshooter, Ballistic Skill 40, Perception 40"
+  },
+  {
+   "name": "Perceiving the Currents",
+   "page": 71,
+   "text": [
+    "The Navigator has become incredibly adept at perceiving turbulence, strange phenomena, or storms that lie hidden in the Empyrean that will affect vessels as they travel through them. The Navigator gains a +20 bonus on the Perception Check made during the Charting the Course step of Warp Travel (See page 184 of the Rogue Trader Core Rulebook)."
+   ],
+   "prerequisites": "Navigator"
+  },
+  {
+   "name": "Persistent Pain (X)",
+   "page": 71,
+   "text": [
+    "The Dark Eldar has truly embraced their ability to gain power through pain, and so much so that they are able to push themselves further than other Dark Eldar purely with the memory of previous acts. The Dark Eldar begins each encounter with a number of pain tokens equal to the number of times this talent has been taken, noted by a number in place of the X."
+   ],
+   "prerequisites": "Dark Eldar, Any 5 Dark Eldar Talents"
+  },
+  {
+   "name": "Physiological Adaptation",
+   "page": 71,
+   "text": [
+    "The Kroot has come to learn how to utilize their skills while heavily encumbered by increasing their reliance on visual cues and practicing movement in armor. The Kroot now retains the Unnatural Perception and Fieldcraft Traits in armor with more than 3 AP."
+   ],
+   "prerequisites": "Kroot"
+  },
+  {
+   "name": "Preturnatural Speed",
+   "page": 71,
+   "text": [
+    "The character is a swift moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. The character may use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the character may use the Swift Attack and Lightning Attack Talents during a Charge."
+   ],
+   "prerequisites": "Weapon Skill 40, Agility 50"
+  },
+  {
+   "name": "Quantifying the Immaterial",
+   "page": 71,
+   "text": [
+    "The Navigator has become incredibly well at judging the time it will take to complete a Warp Jump. When making a Navigation (Warp) test to estimate duration (See page 183 of the Rogue Trader Core Rulebook) the Navigator adds a +20 bonus to their check, though the results remain secret."
+   ],
+   "prerequisites": "Navigator"
+  },
+  {
+   "name": "Reliable Assault",
+   "page": 71,
+   "text": [
+    "The Tau has further refined their abilities in weapon drills. They now confer a +5 bonus to those who do not have the Fire Caste Weapon Training Talent when utilizing the Adaptable Assault, and a +10 bonus to those who do have the Fire Caste Weapon Training Talent."
+   ],
+   "prerequisites": "Tau, Adaptable Assault"
+  },
+  {
+   "name": "Rite of Inspiration",
+   "page": 72,
+   "text": [
+    "This rite allows the missionary to make manifest the protections and inspirations of the Emperor and inspire those who serve with them. During Void Combat, the Missionary may take an extended action to restore Crew Morale. With a successful Challenging (+0) Charm or Command test, they restore an amount of Morale equal to their Fellowship Bonus. This may be done only once per instance of Morale Damage Suffered and cannot increase it above maximum, but may be performed multiple times. This may not heal cohesion damage suffered in a previous round. For example, if a ship took ten Crew Morale damage during a boarding action and the Missionary decided to Inspire the crew with the Rite of Inspiration and succeeded, they would restore an amount equal to their Fellowship Bonus. For the sake of example, we will assume this recovered five. On the next turn, they suffer 3 more crew morale damage, and the Missionary takes this action again, and again succeeds. He would only be able to restore 3 crew morale, as that is all that was taken this turn."
+   ],
+   "prerequisites": "Missionary"
+  },
+  {
+   "name": "Scholastic Lore Mastery",
+   "page": 72,
+   "text": [
+    "The Seneschal is treated as though they have all Scholastic Lore Skills at the Mastered (+20) level."
+   ],
+   "prerequisites": "Seneschal, Scholastic Lore (Any 3), Total Recall"
+  },
+  {
+   "name": "Shotgun Surgeon",
+   "page": 72,
+   "text": [
+    "Like many of their fellow Arbitrators, Arbitrators have a judicious amount of training with one of the signature weapons of their organization, the Shotgun. Far beyond the traditional training, the Arbitrator's skill with these weapons far outshines the basic instruction. As such, the Arbitrator now adds their Ballistic Skill Bonus (the tens place) to the Pen value of any shotgun they wield. In addition they may fire Executioner Rounds on any fire mode, not just single shot."
+   ],
+   "prerequisites": "Arbitrator, Mighty Shot, Hip Shooting"
+  },
+  {
+   "name": "Sidearm",
+   "page": 72,
+   "text": [
+    "Many Rogue Traders among the stars of the Koronus Expanse favour fighting with both",
+    "blade and pistol. When armed with a pistol in one hand and melee weapon in the other (both of which the character could normally use single-handed), the character reduces the penalty for Two-Weapon Fighting by 10 (so – 20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to 0."
+   ],
+   "prerequisites": "Weapon Skill 40, Ballistic Skill 40, Two Weapon Wielder (Ballistic, Melee)"
+  },
+  {
+   "name": "Speed Reading",
+   "page": 72,
+   "text": [
+    "Through years of practice the character has developed the ability read text at an astonishing rate. The character may make a Challenging (+0) Literacy Test to read text at the rate of 20 pages per minute, plus an additional 5 pages per minute per degree of success. The character automatically passes any Total Recall Tests required of him to recall the information within the book."
+   ],
+   "prerequisites": "Literacy, Total Recall"
+  },
+  {
+   "name": "Stalwart Defense",
+   "page": 73,
+   "text": [
+    "The Explorer stands immovable and indomitable, as if he were made of rock and iron against which foes break like water against a cliff. The Explorer may spend a Fate Point as a Full Action to adopt a Stalwart Defense. While adopting this condition, the Explorer may not move and may not Dodge. He may make a Parry reaction against all successful strikes against him, and all Damage he suffers is reduced by –2. Furthermore, the character’s enemies gain no benefits for outnumbering the Explorer in close combat. These effects last until the Explorer chooses to end his Stalwart Defense or until he is rendered incapable of fighting."
+   ],
+   "prerequisites": "Weapon Skill 50, Fearless"
+  },
+  {
+   "name": "Storm of Iron",
+   "page": 73,
+   "text": [
+    "When facing massed enemies on the battlefield, the character lays down a storm of firepower that even the most foolhardy cannot push through. When the character deals Damage to a target with a semi-auto burst or a full-auto burst, the character may allocate his extra hits to any other target within five metres, instead of the usual two metres."
+   ],
+   "prerequisites": "Ballistic Skill 45"
+  },
+  {
+   "name": "Street Fighting",
+   "page": 73,
+   "text": [
+    "The character is adept in close and dirty fighting, favouring small weapons or even his bare hands to take down his foes. When armed with a knife (powered, chain or otherwise), similar small weapon, or simply armed with his bare hands, he adds half his Weapon Skill Bonus to any Critical Damage he inflicts."
+   ],
+   "prerequisites": "Weapon Skill 30"
+  },
+  {
+   "name": "Target Selection",
+   "page": 73,
+   "text": [
+    "The character’s dread gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets."
+   ],
+   "prerequisites": "Ballistic Skill 50"
+  },
+  {
+   "name": "Tests of Faith (X)",
+   "page": 73,
+   "text": [
+    "The Adepta Sororitas's faith has been tested in the fires of combat and she has emerged with her faith tempered and sharpened. The Adepta Sororitas gains a fate point that can be spent to activate any of her Faith Talents, but may not be burnt to activate them. They cannot be used in any other fashion Fate Points are typically used."
+   ],
+   "prerequisites": "Adepta Sororitas or Missionary, Pure Faith"
+  },
+  {
+   "name": "Thunder Charge",
+   "page": 73,
+   "text": [
+    "The Explorer charges into combat using his armoured body as an additional weapon. Driven by his armour and the Explorer’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Explorer makes a Charge Action, first make an unarmed attack against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Explorer had used the Knock Down Action. Once this attack has been resolved, the Explorer may make his normal Charge Attack as normal."
+   ],
+   "prerequisites": "Strength 50"
+  },
+  {
+   "name": "Tormentor's Indestructibility",
+   "page": 73,
+   "text": [
+    "The Dark Eldar is an unstoppable fury on the battlefield, able to shrug off the mightiest of blows in the pursuit of causing more anguish. After gaining five Pain tokens, the Character may spend a Fate Point to gain the Unnatural Toughness (x2) Trait for the remainder of the encounter."
+   ],
+   "prerequisites": "Dark Eldar, Tormentor's Might, Tormentor's Vigour"
+  },
+  {
+   "name": "Unified Cooperation",
+   "page": 74,
+   "text": [
+    "The Tau has learned how best to direct their fellows in a variety of circumstances. As a full round action the Tau may spend a Fate Point to confer the benefits of any two Tau Talents to a number of allies equal to their Fellowship Bonus for the duration of the encounter."
+   ],
+   "prerequisites": "Tau, Constant Training"
+  },
+  {
+   "name": "Unpowered Weapon Mastery",
+   "page": 74,
+   "text": [
+    "The Explorer has learned the art of deflecting power weapons on the field of battle in such a fashion as to preserve non powered ones meeting them by swatting them aside and catching hilt and haft instead of the power field directly. Explorers with this talent ignore the chance that power weapons have to destroy non-powered weapons when parrying or being parried."
+   ],
+   "prerequisites": "Melee Weapon Training (Universal)"
+  },
+  {
+   "name": "Versatile Weapon Mastery",
+   "page": 74,
+   "text": [
+    "The Arch-Militant chooses an additional class of weapons. They gain the benefits of the Weapon Master Special Ability (See page 72 of the Rogue Trader Core Rulebook) with this class of weapons."
+   ],
+   "prerequisites": "Arch-Militant"
+  },
+  {
+   "name": "Warp Lock",
+   "page": 74,
+   "text": [
+    "The character has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, the character may ignore a Psychic Phenomenon result he has rolled (including a result that would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the Warp, through, is stressful and traumatic to the character’s mind and they will suffer 1d5 Energy Damage to the Head location (not reduced by Armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn."
+   ],
+   "prerequisites": "Willpower 50, Psy Rating, Strong Minded"
+  },
+  {
+   "name": "Weapon Master",
+   "page": 74,
+   "text": [
+    "The Arbitrator has trained with the melee weapons for so long that they have become an extension of their arm. The Arbitrator may now use the Blademaster talent with any melee weapon, not just bladed weapons."
+   ],
+   "prerequisites": "Arbitrator, Blademaster, Melee Weapon Training (Universal)"
+  },
+  {
+   "name": "Weapon Tech",
+   "page": 75,
+   "text": [
+    "The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum, or click. Once per combat, the character can enhance his weapon, increasing its firepower and deadliness. For one Round per combat encounter, a weapon personally wielded by the character from the Las, Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus."
+   ],
+   "prerequisites": "Tech-Use +10, Intelligence 40"
+  },
+  {
+   "name": "Whirlwind of Death",
+   "page": 75,
+   "text": [
+    "When facing massed opponents in combat, the character becomes a whirlwind of death,",
+    "moving, hacking, gutting, and beheading with ceaseless fury. When attacking more than one foe in close combat, the character may make one melee attack for each foe he is facing, up to a maximum equal to his Weapon Skill Bonus. Each additional attack beyond the first counts as a Free Action, but cannot be combined with any other Talents or abilities which would grant extra attacks or hits (i.e. Lightning Attack, Furious Charge, etc.). The character may choose in which order he attacks his opponents."
+   ],
+   "prerequisites": "Weapon Skill 40"
+  },
+  {
+   "name": "Wisdom of the Greater Good (X)",
+   "page": 75,
+   "text": [
+    "The Tau has fully embraced the elements of the Greater Good and it has in turn granted them a measure of power. The Tau gains a number of Fate Points equal to the (X) that can only be utilized to activate Tau Talents."
+   ],
+   "prerequisites": "Tau"
+  }
+ ]
+}

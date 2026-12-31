@@ -3,7 +3,7 @@ title: "Explorator (RT)"
 slug: explorator-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p55"
   - "rt/rt-corerulebook p56"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p36"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p37"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p2"
 ---
 
@@ -280,6 +283,115 @@ Rank 8, 30,000–34,999 xp.
 | [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
 
 _Source: RT Core Rulebook, p. 54–56_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,500 | 2,000 |
+| Ballistic Skill | 1,500 | 2,000 |
+| Strength | 1,000 | 1,500 |
+| Toughness | 1,000 | 1,500 |
+| Agility | 3,000 | 3,500 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 3,000 | 3,500 |
+| Willpower | 1,500 | 2,000 |
+| Fellowship | 3,000 | 3,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Command](../skills/command-skill.md) +20 | 200 | Skill | Command +10 |
+| Comon Lore (Rogue Traders) +20 | 200 | Skill | Common Lore (Rogue Traders) +10 |
+| [Drive](../skills/drive-skill.md) (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
+| [Evaluate](../skills/evaluate-skill.md) +20 | 200 | Skill | Evaluate +10 |
+| [Intimidate](../skills/intimidate-skill.md) +20 | 200 | Skill | Intimidate +10 |
+| [Navigation](../skills/navigation-skill.md) (Stellar) +20 | 200 | Skill | Navigation (Stellar) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Numerology) +20 | 200 | Skill | Scholastic Lore (Numerology) +10 |
+| [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
+| [Heightened Senses (Any)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Luminen Flare](../talents/luminen-flare.md) | 500 | Talent | Luminen Blast, Mechanicus Implants |
+| [Luminen Surge](../talents/luminen-surge.md) | 500 | Talent | Luminen Shock, Mechanicus Implants |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Common Lore](../skills/common-lore-skill.md) (Any) | 200 | Skill | — |
+| [Common Lore](../skills/common-lore-skill.md) (Any) +10 | 200 | Skill | Common Lore (Any) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) | 200 | Skill | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Luminen Shield](../talents/luminen-shield.md) | 500 | Talent | Mechanicus Implants |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye Shot |
+| [Speed Reading](../talents/speed-reading.md) | 500 | Talent | Literacy, Total Recall |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 500 | Talent | WS 35, Ag 35 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+| [Weapon Tech](../talents/weapon-tech.md) | 500 | Talent | Int 40, Tech-Use +10 |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Common Lore](../skills/common-lore-skill.md) (Any) +20 | 200 | Skill | Common Lore (Any) +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 200 | Skill | Forbidden Lore (Any) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 200 | Skill | Forbidden Lore (Any) +10 |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +10 | 200 | Skill | Scholastic Lore (Any) |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Any) +20 | 200 | Skill | Scholastic Lore (Any) +10 |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Luminen Barrier](../talents/luminen-barrier.md) | 500 | Talent | — |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 36–37_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Strength (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 11 | [Unnatural Intelligence (x2)](../traits/unnatural-characteristic.md) | 1000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

@@ -4,10 +4,11 @@ slug: salamander-command-vehicle
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p141"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p120"
 ---
 
 # Salamander Command Vehicle
@@ -65,3 +66,20 @@ The Salamander incorporates a multi-spectral auspex surveyor, accessible to the 
 An even more specialised variant of the Chimera chassis, the Salamander Command Vehicle often finds itself at the head of Armoured Fist Companies and artillery batteries where it can act as a spotter and coordinate the actions of its fellow vehicles. Not designed for combat and equipped with only the most cursory of defensive weaponry, the Salamander’s chief strength lies in its multi-spectral auspex surveyor. The device gives the Salamander’s crew a commanding view of the battlefield allowing for better organisation and a more fluid response to enemy movements. Unfortunately for the forces of the Spinward Front, the Severan Dominate makes extensive use of the Salamander Command Vehicle, and its sophisticated command and control features have led to numerous crushing defeats on many worlds.
 
 _Source: OW Shield of Humanity, p. 141_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Extremely Rare
+- Not named in the book: Improved Command and Control
+
+### Special rules in this book
+
+**Command and Control:** [Command](../skills/command-skill.md) tests gain a +10 bonus while aboard this vehicle.
+
+**Multi-Spectral Auspex:** This device grants a +30 to [Awareness](../skills/awareness-skill.md) Tests and one of the Crew may make an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) test to detect things not normally detectable to human senses. This functions to a range of 500m though it can be blocked by 1m or thicker walls and certain shielding materials.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 120 (fan)_

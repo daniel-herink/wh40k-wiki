@@ -1,0 +1,15 @@
+[
+ [11, "I1t30", "Int 30"],
+ [18, "IPI", "Skill"],
+ [18, "PI", "Skill"],
+ [26, "IP", "Skill"],
+ [30, "一", "—"],
+ [44, "Unped od oey", "Unpowered Weapon Mastery"],
+ [54, "Wnrpd oed otey", "Unpowered Weapon Mastery"],
+ [54, "Da Orkier Da Originz.", "Da Orkier Da Originz..."],
+ [56, "IP", "Skill"],
+ [59, "nead oded ony", "Unpowered Weapon Mastery"],
+ [9, "Adepta Sororitas Rank 6", [13, 14], [["Reistance (Psychic Techniques)", "200", "Talent", ""], ["Blessed Radiance", "500", "Talent", "Pure Faith; Divine Ministration, The Emperor Protects, or Wrath of the Righteous"]]],
+ [34, "Astropath Transcendent Rank 10", [16, 16], [["Speed Reading", "500", "Talent", "Literacy, Total Recall"]]],
+ [56, "Ork Weirdboy Rank 9", [9, 9], [["Da Orkier Da Origins...", "500", "Talent", "Ork"]]]
+]

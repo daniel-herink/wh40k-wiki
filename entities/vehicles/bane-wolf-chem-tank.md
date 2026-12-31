@@ -4,11 +4,12 @@ slug: bane-wolf-chem-tank
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p139"
   - "ow/ow-shield-of-humanity p140"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p102"
 ---
 
 # Bane Wolf Chem Tank
@@ -63,3 +64,18 @@ Bane Wolves that rupture in combat do more than simply explode, leaving a billow
 An exceptionally lethal variant of the Hellhound Flame Tank, the Bane Wolf replaces the inferno cannon with a short ranged chemical spray cannon. Each burst from the chem cannon sends a cloud of toxin so potent that it can melt armour and dissolve flesh. More pervasive than even the best types of promethium, the chem cannon is usually the best weapon for dislodging heavily entrenched infantry. The effects of the toxins are horrifying to behold, and exposed infantry often give the Bane Wolf a wide berth, letting it go about its grizzly work before following up the advance.
 
 _Source: OW Shield of Humanity, p. 139–140_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Extremely Rare
+- Tactical Speed, Manoeuvrability, Size: left blank in the book
+
+### Special rules in this book
+
+**Noxious Fuel:** In addition to being extremely flammable, the Bane Wolf utilzes fuel with toxic fumes. If the Bane Wolf is ruptured, all those within the flame radius must make a Challenging (+0) Toughness Test or take 1d10 Toxic damage ignoring Armor.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 102 (fan)_

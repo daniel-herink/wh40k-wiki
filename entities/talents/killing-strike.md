@@ -3,14 +3,15 @@ title: "Killing Strike"
 slug: killing-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p122"
   - "bc/bc-core-rulebook p127"
   - "ow/ow-core-rulebook p147"
   - "dh2/dh2-core-rulebook p130"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p67"
 ---
 
 # Killing Strike
@@ -23,6 +24,7 @@ sources:
 | BC Core Rulebook | 127 | official | 2 | Weapon Skill 50 | — |
 | OW Core Rulebook | 147 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
 | DH2 Core Rulebook | 130 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
+| RT Legends of the Expanse (2-9-18) | 67 | fan | — | Weapon Skill 50 | — |
 
 ## Rules text
 
@@ -31,6 +33,8 @@ sources:
 Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a [Fate Point](../rules/fate-points.md) (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
 
 _Source: DW Core Rulebook, p. 122_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 67 (fan).
 
 ### Black Crusade
 

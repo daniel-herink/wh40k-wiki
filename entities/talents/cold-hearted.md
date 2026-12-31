@@ -3,13 +3,14 @@ title: "Cold Hearted"
 slug: cold-hearted
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [bc, ow]
-tags: [talent, line-bc, line-ow]
+updated: 2026-12-31
+lines: [rt, bc, ow]
+tags: [talent, line-rt, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook p121"
   - "bc/bc-tome-of-excess p65"
   - "ow/ow-core-rulebook p142"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p63"
 ---
 
 # Cold Hearted
@@ -21,6 +22,7 @@ sources:
 | BC Core Rulebook | 121 | official | 1 | None | — |
 | BC Tome of Excess | 65 | official | 1 | None | — |
 | OW Core Rulebook | 142 | official | 1 | None | Willpower, Defence |
+| RT Legends of the Expanse (2-9-18) | 63 | fan | — | None | — |
 
 ## Rules text
 
@@ -41,3 +43,9 @@ _Source: BC Tome of Excess, p. 65_
 Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and [Charm](../skills/charm-skill.md) Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point.
 
 _Source: OW Core Rulebook, p. 142_
+
+### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Either chemical and surgical treatments or sheer will has rendered the character immune to most mundane temptations. Seduction attempts against him automatically fail and [Charm](../skills/charm-skill.md) Tests increase their Difficulty by one level. Taking this Talent causes one Insanity Point. If the Explorer possesses the Chem Geld talent, they instead gain the benefits of the difficulty increase to any skill with the Interaction descriptor, not just charm.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 63 (fan)_

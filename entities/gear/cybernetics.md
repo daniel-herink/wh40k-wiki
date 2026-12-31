@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -22,6 +22,7 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "dh1/dh1-darkheresy-errata-v3-0 p9"
   - "rt/rt-errata-v-1-4-hq p12"
   - "dw/dw-living-errata-v1-1 p3"
@@ -86,7 +87,7 @@ sources:
 | [Dark Mask](#dark-mask) | DH1 |
 | [Dendrite Blade](#dendrite-blade) | BC |
 | [Embedded Auspex](#embedded-auspex) | BC |
-| [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
+| [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1, RT |
 | [Ferric Lure Implants](#ferric-lure-implants) | DH2, BC, OW |
 | [Flesh Replenishment](#flesh-replenishment) | BC |
 | [Gastral Bionics](#gastral-bionics) | RT |
@@ -100,13 +101,17 @@ sources:
 | [Internal Blade](#internal-blade) | RT |
 | [Internal Power Cell](#internal-power-cell) | RT |
 | [Internal Reservoir](#internal-reservoir) | DH2, BC, OW |
+| [Karrikan Lock-Arm](#karrikan-lock-arm) | RT |
+| [Landrian Revealer](#landrian-revealer) | RT |
 | [Lathes Mechadendrite Stabilisers](#lathes-mechadendrite-stabilisers) | DH1 |
 | [Locator Matrix](#locator-matrix) | DH2, RT, OW |
 | [Luma-Crete](#luma-crete) | DH1 |
 | [Luminen Capacitor](#luminen-capacitor) | DH2, BC, OW |
 | [Maglev Coils](#maglev-coils) | DH2, BC, OW |
+| [Malfian Dermaguise](#malfian-dermaguise) | RT |
 | [Manipulator Mechadendrite](#manipulator-mechadendrite) | DH1, RT, BC, OW |
 | [Mechadendrite](#mechadendrite) | DH2 |
+| [Mechadendrite Stabilizers](#mechadendrite-stabilizers) | RT |
 | [Mechanicus Assimilation](#mechanicus-assimilation) | BC |
 | [Mechatendril](#mechatendril) | BC |
 | [Medicae Mechadendrite](#medicae-mechadendrite) | DH1, RT, OW |
@@ -121,14 +126,14 @@ sources:
 | [Ocular Sight](#ocular-sight) | OW |
 | [Optical Mechadendrite](#optical-mechadendrite) | DH1, RT, BC, OW |
 | [Pain Ward](#pain-ward) | RT |
-| [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1 |
+| [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1, RT |
 | [Pheromone Generator](#pheromone-generator) | BC |
 | [Plague Claw](#plague-claw) | BC |
 | [Respiratory Filter Implant](#respiratory-filter-implant) | DH2, RT, OW |
 | [Respiratory Implant](#respiratory-implant) | BC |
 | [Scribe-tines](#scribe-tines) | DH2, RT |
 | [Servo-Arm](#servo-arm) | BC, OW |
-| [Servo-Claw](#servo-claw) | DH1, OW |
+| [Servo-Claw](#servo-claw) | DH1, RT, OW |
 | [Servo-limb](#servo-limb) | RT |
 | [Skeletal Petrifaction](#skeletal-petrifaction) | BC |
 | [Subskin Armour](#subskin-armour) | DH2, RT, OW |
@@ -948,6 +953,7 @@ Same text in: RT Core Rulebook p. 150.
 | BC Core Rulebook | 193 | official | — | — | Scarce |
 | OW Core Rulebook | 205 | official | — | — | Scarce |
 | DH2 Core Rulebook | 183 | official | — | — | Scarce |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | — | Rare |
 
 ### Description
 
@@ -956,6 +962,8 @@ Same text in: RT Core Rulebook p. 150.
 Inserted just beneath the skin, Cranial Armour adds an extra level of protection that could be the difference between life and death. Cranial Armour adds +1 to any armour on the head, stacking with other types of armour as well as Talents that provide Armour Points (such as The Flesh is Weak). Poor-Quality Cranial Armour is crude and obvious, permanently reducing the user’s Fellowship by 1d10. [Good-Craftsmanship](../qualities/craftsmanship.md) Cranial Armour adds an additional +1 (for a total of +2)Armour to the head.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 95 (fan).
 
 #### Rogue Trader
 
@@ -1074,6 +1082,7 @@ _Source: BC Core Rulebook, p. 192_
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Lathe Worlds | 67 | official | 6,000 | Adeptus Mechanicus |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | Near Unique |
 
 ### Description
 
@@ -1091,6 +1100,10 @@ Designed as a more heavy-duty replacement for standard internal power units, the
 - Integrated Weapon: The weapon gains the [Reliable](../qualities/reliable-quality.md) Weapon Quality.
 
 _Source: DH1 The Lathe Worlds, p. 67_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 95 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): the benefit for an Integrated Weapon is left out.
 
 ## Ferric Lure Implants
 
@@ -1319,6 +1332,38 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 
 <!-- /errata -->
 
+## Karrikan Lock-Arm
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+On the high gravity world of Karrik, the Arbitrators must augment their armour and equipment with powerful servomotors to operate outside of the orbiting Precinct Fortress. The tithe of Ogryns to the Imperial Guard regiments is constantly under threat by slavers who see the worlds location on the outskirts of the sector as a sign of easy prey. While the enhanced power armour of the Arbitrators and Judges who serve there has suited them well over the last century, the Lock-Arm has become a right of passage for local Adeptus Arbites personnel. Those Ogryn who have fallen under the sway of slavers make excellent body guards, and while easily tricked, they are violent and potent melee combatants. When they turn their formidable mass to an Arbitrator, armour can sometimes prove useless. The Ogryn will often attempt to tear off the arm of a subject, mangling it within the power armour in the process. It is in this way that many Karrikian Arbitrators come to possess a Lock-Arm, a powerful servo-nhanced augmetic that is powerful even by the standards of an Ogryn. In addition to the enhanced strength, the arm contains dozens of magnetic field generators, and reactive grapple stakes. Such a powerful cybernetic would otherwise be torn from the body of the user, or they would be lifted from the ground. When required, the arm fires the stakes or magnetic grapples to nearby supports at multipe angles, bracing against a more sturdy frame, allowing a unnaturally strong suspect to be restrained without harming the user. A character with a Karrikian Lock-Arm is treated as having Unnatural Strength (x3) for the purposes of grappling or restraining a target. In addition, the user gains a +20 bonus to Strength when making melee attacks using the arm.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 95 (fan)_
+
+## Landrian Revealer
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The Cyber-Mastiff ’s of Hive Subrique are well known for their augmented gene-spoor and scent tracking abilities. Several attempts have been made to create portable versions of the device, but none have met with any success among the Calixian Adeptus Mechanicus. Refusing to believe that such a thing was impossible, Tech-Wright Ontuo began a lifelong quest to uncover the secrets of the chemicals in the oceans of Landsunder, and to unlock their detection secrets. The end result was the Landrian Revealer. Rather than processing the data through a cogitator, the Landrian Revealer fills the users eyes with phero-conductive chemicals, literally allowing him to see scents and other biological markers. This augmetic is typically installed on a single eye, so that the user may still choose to see the world normally most of the time. A character equipped with a Landrian Revealer gains the Heightened Sense (Smell) and Talented (Tracking) talents. In addition, when blinded he may locate targets by their smell and only suffers a -10 penalty to Ballistic or Weapon Skill tests. It is a half-action to flood the eye with chemicals, activating the device. Good Quality versions of the Landrian Revealer impose no penalty to Ballistic Skill and Weapon Skill Tests when blinded. Those of Best Quality also include powerful Photovisors or Infra-Red goggle augmentations.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
+
 ## Lathes Mechadendrite Stabilisers
 
 | Source | Page | Authority | Cost | Availability |
@@ -1445,6 +1490,22 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 184.
 
 - † Some cybernetic systems are only provided to tech-adepts of the (DH2 Core Rulebook, p. 183)
 
+## Malfian Dermaguise
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Imposters from around the Calixis Sector routinely make a pilgrimage to Malfi to see one of the few surgeons capable of performing a unique, painful, and dangerous operation. Hundreds of electro-flexible plates are inserted beneath the subject’s skin, and linked into a series of micro-servo’s. Using a data-slate, the subject is able to manipulate the plates so that his facial structure is reshaped. The process is extremely painful; many users of the Malfian Dermaguise become addicted to drugs to help compensate for the pain. The movement of the plates can tear through the skin or stretch flesh in odd ways. After using the Dermaguise it often takes days for the skin to heal around the new form properly, although minor alterations can heal much quicker. Over-use of the device can damage muscles and facial tissue, even rendering a subject unable to make normal facial expressions without using the device. It requires 5 rounds and a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to change the user’s visage, which grants a +20 bonus to any [Disguise](../skills/disguise-skill.md) Tests made to impersonate another person and causes 1 level of Fatigue. This bonus increases to +30 after the Fatigue has been removed (as the stretched skin heals). If the Tech-Use Test is failed, the user suffers 1 point of Tearing Damage (not reduced by Toughness) per Degree of Failure as his muscles are strained and his face is torn open by metal. If the test is failed by more than 3 Degrees of Failure, the user must succeed on a Hard (-20) Toughness Test or lose 1d5 Fellowship as his face is permanently damaged. The process of facial reconfiguration may be shortened from 5 rounds to as little as 1 round, but every round reduced imposes a cumulative -10 penalty to the Tech-Use Test. Good Quality versions of this augmetic include small pigment scrubbers strategically placed all over the body, allowing the user to darken or lighten his skin tone as well. There are no Best Quality versions of this augmetic.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
+
 ## Manipulator Mechadendrite
 
 | Source | Page | Authority | Cost | Availability |
@@ -1537,6 +1598,22 @@ _Source: OW Living Errata v1.0, p. 6_
 _Source: DH2 Errata and FAQ v1.2, p. 12_
 
 <!-- /errata -->
+
+## Mechadendrite Stabilizers
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Near Unique |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds. Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to [Climb](../skills/climb-skill.md) Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
 ## Mechanicus Assimilation
 
@@ -1892,6 +1969,7 @@ _Source: RT Into the Storm, p. 142_
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Lathe Worlds | 67 | official | 1,500 | Adeptus Mechanicus |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | Near Unique |
 
 ### Description
 
@@ -1900,6 +1978,10 @@ _Source: RT Into the Storm, p. 142_
 As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus-Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus-Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo-Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.
 
 _Source: DH1 The Lathe Worlds, p. 67_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 97 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): needs Mechadendrite Use (Weapon) and (Utility), not (Manipulator) and (Utility).
 
 ## Pheromone Generator
 
@@ -2029,6 +2111,7 @@ _Source: OW Hammer of the Emperor, p. 127_
 |---|---|---|---|---|
 | DH1 The Lathe Worlds | 67 | official | 600 | Adeptus Mechanicus |
 | OW Shield of Humanity | 132 | official | — | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | Extremely Rare |
 
 ### Description
 
@@ -2037,6 +2120,10 @@ _Source: OW Hammer of the Emperor, p. 127_
 A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the [Tearing](../qualities/tearing-quality.md) Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
 
 _Source: DH1 The Lathe Worlds, p. 68_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 97 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): 1d10+12 Damage, not 1d10+10; Strength 60, not 50; needs Mechadendrite Use (Utility), not (Manipulator).
 
 #### Only War
 

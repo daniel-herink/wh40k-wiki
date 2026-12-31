@@ -3,7 +3,7 @@ title: "Ork Weirdboy (RT)"
 slug: ork-weirdboy-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -11,6 +11,8 @@ sources:
   - "rt/rt-the-navis-primer p62"
   - "rt/rt-the-navis-primer p63"
   - "rt/rt-the-navis-primer p64"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p56"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p57"
 ---
 
 # Ork Weirdboy (RT)
@@ -219,3 +221,100 @@ Rank 8, 30,000–34,999 xp.
 | [Warphead](../talents/warphead.md) | 1000 | Talent | Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points |
 
 _Source: RT The Navis Primer, p. 62–64_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,500 | 2,000 |
+| Ballistic Skill | 3,000 | 3,500 |
+| Strength | 1,000 | 1,500 |
+| Toughness | 1,000 | 1,500 |
+| Agility | 3,000 | 3,500 |
+| Intelligence | 1,500 | 2,000 |
+| Perception | 1,500 | 2,000 |
+| Willpower | 1,000 | 1,500 |
+| Fellowship | 3,000 | 3,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Climb](../skills/climb-skill.md) +20 | 200 | Skill | Climb +10 |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) | 200 | Skill | — |
+| Skill (Any) | 200 | Skill | — |
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Skill +10 |
+| [Tech-Use](../skills/tech-use-skill.md) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [All O Da Dakka](../talents/all-o-da-dakka.md) | 500 | Talent | Ork, Exotic Weapon Training (Any Ork) x5 |
+| [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Da Orkier Da Origins...](../talents/da-orkier-da-originz.md) | 500 | Talent | Ork |
+| [Frenzy](../talents/frenzy.md) | 500 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Psy Rating 5](../talents/psy-rating.md) | 500 | Talent | Psy Rating 4 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Warp Lock](../talents/warp-lock.md) | 500 | Talent | WP 50, Psy Rating. Strong Minded |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +10 | 200 | Skill | Forbidden Lore (Any) |
+| [Forbidden Lore](../skills/forbidden-lore-skill.md) (Any) +20 | 200 | Skill | Forbidden Lore (Any) +10 |
+| Skill (Any) +10 | 200 | Skill | Skill (Any) |
+| Skill (Any) +20 | 200 | Skill | Skill (Any) +10 |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Da ’Ardest Eva](../talents/da-ardest-eva.md) | 500 | Talent | Ork, ’Ard, Dead ’Ard, Too ’Ard to Care |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Orky Enuf](../talents/orky-enuf.md) | 500 | Talent | Ork, Mob Rule, Da Nekst Best Fing |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | WS 50, Fearless |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | WS 40 |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 500 | Talent | — |
+| [Biggest ’n Baddest](../talents/biggest-n-baddest.md) | 500 | Talent | Ork, Da ’Ardest Eva |
+| [Death Dealer](../talents/deathdealer.md) | 500 | Talent | WS 45, BS 45 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Meditative Frenzy](../talents/meditative-frenzy.md) | 500 | Talent | WP 45, Frenzy, Battle Rage |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Psy Rating 6](../talents/psy-rating.md) | 500 | Talent | Psy Rating 5 |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 56–57_

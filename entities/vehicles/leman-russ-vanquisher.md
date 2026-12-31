@@ -4,11 +4,12 @@ slug: leman-russ-vanquisher
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-core-rulebook p217"
   - "ow/ow-core-rulebook p218"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p117"
 ---
 
 # Leman Russ Vanquisher
@@ -69,3 +70,17 @@ There are very few forge worlds that still produce Leman Russ Vanquishers. As a 
 An extremely sophisticated and rare variant of the basic Leman Russ, the Vanquisher is a dedicated vehicle destroyer and command tank. Equipped with the exceptionally longbarrelled vanquisher cannon, a Vanquisher is capable of sending specialist anti-tank shells that far outclass standard anti-tank munitions. Their built-in command and control systems also make them natural choices for squadron and company command vehicles, and Vanquisher crews are usually hand-picked from the best within any given regiment. The unfortunate reality when it comes to the Vanquisher is that they are in short supply. Very few Forge Worlds now possess the ability to make vanquisher cannons and the specialist ammunition they use, and many Vanquishers have to make do with standard types of ammunition when their namesake rounds are unavailable. Vanquishers are usually kept towards the middle of an armoured advance as to not expose them to enemy fire too early into a confrontation and to ensure that they can keep an eye on the battle around them, putting their command and control systems to better use. The extra range their vanquisher cannons afford mean they can often snipe enemy vehicles from afar before moving in closer to use their secondary weapons. Tank commanders privileged enough to find themselves leading the crew of a Vanquisher often have good prospects for rank advancement, and their tanks are often afforded much glory in the name of the God-Emperor.
 
 _Source: OW Core Rulebook, p. 217–218_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Near Unique
+
+### Special rules in this book
+
+**Command and Control:** + 10 to [Command](../skills/command-skill.md) Tests while in this vehicle
+
+_Source: RT Legends of the Expanse (2-9-18), p. 117 (fan)_

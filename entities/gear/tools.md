@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -25,6 +25,7 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
   - "dh1/dh1-darkheresy-errata-v3-0 p15"
   - "rt/rt-errata-v-1-4-hq p4"
@@ -73,9 +74,9 @@ sources:
 | [Cameleoline Tarpaulin](#cameleoline-tarpaulin) | DW |
 | [Camp Warders](#camp-warders) | DH1 |
 | [Cartograph](#cartograph) | DW, BC |
-| [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
+| [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1, RT |
 | [Chrono](#chrono) | DH1, DH2, RT, DW, BC |
-| [Cilice](#cilice) | DH1 |
+| [Cilice](#cilice) | DH1, RT |
 | [Clavis](#clavis) | DW |
 | [Codex Astartes](#codex-astartes) | DW |
 | [Combi-Tool](#combi-tool) | DH1, DH2, RT, DW, BC, OW |
@@ -89,7 +90,7 @@ sources:
 | [Demolition Kit](#demolition-kit) | DH2, BC |
 | [Diagnosticator](#diagnosticator) | DW |
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
-| [Dialogous Staff](#dialogous-staff) | DH1 |
+| [Dialogous Staff](#dialogous-staff) | DH1, RT |
 | [Disguise Kit](#disguise-kit) | DH2, RT, BC |
 | [Drop Canister](#drop-canister) | OW |
 | [Eclipse Pulsator](#eclipse-pulsator) | BC |
@@ -121,7 +122,7 @@ sources:
 | [Guardian Servo-Skull (Gun)](#guardian-servo-skull-gun) | DH1 |
 | [Hab Base](#hab-base) | RT |
 | [Hand-Held Targeter](#hand-held-targeter) | DH2, OW |
-| [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1 |
+| [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1, RT |
 | [Immateria Ward](#immateria-ward) | DH1 |
 | [Implant](#implant) | DH1 |
 | [Infiltriol Enamel](#infiltriol-enamel) | DW |
@@ -132,7 +133,7 @@ sources:
 | [Laud Hailer](#laud-hailer) | DH2, RT, BC, OW |
 | [Liber Heresius](#liber-heresius) | DH1, RT |
 | [Lingua-Vox Servitor](#lingua-vox-servitor) | RT |
-| [Litanies of Faith](#litanies-of-faith) | DH1 |
+| [Litanies of Faith](#litanies-of-faith) | DH1, RT |
 | [Litany Micro-Beads](#litany-micro-beads) | DH1 |
 | [Locus Seeker](#locus-seeker) | DW |
 | [Long-Range Auspex](#long-range-auspex) | RT |
@@ -174,10 +175,10 @@ sources:
 | [Psy-Focus](#psy-focus) | DH1, DH2, RT, DW, BC, OW |
 | [Psy-Tracker](#psy-tracker) | DH1 |
 | [Psyber-Raven](#psyber-raven) | DW |
-| [Psybolt Ammunition](#psybolt-ammunition) | DH1 |
+| [Psybolt Ammunition](#psybolt-ammunition) | DH1, RT |
 | [Psycannon Bolts](#psycannon-bolts) | DH1 |
 | [Psycrystal](#psycrystal) | RT |
-| [Psyflame Ammunition](#psyflame-ammunition) | DH1 |
+| [Psyflame Ammunition](#psyflame-ammunition) | DH1, RT |
 | [Psyocculum](#psyocculum) | DH1, DH2, RT |
 | [Q'Orl Mind Grub](#qorl-mind-grub) | DH1 |
 | [Questing Pilgrim Badge](#questing-pilgrim-badge) | DH1 |
@@ -190,10 +191,10 @@ sources:
 | [Restraints](#restraints) | DW |
 | [Ring of Suffrage](#ring-of-suffrage) | DH1 |
 | [Rosarius](#rosarius) | RT, DW |
-| [Rule of Sororitas](#rule-of-sororitas) | DH1 |
+| [Rule of Sororitas](#rule-of-sororitas) | DH1, RT |
 | [Sacred Incense Burner](#sacred-incense-burner) | DH1, DH2 |
 | [Sanctified Weapon](#sanctified-weapon) | DH1 |
-| [Sarissa](#sarissa) | DH1 |
+| [Sarissa](#sarissa) | DH1, RT |
 | [Scrap Code Generator](#scrap-code-generator) | BC |
 | [Screamer](#screamer) | DH1, DH2, RT, DW, BC, OW |
 | [Screaming Tourniquet](#screaming-tourniquet) | RT |
@@ -216,6 +217,7 @@ sources:
 | [Static Generator](#static-generator) | DH2, BC, OW |
 | [Stummer](#stummer) | DH1, DH2, RT, DW, BC, OW |
 | [Teleport Homer](#teleport-homer) | DW |
+| [Teleportarium Beacon](#teleportarium-beacon) | RT |
 | [Thermal Gloves](#thermal-gloves) | DH1 |
 | [Torture Tools](#torture-tools) | BC |
 | [Transgenic Grafting](#transgenic-grafting) | DH1 |
@@ -230,7 +232,7 @@ sources:
 | [Voidbait (Augur)](#voidbait-augur) | RT |
 | [Voidbait (Warp)](#voidbait-warp) | RT |
 | [Vox-Caster](#vox-caster) | DH1, DH2, RT, DW, BC, OW |
-| [Witch Cage](#witch-cage) | DH1 |
+| [Witch Cage](#witch-cage) | DH1, RT |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
 
 ## Accordion Wire
@@ -838,6 +840,7 @@ _Source: BC Core Rulebook, p. 185_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 1 kg | 1,000 | Issued Only |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 1 kg | — | Very Rare |
 
 ### Description
 
@@ -846,6 +849,8 @@ _Source: BC Core Rulebook, p. 185_
 Every member of the Adepta Sororitas carries a Chaplet Ecclesiasticus either around her neck or her waist. Each adamantium bead serves as a reminder of an act of penitence, but in the case of very experienced Sisters each bead could represent many more such acts. A Sister who openly displays her Chaplet Ecclesiasticus may re-roll any failed [Charm](../skills/charm-skill.md) Tests made against members of the Ecclesiarchy who are of equal or lower status (as determined by the GM).
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 87 (fan).
 
 ## Chrono
 
@@ -907,6 +912,7 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | Var | Var | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Var | — | Rare |
 
 ### Description
 
@@ -915,6 +921,8 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 These are garments and other accessories designed to cause a level of discomfort when worn. Examples include shirts made from rough and/or coarse cloth, lengths of heavy chain, belts of crude rope and unscraped hide or coarse cloth, or garters of metal links adorned with small hooks. Shirts are normally worn under regular clothing, while the other forms of cilice are strapped around the waist or limbs. The purpose of a cilice is to remind the wearer of the burdens he bears as a citizen of the Imperium, as well as the trials and tribulations endured by the Saints and the God-Emperor himself. A form of corporal mortification, wearing a cilice is meant to bring about a purification of the soul and serve as an act of penance. Cilice are common on Feral Worlds and, strangely enough among the nobility of many Hive Worlds, although the latter seem to consider wearing a cilice (usually in the form of a shirt) to be a point of pride and not humility. A cilice does however help to focus the character’s mind and remind him of his devotion to the God-Emperor. This has the effect of granting a +10 on Willpower Tests to resist Fear, Charm, Intimidation or other kinds of social manipulation. However, characters who adorn themselves with an excess of chains and hooks or wear their cilice for longer then the proscribed period of time (usually twice their Toughness Bonus in hours) must make a Toughness Test or suffer 1 Level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 87 (fan).
 
 ## Clavis
 
@@ -1226,6 +1234,7 @@ _Source: DH2 Core Rulebook, p. 176_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 4 kg | — | Issued Only |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 4 kg | — | Very Rare |
 
 ### Description
 
@@ -1234,6 +1243,8 @@ _Source: DH2 Core Rulebook, p. 176_
 Many sisters of the Ordo Dialogous choose to carry the Dialogous staff. Fitted with a Laud Hailer and an audio recording device. It is sturdy enough to be used in combat as a Staff and grants a +10 to understand sounds at a distance.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 87 (fan).
 
 ## Disguise Kit
 
@@ -1772,6 +1783,7 @@ Same text in: DH2 Core Rulebook p. 177.
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 10 kg | — | Issued Only |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 10 kg | — | Very Rare |
 
 ### Description
 
@@ -1780,6 +1792,8 @@ Same text in: DH2 Core Rulebook p. 177.
 The Order Hospitaller equips its Sisters with the best battlefield medicine tools found outside the Apothecaries of the Adeptus Astartes. The kit has a variety of sacred oils, unguents, surgical tools, and sterilisers to help those who lay wounded in battle. The Hospitaller Medicae Tools count as a medkit, 2 doses of De-tox, and 2 doses of Stimm. In addition the Sister Hospitaller may amputate a damage limb (or what remains) and inject a cocktail of drugs that provide succour and cauterises the wound. The amputation is a Hard (-10) [Medicae](../skills/medicae-skill.md) Test. If successful the patient is missing the limb but removes all other effects caused by damage to the limb, including Fatigue, Blood Loss and (per GM discretion) heals 1d5 wounds suffered in the loss of the limb.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 88 (fan).
 
 ## Immateria Ward
 
@@ -1976,6 +1990,7 @@ See also: [Monotask Servo-Skull (Loud Hailer)](#monotask-servo-skull-loud-hailer
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 10 kg | — | Issued Only |
 | RT Faith and Coin | 98 | official | 1.5 kg | — | Extremely Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 10 kg | — | Near Unique |
 
 ### Description
 
@@ -1984,6 +1999,8 @@ See also: [Monotask Servo-Skull (Loud Hailer)](#monotask-servo-skull-loud-hailer
 Containing the collected writings, philosophies, musings, sayings, and wisdom of thousands of Witch Hunters of the Holy Ordos, the Liber Heresius is the definitive guide to heresy in all of its forms. It details the structure, activities, and nature of many infamous heretical cults, as well as how they were detected and destroyed. Treatises can be found on how to identify incipient heresy, the signs and symbols commonly used by heretics, and the various heretical creeds and mottos. As can be expected, the tome is a closely guarded secret among the Holy Ordos, who realise that not only is the Liber Heresius an excellent guide to the nature of heresy, it’s also the perfect primer on how to start a heretical cult and keep one hidden. The book is only issued to those Witch Hunters who have proved their loyalty and devotion and even then the owner may be called upon to surrender his copy at a moment’s notice. The Liber Heresius normally appears as a massive armoured book. The symbol of the Ministorum is set into the outer cover and contains a lock coded to the owner’s genetic structure. The Liber Heresius provides a +20 bonus on Research Tests involving Forbidden Lore (Cults, Heresy).
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 88 (fan).
 
 #### Rogue Trader
 
@@ -2010,6 +2027,7 @@ _Source: RT Into the Storm, p. 137_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 10 kg | 500 | Uncommon |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 10 kg | — | Uncommon |
 
 ### Description
 
@@ -2018,6 +2036,8 @@ _Source: RT Into the Storm, p. 137_
 These books come in a variety of forms, ranging from massive tomes of hand-written parchment to compact dataslates. They contain the teachings of the Ecclesiarchy, with a special emphasis on chants and hymnals. Compact versions of the Litanies (concentrating primarily on prayers) are common among the possessions of Ministorum preachers. A complete copy of the Litanies Of Faith provides a +20 bonus on Research Tests involving Common Lore (Ecclesiarchy) and Scholastic Lore (Imperial Creed). Abridged versions of the Litanies only provide a +10 bonus.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 88 (fan).
 
 ## Litany Micro-Beads
 
@@ -2861,6 +2881,7 @@ _Source: DW Rites of Battle, p. 147_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | official | — | 100 per 1 | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | — | Very Rare |
 
 ### Description
 
@@ -2869,6 +2890,8 @@ _Source: DW Rites of Battle, p. 147_
 Psychically charged bolt shells tipped with truesilver and etched with powerful rites, Psybolt ammunition glows with an eerie blue light when fired from a bolt weapon. Any Bolt weapon equipped with Psybolt ammunition ignores any protective benefits the target has based on psychic powers or Sorcery. In addition, the weapon counts as Sanctified and adds the Psy Rating of the user to the damage dealt.
 
 _Source: DH1 Daemon Hunter, p. 76_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 91 (fan).
 
 ## Psycannon Bolts
 
@@ -2903,6 +2926,7 @@ _Source: RT Into the Storm, p. 138_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | official | — | 100 per 1 | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | — | Very Rare |
 
 ### Description
 
@@ -2912,6 +2936,8 @@ The promethium used in flamers can be replaced with the psychically charged prom
 
 _Source: DH1 Daemon Hunter, p. 76_
 
+Same text in: RT Legends of the Expanse (2-9-18) p. 91 (fan).
+
 ## Psyocculum
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -2920,6 +2946,7 @@ _Source: DH1 Daemon Hunter, p. 76_
 | DH1 Blood of Martyrs | 121 | official | 2 kg | 3,000 | Very Rare |
 | RT Faith and Coin | 92 | official | 1.5 kg | — | Extremely Rare |
 | DH2 Enemies Beyond | 48 | official | 1.5 kg | — | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | — | Very Rare |
 
 ### Description
 
@@ -3109,6 +3136,7 @@ _Source: DW Rites of Battle, p. 144_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 5 kg | 100 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 5 kg | — | Rare |
 
 ### Description
 
@@ -3153,6 +3181,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammun
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | +2 kg | 50 | Rare |
 | DH1 Blood of Martyrs | 121 | official | 2 kg | 200 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | — | Rare |
 
 ### Description
 
@@ -3552,6 +3581,18 @@ These powerful signal transmitters allow ships equipped with a Teleportarium or 
 
 _Source: DW Core Rulebook, p. 177_
 
+## Teleportarium Beacon
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 5 kg | Extremely Rare |
+
+### Description
+
+_No description in source._
+
 ## Thermal Gloves
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -3802,6 +3843,7 @@ _Source: DH2 Core Rulebook, p. 179_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 15 kg | 4,000 | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 15 kg | — | Very Rare |
 
 ### Description
 
@@ -3810,6 +3852,10 @@ _Source: DH2 Core Rulebook, p. 179_
 The Witch Cage is an ancient device created on Veneris to control Psykers who would otherwise be killed but who need to be kept alive due to extreme circumstances. This simple iron box is placed over the head of the psyker and restricts both his vision and hearing. Runes inscribed within stop the psyker from effectively using his unholy gifts. In addition the Witch Cage has dozens of rings and spikes so that the psyker is easy to control by slapping the cage or pulling on ropes looped through rings. A psyker wearing a Witch Cage deducts 4 from his effective Psy Rating and takes a -40 penalty to all [Invocation](../skills/invocation-skill.md) Tests and is considered Blind and Deaf.
 
 _Source: DH1 Blood of Martyrs, p. 122_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 90 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): the –40 penalty applies to all Willpower and Willpower based Tests, not to [Invocation](../skills/invocation-skill.md) Tests.
 
 ## Writing Kit
 

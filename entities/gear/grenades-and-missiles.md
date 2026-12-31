@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -32,6 +32,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-soul-reaver"
@@ -83,6 +84,7 @@ sources:
 | [Concussion Missile](#concussion-missile) | DW |
 | [Cryo Grenade](#cryo-grenade) | DW |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
+| [Cyclops Demolition Charge](#cyclops-demolition-charge) | RT |
 | [Det-cord, Det-tape](#det-cord-det-tape) | DH1, RT |
 | [Eldar Melta Bomb](#eldar-melta-bomb) | RT |
 | [Eldar Plasma Grenade](#eldar-plasma-grenade) | DH2, RT |
@@ -102,8 +104,10 @@ sources:
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
 | [Haywire Grenade](#haywire-grenade) | DH1, DH2, RT, BC |
+| [Hellstrike Missiles](#hellstrike-missiles) | RT |
 | [Hopper Mine](#hopper-mine) | DW |
 | [Howler](#howler) | RT |
+| [Hunter-Killer Missile](#hunter-killer-missile) | RT |
 | [Incendiary Torpedo](#incendiary-torpedo) | DH1 |
 | [Inferno](#inferno) | RT |
 | [Inhalation Grenade](#inhalation-grenade) | DW |
@@ -1027,6 +1031,22 @@ _Source: RT Faith and Coin, p. 87_
 
 **Grenades & Missiles** (RT Faith and Coin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
 
+## Cyclops Demolition Charge
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 126 | fan | – | 4d10+10 X | 8 | [Blast](../qualities/blast-quality.md) (1d10+10), [Concussive](../qualities/concussive-quality.md), Special |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+These are the explosive charges placed within the Cyclops Demolition Vehicle. Detonating the Cyclops’ demolition charge is a Half Action with the Attack and Concentration subtypes. Once detonated the Cyclops is automatically destroyed and cannot be repaired or salvaged. Cyclops Demolition Vehicles automatically detonate if they suffer [Righteous Fury](../rules/attacks.md). If a Cyclops ever explodes due to accumulated [Critical Damage](../rules/critical-damage.md) use the Damage profile for the demolition charge rather than the standard Damage for exploding vehicles.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 127 (fan)_
+
 ## Det-cord, Det-tape
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1454,7 +1474,7 @@ _Source: OW Living Errata v1.0, p. 2_
 
 #### Rogue Trader
 
-Grenades use a violent EMP pulse to disrupt all electrically based devices nearby, including energy weapons, powered armour, force fields, bionics, and most vehicles. All electrical devices—including energy weapons, bionic systems, and vehicles—in the blast radius cease to operate for 1d5 rounds, as if their power had run out. If a Haywire Grenade explodes directly on a vehicle, the vehicle immediately suffers a critical hit as if the user had scored [Righteous Fury](../rules/attacks.md) (see page 177), adding 1 to the critical hit result. These fearsome weapons are extremely difficult to come by—some say they are the weapons of the mysterious Eldar. This grenade may only be thrown.
+Grenades use a violent EMP pulse to disrupt all electrically based devices nearby, including energy weapons, powered armour, force fields, bionics, and most vehicles. All electrical devices—including energy weapons, bionic systems, and vehicles—in the blast radius cease to operate for 1d5 rounds, as if their power had run out. If a Haywire Grenade explodes directly on a vehicle, the vehicle immediately suffers a critical hit as if the user had scored Righteous Fury (see page 177), adding 1 to the critical hit result. These fearsome weapons are extremely difficult to come by—some say they are the weapons of the mysterious Eldar. This grenade may only be thrown.
 
 _Source: RT Into the Storm, p. 117_
 
@@ -1492,6 +1512,22 @@ _Source: DH2 Core Rulebook, p. 158_
 These make a big mess out of cybernetics and technology. They have a range of SBx3, and roll on the Haywire table. They have an availability of Rare.
 
 _Source: RT Fear and Loathing 1.5.2, p. 88 (fan)_
+
+## Hellstrike Missiles
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) (as “Hellstrike Missile”) | 126 | fan | 300m | 3d10+7 X | 7 | [Blast](../qualities/blast-quality.md) (5) |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The hellstrike missile is an air to surface missile commonly mounted on Imperial attack and assault craft used in support of groundbased operations. These weapons use a solid propellant core to deliver a high explosive load, designed to effectively penetrate even wellarmoured targets. Because they are generally launched from fixed wing aircraft, these missiles often strike their targets with a speed that substantially exceeds that of rockets fired from ground-based platforms. Hellstrike missiles may not be loaded with unusual ammo.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 128 (fan)_
 
 ## Hopper Mine
 
@@ -1559,6 +1595,22 @@ Table 3-2: Grenades and Missiles (page 117): The entry of the Howler Grenade has
 _Source: RT Living Errata v1.4, p. 9_
 
 <!-- /errata -->
+
+## Hunter-Killer Missile
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) (as “Hunter-Killer Missiles”) | 126 | fan | 350m | 3d10+6 X | 6 | – |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This missile launcher is often mounted on vehicles and fires a specialised krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard missiles, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A hunter-killer missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missile Launchers cannot be loaded with unusual ammo.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 128 (fan)_
 
 ## Incendiary Torpedo
 
@@ -1820,7 +1872,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Cressin Patte
 
 #### Only War
 
-With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md). Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts [Critical Damage](../rules/critical-damage.md) upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or [Best Craftsmanship](../qualities/craftsmanship.md).
+With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and [Pinning](../rules/combat-circumstances.md). Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or [Best Craftsmanship](../qualities/craftsmanship.md).
 
 _Source: OW Hammer of the Emperor, p. 116_
 

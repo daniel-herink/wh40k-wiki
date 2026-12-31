@@ -3,13 +3,14 @@ title: "Storm of Iron"
 slug: storm-of-iron
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow]
-tags: [talent, line-dw, line-bc, line-ow]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow]
+tags: [talent, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p128"
   - "bc/bc-core-rulebook p132"
   - "ow/ow-core-rulebook p152"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p73"
 ---
 
 # Storm of Iron
@@ -21,6 +22,7 @@ sources:
 | DW Core Rulebook | 128 | official | — | Adeptus Astartes | — |
 | BC Core Rulebook | 132 | official | 2 | Ballistic Skill 40, Weapon Training (any ranged) | — |
 | OW Core Rulebook | 152 | official | 2 | Ballistic Skill 45, Weapon Training (any ranged) | Ballistic Skill, Offence |
+| RT Legends of the Expanse (2-9-18) | 73 | fan | — | Ballistic Skill 45 | — |
 
 ## Rules text
 
@@ -41,3 +43,5 @@ _Source: BC Core Rulebook, p. 132_
 When facing massed enemies on the battlefield, the character lays down a storm of firepower that even the most foolhardy cannot push through. When the character deals Damage to a target with a semi-auto burst or a full-auto burst, the character may allocate his extra hits to any other target within five metres, instead of the usual two metres.
 
 _Source: OW Core Rulebook, p. 152_
+
+Same text in: RT Legends of the Expanse (2-9-18), p. 73 (fan).

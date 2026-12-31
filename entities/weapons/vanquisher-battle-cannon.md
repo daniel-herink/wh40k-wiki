@@ -3,11 +3,13 @@ title: "Vanquisher Battle Cannon"
 slug: vanquisher-battle-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
-lines: [ow]
-tags: [weapon, line-ow]
+updated: 2026-12-31
+lines: [rt, ow]
+tags: [weapon, line-rt, line-ow]
 sources:
   - "ow/ow-core-rulebook p175"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p126"
+aliases: ["Vanquisher Cannon"]
 class: ["Vehicle"]
 ---
 
@@ -18,6 +20,7 @@ class: ["Vehicle"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 175 | official | Vehicle | 900m | S/–/– | 3d10+10 X | 16 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md) | 400 kg | Very Rare |
+| RT Legends of the Expanse (2-9-18) (as “Vanquisher Cannon”) | 126 | fan | — | 900m | S/–/– | 3d10+5 X | 16 | 6 | 2 Full | [Accurate](../qualities/accurate-quality.md) | — | — |
 
 ## Description
 
@@ -26,6 +29,8 @@ class: ["Vehicle"]
 Veteran tank commanders highly respect this rare pattern battle cannon for its unique efficacy in battles against heavily armoured opponents. While few forge worlds remain capable of producing it, the legends of its ability to penetrate any known armour make its extended profile immediately recognisable. The vanquisher battle cannon gains the extra Damage granted by [Accurate](../qualities/accurate-quality.md) Quality as if it were a Basic weapon.
 
 _Source: OW Core Rulebook, p. 179_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 130 (fan).
 
 ## Category notes
 

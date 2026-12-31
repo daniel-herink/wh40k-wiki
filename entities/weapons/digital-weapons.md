@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "dh1/dh1-ascension p138"
   - "rt/rt-corerulebook p129"
   - "dh2/dh2-enemies-without p46"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
 aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", "Digi-needler", "Digital Explosive", "Digital Laser"]
 ---
 
@@ -82,6 +83,15 @@ _Source: DH2 Enemies Without, p. 44_
 
 ## Digital Explosive
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | official | Thrown | SBx3 | S/–/– | 3d10 X | 5 | [Blast](../qualities/blast-quality.md) (3) | 0.1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Thrown | SBx3 | S/–/– | 3d10 X | 5 | — | — | [Blast](../qualities/blast-quality.md) (3) | 0.1 kg | Extremely Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Thrown | SBx3 | S/–/– | 3d10 X | 5 | – | – | [Blast](../qualities/blast-quality.md) (3) | 0.1 kg | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Among the most popular types of digital weapons amongst the those who traverse the Expanse are the digital explosives. Digital explosives are made to look like a wide variety of jewellery, are armed by applying precise pressure to certain points, and then thrown. As such, digital explosives are strictly one use only.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 78 (fan)_

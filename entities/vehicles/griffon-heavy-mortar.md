@@ -4,11 +4,12 @@ slug: griffon-heavy-mortar
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-26
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p138"
   - "ow/ow-shield-of-humanity p139"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p109"
 ---
 
 # Griffon Heavy Mortar
@@ -57,3 +58,13 @@ sources:
 Criticised for its lack of firepower, the Griffon Heavy Mortar is something of a rarity among dedicated artillery regiments. The heavy mortar lacks the punch of its larger cousins such as the earthshaker or bombard, and the heavy mortar’s significantly reduced range makes it ill-suited to the task of sustained suppressive barrages. Nevertheless as an infantry close support weapon the Griffon shines above more cumbersome artillery pieces, and as each individual shell tends to be smaller the vehicle’s rate of fire is much higher than more traditional barrage weapons. The Griffon’s main strength is its versatility, and the heavy mortar is capable of utilising many different shell types. The siege shell is unique to the Griffon, its specialised design allowing it to burrow into the ground before exploding, concentrating the blast within a smaller area and giving it greater armour cracking potential.
 
 _Source: OW Shield of Humanity, p. 138–139_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Availability:** Very Rare
+
+_Source: RT Legends of the Expanse (2-9-18), p. 109 (fan)_

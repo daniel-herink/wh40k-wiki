@@ -485,6 +485,8 @@ def dh2(meta, data, link):
                     last = q
                 elif x[0] == "p":
                     y = joined_(x[1])
+                    if q > last and re.match(r"[a-z]", y) and rules and re.search(r"[.!?)]$", rules[-1][1]):
+                        break                              # the next chapter, its first letter a drop capital
                     last = q
                     if y.endswith(":"):
                         lead = y

@@ -3,7 +3,7 @@ title: "Sanctified"
 slug: sanctified-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [quality, weapon-quality, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "bc/bc-core-rulebook p152"
   - "ow/ow-core-rulebook p173"
   - "dh2/dh2-core-rulebook p149"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p76"
 ---
 
 # Sanctified
@@ -33,6 +34,7 @@ Quality of: weapons.
 | BC Core Rulebook | 152 | official |
 | OW Core Rulebook | 173 | official |
 | DH2 Core Rulebook | 149 | official |
+| RT Legends of the Expanse (2-9-18) | 76 | fan |
 
 ## Rules text
 
@@ -50,7 +52,7 @@ Damage inflicted by a sanctified weapon counts as Holy Damage, which has certain
 
 _Source: DH1 Ascension, p. 138_
 
-Same text in: DW Core Rulebook, p. 145.
+Same text in: DW Core Rulebook, p. 145; RT Legends of the Expanse (2-9-18), p. 76 (fan).
 
 ### Rogue Trader
 

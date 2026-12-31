@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -24,6 +24,7 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "dh1/dh1-darkheresy-errata-v3-0 p8"
   - "dh1/dh1-darkheresy-errata-v3-0 p9"
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
@@ -58,22 +59,27 @@ sources:
 | [Carbine](#carbine) | DH1 |
 | [Censer Attachment](#censer-attachment) | BC |
 | [Chain Attachment](#chain-attachment) | OW |
+| [Combi-Weapon Mounting](#combi-weapon-mounting) | RT |
 | [Compact](#compact) | DH1, DH2, RT, OW |
 | [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
 | [Cursed Metal](#cursed-metal) | BC |
 | [Custom Grip](#custom-grip) | DH1, DH2 |
+| [Customization Kit](#customization-kit) | RT |
 | [Deactivated Safety Features](#deactivated-safety-features) | DH1, DH2 |
 | [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
-| [Dipole Mag-lock](#dipole-mag-lock) | DW |
+| [Devastating Heraldry](#devastating-heraldry) | RT |
+| [Dipole Mag-lock](#dipole-mag-lock) | RT, DW |
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duellist's Grip](#duellists-grip) | BC |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
+| [Electromagnetic Enhancement](#electromagnetic-enhancement) | RT |
 | [Extended Barrel](#extended-barrel) | DH1 |
 | [Extended Magazine](#extended-magazine) | DH2, BC, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
 | [Extra Grip](#extra-grip) | DH1, OW |
+| [Extra Large Duplex Mag](#extra-large-duplex-mag) | RT |
 | [Feral Manufacture](#feral-manufacture) | BC |
 | [Fiendish Recoil](#fiendish-recoil) | BC |
 | [Fire Selector](#fire-selector) | DH1, DH2, RT, DW, BC |
@@ -88,6 +94,8 @@ sources:
 | [Home Materials](#home-materials) | DH1 |
 | [Homemade Rounds](#homemade-rounds) | BC |
 | [Infernus (Bomb Upgrade)](#infernus-bomb-upgrade) | OW |
+| [Lasgun Variable Setting](#lasgun-variable-setting) | RT |
+| [Laud Hailer Attachment](#laud-hailer-attachment) | RT |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
@@ -109,6 +117,8 @@ sources:
 | [Photo Sight](#photo-sight) | DH2, BC, OW |
 | [Photo-scope](#photo-scope) | RT |
 | [Pistol Grip](#pistol-grip) | DH2, RT, BC |
+| [Power Field Emitter](#power-field-emitter) | RT |
+| [Precision Barrel](#precision-barrel) | RT |
 | [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
@@ -121,6 +131,7 @@ sources:
 | [Sacred Inscriptions](#sacred-inscriptions) | DH1, DH2 |
 | [Sawn-Off](#sawn-off) | DH1 |
 | [Scavenged](#scavenged) | BC |
+| [Shock Emitters](#shock-emitters) | RT |
 | [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
 | [Single Shot](#single-shot) | BC |
 | [Slow Recharge](#slow-recharge) | BC |
@@ -131,7 +142,7 @@ sources:
 | [Storm Field](#storm-field) | BC |
 | [Suspensor](#suspensor) | DH2, RT, BC, OW |
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
-| [Targeter](#targeter) | DH1, DH2, OW |
+| [Targeter](#targeter) | DH1, DH2, RT, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Trigger Adjustment](#trigger-adjustment) | DH1 |
@@ -349,6 +360,22 @@ Many Imperial Guard regiments are trained to affix their standard issue combat k
 
 _Source: OW Hammer of the Emperor, p. 122_
 
+## Combi-Weapon Mounting
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Per Weapon | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This mounting allows the wielder to create a Combi Weapon with two weapons that they possess as opposed to purchasing one already created. Any two basic ranged weapons or any two pistol weapons can be combined into a combi-weapon. First, select which weapon is the primary weapon and which is the secondary weapon. The primary weapon retains its statistics—rate of fire, ammo capacity, and so forth—while the secondary weapon has its clip size reduced to one and its rate of fire becomes S/–/–. The weight of the new, combined weapon is equal to the weight of the primary weapon plus half the weight of the secondary weapon. Upgrades: Any two Basic Ranged weapons or any two Pistol weapons.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 92 (fan)_
+
 ## Compact
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -459,6 +486,22 @@ The weapon’s hilt, under-barrel grip, or handle is modified to better fit the 
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 60 (fan)_
 
+## Customization Kit
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 0 kg | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This kit allows the user to modify and tweak the specifications of the weapon in such a fashion that is individually tailored to the owner's needs. This grants the [Customized](../qualities/customised-quality.md) Quality to any weapon with this upgrade. Upgrades: Any ranged weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 92 (fan)_
+
 ## Deactivated Safety Features
 
 | Source | Page | Authority | Wt | Availability |
@@ -490,11 +533,28 @@ Because a Deathwatch Kill-team is often deployed without support, the ultimate i
 
 _Source: DW Core Rulebook, p. 157_
 
+## Devastating Heraldry
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 4 kg | Common |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+A multitude of heraldry now covers the weapon, making it more devastating when used as an improvised weapon and making those weapons designed for melee altercations all the more deadly. Ranged Weapons with this upgrade count as an Unbalanced Sword in close combat. Melee weapons with this upgrade gain +1 Damage.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 92 (fan)_
+
 ## Dipole Mag-lock
 
-| Source | Page | Authority | Wt | Req | Renown |
-|---|---|---|---|---|---|
-| DW Core Rulebook | 158 | official | – | 5 | – |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | – | — | 5 | – |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 0.5 kg | Extremely Rare | — | — |
 
 ### Description
 
@@ -503,6 +563,8 @@ _Source: DW Core Rulebook, p. 157_
 For warriors in power armour, mag-locks are as common as holsters for securing weapons. The typical mag-lock consists of strong electromagnets near a suit of power armour’s surface, and mirrored magnets on the weapon to be attached. A dipole mag-lock can reverse its magnetic field to literally propel the weapon into the wielder’s hand. This is typically accomplished by embedding small proximity triggers in the glove of the weapon hand that cause the magnet to reverse polarity when brought near it. However, versions using verbal and more sophisticated somatic cues also exist. A dipole mag-lock grants the Quick Draw Talent for the upgraded weapon. If the character already has Quick Draw, he may draw his weapon as part of a Parry, allowing him to go from unarmed to deflecting an enemy blade with his own in the blink of an eye. Upgrades: Any Pistol or Basic ranged weapon, or any melee weapon that may be wielded in one hand
 
 _Source: DW Core Rulebook, p. 158_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 92 (fan).
 
 ## Discharge Pack
 
@@ -545,6 +607,22 @@ _Source: BC Core Rulebook, p. 170_
 Double-ended ammunition clips designed to shorten reloading time. Users simply flip the clip over when one side is exhausted. The clip is effectively two clips attached to each other and requires two clips worth of ammo to fill. A weapon with these special clips reduces their loading time by half (thus a weapon that takes two Full Actions to reload becomes a single Full Action). Normally only utilised by officers—troopers finding tape just as effective to holding to clips together, and a lot cheaper! Upgrades: Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip.
 
 _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo Clips”)_
+
+## Electromagnetic Enhancement
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+A series of Electromagnetic Emitters are placed within the barrel of a firearm, augmenting any ammunition, projectile, or energy beam passing through. Any weapon with this upgrade gains +3 damage and +2 Penetration, and loses the [Primitive](../qualities/primitive-quality.md) Quality if it has it. Upgrades: Any Ranged Weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 92 (fan)_
 
 ## Extended Barrel
 
@@ -674,6 +752,22 @@ The Extra Grip upgrade on page 141 should include the addition: “You may choos
 _Source: DH1 Errata v3.0, p. 8_
 
 <!-- /errata -->
+
+## Extra Large Duplex Mag
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | Base x1.5 | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+This modified magazine system is capable of holding an enormous amount of ammunition, and is available in a wide variety of styles, including magazines, ammunition belts, and high yield batteries. Weapons with this upgrade double their Clip size. Upgrades: Any Ranged Weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan) (described under “Extra-Large Duplex Magazine”)_
 
 ## Feral Manufacture
 
@@ -961,6 +1055,38 @@ _Source: BC Core Rulebook, p. 172_
 By reducing the availability by one step, a bomb can be upgraded to carry an infernus payload. It changes its damage to energy and gains the Flame trait.
 
 _Source: OW Aces and Eagles, p. 38 (fan) (described under “Infernus”)_
+
+## Lasgun Variable Setting
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 1 kg | Scarce |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The Lasguns in use by the Imperium utilize a standard power pack, and with a modification attachment can be made to be more tactically flexible. This attachment comes with a variable setting option, allowing it to fire higherpowered bursts. It may be changed to overcharge mode, dealing +1 Damage, but using two shots worth of ammunition per shot fired. Further, the lasgun may be changed to overload mode, dealing +2 Damage and gaining +2 Penetration. In this case, the lasgun uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable. Upgrades: Any Pistol or Basic Las Weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
+
+## Laud Hailer Attachment
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Equipped with a vox system that blasts Imperial battle hymns, weapons with this upgrade strike terror into any foolish enough to charge them. When using the Suppressing Fire action, any weapon with this upgrade applies a -10 penalty to all tests made to resist pinning. Upgrades: All weapons capable of Suppressing Fire
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
 
 ## Loyalty Spirit (Arcane)
 
@@ -1398,6 +1524,38 @@ This modified handle is designed for smoother usage, and allows the weapon to be
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Power Field Emitter
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | Extremely Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+An ancient and powerful piece of technology, this emitter produces a Power Field that envelops the blade of any weapon it is affixed to. Any weapon with this upgrade gains the [Power Field](../qualities/power-field-quality.md) Quality and increases it's Damage and Pen by 2. Upgrades: Any Melee Weapon without the [Power Field](../qualities/power-field-quality.md) Quality
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
+
+## Precision Barrel
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2.5 kg | Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+A longer and more precisely machined barrel allows the shots fired from the weapon it is installed in to fire longer ranges with increased accuracy. Increase the weapon's range by 10 meters. Upgrades: Any Ranged Weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
+
 ## Preysense Sight
 
 | Source | Page | Authority | Wt | Availability | Req | Renown |
@@ -1649,6 +1807,22 @@ In the Vortex, bone-pickers constantly scavenge the endless fields of war for we
 
 _Source: BC Core Rulebook, p. 172_
 
+## Shock Emitters
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Legends of the Expanse (2-9-18).
+
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 2 kg | Very Rare |
+
+### Description
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+A series of electrical shock emitting attachments, these allow the wielder to more easily take down foes. A weapon with this upgrade gains the [Shocking](../qualities/shocking-quality.md) Quality. Upgrades: Any Melee Weapon
+
+_Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
+
 ## Silencer
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1856,6 +2030,7 @@ _Source: OW Hammer of the Emperor, p. 123_
 | DH1 The Inquisitor's Handbook | 180 | official | +1.5kg | 2,250 | Rare |
 | OW Core Rulebook | 189 | official | +1.5kg | — | Rare |
 | DH2 Core Rulebook | 165 | official | +1.5kg | — | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 1.5 kg | — | Rare |
 
 ### Description
 
@@ -1864,6 +2039,8 @@ _Source: OW Hammer of the Emperor, p. 123_
 Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 180_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 93 (fan).
 
 #### Only War
 

@@ -3,14 +3,15 @@ title: "Thunder Charge"
 slug: thunder-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-31
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p129"
   - "bc/bc-core-rulebook p133"
   - "ow/ow-core-rulebook p153"
   - "dh2/dh2-core-rulebook p133"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p73"
   - "dh2/dh2-dark-heresy-2nd-ed-faq-v12 p10"
 ---
 
@@ -26,6 +27,7 @@ sources:
 | BC Core Rulebook | 133 | official | 3 | Strength 50 | — |
 | OW Core Rulebook | 153 | official | 3 | Strength 50 | Strength, Offence |
 | DH2 Core Rulebook | 133 | official | 3 | Strength 50 | Strength, Offence |
+| RT Legends of the Expanse (2-9-18) | 73 | fan | — | Strength 50 | — |
 
 ## Rules text
 
@@ -48,6 +50,12 @@ Same text in: OW Core Rulebook, p. 153.
 The Acolyte charges into combat using his body as an additional weapon. Driven by his rage and momentum, the impact of such a charge can knock foes flying or bring them to their knees. When he makes a Charge action, he can barrel through enemies to get to his target. The character makes an Opposed Strength test against each foe in his way (those who his movement would take him past or through). Each foe that loses the Opposed test is knocked Prone. After resolving these Opposed tests, the character’s Charge action resolves against his original target as normal.
 
 _Source: DH2 Core Rulebook, p. 133_
+
+### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+The Explorer charges into combat using his armoured body as an additional weapon. Driven by his armour and the Explorer’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Explorer makes a Charge Action, first make an unarmed attack against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Explorer had used the Knock Down Action. Once this attack has been resolved, the Explorer may make his normal Charge Attack as normal.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 73 (fan)_
 
 <!-- errata -->
 

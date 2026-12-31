@@ -4,10 +4,11 @@ slug: shadowsword
 type: vehicle
 created: 2026-12-26
 updated: 2026-12-27
-lines: [ow]
-tags: [vehicle, imperial-guard, line-ow]
+lines: [rt, ow]
+tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
   - "ow/ow-shield-of-humanity p145"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p122"
 ---
 
 # Shadowsword
@@ -61,3 +62,26 @@ Sister tank to the Baneblade, the Shadowsword’s formidable frame is home to th
 As one of the largest non-starship-based weapons in the Imperial arsenal, the Volcano Cannon is a sight to behold on the battlefield. Each lance of white-blue energy that leaps from its barrel blinds any foolish enough to look directly upon it, and seconds later whatever the Shadowsword targeted is often reduced to a massive smoking crater. The weapon is overkill in most instances, but as most Shadowswords hail from worlds that maintain their own Titan Legions, the Shadowswords act as additional anti-Titan firepower, working as hunter- killer tanks that enemy titans tend to neglect in favour of larger targets. This is useful as the gun must recharge after each shot, leaving the Shadowsword stationary and temporarily vulnerable to counter-attack.
 
 _Source: OW Shield of Humanity, p. 145_
+
+## Rogue Trader – Legends of the Expanse (fan)
+
+_Fan-made material._
+
+The Only War profile, for use in Rogue Trader, except:
+
+- **Crew:** Commander, Driver, 4 Gunners, Enginseer
+- **Availability:** Unique, [Best Craftsmanship](../qualities/craftsmanship.md)
+
+### Special rules in this book
+
+**Command and Control:** +10 to command tests while in this vehicle
+
+**Damage Control:** When this vehicle takes critical damage the result may be re-rolled, but the second result stands. Putting out fires in this vehicle is a free action.
+
+**Problematic Targeting:** The Shadowsword's size is so great that any All Facing weapon may have difficulties targeting certain enemies as their line of site will be blocked.
+
+**Improved Reinforced Hull:** When a vehicle with Reinforced Hull receives a critical hit, halve the result rounding up. This does not affect rolls on the critical hit chart from [Righteous Fury](../rules/attacks.md). If a Mechanic is stationed onboard this rule applies to Righteous Fury rolls as well and provides a +20 bonus to put out all fires.
+
+**Super-Heavy:** This vehicle may drive over obstacles 5 meters high or bulldoze it's way through walls, forests, or medium size buildings with no negative effects.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 122 (fan)_

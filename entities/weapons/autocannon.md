@@ -3,7 +3,7 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -13,6 +13,7 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
   - "rt/rt-the-fringe-is-yours p95"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["M34 Autocannon"]
 ---
@@ -39,6 +40,7 @@ aliases: ["M34 Autocannon"]
 | RT Faith and Coin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | — | Very Rare |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/3/- | 3d10+8I | 6 | — | — | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | [Reliable](../qualities/reliable-quality.md) | 40 kg | — | Very Rare |
 
 ### Description
 
@@ -67,6 +69,12 @@ _Source: DH2 Core Rulebook, p. 156_
 A self-loading solid-projectile weapon that fires heavy slugs, the Autocannon is effective against both infantry and light vehicles.
 
 _Source: RT The Fringe is Yours, p. 98 (fan)_
+
+#### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
+
+Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective anti-infantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
+
+_Source: RT Legends of the Expanse (2-9-18), p. 78 (fan)_
 
 ## M34 Autocannon
 

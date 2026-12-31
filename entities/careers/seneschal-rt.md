@@ -3,7 +3,7 @@ title: "Seneschal (RT)"
 slug: seneschal-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p67"
   - "rt/rt-corerulebook p68"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p42"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p43"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p3"
 ---
 
@@ -278,6 +281,115 @@ Rank 8, 30,000–34,999 xp.
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Pilot Skill, Ag 40 |
 
 _Source: RT Core Rulebook, p. 66–68_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,500 | 2,000 |
+| Ballistic Skill | 1,500 | 2,000 |
+| Strength | 3,000 | 3,500 |
+| Toughness | 1,500 | 2,000 |
+| Agility | 1,500 | 2,000 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 1,000 | 1,500 |
+| Willpower | 3,000 | 3,500 |
+| Fellowship | 1,000 | 1,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Drive](../skills/drive-skill.md) (Any) | 200 | Skill | — |
+| [Navigate](../skills/navigate-skill.md) (Any) | 200 | Skill | — |
+| [Pilot](../skills/pilot-skill.md) (Any) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Any) (x2) | 200 | Skill | — |
+| [Scholastic Lore](../skills/scholastic-lore-skill.md) (Legend) +20 | 200 | Skill | Scholastic Lore (Legend) +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Common Lore Mastery](../talents/common-lore-mastery.md) | 500 | Talent | Seneschal, Common Lore (Any) (x3), Total Recall |
+| [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Lore Savant](../talents/lore-savant.md) | 500 | Talent | Seneschal |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter |
+| [Street Fighting](../talents/street-fighting.md) | 500 | Talent | WS 30 |
+| [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 500 | Talent | WS 35, AG 35 |
+| [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | WS 35, AG 35 |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Drive](../skills/drive-skill.md) (Any) +10 | 200 | Skill | Drive (Any) |
+| [Navigate](../skills/navigate-skill.md) (Any) +10 | 200 | Skill | Navigate (Any) |
+| [Pilot](../skills/pilot-skill.md) (Any) +10 | 200 | Skill | Pilot (Any) |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Commerce Savant](../talents/commerce-savant.md) | 500 | Talent | Seneschal |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Scholastic Lore Mastery](../talents/scholastic-lore-mastery.md) | 500 | Talent | Seneschal, Scholastic Lore (Any) (x3), Total Recall |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Speed Reading](../talents/speed-reading.md) | 500 | Talent | Literacy, Total Recall |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Drive](../skills/drive-skill.md) (Any) +20 | 200 | Skill | Drive (Any) +10 |
+| [Navigate](../skills/navigate-skill.md) (Any) +20 | 200 | Skill | Navigate (Any) +10 |
+| [Pilot](../skills/pilot-skill.md) (Any) +20 | 200 | Skill | Pilot (Any) +10 |
+| [Speak Language](../skills/speak-language-skill.md) (Any) (x2) | 200 | Skill | — |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Forbidden Lore Mastery](../talents/forbidden-lore-mastery.md) | 500 | Talent | Seneschal, Forbidden Lore (Any) (x3), Total Recall |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
+| [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40, Unarmed Warrior |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 42–43_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Fellowship (x2)](../traits/unnatural-characteristic.md) | 1000 |
+| 11 | [Unnatural Agility (x2)](../traits/unnatural-characteristic.md) | 2000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 

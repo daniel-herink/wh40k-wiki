@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -41,6 +41,7 @@ sources:
   - "rt/rt-fear-and-loathing-1-5-2"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-legends-of-the-expanse-2-9-18"
   - "rt/rt-stars-of-inequity"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-fringe-is-yours"
@@ -196,7 +197,7 @@ sources:
 | [DX-4 Technical Drone](#dx-4-technical-drone) | RT |
 | [DX-W Warscaper Drone](#dx-w-warscaper-drone) | RT |
 | [Early Warning Override](#early-warning-override) | RT |
-| [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
+| [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1, RT |
 | [Eldar Jetbike](#eldar-jetbike) | RT |
 | [Eldar Medkit](#eldar-medkit) | RT |
 | [Eldar Medkit (Advanced)](#eldar-medkit-advanced) | RT |
@@ -220,7 +221,7 @@ sources:
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
 | [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
 | [Gaze of Flame](#gaze-of-flame) | RT |
-| [Gene Printer](#gene-printer) | DH1 |
+| [Gene Printer](#gene-printer) | DH1, RT |
 | [Gil Filter](#gil-filter) | DH1 |
 | [Glimmerstone](#glimmerstone) | BC |
 | [Glo-slug of Dusk](#glo-slug-of-dusk) | DH1 |
@@ -245,7 +246,7 @@ sources:
 | [Helm of Varthion](#helm-of-varthion) | DW |
 | [Helmet Augmentations](#helmet-augmentations) | BC |
 | [High Explosive Shell](#high-explosive-shell) | OW |
-| [High-grade Promethium](#high-grade-promethium) | BC |
+| [High-grade Promethium](#high-grade-promethium) | RT, BC |
 | [Holo Visor](#holo-visor) | DH1 |
 | [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
@@ -288,15 +289,15 @@ sources:
 | [Lightning Heart](#lightning-heart) | DW |
 | [Line Ascender](#line-ascender) | DH1 |
 | [Lion's Mane](#lions-mane) | DW |
-| [Lock-Punch](#lock-punch) | DH1 |
+| [Lock-Punch](#lock-punch) | DH1, RT |
 | [Logarithmic Horizon Database](#logarithmic-horizon-database) | RT |
 | [Long Duration Ration Pack](#long-duration-ration-pack) | DH1 |
 | [Lord Marshal Goreman's Carta Sanguine](#lord-marshal-goremans-carta-sanguine) | DH1 |
 | [Loudener](#loudener) | RT |
 | [Luminum Tats](#luminum-tats) | DH1 |
 | [Magboots](#magboots) | DH1, DH2, RT, OW |
-| [Magnacles](#magnacles) | DH1 |
-| [Magnetic Harness](#magnetic-harness) | DH1 |
+| [Magnacles](#magnacles) | DH1, RT |
+| [Magnetic Harness](#magnetic-harness) | DH1, RT |
 | [Malfi-Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
 | [Man-Stopper Bullets](#man-stopper-bullets) | DH1, DH2, RT, BC, OW |
 | [Mantle of Ophelia](#mantle-of-ophelia) | DH1 |
@@ -340,7 +341,7 @@ sources:
 | [Phase Shifter](#phase-shifter) | RT |
 | [Phylactery](#phylactery) | RT |
 | [Pict Fly](#pict-fly) | DH1 |
-| [Pinner](#pinner) | DH1 |
+| [Pinner](#pinner) | DH1, RT |
 | [Planetary Codex](#planetary-codex) | RT |
 | [Portable Gravity Adjustment Panels](#portable-gravity-adjustment-panels) | RT |
 | [Porter](#porter) | DH1 |
@@ -495,7 +496,7 @@ sources:
 | [Velocity Tracker](#velocity-tracker) | RT |
 | [Velox-Pattern Servitor](#velox-pattern-servitor) | DH1 |
 | [Venic Noose](#venic-noose) | BC |
-| [Vertical Spindle Set](#vertical-spindle-set) | DH1 |
+| [Vertical Spindle Set](#vertical-spindle-set) | DH1, RT |
 | [Vial of Aleynikov's Bane](#vial-of-aleynikovs-bane) | RT |
 | [Vindicare Spy Mask](#vindicare-spy-mask) | DH1 |
 | [Vindicare Stealth Suit](#vindicare-stealth-suit) | DH1 |
@@ -508,9 +509,9 @@ sources:
 | [Void Suit (Selenite-pattern)](#void-suit-selenite-pattern) | RT |
 | [Vortex Pendant](#vortex-pendant) | BC |
 | [Vox Bug](#vox-bug) | DH1 |
-| [Vox Privacy Field](#vox-privacy-field) | DH1 |
+| [Vox Privacy Field](#vox-privacy-field) | DH1, RT |
 | [Vox Tracker](#vox-tracker) | DH1 |
-| [Vox-Pickup](#vox-pickup) | DH1 |
+| [Vox-Pickup](#vox-pickup) | DH1, RT |
 | [Wall Eater](#wall-eater) | DH1 |
 | [Warp Amulet](#warp-amulet) | DH1 |
 | [Warp Jump Generator](#warp-jump-generator) | RT |
@@ -2607,6 +2608,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 119 | official | +2 kg | +1,000 | Rare |
+| RT Legends of the Expanse (2-9-18) (as “Ecclesiarchal Overlay”) | 99 | fan | 2 kg | — | Very Rare |
 
 ### Description
 
@@ -2615,6 +2617,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 Comprised from the extensive Ministorumapproved iconography, engraved prayers, mottos, and purity seals, an Overlay can be applied to any normal suit of armour. Aside from marking the wearer as a devout follower of the God-Emperor, it also grants +10 bonus to Command and Fellowship Tests when the character seeks to inspire, lead, and rally the faithful.
 
 _Source: DH1 Blood of Martyrs, p. 118_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 94 (fan).
 
 ## Eldar Jetbike
 
@@ -2972,6 +2976,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 15 kg | 1,500 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 15 kg | — | Rare |
 
 ### Description
 
@@ -2980,6 +2985,8 @@ _Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 This compact piece of apparatus can be worn as a backpack, and will provide (with reasonable accuracy) confirmation as to whether two pieces of biological residue come from the same person. They are used by the Arbites Verispex teams to prove guilt based upon gene-spoor (hair follicles, skin, etc.) left at crime scenes. While many would-be criminals decry this “evidence” as suspicious at best, Lord Marshal Goreman asserts that the devices are serviced regularly by trained Adeptus Mechanicus personnel. Gene printers are relatively simple devices, and lack the nuanced power of the larger, holy Omnissian constructs stored within the great altar-templums of the Mechanicus. These legendary devices are said to be able to unspool a supplicant’s genome all the way back to ancient Terra, providing a wealth of genetic information about him and his entire line. The gene-printer requires an Ordinary (+20) [Tech-Use](../skills/tech-use-skill.md) Test to perform the proper rituals of tek-obeisance. A success will confirm whether or not two gene-spoor samples placed within the device come from the same person. The machine-spirits of gene-printers are relatively simple, however, and at the GM’s discretion, complex genetic factors (genetic manipulation, twins, xenos tampering, etc.) may interfere with the result.
 
 _Source: DH1 Book of Judgement, p. 68_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 87 (fan).
 
 ## Gil Filter
 
@@ -3383,6 +3390,7 @@ _Source: OW Core Rulebook, p. 195_
 | Source | Page | Authority | Can Upgrade | Availability |
 |---|---|---|---|---|
 | BC Core Rulebook | 173 | official | Any Flame weapon | Scarce |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | — | Scarce |
 
 ### Description
 
@@ -3391,6 +3399,8 @@ _Source: OW Core Rulebook, p. 195_
 Most promethium is poorly refined or has already been through the engines of a shuttle or generator before it finds its way into the canisters of a flamer; high-grade promethium, as the name suggests, is of a much better quality and allows a flamer to fire further with a cleaner jet. The weapon adds 20 to its range.
 
 _Source: BC Core Rulebook, p. 174_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 91 (fan).
 
 ## Holo Visor
 
@@ -4106,6 +4116,7 @@ _Source: DW Honour the Chapter, p. 130 (described under “the Lion’s Mane (Di
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 0.2 kg | 300 | Scarce |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 0.2 kg | — | Scarce |
 
 ### Description
 
@@ -4114,6 +4125,8 @@ _Source: DW Honour the Chapter, p. 130 (described under “the Lion’s Mane (Di
 A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backfire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly flimsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misfires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
 
 _Source: DH1 Book of Judgement, p. 68_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 88 (fan).
 
 ## Logarithmic Horizon Database
 
@@ -4241,6 +4254,7 @@ _Source: DH1 Errata v3.0, p. 14_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 1.5 kg | 120 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 1.5 kg | — | Rare |
 
 ### Description
 
@@ -4249,6 +4263,8 @@ _Source: DH1 Errata v3.0, p. 14_
 These are magnetised handclamps—a snap-open hoop constructed of hardened and tempered steel that seals around a suspect’s wrist and locks together using powerful magnets. These same magnets (controlled by a simple set of buttons operated by the keyholder) allow suspects to be rapidly clamped to lampposts, Rhino APCs, or other metallic objects. The magnets are intensely powerful, and almost impossible to separate from each other or whatever they are attached to. Arbites officers usually carry at least two pairs of these on their person at any time, and most Arbites vehicles contain dozens. Magnacles are about as advanced and well constructed as wrist restraints can get. All Tests (Contortionist, Security, or even pure Strength) to escape the bonds are always taken with at least a Very Hard (-30) penalty, and take three times as long as normal.
 
 _Source: DH1 Book of Judgement, p. 68_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 89 (fan).
 
 #### Restraining a Target
 
@@ -4261,6 +4277,7 @@ _Source: DH1 Book of Judgement, p. 70_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 10 kg | 500 | Scarce |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 10 kg | — | Scarce |
 
 ### Description
 
@@ -4269,6 +4286,8 @@ _Source: DH1 Book of Judgement, p. 70_
 The Magnetic Harness finds use on many Calixian worlds where Hive structures and readily abundant metal surfaces are not common occurances, or where an Arbitrator must operate alone. The multiple magnets can either be used as simple surfaces, or as magnetic field generators of their own. The first of their type were simple metal plates, strapped to the arms, legs, and torso of the Arbitrators of Iocanthos, but the system has long since been refined by Calixian Tech-Adepts. Each magnetic plate can be activated and de-activated individually, holding a weapon, piece of equipment, or even a suspect to the plate. Simple taps on the center of the plate set the device to release when pressure is applied, or to hold until the Arbitrator inputs a command sequence. An Arbitrator with a magnetic harness is treated as having the Quick Draw Talent, usable on any object stored on his magnetic harness. In addition, if an Arbitrator has the Quick Draw Talent he may also stow equipment weapons as a Free Action.
 
 _Source: DH1 Book of Judgement, p. 69_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 89 (fan).
 
 ## Malfi-Pattern Eliminator-Mastiff
 
@@ -5031,6 +5050,7 @@ _Source: DH1 The Radical's Handbook, p. 158_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 5 kg | 2,000 | Near Unique |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 5 kg | — | Near Unique |
 
 ### Description
 
@@ -5039,6 +5059,8 @@ _Source: DH1 The Radical's Handbook, p. 158_
 Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged fluctuating mag-field. Though it does not magnetically charge items itself, it greatly amplifies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and [Best Craftsmanship](../qualities/craftsmanship.md) versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.
 
 _Source: DH1 Book of Judgement, p. 69_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 89 (fan).
 
 ## Planetary Codex
 
@@ -7356,6 +7378,7 @@ _Source: BC Tome of Blood, p. 46_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 20 kg | 1,500 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 20 kg | — | Rare |
 
 ### Description
 
@@ -7575,6 +7598,7 @@ _Source: DH1 The Radical's Handbook, p. 159_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 1 kg | 500 | Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 1 kg | — | Rare |
 
 ### Description
 
@@ -7583,6 +7607,8 @@ _Source: DH1 The Radical's Handbook, p. 159_
 Much in demand amongst the secretive Kasballica crime lords, these energy fields create a shimmering dome of force which sound and light do not penetrate. These fields are used to obfuscate their users from the prying eyes of Arbites and Enforcers alike, the better to smoothly affect the lucrative transactions these underworld lords and ladies thrive upon. A privacy field generates a dome of flickering blue light with a ten-foot radius that cannot be seen through or eavesdropped upon. The field offers no physical protection whatsoever, other than visual cover. Each is unique, usually mounted in a small handled case or on a Servo-Skull.
 
 _Source: DH1 Book of Judgement, p. 70_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 90 (fan).
 
 ## Vox Tracker
 
@@ -7603,6 +7629,7 @@ _Source: DH1 The Radical's Handbook, p. 159_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Book of Judgement | 70 | official | 0.01 kg | 100 | Very Rare |
+| RT Legends of the Expanse (2-9-18) | 99 | fan | 0.01 kg | — | Very Rare |
 
 ### Description
 
@@ -7611,6 +7638,8 @@ _Source: DH1 The Radical's Handbook, p. 159_
 These tiny devices, taking the form of black boxes no larger than the joint of a child’s thumb, are technological wonders from a forgotten age. They are capable of eavesdropping upon any conversation within a 10-metre radius. They can either record up to 100 hours of such conversation, or directly transmit them contemporaneously in short, secure bursts to waiting receivers. The Arbites make extensive use of this equipment to obtain damning evidence against suspects. Enforcers make use of similar devices, though usually they are less sophisticated and easier to detect. The Inquisition also has a great fondness for these machines. Activating a vox-pickup is a Full Action, though they are so simple to use that no [Tech-Use](../skills/tech-use-skill.md) Test is required. Detecting an activated vox-pickup is a far harder proposition: anyone searching for one that has been planted must make an Opposed [Search](../skills/search-skill.md) Test, pitting his Search Test against an Intelligence Test taken by the person who concealed the voxpickup. At the GM’s discretion, modifiers may be applied for possessing equipment which can detect burst transmissions, or for having foreknowledge of the actual existence of voxpickups in a given location.
 
 _Source: DH1 Book of Judgement, p. 70_
+
+Same text in: RT Legends of the Expanse (2-9-18) p. 90 (fan).
 
 ## Wall Eater
 

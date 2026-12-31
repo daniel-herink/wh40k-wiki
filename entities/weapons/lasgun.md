@@ -3,7 +3,7 @@ title: "Lasgun"
 slug: lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -16,6 +16,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
   - "dh1/dh1-humanity-s-shield-5-6-17 p59"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p98"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
   - "dw/dw-living-errata-v1-1 p11"
 aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
@@ -155,6 +156,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | — | Rare |
 | DH1 Humanity's Shield (5-6-17) | 59 | fan | Basic | 100m | S/3/- | 1d10+3 | 0 | 30 | Half | Lasgun Variable Setting | 4.5 kg | 1000 | Scarce |
+| RT Legends of the Expanse (2-9-18) | 98 | fan | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | – | 4.5 kg | — | Rare |
 
 ### Description
 
@@ -164,7 +166,9 @@ A highly refined variant of the standard lasgun, the triplex offers alternative 
 
 _Source: OW Core Rulebook, p. 177 (described under “Triplex Pattern”)_
 
-Same text in: DH1 Humanity's Shield (5-6-17) p. 59 (fan).
+Same text in: DH1 Humanity's Shield (5-6-17) p. 59 (fan); RT Legends of the Expanse (2-9-18) p. 80 (fan).
+
+In RT Legends of the Expanse (2-9-18) (fan): burst mode gives Felling (1), not Felling (4).
 
 <!-- errata -->
 

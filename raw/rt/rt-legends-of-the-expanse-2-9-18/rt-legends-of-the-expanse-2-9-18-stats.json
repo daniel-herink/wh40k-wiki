@@ -1,0 +1,25 @@
+{
+ "slug": "rt-legends-of-the-expanse-2-9-18",
+ "pages": 132,
+ "chars": 289755,
+ "avg_chars": 2195,
+ "empty_pages": [
+  98,
+  99,
+  104,
+  126,
+  131
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 200538,
+ "dup_dropped": 0,
+ "rotated_dropped": 1779,
+ "table_dropped": 0,
+ "running_dropped": 130,
+ "drop_caps": 0,
+ "tables_rendered": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 12.1,
+ "error": null
+}

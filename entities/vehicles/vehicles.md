@@ -175,31 +175,51 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | Vehicle | Game line | Type | Structural integrity | Source |
 |---|---|---|---|---|
 | [Atlas Recovery Vehicle](atlas-recovery-vehicle.md) | OW | Tracked Vehicle | 35 | OW Shield of Humanity, p. 142 |
+| [Atlas Recovery Vehicle](atlas-recovery-vehicle.md) | RT | Tracked Vehicle | 35 | RT Legends of the Expanse (2-9-18), p. 101 (fan) |
 | [Bane Wolf Chem Tank](bane-wolf-chem-tank.md) | OW | Tracked Vehicle | 30 | OW Shield of Humanity, p. 140 |
+| [Bane Wolf Chem Tank](bane-wolf-chem-tank.md) | RT | Tracked Vehicle | 30 | RT Legends of the Expanse (2-9-18), p. 102 (fan) |
 | [Baneblade](baneblade.md) | OW | Tracked Vehicle | 120 | OW Core Rulebook, p. 221 |
+| [Baneblade](baneblade.md) | RT | Tracked Vehicle | 120 | RT Legends of the Expanse (2-9-18), p. 103 (fan) |
 | [Basilisk](basilisk.md) | OW | Tracked Vehicle | 40 | OW Core Rulebook, p. 219 |
+| [Basilisk](basilisk.md) | RT | Tracked Vehicle | 40 | RT Legends of the Expanse (2-9-18), p. 105 (fan) |
 | [Centaur Carrier](centaur-carrier.md) | OW | Tracked Vehicle | 25 | OW Shield of Humanity, p. 143 |
+| [Centaur Carrier](centaur-carrier.md) | RT | Tracked Vehicle | 25 | RT Legends of the Expanse (2-9-18), p. 106 (fan) |
 | [Chimera](chimera.md) | OW | Tracked Vehicle | 35 | OW Core Rulebook, p. 218 |
 | [Chimera](chimera.md) | DH2 | Tracked | 35 | DH2 Core Rulebook, p. 192 |
+| [Chimera](chimera.md) | RT | Tracked Vehicle | 35 | RT Legends of the Expanse (2-9-18), p. 107 (fan) |
 | [Customised Tauros Assault Vehicle](customised-tauros-assault-vehicle.md) | OW | Wheeled Vehicle | 20 | OW Final Testament, p. 140 |
 | [Cyclops Demolition Vehicle](cyclops-demolition-vehicle.md) | OW | Tracked Vehicle | 10 | OW Shield of Humanity, p. 144 |
+| [Cyclops Demolition Vehicle](cyclops-demolition-vehicle.md) | RT | Tracked Vehicle | 10 | RT Legends of the Expanse (2-9-18), p. 108 (fan) |
 | [Devil Dog](devil-dog.md) | OW | Tracked Vehicle | 30 | OW No Surrender, p. 135 |
 | [Dominate Supply Truck](dominate-supply-truck.md) | OW | Wheeled Vehicle | 26 | OW Game Master's Kit, p. 25 |
 | [Dracosan Armored Transport](dracosan-armored-transport.md) | RT | Ground Vehicle (Tracked) | 75 | RT The Fringe is Yours, p. 145 |
 | [Griffon Heavy Mortar](griffon-heavy-mortar.md) | OW | Tracked Vehicle | 40 | OW Shield of Humanity, p. 138 |
+| [Griffon Heavy Mortar](griffon-heavy-mortar.md) | RT | Tracked Vehicle | 40 | RT Legends of the Expanse (2-9-18), p. 109 (fan) |
 | [Hades Breaching Drill](hades-breaching-drill.md) | OW | Tracked Vehicle | 20 | OW Shield of Humanity, p. 139 |
+| [Hades Breaching Drill](hades-breaching-drill.md) | RT | Tracked Vehicle | 20 | RT Legends of the Expanse (2-9-18), p. 110 (fan) |
 | [Hellhound Flame Tank](hellhound-flame-tank.md) | OW | Tracked Vehicle | 30 | OW Core Rulebook, p. 219 |
+| [Hellhound Flame Tank](hellhound-flame-tank.md) | RT | Tracked Vehicle | 30 | RT Legends of the Expanse (2-9-18), p. 111 (fan) |
 | [Hydra Flak Tank](hydra-flak-tank.md) | OW | Tracked Vehicle | 40 | OW Shield of Humanity, p. 137 |
+| [Hydra Flak Tank](hydra-flak-tank.md) | RT | Tracked Vehicle | 40 | RT Legends of the Expanse (2-9-18), p. 112 (fan) |
 | [Leman Russ Battle Tank](leman-russ-battle-tank.md) | OW | Tracked Vehicle | 55 | OW Core Rulebook, p. 216 |
+| [Leman Russ Battle Tank](leman-russ-battle-tank.md) | RT | Tracked Vehicle | 55 | RT Legends of the Expanse (2-9-18), p. 113 (fan) |
 | [Leman Russ Demolisher](leman-russ-demolisher.md) | OW | Tracked Vehicle | 60 | OW Core Rulebook, p. 217 |
+| [Leman Russ Demolisher](leman-russ-demolisher.md) | RT | Tracked Vehicle | 60 | RT Legends of the Expanse (2-9-18), p. 114 (fan) |
 | [Leman Russ Executioner](leman-russ-executioner.md) | OW | Tracked Vehicle | 55 | OW Shield of Humanity, p. 136 |
+| [Leman Russ Executioner](leman-russ-executioner.md) | RT | Tracked Vehicle | 55 | RT Legends of the Expanse (2-9-18), p. 115 (fan) |
 | [Leman Russ Exterminator](leman-russ-exterminator.md) | OW | Tracked Vehicle | 55 | OW Shield of Humanity, p. 135 |
+| [Leman Russ Exterminator](leman-russ-exterminator.md) | RT | Tracked Vehicle | 55 | RT Legends of the Expanse (2-9-18), p. 116 (fan) |
 | [Leman Russ Incinerator](leman-russ-incinerator.md) | RT | Ground Vehicle (Tracked) | 55 | RT The Fringe is Yours, p. 144 |
 | [Leman Russ Vanquisher](leman-russ-vanquisher.md) | OW | Tracked Vehicle | 55 | OW Core Rulebook, p. 218 |
+| [Leman Russ Vanquisher](leman-russ-vanquisher.md) | RT | Tracked Vehicle | 55 | RT Legends of the Expanse (2-9-18), p. 117 (fan) |
 | [Manticore Rocket Battery](manticore-rocket-battery.md) | OW | Tracked Vehicle | 40 | OW Shield of Humanity, p. 138 |
+| [Manticore Rocket Battery](manticore-rocket-battery.md) | RT | Tracked Vehicle | 40 | RT Legends of the Expanse (2-9-18), p. 118 (fan) |
 | [Sabre Gun Platform](sabre-gun-platform.md) | OW | Gun Platform | 14 | OW Shield of Humanity, p. 144 |
+| [Sabre Gun Platform](sabre-gun-platform.md) | RT | Gun Platform | 14 | RT Legends of the Expanse (2-9-18), p. 119 (fan) |
 | [Salamander Command Vehicle](salamander-command-vehicle.md) | OW | Tracked Vehicle | 35 | OW Shield of Humanity, p. 141 |
+| [Salamander Command Vehicle](salamander-command-vehicle.md) | RT | Tracked Vehicle | 35 | RT Legends of the Expanse (2-9-18), p. 120 (fan) |
 | [Salamander Reconnaissance Vehicle](salamander-reconnaissance-vehicle.md) | OW | Tracked Vehicle | 35 | OW Shield of Humanity, p. 140 |
+| [Salamander Reconnaissance Vehicle](salamander-reconnaissance-vehicle.md) | RT | Tracked Vehicle | 35 | RT Legends of the Expanse (2-9-18), p. 121 (fan) |
 | [Scutum-Pattern Bunker](scutum-pattern-bunker.md) | OW | Immobile | 85 | OW Final Testament, p. 140 |
 | [Sentinel](sentinel.md) | RT | Walker | 16 | RT Into the Storm, p. 186 |
 | [Sentinel](sentinel.md) | OW | Walker | 20 | OW Core Rulebook, p. 220 |
@@ -207,11 +227,15 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | [Sentinel Power Lifter (Lathe Pattern, Mark XXV)](sentinel-power-lifter-lathe-pattern-mark-xxv.md) | RT | Walker | 15 | RT Edge of the Abyss, p. 145 |
 | [Sentinel Powerlifter](sentinel-powerlifter.md) | OW | Walker | 20 | OW No Surrender, p. 135 |
 | [Shadowsword](shadowsword.md) | OW | Tracked Vehicle | 120 | OW Shield of Humanity, p. 145 |
+| [Shadowsword](shadowsword.md) | RT | Tracked Vehicle | 120 | RT Legends of the Expanse (2-9-18), p. 122 (fan) |
 | [Stormlord](stormlord.md) | OW | Tracked Vehicle | 120 | OW No Surrender, p. 136 |
 | [Synford-Pattern “Firebomb” Promethium Transport](synford-pattern-firebomb-promethium-transport.md) | OW | Wheeled Vehicle | 25 | OW Final Testament, p. 140 |
 | [Tarantula Sentry Gun](tarantula-sentry-gun.md) | OW | Gun Platform | 12 | OW Shield of Humanity, p. 144 |
+| [Tarantula Sentry Gun](tarantula-sentry-gun.md) | RT | Gun Platform | 12 | RT Legends of the Expanse (2-9-18), p. 123 (fan) |
 | [Tauros Assault Vehicle](tauros-assault-vehicle.md) | OW | Wheeled Vehicle | 20 | OW Shield of Humanity, p. 141 |
+| [Tauros Assault Vehicle](tauros-assault-vehicle.md) | RT | Wheeled Vehicle | 20 | RT Legends of the Expanse (2-9-18), p. 124 (fan) |
 | [Tauros Venator](tauros-venator.md) | OW | Wheeled Vehicle | 25 | OW Shield of Humanity, p. 142 |
+| [Tauros Venator](tauros-venator.md) | RT | Wheeled Vehicle | 25 | RT Legends of the Expanse (2-9-18), p. 125 (fan) |
 | [Taurox](taurox.md) | DH2 | Tracked | 30 | DH2 Forgotten Gods, p. 47 |
 | [Trojan Support Vehicle (Idumea Sub-Pattern 99X)](trojan-support-vehicle-idumea-sub-pattern-99x.md) | RT | Ground Vehicle | 20 | RT Edge of the Abyss, p. 145 |
 | [Virbian Combat Bike](virbian-combat-bike.md) | OW | Wheeled Vehicle | 15 | OW Game Master's Kit, p. 24 |

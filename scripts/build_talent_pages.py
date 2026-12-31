@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_item_pages import (LINE_ORDER, REPRINT, display_heading, md_cell, order_key, slugify,  # noqa: E402
+from build_item_pages import (LINE_ORDER, REPRINT, display_heading, md_cell, order_key, same_notes, slugify,  # noqa: E402
                               source_headings, source_label, word_sim)
 from page_io import snapshot, write_page  # noqa: E402
 
@@ -127,7 +127,7 @@ def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=(), alik
             fan_copy = [b for b in same if b["slug"] in FAN.get(name, {})]
             exact = [b for b in same if b not in fan_copy]
             if exact:
-                out += ["Same text in: " + "; ".join(cite(b, meta) for b in exact) + ".", ""]
+                out += ["Same text in: " + "; ".join(cite(b, meta) for b in exact) + ".", ""] + same_notes(exact, "printed", meta)
             for b in fan_copy:
                 out += [f"Reprinted in shorter form in {cite(b, meta)}. {FAN[name][b['slug']]}".rstrip(), ""]
     return "\n".join(out).rstrip() + "\n"

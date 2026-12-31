@@ -3,7 +3,7 @@ title: "Rogue Trader (RT)"
 slug: rogue-trader-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -12,6 +12,9 @@ sources:
   - "rt/rt-corerulebook p43"
   - "rt/rt-corerulebook p44"
   - "rt/rt-corerulebook p73"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p30"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p31"
+  - "rt/rt-legends-of-the-expanse-2-9-18 p46"
   - "rt/rt-errata-v-1-4-hq p3"
 ---
 
@@ -279,6 +282,115 @@ Rank 8, 30,000–34,999 xp.
 | [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
 
 _Source: RT Core Rulebook, p. 42–44_
+
+## Ranks 9–11 (fan)
+
+> **Fan-made:** these ranks are not from an official rulebook. They appear only in RT Legends of the Expanse (2-9-18).
+
+### Additional characteristic advances
+
+Each gives a further +5, bought after those above.
+
+| Characteristic | Heroic | Master |
+|---|---|---|
+| Weapon Skill | 1,000 | 1,500 |
+| Ballistic Skill | 1,500 | 2,000 |
+| Strength | 3,000 | 3,500 |
+| Toughness | 3,000 | 3,500 |
+| Agility | 1,500 | 2,000 |
+| Intelligence | 1,000 | 1,500 |
+| Perception | 1,500 | 2,000 |
+| Willpower | 1,500 | 2,000 |
+| Fellowship | 1,000 | 1,500 |
+
+### Rank 9
+
+Rank 9, 35,000–39,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Swim](../skills/swim-skill.md) +20 | 200 | Skill | Swim +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) | 200 | Skill | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Frenzy](../talents/frenzy.md) | 500 | Talent | — |
+| [Blade Dancer](../talents/blade-dancer.md) | 500 | Talent | WS 40, Two-Weapon Wielder (Melee) |
+| [Blessed Bolts](../talents/blessed-bolts.md) | 500 | Talent | Bolt Weapon Training (Any) |
+| [Cold Hearted](../talents/cold-hearted.md) | 500 | Talent | — |
+| [Deflect Shot](../talents/deflect-shot.md) | 500 | Talent | Ag 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Interaction Mastery](../talents/interaction-mastery.md) | 500 | Talent | Rogue Trader, Interaction Skills +20 (Any 3) |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Sidearm](../talents/sidearm.md) | 500 | Talent | WS 40, BS 40, Two-Weapon Wielder (Ballistic, Melee) |
+| [Strong Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 30 |
+| [Unpowered Weapon Mastery](../talents/unpowered-weapon-mastery.md) | 500 | Talent | Melee Weapon Training (Universal) |
+| [Whirlwind of Death](../talents/whirlwind-of-death.md) | 500 | Talent | Weapon Skill 40 |
+
+### Rank 10
+
+Rank 10, 40,000–44,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Armour Monger](../talents/armour-monger.md) | 500 | Talent | Int 35, Tech-Use, Trade (Armourer) |
+| [Astounding Leader](../talents/astounding-leader.md) | 500 | Talent | Rogue Trader |
+| [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
+| [Deny the Witch](../talents/deny-the-witch.md) | 500 | Talent | WP 35 |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 500 | Talent | BS 50 |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Hammer Blow](../talents/hammer-blow.md) | 500 | Talent | Crushing Blow |
+| [Investigation Mastery](../talents/investigation-mastery.md) | 500 | Talent | Rogue Trader, Investigation Skills +20 (Any 3) |
+| [Killing Strike](../talents/killing-strike.md) | 500 | Talent | WS 50 |
+| [Masterful Leader](../talents/masterful-leader.md) | 500 | Talent | Rogue Trader |
+| [Never Die](../talents/never-die.md) | 500 | Talent | T 50, WP 50 |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Speed Reading](../talents/speed-reading.md) | 500 | Talent | Literacy, Total Recall |
+| [Stalwart Defense](../talents/stalwart-defence.md) | 500 | Talent | Weapon Skill 50, Fearless |
+| [Storm of Iron](../talents/storm-of-iron.md) | 500 | Talent | BS 45 |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Thunder Charge](../talents/thunder-charge.md) | 500 | Talent | S 50 |
+
+### Rank 11
+
+Rank 11, 45,000–49,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Ciphers](../skills/ciphers-skill.md) (Any) (x4) | 200 | Skill | — |
+| [Secret Tongue](../skills/secret-tongue-skill.md) (Any) (x4) | 200 | Skill | — |
+| [Speak Language](../skills/speak-language-skill.md) (Any) (x4) | 200 | Skill | — |
+| [Tech-Use](../skills/tech-use-skill.md) +10 | 200 | Skill | Tech-Use |
+| [Tech-Use](../skills/tech-use-skill.md) +20 | 200 | Skill | Tech-Use +10 |
+| [Trade](../skills/trade-skill.md) (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| [Trade](../skills/trade-skill.md) (Armourer) +20 | 200 | Skill | Trade (Armourer) +10 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Good Reputation (Any)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Any) |
+| [Legendary Leader](../talents/legendary-leader.md) | 500 | Talent | Rogue Trader, Masterful Leader |
+| [Mastery](../talents/mastery.md) | 500 | Talent | Any Skill +20 |
+| [Meditative Frenzy](../talents/meditative-frenzy.md) | 500 | Talent | Willpower 45, Frenzy, Battle Rage |
+| [Miraculous Survival](../talents/miraculous-survival.md) | 500 | Talent | — |
+| [Peer (Any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Peerless Marksmanship](../talents/peerless-marksmanship.md) | 500 | Talent | BS 40, Per 40, Deadeye Shot, Marksman, Sharpshooter |
+| [Talented (Any)](../talents/talented.md) | 500 | Talent | — |
+| [Target Selection](../talents/target-selection.md) | 500 | Talent | BS 50 |
+| [Preturnatural Speed](../talents/preternatural-speed.md) | 1,000 | Talent | WS 40, Ag 50 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 30–31_
+
+### Optional advances
+
+Only if the GM allows them: the book warns that they may unbalance the game.
+
+| Rank | Advance | Cost |
+|---|---|---|
+| 9 | [Unnatural Toughness (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 10 | [Unnatural Strength (x2)](../traits/unnatural-characteristic.md) | 2000 |
+| 11 | [Unnatural Fellowship (x2)](../traits/unnatural-characteristic.md) | 1000 |
+
+_Source: RT Legends of the Expanse (2-9-18), p. 46_
 
 ## Alternate ranks
 
