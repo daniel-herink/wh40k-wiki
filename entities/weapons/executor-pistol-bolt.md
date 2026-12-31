@@ -13,6 +13,8 @@ class: ["Pistol"]
 
 # Executor Pistol (Bolt)
 
+**Variant rules (fan-made):** [Unified Bolt Weapons](../variant-rules/unified-bolt-weapons.md)
+
 ## Stats by game line
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |

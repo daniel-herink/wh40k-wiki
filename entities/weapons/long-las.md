@@ -12,11 +12,12 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-las-weapons3 p5"
 class: ["Basic"]
 ---
 
 # Long-Las
+
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
 
 ## Stats by game line
 
@@ -27,7 +28,6 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Felling](../qualities/felling-quality.md) (4) | 4.5 kg | — | Scarce |
 | OW Core Rulebook | 175 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), [Felling](../qualities/felling-quality.md) (4) | 4.5 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | [Accurate](../qualities/accurate-quality.md), [Felling](../qualities/felling-quality.md) (4), [Reliable](../qualities/reliable-quality.md) | 4.5 kg | — | Scarce |
-| DH1 Las Weapons | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md); uses 2 charges per shot | 7 kg | 450 | Scarce |
 
 ## Description
 

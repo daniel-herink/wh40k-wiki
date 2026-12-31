@@ -16,7 +16,6 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-las-weapons3 p3"
   - "dh1/dh1-darkheresy-errata-v3-0 p15"
   - "bc/bc-errata-english-cs3-hq p5"
   - "dw/dw-living-errata-v1-1 p11"
@@ -26,6 +25,8 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV �
 # Laspistol
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
 
 ## Description
 
@@ -55,7 +56,6 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV �
 | BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Common | — | — |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | [Reliable](../qualities/reliable-quality.md) | 1.5 kg | — | Common | — | — |
-| DH1 Las Weapons | 3 | fan | Pistol | 30m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 1.5 kg | 50 | Common | — | — |
 
 ### Description
 

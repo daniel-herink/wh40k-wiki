@@ -14,6 +14,8 @@ sources:
 
 # Extra Hefty
 
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md), [Unified Bolt Weapons](../variant-rules/unified-bolt-weapons.md)
+
 > **Fan-made:** this quality is not from an official rulebook. It appears only in DH1 Las Weapons and DH1 Bolters v2.2.
 
 Quality of: weapons.

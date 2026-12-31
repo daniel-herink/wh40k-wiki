@@ -272,12 +272,17 @@ def expand_rows(slug: str, page: int, rows: list[dict], overrides: dict):
             yield ri, ({**r, "cells": {"Name": r["cells"]["Name"], **o["cells"]}} if o and "cells" in o else r), o or {}
 
 
+VARIANT_RULES = json.loads((Path(__file__).resolve().parent.parent / "data/variant_rules.json").read_text())
+
+
 def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=None):
     skip_pages = skip_pages or {}
     items: dict[tuple[str, str], dict] = {}
     book_meta = {}
     for rec in manifest:
         if not rec["include"] or (only and rec["slug"] not in only):
+            continue
+        if rec["slug"] in VARIANT_RULES:   # replace a class of official items: a page of their own (build_variant_rules.py)
             continue
         if rec["book_type"] == "gm-kit":   # GM's kits only reprint tables: never a source for items (user decision)
             continue

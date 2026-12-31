@@ -255,7 +255,8 @@
    "name": "Flak Plate",
    "book": "dh1-las-weapons3",
    "page": 9,
-   "start": "The weapon has a flak plat"
+   "start": "The weapon has a flak plat",
+   "whole": true
   },
   {
    "name": "Armoured",
@@ -267,7 +268,23 @@
    "name": "Setting Selector",
    "book": "dh1-las-weapons3",
    "page": 9,
-   "start": "Certain lasweapons incorporate"
+   "start": "Certain lasweapons incorporate",
+   "more": [
+    [
+     10,
+     "Alternately, the power"
+    ]
+   ],
+   "fix": [
+    [
+     "30° rd cone",
+     "30° cone"
+    ],
+    [
+     "1/3 the weapon",
+     "1/3rd the weapon"
+    ]
+   ]
   },
   {
    "name": "Force",

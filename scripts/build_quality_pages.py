@@ -171,10 +171,16 @@ def main() -> int:
             if e["end"] not in x:
                 raise SystemExit(f"{e['name']}: {e['book']}: end {e['end']!r} not found")
             x = x[:x.index(e["end"])]
-        else:
+        elif not e.get("whole"):                       # whole: the paragraph is complete, though it has no full stop
             while not re.search(r"[.!?)”]$", x):      # cut by a column or page
                 i += 1
                 x += " " + rows[i][1]
+        for page, start in e.get("more", []):          # [[page, first words]]: paragraphs that belong to it further on
+            x += " " + next(y for p, y in rows if p == page and y.startswith(start))
+        for a, b in e.get("fix", []):                  # damage of the extraction
+            if a not in x:
+                raise SystemExit(f"{e['name']}: {e['book']}: {a!r} not found")
+            x = x.replace(a, b)
         x = x.removeprefix(e["name"] + ": ")
         text = [x]
         for b, page, start, name, spec in TABLES:

@@ -22,6 +22,8 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**Variant rules (fan-made):** [Unified Bolt Weapons](../variant-rules/unified-bolt-weapons.md)
+
 ## Description
 
 **Bolt Weapons** (DH1 Core Rulebook, p. 134): If there is one weapon type that defines the Imperium, it is the bolter. No other weapon combines high technology levels with deliberate brutality, and no other race would consider making it but mankind. Bolter weapons fire rounds of self-propelled massreactive shells called bolts, set to explode just after penetration. Overall they are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Furthermore, these are all very rare weapons, available only to the lucky or wellconnected few. Many are centuries old, handed down from veteran to successor, and some have long legends attached to them of their great lineage. It would be a mistake to confuse these “civilian” issue weapons with those of the Adeptus Astartes. Bolter ammunition is expensive and difficult to manufacture, and only the elite of the Imperium has ready access to it. The standard bolter round is .75 calibre and has a super-dense metallic core with a diamantine tip. To use the various classes of bolt weapons you must have the Pistol Training (Bolt), Basic Weapon Training (Bolt) or Heavy Weapon Training (Bolt) talents.

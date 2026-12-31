@@ -10,7 +10,6 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
-  - "dh1/dh1-las-weapons3 p6"
   - "rt/rt-the-fringe-is-yours p95"
   - "dh1/dh1-darkheresy-errata-v3-0 p14"
 aliases: ["M41 Multi-laser", "M41 Multilaser"]
@@ -19,6 +18,8 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 # Multi-Laser
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
 
 ## Description
 
@@ -31,7 +32,6 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
-| DH1 Las Weapons | 6 | fan | — | Heavy | 400m | -/4/10 | by magazine | by magazine | Multi-Lasgenerator | 8 Full | [Reliable](../qualities/reliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Tripod](../qualities/tripod-quality.md), [Flak plate](../qualities/flak-plate-quality.md) | 65 kg | 6000 | Very Rare |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/5 | 2d10+10E | 2 | — | — | [Reliable](../qualities/reliable-quality.md) | — | — | Very Rare |
 
 ### Description

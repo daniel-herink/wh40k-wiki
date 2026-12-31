@@ -15,13 +15,11 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
-  - "dh1/dh1-bolters-v2-2"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion"
   - "dh1/dh1-humanity-s-shield-5-6-17"
-  - "dh1/dh1-las-weapons3"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-radical-s-handbook"
@@ -242,7 +240,6 @@ sources:
 | [Gun Drone](#gun-drone) | RT |
 | [Harrier-Skull](#harrier-skull) | DH1 |
 | [Hawk Wings](#hawk-wings) | DW |
-| [Heavy Bolter Tripod](#heavy-bolter-tripod) | DH1 |
 | [Hellfire Bolt Rounds](#hellfire-bolt-rounds) | BC |
 | [Helm of the Nameless Warrior](#helm-of-the-nameless-warrior) | RT |
 | [Helm of Varthion](#helm-of-varthion) | DW |
@@ -368,7 +365,6 @@ sources:
 | [Ran-Thawll's Gaze](#ran-thawlls-gaze) | DW |
 | [Rapturous Standard](#rapturous-standard) | BC |
 | [Reaper Rangefinder](#reaper-rangefinder) | RT |
-| [Recharge Rack](#recharge-rack) | DH1 |
 | [Recon Drone](#recon-drone) | RT |
 | [Record of Oblivion](#record-of-oblivion) | DW |
 | [Red Light](#red-light) | RT |
@@ -3310,22 +3306,6 @@ The Hawk Lords Chapter has long emphasised aerial superiority and rapid deployme
 
 _Source: DW Honour the Chapter, p. 129 (described under “Hawk Wings (Hawk Lords)”)_
 
-## Heavy Bolter Tripod
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Bolters v2.2 | 14 | fan | 24 kg | 185 | Rare |
-
-### Description
-
-#### Dark Heresy (1st ed.) – Bolters v2.2 (fan)
-
-The weapon must be deployed on a tripod and set up, using a two man crew (gunner and loader) before it can be fired. It takes 4 full rounds to limber or unlimber the tripod setup.
-
-_Source: DH1 Bolters v2.2, p. 14 (fan)_
-
 ## Hellfire Bolt Rounds
 
 | Source | Page | Authority | Can Upgrade | Availability |
@@ -5418,22 +5398,6 @@ _Source: BC Tome of Excess, p. 41_
 A weapon with a Reaper Rangefinder will unerringly hit even the fastest or most obscured targets. A weapon equipped with a Reaper Rangefinder will ignore all penalties to hit enemies from speed (such as Running or the Hard Target talent) or stealth (such as stealth fields, cameoline cloaks, holofields, etc.). A Reaper Rangefinder counts as a sight for a weapon.
 
 _Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
-
-## Recharge Rack
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Las Weapons | 8 | fan | 12 kg | 85 | Common |
-
-### Description
-
-#### Dark Heresy (1st ed.) – Las Weapons (fan)
-
-The recharge rack will plug into any standard Imperial power socket. The rack receives up to 40 Laspacks at a time and will recharge those packs at a rate of 5 shots per minute.
-
-_Source: DH1 Las Weapons, p. 8 (fan)_
 
 ## Recon Drone
 

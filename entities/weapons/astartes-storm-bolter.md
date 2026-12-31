@@ -19,6 +19,8 @@ class: ["Basic"]
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
 
+**Variant rules (fan-made):** [Unified Bolt Weapons](../variant-rules/unified-bolt-weapons.md)
+
 ## Stats by game line
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown | Min. Rank |

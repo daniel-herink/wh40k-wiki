@@ -11,11 +11,12 @@ sources:
   - "dh1/dh1-ascension p138"
   - "rt/rt-corerulebook p129"
   - "dh2/dh2-enemies-without p46"
-  - "dh1/dh1-las-weapons3 p3"
 aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", "Digi-needler", "Digital Explosive", "Digital Laser"]
 ---
 
 # Digital Weapons
+
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
 
 ## Description
 
@@ -30,23 +31,16 @@ aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", 
 | DH1 Daemon Hunter | 68 | official | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | [Reliable](../qualities/reliable-quality.md) | 0.1 kg | 9000 | Unique |
 | DH1 Ascension (as “Digi-las”) | 138 | official | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
 | RT Core Rulebook (as “Digi-laser”) | 129 | official | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | [Reliable](../qualities/reliable-quality.md) | 0.5 kg | — | Extremely Rare |
-| DH1 Las Weapons | 3 | fan | Pistol | 10m | S/-/- | by magazine | by magazine | Internal micro-charge | N/A | [Reliable](../qualities/reliable-quality.md), [Inaccurate](../qualities/inaccurate-quality.md), [Recharge](../qualities/recharge-quality.md) | 0 kg | 35,000 | Very Rare |
 
 Equivalent weapon: [Hellpistol (Lucius)](hellpistol.md#hellpistol-lucius).
 
 ### Description
 
-#### Dark Heresy (1st ed.) – Daemon Hunter
+#### Dark Heresy (1st ed.)
 
 Digital Lasers, or digi-weapons as they are commonly known, are miniaturized guns so advanced that most foes mistake them for mere ornamentation until the digi-weapon unleashes the firepower of a full-sized pistol. Most Throne Agents or Acolytes outfitted with such archaeotech devices usually wear them as a ring or necklace. Each weapon can only be fired once, and reloading a digi-weapon is exceptionally difficult. A character can wear up to one digi-weapon per finger, but not thumbs, and a digi-weapon can be fired even if the character is holding something else in his hands. Digi-weapons may be used in melee like pistols.
 
 _Source: DH1 Daemon Hunter, p. 68_
-
-#### Dark Heresy (1st ed.) – Las Weapons (fan)
-
-The digital laser is a very rare object, possibly of Xenos origin (particularly the Jokaero). The digital laser appears indistinguishable from a robust finger ring; an item of ostentatious jewellery that makes if highly concealable. It contains an unlimited internal powergenerator that continually recharges from atmospheric static and the thermal energy absorbed from direct contact with living flesh.
-
-_Source: DH1 Las Weapons, p. 3 (fan)_
 
 ## Digi-flamer
 

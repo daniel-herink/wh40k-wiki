@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 120 included (102 official, 6 errata, 12 fan).
-- 6062 pages in entities/. Lint: 6062 pages checked, 0 problems.
+- 6016 pages in entities/. Lint: 6016 pages checked, 0 problems.
 - GM tools (step 8): done. Nothing is waiting for the user's review.
 - Vehicles: done (pages, hull pages, rules).
 
@@ -64,6 +64,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Generators | 11, plus an index (entities/generators/) | build_generators.py | daemons, xenos, flora and fauna, space hulks, quick star systems, starship encounters, xenos remnants, sub-plots, adversary upgrades; 58 tables in data/generator_tables.json |
 | Campaigns | 11, plus an index (entities/campaigns/) | build_campaigns.py | nemeses, launching a Black Crusade, experience awards, encounters, warp breaches, military campaigns, mission complications, 25 investigation templates, 13 Deathwatch missions; tables in data/campaign_tables.json |
 | Additions of the GM tools | 8 additions to other pages | build_gm_additions.py | diseases, daemonic names, sacred numbers, Daemon Princes, returning daemons, warp routes, Hadex Anomaly, Eyes of Wrath |
+| Variant rules | 2, plus an index (entities/variant-rules/) | build_variant_rules.py | fan rules that replace the official las and bolt weapons; swap tables in data/variant_rules.json |
 | Front page | 1 (entities/index.md) | build_front_page.py | every folder by topic; stops if a folder is missing |
 | Black Crusade rules | 9 (6 in rules/, 3 in dark-arts/) | build_black_crusade.py | Minions, Legacy Weapons, Daemon Engines, Compacts, Social Conflict, Seduction, Glorifying Acts, Mass Combat, conversion between game lines; the BC investigations and advanced Horde rules are in rules/ |
 | Inquisition rules (DH2) | 7, plus an index (entities/inquisition/) | build_inquisition.py | Inquests, Explications, radical services, Profane Objects, Xenos Relics, creating cults, clues by Ordo |

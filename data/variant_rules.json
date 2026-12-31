@@ -1,0 +1,39 @@
+{
+ "_comment": "Fan rules that replace a whole class of official equipment (user decision, docs/PLAN.md). build_item_pages.py makes no items of these books; build_variant_rules.py writes a page for each. swaps: [official weapon, page#heading, [replacements], reason]; the matching is ours, not the document's. gaps: official DH1 weapons without a clear counterpart.",
+ "dh1-las-weapons3": {
+  "swaps": [
+   ["Laspistol", "laspistol", ["Laspistol"], "same name, range, rate of fire, damage and cost"],
+   ["Triplex-pattern Fury Assault Laspistol", "laspistol", ["Multi-Laspistol"], "closest: the laspistol with full-auto fire"],
+   ["Series-S Venom", "series-s-venom", ["Mini-laspistol (Derringer)"], "closest: concealable, same weight, shots and damage"],
+   ["Hellpistol", "hellpistol", ["Heavy Laspistol (Hellpistol)"], "same name"],
+   ["Digital Laser", "digital-weapons", ["Digital Laser"], "same name; the document gives it no damage"],
+   ["Las Carbine", "las-carbine", ["Lascarbine"], "same name, range and rate of fire"],
+   ["Lasgun", "lasgun", ["Lasgun"], "same name, range, rate of fire and damage; costs 85, not 75"],
+   ["Mars-pattern Mark III Short Lasgun", "lasgun", ["Lasgun"], "official profile is that of the Lasgun"],
+   ["Drusus Prime", "drusus-prime", ["Lasgun"], "described as a local copy of a common lasgun"],
+   ["Stormfront", "stormfront", ["Lasgun"], "described as a local variant of the standard lasgun"],
+   ["Twin Lasgun", "twin-lasgun", ["Lasgun (Twin-barrel)"], "same kind of weapon, range and weight"],
+   ["Long-Las", "long-las", ["Long-Las"], "same name, range and rate of fire"],
+   ["Hellgun", "hellgun", ["Heavy Lasgun (Hellgun)"], "same name"],
+   ["D'laku Hellgun", "hellgun", ["Heavy Lasgun (Hellgun)"], "closest: a pattern of hellgun"],
+   ["MP Lascannon", "mp-lascannon", ["Lascannon (Man-portable)"], "same name, range and rate of fire"],
+   ["Multi-Laser", "multi-laser", ["Multi-laser (Man-portable)"], "closest in range and weight"]
+  ],
+  "gaps": [["Mars-pattern Mark IV Command Laspistol", "laspistol"], ["Civitas", "civitas"], ["Palantine", "palantine"], ["Steel Burner", "steel-burner"], ["Duelling Las", "duelling-las"], ["Roth-pattern Lightning Lasgun", "lasgun"], ["Laslock", "laslock"], ["Death Light", "death-light"], ["Lathe-Laspistol", "lathe-laspistol"], ["Lathe-Lasrifle", "lathe-lasrifle"], ["Lathe-Lasblaster", "lathe-lasblaster"]]
+ },
+ "dh1-bolters-v2-2": {
+  "swaps": [
+   ["Bolt Pistol", "bolt-pistol", ["Bolt Pistol (Mk.I Crow Pattern)", "Bolt Pistol (Mk.III Garm Pattern)"], "Crow: same weight, cost and availability. Garm: same rate of fire"],
+   ["Garm-pattern Service Bolt Pistol", "bolt-pistol", ["Bolt Pistol (Mk.III Garm Pattern)"], "same pattern"],
+   ["Sacristan Bolt Pistol", "sacristan-bolt-pistol", ["Bolt Pistol (Mk.III Sacristan Pattern)"], "same pattern"],
+   ["Mauler", "mauler", ["Bolt Pistol (Mk.III Mauler Pattern)"], "same pattern"],
+   ["Boltgun", "boltgun", ["Boltgun (Mk.XIX Avenger BX Pattern)"], "closest: same range, rate of fire and cost"],
+   ["Scourge Boltgun", "boltgun", ["Boltgun (Mk.II Mars Scourge Pattern)"], "same pattern"],
+   ["Godwyn-De'az Pattern Bolter", "boltgun", ["Boltgun (Mk.IV Godwyn-Deaz Pattern)"], "same pattern"],
+   ["Ryza-pattern Storm Bolter", "storm-bolter", ["Storm Bolter (Mk.IV Triplex Phall Pattern)"], "closest: the storm bolter of the same range"],
+   ["Godwyn-De'az Storm Bolter", "storm-bolter", ["Storm Bolter (Mk.IV Triplex Phall Pattern)"], "closest: the storm bolter of the same range"],
+   ["Heavy Bolter", "heavy-bolter", ["Imperial Guard Heavy Bolter Mk.III Godwyn Pattern"], "closest: same range and rate of fire"]
+  ],
+  "gaps": [["Godwyn-De'az Bolt Pistol", "bolt-pistol"], ["Godwyn-De'az Heavy Bolter", "heavy-bolter"], ["Astartes Storm Bolter", "astartes-storm-bolter"], ["Executor Pistol (Bolt)", "executor-pistol-bolt"]]
+ }
+}

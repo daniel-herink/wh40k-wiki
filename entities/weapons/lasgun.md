@@ -15,7 +15,6 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-las-weapons3 p4"
   - "dh1/dh1-humanity-s-shield-5-6-17 p59"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p2"
   - "dw/dw-living-errata-v1-1 p11"
@@ -25,6 +24,8 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 # Lasgun
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
 
 ## Description
 
@@ -51,7 +52,6 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 | DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | — | N/A | – |
 | BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | [Reliable](../qualities/reliable-quality.md) | 4 kg | — | Common | — | — |
-| DH1 Las Weapons | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | [Reliable](../qualities/reliable-quality.md), [Setting selector](../qualities/setting-selector-quality.md) | 4 kg | 85 | Common | — | — |
 
 ### Description
 

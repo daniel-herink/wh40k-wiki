@@ -13,6 +13,8 @@ class: ["Pistol"]
 
 # Series-S Venom
 
+**Variant rules (fan-made):** [Unified Las Weapons](../variant-rules/unified-las-weapons.md)
+
 ## Stats by game line
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |

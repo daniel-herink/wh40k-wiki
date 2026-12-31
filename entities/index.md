@@ -26,6 +26,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [Vehicle Rules](vehicle-rules/) | 3 | driving, vehicle combat, mounts, vehicle traits |
 | [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
+| [Variant Rules](variant-rules/variant-rules.md) | 2 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons |
 | [Errata and FAQ](errata/errata.md) | 6 | the official errata, entry by entry |
 
 ## Characters
@@ -71,7 +72,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1143 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
+| [Weapons](weapons/) | 1094 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
 | [Weapon Qualities](qualities/qualities.md) | 81 | weapon qualities and craftsmanship |
 | [Armour](armour/) | 180 | every armour; general rules: [Using Armour](armour/using-armour.md) |
 | [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |

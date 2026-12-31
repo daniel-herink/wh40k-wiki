@@ -18,6 +18,8 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 # Storm Bolter
 
+**Variant rules (fan-made):** [Unified Bolt Weapons](../variant-rules/unified-bolt-weapons.md)
+
 ## Description
 
 **Bolt Weapons** (DH1 Blood of Martyrs, p. 115): Reknown throughout the Imperium of Mankind, bolt weapons are both feared and revered by humanity.
