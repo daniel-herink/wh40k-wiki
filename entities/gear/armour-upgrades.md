@@ -20,51 +20,64 @@ sources:
 
 # Armour Upgrades
 
-| Item | Lines |
-|---|---|
-| [Ablative](#ablative) | BC |
-| [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
-| [Advanced Materials](#advanced-materials) | RT |
-| [Armor Restoration](#armor-restoration) | DW |
-| [Armor Synchronization](#armor-synchronization) | DW |
-| [Auto-Senses](#auto-senses) | DH2 |
-| [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
-| [Ceramite](#ceramite) | BC |
-| [Ceramite Plating](#ceramite-plating) | DH2 |
-| [Ceramite Refinement](#ceramite-refinement) | DW |
-| [Ceramite Reinforcement](#ceramite-reinforcement) | DW |
-| [Concealed Weapon](#concealed-weapon) | RT |
-| [Deflective Construction](#deflective-construction) | RT |
-| [Devotional Iconography](#devotional-iconography) | DH2 |
-| [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour) | DH1 |
-| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2, RT, DW |
-| [Impact Gel Cells](#impact-gel-cells) | RT |
-| [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour) | DH1 |
-| [Insulated](#insulated) | BC |
-| [Lamp (Power Armour)](#lamp-power-armour) | DH1 |
-| [Lathe-wrought](#lathe-wrought) | RT |
-| [Lumen-heraldry](#lumen-heraldry) | RT |
-| [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour) | DH1 |
-| [Microfusion Power Supply](#microfusion-power-supply) | RT |
-| [Nightshroud Layer](#nightshroud-layer) | RT |
-| [Omniscope](#omniscope) | DW |
-| [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
-| [Power Assisted](#power-assisted) | RT |
-| [Reflec Coating](#reflec-coating) | RT |
-| [Refractory](#refractory) | BC |
-| [Replacement Power Cell Rack (Power Armour)](#replacement-power-cell-rack-power-armour) | DH1 |
-| [Robes of Torment](#robes-of-torment) | BC |
-| [Servo-manipulators](#servo-manipulators) | RT |
-| [Sonar Auspex Emitter (Power Armour)](#sonar-auspex-emitter-power-armour) | DH1 |
-| [Sonic Shrieker](#sonic-shrieker) | BC |
-| [Spikes](#spikes) | BC |
-| [Thermal](#thermal) | BC |
-| [Tool Mount](#tool-mount) | RT |
-| [Truesilver Filigree](#truesilver-filigree) | DH2 |
-| [Vac-Sealed](#vac-sealed) | BC |
-| [Void Thrusters (Power Armour)](#void-thrusters-power-armour) | DH1 |
-| [Vox Caster (Power Armour)](#vox-caster-power-armour) | DH1 |
-| [“Explosive” Armor Release](#explosive-armor-release) | DW |
+**By what they fit**
+
+- **Any armour:** [Adamantine Chainguard](#adamantine-chainguard), [Brazier of Saint Roberto](#brazier-of-saint-roberto), [Ceramite](#ceramite), [Devotional Iconography](#devotional-iconography), [Insulated](#insulated), [Lumen-heraldry](#lumen-heraldry), [Pentagramatic Wards](#pentagramatic-wards), [Reflec Coating](#reflec-coating), [Robes of Torment](#robes-of-torment), [Thermal](#thermal), [Tool Mount](#tool-mount), [Truesilver Filigree](#truesilver-filigree)
+- **Any armour, with limits:** [Concealed Weapon](#concealed-weapon), [Deflective Construction](#deflective-construction), [Hexagrammatic Wards](#hexagrammatic-wards), [Impact Gel Cells](#impact-gel-cells), [Nightshroud Layer](#nightshroud-layer), [Power Assisted](#power-assisted), [Servo-manipulators](#servo-manipulators)
+- **Power armour:** [Ablative](#ablative), [Armor Restoration](#armor-restoration), [Armor Synchronization](#armor-synchronization), [Auto-Senses](#auto-senses), [Ceramite Plating](#ceramite-plating), [Ceramite Refinement](#ceramite-refinement), [Ceramite Reinforcement](#ceramite-reinforcement), [Concealed Weapon](#concealed-weapon), [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour), [Hexagrammatic Wards](#hexagrammatic-wards), [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour), [Lamp (Power Armour)](#lamp-power-armour), [Lathe-wrought](#lathe-wrought), [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour), [Microfusion Power Supply](#microfusion-power-supply), [Replacement Power Cell Rack (Power Armour)](#replacement-power-cell-rack-power-armour), [Sonar Auspex Emitter (Power Armour)](#sonar-auspex-emitter-power-armour), [Sonic Shrieker](#sonic-shrieker), [Spikes](#spikes), [Vac-Sealed](#vac-sealed), [Void Thrusters (Power Armour)](#void-thrusters-power-armour), [Vox Caster (Power Armour)](#vox-caster-power-armour), [“Explosive” Armor Release](#explosive-armor-release)
+- **Carapace armour:** [Ablative](#ablative), [Ceramite Plating](#ceramite-plating), [Concealed Weapon](#concealed-weapon), [Hexagrammatic Wards](#hexagrammatic-wards), [Lathe-wrought](#lathe-wrought), [Spikes](#spikes), [Vac-Sealed](#vac-sealed)
+- **Flak armour:** [Ablative](#ablative), [Spikes](#spikes)
+- **Mesh armour:** [Ablative](#ablative), [Refractory](#refractory), [Vac-Sealed](#vac-sealed)
+- **Primitive armour:** [Advanced Materials](#advanced-materials)
+- **Terminator and Centurion armour:** [Omniscope](#omniscope), [“Explosive” Armor Release](#explosive-armor-release)
+
+**All items.** “Fits” follows the wording of the book, in short where the book only says it in the description.
+
+| Item | Lines | Fits |
+|---|---|---|
+| [Ablative](#ablative) | BC | Flak, Mesh, Carapace, and Power armour |
+| [Adamantine Chainguard](#adamantine-chainguard) | DH2 | Any armour |
+| [Advanced Materials](#advanced-materials) | RT | Any Primitive armour |
+| [Armor Restoration](#armor-restoration) | DW | The Space Marine’s Mark VII Power Armor |
+| [Armor Synchronization](#armor-synchronization) | DW | A suit of Power Armor |
+| [Auto-Senses](#auto-senses) | DH2 | Power armour |
+| [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 | Any armour, helmet, or backpack |
+| [Ceramite](#ceramite) | BC | Any |
+| [Ceramite Plating](#ceramite-plating) | DH2 | Carapace and power armour |
+| [Ceramite Refinement](#ceramite-refinement) | DW | The Space Marine’s Mark VII Power Armor |
+| [Ceramite Reinforcement](#ceramite-reinforcement) | DW | The Space Marine’s Mark VII Power Armor |
+| [Concealed Weapon](#concealed-weapon) | RT | Any suit of armour that covers all locations, any Carapace Armour, any Power Armour |
+| [Deflective Construction](#deflective-construction) | RT | Any non-primitive armour |
+| [Devotional Iconography](#devotional-iconography) | DH2 | Any armour |
+| [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour) | DH1 | Any suit of power armour |
+| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2, RT, DW | DH2: Carapace and power armour; RT: Any fully encompassing suit of armour |
+| [Impact Gel Cells](#impact-gel-cells) | RT | Any non-primitive armour |
+| [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour) | DH1 | Any suit of power armour |
+| [Insulated](#insulated) | BC | Any |
+| [Lamp (Power Armour)](#lamp-power-armour) | DH1 | Any suit of power armour |
+| [Lathe-wrought](#lathe-wrought) | RT | Any Carapace or Power Armour |
+| [Lumen-heraldry](#lumen-heraldry) | RT | Any armour |
+| [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour) | DH1 | Any suit of power armour |
+| [Microfusion Power Supply](#microfusion-power-supply) | RT | Any Power Armor |
+| [Nightshroud Layer](#nightshroud-layer) | RT | Any suit of armour that covers all locations, with the exception of Power Armour |
+| [Omniscope](#omniscope) | DW | Centurion Armor |
+| [Pentagramatic Wards](#pentagramatic-wards) | DH2 | Any armour |
+| [Power Assisted](#power-assisted) | RT | Any non-primitive suit of armour that covers all locations, with the exception of Power Armour |
+| [Reflec Coating](#reflec-coating) | RT | Any armour |
+| [Refractory](#refractory) | BC | Mesh |
+| [Replacement Power Cell Rack (Power Armour)](#replacement-power-cell-rack-power-armour) | DH1 | Any suit of power armour |
+| [Robes of Torment](#robes-of-torment) | BC | Any type of armour |
+| [Servo-manipulators](#servo-manipulators) | RT | Any armour which imposes a penalty to agility tests or tests to fine manipulation |
+| [Sonar Auspex Emitter (Power Armour)](#sonar-auspex-emitter-power-armour) | DH1 | Any suit of power armour |
+| [Sonic Shrieker](#sonic-shrieker) | BC | Power Armour |
+| [Spikes](#spikes) | BC | Flak, Carapace, Power |
+| [Thermal](#thermal) | BC | Any |
+| [Tool Mount](#tool-mount) | RT | Any armour |
+| [Truesilver Filigree](#truesilver-filigree) | DH2 | Any armour |
+| [Vac-Sealed](#vac-sealed) | BC | Mesh, Carapace, or Power Armour that covers all locations |
+| [Void Thrusters (Power Armour)](#void-thrusters-power-armour) | DH1 | Any suit of power armour |
+| [Vox Caster (Power Armour)](#vox-caster-power-armour) | DH1 | Any suit of power armour |
+| [“Explosive” Armor Release](#explosive-armor-release) | DW | Any type of armor (Standard Variants, Terminator or Centurion) |
 
 ## Ablative
 

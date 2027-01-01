@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -44,116 +44,139 @@ sources:
 
 **See also:** [Variant Equipment Patterns](variant-equipment-patterns.md) (OW), [Using Weapons](../weapons/using-weapons.md)
 
-| Item | Lines |
-|---|---|
-| [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
-| [Ammo Glutton](#ammo-glutton) | BC |
-| [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
-| [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
-| [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
-| [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
-| [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
-| [Belt Feed](#belt-feed) | BC |
-| [Blessed Edge](#blessed-edge) | RT |
-| [Calamity Vent](#calamity-vent) | RT |
-| [Carbine](#carbine) | DH1 |
-| [Censer Attachment](#censer-attachment) | BC |
-| [Chain Attachment](#chain-attachment) | OW |
-| [Combi-Weapon Mounting](#combi-weapon-mounting) | RT |
-| [Compact](#compact) | DH1, DH2, RT, OW |
-| [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
-| [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
-| [Cursed Metal](#cursed-metal) | BC |
-| [Custom Grip](#custom-grip) | DH1, DH2 |
-| [Customization Kit](#customization-kit) | RT |
-| [Deactivated Safety Features](#deactivated-safety-features) | DH1, DH2 |
-| [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
-| [Devastating Heraldry](#devastating-heraldry) | RT |
-| [Dipole Mag-lock](#dipole-mag-lock) | RT, DW |
-| [Discharge Pack](#discharge-pack) | RT |
-| [Duellist's Grip](#duellists-grip) | BC |
-| [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
-| [Electromagnetic Enhancement](#electromagnetic-enhancement) | RT |
-| [Extended Barrel](#extended-barrel) | DH1 |
-| [Extended Magazine](#extended-magazine) | DH2, BC, OW |
-| [Exterminator](#exterminator) | DH1, DH2, OW |
-| [Exterminator Cartridge](#exterminator-cartridge) | RT |
-| [Extra Grip](#extra-grip) | DH1, OW |
-| [Extra Large Duplex Mag](#extra-large-duplex-mag) | RT |
-| [Feral Manufacture](#feral-manufacture) | BC |
-| [Fiendish Recoil](#fiendish-recoil) | BC |
-| [Fire Selector](#fire-selector) | DH1, DH2, RT, DW, BC |
-| [Fluid Action](#fluid-action) | DH1, DH2 |
-| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW |
-| [Grapnel Mounting](#grapnel-mounting) | OW |
-| [Guided (Bomb Upgrade)](#guided-bomb-upgrade) | OW |
-| [Gun Carriage](#gun-carriage) | OW |
-| [Gun Shield](#gun-shield) | OW |
-| [Hellgun Capacitor](#hellgun-capacitor) | DH1 |
-| [High Density Fuel](#high-density-fuel) | OW |
-| [Home Materials](#home-materials) | DH1 |
-| [Homemade Rounds](#homemade-rounds) | BC |
-| [Infernus (Bomb Upgrade)](#infernus-bomb-upgrade) | OW |
-| [Lasgun Variable Setting](#lasgun-variable-setting) | RT |
-| [Laud Hailer Attachment](#laud-hailer-attachment) | RT |
-| [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
-| [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
-| [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
-| [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
-| [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard) | BC |
-| [Maglev Impeller](#maglev-impeller) | RT |
-| [Manual Operation](#manual-operation) | DH1 |
-| [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW |
-| [Micro](#micro) | RT |
-| [Modified Stock](#modified-stock) | DH1, DH2 |
-| [Mono](#mono) | DH1, DH2, RT, BC, OW |
-| [Mono-sight](#mono-sight) | RT |
-| [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
-| [Noxious Discharge](#noxious-discharge) | BC |
-| [Omni-Scope](#omni-scope) | DH2, RT, OW |
-| [Overcharge Pack](#overcharge-pack) | DH1, RT, OW |
-| [Overloaded Frame](#overloaded-frame) | BC |
-| [Pain Vents](#pain-vents) | BC |
-| [Photo Sight](#photo-sight) | DH2, BC, OW |
-| [Photo-scope](#photo-scope) | RT |
-| [Pistol Grip](#pistol-grip) | DH2, RT, BC |
-| [Power Field Emitter](#power-field-emitter) | RT |
-| [Precision Barrel](#precision-barrel) | RT |
-| [Preysense Sight](#preysense-sight) | DH2, DW, OW |
-| [Preysense-scope](#preysense-scope) | RT |
-| [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
-| [Quick-Release](#quick-release) | DH1, DH2 |
-| [Rangefinder](#rangefinder) | RT |
-| [Recoil Baffling](#recoil-baffling) | DW, BC |
-| [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
-| [Reduced Weight](#reduced-weight) | DH1 |
-| [Reinforced](#reinforced) | DH1, DH2 |
-| [Sacred Inscriptions](#sacred-inscriptions) | DH1, DH2 |
-| [Sawn-Off](#sawn-off) | DH1 |
-| [Scavenged](#scavenged) | BC |
-| [Shock Emitters](#shock-emitters) | RT |
-| [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
-| [Single Shot](#single-shot) | BC |
-| [Slow Recharge](#slow-recharge) | BC |
-| [Soul Sight](#soul-sight) | BC |
-| [Spread Limiter](#spread-limiter) | BC |
-| [Stabiliser Harness](#stabiliser-harness) | RT |
-| [Starflare Vents](#starflare-vents) | RT |
-| [Storm Field](#storm-field) | BC |
-| [Suspensor](#suspensor) | DH2, RT, BC, OW |
-| [Symbol of Sanctity](#symbol-of-sanctity) | OW |
-| [Targeter](#targeter) | DH1, DH2, RT, OW |
-| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
-| [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
-| [Trigger Adjustment](#trigger-adjustment) | DH1 |
-| [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
-| [Tripod/Bipod](#tripodbipod) | DH2 |
-| [Truesilver Gilding](#truesilver-gilding) | DH2 |
-| [Truesilver Weaving](#truesilver-weaving) | DH2 |
-| [Venom Drip](#venom-drip) | BC |
-| [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
-| [Warpleech Canister](#warpleech-canister) | DH2 |
-| [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
+**By what they fit**
+
+An upgrade that is limited to a class stands under the class, also if only some families of that class can take it.
+
+- **Any weapon:** [Ammo Glutton](#ammo-glutton), [Cursed Metal](#cursed-metal), [Custom Grip](#custom-grip), [Deactivated Safety Features](#deactivated-safety-features), [Devastating Heraldry](#devastating-heraldry), [Exterminator](#exterminator), [Home Materials](#home-materials), [Modified Stock](#modified-stock), [Reduced Weight](#reduced-weight), [Reinforced](#reinforced), [Sacred Inscriptions](#sacred-inscriptions), [Scavenged](#scavenged)
+- **Any ranged weapon:** [Calamity Vent](#calamity-vent), [Customization Kit](#customization-kit), [Electromagnetic Enhancement](#electromagnetic-enhancement), [Extended Magazine](#extended-magazine), [Extra Large Duplex Mag](#extra-large-duplex-mag), [Feral Manufacture](#feral-manufacture), [Fiendish Recoil](#fiendish-recoil), [Fluid Action](#fluid-action), [Laud Hailer Attachment](#laud-hailer-attachment), [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane), [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint), [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock), [Loyalty Spirit (Vox)](#loyalty-spirit-vox), [Motion Predictor](#motion-predictor), [Noxious Discharge](#noxious-discharge), [Pain Vents](#pain-vents), [Photo Sight](#photo-sight), [Precision Barrel](#precision-barrel), [Quick-Release](#quick-release), [Recoil Baffling](#recoil-baffling), [Single Shot](#single-shot), [Soul Sight](#soul-sight), [Spread Limiter](#spread-limiter), [Symbol of Sanctity](#symbol-of-sanctity), [Telescopic Sight](#telescopic-sight), [Trigger Adjustment](#trigger-adjustment)
+- **Any melee weapon:** [Adamantine Hilt Guard](#adamantine-hilt-guard), [Blessed Edge](#blessed-edge), [Censer Attachment](#censer-attachment), [Dipole Mag-lock](#dipole-mag-lock), [Discharge Pack](#discharge-pack), [Duellist's Grip](#duellists-grip), [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard), [Mono](#mono), [Power Field Emitter](#power-field-emitter), [Shock Emitters](#shock-emitters), [Storm Field](#storm-field), [Tox Dispenser](#tox-dispenser), [Truesilver Gilding](#truesilver-gilding), [Venom Drip](#venom-drip)
+- **Pistol weapons:** [Carbine](#carbine), [Combi-Weapon Mounting](#combi-weapon-mounting), [Compact](#compact), [Dipole Mag-lock](#dipole-mag-lock), [Duplus Ammo Clips](#duplus-ammo-clips), [Extended Magazine](#extended-magazine), [Exterminator Cartridge](#exterminator-cartridge), [Fire Selector](#fire-selector), [Forearm Weapon Mounting](#forearm-weapon-mounting), [Grapnel Mounting](#grapnel-mounting), [Lasgun Variable Setting](#lasgun-variable-setting), [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard), [Micro](#micro), [Overcharge Pack](#overcharge-pack), [Red Dot Laser Sight](#red-dot-laser-sight), [Silencer](#silencer), [Vox-Operated](#vox-operated), [Whisper-bolt Discharger](#whisper-bolt-discharger)
+- **Basic weapons:** [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain), [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono), [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher), [Auxiliary Shotgun](#auxiliary-shotgun), [Chain Attachment](#chain-attachment), [Combi-Weapon Mounting](#combi-weapon-mounting), [Compact](#compact), [Dipole Mag-lock](#dipole-mag-lock), [Duplus Ammo Clips](#duplus-ammo-clips), [Extended Magazine](#extended-magazine), [Exterminator Cartridge](#exterminator-cartridge), [Extra Grip](#extra-grip), [Fire Selector](#fire-selector), [Grapnel Mounting](#grapnel-mounting), [Lasgun Variable Setting](#lasgun-variable-setting), [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard), [Melee Attachment](#melee-attachment), [Micro](#micro), [Mono-sight](#mono-sight), [Omni-Scope](#omni-scope), [Overcharge Pack](#overcharge-pack), [Overloaded Frame](#overloaded-frame), [Photo Sight](#photo-sight), [Photo-scope](#photo-scope), [Pistol Grip](#pistol-grip), [Preysense Sight](#preysense-sight), [Preysense-scope](#preysense-scope), [Rangefinder](#rangefinder), [Red Dot Laser Sight](#red-dot-laser-sight), [Silencer](#silencer), [Telescopic Sight](#telescopic-sight), [Tripod and Bipod](#tripod-and-bipod), [Tripod/Bipod](#tripodbipod), [Vox-Operated](#vox-operated), [Whisper-bolt Discharger](#whisper-bolt-discharger)
+- **Heavy weapons:** [Deathwatch Suspensor](#deathwatch-suspensor), [Gun Carriage](#gun-carriage), [Gun Shield](#gun-shield), [Stabiliser Harness](#stabiliser-harness), [Suspensor](#suspensor), [Targeter](#targeter), [Tripod and Bipod](#tripod-and-bipod), [Tripod/Bipod](#tripodbipod), [Vox-Operated](#vox-operated)
+- **Bolt weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Belt Feed](#belt-feed), [Extended Barrel](#extended-barrel), [Homemade Rounds](#homemade-rounds), [Manual Operation](#manual-operation), [Targeter](#targeter)
+- **Solid Projectile weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Belt Feed](#belt-feed), [Extended Barrel](#extended-barrel), [Extended Magazine](#extended-magazine), [Homemade Rounds](#homemade-rounds), [Maglev Impeller](#maglev-impeller), [Manual Operation](#manual-operation), [Sawn-Off](#sawn-off), [Silencer](#silencer), [Targeter](#targeter), [Truesilver Weaving](#truesilver-weaving), [Warpleech Canister](#warpleech-canister)
+- **Las weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Extended Barrel](#extended-barrel), [Hellgun Capacitor](#hellgun-capacitor), [Slow Recharge](#slow-recharge), [Targeter](#targeter)
+- **Plasma weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Calamity Vent](#calamity-vent), [Starflare Vents](#starflare-vents)
+- **Melta weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Pyre-lance Nozzle](#pyre-lance-nozzle), [Slow Recharge](#slow-recharge)
+- **Flame weapons:** [Backpack Ammo Supply](#backpack-ammo-supply), [Consecrated Filter Canister](#consecrated-filter-canister)
+- **Launchers:** [Truesilver Weaving](#truesilver-weaving)
+- **Low-Tech and Primitive weapons:** [Truesilver Weaving](#truesilver-weaving)
+- **Bombs and missiles:** [Guided (Bomb Upgrade)](#guided-bomb-upgrade), [High Density Fuel](#high-density-fuel), [Infernus (Bomb Upgrade)](#infernus-bomb-upgrade)
+- **Other:** [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon)
+
+**All items.** “Fits” follows the wording of the book, in short where the book only says it in the description; “our reading” marks items whose book only implies it.
+
+| Item | Lines | Fits |
+|---|---|---|
+| [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT | Melee weapons (sword hilts) |
+| [Ammo Glutton](#ammo-glutton) | BC | Any weapon |
+| [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW | Any Basic ranged weapon |
+| [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW | Any Basic ranged weapon |
+| [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW | Any Basic Las, Solid Projectile, or Bolt weapon |
+| [Auxiliary Shotgun](#auxiliary-shotgun) | OW | Any Basic Las, Solid Projectile, or Bolt Weapon |
+| [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 | Any Bolt, Flame, Las, Melta, Plasma, and Solid Projectile weapon |
+| [Belt Feed](#belt-feed) | BC | Any Bolt or Solid Projectile weapon |
+| [Blessed Edge](#blessed-edge) | RT | A melee weapon |
+| [Calamity Vent](#calamity-vent) | RT | Any weapon with the Overheat Quality |
+| [Carbine](#carbine) | DH1 | Any Pistol weapon |
+| [Censer Attachment](#censer-attachment) | BC | Any Two-handed Melee weapon |
+| [Chain Attachment](#chain-attachment) | OW | Any Basic weapon |
+| [Combi-Weapon Mounting](#combi-weapon-mounting) | RT | Any two Basic Ranged weapons or any two Pistol weapons |
+| [Compact](#compact) | DH1, DH2, RT, OW | Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon |
+| [Consecrated Filter Canister](#consecrated-filter-canister) | RT | Almost any flamer |
+| [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT | Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability |
+| [Cursed Metal](#cursed-metal) | BC | Any weapon |
+| [Custom Grip](#custom-grip) | DH1, DH2 | Any weapon |
+| [Customization Kit](#customization-kit) | RT | Any ranged weapon |
+| [Deactivated Safety Features](#deactivated-safety-features) | DH1, DH2 | Any weapon |
+| [Deathwatch Suspensor](#deathwatch-suspensor) | DW | Any Heavy ranged weapon |
+| [Devastating Heraldry](#devastating-heraldry) | RT | Any weapon (our reading) |
+| [Dipole Mag-lock](#dipole-mag-lock) | RT, DW | Any Pistol or Basic ranged weapon, or any melee weapon that may be wielded in one hand |
+| [Discharge Pack](#discharge-pack) | RT | Nearly any melee weapon |
+| [Duellist's Grip](#duellists-grip) | BC | Any Balanced Melee weapon |
+| [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 | Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip |
+| [Electromagnetic Enhancement](#electromagnetic-enhancement) | RT | Any Ranged Weapon |
+| [Extended Barrel](#extended-barrel) | DH1 | Las, Solid Projectile, or Bolt weapon |
+| [Extended Magazine](#extended-magazine) | DH2, BC, OW | BC: Any Pistol or Basic weapon; OW: Autopistol, stub automatic, autogun, or shotgun; DH2: Ranged weapons |
+| [Exterminator](#exterminator) | DH1, DH2, OW | DH1, OW: Any weapon; DH2: Any weapon except Pistol or Thrown |
+| [Exterminator Cartridge](#exterminator-cartridge) | RT | Any basic or pistol weapon |
+| [Extra Grip](#extra-grip) | DH1, OW | Any Basic ranged weapon |
+| [Extra Large Duplex Mag](#extra-large-duplex-mag) | RT | Any Ranged Weapon |
+| [Feral Manufacture](#feral-manufacture) | BC | Any ranged weapon |
+| [Fiendish Recoil](#fiendish-recoil) | BC | Any weapon with a Full Auto rate of fire |
+| [Fire Selector](#fire-selector) | DH1, DH2, RT, DW, BC | BC: Any Weapon with a clip size of 2+ and the ability to take multiple ammo types; DH1, RT: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons; DW: Bolt or Solid Projectile Pistols, and Bolt or Solid Projectile Basic weapons; DH2: Any Bolt, Launcher, and Solid Projectile weapon of the Pistol or Basic class |
+| [Fluid Action](#fluid-action) | DH1, DH2 | Any ranged weapon capable of Semi-Automatic fire |
+| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW | RT: Primitive, Las, Solid Projectile, Bolt, or Melta pistol; DW: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher; OW, DH2: Any Pistol Las, Low-Tech Solid Projectile, Bolt, or Melta weapon |
+| [Grapnel Mounting](#grapnel-mounting) | OW | Any Basic or Pistol weapon |
+| [Guided (Bomb Upgrade)](#guided-bomb-upgrade) | OW | Bombs |
+| [Gun Carriage](#gun-carriage) | OW | Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon |
+| [Gun Shield](#gun-shield) | OW | Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon |
+| [Hellgun Capacitor](#hellgun-capacitor) | DH1 | Hellguns (our reading) |
+| [High Density Fuel](#high-density-fuel) | OW | Missiles |
+| [Home Materials](#home-materials) | DH1 | Any weapon |
+| [Homemade Rounds](#homemade-rounds) | BC | Any Bolt or Solid Projectile weapon |
+| [Infernus (Bomb Upgrade)](#infernus-bomb-upgrade) | OW | Bombs |
+| [Lasgun Variable Setting](#lasgun-variable-setting) | RT | Any Pistol or Basic Las Weapon |
+| [Laud Hailer Attachment](#laud-hailer-attachment) | RT | All weapons capable of Suppressing Fire |
+| [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT | Any non-Primitive ranged weapon |
+| [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT | Any non-Primitive ranged weapon |
+| [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT | Any non-Primitive ranged weapon |
+| [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT | Any non-Primitive ranged weapon |
+| [Mag-lock Holster/Scabbard](#mag-lock-holsterscabbard) | BC | Any Pistol, Basic, Thrown, or Melee weapon |
+| [Maglev Impeller](#maglev-impeller) | RT | Any Solid Projectile weapon |
+| [Manual Operation](#manual-operation) | DH1 | Any Solid Projectile or Bolt weapon capable of Semi-Auto or Full Auto fire |
+| [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW | BC: Any Basic weapon; DH1, RT, OW, DH2: Any Basic ranged weapon |
+| [Micro](#micro) | RT | Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon |
+| [Modified Stock](#modified-stock) | DH1, DH2 | Any weapon |
+| [Mono](#mono) | DH1, DH2, RT, BC, OW | BC: Any Melee weapon; DH1: Any close combat weapon; RT: Any primitive close combat weapon; OW: Any Low-Tech Melee weapon; DH2: Any Low-Tech or Power Melee weapon |
+| [Mono-sight](#mono-sight) | RT | Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon |
+| [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW | RT, DW: Any non-primitive ranged weapon capable of Semi-Auto or Full Auto fire; OW: Any non-Low-Tech ranged weapon capable of Semi-Auto or Full Auto fire; DH2: Any ranged weapon (except Low-Tech) capable of Semi-Auto or Full Auto fire |
+| [Noxious Discharge](#noxious-discharge) | BC | Any ranged weapon |
+| [Omni-Scope](#omni-scope) | DH2, RT, OW | Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon |
+| [Overcharge Pack](#overcharge-pack) | DH1, RT, OW | Any Pistol (Las) or Basic weapon (Las) |
+| [Overloaded Frame](#overloaded-frame) | BC | Any Basic weapon |
+| [Pain Vents](#pain-vents) | BC | Any non-Exotic ranged weapon |
+| [Photo Sight](#photo-sight) | DH2, BC, OW | BC: Any Ranged weapon; OW, DH2: Any Basic ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon |
+| [Photo-scope](#photo-scope) | RT | Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon |
+| [Pistol Grip](#pistol-grip) | DH2, RT, BC | BC: Any Basic weapon; DH2: Any Basic ranged weapon |
+| [Power Field Emitter](#power-field-emitter) | RT | Any Melee Weapon without the Power Field Quality |
+| [Precision Barrel](#precision-barrel) | RT | Any Ranged Weapon |
+| [Preysense Sight](#preysense-sight) | DH2, DW, OW | DW: Any Basic Las, Solid Projectile, Bolt, or Plasma weapon; OW, DH2: Any Basic ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon |
+| [Preysense-scope](#preysense-scope) | RT | Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon |
+| [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT | Any Melta weapon |
+| [Quick-Release](#quick-release) | DH1, DH2 | Any ranged weapon |
+| [Rangefinder](#rangefinder) | RT | Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon |
+| [Recoil Baffling](#recoil-baffling) | DW, BC | Any weapon with a Full Auto rate of fire |
+| [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW | BC: Any Pistol or Basic weapon; DH1, RT, DW: Any Pistol or Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon; OW, DH2: Any Pistol or Basic class Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon |
+| [Reduced Weight](#reduced-weight) | DH1 | Any weapon |
+| [Reinforced](#reinforced) | DH1, DH2 | Any weapon |
+| [Sacred Inscriptions](#sacred-inscriptions) | DH1, DH2 | Any weapon |
+| [Sawn-Off](#sawn-off) | DH1 | Any shotgun or autogun |
+| [Scavenged](#scavenged) | BC | Any weapon |
+| [Shock Emitters](#shock-emitters) | RT | Any Melee Weapon |
+| [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW | BC: Any Pistol or Basic weapon; DH1, RT: Stub revolver, stub automatic, hand cannon, autogun and hunting rifle; DW: Autogun, autopistol, needle sniper rifle; OW: Autopistol, stub automatic, hand cannon, autogun, needle pistol, and needle rifle; DH2: Any Solid Projectile weapon of the Basic or Pistol class |
+| [Single Shot](#single-shot) | BC | Any weapon with a Full or Semi Auto rate of fire |
+| [Slow Recharge](#slow-recharge) | BC | Any Las or Melta weapon |
+| [Soul Sight](#soul-sight) | BC | Any ranged weapon |
+| [Spread Limiter](#spread-limiter) | BC | Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality |
+| [Stabiliser Harness](#stabiliser-harness) | RT | Any Heavy weapon |
+| [Starflare Vents](#starflare-vents) | RT | Any Plasma weapon |
+| [Storm Field](#storm-field) | BC | Any weapon with the Power Field Quality |
+| [Suspensor](#suspensor) | DH2, RT, BC, OW | Any Heavy weapon |
+| [Symbol of Sanctity](#symbol-of-sanctity) | OW | Any ranged weapon |
+| [Targeter](#targeter) | DH1, DH2, RT, OW | Any Las, Solid Projectile, Bolt, or Heavy weapon |
+| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW | BC: Any ranged weapon; DH1, RT, DW: Any Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon; OW, DH2: Any Basic Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon |
+| [Tox Dispenser](#tox-dispenser) | DH2, RT, OW | Any Low-Tech or Chain melee weapon |
+| [Trigger Adjustment](#trigger-adjustment) | DH1 | Any ranged weapon |
+| [Tripod and Bipod](#tripod-and-bipod) | DH1, OW | Any Basic or Heavy weapon |
+| [Tripod/Bipod](#tripodbipod) | DH2 | Any Basic or Heavy weapon |
+| [Truesilver Gilding](#truesilver-gilding) | DH2 | Any Low-Tech melee weapon |
+| [Truesilver Weaving](#truesilver-weaving) | DH2 | Any Launcher, Low-Tech, or Solid Projectile ranged weapon |
+| [Venom Drip](#venom-drip) | BC | Any bladed Primary or Chain weapon |
+| [Vox-Operated](#vox-operated) | DH2, RT, DW, OW | RT, OW: Any non-primitive Pistol, Basic, Grenade, or Heavy weapon; DW: Any Pistol, Basic, Grenade, or Heavy weapon; DH2: Any Pistol, Basic, Launcher, or Heavy weapon that is not of the Low-Tech type |
+| [Warpleech Canister](#warpleech-canister) | DH2 | Any Solid Projectile weapon without a silencer |
+| [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT | Any Pistol- or Basic-class Las weapon |
 
 ## Adamantine Hilt Guard
 

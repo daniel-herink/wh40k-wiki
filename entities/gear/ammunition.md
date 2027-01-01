@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -35,115 +35,134 @@ sources:
 
 **See also:** [Using Weapons](../weapons/using-weapons.md)
 
-| Item | Lines |
-|---|---|
-| [Abyssal Bolts](#abyssal-bolts) | DH2 |
-| [Acid Shells](#acid-shells) | RT |
-| [Airtorch Canister](#airtorch-canister) | RT |
-| [Arrows/Quarrels](#arrowsquarrels) | DH1, RT, OW |
-| [Artillery](#artillery) | OW |
-| [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
-| [Bleeder Round](#bleeder-round) | DH2, RT, OW |
-| [Bloodrot Rounds](#bloodrot-rounds) | BC |
-| [Bolt Shells](#bolt-shells) | DH1, RT, DW, OW |
-| [Breaching Rounds](#breaching-rounds) | DW |
-| [Bullets](#bullets) | DH1, RT, DW, OW |
-| [Capacitor Rounds](#capacitor-rounds) | RT |
-| [Cartridge](#cartridge) | OW |
-| [Charge Cell](#charge-cell) | OW |
-| [Charge Pack](#charge-pack) | DW |
-| [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW |
-| [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW |
-| [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW |
-| [Dragonfire Bolts](#dragonfire-bolts) | RT |
-| [Dragonfire Shells](#dragonfire-shells) | DW |
-| [Envenomed Ammunition](#envenomed-ammunition) | OW |
-| [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1, RT |
-| [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1, RT |
-| [Exitus Rounds](#exitus-rounds) | DH1, RT |
-| [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1, RT |
-| [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1, RT |
-| [Exotic](#exotic) | DH1, RT, DW, OW |
-| [Expander Rounds](#expander-rounds) | DH2, RT, OW |
-| [Explosive Arrows/Quarrels](#explosive-arrowsquarrels) | DH2, RT, OW |
-| [Explosive Slug](#explosive-slug) | OW |
-| [Flash Slug](#flash-slug) | OW |
-| [Flechette Shells](#flechette-shells) | RT |
-| [Flechette Shells (Toxic)](#flechette-shells-toxic) | RT |
-| [Fuel](#fuel) | DW |
-| [Fuel (basic)](#fuel-basic) | DH1, RT, OW |
-| [Fuel (heavy)](#fuel-heavy) | RT, OW |
-| [Fuel (pistol)](#fuel-pistol) | DH1, RT, OW |
-| [Fyceline-tipped Rounds](#fyceline-tipped-rounds) | RT |
-| [Gas Rounds](#gas-rounds) | RT |
-| [Glittershells](#glittershells) | BC |
-| [Heavy Frag Shell](#heavy-frag-shell) | RT, OW |
-| [Heavy Minefield Shell](#heavy-minefield-shell) | RT, OW |
-| [Hellfire Bolts](#hellfire-bolts) | RT |
-| [Hellfire Rounds](#hellfire-rounds) | DW |
-| [High Explosive Rounds](#high-explosive-rounds) | RT |
-| [Hot-Shot Charge](#hot-shot-charge) | DH1 |
-| [Ignis Rounds](#ignis-rounds) | DW |
-| [Implosion Shells](#implosion-shells) | DW |
-| [Incendiary Rounds](#incendiary-rounds) | RT |
-| [Infernus Mortar Shell](#infernus-mortar-shell) | RT, OW |
-| [Kraken Rounds](#kraken-rounds) | RT, DW |
-| [Manticore Missile](#manticore-missile) | RT, OW |
-| [Melta Canister](#melta-canister) | DW |
-| [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
-| [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
-| [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW |
-| [Micro-blast Needles](#micro-blast-needles) | RT |
-| [Microburst Flask](#microburst-flask) | RT |
-| [Needle Precipitator](#needle-precipitator) | DW |
-| [Nephium Fuel Tank](#nephium-fuel-tank) | RT |
-| [Nitidus Rounds](#nitidus-rounds) | DH2 |
-| [Organgrinder Rounds](#organgrinder-rounds) | RT |
-| [Penetrator Rounds](#penetrator-rounds) | DW |
-| [Penetrator Slug](#penetrator-slug) | OW |
-| [Plasma Flask](#plasma-flask) | DW |
-| [Plasma Flask (basic)](#plasma-flask-basic) | DH1, RT, OW |
-| [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW |
-| [Plasma Flask (pistol)](#plasma-flask-pistol) | DH1, RT, OW |
-| [Psybolts](#psybolts) | DH2 |
-| [Psyflame](#psyflame) | DH2 |
-| [Purgatus Stake-Bolts](#purgatus-stake-bolts) | RT |
-| [Purgatus Stakes](#purgatus-stakes) | DH2 |
-| [Purity Bolts](#purity-bolts) | DH2 |
-| [Pyre Rounds](#pyre-rounds) | RT |
-| [Q'Sal Crystal Caster Shells](#qsal-crystal-caster-shells) | BC |
-| [Razorweb Ammo](#razorweb-ammo) | DW |
-| [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
-| [Scatterscream Rounds](#scatterscream-rounds) | BC |
-| [Scourge Shells](#scourge-shells) | BC |
-| [Scrambler Rounds](#scrambler-rounds) | DH2 |
-| [Shells](#shells) | DH1, RT, DW |
-| [Shot](#shot) | DH1, RT, OW |
-| [Shredder Rounds](#shredder-rounds) | DW |
-| [Shrieker Ammunition](#shrieker-ammunition) | RT |
-| [Siege Shell](#siege-shell) | RT, OW |
-| [Silver Stakes](#silver-stakes) | DH2 |
-| [Sky Eagle Rocket](#sky-eagle-rocket) | OW |
-| [Slug Rounds](#slug-rounds) | DW |
-| [Snare Shells](#snare-shells) | RT |
-| [Solid Slugs](#solid-slugs) | RT, OW |
-| [Stalker Rounds](#stalker-rounds) | DW |
-| [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
-| [Stun Shells](#stun-shells) | RT |
-| [Tempest Bolt Shell](#tempest-bolt-shell) | DH2, RT, OW |
-| [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
-| [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts) | DH2 |
-| [Toxic Shot](#toxic-shot) | RT |
-| [Toxin Slug](#toxin-slug) | OW |
-| [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT |
-| [Tracer Rounds](#tracer-rounds) | OW |
-| [Tracer Shells](#tracer-shells) | RT |
-| [Tzeentchian Inferno Bolts](#tzeentchian-inferno-bolts) | BC |
-| [Vengeance Rounds](#vengeance-rounds) | RT, DW |
-| [Witch Bolts](#witch-bolts) | DW |
-| [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 |
-| [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts) | DH2 |
-| [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds) | DH2 |
+**By what they fit**
+
+Shotguns are Solid Projectile weapons, so ammunition for any Solid Projectile weapon also fits them.
+
+- **Bolt weapons:** [Abyssal Bolts](#abyssal-bolts), [Acid Shells](#acid-shells), [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Bloodrot Rounds](#bloodrot-rounds), [Bolt Shells](#bolt-shells), [Capacitor Rounds](#capacitor-rounds), [Dragonfire Bolts](#dragonfire-bolts), [Dragonfire Shells](#dragonfire-shells), [Hellfire Bolts](#hellfire-bolts), [Hellfire Rounds](#hellfire-rounds), [Implosion Shells](#implosion-shells), [Kraken Rounds](#kraken-rounds), [Organgrinder Rounds](#organgrinder-rounds), [Psybolts](#psybolts), [Scrambler Rounds](#scrambler-rounds), [Stalker Rounds](#stalker-rounds), [Tempest Bolt Shell](#tempest-bolt-shell), [Tracer Shells](#tracer-shells), [Tzeentchian Inferno Bolts](#tzeentchian-inferno-bolts), [Vengeance Rounds](#vengeance-rounds), [Witch Bolts](#witch-bolts)
+- **Solid Projectile weapons:** [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Bleeder Round](#bleeder-round), [Bullets](#bullets), [Expander Rounds](#expander-rounds), [Explosive Slug](#explosive-slug), [Flash Slug](#flash-slug), [Fyceline-tipped Rounds](#fyceline-tipped-rounds), [High Explosive Rounds](#high-explosive-rounds), [Ignis Rounds](#ignis-rounds), [Incendiary Rounds](#incendiary-rounds), [Kraken Rounds](#kraken-rounds), [Organgrinder Rounds](#organgrinder-rounds), [Penetrator Rounds](#penetrator-rounds), [Penetrator Slug](#penetrator-slug), [Pyre Rounds](#pyre-rounds), [Sanctified Ammunition](#sanctified-ammunition), [Scrambler Rounds](#scrambler-rounds), [Toxic Shot](#toxic-shot), [Toxin Slug](#toxin-slug), [Tracer Rounds](#tracer-rounds), [Tracer Shells](#tracer-shells)
+- **Shotguns:** [Acid Shells](#acid-shells), [Breaching Rounds](#breaching-rounds), [Capacitor Rounds](#capacitor-rounds), [Cartridge](#cartridge), [Executioner Shotgun Shells](#executioner-shotgun-shells), [Flechette Shells](#flechette-shells), [Flechette Shells (Toxic)](#flechette-shells-toxic), [Gas Rounds](#gas-rounds), [Glittershells](#glittershells), [Ignis Rounds](#ignis-rounds), [Nitidus Rounds](#nitidus-rounds), [Penetrator Rounds](#penetrator-rounds), [Scatterscream Rounds](#scatterscream-rounds), [Scourge Shells](#scourge-shells), [Shells](#shells), [Shredder Rounds](#shredder-rounds), [Slug Rounds](#slug-rounds), [Snare Shells](#snare-shells), [Solid Slugs](#solid-slugs), [Stun Shells](#stun-shells), [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds)
+- **Las weapons:** [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Charge Cell](#charge-cell), [Charge Pack](#charge-pack), [Charge Pack (basic)](#charge-pack-basic), [Charge Pack (heavy)](#charge-pack-heavy), [Charge Pack (pistol)](#charge-pack-pistol), [Hot-Shot Charge](#hot-shot-charge)
+- **Plasma weapons:** [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Microburst Flask](#microburst-flask), [Plasma Flask](#plasma-flask), [Plasma Flask (basic)](#plasma-flask-basic), [Plasma Flask (heavy)](#plasma-flask-heavy), [Plasma Flask (pistol)](#plasma-flask-pistol)
+- **Melta weapons:** [Airtorch Canister](#airtorch-canister), [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Melta Canister](#melta-canister), [Melta Canister (basic)](#melta-canister-basic), [Melta Canister (heavy)](#melta-canister-heavy), [Melta Canister (pistol)](#melta-canister-pistol)
+- **Flame weapons:** [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply), [Fuel](#fuel), [Fuel (basic)](#fuel-basic), [Fuel (heavy)](#fuel-heavy), [Fuel (pistol)](#fuel-pistol), [Nephium Fuel Tank](#nephium-fuel-tank), [Psyflame](#psyflame), [Sanctified Ammunition](#sanctified-ammunition), [Toxic Shot](#toxic-shot), [Toxin-saturated Promethium](#toxin-saturated-promethium)
+- **Bows and crossbows:** [Abyssal Bolts](#abyssal-bolts), [Arrows/Quarrels](#arrowsquarrels), [Explosive Arrows/Quarrels](#explosive-arrowsquarrels), [Purgatus Stake-Bolts](#purgatus-stake-bolts), [Purgatus Stakes](#purgatus-stakes), [Purity Bolts](#purity-bolts), [Sanctified Ammunition](#sanctified-ammunition), [Silver Stakes](#silver-stakes), [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts), [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts), [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts), [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts), [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds)
+- **Low-Tech weapons:** [Envenomed Ammunition](#envenomed-ammunition), [Shot](#shot)
+- **Needle, web and other exotic weapons:** [Exotic](#exotic), [Micro-blast Needles](#micro-blast-needles), [Needle Precipitator](#needle-precipitator), [Q'Sal Crystal Caster Shells](#qsal-crystal-caster-shells), [Razorweb Ammo](#razorweb-ammo), [Shrieker Ammunition](#shrieker-ammunition)
+- **Exitus weapons:** [Exitus Hellfire Rounds](#exitus-hellfire-rounds), [Exitus Rounds](#exitus-rounds), [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds), [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds)
+- **Vehicle weapons and artillery:** [Artillery](#artillery), [Heavy Frag Shell](#heavy-frag-shell), [Heavy Minefield Shell](#heavy-minefield-shell), [Infernus Mortar Shell](#infernus-mortar-shell), [Manticore Missile](#manticore-missile), [Siege Shell](#siege-shell), [Sky Eagle Rocket](#sky-eagle-rocket), [Storm Eagle Rocket](#storm-eagle-rocket)
+
+**All items.** “Fits” follows the wording of the book, in short where the book only says it in the description; “our reading” marks items whose book only implies it.
+
+| Item | Lines | Fits |
+|---|---|---|
+| [Abyssal Bolts](#abyssal-bolts) | DH2 | Bolt weapons, crossbows |
+| [Acid Shells](#acid-shells) | RT | Shotguns, pump-action shotguns, shotgun pistols, shotcannons, bolt pistols, and bolters |
+| [Airtorch Canister](#airtorch-canister) | RT | Inferno pistols and meltaguns |
+| [Arrows/Quarrels](#arrowsquarrels) | DH1, RT, OW | Bows, crossbows and hand bows |
+| [Artillery](#artillery) | OW | Any Vehicle-class cannon |
+| [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW | Plasma, Melta, Las, SP, Bolt and Flame weapons |
+| [Bleeder Round](#bleeder-round) | DH2, RT, OW | Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns |
+| [Bloodrot Rounds](#bloodrot-rounds) | BC | Heavy Bolter, Legion Heavy Bolter |
+| [Bolt Shells](#bolt-shells) | DH1, RT, DW, OW | DH1, RT, OW: Bolt pistols, bolters and heavy bolters; DW: Any Bolt-class Pistol, Basic, or Heavy weapon |
+| [Breaching Rounds](#breaching-rounds) | DW | Astartes Shotguns, Astartes Assault Shotguns |
+| [Bullets](#bullets) | DH1, RT, DW, OW | DH1, RT: Autopistol, stub revolver, stub automatic, hand cannon, autogun, hunting rifle and heavy stubber; DW: Autopistols, autoguns, and assault cannons; OW: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers |
+| [Capacitor Rounds](#capacitor-rounds) | RT | Shotguns, bolt pistols, and bolters |
+| [Cartridge](#cartridge) | OW | Any shotgun |
+| [Charge Cell](#charge-cell) | OW | Laslocks |
+| [Charge Pack](#charge-pack) | DW | Laspistols, lasguns, lascannons |
+| [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW | DH1: Laspistol, las carbine, lasgun, long las, MP lascannon; RT: Laspistols, lascarbines, lasguns, long-las, MP lascannons; OW: All las weapons |
+| [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW | DH1: Laspistol, las carbine, lasgun, long las, MP lascannon; RT: Laspistols, lascarbines, lasguns, long-las, MP lascannons; OW: All las weapons |
+| [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW | DH1: Laspistol, las carbine, lasgun, long las, MP lascannon; RT: Laspistols, lascarbines, lasguns, long-las, MP lascannons; OW: All las weapons |
+| [Dragonfire Bolts](#dragonfire-bolts) | RT | Bolt pistols, bolters, and heavy bolters |
+| [Dragonfire Shells](#dragonfire-shells) | DW | All bolt weapons |
+| [Envenomed Ammunition](#envenomed-ammunition) | OW | Any Low-Tech ranged weapon |
+| [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1, RT | Shotguns (our reading) |
+| [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1, RT | Exitus Pistol and Exitus Rifle |
+| [Exitus Rounds](#exitus-rounds) | DH1, RT | Exitus Pistol and Exitus Rifle |
+| [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1, RT | Exitus Pistol and Exitus Rifle |
+| [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1, RT | Exitus Pistol and Exitus Rifle |
+| [Exotic](#exotic) | DH1, RT, DW, OW | DH1: Needle pistol, needle rifle, web pistol and webber; RT, OW: Needle pistols, needle rifles, and any other exotic ranged weapons; DW: Needle rifles and any other exotic ranged weapons |
+| [Expander Rounds](#expander-rounds) | DH2, RT, OW | RT, OW: Stub revolvers, stub automatics, autopistols, and autoguns; DH2: Stub revolvers, stub automatics, sniper rifles, autopistols, and autoguns |
+| [Explosive Arrows/Quarrels](#explosive-arrowsquarrels) | DH2, RT, OW | RT, OW: Bows, crossbows, and hand bows; DH2: Bows and crossbows |
+| [Explosive Slug](#explosive-slug) | OW | The “Longshot” sniper rifle |
+| [Flash Slug](#flash-slug) | OW | The “Longshot” sniper rifle |
+| [Flechette Shells](#flechette-shells) | RT | Shotguns (all types) |
+| [Flechette Shells (Toxic)](#flechette-shells-toxic) | RT | Shotguns (all types) |
+| [Fuel](#fuel) | DW | Flamers, hand flamers, heavy flamers |
+| [Fuel (basic)](#fuel-basic) | DH1, RT, OW | Hand flamer and flamer |
+| [Fuel (heavy)](#fuel-heavy) | RT, OW | Hand flamers, flamers, and heavy flamers |
+| [Fuel (pistol)](#fuel-pistol) | DH1, RT, OW | Hand flamer and flamer |
+| [Fyceline-tipped Rounds](#fyceline-tipped-rounds) | RT | Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers |
+| [Gas Rounds](#gas-rounds) | RT | Shotguns (all kinds) |
+| [Glittershells](#glittershells) | BC | Assault Shotguns, Legion Shotguns, Shotguns |
+| [Heavy Frag Shell](#heavy-frag-shell) | RT, OW | Heavy mortars |
+| [Heavy Minefield Shell](#heavy-minefield-shell) | RT, OW | Heavy mortars |
+| [Hellfire Bolts](#hellfire-bolts) | RT | Bolt pistols, bolters, and heavy bolters |
+| [Hellfire Rounds](#hellfire-rounds) | DW | All bolt weapons |
+| [High Explosive Rounds](#high-explosive-rounds) | RT | Autocannons |
+| [Hot-Shot Charge](#hot-shot-charge) | DH1 | Laspistols, las carbines, lasguns, and long las |
+| [Ignis Rounds](#ignis-rounds) | DW | Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns |
+| [Implosion Shells](#implosion-shells) | DW | All bolt weapons |
+| [Incendiary Rounds](#incendiary-rounds) | RT | Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns |
+| [Infernus Mortar Shell](#infernus-mortar-shell) | RT, OW | Heavy mortars |
+| [Kraken Rounds](#kraken-rounds) | RT, DW | RT: Any Solid Projectile or Bolt weapon; DW: All bolt weapons |
+| [Manticore Missile](#manticore-missile) | RT, OW | The Manticore |
+| [Melta Canister](#melta-canister) | DW | Infernus pistols, meltaguns, and multi-meltas |
+| [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW | Inferno pistols and meltaguns |
+| [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW | Inferno pistols, meltaguns, and multi-meltas |
+| [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW | Inferno pistols and meltaguns |
+| [Micro-blast Needles](#micro-blast-needles) | RT | Dartcasters, Needle Pistols and Needle Rifles |
+| [Microburst Flask](#microburst-flask) | RT | Plasma pistols and plasma guns |
+| [Needle Precipitator](#needle-precipitator) | DW | Needle rifles |
+| [Nephium Fuel Tank](#nephium-fuel-tank) | RT | Any Flame weapons |
+| [Nitidus Rounds](#nitidus-rounds) | DH2 | Combat shotguns, shotguns |
+| [Organgrinder Rounds](#organgrinder-rounds) | RT | Hand cannons, heavy stubbers, and any Bolt weapons |
+| [Penetrator Rounds](#penetrator-rounds) | DW | Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns |
+| [Penetrator Slug](#penetrator-slug) | OW | The “Longshot” sniper rifle |
+| [Plasma Flask](#plasma-flask) | DW | Plasma pistols, plasma guns, and plasma cannons |
+| [Plasma Flask (basic)](#plasma-flask-basic) | DH1, RT, OW | DH1: Plasma pistols and plasma guns; RT, OW: Plasma pistols, plasma guns, and plasma cannons |
+| [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW | Plasma pistols, plasma guns, and plasma cannons |
+| [Plasma Flask (pistol)](#plasma-flask-pistol) | DH1, RT, OW | DH1: Plasma pistols and plasma guns; RT, OW: Plasma pistols, plasma guns, and plasma cannons |
+| [Psybolts](#psybolts) | DH2 | Bolt weapons |
+| [Psyflame](#psyflame) | DH2 | Flame weapons |
+| [Purgatus Stake-Bolts](#purgatus-stake-bolts) | RT | Crossbows |
+| [Purgatus Stakes](#purgatus-stakes) | DH2 | Purgatus Crossbow only |
+| [Purity Bolts](#purity-bolts) | DH2 | Crossbows |
+| [Pyre Rounds](#pyre-rounds) | RT | Any Solid Projectile weapon |
+| [Q'Sal Crystal Caster Shells](#qsal-crystal-caster-shells) | BC | Q’Sal Crystal Casters |
+| [Razorweb Ammo](#razorweb-ammo) | DW | Webbers |
+| [Sanctified Ammunition](#sanctified-ammunition) | DH2 | Bows, Crossbows, Flame, Solid Projectile weapons |
+| [Scatterscream Rounds](#scatterscream-rounds) | BC | Assault Shotguns, Legion Shotguns, Shotguns |
+| [Scourge Shells](#scourge-shells) | BC | Assault Shotguns, Legion Shotguns, Shotguns |
+| [Scrambler Rounds](#scrambler-rounds) | DH2 | Bolt and Solid Projectile weapons |
+| [Shells](#shells) | DH1, RT, DW | DH1, DW: Shotguns, pump-action shotguns and combat shotguns; RT: Any shotgun |
+| [Shot](#shot) | DH1, RT, OW | Flintlock pistol and musket |
+| [Shredder Rounds](#shredder-rounds) | DW | Astartes Shotguns, Astartes Assault Shotguns |
+| [Shrieker Ammunition](#shrieker-ammunition) | RT | Shuriken Cannons |
+| [Siege Shell](#siege-shell) | RT, OW | Heavy mortars; “unique to the griffon” |
+| [Silver Stakes](#silver-stakes) | DH2 | Crossbows |
+| [Sky Eagle Rocket](#sky-eagle-rocket) | OW | The Manticore |
+| [Slug Rounds](#slug-rounds) | DW | Astartes Shotgun, Astartes Assault Shotguns |
+| [Snare Shells](#snare-shells) | RT | Shotguns, pump-action shotguns, shotgun pistols, and shotcannons |
+| [Solid Slugs](#solid-slugs) | RT, OW | Shotguns (all kinds) |
+| [Stalker Rounds](#stalker-rounds) | DW | All bolt weapons |
+| [Storm Eagle Rocket](#storm-eagle-rocket) | OW | The Manticore |
+| [Stun Shells](#stun-shells) | RT | Shotguns (all kinds) |
+| [Tempest Bolt Shell](#tempest-bolt-shell) | DH2, RT, OW | RT, OW: Bolt pistols, bolters, and heavy bolters; DH2: Bolt pistols, boltguns, and heavy bolters |
+| [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 | Crossbows |
+| [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts) | DH2 | Crossbows |
+| [Toxic Shot](#toxic-shot) | RT | Any Solid Projectile and Flame Weapons |
+| [Toxin Slug](#toxin-slug) | OW | The “Longshot” sniper rifle |
+| [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT | All Flame weapons |
+| [Tracer Rounds](#tracer-rounds) | OW | Any Solid Projectile weapon |
+| [Tracer Shells](#tracer-shells) | RT | Any Solid Projectile and Bolt weapons |
+| [Tzeentchian Inferno Bolts](#tzeentchian-inferno-bolts) | BC | Legion bolt pistols, bolters and combi-bolters |
+| [Vengeance Rounds](#vengeance-rounds) | RT, DW | RT: Bolt pistols, bolters, and heavy bolters; DW: All bolt weapons |
+| [Witch Bolts](#witch-bolts) | DW | All bolt weapons |
+| [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 | Crossbows |
+| [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts) | DH2 | Crossbows |
+| [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds) | DH2 | Bows, Crossbows, Shotguns |
 
 ## Abyssal Bolts
 

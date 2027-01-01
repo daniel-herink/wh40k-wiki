@@ -55,6 +55,7 @@ step build_emperors_angels.py $IN --out entities
 step build_legends_vehicles.py $IN --out entities
 step build_necron_guide.py $IN --out entities
 step build_errata.py $IN --out entities
+step build_gear_fits.py --out entities
 step build_index_pages.py --out entities
 step build_front_page.py --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

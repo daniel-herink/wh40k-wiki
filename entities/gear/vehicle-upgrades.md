@@ -15,75 +15,84 @@ sources:
 
 # Vehicle Upgrades
 
-| Item | Lines |
-|---|---|
-| [Ablative Armour](#ablative-armour) | OW |
-| [Ablative Plating](#ablative-plating) | DW |
-| [Additional Sponson](#additional-sponson) | DW |
-| [Anbaric Claw](#anbaric-claw) | RT |
-| [Anti-Grenade Mesh](#anti-grenade-mesh) | OW |
-| [Armored Ceramite](#armored-ceramite) | RT |
-| [Armored Cockpit](#armored-cockpit) | OW |
-| [Artificer Hull](#artificer-hull) | OW |
-| [Auxiliary Drive](#auxiliary-drive) | RT |
-| [Battery Enhancement](#battery-enhancement) | DW |
-| [Blessed Autosimulacra (Vehicle)](#blessed-autosimulacra-vehicle) | RT |
-| [Bomb Scope](#bomb-scope) | OW |
-| [Bubble Canopy](#bubble-canopy) | OW |
-| [Camo-Netting](#camo-netting) | OW |
-| [Chaff Launcher](#chaff-launcher) | OW |
-| [Charm (Insignia)](#charm-insignia) | OW |
-| [Cooled Exhaust](#cooled-exhaust) | OW |
-| [Custom Joystick](#custom-joystick) | OW |
-| [Deactivated Ejector Seat](#deactivated-ejector-seat) | OW |
-| [Distributed Ammunition Storage System](#distributed-ammunition-storage-system) | OW |
-| [‘Dozer Blade](#dozer-blade) | OW |
-| [Eagle-sense Augur](#eagle-sense-augur) | OW |
-| [Enhanced Sensor Suite](#enhanced-sensor-suite) | DW |
-| [Explorator Adaptions](#explorator-adaptions) | RT |
-| [Explorator Augury Web](#explorator-augury-web) | RT |
-| [Extended Wing](#extended-wing) | OW |
-| [Extra Armor](#extra-armor) | OW |
-| [Extra Mounts](#extra-mounts) | OW |
-| [Flame Suppressors](#flame-suppressors) | OW |
-| [Flare Shield (Vehicle)](#flare-shield-vehicle) | RT |
-| [Frag Defender](#frag-defender) | OW |
-| [Ghost Plating](#ghost-plating) | OW |
-| [Gunnery Network](#gunnery-network) | OW |
-| [Gyro-Stabilized Chassis](#gyro-stabilized-chassis) | DW |
-| [Hawk-sight Augur](#hawk-sight-augur) | OW |
-| [High Angle Elevators](#high-angle-elevators) | OW |
-| [Holo-Grid](#holo-grid) | OW |
-| [Illumination Flares](#illumination-flares) | OW |
-| [Increased Armor](#increased-armor) | DW |
-| [Infrared Targeting Equipment](#infrared-targeting-equipment) | OW |
-| [Intricate Camouflage](#intricate-camouflage) | OW |
-| [Lathe Pattern Chaff Launcher](#lathe-pattern-chaff-launcher) | OW |
-| [Loyalty Spirit](#loyalty-spirit) | OW |
-| [Mark of Daring](#mark-of-daring) | OW |
-| [Mine Sweeper](#mine-sweeper) | OW |
-| [Modified Engine](#modified-engine) | DW |
-| [Overdrive](#overdrive) | OW |
-| [Plasma Flares](#plasma-flares) | OW |
-| [Power Field (Ryza Pattern)](#power-field-ryza-pattern) | DW |
-| [Power Field Generator](#power-field-generator) | OW |
-| [Ramjet Diffraction Grid](#ramjet-diffraction-grid) | RT |
-| [Recalibrated Cross Point](#recalibrated-cross-point) | OW |
-| [Refractor Field Generator](#refractor-field-generator) | OW |
-| [Remote Operation Vehicle Cogitator](#remote-operation-vehicle-cogitator) | DW |
-| [Rough Terrain Modifications](#rough-terrain-modifications) | OW |
-| [Screaming Knell](#screaming-knell) | OW |
-| [Searchlight (Vehicle)](#searchlight-vehicle) | OW |
-| [Sign of Fate](#sign-of-fate) | OW |
-| [Signum Cogitator](#signum-cogitator) | DW |
-| [Smoke Launcher](#smoke-launcher) | OW |
-| [Solar Powered Backup Drive](#solar-powered-backup-drive) | DW |
-| [Superior Plating](#superior-plating) | OW |
-| [Symbol of Faith](#symbol-of-faith) | OW |
-| [Target Disruptor](#target-disruptor) | OW |
-| [Taunt](#taunt) | OW |
-| [Teleport Homer (Vehicle)](#teleport-homer-vehicle) | DW |
-| [Track Guards](#track-guards) | OW |
+**By what they fit**
+
+- **Any vehicle:** [Ablative Armour](#ablative-armour), [Ablative Plating](#ablative-plating), [Additional Sponson](#additional-sponson), [Anbaric Claw](#anbaric-claw), [Anti-Grenade Mesh](#anti-grenade-mesh), [Armored Ceramite](#armored-ceramite), [Artificer Hull](#artificer-hull), [Auxiliary Drive](#auxiliary-drive), [Battery Enhancement](#battery-enhancement), [Blessed Autosimulacra (Vehicle)](#blessed-autosimulacra-vehicle), [Camo-Netting](#camo-netting), [Enhanced Sensor Suite](#enhanced-sensor-suite), [Explorator Adaptions](#explorator-adaptions), [Explorator Augury Web](#explorator-augury-web), [Flare Shield (Vehicle)](#flare-shield-vehicle), [Gyro-Stabilized Chassis](#gyro-stabilized-chassis), [Increased Armor](#increased-armor), [Modified Engine](#modified-engine), [Power Field (Ryza Pattern)](#power-field-ryza-pattern), [Ramjet Diffraction Grid](#ramjet-diffraction-grid), [Remote Operation Vehicle Cogitator](#remote-operation-vehicle-cogitator), [Rough Terrain Modifications](#rough-terrain-modifications), [Searchlight (Vehicle)](#searchlight-vehicle), [Signum Cogitator](#signum-cogitator), [Smoke Launcher](#smoke-launcher), [Solar Powered Backup Drive](#solar-powered-backup-drive), [Superior Plating](#superior-plating), [Teleport Homer (Vehicle)](#teleport-homer-vehicle)
+- **Enclosed vehicles:** [Distributed Ammunition Storage System](#distributed-ammunition-storage-system), [Frag Defender](#frag-defender)
+- **Tracked vehicles:** [‘Dozer Blade](#dozer-blade), [Mine Sweeper](#mine-sweeper), [Track Guards](#track-guards)
+- **Flyers:** [Armored Cockpit](#armored-cockpit), [Bomb Scope](#bomb-scope), [Bubble Canopy](#bubble-canopy), [Chaff Launcher](#chaff-launcher), [Charm (Insignia)](#charm-insignia), [Cooled Exhaust](#cooled-exhaust), [Custom Joystick](#custom-joystick), [Deactivated Ejector Seat](#deactivated-ejector-seat), [Eagle-sense Augur](#eagle-sense-augur), [Extended Wing](#extended-wing), [Extra Armor](#extra-armor), [Extra Mounts](#extra-mounts), [Flame Suppressors](#flame-suppressors), [Ghost Plating](#ghost-plating), [Gunnery Network](#gunnery-network), [Hawk-sight Augur](#hawk-sight-augur), [High Angle Elevators](#high-angle-elevators), [Holo-Grid](#holo-grid), [Illumination Flares](#illumination-flares), [Infrared Targeting Equipment](#infrared-targeting-equipment), [Intricate Camouflage](#intricate-camouflage), [Lathe Pattern Chaff Launcher](#lathe-pattern-chaff-launcher), [Loyalty Spirit](#loyalty-spirit), [Mark of Daring](#mark-of-daring), [Overdrive](#overdrive), [Plasma Flares](#plasma-flares), [Power Field Generator](#power-field-generator), [Recalibrated Cross Point](#recalibrated-cross-point), [Refractor Field Generator](#refractor-field-generator), [Screaming Knell](#screaming-knell), [Sign of Fate](#sign-of-fate), [Symbol of Faith](#symbol-of-faith), [Target Disruptor](#target-disruptor), [Taunt](#taunt)
+
+**All items.** “Fits” follows the wording of the book, in short where the book only says it in the description; “our reading” marks items whose book only implies it.
+
+| Item | Lines | Fits |
+|---|---|---|
+| [Ablative Armour](#ablative-armour) | OW | Any Vehicle |
+| [Ablative Plating](#ablative-plating) | DW | All vehicles of Deathwatch |
+| [Additional Sponson](#additional-sponson) | DW | All vehicles of Deathwatch |
+| [Anbaric Claw](#anbaric-claw) | RT | Any vehicle of the Imperium (our reading) |
+| [Anti-Grenade Mesh](#anti-grenade-mesh) | OW | Any Vehicle |
+| [Armored Ceramite](#armored-ceramite) | RT | Any vehicle of the Imperium (our reading) |
+| [Armored Cockpit](#armored-cockpit) | OW | Flyers |
+| [Artificer Hull](#artificer-hull) | OW | Any Vehicle |
+| [Auxiliary Drive](#auxiliary-drive) | RT | Any vehicle of the Imperium (our reading) |
+| [Battery Enhancement](#battery-enhancement) | DW | All vehicles of Deathwatch |
+| [Blessed Autosimulacra (Vehicle)](#blessed-autosimulacra-vehicle) | RT | Any vehicle of the Imperium (our reading) |
+| [Bomb Scope](#bomb-scope) | OW | Flyers |
+| [Bubble Canopy](#bubble-canopy) | OW | Flyers |
+| [Camo-Netting](#camo-netting) | OW | Any Vehicle |
+| [Chaff Launcher](#chaff-launcher) | OW | Flyers |
+| [Charm (Insignia)](#charm-insignia) | OW | Flyers |
+| [Cooled Exhaust](#cooled-exhaust) | OW | Flyers |
+| [Custom Joystick](#custom-joystick) | OW | Flyers |
+| [Deactivated Ejector Seat](#deactivated-ejector-seat) | OW | Flyers |
+| [Distributed Ammunition Storage System](#distributed-ammunition-storage-system) | OW | Any Vehicle with the Enclosed Trait |
+| [‘Dozer Blade](#dozer-blade) | OW | Any Tracked Vehicle |
+| [Eagle-sense Augur](#eagle-sense-augur) | OW | Flyers |
+| [Enhanced Sensor Suite](#enhanced-sensor-suite) | DW | All vehicles of Deathwatch |
+| [Explorator Adaptions](#explorator-adaptions) | RT | Any vehicle of the Imperium (our reading) |
+| [Explorator Augury Web](#explorator-augury-web) | RT | Any vehicle of the Imperium (our reading) |
+| [Extended Wing](#extended-wing) | OW | Flyers |
+| [Extra Armor](#extra-armor) | OW | Flyers |
+| [Extra Mounts](#extra-mounts) | OW | Flyers |
+| [Flame Suppressors](#flame-suppressors) | OW | Flyers |
+| [Flare Shield (Vehicle)](#flare-shield-vehicle) | RT | Any vehicle of the Imperium (our reading) |
+| [Frag Defender](#frag-defender) | OW | Any Vehicle with the Enclosed Trait |
+| [Ghost Plating](#ghost-plating) | OW | Flyers |
+| [Gunnery Network](#gunnery-network) | OW | Flyers |
+| [Gyro-Stabilized Chassis](#gyro-stabilized-chassis) | DW | All vehicles of Deathwatch |
+| [Hawk-sight Augur](#hawk-sight-augur) | OW | Flyers |
+| [High Angle Elevators](#high-angle-elevators) | OW | Flyers |
+| [Holo-Grid](#holo-grid) | OW | Flyers |
+| [Illumination Flares](#illumination-flares) | OW | Flyers |
+| [Increased Armor](#increased-armor) | DW | All vehicles of Deathwatch |
+| [Infrared Targeting Equipment](#infrared-targeting-equipment) | OW | Flyers |
+| [Intricate Camouflage](#intricate-camouflage) | OW | Flyers |
+| [Lathe Pattern Chaff Launcher](#lathe-pattern-chaff-launcher) | OW | Flyers |
+| [Loyalty Spirit](#loyalty-spirit) | OW | Flyers |
+| [Mark of Daring](#mark-of-daring) | OW | Flyers |
+| [Mine Sweeper](#mine-sweeper) | OW | Any Vehicle with the Tracked Trait |
+| [Modified Engine](#modified-engine) | DW | All vehicles of Deathwatch |
+| [Overdrive](#overdrive) | OW | Flyers |
+| [Plasma Flares](#plasma-flares) | OW | Flyers |
+| [Power Field (Ryza Pattern)](#power-field-ryza-pattern) | DW | All vehicles of Deathwatch |
+| [Power Field Generator](#power-field-generator) | OW | Flyers |
+| [Ramjet Diffraction Grid](#ramjet-diffraction-grid) | RT | Any vehicle of the Imperium (our reading) |
+| [Recalibrated Cross Point](#recalibrated-cross-point) | OW | Flyers |
+| [Refractor Field Generator](#refractor-field-generator) | OW | Flyers |
+| [Remote Operation Vehicle Cogitator](#remote-operation-vehicle-cogitator) | DW | All vehicles of Deathwatch |
+| [Rough Terrain Modifications](#rough-terrain-modifications) | OW | Any Vehicle |
+| [Screaming Knell](#screaming-knell) | OW | Flyers |
+| [Searchlight (Vehicle)](#searchlight-vehicle) | OW | Any Vehicle |
+| [Sign of Fate](#sign-of-fate) | OW | Flyers |
+| [Signum Cogitator](#signum-cogitator) | DW | All vehicles of Deathwatch |
+| [Smoke Launcher](#smoke-launcher) | OW | Any Vehicle |
+| [Solar Powered Backup Drive](#solar-powered-backup-drive) | DW | All vehicles of Deathwatch |
+| [Superior Plating](#superior-plating) | OW | Any Vehicle |
+| [Symbol of Faith](#symbol-of-faith) | OW | Flyers |
+| [Target Disruptor](#target-disruptor) | OW | Flyers |
+| [Taunt](#taunt) | OW | Flyers |
+| [Teleport Homer (Vehicle)](#teleport-homer-vehicle) | DW | All vehicles of Deathwatch |
+| [Track Guards](#track-guards) | OW | Any Vehicle with the Tracked Trait |
 
 ## Ablative Armour
 
