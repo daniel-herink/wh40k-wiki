@@ -19,6 +19,8 @@ sources:
 
 # Fire Warrior (RT)
 
+**Other version:** [Cadre Fireblade](../careers/cadre-fireblade-rt.md) (career, Fear and Loathing, fan)<!--versions-->
+
 ## Description
 
 “Your training will be harsh. It will last a lifetime. It will be rigorous, meticulous, and all-encompassing. You will learn the lessons of the greatest minds the Fire caste has produced, but also how and when to use them. All of this will be so you can fight for the Greater Good, and likely perish in the process, but it will be an endeavour you will willingly embark on. And you will not be alone. You will ride into battle together, and you will die together. But you will be bonded Fire Warriors for life.”
