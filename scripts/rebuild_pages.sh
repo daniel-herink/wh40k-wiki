@@ -16,6 +16,7 @@ if [ "${1:-}" = --farm ]; then
   sed '/^Sender: LSF/,$d' logs/rebuild_pages.log
   exit $code
 fi
+export WIKI_REBUILD=1      # see guard() in page_io.py
 IN="--manifest data/extraction_manifest.json --raw-dir raw"
 step() { echo "== $1"; "$PY" scripts/"$@" 2>&1 | tail -4; }
 step link_descriptions.py $IN --workers 4 --report logs/descriptions_report.txt

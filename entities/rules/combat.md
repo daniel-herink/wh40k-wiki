@@ -3,7 +3,7 @@ title: "Combat"
 slug: combat
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -161,10 +161,6 @@ A character attempting an Extended Action must continue with that Action until i
 
 **Example:** Hybris, a Tech-Priest, needs to reload his heavy stubber, which takes two Full Actions. He starts on his next Turn, taking one Full Action. On his following Turn, he finishes reloading by spending another Full Action. If he had chosen to abandon his reloading efforts after the first Round, the Extended Action would have been aborted and he’d have to start the process all over again later, if he still wanted to reload.
 
-Action Type Description Disengage Full Break off from melee and move. Jump/Leap Full Leap or Jump (see page 214). Manoeuvre Half Opposed WS Test, if you win move enemy 1 metre. Move Half/Full Move up to your movement as a Half Action or twice your movement as a Full Action. Run Full Move triple, enemies –20 BS and +20 WS. Stand/Mount Half Stand up or mount a riding animal. Tactical Advance Full Move from cover to cover.
-
-Miscellaneous Actions Action Type Description Aim Half/Full +10 bonus to hit as a Half Action or +20 to hit as a Full Action on your next attack. Delay Half Before your next Turn take any Half Action. Dodge Reaction Test Dodge to negate a hit. Focus Power Varies Use a Psychic Power. Parry Reaction Test Weapon Skill to negate a hit. Ready Half Ready a weapon or item. Reload Varies Reload a ranged weapon. Use Skill Varies You may use a Skill.
-
 _Source: DH1 Core Rulebook, p. 187–190_
 
 ## Rogue Trader
@@ -288,13 +284,7 @@ Some Actions take more time than a single Round to complete. Once a character co
 
 #### Action Subtypes (RT)
 
-Into addition to its type, every Action is also categorised into one or more subtypes. Action subtypes don’t do anything in of themselves, but they are used to clarify what a character is +10 bonus to hit as a Half Action or +20 to hit as a Aim Half/Full Concentration Full Action on your next attack. All Out Attack Full Attack, Melee +20 to WS, cannot Dodge or Parry. Brace Heavy Weapon Half Miscellaneous Prepare to fire a heavy weapon.
-
-Gain an additional Reaction , opponents suffer –20 to Defensive Stance Full Concentration, Melee WS. Delay Half Miscellaneous Before your next Turn take any Half Action. Disengage Full Movement Break off from melee and move. Dodge Reaction Movement Test Dodge to negate a hit.
-
-Opposed WS Test, if you win, your next attack cannot Feint Half Attack, Melee be Dodged or Parried. Focus Power Varies Varies Use a Psychic Power. Full Auto Burst Full Attack, Ranged +20 to BS, additional hit for every degree of success. Grapple Half/Full Attack, Melee Affect a Grappled opponent or escape from a Grapple. Guarded Attack Full Attack, Concentration, Melee –10 WS, +10 to Parry and Dodge. Jump or Leap Full Movement Jump vertically or leap horizontally. Knock-Down Half Attack, Melee Try and knock an opponent to the ground. Manoeuvre Half Attack, Melee, Movement Opposed WS Test, if you win, move enemy 1 metre.
-
-+10 to BS, additional hit for every two degrees of Semi-Auto Burst Full Attack, Ranged success. Stand/Mount Half Movement Stand up or mount a riding animal. Standard Attack Half Attack, Melee or Ranged Make one melee or ranged attack. Stun Full Attack, Melee Try to Stun an opponent. Suppressing Fire Full Attack, Ranged Force opponents to take cover, –20 to BS. Tactical Advance Full Concentration, Movement Move from cover to cover. Use a Skill Varies Concentration, Miscellaneous You may use a Skill. and is not allowed to do in a variety of special circumstances. For example, a character that is Immobilised cannot perform any Actions with the Movement subtype.
+Into addition to its type, every Action is also categorised into one or more subtypes. Action subtypes don’t do anything in of themselves, but they are used to clarify what a character is and is not allowed to do in a variety of special circumstances. For example, a character that is Immobilised cannot perform any Actions with the Movement subtype.
 
 ### Using Actions (RT)
 

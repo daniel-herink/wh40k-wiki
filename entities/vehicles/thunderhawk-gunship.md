@@ -3,7 +3,7 @@ title: "Thunderhawk Gunship"
 slug: thunderhawk-gunship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -57,7 +57,7 @@ sources:
 
 ## Description
 
-Thunderhawk Gunships are the primary aircraft of the Adeptus Astartes, combining the roles of orbital dropship, airto-ground attack gunship and bomber, and space attack and transport vessel. They are the backbone of many missions, and more than one planetary assault has succeeded due to their timely intervention. Each Thunderhawk has more armour plating than many bunkers, as well as layers of heat-resistant ceramite capable of withstanding multiple orbital re-entries as well as direct enemy fire. Aided by an onboard Machine Spirit comparable to that of a Reaver Titan, a Thunderhawk is fully armed with a huge battle cannon or turbo-laser as a main dorsal gun, plus a multitude of heavy weapons to provide devastating fire support for its transported troops. It can alternatively carry massive bombs or air to surface missiles, and some variants can even transport tanks into combat. No matter the requirement, if Space Marines need to deploy massive forces into a combat area from the skies, the Thunderhawks will be ready and capable.
+Thunderhawk Gunships are the primary aircraft of the Adeptus Astartes, combining the roles of orbital dropship, air-to-ground attack gunship and bomber, and space attack and transport vessel. They are the backbone of many missions, and more than one planetary assault has succeeded due to their timely intervention. Each Thunderhawk has more armour plating than many bunkers, as well as layers of heat-resistant ceramite capable of withstanding multiple orbital re-entries as well as direct enemy fire. Aided by an onboard Machine Spirit comparable to that of a Reaver Titan, a Thunderhawk is fully armed with a huge battle cannon or turbo-laser as a main dorsal gun, plus a multitude of heavy weapons to provide devastating fire support for its transported troops. It can alternatively carry massive bombs or air to surface missiles, and some variants can even transport tanks into combat. No matter the requirement, if Space Marines need to deploy massive forces into a combat area from the skies, the Thunderhawks will be ready and capable.
 
 _Source: DW Rites of Battle, p. 184_
 

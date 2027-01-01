@@ -3,7 +3,7 @@ title: "Incinerant Priest (OW)"
 slug: incinerant-priest-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -77,7 +77,7 @@ Nearly every creature in the galaxy with the capacity for self-awareness—and m
 
 ### Regimental Variations
 
-Any Imperial Guard regiment that regularly finds itself faceto-face with their enemy can appreciate the benefit of the madman’s zeal that Incinerant Priests possess. Indeed, any force that is regularly deployed to dense urban areas, thick forested or jungle warzones, maze-like trench networks, or even tight subterranean passages can take good advantage of overwhelming literal firepower. The Catachan 723rd and the Brontian 81st both enjoy the fiery talents of several such Priests while deployed to their respective battle-zones.
+Any Imperial Guard regiment that regularly finds itself face-to-face with their enemy can appreciate the benefit of the madman’s zeal that Incinerant Priests possess. Indeed, any force that is regularly deployed to dense urban areas, thick forested or jungle warzones, maze-like trench networks, or even tight subterranean passages can take good advantage of overwhelming literal firepower. The Catachan 723rd and the Brontian 81st both enjoy the fiery talents of several such Priests while deployed to their respective battle-zones.
 
 Among the sangui-sap trees of Koval Beta, the Catachan 723rd have been assigned two-score Ministorum Priests, and of that number at least half show the penchant for flame and mayhem that mark them as an Incinerant Priest. As they are seconded to a regiment of jungle-fighters, these bombastic priests have taken a much more defensive role. Dousing their ubiquitous braziers and torches save for the small, blue pilot flames of their weapons, the preachers have taken on a much more defensive role. When the enemy ranges too close and the stealthy Catachans are all but under-foot, the Incinerant Priests flare to action and ignite the souls of their men. Swelling forward, behind columns of prometheum-firestorm, the firebrands lead their men in a frenzied counter-charge, using fire and zeal to break the resolve of their foes.
 

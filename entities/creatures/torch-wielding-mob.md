@@ -3,7 +3,7 @@ title: "Torch-Wielding Mob"
 slug: torch-wielding-mob
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -57,8 +57,13 @@ _Source: RT The Navis Primer, p. 116_
 
 Most often these bloodthirsty mobs form spontaneously, as a reaction to the actions, real or perceived, of psykers. The Holy Ordos know the power of zealotry en masse, however, and Inquisitors on the shadowed borders of the Imperium often rouse mobs of angry colonials to assist in their work when grander tools about the Emperor’s justice are unavailable.
 
-Wounds Remaining Size Extra Attacks Characteristic Bonuses Talents and Traits
-
-Fear (2), Nerves of Steel, 50+ Massive 7 +20 Willpower Unshakable Faith 40-49 Massive 6 +15 Willpower Fear (1), Nerves of Steel 30-39 Enormous 5 +10 Willpower Fear (1) 20-29 Enormous 4 +5 Willpower Fear (1) 10-19 Enormous 3 – – 2-9 Hulking 2 – –
+| Wounds Remaining | Size | Extra Attacks | Characteristic Bonuses | Talents and Traits |
+|---|---|---|---|---|
+| 50+ | Massive | 7 | +20 Willpower | Fear (2), Nerves of Steel, Unshakable Faith |
+| 40–49 | Massive | 6 | +15 Willpower | Fear (1), Nerves of Steel |
+| 30–39 | Enormous | 5 | +10 Willpower | Fear (1) |
+| 20–29 | Enormous | 4 | +5 Willpower | Fear (1) |
+| 10–19 | Enormous | 3 | – | – |
+| 2–9 | Hulking | 2 | – | – |
 
 _Source: RT The Navis Primer, p. 116_

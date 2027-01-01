@@ -3,7 +3,7 @@ title: "Tests"
 slug: tests
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -456,11 +456,7 @@ _Source: BC Errata, p. 5_
 
 ### Degrees of Success and Failure (BC)
 
-During a BLACK CRUSADE game, knowing whether a test has succeeded or failed is typically sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon. Measuring a character’s Degrees of Success or Failure is a rather straightforward process. Once the percentage roll for the test is made, compare the outcome of the roll with the modified Characteristic Example Tests Weapon Skill Make an attack with a melee weapon. Ballistic Skill Make an attack with a ranged weapon.
-
-Make a good impression or inspire Fellowship confidence. Infamy Trade on one’s reputation.
-
-Characteristic score. If the roll is lower than the Characteristic, the character has gained one Degree of Success. Furthermore, every 10 points by which the test succeeds grants yet another Degree of Success. Conversely, if the roll is higher than the Characteristic, the character has gained one Degree of Failure, and gains an additional Degree of Failure for every additional 10 points rolled over the Characteristic.
+During a BLACK CRUSADE game, knowing whether a test has succeeded or failed is typically sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon. Measuring a character’s Degrees of Success or Failure is a rather straightforward process. Once the percentage roll for the test is made, compare the outcome of the roll with the modified Characteristic score. If the roll is lower than the Characteristic, the character has gained one Degree of Success. Furthermore, every 10 points by which the test succeeds grants yet another Degree of Success. Conversely, if the roll is higher than the Characteristic, the character has gained one Degree of Failure, and gains an additional Degree of Failure for every additional 10 points rolled over the Characteristic.
 
 **Table 1–2: Characteristic Tests**
 
@@ -567,8 +563,6 @@ There are times over the course of an ONLY WAR game when no amount of education 
 ### Degrees of Success and Failure (OW)
 
 During an ONLY WAR game, knowing whether a Test has succeeded or failed is typically sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon.
-
-Characteristic Example Tests Weapon Skill Make an attack with a melee weapon. Ballistic Skill Make an attack with a ranged weapon.
 
 Measuring a character’s Degrees of Success or Failure is a rather straightforward process. Once the percentage roll for the Test is made, compare the outcome of the roll with the modified Characteristic score. If the roll is equal to or lower than the Characteristic, the character has gained one Degree of Success. Furthermore, every 10 points by which the Test succeeds grants yet another Degree of Success. Conversely, if the roll is higher than the Characteristic, the character has gained one Degree of Failure, and gains an additional Degree of Failure for every additional 10 points rolled over the Characteristic.
 

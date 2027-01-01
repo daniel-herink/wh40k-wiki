@@ -403,7 +403,7 @@
      "page": 106,
      "start": "the Spinward Front",
      "title": "Kroot Kindreds of the Spinward Front: profile changes",
-     "stop": "Traitors and Heretics"
+     "last": 106
     },
     {
      "book": "dh2-enemies-without",
@@ -930,6 +930,18 @@
    123,
    "utomatons of the Holy",
    "Automatons of the Holy"
+  ],
+  [
+   "ow-enemies-of-the-imperium",
+   99,
+   "first). Hyperactive Nymune Organ",
+   "first).\n#### Hyperactive Nymune Organ"
+  ],
+  [
+   "ow-enemies-of-the-imperium",
+   99,
+   "additional Reaction. Kroot Leap",
+   "additional Reaction.\n#### Kroot Leap"
   ]
  ],
  "order": [

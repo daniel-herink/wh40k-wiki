@@ -3,7 +3,7 @@ title: "Imperial Knight (RT)"
 slug: imperial-knight-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [elite-advance, line-rt, fan-made]
 authority: fan
@@ -18,7 +18,11 @@ sources:
 
 ## Description
 
-Iqta’dar, Jagirdar, Bhattara, or other esoteric name depending on their House’s traditions.
+“A flash of lightning can eclipse the sun!”
+
+-Bekowski, former Guardsman and Domineus of the Knight Acheron “Ferrus Bringas”
+
+As a Noble gains experience through combat, he will advance in skill and acclaim within his House and the wider Imperium in general. He will advance the ranks, from a fresh Knight Apparent, to a skilled Knight Questoris, ending with the veterancy status of a Knight Seneschal. Only through victory after endless victory will a Noble survive and thrive in the battlefield. One day, they may even ascend even higher, to the position of Knight Baron of their House. These titles are not uniform, and may share many names across different knight houses – A Noble may be called a Pilot, Baron, Domineus, Iqta’dar, Jagirdar, Bhattara, or other esoteric name depending on their House’s traditions.
 
 One does not simply “become” an Imperial Knight, but must be born into it. Usually. It is only in the rarest of unlikely situations that an outsider may become a Noble and learn the intricacies of piloting a Knight. Nonetheless, those who do find themselves behind the interface of an armored robot second only in power to the Titan Legions. As a Noble’s career expands, his Knight exerts a greater effect on his mind, driving home the constant drive for honor, valor, and loyalty, not to mention a growing nearautistic need for tradition and stability…
 

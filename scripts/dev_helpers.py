@@ -31,8 +31,11 @@ def run(cmd):
 
 
 def build(name):
-    """build("regiment_pages") runs scripts/build_regiment_pages.py with the usual arguments."""
-    return run(f"{PYB} scripts/build_{name}.py{ARGS}")
+    """build("regiment_pages") runs scripts/build_regiment_pages.py on a copy of entities/ and lists the pages that differ.
+    Pages that only lost something get it back from a later step: the real pages come from scripts/rebuild_pages.sh."""
+    out = f"{SC}try_build"
+    run(f"mkdir -p {out} && rsync -a --delete entities/ {out}/entities/")
+    return run(f"{PYB} scripts/build_{name}.py{ARGS.replace('--out entities', f'--out {out}/entities')}") + run(f"diff -rq entities {out}/entities")
 
 
 @lru_cache(maxsize=None)

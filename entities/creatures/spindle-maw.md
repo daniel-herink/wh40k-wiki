@@ -3,7 +3,7 @@ title: "Spindle-Maw"
 slug: spindle-maw
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -49,10 +49,12 @@ _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 66_
 
 The spindle-maw is a hound-like horror bred by the craft of the Beast House. Its quadrupedal body is a raw lump of lean muscle that surges beneath transparent skin. The elongated head of the spindle-maw is a grinning nightmare of yellow bone and thousands of fine, sharp teeth spun with saliva. Spindle-maws are bred to be blind but possess keen smell and hearing that allow them to locate victims with ease.
 
-### New Traits
+### Goaded
 
-Goaded
+The creature has been trained to fight and then goaded to attack regardless of any instinct to flee prey that is strong. The creature receives a +30 bonus to its Willpower when testing to see if it flees when frightened, startled, or injured.
 
-The creature has been trained to fight and then goaded to attack regardless of any instinct to flee prey that is strong. The creature receives a +30 bonus to its Willpower when testing to see if it flees when frightened, startled, or injured. Improved Natural Weapons This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.
+### Improved Natural Weapons
+
+This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.
 
 _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 65–66_

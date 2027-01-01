@@ -3,7 +3,7 @@ title: "Planet Creation"
 slug: planet-creation
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt]
 tags: [rules, world-generator, line-rt]
 sources:
@@ -25,8 +25,6 @@ The following rules can be used to generate Planets of all sorts, including both
 ### Body
 
 The Body of a Planet reflects both its mass and its surface area. A more massive Planet usually has a strong gravitational field, and the more massive, solid Planets often contain particularly dense or concentrated mineral deposits. Larger Planets have the room to support more diversity in any climate or ecosystem that they develop. Where the size or mass of a Planet is unusual, its effects are noted in the description. Roll on [Table 1–6](#body): Body and consult the results for “Rocky Planets” or “Gas Giants,” depending on the particulars of the Planet being generated.
-
-Rocky Planets 1d10 Roll Gravity Orbital Features Rocky Planets 1d100 Roll Orbital Feature 45 or lower No Features: No notable features are added to the Planet’s orbit.
 
 **Table 1–6: Body**
 

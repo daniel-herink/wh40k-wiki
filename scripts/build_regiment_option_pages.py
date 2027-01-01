@@ -179,14 +179,9 @@ def main() -> int:
             body += [intro] + ["\n".join("- " + y for y in bullets)]
         else:
             body.append(x)
-    ex = [errata(s) for s in ("Additional Equipment (page 68)", "Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic",
-                              "Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy", "Question: How does a character determine all of the items",
-                              "Question: If a regiment is created with two or more options that replace", "Question: Some prebuilt Regiments have Standard")]
-    shown = [re.sub(r"\s*\b(Question|Answer): ", lambda m: ("\n\n" if m.start() else "") + f"**{m[1]}:** ", re.sub(r"^Table 2–6: Additional Standard Kit Items \(page 69\):", "Additional standard kit items (page 69):", x)) for _, x in ex]
     page("standard-kit", "Standard Regimental Kit (OW)", [f"Part of [regiment creation]({FOLDER}.md).", ""],
          spaced(join(body)) + ["## Additional standard kit items", "", "| Item or upgrade | Cost | Limitations |", "|---|---|---|"] + [f"| {a} | {c} | {x or '—'} |" for a, c, x in items]
-         + ["", cite(CORE, 69, 70), "", "## Errata and FAQ", ""] + spaced(shown) + [cite(ERRATA, ex[0][0], ex[-1][0]), ""],
-         [(CORE, 69), (CORE, 70)] + [(ERRATA, p) for p, _ in ex])
+         + ["", cite(CORE, 69, 70), ""], [(CORE, 69), (CORE, 70)])
 
     # mixed regiments
     def prose(sec, level):

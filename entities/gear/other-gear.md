@@ -7676,7 +7676,13 @@ Same text in: RT Legends of the Expanse (2-9-18) p. 90 (fan).
 
 #### Dark Heresy (1st ed.)
 
-Roughly the size of a backpack, this device can give a direction and approximate distance for vox transmissions. The tracker is ineffective in locations where the volume of vox traffic will not allow parsing of one signal from the rest. The interceptor array requires 2d5 Rounds to assemble, and must be in a location where the signal’s strength allows for reception. The quality of the information obtained depends on the degrees of success on a [Tech-Use](../skills/tech-use-skill.md) Test: Result in Degrees of Success Quality of Information General direction, such as southwest or northeast, and distance within 1d5 kilometres Simple Success Direction to within +/– 10 degrees and distance within 1d5 x 100 metres 1–2 Degrees of Success Direction within +/– 2 degrees and distance to within 1d5 x 10 metres 3+ Degrees of Success
+Roughly the size of a backpack, this device can give a direction and approximate distance for vox transmissions. The tracker is ineffective in locations where the volume of vox traffic will not allow parsing of one signal from the rest. The interceptor array requires 2d5 Rounds to assemble, and must be in a location where the signal’s strength allows for reception. The quality of the information obtained depends on the degrees of success on a [Tech-Use](../skills/tech-use-skill.md) Test: 
+
+| Result in Degrees of Success | Quality of Information |
+|---|---|
+| Simple Success | General direction, such as southwest or northeast, and distance within 1d5 kilometres |
+| 1–2 Degrees of Success | Direction to within +/– 10 degrees and distance within 1d5 x 100 metres |
+| 3+ Degrees of Success | Direction within +/– 2 degrees and distance to within 1d5 x 10 metres |
 
 _Source: DH1 The Radical's Handbook, p. 159_
 

@@ -6,6 +6,7 @@ changes. write_page() keeps the existing page's `created`, and keeps its `update
 page actually changed.
 """
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -27,6 +28,24 @@ def page_title(text: str) -> str:
     title = re.search(r"(?m)^title: (.*)$", text)[1]
     return json.loads(title) if title.startswith('"') else title
 
+
+ENTITIES = Path(__file__).resolve().parent.parent / "entities"
+
+
+def guard():
+    """Later steps add to the pages of earlier ones, so one builder on its own strips entities/. Only rebuild_pages.sh may write there.
+    Checked on import: the builders empty their folder before the first write_page()."""
+    args = sys.argv[1:]
+    if not Path(sys.argv[0]).name.startswith("build_") or os.environ.get("WIKI_REBUILD") or {"--check", "--list-problems"} & {a.split("=")[0] for a in args}:
+        return
+    out = next((a.split("=", 1)[1] if "=" in a else b for a, b in zip(args, [*args[1:], ""]) if a.split("=")[0] == "--out"), None)
+    if out and Path(out).resolve() == ENTITIES:
+        sys.exit(f"{Path(sys.argv[0]).name}: a single step would strip what later steps add to entities/. Run scripts/rebuild_pages.sh, "
+                 "or give --out a copy of entities/ (dev_helpers.build() does that). WIKI_REBUILD=1 overrides.")
+
+
+guard()
+BROKEN = re.compile(r"\b(hand|face|ship|air|ground|surface)(?:-to|to-)(hand|face|ship|air|ground|surface)\b", re.I)      # "hand-to-hand" cut at a line end
 
 DATE_RE = re.compile(r"^(created|updated): (\S+)$", re.M)
 
@@ -103,6 +122,7 @@ def add_versions(text: str, path: Path) -> str:
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
     """Write text to path, preserving dates from `old` (the page's previous content; read from path if None).
     Returns True if the content (ignoring dates) changed."""
+    text = BROKEN.sub(r"\1-to-\2", text)
     text = errata_overlay.add(add_versions(add_deeds(text, path), path), path)
     text = skill_links.add(quality_links.add(rule_links.add(tidy_lists(text, path.stem), path.parent.name), path), path)
     if old is None and path.exists():

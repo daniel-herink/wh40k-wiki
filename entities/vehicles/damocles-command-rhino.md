@@ -3,7 +3,7 @@ title: "Damocles Command Rhino"
 slug: damocles-command-rhino
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-31
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -53,7 +53,7 @@ sources:
 
 The Damocles Command Rhino is a variant of the common Rhino STC design. Damocles Rhinos are used by many Space Marine Chapters to co-ordinate their combat operations, for the Damocles pattern is a standard Rhino equipped with sophisticated tracking and communication equipment. The Damocles can help direct a Space Marine force on the ground and act as the central link between orbiting strike cruisers, thunderhawk formations, and the Space Marine commander on a planet’s surface. Rarely committed to front-line actions, the Damocles is most often deployed in a location kept wellhidden from the enemy. In the Deathwatch, Damocles-pattern Rhinos are occasionally sent in with a Kill-team on a mission that has a special need for precise timing or co-ordination with allied Inquisitional or Imperial forces. The Damocles contains a suite of notable features, including:
 
-- Company or battlegroup command and control systems, including signal boosters for squad-to-squad, ground-toair, and ground-to-orbit communications
+- Company or battlegroup command and control systems, including signal boosters for squad-to-squad, ground-to-air, and ground-to-orbit communications
 - Secure multi-band communications for co-ordinating with other Imperial forces
 - Multi-spectral ground surveillance auspex for locating enemy units
 - Chapter-wide squad and vehicle tracking information, supplied via orbital relay

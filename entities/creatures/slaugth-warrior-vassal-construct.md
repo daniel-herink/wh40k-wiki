@@ -3,7 +3,7 @@ title: "Slaugth Warrior Vassal Construct"
 slug: slaugth-warrior-vassal-construct
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [dh1]
 tags: [creature, slaugth, line-dh1]
 sources:
@@ -50,9 +50,17 @@ _Source: DH1 Ascension, p. 211_
 
 One of the reasons the Slaugth have avoided engaging the Imperium openly is they are far outnumbered by humanity. A single human is no more a match for a Slaugth than an insect is a bull grox, but the grox can still be devoured by a swarm of Blood Locusts. Thus, the Slaugth are well aware that should they provoke open warfare, they will be rapidly defeated. In order to correct this imbalance of forces, and prepare for the day when they have to attack the Calixis Sector openly, the Slaugth have looked to their strengths. They have a keen and terrible grasp of biological sciences, and instead of training an army, they have decided simply to grow one. The Slaugth commonly use biomechanical construct creatures to serve them as labourers, guards, and spies. All appear horrifyingly repulsive to humanity, but the warrior vassals stand apart in that regard. Their shapes can vary, but most are ovoid masses of pallid, fungal flesh shot through with purple veins and metal lattices. Locomotion is provided through three skeletal, spider-like legs, and their upper torso stretches into a thick, stumpy tube, capped with a mass of tendrils surrounding a radial, fang-filled mouth. The tendrils are surprisingly strong, and can stretch into sharp bone-blades at a whim, but the vassal is also quite capable of using the frighteningly advanced weapons of the Slaugth. Embedded within it is a device capable of generating terrible necrotising beams that can disintegrate a man in seconds.
 
-Necrotic Beam
+### Necrotic Beam
 
-Little is known about this brutal weapon carried by Slaugth shock-constructs, except they project raking beams of energy capable of turning their victims to clouds of drifting dust. Disintegrate: Any victim suffering [Critical Damage](../rules/critical-damage.md) from this weapon is blasted into a cloud of dust and vapour and completely destroyed. Diffuse Fire: When fired on Full Auto, the weapon does 1d10+5 damage. Necrotic Lance The weapon of a Slaugth Intendent, this weapon appears to be a long-bladed spear made entirely of swirling strands of bilious green energy. At the wielder’s command, it can project its energy into a searing beam capable of blowing apart battle-tanks. The lance has a profile as a melee weapon and ranged weapon, and may be used as either. It may only be used in one manner each turn, however. Disintegrate: Any victim suffering Critical Damage from this weapon is blasted into a cloud of dust and vapour and completely destroyed. Shroud Armour Resembling nothing so much as ragged robes, this armour creates a strange projection affect that clouds the eyes of those watching, allowing the wearer to disappear in plain sight. Anyone wearing Shroud Armour gains a +20 to their [Concealment](../skills/concealment-skill.md) Tests. In addition, during any round they are not in combat, the wearer can make a Challenging (+0) Concealment Test to turn invisible (this does not protect against being detected by motion-sensors, heat-trackers, or psychic powers). The wearer will remain invisible until he attacks or physically interacts with another. Shroud Armour provides 5 APs to all locations and weighs 5kg.
+Little is known about this brutal weapon carried by Slaugth shock-constructs, except they project raking beams of energy capable of turning their victims to clouds of drifting dust. Disintegrate: Any victim suffering [Critical Damage](../rules/critical-damage.md) from this weapon is blasted into a cloud of dust and vapour and completely destroyed. Diffuse Fire: When fired on Full Auto, the weapon does 1d10+5 damage.
+
+### Necrotic Lance
+
+The weapon of a Slaugth Intendent, this weapon appears to be a long-bladed spear made entirely of swirling strands of bilious green energy. At the wielder’s command, it can project its energy into a searing beam capable of blowing apart battle-tanks. The lance has a profile as a melee weapon and ranged weapon, and may be used as either. It may only be used in one manner each turn, however. Disintegrate: Any victim suffering Critical Damage from this weapon is blasted into a cloud of dust and vapour and completely destroyed.
+
+### Shroud Armour
+
+Resembling nothing so much as ragged robes, this armour creates a strange projection affect that clouds the eyes of those watching, allowing the wearer to disappear in plain sight. Anyone wearing Shroud Armour gains a +20 to their [Concealment](../skills/concealment-skill.md) Tests. In addition, during any round they are not in combat, the wearer can make a Challenging (+0) Concealment Test to turn invisible (this does not protect against being detected by motion-sensors, heat-trackers, or psychic powers). The wearer will remain invisible until he attacks or physically interacts with another. Shroud Armour provides 5 APs to all locations and weighs 5kg.
 
 ### The Strange and Unhallowed Weapons of the Enemy
 

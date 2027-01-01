@@ -1068,10 +1068,10 @@ def main() -> int:
         rows = [(p, x) for p, x in P[i + 1:j] if p <= e.get("last", 10**6) and (b, p) not in notes]
         where = f"{name}, {lab(b)} p. {e['page']}"
         for a, new in e.get("edit", []):
-            at = [n for n, (_, x) in enumerate(rows) if a in x]
+            at = [n for n, (_, x) in enumerate(rows) if (x == a[1:] if a[0] == "=" else a in x)]      # "=": the whole paragraph
             if len(at) != 1:
                 raise SystemExit(f"{where}: edit found {len(at)} times: {a!r}")
-            rows[at[0]] = (rows[at[0]][0], rows[at[0]][1].replace(a, new))
+            rows[at[0]] = (rows[at[0]][0], new if a[0] == "=" else rows[at[0]][1].replace(a, new))
         first, last = P[i][0], rows[-1][0]
         parts, rules, prof, shared = [["", []]], [], None, []
         if "common" in e:
@@ -1166,10 +1166,10 @@ def main() -> int:
         own_head = i + 1 < len(P) and STAT.match(P[i + 1][1])       # the entry starts at the heading of its profile
         rows = [r for r in P[i + (0 if own_head else 1):min(ends, default=len(P))]]
         for a, new in e.get("edit", []):
-            at = [n for n, (_, x) in enumerate(rows) if a in x]
+            at = [n for n, (_, x) in enumerate(rows) if (x == a[1:] if a[0] == "=" else a in x)]      # "=": the whole paragraph
             if len(at) != 1:
                 raise SystemExit(f"{where}: edit found {len(at)} times: {a!r}")
-            rows[at[0]] = (rows[at[0]][0], rows[at[0]][1].replace(a, new))
+            rows[at[0]] = (rows[at[0]][0], new if a[0] == "=" else rows[at[0]][1].replace(a, new))
         rows = [(p, y) for p, x in rows for y in x.replace("\u00ad", "").split("\n") if y.strip()]       # an edit may set a heading apart
         if b == "dw-markofthexenos":
             rows = [(p, y) for p, x in rows for y in headings_apart(book_names(x))]
@@ -1495,7 +1495,7 @@ def main() -> int:
     for d in ours:
         shutil.rmtree(d, ignore_errors=True)                 # only now: a failed check leaves the old pages alone
     for f_, x in pages.items():
-        write_page(f_, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f_))
+        write_page(f_, re.sub(r"\n{3,}", "\n\n", "\n".join(x).replace("¶", "\n")).rstrip() + "\n", previous.get(f_))
     review += [f"category pages, p. {p}: joined {a!r} + {b!r}" for p, a, b in creature_categories.joined]
     args.review.write_text("\n".join(review) + "\n")
     print(f"{sum(es[0]['kind'] == 'creature' for es in by_title.values())} creatures, {sum(es[0]['kind'] == 'npc' for es in by_title.values())} named characters, {sum(len({meta[x['book']]['line'] for x in es}) > 1 for es in by_title.values())} in several game lines, 2 index pages; {len(review)} remarks -> {args.review}")

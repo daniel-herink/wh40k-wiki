@@ -3,7 +3,7 @@ title: "Sentry (OW)"
 slug: sentry-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -89,7 +89,7 @@ Ride of the Valkyries: During a particularly bitterly fought battle, the Player 
 
 ### Regimental Variations
 
-The Brontian Longknives might prefer to kill their enemies up close, but they still frequently take advantage of those extremely observant soldiers within their ranks, posting them to use heavy weapons to cover their vulnerable flanks as they march into battle to take the fight to the enemy handto-hand. With such defenders shielding them, the bulk of their troopers cans stride forward confidently, sure that their heavy-weapon wielding comrades will protect them from the insufferable shame of being shot from behind.
+The Brontian Longknives might prefer to kill their enemies up close, but they still frequently take advantage of those extremely observant soldiers within their ranks, posting them to use heavy weapons to cover their vulnerable flanks as they march into battle to take the fight to the enemy hand-to-hand. With such defenders shielding them, the bulk of their troopers cans stride forward confidently, sure that their heavy-weapon wielding comrades will protect them from the insufferable shame of being shot from behind.
 
 In contrast, the Scintillan Fusiliers prefer to use their soldiers talented in the operation of rapid-fire weapons to form vast, overlapping kill-zones from which nothing can escape. Their vicious bombardments shred enemy limb from limb, preventing anything from approaching their armoured lines and allowing their massive tanks to reduce any fortifications to smouldering rubble from afar.
 

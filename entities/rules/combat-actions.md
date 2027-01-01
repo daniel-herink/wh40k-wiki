@@ -3,7 +3,7 @@ title: "Combat Actions"
 slug: combat-actions
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -1283,15 +1283,7 @@ Some attacks—such as those made with grenades, flamers, or guns firing semi-au
 
 **Type:** Half Action<br>**Subtype:** Melee
 
-The character attempts to use guile and combat training to trick his opponent into a mistake. The character and his target make an Opposed Challenging (+0) Weapon Skill Test. If the active character wins, his next melee attack against that same target during this turn +10 bonus to hit as a Half Action or +20 to hit as a Full Action on Aim Half/Full Concentration the character’s next attack, or target a specific body location. All Out Attack Full Attack, Melee +30 to WS, cannot Dodge or Parry. Brace Heavy Weapon Half Miscellaneous Prepare to fire a heavy weapon.
-
-Charge Full Attack, Melee, Movement Must move at least 4 metres, +20 to WS. Defensive Stance Full Concentration, Melee Gain an additional Reaction, opponents suffer –20 to WS. Delay Half Miscellaneous Before character’s next Turn, he may take any Half Action. Disengage Full Movement Break off from melee and move. Dodge Reaction Miscellaneous Test Dodge to negate a hit.
-
-Opposed WS Test, if character wins, his next attack cannot be Feint Half Melee Dodged or Parried. Focus Power Varies Varies Use a psychic power. Full Auto Burst Half Attack, Ranged –10 to BS, one hit for every Degree of Success. Grapple Half/Full Attack, Melee Affect a Grappled opponent or escape from a Grapple.
-
-Jump or Leap Full Movement Jump vertically or leap horizontally. Knock-Down Half Attack, Melee Try to knock an opponent to the ground. Lightning Attack Half Attack, Melee –10 to WS, one hit per Degree of Success. Manoeuvre Half Attack, Melee, Movement Opposed WS Test, if character wins, move enemy 1 meter. Move Half/Full Movement Move up to movement as Half Action or twice movement as Full Action.
-
-Parry Reaction Melee Test Weapon Skill to negate a hit. Ready Half Miscellaneous Ready a weapon or item. Reload Varies Miscellaneous Reload a ranged weapon. Run Full Movement Move triple, enemies get –20 BS and +20 WS. Semi-Auto Burst Half Attack, Ranged +0 to BS, additional hit for every two additional Degrees of Success. Stand/Mount Half Movement Stand up or mount a riding beast or vehicle. Standard Attack Half Attack, Melee or Ranged +10 to WS or BS, make one melee or ranged attack. Stun Full Attack, Melee Try to Stun an opponent. Suppressing Fire Full Attack, Ranged Force opponents to take cover, –20 to BS. Swift Attack Half Attack, Melee +0 to WS, additional hit for every two additional Degrees of Success. Tactical Advance Full Concentration, Movement Move from cover to cover. Use A Skill Varies Miscellaneous Character may use a Skill. cannot be Evaded. If the active character’s next Action is anything other than a Melee Attack Action, the advantage of Feinting is lost.
+The character attempts to use guile and combat training to trick his opponent into a mistake. The character and his target make an Opposed Challenging (+0) Weapon Skill Test. If the active character wins, his next melee attack against that same target during this turn cannot be Evaded. If the active character’s next Action is anything other than a Melee Attack Action, the advantage of Feinting is lost.
 
 #### Focus Power (BC)
 
@@ -1552,16 +1544,6 @@ The active character takes extra time to make a more precise attack. Aiming as a
 **Type:** Full Action<br>**Subtypes:** Attack,
 
 Melee. The character makes a furious melee attack at the expense of personal safety. He makes one melee attack with a +30 to his Weapon Skill, but he cannot make Dodge or Parry attempts until the start of his next Turn. A character cannot combine an Aim Action with an All Out Attack.
-
-Defensive Stance Full Concentration, Melee Gain an additional Reaction. Opponents suffer –20 WS. Delay Half Miscellaneous May take any Half Action before character’s next Turn. Disengage Full Movement Break from melee without incurring a free attack.
-
-Opposed WS Test, if character wins his next attack cannot be Feint Half Melee Dodged or Parried. Focus Power Varies Varies Use a Psychic Power. Full Auto Burst Half Attack, Ranged –10 BS, one hit for every Degree of Success. Grapple Half/Full Attack, Melee Affect a Grappled opponent or escape from a Grapple.
-
-Jump or Leap Full Movement Jump vertically or leap horizontally. Knock Down Half Attack, Melee Try to knock an opponent to the ground. Lightning Attack Half Attack, Melee –10 WS, one hit for every Degree of Success. Manoeuvre Half Melee, Movement Opposed Test, if character wins move enemy 1 metre. Move Half/Full Movement Move up to Ag Bonus as Half Action or twice Ag Bonus as Full Action.
-
-Ready Half Miscellaneous Ready a weapon or an item. Reload Varies Miscellaneous Reload a ranged weapon.
-
-Move six times Ag Bonus, enemies get –20 BS and +20 WS to Run Full Movement hit character whilst running. Semi-Auto Burst Half Attack, Ranged +0 BS, additional hit for every two additional Degrees of Success. Stand Half Movement To stand up from being knocked over/prone. Standard Attack Half Attack, Melee or Ranged +10 to WS or BS, make one melee or ranged attack. Stun Full Attack, Melee Try to Stun an opponent. Suppressing Fire Full Attack, Ranged Force opponents to take cover, –20 BS. Swift Attack Half Attack, Melee +0 WS, additional hit for every two additional Degrees of Success.
 
 #### Brace Heavy Weapon (OW)
 
@@ -1862,16 +1844,6 @@ _Source: DH2 Errata and FAQ v1.2, p. 13_
 **Type:** Full Action<br>**Subtypes:** Attack, Melee
 
 The character makes a furious melee attack at the expense of personal safety. He attacks by making an Easy (+30) Weapon Skill test, and if he succeeds, the character inflicts 1 hit on his target. However, whether he succeeds or fails, the character cannot attempt Evasion reactions until the beginning of his next turn. A character cannot combine an Aim action with an All Out Attack.
-
-Aim Varies Concentration +10 (Half) or +20 (Full) bonus to character’s next attack. All Out Attack Full Attack, Melee Give up that round’s Evasion reaction to gain +30 WS. Brace Heavy Weapon Half Miscellaneous Support a Heavy weapon for proper firing.
-
-Charge Full Attack, Melee, Movement Must move at least 4 metres, +20 to WS. Defensive Stance Full Concentration, Melee Gain an additional Reaction. Opponents suffer –20 WS. Delay Full Miscellaneous May take any Half Action before character’s next turn. Disengage Full Movement Break from melee without incurring a free attack.
-
-Opposed WS test; if character wins his next attack cannot be Feint Half Melee Dodged or Parried. Focus Power Varies Varies Use a Psychic Power. Full Auto Burst Half Attack, Ranged –10 BS, one hit for every degree of success. Grapple Varies Attack, Melee Affect a Grappled opponent or escape from a Grapple.
-
-Jump or Leap Full Movement Jump vertically or leap horizontally. Knock Down Half Attack, Melee Try to knock an opponent to the ground. Lightning Attack Half Attack, Melee –10 WS, one hit for every degree of success. Manoeuvre Half Melee, Movement Opposed WS test; if character wins, move enemy 1 metre. Move Varies Movement Move up to AgB as Half Action or twice AgB as Full Action.
-
-Ready Half Miscellaneous Ready a weapon or an item. Reload Varies Miscellaneous Reload a ranged weapon. Run Full Movement Move six times AgB, enemies gain –20 BS and +20 WS to hit. Semi-Auto Burst Half Attack, Ranged +0 BS, additional hit for every two additional degrees of success. Stand/Mount/ Stand up from being Prone, mount or dismount a riding beast, enter Half Movement Dismount or leave a vehicle, or move within a vehicle. Standard Attack Half Attack, Melee or Ranged +10 to WS or BS, make one melee or ranged attack. Stun Full Attack, Melee Try to Stun an opponent. Suppressing Fire Full Attack, Ranged –20 BS against targets entering Semi- or Full Auto fire arc. Swift Attack Half Attack, Melee +0 WS, additional hit for every two additional degrees of success. Tactical Advance Full Concentration, Movement Move from cover to cover. Use a Skill Varies Concentration, Miscellaneous Character may use a skill.
 
 #### Brace Heavy Weapon (DH2)
 

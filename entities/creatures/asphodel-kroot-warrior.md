@@ -3,7 +3,7 @@ title: "Asphodel Kroot Warrior"
 slug: asphodel-kroot-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [bc]
 tags: [creature, tau-empire, line-bc]
 sources:
@@ -53,8 +53,14 @@ _Source: BC Tome of Blood, p. 78_
 
 ### Kroot Traits
 
-The Traits listed below are unique to Asphodel Kroot: Eaters of the Dead
+The Traits listed below are unique to Asphodel Kroot:
 
-A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds cannot exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Damage from any successful attack is applied to these bonus Wounds first before application to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time. Asphodel Fieldcraft These Kroot gain a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
+### Eaters of the Dead
+
+A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds cannot exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Damage from any successful attack is applied to these bonus Wounds first before application to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time.
+
+### Asphodel Fieldcraft
+
+These Kroot gain a +10 bonus to [Stealth](../skills/stealth-skill.md) Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain.
 
 _Source: BC Tome of Blood, p. 78–79_

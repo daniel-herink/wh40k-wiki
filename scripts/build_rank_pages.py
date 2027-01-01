@@ -36,7 +36,7 @@ NAMES = {"Frateris Miliitia": "Frateris Militia", "Suffering marshal": "Sufferin
 # heading as printed (letters only) where it differs from the table's title
 HEADS = {"Frateris Miliitia": "fraterismilitia", "Reliquary Retrieval Strike Team": "reliquaryretreivalstriketeam",
          "Haarlock Legacy Survivor": "haarlocklegacyelitecampaignpackage", "Maletek Stalker": "maltekstalker",
-         "Cult of the Pure Form": "cultofthepureform"}
+         "Cult of the Pure Form": "cultofthepureform", "Imperial Knight": "knightsquestoris"}
 START = {("dw-firstfounding", "Furioso Dreadnought"): 40,
          ("rt-the-navis-primer", "Acolyte of Abraxas"): 66, ("rt-the-navis-primer", "Colchite Servo Master"): 73,
          ("dh1-haarlock-s-legacy-01-tattered-fates", "Haarlock Legacy Survivor"): 68,
@@ -66,11 +66,14 @@ LAST = {("rt-necron-character-guide-6-22-17", "Cryptek"): (59, None), ("dw-rites
         ("rt-the-fringe-is-yours", "Archmagos"): (84, None), ("rt-the-fringe-is-yours", "Imperial Knight"): (105, None),
         ("rt-the-fringe-is-yours", "Shas’o High Commander"): (56, None), ("rt-the-fringe-is-yours", "Kor’o Supreme Admiral"): (58, None)}
 # paragraphs the column layout tore apart: entry -> (start of the second half, start of the first half)
-JOINS = {"Arch Exorcist": ("the servants of the archenemy", "The senior members"), "Calixian Xeno-Arcanist": ("the Imperium’s ban", "from alien races"),
+JOINS = {"Imperial Knight": ("Iqta’dar, Jagirdar", "As a Noble gains experience"), "Arch Exorcist": ("the servants of the archenemy", "The senior members"), "Calixian Xeno-Arcanist": ("the Imperium’s ban", "from alien races"),
          "Deathwing Terminator": ("stage of each mission", "The Dark Angels are known"), "Feral Warrior": ("regiments are quickly", "While the unnumbered"),
          "Reclaimator": ("of breaker-ships", "In the Calixis Sector, Reclaimators"), "Xenographer": ("heart of an Ork", "Arch-Militant intends"),
          "Dead Station Vigilant": ("and methods of such attacks", "Members of the Dead Cabal must"),
          "Untouchable": ("other such august agencies", "A handful of extremely rare")}
+# a table that runs together as text: first words -> the table
+AS_TABLE = {"1–3 Scrounge 10+1d10": "**Table 2–3: Cult-Stalker Income**\n\n| D10 | Result | Earnings |\n|---|---|---|\n| 1–3 | Scrounge | 10+1d10 |\n| 4–5 | Confidence | 20+FB d10 |\n| 6–7 | Exort | 25+SB d10 |\n"
+            "| 8–9 | Embezzle | 35+IB d10 |\n| 10 | Luck | 50+FP d10 |\n\nFB = Fellowship Bonus, AB = Agility Bonus, IB = Intelligence Bonus, FP = Fate Points, SB = Strength Bonus"}
 CAPITAL = {"t began with a single Missionary": "I", "n the treacherous Koronus Expanse": "I"}       # drop capital missing in the text layer
 # words of a "Required Career" line -> careers of that line
 ALSO = {"rt": {"Tau Fire Warrior": ["Fire Warrior"], "Any Dark Eldar": ["Kabalite Warrior", "Wych"], "Ork Freeboota": ["Ork Freebooter"],
@@ -171,6 +174,7 @@ def collect(manifest, raw, on_career_pages):
                     e["paras"][a] = (e["paras"][a][0], e["paras"][a][1] + " " + e["paras"][b][1])
                     del e["paras"][b]
                 e["paras"] = [(p, next((c + x for w, c in CAPITAL.items() if x.startswith(w)), x)) for p, x in e["paras"]]
+                e["paras"] = [(p, next((v for w, v in AS_TABLE.items() if x.startswith(w)), x)) for p, x in e["paras"]]
                 if e["kind"] == "campaign-package":             # the rules for using such a package stand on the page before
                     n = next(n for n, (_, x) in enumerate(paras) if x.startswith("#") and letters(x) == "usingelitecampaignpackages")
                     e["paras"] += [(paras[n][0], "#### How the package is used"), paras[n + 1]]

@@ -3,7 +3,7 @@ title: "Kroot of the Syal Kindred"
 slug: kroot-of-the-syal-kindred
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -53,8 +53,22 @@ The Syal Kindred prize stealth and melee prowess. The Velk’Han Sept frequently
 
 ### Kroot Traits
 
-The Traits listed below are unique to the Kroot species. EATERS OF THE DEAD
+The Traits listed below are unique to the Kroot species.
 
-A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. These bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time. FIELDCRAFT Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain. HYPER-ACTIVE NYMUNE ORGAN The Kroot’s nymune organ releases incredible amounts of energy, improving his reflexes. He gains 1 additional Reaction per Round. When taking the Full Move action, the Kroot may move a number of extra metres equal to his Agility Bonus. When taking the Run action, he may double his movement for one Round. He gains one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test. STALKER These Kroot have evolved for stealth. The Kroot may make Concealment and Silent Move Tests as a Free Action and may do so even when being observed.
+### Eaters of the Dead
+
+A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. These bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time.
+
+### Fieldcraft
+
+Kroot gain a +10 bonus to all [Concealment](../skills/concealment-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
+
+### Hyper-Active Nymune Organ
+
+The Kroot’s nymune organ releases incredible amounts of energy, improving his reflexes. He gains 1 additional Reaction per Round. When taking the Full Move action, the Kroot may move a number of extra metres equal to his Agility Bonus. When taking the Run action, he may double his movement for one Round. He gains one level of [Fatigue](../rules/injury-and-healing.md#fatigue-dw) if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
+
+### Stalker
+
+These Kroot have evolved for stealth. The Kroot may make [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests as a Free Action and may do so even when being observed.
 
 _Source: DW Rising Tempest, p. 119–120_

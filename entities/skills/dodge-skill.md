@@ -3,7 +3,7 @@ title: "Dodge"
 slug: dodge-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,7 +35,7 @@ sources:
 
 ## Dark Heresy (1st ed.)
 
-You may use the Dodge skill once per Round to negate a successful hand-tohand or ranged attack. On a successful Test, the attack deals no Damage. See Chapter VII: Playing the Game for more information on Dodge.
+You may use the Dodge skill once per Round to negate a successful hand-to-hand or ranged attack. On a successful Test, the attack deals no Damage. See Chapter VII: Playing the Game for more information on Dodge.
 
 A Dodge Test is a Reaction.
 
@@ -57,13 +57,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 231_
 
 ## Rogue Trader
 
-Use the Dodge skill as a Reaction to nullify a successful handto-hand or ranged attack. Success on the Skill Test means the attack has been avoided and deals no damage. See Chapter IX: Playing the Game for more information on Dodge.
+Use the Dodge skill as a Reaction to nullify a successful hand-to-hand or ranged attack. Success on the Skill Test means the attack has been avoided and deals no damage. See Chapter IX: Playing the Game for more information on Dodge.
 
 _Source: RT Core Rulebook, p. 82_
 
 ## Deathwatch
 
-Use the Dodge skill as a Reaction to nullify a successful handto-hand or ranged attack. Success on the Skill Test means the attack has been avoided and deals no damage. See Chapter VIII: Combat for more information on Dodge.
+Use the Dodge skill as a Reaction to nullify a successful hand-to-hand or ranged attack. Success on the Skill Test means the attack has been avoided and deals no damage. See Chapter VIII: Combat for more information on Dodge.
 
 _Source: DW Core Rulebook, p. 99_
 

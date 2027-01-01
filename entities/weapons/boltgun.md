@@ -3,7 +3,7 @@ title: "Boltgun"
 slug: boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -145,7 +145,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Mars Pattern 
 
 #### Rogue Trader
 
-While the Godwyn-De’az pattern is standard issue for the Adepta Sororitas, the Mar Pattern MkII “Scourge” boltgun is favoured by the Battle-Sisters of the Order of the Ebon Chalice at the Abbey of the Dawn on Iocanthos. The Scourge has consequently been a favourite among several missionaries in the Koronus Expanse, particularly Genevieve Almace, whose followers have dispatched countless heretics and mutants with these weapons. Scourges come equipped with a sarissa blade, a sharp, serrated bayonet that can tear open foes in handto-hand combat with ease. When used in close combat, the Mars-pattern boltgun has the following profile: Melee; 1d10+2; Pen 0; Unbalanced.
+While the Godwyn-De’az pattern is standard issue for the Adepta Sororitas, the Mar Pattern MkII “Scourge” boltgun is favoured by the Battle-Sisters of the Order of the Ebon Chalice at the Abbey of the Dawn on Iocanthos. The Scourge has consequently been a favourite among several missionaries in the Koronus Expanse, particularly Genevieve Almace, whose followers have dispatched countless heretics and mutants with these weapons. Scourges come equipped with a sarissa blade, a sharp, serrated bayonet that can tear open foes in hand-to-hand combat with ease. When used in close combat, the Mars-pattern boltgun has the following profile: Melee; 1d10+2; Pen 0; Unbalanced.
 
 _Source: RT Faith and Coin, p. 83_
 

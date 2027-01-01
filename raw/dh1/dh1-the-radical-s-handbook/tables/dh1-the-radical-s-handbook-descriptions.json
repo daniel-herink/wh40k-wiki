@@ -253,8 +253,8 @@
    "chapter": 4,
    "page": 159,
    "heading": "Vox Tracker",
-   "text": "Roughly the size of a backpack, this device can give a direction and approximate distance for vox transmissions. The tracker is ineffective in locations where the volume of vox traffic will not allow parsing of one signal from the rest. The interceptor array requires 2d5 Rounds to assemble, and must be in a location where the signal’s strength allows for reception. The quality of the information obtained depends on the degrees of success on a Tech-Use Test: Result in Degrees of Success Quality of Information General direction, such as southwest or northeast, and distance within 1d5 kilometres Simple Success Direction to within +/– 10 degrees and distance within 1d5 x 100 metres 1–2 Degrees of Success Direction within +/– 2 degrees and distance to within 1d5 x 10 metres 3+ Degrees of Success",
-   "chars": 801,
+   "text": "Roughly the size of a backpack, this device can give a direction and approximate distance for vox transmissions. The tracker is ineffective in locations where the volume of vox traffic will not allow parsing of one signal from the rest. The interceptor array requires 2d5 Rounds to assemble, and must be in a location where the signal’s strength allows for reception. The quality of the information obtained depends on the degrees of success on a Tech-Use Test: \n\n| Result in Degrees of Success | Quality of Information |\n|---|---|\n| Simple Success | General direction, such as southwest or northeast, and distance within 1d5 kilometres |\n| 1–2 Degrees of Success | Direction to within +/– 10 degrees and distance within 1d5 x 100 metres |\n| 3+ Degrees of Success | Direction within +/– 2 degrees and distance to within 1d5 x 10 metres |",
+   "chars": 837,
    "categories": []
   },
   {

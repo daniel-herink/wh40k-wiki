@@ -295,6 +295,7 @@ def main() -> int:
     for k, t in tables.items():
         b = k.split()[0]
         words.setdefault((b, t["page"]), set()).update(re.findall(r"\w+", " ".join([t["title"], "table roll effect hit first second third fourth fifth each additional", *(c for _, h, rs in t["parts"] for r in [h, *rs] for c in r), *t["notes"]]).lower()))
+    full = {(k.split()[0], t["page"]) for k, t in tables.items() if t["title"] in ("Combat Actions", "Characteristic Tests")}      # their cells are whole sentences
     for slug, (title, _, spec) in SPEC.items():
         body, src, lines = [], [], []
         for b in BOOKS:
@@ -345,7 +346,7 @@ def main() -> int:
                                 keep.append(x)
                             continue
                         w = re.findall(r"\w+", x.lower())
-                        if w and (b, q) in words and sum(y in words[b, q] for y in w) >= 0.97 * len(w) and not re.search(r"[a-z]{3}\. [A-Z].*[a-z]\.$", x) or QUOTE.fullmatch(x) or len(x) < 4:
+                        if w and (b, q) in words and sum(y in words[b, q] for y in w) >= 0.97 * len(w) and ((b, q) in full or not re.search(r"[a-z]{3}\. [A-Z].*[a-z]\.$", x)) or QUOTE.fullmatch(x) or len(x) < 4:
                             left.append((b[:3], q, x))
                             continue
                         keep.append(x)

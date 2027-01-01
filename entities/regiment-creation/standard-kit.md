@@ -3,7 +3,7 @@ title: "Standard Regimental Kit (OW)"
 slug: standard-kit
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -112,17 +112,25 @@ Local resources and the particular needs of a given regiment lead to standard ki
 
 _Source: OW Core Rulebook, p. 69–70_
 
+<!-- errata -->
+
 ## Errata and FAQ
+
+### Only War – Living Errata v1.0
 
 Additional Equipment (page 68): The second paragraph should contain an additional sentence at the end that reads as follows: “If a Regiment adds a weapon with ammunition to its Standard Kit this way and Table 2–6: Additional Standard Kit Items does not list a number of clips of ammunition the regiment receives with the weapon, the regiment is assumed to have two clips of ammunition for that weapon as part of its Standard Kit.”
 
-Additional standard kit items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic Weapon” should read “Add one Favoured Basic Weapon to the list of the Regiment’s Favoured Weapons.”
+Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic Weapon” should read “Add one Favoured Basic Weapon to the list of the Regiment’s Favoured Weapons.”
 
-Additional standard kit items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy Weapon” should read “Add one Favoured Heavy Weapon to the list of the Regiment’s Favoured Weapons.”
+Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy Weapon” should read “Add one Favoured Heavy Weapon to the list of the Regiment’s Favoured Weapons.”
+
+_Source: OW Living Errata v1.0, p. 2_
 
 **Question:** How does a character determine all of the items contained in his Standard Kit?
 
 **Answer:** A Player Character’s Standard Kit is his Universal Standard Kit, Equipment from Doctrines, and any Additional Equipment his Regiment has added (as defined on page 68), plus the Specialist Equipment that his Speciality provides.
+
+_Source: OW Living Errata v1.0, p. 5_
 
 **Question:** If a regiment is created with two or more options that replace its Main Weapon, which one applies as its Main Weapon?
 
@@ -132,18 +140,6 @@ Additional standard kit items (page 69): The Item or Upgrade entry that reads �
 
 **Answer:** Yes. Certain intentional modifications were made to the equipment lists to reflect the nature of these regiments.
 
-_Source: OW Living Errata v1.0 (errata), p. 2–6_
-
-<!-- errata -->
-
-## Errata and FAQ
-
-### Only War – Living Errata v1.0
-
-Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Basic Weapon” should read “Add one Favoured Basic Weapon to the list of the Regiment’s Favoured Weapons.”
-
-Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy Weapon” should read “Add one Favoured Heavy Weapon to the list of the Regiment’s Favoured Weapons.”
-
-_Source: OW Living Errata v1.0, p. 2_
+_Source: OW Living Errata v1.0, p. 6_
 
 <!-- /errata -->

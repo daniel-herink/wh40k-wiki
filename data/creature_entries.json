@@ -4641,7 +4641,13 @@
     "01"
    ],
    "group": "Tyranids",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "Toxic Quality. Living Ammunition (New Weapon Quality)",
+     "Toxic Quality.\n#### Living Ammunition (New Weapon Quality)"
+    ]
+   ]
   },
   {
    "title": "Tyranid Warrior",
@@ -6011,7 +6017,17 @@
     "Per": 6
    },
    "group": "Tau Empire",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "Kroot: Eaters of the Dead",
+     "Kroot:\n#### Eaters of the Dead"
+    ],
+    [
+     "at a time. Asphodel Fieldcraft",
+     "at a time.\n#### Asphodel Fieldcraft"
+    ]
+   ]
   },
   {
    "title": "Kroot Shaper",
@@ -11255,7 +11271,13 @@
    ],
    "stop": "GENESTEALER",
    "group": "Tyranids",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "Toxic Quality. Living Ammunition (New Weapon Quality)",
+     "Toxic Quality.\n#### Living Ammunition (New Weapon Quality)"
+    ]
+   ]
   },
   {
    "title": "Cuyavale Drakon",
@@ -15307,6 +15329,22 @@
     [
      "Toxic) with Laser Sight (provides +10 BS on Single fire).",
      "Toxic). † Laser Sight: Provides +10 BS on Single fire."
+    ],
+    [
+     "species. EATERS OF THE DEAD",
+     "species.\n#### Eaters of the Dead"
+    ],
+    [
+     "at a time. FIELDCRAFT",
+     "at a time.\n#### Fieldcraft"
+    ],
+    [
+     "open terrain. HYPER-ACTIVE NYMUNE ORGAN",
+     "open terrain.\n#### Hyper-Active Nymune Organ"
+    ],
+    [
+     "Toughness Test. STALKER",
+     "Toughness Test.\n#### Stalker"
     ]
    ]
   },
@@ -22872,7 +22910,17 @@
     "30"
    ],
    "group": "People of the Imperium",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "=Wounds Remaining Size Extra Attacks Characteristic Bonuses Talents and Traits",
+     "¶| Wounds Remaining | Size | Extra Attacks | Characteristic Bonuses | Talents and Traits |¶|---|---|---|---|---|¶| 50+ | Massive | 7 | +20 Willpower | Fear (2), Nerves of Steel, Unshakable Faith |¶| 40–49 | Massive | 6 | +15 Willpower | Fear (1), Nerves of Steel |¶| 30–39 | Enormous | 5 | +10 Willpower | Fear (1) |¶| 20–29 | Enormous | 4 | +5 Willpower | Fear (1) |¶| 10–19 | Enormous | 3 | – | – |¶| 2–9 | Hulking | 2 | – | – |"
+    ],
+    [
+     "=Fear (2), Nerves of Steel, 50+ Massive 7 +20 Willpower Unshakable Faith 40-49 Massive 6 +15 Willpower Fear (1), Nerves of Steel 30-39 Enormous 5 +10 Willpower Fear (1) 20-29 Enormous 4 +5 Willpower Fear (1) 10-19 Enormous 3 – – 2-9 Hulking 2 – –",
+     ""
+    ]
+   ]
   },
   {
    "title": "Culexus Assassin",
@@ -26839,6 +26887,14 @@
     [
      "Bonus. Scenting for Flesh:",
      "Bonus. † Scenting for Flesh:"
+    ],
+    [
+     "=Goaded",
+     "#### Goaded"
+    ],
+    [
+     "startled, or injured. Improved Natural Weapons",
+     "startled, or injured.\n#### Improved Natural Weapons"
     ]
    ]
   },
@@ -27977,7 +28033,17 @@
     "Ag": 10
    },
    "group": "Eldar",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "=Diresword",
+     "#### Diresword"
+    ],
+    [
+     "Power Fields. Shimmershield",
+     "Power Fields.\n#### Shimmershield"
+    ]
+   ]
   },
   {
    "title": "Slaugth Intendant Recusant",
@@ -28035,6 +28101,18 @@
     [
      "Necrotic Beam (see page 209)",
      "Necrotic Beam (Heavy; 80m; –/2/8; 1d10+10 E; Pen 4; Diffuse Fire, Disintigrate)"
+    ],
+    [
+     "=Necrotic Beam",
+     "#### Necrotic Beam"
+    ],
+    [
+     "1d10+5 damage. Necrotic Lance",
+     "1d10+5 damage.\n#### Necrotic Lance"
+    ],
+    [
+     "completely destroyed. Shroud Armour",
+     "completely destroyed.\n#### Shroud Armour"
     ]
    ]
   },

@@ -3,7 +3,7 @@ title: "Brawler (OW)"
 slug: brawler-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -105,7 +105,7 @@ Most regiments have at least a few soldiers who are talented at hand-to-hand com
 
 Many members of Rough Rider regiments like the Attilan Rough Riders might be considered brawlers, as their role as lance cavalry means that they must hone their skills at closecombat. Though the Attilans would never be caught in the field without their mounts, few would deny that even afoot, many of these cavalry troopers are formidable melee combatants.
 
-In the Catachan regiments, there are a great many individuals who, by dint of their great physical size, fearsome nature, and lethal close combat skills can deal terrible damage to opponents in melee. Most squads have in their ranks one trooper who fits the role best and who takes up the task of facing down the greatest dangers thrown at them hand-tohand, a scream on his lips and a knife in his hand.
+In the Catachan regiments, there are a great many individuals who, by dint of their great physical size, fearsome nature, and lethal close combat skills can deal terrible damage to opponents in melee. Most squads have in their ranks one trooper who fits the role best and who takes up the task of facing down the greatest dangers thrown at them hand-to-hand, a scream on his lips and a knife in his hand.
 
 Many Tallarn regiments are known to make use of skilled melee fighters. For the warriors from this desert world, however, these close-combat killers tend to favour subtle precision over brute strength and agile cuts over hammering blows. Tallarn brawlers often carry a wickedly curved knives with which to cut the throats of enemy sentries, ensuring the Desert Raiders force infiltrates unseen deep behind enemy lines.
 

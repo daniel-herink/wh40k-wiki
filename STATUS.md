@@ -102,11 +102,13 @@ All powers found in the official and fan books are in: 562 powers, 58 discipline
 
 - The Nemesis Path chart (Hostile Acquisitions p113) was read from the page image into data/campaign_tables.json. The Origin Path charts are in data/origin_path.json, the Ship and Warrant chart in data/ship_path.json.
 - Origin Path, Hunter: Into the Storm's text (p22) and chart (p17) disagree on what it replaces; the page follows the chart and says so.
-- Requirement text may be cut short on nascent-psyker-dh1 and imperial-knight-rt; stray letters may remain on cult-stalker-dh1, apothecary-dw and explorator-rt. Not yet checked against the PDFs.
+- Enemies of the Imperium p. 107 (OW) is a handout set at an angle; its text layer is scrambled, so it is not on the wiki.
 - Secrets of the Expanse has handout pages with scattered text; low value, left as is.
 - A small image holding text on a page with plenty of other text could still have been missed.
 
 ## Environment
+
+- A single build step refuses to write to entities/ (guard() in scripts/page_io.py), because later steps add to the same pages. Use scripts/rebuild_pages.sh, or give --out a copy; dev_helpers.build() works on a copy.
 
 - Interactive work: `scripts/dev_helpers.py` has the helpers (paras, outline, edit, build, show, missing, odd, check, commit). After a reset of the Python session, import it again as its docstring says; add new general helpers there, not in the session.
 - Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).

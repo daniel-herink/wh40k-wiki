@@ -3,7 +3,7 @@ title: "Territories and Landmarks"
 slug: territories-and-landmarks
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt]
 tags: [rules, world-generator, line-rt]
 sources:
@@ -162,7 +162,7 @@ The boundaries of this Territory are greatly extended beyond a typical example o
 
 Extreme heat or cold pervades this Territory. If the Planet already has an inclination towards one extreme, then this Trait imposes an additional –10 penalty on Toughness Tests to endure the elements. Otherwise, resisting the extreme temperatures within the Territory requires a Challenging (+0) Toughness Test, using the rules from Handling Extreme Temperatures on page 23.
 
-Forests 1d100 Roll Territory Trait 01–05 Exotic Nature 06–25 Expansive 26–40 Extreme Temperature 41–65 Notable Species 66–80 Unique Compound 81–95 Unusual Location 96–00 Roll again twice and apply both results Mountain Ranges 1d100 Roll Territory Trait 01–25 Boundary 26–50 Expansive 51–65 Extreme Temperature 66–75 Foothills 76–85 Notable Species 86–95 Unusual Location 96–00 Roll again twice and apply both results Plains 1d100 Roll Territory Trait 01–10 Broken Ground Alternately, a Territory can provide an extreme temperature opposite the one common on the rest of the Planet, such as a range of volcanoes on an ice world. In this case, Tests to resist the Planet’s typical influence are made at a +10 bonus while the Explorers are within in the affected area.
+Alternately, a Territory can provide an extreme temperature opposite the one common on the rest of the Planet, such as a range of volcanoes on an ice world. In this case, Tests to resist the Planet’s typical influence are made at a +10 bonus while the Explorers are within in the affected area.
 
 #### Fertile
 

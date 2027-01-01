@@ -109,7 +109,9 @@ LABELS = ["Light Infantry", "Medium Infantry", "Heavy Infantry", "Light Cavalry"
 ALT = "|".join(re.escape(x) for x in LABELS)
 LABEL = re.compile(rf"(?:^|(?<=[.!]) |(?<=Criminal) |(?<=Creed) |(?<=Themes: Military) )(?=(?:{ALT}): [A-Z])")
 AFTER = re.compile(r" (?=The following are some example Flash-points|Due to the wide variety of possibilities|Note: The canny player|While these large units may have)")
-CLUED = [(r"\bTest(or|and|to)\b", r"Test \1"), (r"\ba(Challenging|Hard)\b", r"a \1"), (r"\bCommandor\b", "Command or"), (r"Rogue TRadeR(?: CoRe)?", "Rogue Trader"), (r"InTo The sToRm", "Into the Storm"), (r"baTTlefleeT koRonus", "Battlefleet Koronus"), (r"deaThwaTCh", "Deathwatch")]
+CLUED = [(r"^Forests 1d100 Roll Territory Trait .*Plains 1d100 Roll Territory Trait 01–10 Broken Ground$", ""), (r"^1d10 Roll Bestial Nature 1–2 Adapted .*Potent Toxins$", ""),
+         (r"^Rocky Planets 1d10 Roll Gravity Orbital Features$", ""), (r"^Rocky Planets 1d100 Roll Orbital Feature 45 or lower .*orbit\.$", ""),      # copies of tables that stand on the page
+         (r"\bTest(or|and|to)\b", r"Test \1"), (r"\ba(Challenging|Hard)\b", r"a \1"), (r"\bCommandor\b", "Command or"), (r"Rogue TRadeR(?: CoRe)?", "Rogue Trader"), (r"InTo The sToRm", "Into the Storm"), (r"baTTlefleeT koRonus", "Battlefleet Koronus"), (r"deaThwaTCh", "Deathwatch")]
 EVENTS = {
     119: ("3-8", "Fortuitous Events", "Fortuitous Event", ["While preparing", "A very rich", "A famous and", "Battlefleet Koronus takes", "A cruiser-size", "One of the beasts", "A Mechanicus Explorator", "A clerical error", "Ancient, pre-Imperial", "As work proceeds"]),
     120: ("3-9", "Calamitous Events", "Calamitous Event", ["The planet’s star", "Sabotage in one", "Some natural resource", "A deadly, fast", "Agents of Chaos", "A rogue asteroid", "A freak Warp storm", "A massive, uncontrolled", "The Colony is invaded", "As work proceeds"]),

@@ -3187,7 +3187,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammun
 
 #### Dark Heresy (1st ed.)
 
-These are heavy spiked blades the Sororitas often attach to their bolters in order to allow them to engage in hand-tohand combat without switching weapons. When mounted on a bolter, a sarissa counts as an axe in close combat.
+These are heavy spiked blades the Sororitas often attach to their bolters in order to allow them to engage in hand-to-hand combat without switching weapons. When mounted on a bolter, a sarissa counts as an axe in close combat.
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
