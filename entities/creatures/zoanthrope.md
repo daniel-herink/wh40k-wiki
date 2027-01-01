@@ -3,7 +3,7 @@ title: "Zoanthrope"
 slug: zoanthrope
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -45,7 +45,7 @@ sources:
 
 **Warp Field:** Zoanthropes are protected from harm by a powerful psychic warp bubble. This functions as a Force Field (see page 166 in the Deathwatch Rulebook) and counts as having a protection rating of 65 and overloads on a roll of 01-05. If a Zoanthrope’s Warp Field overloads, the creature can spend a Full Action to restore it, the effects coming back into effect at the start of its next turn.
 
-**Tyranid Psyker:** Zoanthropes are Tyranid Psykers and follow the rules for Tyranid Psychic Powers on page 34. They have access to all the standard Tyranid psychic powers plus Warp Blast and Warp Lance.
+**Tyranid Psyker:** Zoanthropes are Tyranid Psykers and follow the rules for [Tyranid Psychic Powers](../psychic-disciplines/tyranid-powers.md) on page 34. They have access to all the standard Tyranid psychic powers plus Warp Blast and Warp Lance.
 
 _Source: DW Mark of the Xenos, p. 59_
 

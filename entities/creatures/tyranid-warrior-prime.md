@@ -3,7 +3,7 @@ title: "Tyranid Warrior Prime"
 slug: tyranid-warrior-prime
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -56,7 +56,7 @@ sources:
 
 **Alpha Warrior:** When in the presence of other [Tyranid Warriors](../creatures/tyranid-warrior.md), a Tyranid Warrior Prime may enhance their coordination in battle and make them even more efficient killers, granting them a +10 on all melee attack rolls and an extra Reaction each turn. This ability works automatically and affects all Tyranid Warriors within synapse range of the Tyranid Warrior Prime.
 
-**Tyranid Psyker:** Tyranid Warrior Primes sometimes exhibit psychic powers, if their link to the Hive Mind is strong enough. If the GM chooses, he can give a Tyranid Warrior Prime a Psy Rating of 3 and access to the Tyranid Psychic Powers on page 34 (select up to three).
+**Tyranid Psyker:** Tyranid Warrior Primes sometimes exhibit psychic powers, if their link to the Hive Mind is strong enough. If the GM chooses, he can give a Tyranid Warrior Prime a Psy Rating of 3 and access to the [Tyranid Psychic Powers](../psychic-disciplines/tyranid-powers.md) on page 34 (select up to three).
 
 _Source: DW Mark of the Xenos, p. 53_
 

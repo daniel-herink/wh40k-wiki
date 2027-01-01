@@ -3,7 +3,7 @@ title: "Named characters"
 slug: npcs
 type: index
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-31
 lines: [bc, dh1, dh2, dw, ow, rt]
 tags: [npc, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
@@ -41,6 +41,7 @@ sources:
   - "dw/dw-emperorprotects"
   - "dw/dw-emperorschosen"
   - "dw/dw-firstfounding"
+  - "dw/dw-game-master-s-kit"
   - "dw/dw-jerichoreach"
   - "dw/dw-markofthexenos"
   - "dw/dw-oblivionsedge"
@@ -494,6 +495,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Hosteller Maxus Drayelock](hosteller-maxus-drayelock.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
 | [Warden Locan](warden-locan.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 | [Sikes the Reclaimator](sikes-the-reclaimator.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
+| [Initiate Dane](initiate-dane.md) | DW | — | 20 | 5/10/15/30 | DW Game Master's Kit, p. 23 |
 | [Oath-Captain Kaytian Nils](oath-captain-kaytian-nils.md) | DH2 | Elite, 13 | 12 | 3/6/9/18 | DH2 Forgotten Gods, p. 44 |
 | [Oath-Captain Kaytian Nils](oath-captain-kaytian-nils.md) | DH2 | Elite, 12 | 12 | 3/6/9/18 | DH2 Gamemaster's Kit, p. 24 |
 | [Sanctionary Ghenner Kleyne](sanctionary-ghenner-kleyne.md) | DH2 | Troop, 5 | 10 | 3/6/9/18 | DH2 Forgotten Gods, p. 44 |

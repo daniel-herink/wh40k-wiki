@@ -3,7 +3,7 @@ title: "Dark Eldar"
 slug: dark-eldar
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -37,17 +37,17 @@ sources:
 - [Incubus](../creatures/incubus.md) (BC, OW, DH2)
 - [Kabalite Trueborn](../creatures/kabalite-trueborn.md) (RT, OW)
 - [Kabalite Warrior](../creatures/kabalite-warrior.md) (RT, BC, OW, DH2)
-- [Khymera](../creatures/khymera.md) (RT, RT, OW)
+- [Khymera](../creatures/khymera.md) (RT, RT, RT, OW)
 - [Lhamaean](../creatures/lhamaean.md) (OW)
 - [Mandrake](../creatures/mandrake.md) (BC, OW, DH2)
 - [Medusae](../creatures/medusae.md) (RT, OW)
 - [Murderfiend Servitor](../creatures/murderfiend-servitor.md) (RT)
-- [Razorwing Flock](../creatures/razorwing-flock.md) (OW)
+- [Razorwing Flock](../creatures/razorwing-flock.md) (RT, OW)
 - [Reaver](../creatures/reaver.md) (RT, OW, DH2)
 - [Scourge](../creatures/scourge.md) (RT, OW, DH2)
 - [Succubus](../creatures/succubus.md) (OW, DH2)
 - [Talos Pain Engine](../creatures/talos-pain-engine.md) (OW)
-- [Ur-Ghul](../creatures/ur-ghul.md) (RT, OW)
+- [Ur-Ghul](../creatures/ur-ghul.md) (RT, RT, OW)
 - [Wrack](../creatures/wrack.md) (RT, OW, DH2)
 - [Wych](../creatures/wych.md) (RT, BC, OW, DH2)
 

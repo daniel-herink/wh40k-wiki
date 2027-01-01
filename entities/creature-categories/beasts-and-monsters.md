@@ -3,7 +3,7 @@ title: "Beasts and monsters"
 slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -37,6 +37,7 @@ sources:
 - [Bloated Sabre Lion](../creatures/bloated-sabre-lion.md) (BC)
 - [Brain Leaf](../creatures/brain-leaf.md) (DH1)
 - [Bulagor’s Pet](../creatures/bulagors-pet.md) (DH1)
+- [Carp](../creatures/carp.md) (RT)
 - [Carrion Feeder Swarm](../creatures/carrion-feeder-swarm.md) (DW)
 - [Carrion Hunter](../creatures/carrion-hunter.md) (BC)
 - [Cerapede](../creatures/cerapede.md) (DH1)
@@ -74,7 +75,7 @@ sources:
 - [Haemodryad](../creatures/haemodryad.md) (BC)
 - [Harrowhound](../creatures/harrowhound.md) (BC)
 - [Hollow Land Revenant](../creatures/hollow-land-revenant.md) (DW)
-- [Horse](../creatures/horse.md) (OW)
+- [Horse](../creatures/horse.md) (DH1, OW)
 - [Kalf Sand Devil](../creatures/kalf-sand-devil.md) (DH1)
 - [Karkinaxi](../creatures/karkinaxi.md) (DH2)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
@@ -111,9 +112,10 @@ sources:
 - [Rust Decapod Swarm](../creatures/rust-decapod-swarm.md) (DW)
 - [Sabre-Wolf](../creatures/sabre-wolf.md) (DH1)
 - [Sand Tiger](../creatures/sand-tiger.md) (RT)
-- [Saurian Carnosaur](../creatures/saurian-carnosaur.md) (DH1)
+- [Saurian Carnosaur](../creatures/saurian-carnosaur.md) (DH1, RT)
 - [Scale-Drake](../creatures/scale-drake.md) (BC)
 - [Scarlet Creeper](../creatures/scarlet-creeper.md) (BC)
+- [Scrag-Bear](../creatures/scrag-bear.md) (DH1)
 - [Shade Mauler](../creatures/shade-mauler.md) (BC)
 - [Shadowed Stalker](../creatures/shadowed-stalker.md) (RT)
 - [Shadowkith](../creatures/shadowkith.md) (RT)

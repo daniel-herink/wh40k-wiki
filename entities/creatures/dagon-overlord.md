@@ -3,7 +3,7 @@ title: "Dagon Overlord"
 slug: dagon-overlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -50,7 +50,7 @@ sources:
 
 **Biomorphs:** At the GM’s discretion, the Dagon Overlord may have Acid Blood (when wounded in melee combat all non-Tyranid creatures in melee with it must make a Challenging (+0) Agility Test or suffer 2d10 Damage with a Pen of 5), Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks, which stacks with the Miasma of the Depths Trait), or Regeneration (5) (gaining the Regeneration Trait).
 
-**Tyranid Psyker:** The Dagon Overlord is a Tyranid Psyker and follow the rules for Tyranid Psychic Powers on page 34. It has access to all the standard Tyranid psychic powers.
+**Tyranid Psyker:** The Dagon Overlord is a Tyranid Psyker and follow the rules for [Tyranid Psychic Powers](../psychic-disciplines/tyranid-powers.md) on page 34. It has access to all the standard Tyranid psychic powers.
 
 **Death Shock:** When the Dagon Overlord is slain, its death sends a shockwave through the Hive Mind. All Tyranid creatures that do not have the Fearless Talent or Synapse creature Trait will automatically break and flee as quickly as they can (this effect overrides the effects of Instinctive Behaviour in this instance). Any Tyranid creature with the Fearless or Synapse Creature Trait must pass a Challenging (+0) Willpower Test or be stunned for one round.
 

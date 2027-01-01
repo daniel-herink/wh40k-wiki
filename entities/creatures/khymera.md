@@ -3,13 +3,15 @@ title: "Khymera"
 slug: khymera
 type: creature
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p13"
   - "rt/rt-thekoronusbestiary p14"
   - "rt/rt-the-soul-reaver p135"
+  - "rt/rt-the-fringe-is-yours p114"
+  - "rt/rt-the-fringe-is-yours p115"
   - "ow/ow-core-rulebook p359"
   - "ow/ow-only-war-living-errata-v1-0-hqfin p3"
 ---
@@ -26,6 +28,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT The Koronus Bestiary | 45 | — | 40 | 35 (6) | 54 (10) | 15 | 40 | 35 | — | 21 | 12/24/36/72 | None | — |
 | RT The Soul Reaver | 45 | — | 40 | 36 (6) | 54 (10) | 15 | 40 | 35 | 01 | 21 | 12/24/36/72 | None | — |
+| RT The Fringe is Yours (fan) | 45 | — | 40 | 35 | 54 | 15 | 40 | 35 | — | 21 | 12/24/36/72 | None | — |
 | OW | 45 | — | 40 | 35 (6) | 50 (7) | 15 | 40 | 35 | 10 | 12 | 15/30/45/90 | None | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -119,6 +122,47 @@ Spawned in fractured corners of the Warp where mortal dreams twist, grow, and bu
 In the pits of the Nexus of Shadows, there are few sights more outwardly unnatural and horrifying than a pack of Khymerae phase-shifting through a solid wall to rend the flesh of a group of slaves with their claws and lashing tendrils of knotted flesh. These wretches serve as fodder for the warp-spawned Khymerae, and the Dark Eldar drink deep of their terror. More information on Khymerae in the Koronus Expanse is available in THE KORONUS BESTIARY.
 
 _Source: RT The Soul Reaver, p. 135_
+
+## Rogue Trader – The Fringe is Yours (fan)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 40 | 35 | 54 | 15 | 40 | 35 | — |
+
+**Movement:** 12/24/36/72
+
+**Wounds:** 21
+
+**Armour:** None
+
+**Total TB:** 6
+
+**Skills:** [Awareness](../skills/awareness-skill.md), [Dodge](../skills/dodge-skill.md), [Tracking](../skills/tracking-skill.md) +20, [Silent Move](../skills/silent-move-skill.md)
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (TB x2), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md), [Natural Weapons](../traits/natural-weapons.md), [Phase](../traits/phase.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Enormous), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Availability:** Near Unique
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth and Claws | 1d10+4 R | 0 | [Tearing](../qualities/tearing-quality.md) |
+| Raptorial Arms | 1d10+4 I | 1 | Tearing or Flexible |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20m take a –10 penalty to Willpower Tests.
+
+_Source: RT The Fringe is Yours (fan), p. 114_
+
+### Description
+
+Spawned from psychic impressions of pain and born of nightmares, Khymerae cut with bone and claw as much as edge. Khymerae lack a true corporeal form, but often appear as giant skinned cats, their bleached skulls clearly visible. Able to phase at will, one cannot hide from a Khymera.
+
+_Source: RT The Fringe is Yours (fan), p. 114–115_
 
 ## Only War
 

@@ -3,7 +3,7 @@ title: "Xenos"
 slug: xenos
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -32,6 +32,7 @@ sources:
 - [Other xenos](other-xenos.md)
 - [Dark Eldar](dark-eldar.md)
 - [Necrons](necrons.md)
+- [Slaugth](slaugth.md)
 
 ## Dark Heresy (1st ed.)
 

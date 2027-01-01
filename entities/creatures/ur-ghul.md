@@ -3,12 +3,13 @@ title: "Ur-Ghul"
 slug: ur-ghul
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p35"
   - "rt/rt-thekoronusbestiary p36"
+  - "rt/rt-the-fringe-is-yours p115"
   - "ow/ow-enemies-of-the-imperium p82"
 ---
 
@@ -20,12 +21,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT | 42 | — | 31 | 35 | 49 | 18 | 48 | 33 | 12 | 16 | 4/8/12/24 | Toughened Skin (All 2) | — |
+| RT The Koronus Bestiary | 42 | — | 31 | 35 | 49 | 18 | 48 | 33 | 12 | 16 | 4/8/12/24 | Toughened Skin (All 2) | — |
+| RT The Fringe is Yours (fan) | 42 | — | 31 | 35 | 49 | 18 | 48 | 33 | 12 | 16 | 4/8/12/24 | Toughened Skin (All 2) | — |
 | OW | 48 | 11 | 55 (7) | 36 | 54 (7) | 24 | 48 | 29 | 14 | 15 | 7/14/42/42 | Toughened skin (2 All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Rogue Trader
+## Rogue Trader – The Koronus Bestiary
 
 ### Profile
 
@@ -77,6 +79,43 @@ The Ur-Ghul appears to be an omnivorous humanoid with pack tendencies, certainly
 Taproom tales at Port Wander tell that these things have been seen in close approximation to Eldar pirates and raiding parties, used as some kind of tracking hound. Those who have survived some of these xenos raids have even spoken of seeing creatures whose features resemble the Ur-Ghul taking part in the attack. They had been used to hunt down those who sought to escape the raiders, fleeing away in frantic attempts to reach safety or hiding places where they could wait until the xenos departed. The attempts were doomed to failure. The Ur-Ghuls were loosed to roam the area, and soon caught the exhilarating scents of desperation and fear left in the air. In each report, none escaped the beasts, and their prey were dragged weeping and screaming back to the xenos raiders to meet their terrible fates. One unverified but popularly recounted account relates that a particularly high-ranking member of this enigmatic xenos race personally commanded one such beast, using it as part of vile blood-sport raids and other foul practices. The story says the xenos employed the beast to track down a human the Eldar believed had wronged him in some unfathomable way. It managed to track down the unfortunate prey across the varied surface of Janto III deep within the Unbeholden Reaches, a world known for its bleak rocky plains and pestilent marshland. The hunt went on for weeks, ranging far across broad swaths of a remote and scantly inhabited continent, but finally the Ur-Ghul caught up with its victim, who did not long survive the debt he had to pay. The cruel xenos directing the beast seemed to delight as much with the hunt as it did with the method of payment. Such thoughts are likely just so much fancy, mere void travellers’ stories to enliven spire parties or to put fear in their trading associates’ dreams. Some xenos savants worry though that beings able to command such terrible beasts are perhaps even more puissant than previously believed. It is definite that, as mindless hunters, the Ur-Ghul are certainly dangerous enough; if actually under the direction of sentient xenos races their threat level can only increase.
 
 _Source: RT The Koronus Bestiary, p. 35–36_
+
+## Rogue Trader – The Fringe is Yours (fan)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 42 | — | 31 | 35 | 49 | 18 | 48 | 33 | 12 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 16
+
+**Armour:** Toughened Skin (All 2)
+
+**Total TB:** 3
+
+**Skills:** [Acrobatics](../skills/acrobatics-skill.md) +10, [Awareness](../skills/awareness-skill.md) +20, [Contortionist](../skills/contortionist-skill.md), [Climb](../skills/climb-skill.md), [Dodge](../skills/dodge-skill.md), [Silent Move](../skills/silent-move-skill.md) +10, [Tracking](../skills/tracking-skill.md) +20
+
+**Talents:** [Assassin’s Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Catfall](../talents/catfall.md), [Combat Sense](../talents/combat-sense.md), [Die Hard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Leap Up](../talents/leap-up.md), [Heightened Senses](../talents/heightened-senses.md) (Smell and Taste), [Hard Target](../talents/hard-target.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Blind](../traits/blind.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws), [Sturdy](../traits/sturdy.md), [Talented](../talents/talented.md) (Tracking), [Unnatural Senses](../traits/unnatural-senses.md) (Smell, Taste) (20m)
+
+**Availability:** Very Rare
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws | 1d10+3 R | 1 | [Tearing](../qualities/tearing-quality.md) |
+| Teeth | 1d10+3 R | 0 | — |
+
+_Source: RT The Fringe is Yours (fan), p. 115_
+
+### Description
+
+Blind but far from helpless, the Ur-ghul does not need eyes to see. It is for this reason that they are tamed by Beastmasters and Archons alike – their unnatural senses never err.
+
+_Source: RT The Fringe is Yours (fan), p. 115_
 
 ## Only War
 

@@ -3,7 +3,7 @@ title: "Tau Empire"
 slug: tau-empire
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt, dw, bc, ow, dh2]
 tags: [creature-category, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -41,8 +41,10 @@ sources:
 - [Kroot of the Syal Kindred](../creatures/kroot-of-the-syal-kindred.md) (DW)
 - [Krootor](../creatures/krootor.md) (BC)
 - [Krootox](../creatures/krootox.md) (DW, BC, OW)
+- [Regressed Kroot Carnivore](../creatures/regressed-kroot-carnivore.md) (DW)
 - [Tau Air Caste Pilot](../creatures/tau-air-caste-pilot.md) (DW)
 - [Tau Commander](../creatures/tau-commander.md) (DW)
+- [Tau Drone](../creatures/tau-drone.md) (RT, RT)
 - [Tau Ethereal](../creatures/tau-ethereal.md) (DW)
 - [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (RT, DW)
 - [Tau Fire Warrior Shas’ui](../creatures/tau-fire-warrior-shasui.md) (RT)
@@ -55,7 +57,7 @@ sources:
 - [Tau Water Caste Envoy](../creatures/tau-water-caste-envoy.md) (DW)
 - [Vanguard Battlesuit](../creatures/vanguard-battlesuit.md) (DW)
 - [Vanguard Commander](../creatures/vanguard-commander.md) (DW)
-- [Vespid Stingwing](../creatures/vespid-stingwing.md) (DW)
+- [Vespid Stingwing](../creatures/vespid-stingwing.md) (DW, DW)
 
 ## Named characters
 

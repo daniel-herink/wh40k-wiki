@@ -3,7 +3,7 @@ title: "Creatures"
 slug: creatures
 type: index
 created: 2026-12-24
-updated: 2026-12-29
+updated: 2026-12-31
 lines: [bc, dh1, dh2, dw, ow, rt]
 tags: [creature, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
@@ -25,6 +25,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-daemon-hunter"
+  - "dh1/dh1-dark-heresy-apocrypha-vehicles"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-edge-of-darkness"
   - "dh1/dh1-game-master-s-kit"
@@ -51,6 +52,7 @@ sources:
   - "dw/dw-fallingstar"
   - "dw/dw-finalsanction"
   - "dw/dw-firstfounding"
+  - "dw/dw-game-master-s-kit"
   - "dw/dw-jerichoreach"
   - "dw/dw-markofthexenos"
   - "dw/dw-oblivionsedge"
@@ -76,6 +78,7 @@ sources:
   - "rt/rt-lure-of-the-expanse-traitor-s-nexus"
   - "rt/rt-shedding-light"
   - "rt/rt-stars-of-inequity"
+  - "rt/rt-taucharacterguide"
   - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
@@ -103,10 +106,12 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Soul Reaver, p. 135 |
+| [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Fringe is Yours (fan), p. 114 |
 | [Khymera](khymera.md) | OW | Minion | 12 | 15/30/45/90 | OW Core Rulebook, p. 359 |
 | [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
 | [Medusae](medusae.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 81 |
 | [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
+| [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Fringe is Yours (fan), p. 115 |
 | [Ur-Ghul](ur-ghul.md) | OW | Elite | 15 | 7/14/42/42 | OW Enemies of the Imperium, p. 82 |
 | [Kabalite Warrior](kabalite-warrior.md) | RT | — | 10 | 5/10/15/30 | RT The Soul Reaver, p. 123 |
 | [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
@@ -124,6 +129,7 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Wych](wych.md) | DH2 | Elite, 10 | 13 | 8/16/24/48 | DH2 Enemies Without, p. 120 |
 | [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | RT | — | 12 | 6/12/18/36 | RT The Soul Reaver, p. 126 |
 | [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Razorwing Flock](razorwing-flock.md) | RT | — | 10 | 4/8/12/24 | RT The Fringe is Yours (fan), p. 115 |
 | [Razorwing Flock](razorwing-flock.md) | OW | Minion | 32 | 8/16/24/48 (Flyer) | OW Core Rulebook, p. 359 |
 | [Wrack](wrack.md) | RT | — | 19 | 4/8/12/24 | RT The Soul Reaver, p. 127 |
 | [Wrack](wrack.md) | OW | Elite | 16 | 4/8/12/24 | OW Core Rulebook, p. 360 |
@@ -200,6 +206,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Nightwing](nightwing.md) | DH1 | Xenos Minima | 5 | 3/6/9/18 | DH1 Core Rulebook, p. 349 |
 | [Sabre-Wolf](sabre-wolf.md) | DH1 | Xenos Minoris | 18 | 8/16/24/48 | DH1 Core Rulebook, p. 349 |
 | [Saurian Carnosaur](saurian-carnosaur.md) | DH1 | Xenos Majoris | 40 | 6/12/18/36 | DH1 Core Rulebook, p. 349 |
+| [Saurian Carnosaur](saurian-carnosaur.md) | RT | — | 75 | 6/12/18/36 | RT The Fringe is Yours (fan), p. 115 |
 | [Beast of Burden](beast-of-burden.md) | DH1 | — | 15 | 6/12/18/36 | DH1 Core Rulebook, p. 350 |
 | [Ferocious Creature](ferocious-creature.md) | DH1 | — | 12 | 6/12/18/36 | DH1 Core Rulebook, p. 350 |
 | [Flying Creature](flying-creature.md) | DH1 | — | 4 | 2/4/6/12 | DH1 Core Rulebook, p. 350 |
@@ -243,6 +250,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Harrowhound](harrowhound.md) | BC | Elite | 30 | 10/20/20/60 | BC Tome of Fate, p. 92 |
 | [Cuyavale Drakon](cuyavale-drakon.md) | OW | Master | 95 | 7/14/21/42 | OW Enemies of the Imperium, p. 16 |
 | [Aethexe](aethexe.md) | OW | Minion | 16 | 6/12/18/36 | OW Hammer of the Emperor, p. 139 |
+| [Horse](horse.md) | DH1 | — | 15 | 6/12/18/36 | DH1 Dark Heresy Apocrypha Vehicles (fan), p. 19 |
 | [Horse](horse.md) | OW | Minion | 18 | 8/16/24/48 | OW Hammer of the Emperor, p. 140 |
 | [Krieg Death Rider Horse](krieg-death-rider-horse.md) | OW | Minion | 18 | 8/16/24/48 | OW Hammer of the Emperor, p. 140 |
 | [Marru](marru.md) | OW | Minion | 12 | 8/16/24/48 | OW Hammer of the Emperor, p. 141 |
@@ -297,6 +305,8 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Kalf Sand Devil](kalf-sand-devil.md) | DH1 | Xenos Minima | 7 | 1/2/3/6 | DH1 Game Master's Kit, p. 30 |
 | [Cold One](cold-one.md) | RT | — | 20 | 8/16/24/48 | RT The Fringe is Yours (fan), p. 115 |
 | [Troglodon](troglodon.md) | RT | — | 60 | 4/8/12/24 | RT The Fringe is Yours (fan), p. 116 |
+| [Carp](carp.md) | RT | — | 30 | 5/10/15/30 | RT The Fringe is Yours (fan), p. 116 |
+| [Scrag-Bear](scrag-bear.md) | DH1 | — | 20 | 4/8/12/24 | DH1 Dark Heresy Apocrypha Vehicles (fan), p. 19 |
 | [Glassteed](glassteed.md) | DH2 | Troop, 3 | 12 | 8/16/24/48 | DH2 Core Rulebook, p. 191 |
 | [Corpse Crawler](corpse-crawler.md) | DH2 | Troop, 5 | 8 | 3/6/9/18 | DH2 Core Rulebook, p. 401 |
 | [Skargaul](skargaul.md) | DH2 | Elite, 8 | 8 | 4/8/12/24 | DH2 Core Rulebook, p. 402 |
@@ -1050,6 +1060,7 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Kroot Hound](kroot-hound.md) | OW | Minion | 16 | 8/16/24/48 | OW Enemies of the Imperium, p. 102 |
 | [Tau Pathfinder](tau-pathfinder.md) | DW | Troop | 12 | 3/6/9/18 | DW Mark of the Xenos, p. 30 |
 | [Vespid Stingwing](vespid-stingwing.md) | DW | Troop | 15 | 4/8/12/28 | DW Mark of the Xenos, p. 32 |
+| [Vespid Stingwing](vespid-stingwing.md) | DW | — | 15 | 4/8/16/32 | DW Game Master's Kit, p. 23 |
 | [Kroot Mercenary](kroot-mercenary.md) | RT | — | 12 | 4/8/16/32 | RT Core Rulebook, p. 378 |
 | [Kroot Mercenary](kroot-mercenary.md) | OW | Troop | 12 | 5/10/15/30 | OW Enemies of the Imperium, p. 101 |
 | [Kroot Mercenary](kroot-mercenary.md) | DH2 | Troop, 14 | 12 | 5/10/15/30 | DH2 Enemies Without, p. 104 |
@@ -1072,6 +1083,9 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Brutalised Tau Fire Warrior](brutalised-tau-fire-warrior.md) | RT | — | 10 | 2/4/6/12 | RT The Soul Reaver, p. 129 |
 | [Tau Fire Warrior Shas’ui](tau-fire-warrior-shasui.md) | RT | — | 15 | 2/4/6/12 | RT Twilight Crusade, p. 115 |
 | [Dispossessed Kroot](dispossessed-kroot.md) | RT | — | 23 | 4/8/16/32 | RT Hostile Acquisitions, p. 127 |
+| [Tau Drone](tau-drone.md) | RT | — | 12 | 6/12/18/36 | RT Tau Character Guide, p. 30 |
+| [Tau Drone](tau-drone.md) | RT | — | 15 | 12/24/36/72 | RT The Fringe is Yours (fan), p. 137 |
+| [Regressed Kroot Carnivore](regressed-kroot-carnivore.md) | DW | — | 19 | 6/12/24/48 | DW Game Master's Kit, p. 16 |
 
 ## Chaos Space Marines
 

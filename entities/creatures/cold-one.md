@@ -3,7 +3,7 @@ title: "Cold One"
 slug: cold-one
 type: creature
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt, fan-made]
 authority: fan
@@ -35,7 +35,7 @@ sources:
 
 **Talents:** [Assassin’s Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Leap Up](../talents/leap-up.md), [Hard Target](../talents/hard-target.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** [Brutal Charge](../traits/brutal-charge.md), Natural Armor (All 4), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws and Teeth), [Size](../traits/size.md) (Hulking), Thick Skin
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Natural Armor](../traits/natural-armour.md) (All 4), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws and Teeth), [Size](../traits/size.md) (Hulking), Thick Skin
 
 **Availability:** Very Rare
 

@@ -3,7 +3,7 @@ title: "People of the Imperium"
 slug: people-of-the-imperium
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -304,6 +304,7 @@ sources:
 - [High Councillor Olayo Jurchen](../npcs/high-councillor-olayo-jurchen.md) (RT)
 - [High Priestess Asira Stormborn](../npcs/high-priestess-asira-stormborn.md) (RT)
 - [Hosteller Maxus Drayelock](../npcs/hosteller-maxus-drayelock.md) (DH1)
+- [Initiate Dane](../npcs/initiate-dane.md) (DW)
 - [Jake Stovner](../npcs/jake-stovner.md) (BC)
 - [Jarvis Helliman](../npcs/jarvis-helliman.md) (BC)
 - [Jeremiah Blitz](../npcs/jeremiah-blitz.md) (RT, RT)

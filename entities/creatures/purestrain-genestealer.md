@@ -3,7 +3,7 @@ title: "Purestrain Genestealer"
 slug: purestrain-genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -75,7 +75,7 @@ Genestealer broods are often led by ancient and powerful Genestealers know as Br
 - +10 Willpower
 - +30 Wounds
 - Increase Unnatural Strength and Toughness to (x3)
-- Replace Natural Armour (Reinforced Chitin) with Natural Armour (Hardened Carapace) giving it 6 armour points on all locations. Broodlords are also psykers with a Psy Rating of 5 and access to the Tyranid Psychic Powers (select two). In addition, they have their own unique psychic power: Hypnotic Gaze (see page 34).
+- Replace Natural Armour (Reinforced Chitin) with Natural Armour (Hardened Carapace) giving it 6 armour points on all locations. Broodlords are also psykers with a Psy Rating of 5 and access to the [Tyranid Psychic Powers](../psychic-disciplines/tyranid-powers.md) (select two). In addition, they have their own unique psychic power: Hypnotic Gaze (see page 34).
 
 During the course of my studies of the Genestealer, I have come across numerous accounts from Inquisitors, planetary lords and even Deathwatch Kill-teams as to the signs and portents of a suspected Genestealer infestation. Some of the more common ones include:
 

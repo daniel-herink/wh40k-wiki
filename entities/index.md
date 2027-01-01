@@ -92,9 +92,9 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Creatures](creatures/creatures.md) | 1011 | every creature |
+| [Creatures](creatures/creatures.md) | 1015 | every creature |
 | [Creature Categories](creature-categories/) | 30 | creatures by kind |
-| [Named Characters](npcs/npcs.md) | 482 | named characters with a profile |
+| [Named Characters](npcs/npcs.md) | 483 | named characters with a profile |
 
 ## Worlds and campaigns
 

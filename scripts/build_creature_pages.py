@@ -40,7 +40,7 @@ UNFINISHED = re.compile(r"[^.!?:”\"…)]$")
 NATURAL = {"claw", "claws", "teeth", "fangs", "fist", "fists", "bite", "hooves", "wings", "tendrils"}
 SPELLED = {"naturalweapon": "naturalweapons", "improvednaturalweapon": "improvednaturalweapons", "bladmaster": "blademaster", "stuffofnightmares": "thestuffofnightmares", "autostabalised": "autostabilised", "autostabilized": "autostabilised", "assassinsstrike": "assassinstrike",
            "basicweaponstraining": "basicweapontraining", "masterchirugeon": "masterchirurgeon", "warpweapon": "warpweapons", "unshakablefaith": "unshakeablefaith", "exoticweaponstraining": "exoticweapontraining", "meleeweaponstraining": "meleeweapontraining",
-           "heightenedsense": "heightenedsenses", "flier": "flyer", "eaterofthedead": "eatersofthedead"}
+           "heightenedsense": "heightenedsenses", "flier": "flyer", "naturalarmor": "naturalarmour", "eaterofthedead": "eatersofthedead"}
 
 
 RUN_ON = re.compile(r"(?<=[.!?”)…] )((?:[\w’'()-]+ ){0,5}[\w’'()-]+)$")
@@ -134,11 +134,13 @@ DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-
 RT_LOOSE = ["rt-the-fringe-is-yours", "rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
-DH1_LOOSE = ["dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-game-master-s-kit", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-shattered-hope-big", "dh1-the-inquisitor-s-handbook", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
+DH1_LOOSE = ["dh1-dark-heresy-apocrypha-vehicles", "dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-game-master-s-kit", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-shattered-hope-big", "dh1-the-inquisitor-s-handbook", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
 
 
 def dh1_repairs(b, rows):
     """Dark Heresy supplements: numbered footnotes, sights printed behind the brackets of a weapon, boxes in the middle of a text."""
+    if b == "dh1-dark-heresy-apocrypha-vehicles":            # the raised number of the Scrag-Bear has no brackets
+        rows = [(p, x.replace("WP Fel 8 33", "WP Fel (8) 33")) for p, x in rows]
     rows = split_rows(rows)
 
     def at(page, start):
@@ -288,11 +290,11 @@ def rt_repairs(b, rows):
     if b == "rt-the-fringe-is-yours":                        # name, characteristics and fields run together in one paragraph
         out = []
         for p, x in rows:
-            m = re.match(r"([A-Z][\w -]+?) WS BS S T Ag Int Per WP Fel ((?:(?:\d+|-) ){8}(?:\d+|-))(?: (?=Movement)|$)", x) if 114 <= p <= 120 else None
+            m = re.match(r"([A-Z][\w '’-]+?) WS BS S T Ag Int Per WP Fel ((?:(?:\d+|-) ){8}(?:\d+|-))(?: (?=Movement)|$)", x) if 114 <= p <= 120 or p == 137 else None
             if m:
                 out += [(p, f"#### {m[1]} Profile"), (p, "#### WS BS S T Ag Int Per WP Fel"), (p, m[2].replace("-", "–"))]
                 x = x[m.end():]
-            if 114 <= p <= 120 and x:
+            if (114 <= p <= 120 or p == 137) and x:
                 x = re.sub(r"\bArmor: ", "Armour: ", x)
                 x = re.sub(r"(?<=Total TB: )(\d+) (Atomantic Shielding) \((PR35.*?)\)(?= Skills|$)", r"\1 †\2: \3.", x)
                 x = re.sub(r"^(Atomantic Shielding) \((PR35.*?)\)(?= Skills)", r"†\1: \2.", x)
@@ -384,6 +386,23 @@ def dw_repairs(b, rows):
         return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
     if b == "dw-ritesofbattle":                              # footnotes of the grenade table beside the psyber-raven, and the box behind it
         rows = [(p, x) for p, x in rows if not (p == 148 and re.match(r"\*+ ?(?:Only vs\. plant|The Inhalation)", x)) and not (p == 149 and x.startswith("Mk1 “Thunder”"))]
+    if b == "dw-game-master-s-kit":                          # headings and two introductions are missing in the text layer; read from the page images
+        stats = "#### WS BS S T Ag Int Per WP Fel"
+        i, j = at(16, "Although the Delirium Trellises"), at(16, "Movement: 6/12/24/48")
+        x = rows[j][1].replace("Survival (Int) +10 † †† Talents: Assassin Strike, Death from Above ,", "Survival (Int) +10 Talents: Assassin Strike†, Death from Above††,")
+        x = x.replace("† The half Move taken", "† Assassin Strike: The half Move taken").replace("†† The Kroot may Charge", "† Death from Above: The Kroot may Charge").replace("††,", "†,")
+        rows[i:j + 1] = [(16, "#### Regressed Kroot"), rows[i], (16, "#### Regressed Kroot Carnivore Profile"), (16, stats), rows[j - 1], (16, x)]
+        i, j = at(23, "#### iniTiaTE"), at(23, "Movement: 5/10/15/30")
+        text = ("Dane is young for a member of the Deathwatch, as his membership is adjunct to Captain Jaresh. He is aware of his unusual position in their ranks, and is eager to prove himself to senior Battle-Brothers, "
+                "and particularly to his Captain. He has an inquisitive mind that retains and analyses whatever information others impart to him.")
+        rows[i:j + 2] = [(23, "#### Initiate Dane of the Black Templars"), (23, text), (23, "#### Initiate Dane Profile"), (23, stats), rows[j - 1], (23, rows[j][1].replace("Armour Astartes", "Armour: Astartes")),
+                         (23, "#### Thunderhawk Armament")]
+        i, j = at(23, "#### vEsPid"), at(23, "Movement: 4/8/16/32")
+        text = ("The Vespid are a flying alien race covered in a tough exo-skeleton of chitin, which armours even their wings. They are universally loyal to the Tau, and completely integrated to their Empire. Although no direct "
+                "encounters with Vespids are written into this scenario, they are very prevalent on Baraban. A variety of actions (or additions by the GM) could bring the Kill-team into conflict with these xenos agents of the Tau, "
+                "and their profiles are provided here for convenience.")
+        x = rows[j][1].replace("Armour Natural", "Armour: Natural").replace("Locations) † Weapons: Neutron Blaster (", "Locations) Weapons: Neutron Blaster† (").replace("† A neutron blaster", "† Neutron Blaster: A neutron blaster")
+        rows[i:j + 1] = [(23, "#### Vespid Stingwing"), (23, text), (23, "#### Vespid Stingwing Profile"), (23, stats), rows[j - 1], (23, x)]
     if b == "dw-emperorprotects":
         for start in ("tosses him into", "who makes flesh contact"):           # the end of an encounter with a Toxic Dweller
             del rows[at(117, start)]
@@ -1416,6 +1435,8 @@ def main() -> int:
             raise SystemExit(f"{title}: file name taken by {taken.get(slug)}, two entries of one book, or both creature and named character")
         # several books of one game line: the heading and the first table name the book too
         twice = {x for x in lines if lines.count(x) > 1}
+        if len({meta[x["book"]]["authority"] == "fan" for x in es}) > 1:     # official and fan-made on one page: say which is which
+            twice |= {meta[x["book"]]["line"] for x in es if meta[x["book"]]["authority"] == "fan"}
         line_of = {x["book"]: meta[x["book"]]["line"] for x in es}
         head_of = {b: LINE_NAMES[n] + (f" – {lab(b).split(' ', 1)[1]}" if n in twice else "") for b, n in line_of.items()}
         lines = list(dict.fromkeys(lines))

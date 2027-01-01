@@ -191,7 +191,7 @@ def general(text, folder):
 
 HALL = "../qualities/hallucinogenic-quality.md"
 RANDOM = PSY + "random-psychic-powers.md#"
-NAMED = [(r"Table 5[–-]15: ?Random Psychic Powers", RANDOM + "random-psychic-powers-dh1"), (r"Table 2[–-]7: ?Random Psychic Powers", RANDOM + "random-psychic-powers-bc"),
+NAMED = [(r"(?:(?<=the rules for )|(?<=access to the ))Tyranid Psychic Powers", "../psychic-disciplines/tyranid-powers.md"), (r"Table 5[–-]15: ?Random Psychic Powers", RANDOM + "random-psychic-powers-dh1"), (r"Table 2[–-]7: ?Random Psychic Powers", RANDOM + "random-psychic-powers-bc"),
          (r"Table 6[–-]22: ?Spook Effects", RANDOM + "spook-effects-ow"), (r"Table 5[–-]16: ?Spook Effects", RANDOM + "spook-effects-dh2"),
          (r"Table 3[–-]2: ?Weird Fings", PSY + "perils-of-da-waaagh.md#weird-fings-rt"), (r"Table 3[–-]3: ?[‘’']?Eadbang", PSY + "perils-of-da-waaagh.md#eadbang-rt"),
           (r"Table 4[–-]5: ?Pow(?:a’|er) Burst Effects", "../psychic-powers/powa-burst.md"),
@@ -212,7 +212,7 @@ def named(text, folder):
 
 
 def add(text, folder):
-    if re.search(r"Weird Fings|Eadbang|Burst Effects|Random Psychic Powers|Spook Effects|Hallucinogen(?:ic)? Effects", text):
+    if re.search(r"Weird Fings|Eadbang|Burst Effects|Random Psychic Powers|Spook Effects|Tyranid Psychic Powers|Hallucinogen(?:ic)? Effects", text):
         text = named(text, folder)
     text = general(psychic(text, folder), folder)
     if folder == FOLDER:

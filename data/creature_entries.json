@@ -32723,6 +32723,148 @@
    "group": "Tech-heresy and constructs",
    "kind": "creature",
    "stop": "BATTLE AUTOMATA WEAPONRY"
+  },
+  {
+   "title": "Khymera",
+   "book": "rt-the-fringe-is-yours",
+   "page": 114,
+   "start": "KHYMERAE",
+   "profile": "Khymera",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Razorwing Flock",
+   "book": "rt-the-fringe-is-yours",
+   "page": 115,
+   "start": "RAZORWING FLOCK",
+   "profile": "Razorwing Flock",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Ur-Ghul",
+   "book": "rt-the-fringe-is-yours",
+   "page": 115,
+   "start": "UR-GHUL",
+   "profile": "Ur-Ghul",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Saurian Carnosaur",
+   "book": "rt-the-fringe-is-yours",
+   "page": 115,
+   "start": "CARNOSAUR",
+   "profile": "Carnosaur",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "edit": [
+    [
+     "†Massive Jaws cannot be parried. †Blood",
+     "† Massive Jaws: Massive Jaws cannot be parried. † Blood"
+    ]
+   ]
+  },
+  {
+   "title": "Carp",
+   "book": "rt-the-fringe-is-yours",
+   "page": 116,
+   "start": "CARP",
+   "profile": "Carp",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "Battle Automata"
+  },
+  {
+   "title": "Tau Drone",
+   "book": "rt-taucharacterguide",
+   "page": 30,
+   "start": "TAU DRONES",
+   "profile": "Drone",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "stop": "Tau Battlesuits",
+   "edit": [
+    [
+     "cannot make Reactions.",
+     "cannot make Reactions. † Note on the pulse carbine: the damage “2d0+2 E” is printed so in the book, probably a misprint for 2d10+2 E."
+    ]
+   ]
+  },
+  {
+   "title": "Tau Drone",
+   "book": "rt-the-fringe-is-yours",
+   "page": 137,
+   "start": "DRONES OF THE T’AU",
+   "profile": "T'au Drone",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "stop": "DX-1 TRANSLATOR DRONE"
+  },
+  {
+   "title": "Regressed Kroot Carnivore",
+   "book": "dw-game-master-s-kit",
+   "page": 16,
+   "start": "Regressed Kroot",
+   "profile": "Regressed Kroot Carnivore",
+   "bonus": {
+    "S": 10,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature",
+   "until": "Once the Battle-Brothers take care"
+  },
+  {
+   "title": "Initiate Dane",
+   "book": "dw-game-master-s-kit",
+   "page": 23,
+   "start": "Initiate Dane of the Black Templars",
+   "profile": "Initiate Dane",
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "stop": "Thunderhawk Armament"
+  },
+  {
+   "title": "Vespid Stingwing",
+   "book": "dw-game-master-s-kit",
+   "page": 23,
+   "start": "Vespid Stingwing",
+   "profile": "Vespid Stingwing",
+   "bonus": {
+    "T": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature",
+   "stop": "Appendix"
+  },
+  {
+   "title": "Horse",
+   "book": "dh1-dark-heresy-apocrypha-vehicles",
+   "page": 19,
+   "start": "Riding Horse",
+   "profile": "Riding Horse",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "Scrag-Bear"
+  },
+  {
+   "title": "Scrag-Bear",
+   "book": "dh1-dark-heresy-apocrypha-vehicles",
+   "page": 19,
+   "start": "Scrag-Bear",
+   "profile": "Scrag-Bear",
+   "bonus": {
+    "S": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "Credits CREDITS"
   }
  ],
  "maxims": [

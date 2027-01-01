@@ -3,7 +3,7 @@ title: "Clawed Fiend"
 slug: clawed-fiend
 type: creature
 created: 2026-12-24
-updated: 2026-12-29
+updated: 2026-12-31
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -139,7 +139,7 @@ _Source: RT The Soul Reaver, p. 135_
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), Bestial Fury, [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
 
-**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark-Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), Natural Armor, [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2)
+**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark-Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [Natural Armor](../traits/natural-armour.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2)
 
 **Availability:** Very Rare
 

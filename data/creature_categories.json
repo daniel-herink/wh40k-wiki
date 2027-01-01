@@ -13,7 +13,8 @@
     "Yu’Vath",
     "Other xenos",
     "Dark Eldar",
-    "Necrons"
+    "Necrons",
+    "Slaugth"
    ],
    "sections": [
     {
@@ -750,6 +751,73 @@
      "stop": "Bound Daemons"
     }
    ]
+  },
+  "Slaugth": {
+   "sections": [
+    {
+     "book": "dh1-game-master-s-kit",
+     "page": 21,
+     "start": "HE LAUGTH T S P",
+     "stop": "SlAugth inFiltrAtor",
+     "title": "The Slaugth"
+    },
+    {
+     "book": "dh1-disciples-of-the-dark-gods",
+     "page": 79,
+     "start": "The Horrors of the Slaugth",
+     "stop": "Inquisitorial Threat Briefing"
+    },
+    {
+     "book": "dh1-disciples-of-the-dark-gods",
+     "page": 81,
+     "start": "The Slaugth",
+     "stop": "Slaugth Overseer",
+     "title": "Appearance and Technology"
+    }
+   ]
+  },
+  "Servitors and servo-skulls": {
+   "sections": [
+    {
+     "book": "dh1-the-inquisitor-s-handbook",
+     "page": 142,
+     "start": "ervitors S",
+     "stop": "The Janus Simulacra",
+     "title": "Servitors"
+    },
+    {
+     "book": "dh1-blood-of-martyrs",
+     "page": 123,
+     "start": "Servitors",
+     "stop": "Arco-flAGellAnt",
+     "title": "Servitors of the Ecclesiarchy"
+    },
+    {
+     "book": "dh1-book-of-judgement",
+     "page": 72,
+     "start": "Cyber-Constructs, Beasts, and Servitors",
+     "stop": "CyBer-ConstruCt use",
+     "title": "Cyber-Constructs, Beasts, and Servitors"
+    },
+    {
+     "book": "dh1-the-lathe-worlds",
+     "page": 68,
+     "start": "SERVITORS & AUTOMATONS",
+     "stop": "Spatha-Pattern Combat Servitor",
+     "title": "Servitors and Automatons of the Mechanicus"
+    }
+   ]
+  },
+  "Cyber- and psyber-animals": {
+   "sections": [
+    {
+     "book": "dh1-book-of-judgement",
+     "page": 27,
+     "start": "Cyber-mastiffs and Grapplehawks",
+     "last": 28,
+     "title": "Cyber-mastiffs and Grapplehawks"
+    }
+   ]
   }
  },
  "moves": [
@@ -844,6 +912,24 @@
    133,
    "st of the 331 Valhallan",
    "of the 331st Valhallan"
+  ],
+  [
+   "dh1-the-inquisitor-s-handbook",
+   142,
+   "”, M.38. S",
+   "”, M.38."
+  ],
+  [
+   "dh1-blood-of-martyrs",
+   123,
+   "Light Infantry A",
+   "Light Infantry"
+  ],
+  [
+   "dh1-blood-of-martyrs",
+   123,
+   "utomatons of the Holy",
+   "Automatons of the Holy"
   ]
  ],
  "order": [
@@ -859,6 +945,11 @@
    "dh1-creatures-anathema",
    78,
    "The Eldar are a rare and mysterious"
+  ],
+  [
+   "dh1-disciples-of-the-dark-gods",
+   79,
+   "The Slaugth are terrible and monstrous beings"
   ]
  ]
 }
