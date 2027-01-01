@@ -21,9 +21,9 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | [General Rules](rules/rules.md) | 48 | tests, combat, injury, social rules, investigation, contacts, acquisition, missions, faith |
 | [Psychic Rules](psychic-rules/psychic-rules.md) | 9 | using psychic powers, phenomena, astropaths |
 | [Dark Arts](dark-arts/dark-arts.md) | 12 | daemon weapons and engines, rituals, sorcery, possession, pacts |
-| [Corruption and Mutation](corruption-and-mutation/) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
+| [Corruption and Mutation](corruption-and-mutation/corruption-and-mutation.md) | 9 | Corruption, Insanity, fear, mutations, Gifts of the Gods |
 | [Inquisition Rules](inquisition/inquisition-rules.md) | 7 | Inquests, Explications, relics, cults, clues (DH2) |
-| [Vehicle Rules](vehicle-rules/) | 3 | driving, vehicle combat, mounts, vehicle traits |
+| [Vehicle Rules](vehicle-rules/vehicle-rules.md) | 3 | driving, vehicle combat, mounts, vehicle traits |
 | [Starship Rules](starship-rules/starship-rules.md) | 17 | starship combat, crew, building a ship |
 | [Navigators and Warp Travel](navigators/navigators.md) | 8 | Navigator powers, warp travel |
 | [Variant Rules](variant-rules/variant-rules.md) | 5 | fan-made rules that replace a part of the official ones: las weapons, bolt weapons, aerial combat, Astartes starships, Deathwatch house rules |
@@ -35,18 +35,18 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 |---|---|---|
 | [Character Creation and Advancement](character-creation/character-creation.md) | 20 | creation and advancement of all lines, names, Chapters, ascended characters |
 | [Space Marine Chapters](chapters/chapters.md) | 32 | the Chapters of the Deathwatch: benefits, Demeanours, Pasts, Curses (DW) |
-| [Home Worlds](home-worlds/) | 35 | where characters come from |
+| [Home Worlds](home-worlds/home-worlds.md) | 35 | where characters come from |
 | [Backgrounds](backgrounds/backgrounds.md) | 13 | backgrounds (DH2) |
 | [Roles](roles/roles.md) | 12 | roles (DH2) |
 | [Background Packages](background-packages/background-packages.md) | 64 | extra background for a starting character |
-| [Origin Path](origin-path/) | 48 | the steps of a Rogue Trader character |
-| [Careers](careers/) | 65 | careers and career ranks |
-| [Alternate Ranks](alternate-ranks/) | 228 | alternate and advanced ranks |
+| [Origin Path](origin-path/origin-path.md) | 48 | the steps of a Rogue Trader character |
+| [Careers](careers/careers.md) | 65 | careers and career ranks |
+| [Alternate Ranks](alternate-ranks/alternate-ranks.md) | 228 | alternate and advanced ranks |
 | [Archetypes](archetypes/archetypes.md) | 26 | archetypes (BC) |
 | [Specialities](specialities/specialities.md) | 37 | specialities (DW, OW) |
 | [Elite Advances](elite-advances/elite-advances.md) | 5 | elite advances |
-| [Campaign Packages](campaign-packages/) | 1 | packages for a campaign |
-| [Mode Abilities](mode-abilities/) | 34 | Solo and Squad Mode abilities (DW) |
+| [Campaign Packages](campaign-packages/campaign-packages.md) | 1 | packages for a campaign |
+| [Mode Abilities](mode-abilities/mode-abilities.md) | 34 | Solo and Squad Mode abilities (DW) |
 | [Deeds](deeds/deeds.md) | 41 | Deeds (DW) |
 | [Distinctions](distinctions/distinctions.md) | 1 | Distinctions (DW) |
 | [Chapter Trappings](chapter-trappings/chapter-trappings.md) | 1 | trappings of the Chapters (DW) |
@@ -63,20 +63,20 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Skills](skills/skills.md) | 62 | every Skill, with its uses per line; general rules: [Using Skills](skills/using-skills.md) |
-| [Talents](talents/) | 979 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
-| [Traits](traits/) | 337 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
-| [Psychic Disciplines](psychic-disciplines/) | 58 | disciplines and their powers |
-| [Psychic Powers](psychic-powers/) | 562 | every power |
+| [Talents](talents/talents.md) | 979 | every Talent; general rules: [Using Talents](talents/using-talents.md) |
+| [Traits](traits/traits.md) | 337 | every Trait; general rules: [Using Traits](traits/using-traits.md) |
+| [Psychic Disciplines](psychic-disciplines/psychic-disciplines.md) | 58 | disciplines and their powers |
+| [Psychic Powers](psychic-powers/psychic-powers.md) | 562 | every power |
 
 ## Equipment
 
 | Section | Pages | Contents |
 |---|---|---|
-| [Weapons](weapons/) | 1115 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
+| [Weapons](weapons/weapons.md) | 1115 | every weapon; general rules: [Using Weapons](weapons/using-weapons.md) |
 | [Weapon Qualities](qualities/qualities.md) | 82 | weapon qualities and craftsmanship |
-| [Armour](armour/) | 184 | every armour; general rules: [Using Armour](armour/using-armour.md) |
-| [Force Fields](force-fields/) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
-| [Gear](gear/) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
+| [Armour](armour/armour.md) | 184 | every armour; general rules: [Using Armour](armour/using-armour.md) |
+| [Force Fields](force-fields/force-fields.md) | 33 | every force field; general rules: [Using Force Fields](force-fields/using-force-fields.md) |
+| [Gear](gear/gear.md) | 15 | ammunition, grenades, upgrades, cybernetics, drugs, poisons, consumables, diseases, services, tools and other gear |
 | [Vehicles](vehicles/vehicles.md) | 192 | every vehicle |
 
 ## Starships
@@ -93,7 +93,7 @@ Rules and content of Dark Heresy (1st and 2nd ed.), Rogue Trader, Deathwatch, Bl
 | Section | Pages | Contents |
 |---|---|---|
 | [Creatures](creatures/creatures.md) | 1015 | every creature |
-| [Creature Categories](creature-categories/) | 30 | creatures by kind |
+| [Creature Categories](creature-categories/creature-categories.md) | 30 | creatures by kind |
 | [Named Characters](npcs/npcs.md) | 483 | named characters with a profile |
 
 ## Worlds and campaigns
