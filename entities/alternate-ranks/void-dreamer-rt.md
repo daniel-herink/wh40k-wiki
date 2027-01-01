@@ -3,7 +3,7 @@ title: "Void Dreamer (RT)"
 slug: void-dreamer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -14,6 +14,8 @@ sources:
 # Void Dreamer (RT)
 
 > **Fan-made:** this is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+**Other version:** [Path of the Seer](../careers/path-of-the-seer-rt.md) (career, Eldar Character Guide, fan)<!--versions-->
 
 ## Description
 

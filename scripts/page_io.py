@@ -82,10 +82,28 @@ def add_deeds(text: str, path: Path) -> str:
     return re.sub(r"(?m)^(# .+)$", lambda m: f"{m[1]}\n\n{line}<!--deeds-->", text, count=1) if line else text
 
 
+VERSIONS = json.loads((Path(__file__).resolve().parent.parent / "data/other_versions.json").read_text())
+
+
+def add_versions(text: str, path: Path) -> str:
+    """A line under the title (and the fan-made note) with the same role in other books."""
+    text = re.sub(r"\n\n[^\n]*<!--versions-->", "", text)                                       # the line of an earlier run
+    me = f"{path.parent.name}/{path.stem}"
+    others = [b if a == me else a for a, b in VERSIONS["pairs"] if me in (a, b)]
+    if not others:
+        return text
+    links = []
+    for p in others:
+        name, kind, book = VERSIONS["pages"][p]
+        links.append(f"[{name}](../{p}.md) ({kind}, {book})")
+    line = f"**Other version{'s' * (len(links) > 1)}:** {'; '.join(links)}<!--versions-->"
+    return re.sub(r"(?m)^# .+$(?:\n\n> \*\*Fan-made:.*$)?", lambda m: f"{m[0]}\n\n{line}", text, count=1)
+
+
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
     """Write text to path, preserving dates from `old` (the page's previous content; read from path if None).
     Returns True if the content (ignoring dates) changed."""
-    text = errata_overlay.add(add_deeds(text, path), path)
+    text = errata_overlay.add(add_versions(add_deeds(text, path), path), path)
     text = skill_links.add(quality_links.add(rule_links.add(tidy_lists(text, path.stem), path.parent.name), path), path)
     if old is None and path.exists():
         old = path.read_text()

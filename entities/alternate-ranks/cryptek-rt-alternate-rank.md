@@ -19,6 +19,8 @@ sources:
 
 > **Fan-made:** this is not from an official rulebook. It appears only in RT Necron Character Guide (6-22-17).
 
+**Other version:** [Cryptek](../careers/cryptek-rt.md) (career, Fear and Loathing, fan)<!--versions-->
+
 ## Description
 
 Lore Disclaimer: Cryptek lore below is taken from the Deathwatch RPG, primarily The Outer Reach.

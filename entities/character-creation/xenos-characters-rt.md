@@ -414,6 +414,8 @@ _Source: RT The Soul Reaver, p. 97–100_
 
 Career: [Fire Warrior](../careers/fire-warrior-rt.md).
 
+**Other versions:** [Tau](#tau-fan-made) (Fear and Loathing, fan); [T’au](#tau-fan-made-1) (The Fringe is Yours, fan)
+
 ### Alien Physiology and Psychology
 
 Of course, how a Tau expresses all these facets of his or her personality can vary wildly. All serve the Greater Good, but this does not mean that the Tau Empire is utterly homogenous. Various Sept worlds maintain a reputation for producing Tau of certain personalities, such as the particularly aggressive warriors from Vior’la or the brilliant academics of Bork’an. A Tau travelling as part of a Rogue Trader’s crew may have joined for a variety of reasons. Perhaps he views it as a chance to expose new people to the tenets of the Greater Good in the sincere hope to better their lives. He may be on a fact-finding and intelligence mission to better understand what the Tau Empire has identified as one of its most dangerous foes, and treats his allies as specimens to be examined rather than long-term allies. She might be a member of the redacted Farsight Enclaves, disillusioned with the Greater Good and seeking new insight into the galaxy.
@@ -540,6 +542,8 @@ _Fan-made material._
 
 Careers: [Cadre Fireblade](../careers/cadre-fireblade-rt.md), [Pathfinder](../careers/pathfinder-rt.md), [Combat Engineer](../careers/combat-engineer-rt.md).
 
+**Other versions:** [Tau](#tau) (Tau Character Guide, official); [T’au](#tau-fan-made-1) (The Fringe is Yours, fan)
+
 ### Tau Family Line Origin
 
 The Tau can often trace their family lines back to their world of origin. This world becomes a part of that Tau’s name.
@@ -601,6 +605,10 @@ _Source: RT Fear and Loathing 1.5.2 (fan), p. 7–8_
 _Fan-made material._
 
 Careers: [Air Caste Sky Captain](../careers/air-caste-sky-captain-rt.md), [Water Caste Ambassador](../careers/water-caste-ambassador-rt.md).
+
+**Other versions:** [Tau](#tau) (Tau Character Guide, official); [Tau](#tau-fan-made) (Fear and Loathing, fan)
+
+The Fringe is Yours (p. 35) leaves the choice between two ways of creating a T’au character: the [method of the official Tau Character Guide](#tau) or the one below. They differ in Characteristics and Fate Points, and in the choice between Classified Competence and the family line and training options.
 
 ### T’au Sept Origins
 

@@ -3,7 +3,7 @@ title: "Pathfinder (RT)"
 slug: pathfinder-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -19,6 +19,8 @@ sources:
 # Pathfinder (RT)
 
 > **Fan-made:** this career is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+**Other version:** [Pathfinder](../alternate-ranks/pathfinder-rt-alternate-rank.md) (alternate rank, Tau Character Guide, official)<!--versions-->
 
 ## Description
 

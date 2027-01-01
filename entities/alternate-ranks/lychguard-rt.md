@@ -15,6 +15,8 @@ sources:
 
 > **Fan-made:** this is not from an official rulebook. It appears only in RT Necron Character Guide (6-22-17).
 
+**Other version:** [Vargard](../careers/vargard-rt.md) (career, Fear and Loathing, fan)<!--versions-->
+
 ## Description
 
 The Lychguards are the elite protectors and emissaries of the Necron nobility. In order to serve as a bulwark against those who would harm their charge, Lychguards were gifted with the highest quality of living metal bodies, equal in resilience and power to those inhabited by the Lords and Overlords they protect.

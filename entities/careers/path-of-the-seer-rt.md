@@ -3,7 +3,7 @@ title: "Path of the Seer (RT)"
 slug: path-of-the-seer-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -19,6 +19,8 @@ sources:
 # Path of the Seer (RT)
 
 > **Fan-made:** this career is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
+**Other versions:** [Warlock](../alternate-ranks/warlock-rt.md) (alternate rank, Fear and Loathing, fan); [Void Dreamer](../alternate-ranks/void-dreamer-rt.md) (alternate rank, Fear and Loathing, fan)<!--versions-->
 
 ## Description
 

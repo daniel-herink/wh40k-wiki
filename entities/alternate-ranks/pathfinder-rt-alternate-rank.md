@@ -3,7 +3,7 @@ title: "Pathfinder (RT, alternate rank)"
 slug: pathfinder-rt-alternate-rank
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -12,6 +12,8 @@ sources:
 ---
 
 # Pathfinder (RT, alternate rank)
+
+**Other version:** [Pathfinder](../careers/pathfinder-rt.md) (career, Fear and Loathing, fan)<!--versions-->
 
 ## Description
 

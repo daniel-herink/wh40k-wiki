@@ -3,7 +3,7 @@ title: "Eldar Corsair (RT)"
 slug: eldar-corsair-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -19,6 +19,8 @@ sources:
 # Eldar Corsair (RT)
 
 > **Fan-made:** this career is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+**Other version:** [Path of the Outcast](../careers/path-of-the-outcast-rt.md) (career, Eldar Character Guide, fan)<!--versions-->
 
 ## Description
 

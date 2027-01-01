@@ -1,0 +1,30 @@
+{
+ "_comment": "The same role in books of different authors. pages: page -> [name, kind, book]; pairs: linked both ways by add_versions() in page_io.py.",
+ "pages": {
+  "careers/cryptek-rt": ["Cryptek", "career", "Fear and Loathing, fan"],
+  "alternate-ranks/cryptek-rt-alternate-rank": ["Cryptek", "alternate rank", "Necron Character Guide, fan"],
+  "careers/deathmark-rt": ["Deathmark", "career", "Fear and Loathing, fan"],
+  "alternate-ranks/deathmark-rt-alternate-rank": ["Deathmark", "alternate rank", "Necron Character Guide, fan"],
+  "careers/vargard-rt": ["Vargard", "career", "Fear and Loathing, fan"],
+  "alternate-ranks/lychguard-rt": ["Lychguard", "alternate rank", "Necron Character Guide, fan"],
+  "careers/pathfinder-rt": ["Pathfinder", "career", "Fear and Loathing, fan"],
+  "alternate-ranks/pathfinder-rt-alternate-rank": ["Pathfinder", "alternate rank", "Tau Character Guide, official"],
+  "careers/aeldari-harlequin-rt": ["Aeldari Harlequin", "career", "The Fringe is Yours, fan"],
+  "alternate-ranks/harlequin-rt": ["Harlequin", "alternate rank", "Eldar Character Guide, fan"],
+  "careers/eldar-corsair-rt": ["Eldar Corsair", "career", "Fear and Loathing, fan"],
+  "careers/path-of-the-outcast-rt": ["Path of the Outcast", "career", "Eldar Character Guide, fan"],
+  "alternate-ranks/warlock-rt": ["Warlock", "alternate rank", "Fear and Loathing, fan"],
+  "alternate-ranks/void-dreamer-rt": ["Void Dreamer", "alternate rank", "Fear and Loathing, fan"],
+  "careers/path-of-the-seer-rt": ["Path of the Seer", "career", "Eldar Character Guide, fan"]
+ },
+ "pairs": [
+  ["careers/cryptek-rt", "alternate-ranks/cryptek-rt-alternate-rank"],
+  ["careers/deathmark-rt", "alternate-ranks/deathmark-rt-alternate-rank"],
+  ["careers/vargard-rt", "alternate-ranks/lychguard-rt"],
+  ["careers/pathfinder-rt", "alternate-ranks/pathfinder-rt-alternate-rank"],
+  ["careers/aeldari-harlequin-rt", "alternate-ranks/harlequin-rt"],
+  ["careers/eldar-corsair-rt", "careers/path-of-the-outcast-rt"],
+  ["alternate-ranks/warlock-rt", "careers/path-of-the-seer-rt"],
+  ["alternate-ranks/void-dreamer-rt", "careers/path-of-the-seer-rt"]
+ ]
+}

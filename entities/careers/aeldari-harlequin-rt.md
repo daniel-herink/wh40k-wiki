@@ -3,7 +3,7 @@ title: "Aeldari Harlequin (RT)"
 slug: aeldari-harlequin-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -19,6 +19,8 @@ sources:
 # Aeldari Harlequin (RT)
 
 > **Fan-made:** this career is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+**Other version:** [Harlequin](../alternate-ranks/harlequin-rt.md) (alternate rank, Eldar Character Guide, fan)<!--versions-->
 
 ## Description
 

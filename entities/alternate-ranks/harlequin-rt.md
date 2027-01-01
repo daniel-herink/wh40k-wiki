@@ -3,7 +3,7 @@ title: "Harlequin (RT)"
 slug: harlequin-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-31
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -15,6 +15,8 @@ sources:
 # Harlequin (RT)
 
 > **Fan-made:** this is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
+**Other version:** [Aeldari Harlequin](../careers/aeldari-harlequin-rt.md) (career, The Fringe is Yours, fan)<!--versions-->
 
 ## Description
 

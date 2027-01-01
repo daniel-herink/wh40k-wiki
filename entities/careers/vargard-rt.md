@@ -3,7 +3,7 @@ title: "Vargard (RT)"
 slug: vargard-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2026-12-31
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -18,6 +18,8 @@ sources:
 # Vargard (RT)
 
 > **Fan-made:** this career is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+**Other version:** [Lychguard](../alternate-ranks/lychguard-rt.md) (alternate rank, Necron Character Guide, fan)<!--versions-->
 
 ## Description
 
