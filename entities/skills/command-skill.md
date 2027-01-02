@@ -3,7 +3,7 @@ title: "Command"
 slug: command-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -62,13 +62,17 @@ _Source: DH1 The Inquisitor's Handbook, p. 228–229_
 
 ## Rogue Trader
 
-The Explorer utilizes the Command skill to both direct those under his authority and establish actions for groups to execute on command, such as bringing a ship to battle stations. This skill is only effective upon those under the Explorer’s authority. A successful Command Test indicates that those whom he directs follow his instructions in a timely manner. Failure on the Skill Test when used on an individual simply means that he does not follow the Explorer’s directions, though additional Degrees of Failure can indicate that the individual accepts the task with no intention of actually doing it, or could even misinterpret the command or take contradictory actions. For directing groups, Degrees of Success or Failure will increase or decrease the time necessary to execute the orders, with three or more Degrees of Failure subjecting them to confused inaction. A Command Test can affect a number of targets equal to the Explorer’s Fellowship Bonus. They must be able to see and hear him, though this could be done remotely through a vox- or pict-caster, and use speak a common language.
+The Explorer utilizes the Command skill to both direct those under his authority and establish actions for groups to execute on command, such as bringing a ship to battle stations. This skill is only effective upon those under the Explorer’s authority. A successful Command Test indicates that those whom he directs follow his instructions in a timely manner. Failure on the Skill Test when used on an individual simply means that he does not follow the Explorer’s directions, though additional Degrees of Failure can indicate that the individual accepts the task with no intention of actually doing it, or could even misinterpret the command or take contradictory actions. For directing groups, Degrees of Success or Failure will increase or decrease the time necessary to execute the orders, with three or more Degrees of Failure subjecting them to confused inaction.
+
+A Command Test can affect a number of targets equal to the Explorer’s Fellowship Bonus. They must be able to see and hear him, though this could be done remotely through a vox- or pict-caster, and use speak a common language.
 
 _Source: RT Core Rulebook, p. 79–80_
 
 ## Deathwatch
 
-The character uses the Command Skill to both direct those under his authority and establish actions for groups to execute on command, such as launching an assault or ordering a regroup. This Skill is only effective upon those under the character’s authority. A successful Command Test indicates that those whom he directs follow his instructions in a timely manner. Failure on the Skill Test when used on an individual simply means that he does not follow the character’s directions, though additional Degrees of Failure can indicate that the underling accepts the task with no intention of actually doing it, or that he misinterprets the command or takes contradictory actions. For directing groups, Degrees of Success or Failure increase or decrease the time necessary to execute the orders, with three or more Degrees of Failure subjecting them to confused inaction. A Command Test can affect a number of targets equal to the character’s Fellowship Bonus. The targets must be able to see and hear the character—though this could be done remotely through a vox or pict-caster—and speak a common language.
+The character uses the Command Skill to both direct those under his authority and establish actions for groups to execute on command, such as launching an assault or ordering a regroup. This Skill is only effective upon those under the character’s authority. A successful Command Test indicates that those whom he directs follow his instructions in a timely manner. Failure on the Skill Test when used on an individual simply means that he does not follow the character’s directions, though additional Degrees of Failure can indicate that the underling accepts the task with no intention of actually doing it, or that he misinterprets the command or takes contradictory actions. For directing groups, Degrees of Success or Failure increase or decrease the time necessary to execute the orders, with three or more Degrees of Failure subjecting them to confused inaction.
+
+A Command Test can affect a number of targets equal to the character’s Fellowship Bonus. The targets must be able to see and hear the character—though this could be done remotely through a vox or pict-caster—and speak a common language.
 
 ### Extend Support Range (DW)
 
@@ -86,7 +90,9 @@ Command is the ability to effectively lead men into combat and direct their acti
 
 ### Inspire (BC)
 
-A charismatic commander can try to inspire his followers to greater efforts through praise, careful direction, or threats of violence. As a Full Action the character can make a Command Skill Test to inspire one or more of his followers. Inspired followers receive a +10 on their next Skill or Characteristic Test. Example: Azlyon is trying to smash his way into an officers’ wardroom aboard an Imperial frigate in order to murder its occupants. Yelling threats at the mutants under his command he attempts to increase their efforts to break down the door. Using a Full Action (and thus not helping with the door himself) Azlyon makes a Command Test. If he is successful his followers gain a +10 on their next Characteristic Test (in this case a Strength Test to open the door) increasing the odds that Azlyon reaches those Imperial officers.
+A charismatic commander can try to inspire his followers to greater efforts through praise, careful direction, or threats of violence. As a Full Action the character can make a Command Skill Test to inspire one or more of his followers. Inspired followers receive a +10 on their next Skill or Characteristic Test.
+
+Example: Azlyon is trying to smash his way into an officers’ wardroom aboard an Imperial frigate in order to murder its occupants. Yelling threats at the mutants under his command he attempts to increase their efforts to break down the door. Using a Full Action (and thus not helping with the door himself) Azlyon makes a Command Test. If he is successful his followers gain a +10 on their next Characteristic Test (in this case a Strength Test to open the door) increasing the odds that Azlyon reaches those Imperial officers.
 
 ### Terrify (BC)
 
@@ -141,7 +147,9 @@ _Source: OW Core Rulebook, p. 120_
 
 ## Dark Heresy (2nd ed.)
 
-Often, a single character is unable to adequately resolve a crisis. At times, even a warband of Acolytes are inadequate to the challenge. Under these circumstances, characters may need to rally a much larger group to assist. Coordinating their allies so that everyone can work together effectively relies upon the Command skill. It represents the ability to effectively motivate and organise others. Characters with a noble background might have some training in this skill. Those with military service are of course practiced with it; even those who have only been given commands are very familiar with the practice and can issue them as well. Other characters might have learned it as a bureaucratic manager or a tribal leader. In contrast, characters accustomed to working independently could have little aptitude for commanding (or being commanded by) others.
+Often, a single character is unable to adequately resolve a crisis. At times, even a warband of Acolytes are inadequate to the challenge. Under these circumstances, characters may need to rally a much larger group to assist. Coordinating their allies so that everyone can work together effectively relies upon the Command skill. It represents the ability to effectively motivate and organise others.
+
+Characters with a noble background might have some training in this skill. Those with military service are of course practiced with it; even those who have only been given commands are very familiar with the practice and can issue them as well. Other characters might have learned it as a bureaucratic manager or a tribal leader. In contrast, characters accustomed to working independently could have little aptitude for commanding (or being commanded by) others.
 
 The GM can call on a player to use the Command skill when:
 

@@ -3,7 +3,7 @@ title: "Munitorium Quastor"
 slug: munitorium-quastor
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -30,6 +30,8 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-The Departmento Munitorium is a vast and unforgiving organisation with the relentless task of keeping the Imperium’s armed forces supplied with everything from starship plasmacores to bootlaces and bullets. This, as can be imagined, requires a great deal of unimaginably complex logistical effort and administration. Thus the role of the quastor in this is one of unblinking oversight and ruthless control. Such individuals must also see that harsh discipline and work quotas are rigidly enforced, and remain vigilant for signs of rebellion or malcontent. Regularly targeted by criminals and even cultists who seek to plunder arms and equipment, not to mention by the vengeance of aggrieved labourers and prisoners, quastors have a justified reputation as being dour, humourless and a justly paranoid lot. The quastor’s life is neither safe nor pleasant, but the attention to detail and arbitrary judgment it engenders are of obvious use in a servant of the Holy Ordos. Any quastor inducted into the ranks of the Inquisition is likely to find they have simply swapped one set of familiar dangers for far larger and even more terrible perils.
+The Departmento Munitorium is a vast and unforgiving organisation with the relentless task of keeping the Imperium’s armed forces supplied with everything from starship plasmacores to bootlaces and bullets. This, as can be imagined, requires a great deal of unimaginably complex logistical effort and administration. Thus the role of the quastor in this is one of unblinking oversight and ruthless control. Such individuals must also see that harsh discipline and work quotas are rigidly enforced, and remain vigilant for signs of rebellion or malcontent. Regularly targeted by criminals and even cultists who seek to plunder arms and equipment, not to mention by the vengeance of aggrieved labourers and prisoners, quastors have a justified reputation as being dour, humourless and a justly paranoid lot.
+
+The quastor’s life is neither safe nor pleasant, but the attention to detail and arbitrary judgment it engenders are of obvious use in a servant of the Holy Ordos. Any quastor inducted into the ranks of the Inquisition is likely to find they have simply swapped one set of familiar dangers for far larger and even more terrible perils.
 
 _Source: DH1 The Inquisitor's Handbook, p. 27–28_

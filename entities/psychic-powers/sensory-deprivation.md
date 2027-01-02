@@ -3,7 +3,7 @@ title: "Sensory Deprivation"
 slug: sensory-deprivation
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, telepathy, line-rt]
 sources:
@@ -28,6 +28,8 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Rogue Trader
 
-The psyker has learned how to block the messages of the target’s senses. The psyker makes an Opposed Willpower Test against the target. If he succeeds, the target is struck deaf, blind, and is unable to scent or taste for as long as the psyker maintains the power plus 1d5 rounds. This power can also be used as a crude form of effective ‘invisibility’ allowing the psyker to pass unnoticed to sight or sound. The psyker selects a number of targets equal to his Willpower Bonus and selects which single sense he wishes to suppress. This must be the same sense for each target. Each target must make an Opposed Willpower Test. Those that fail notice nothing out of the ordinary, and the sensory information is successfully masked by the psyker until he stops maintaining the power.
+The psyker has learned how to block the messages of the target’s senses. The psyker makes an Opposed Willpower Test against the target. If he succeeds, the target is struck deaf, blind, and is unable to scent or taste for as long as the psyker maintains the power plus 1d5 rounds.
+
+This power can also be used as a crude form of effective ‘invisibility’ allowing the psyker to pass unnoticed to sight or sound. The psyker selects a number of targets equal to his Willpower Bonus and selects which single sense he wishes to suppress. This must be the same sense for each target. Each target must make an Opposed Willpower Test. Those that fail notice nothing out of the ordinary, and the sensory information is successfully masked by the psyker until he stops maintaining the power.
 
 _Source: RT Core Rulebook, p. 168_

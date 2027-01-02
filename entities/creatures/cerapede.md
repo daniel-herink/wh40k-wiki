@@ -3,7 +3,7 @@ title: "Cerapede"
 slug: cerapede
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -44,6 +44,8 @@ _Source: DH1 The Radical's Handbook, p. 142_
 
 ## Description
 
-Although this creature is an unusual companion, those that can see beyond this animal’s unorthodox appearance find an intelligent and loyal cohort. Living in colonies of 100 or more, the cerapede is an extremely social creature, and adopts an entire group rather than a specific individual when “domesticated.” Many unused to their appearance and behaviour may be alarmed by the cerapede’s need for physical contact and intimacy, but groups who adopt one or more as companions often find their habits greatly endearing. Sightless, they sense their surroundings by vibration and micro-changes in air density. Their great hardiness and armoured exoskeletons make up for their lack of ability to sense objects at a distance. Colonies form armoured mounds that are very difficult for predators to penetrate. This is not to say that they lack offensive weaponry; cerapedes have mandibles that can cut through even modern armour, and they are not afraid to use them in defence of their adopted colony.
+Although this creature is an unusual companion, those that can see beyond this animal’s unorthodox appearance find an intelligent and loyal cohort. Living in colonies of 100 or more, the cerapede is an extremely social creature, and adopts an entire group rather than a specific individual when “domesticated.” Many unused to their appearance and behaviour may be alarmed by the cerapede’s need for physical contact and intimacy, but groups who adopt one or more as companions often find their habits greatly endearing.
+
+Sightless, they sense their surroundings by vibration and micro-changes in air density. Their great hardiness and armoured exoskeletons make up for their lack of ability to sense objects at a distance. Colonies form armoured mounds that are very difficult for predators to penetrate. This is not to say that they lack offensive weaponry; cerapedes have mandibles that can cut through even modern armour, and they are not afraid to use them in defence of their adopted colony.
 
 _Source: DH1 The Radical's Handbook, p. 142_

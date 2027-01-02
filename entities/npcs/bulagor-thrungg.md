@@ -3,7 +3,7 @@ title: "Bulagor Thrungg"
 slug: bulagor-thrungg
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -38,6 +38,8 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 16_
 
 ## Description
 
-Thrungg is a degenerate, libertine, glutton, and coward. He was raised with lots of money and no responsibilities, a situation typical of second sons in Scintilla’s minor noble houses. Thrungg, having worked his way through most mundane vices, is jaded and finds satisfaction only in knowing he is doing something that would outrage any moral-minded Imperial citizen. To this end he has collected some forbidden artefacts, although he does not have the contacts or the cunning to assemble a truly formidable gallery of horrors. Thrungg thinks he is rather more outrageous than he is, and when faced with taking responsibility for his actions he is more likely to soil himself than to laugh in the face of authority. Thrungg’s debased life has left him rather thin and he dresses in the most ridiculous of Hive Sibellus’s cutting-edge fashions. In combat, Thrungg prefers to hide behind something and shoot, relying on his pets to deal with fighting up close. He fights only through desperation, because he is scared of being captured — if taken alive he breaks down and begs for mercy for a moment before the Dei-Phage’s Hand lets go of his body, killing him in the process.
+Thrungg is a degenerate, libertine, glutton, and coward. He was raised with lots of money and no responsibilities, a situation typical of second sons in Scintilla’s minor noble houses. Thrungg, having worked his way through most mundane vices, is jaded and finds satisfaction only in knowing he is doing something that would outrage any moral-minded Imperial citizen. To this end he has collected some forbidden artefacts, although he does not have the contacts or the cunning to assemble a truly formidable gallery of horrors. Thrungg thinks he is rather more outrageous than he is, and when faced with taking responsibility for his actions he is more likely to soil himself than to laugh in the face of authority. Thrungg’s debased life has left him rather thin and he dresses in the most ridiculous of Hive Sibellus’s cutting-edge fashions.
+
+In combat, Thrungg prefers to hide behind something and shoot, relying on his pets to deal with fighting up close. He fights only through desperation, because he is scared of being captured — if taken alive he breaks down and begs for mercy for a moment before the Dei-Phage’s Hand lets go of his body, killing him in the process.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 16_

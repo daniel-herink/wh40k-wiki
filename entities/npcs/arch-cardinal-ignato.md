@@ -3,7 +3,7 @@ title: "Arch-Cardinal Ignato"
 slug: arch-cardinal-ignato
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -43,7 +43,13 @@ _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 66_
 
 ## Description
 
-Ignato is utterly insane, completely unshakeable in the certainty that he is right, and willing to go to any lengths to bring about chaos and destruction in the Calixis Sector. His mania is such that he cares more for seeing his plans come to fruition than the ultimate goal of the Maledictor’s Hand, to see sin and depravity excised from the Calixis Sector. Ignato was a founding member of the Hand and, in tandem with his career as a priest in the Ecclesiarchy, he was charged with the Hand to foster an alliance with the powers of the Warp. The Hand believed that only the Warp had the power to achieve their goals, and Ignato was their ambassador to the Dark Powers. Whether Ignato was mad before he gazed into the abyss, or whether it was his communions with the daemonic that drove him insane, none can say. But by the time he reached the position of Arch-Cardinal, he was consumed by an obsession with bringing carnage on a vast scale to the Calixis Sector, with the assistance of the Warp’s daemonic inhabitants. Perhaps the Dark Gods control him now, whispering in his ear, tempting visions of stars drenched with blood and planets afire with war. Or maybe it is just comforting to think that Ignato’s heinous plan originated not with himself, but through the influence of the Warp. Certainly, knowing that a mere man is capable of what he is doing evokes a very human kind of horror. Acolytes are hindered in this combat by the grasping hands that cover the floor. An Acolyte who wishes to move must first pass a Routine (+20) Strength Test, or be held fast by hands grabbing his feet and ankles. Ignato and any daemons he summons do not suffer from the grasping hands.
+Ignato is utterly insane, completely unshakeable in the certainty that he is right, and willing to go to any lengths to bring about chaos and destruction in the Calixis Sector. His mania is such that he cares more for seeing his plans come to fruition than the ultimate goal of the Maledictor’s Hand, to see sin and depravity excised from the Calixis Sector.
+
+Ignato was a founding member of the Hand and, in tandem with his career as a priest in the Ecclesiarchy, he was charged with the Hand to foster an alliance with the powers of the Warp. The Hand believed that only the Warp had the power to achieve their goals, and Ignato was their ambassador to the Dark Powers. Whether Ignato was mad before he gazed into the abyss, or whether it was his communions with the daemonic that drove him insane, none can say. But by the time he reached the position of Arch-Cardinal, he was consumed by an obsession with bringing carnage on a vast scale to the Calixis Sector, with the assistance of the Warp’s daemonic inhabitants.
+
+Perhaps the Dark Gods control him now, whispering in his ear, tempting visions of stars drenched with blood and planets afire with war. Or maybe it is just comforting to think that Ignato’s heinous plan originated not with himself, but through the influence of the Warp. Certainly, knowing that a mere man is capable of what he is doing evokes a very human kind of horror.
+
+Acolytes are hindered in this combat by the grasping hands that cover the floor. An Acolyte who wishes to move must first pass a Routine (+20) Strength Test, or be held fast by hands grabbing his feet and ankles. Ignato and any daemons he summons do not suffer from the grasping hands.
 
 Ignato is vociferous about his delight at the approaching fate of the Calixis Sector, and sprinkles his attacks with threats, predictions, and gloating:
 

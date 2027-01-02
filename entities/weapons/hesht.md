@@ -3,7 +3,7 @@ title: "Hesht"
 slug: hesht
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:

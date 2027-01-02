@@ -3,7 +3,7 @@ title: "Hereticus Retinue (DH1)"
 slug: hereticus-retinue-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -14,7 +14,9 @@ sources:
 
 ## Description
 
-The Ordo Hereticus often works closely with the Ecclesiarchy in the pursuit of Heretics and Witches. An Inquisitor of the Ordo Hereticus often has favours and personal history with high ranking Ecclesiarchal officials granting them access to clergy and other Acolytes typically in the service of the Imperial Cult. There are some secrets that can only be trusted to those whose faith has been proven and vouched for. Whether acting as a battlefield bodyguards for an Inquisitor or being sent on special missions, the Cell operates as the personal retinue of an Inquisitor of the Ordo Hereticus.
+The Ordo Hereticus often works closely with the Ecclesiarchy in the pursuit of Heretics and Witches. An Inquisitor of the Ordo Hereticus often has favours and personal history with high ranking Ecclesiarchal officials granting them access to clergy and other Acolytes typically in the service of the Imperial Cult. There are some secrets that can only be trusted to those whose faith has been proven and vouched for.
+
+Whether acting as a battlefield bodyguards for an Inquisitor or being sent on special missions, the Cell operates as the personal retinue of an Inquisitor of the Ordo Hereticus.
 
 The Apostates Bane: Trained to battle the enemy within, each member of the Cell gains the Hatred (Heretics) or Hatred (Psykers) talent.
 

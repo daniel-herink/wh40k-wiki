@@ -3,7 +3,7 @@ title: "Speak Not Unto the Alien"
 slug: speak-not-unto-the-alien
 type: trait
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -50,6 +50,8 @@ Same text in: RT Necron Character Guide (6-22-17), p. 31 (fan).
 
 ### Rogue Trader – The Soul Reaver
 
-This creature is a member of an alien species that is viewed with a mixture of fear and loathing by those of other species, and different enough in form and thought as to make any kind of social interaction a greater challenge. This creature suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2. Furthermore, because of their dark reputation, if a Dark Eldar character inflicts suffering on the crew of a vessel to gain Pain Tokens (or for any other reason unjustifiable in the eyes of the crew), the ship’s Morale is reduced by 1 for each incident.
+This creature is a member of an alien species that is viewed with a mixture of fear and loathing by those of other species, and different enough in form and thought as to make any kind of social interaction a greater challenge.
+
+This creature suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2. Furthermore, because of their dark reputation, if a Dark Eldar character inflicts suffering on the crew of a vessel to gain Pain Tokens (or for any other reason unjustifiable in the eyes of the crew), the ship’s Morale is reduced by 1 for each incident.
 
 _Source: RT The Soul Reaver, p. 99_

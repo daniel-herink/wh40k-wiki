@@ -3,7 +3,7 @@ title: "His Will Be Done"
 slug: his-will-be-done
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,7 +28,9 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The psyker’s mind reaches out to the minds of his friends and allies. Emboldened by his indomitable will, they become furious manifestations of the Emperor’s justice. The psyker may select a number of allies, without the Machine or Bestial Traits, equal to his Willpower bonus. Each ally must immediately make a Standard Attack Action (ranged, or melee if adjacent) against a target of the psyker’s choice. Each individual affected still takes a full turn during his next turn.
+The psyker’s mind reaches out to the minds of his friends and allies. Emboldened by his indomitable will, they become furious manifestations of the Emperor’s justice.
+
+The psyker may select a number of allies, without the Machine or Bestial Traits, equal to his Willpower bonus. Each ally must immediately make a Standard Attack Action (ranged, or melee if adjacent) against a target of the psyker’s choice. Each individual affected still takes a full turn during his next turn.
 
 Overbleed: For every 4 points by which the psyker exceeds the threshold, he may select one additional ally.
 

@@ -3,7 +3,7 @@ title: "Vectori-Strain Broodlord"
 slug: vectori-strain-broodlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -53,6 +53,8 @@ _Source: DW Ark of Lost Souls, p. 133_
 
 ## Description
 
-The circumstances that lead to a Broodlord coming into being are still a relative unknown to the Ordo Xenos, but speculation and theories abound on the subject. In the case of those found aboard Mortis Thule, it has been theorised that exposure to the energies of the Warp and isolation from the Hive Mind has somehow culminated in the creation of an “alpha” Genestealer, a creature of terrible majesty and dreadful might that exists at the heart of the collective brood-mind shared by any given group of Genestealers. Whatever the truth of their origins, Vectori Broodlords are terrifying creatures. Connected psychically to an instinctive network of hunters, they lie in wait while their lesser brood herd unwitting prey into traps and ambushes orchestrated by a being of vicious cunning and inhuman intellect. When they choose to act directly, there are few combatants who can endure their onslaught.
+The circumstances that lead to a Broodlord coming into being are still a relative unknown to the Ordo Xenos, but speculation and theories abound on the subject. In the case of those found aboard Mortis Thule, it has been theorised that exposure to the energies of the Warp and isolation from the Hive Mind has somehow culminated in the creation of an “alpha” Genestealer, a creature of terrible majesty and dreadful might that exists at the heart of the collective brood-mind shared by any given group of Genestealers.
+
+Whatever the truth of their origins, Vectori Broodlords are terrifying creatures. Connected psychically to an instinctive network of hunters, they lie in wait while their lesser brood herd unwitting prey into traps and ambushes orchestrated by a being of vicious cunning and inhuman intellect. When they choose to act directly, there are few combatants who can endure their onslaught.
 
 _Source: DW Ark of Lost Souls, p. 133_

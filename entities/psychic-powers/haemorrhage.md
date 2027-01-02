@@ -3,7 +3,7 @@ title: "Haemorrhage"
 slug: haemorrhage
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-Bypassing exterior defences, the psyker reaches his mind out into the body of his adversary, using the writhing power of the Warp to set a fire deep within his victim’s flesh. Boiling blood begins bursting from every pore as the target’s body tears itself apart from the inside. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it suffers Energy Damage equal to the psyker’s Psy Rating plus one additional Damage per Degree of Failure on its Toughness Test; this Damage ignores Toughness Bonus and Armour. If this Damage successfully kills the target, the psyker may immediately recast this Psychic Power as a Free Action on any legal target within 5 metres of the original target.
+Bypassing exterior defences, the psyker reaches his mind out into the body of his adversary, using the writhing power of the Warp to set a fire deep within his victim’s flesh. Boiling blood begins bursting from every pore as the target’s body tears itself apart from the inside.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it suffers Energy Damage equal to the psyker’s Psy Rating plus one additional Damage per Degree of Failure on its Toughness Test; this Damage ignores Toughness Bonus and Armour. If this Damage successfully kills the target, the psyker may immediately recast this Psychic Power as a Free Action on any legal target within 5 metres of the original target.
 
 _Source: OW Core Rulebook, p. 232_
 

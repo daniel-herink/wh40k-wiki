@@ -3,7 +3,7 @@ title: "Psychic Familiars"
 slug: psychic-familiars
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-rules, line-rt]
 sources:
@@ -20,15 +20,29 @@ The Imperium makes use of domesticated animals for a variety of purposes. Grox a
 
 ## Familiars in the Koronus Expanse
 
-There are few rules governing the manner of creatures that a Rogue Trader in the Koronus Expanse might keep aboard his vessel. As such, a wide variety of strange and exotic Familiars exist within the Koronus Expanse, created as they are by hereteks, scavenged by reclaimators, or purchased from non-Imperial and even xenos sources. Markets for the purchase of Psychic Familiars are not the best publicised of establishments, but there are some reputable traders in Port Wander who traffic in exotic beasts. Even as close to the light of civilisation as Footfall, strange creatures imbued with psionic resonance may be bartered for, and once a Rogue Trader is further afield he may discover a bizarre menagerie of creatures. Rumours abound of the strange creations of the Priest-Kings of Vaporius, the soulhounds of Iocanthos, and the totem-dolls that are sometimes traded by the cunning Stryxis.
+There are few rules governing the manner of creatures that a Rogue Trader in the Koronus Expanse might keep aboard his vessel. As such, a wide variety of strange and exotic Familiars exist within the Koronus Expanse, created as they are by hereteks, scavenged by reclaimators, or purchased from non-Imperial and even xenos sources.
+
+Markets for the purchase of Psychic Familiars are not the best publicised of establishments, but there are some reputable traders in Port Wander who traffic in exotic beasts. Even as close to the light of civilisation as Footfall, strange creatures imbued with psionic resonance may be bartered for, and once a Rogue Trader is further afield he may discover a bizarre menagerie of creatures. Rumours abound of the strange creations of the Priest-Kings of Vaporius, the soulhounds of Iocanthos, and the totem-dolls that are sometimes traded by the cunning Stryxis.
 
 ## Controlling Familiars
 
-Familiars are generally treated in the same way as player characters, but due to their nature as servile creatures there are some exceptions. Psychic Familiars are normally controlled by their master via complex psy-receptive circuitry known as a “psyber lure,” which is implanted in both master and Familiar. With this particular method of command, the master is able to perceive everything that the Familiar does and can remain in control of it even over large distances. Commands must be issued in order for the Familiar to perform specific tasks. These are generally made up of single words or a short sentence by the controlling character (although it can also be done in an instant by a mind-impulse with the psyber-lure, provided the Familiar is equipped for use with such a device). Issuing a command is a Free Action. At the GM’s discretion, a Familiar may have to succeed on an Intelligence Test to carry out a complicated order. The range at which a Familiar can follow mental orders is equal to its master’s Willpower Bonus in kilometres, but this may be adversely influenced by local conditions, again at the GM’s discretion. If the Familiar’s master comes under attack, the Familiar will automatically move to his defence, attacking the assailant until it receives instructions otherwise, or the assailant is vanquished. Upon completing a task, a Familiar will return to its master’s side unless it has received prior orders.
+Familiars are generally treated in the same way as player characters, but due to their nature as servile creatures there are some exceptions. Psychic Familiars are normally controlled by their master via complex psy-receptive circuitry known as a “psyber lure,” which is implanted in both master and Familiar. With this particular method of command, the master is able to perceive everything that the Familiar does and can remain in control of it even over large distances.
+
+Commands must be issued in order for the Familiar to perform specific tasks. These are generally made up of single words or a short sentence by the controlling character (although it can also be done in an instant by a mind-impulse with the psyber-lure, provided the Familiar is equipped for use with such a device). Issuing a command is a Free Action. At the GM’s discretion, a Familiar may have to succeed on an Intelligence Test to carry out a complicated order. The range at which a Familiar can follow mental orders is equal to its master’s Willpower Bonus in kilometres, but this may be adversely influenced by local conditions, again at the GM’s discretion.
+
+If the Familiar’s master comes under attack, the Familiar will automatically move to his defence, attacking the assailant until it receives instructions otherwise, or the assailant is vanquished. Upon completing a task, a Familiar will return to its master’s side unless it has received prior orders.
 
 ### Linked Minds
 
-Due to the nature of the psyber-lure, anything that the Familiar detects, its master also notices, and vice-versa. This awareness may be imprecise, however, depending on the circumstances and the Familiar itself—a Familiar with particularly poor senses might not be able to reveal the identity of a person it sees, merely making its master aware of a person’s presence. Should a Familiar be subjected to any effect that inflicts Insanity or Corruption Points (except for the Sin-Eater Psychic Feature), its master must make a Challenging (+0) Willpower Test or gain the same number of Insanity or Corruption Points. This is because whilst the Familiar may not be in direct contact with its master, the psyber-lure is a strong neural link that taps directly into the mind of both creature and master. If a Familiar receives more than 10 Insanity or Corruption points, it should be removed from the game as with the recommendation for NPCs. In the event of a Familiar’s death, its master must make a Challenging (+0) Willpower Test. If he fails this Test, the character is [Stunned](../rules/injury-and-healing.md#stunned-rt) for one Round and receives 1 Insanity point as psychic feedback momentarily overloads the psyber-lure with a psychic death scream. In the event of its master’s death, a Familiar attacks the cause of its master’s demise until it is destroyed or restrained and sedated. It is possible to change the master of a particular Familiar with some minor neural surgery (although those facilities may not always be available). Until a Familiar is allotted a new master, it acts as normal for its species. An Explorer cannot usually be bound to more than one Familiar at a time, and can never gain the benefits of the abilities of more than one Familiar at a time. Explorers with the [Untouchable](../traits/untouchable.md) Trait cannot use Familiars.
+Due to the nature of the psyber-lure, anything that the Familiar detects, its master also notices, and vice-versa. This awareness may be imprecise, however, depending on the circumstances and the Familiar itself—a Familiar with particularly poor senses might not be able to reveal the identity of a person it sees, merely making its master aware of a person’s presence.
+
+Should a Familiar be subjected to any effect that inflicts Insanity or Corruption Points (except for the Sin-Eater Psychic Feature), its master must make a Challenging (+0) Willpower Test or gain the same number of Insanity or Corruption Points. This is because whilst the Familiar may not be in direct contact with its master, the psyber-lure is a strong neural link that taps directly into the mind of both creature and master. If a Familiar receives more than 10 Insanity or Corruption points, it should be removed from the game as with the recommendation for NPCs.
+
+In the event of a Familiar’s death, its master must make a Challenging (+0) Willpower Test. If he fails this Test, the character is [Stunned](../rules/injury-and-healing.md#stunned-rt) for one Round and receives 1 Insanity point as psychic feedback momentarily overloads the psyber-lure with a psychic death scream. In the event of its master’s death, a Familiar attacks the cause of its master’s demise until it is destroyed or restrained and sedated. It is possible to change the master of a particular Familiar with some minor neural surgery (although those facilities may not always be available). Until a Familiar is allotted a new master, it acts as normal for its species.
+
+An Explorer cannot usually be bound to more than one Familiar at a time, and can never gain the benefits of the abilities of more than one Familiar at a time.
+
+Explorers with the [Untouchable](../traits/untouchable.md) Trait cannot use Familiars.
 
 ### Familiars and Psykers
 
@@ -112,7 +126,11 @@ Unusually-sized rodents, loyal canids, sinister golden monkeys—these are just 
 
 #### Other Creatures
 
-There are several little-understood but oft-followed methods for creating a Familiar, involving a series of strange technorites. These can be applied to many different creatures, from the ravenous Squig to the elegant Gyrnix. Because of this, the practitioners of these strange arts usually only use small, nonsapient creatures, but it is ultimately up to the GM to decide which creatures are eligible to become Familiars. In order to modify something for use as a Psychic Familiar, the base creature must normally not have a size greater than Scrawny and must have the [Bestial](../traits/bestial.md) Trait (exceptions can be made, of course, at the Game Master’s discretion). There are certain traits that a creature gains when converted into a Psychic Familiar. It gains +1 Wound and increase its Intelligence and Willpower Characteristics by +5. These bonuses are already included in the Familiar templates and example Familiars listed in this volume.
+There are several little-understood but oft-followed methods for creating a Familiar, involving a series of strange technorites. These can be applied to many different creatures, from the ravenous Squig to the elegant Gyrnix. Because of this, the practitioners of these strange arts usually only use small, nonsapient creatures, but it is ultimately up to the GM to decide which creatures are eligible to become Familiars.
+
+In order to modify something for use as a Psychic Familiar, the base creature must normally not have a size greater than Scrawny and must have the [Bestial](../traits/bestial.md) Trait (exceptions can be made, of course, at the Game Master’s discretion).
+
+There are certain traits that a creature gains when converted into a Psychic Familiar. It gains +1 Wound and increase its Intelligence and Willpower Characteristics by +5. These bonuses are already included in the Familiar templates and example Familiars listed in this volume.
 
 ### Availability
 

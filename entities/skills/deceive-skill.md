@@ -3,7 +3,7 @@ title: "Deceive"
 slug: deceive-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -66,11 +66,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 230_
 
 ## Rogue Trader
 
-The Deceive skill enables the Explorer to mislead others as to his true intent. Any time he tells a lie, reveal only part of the truth or spin information to his advantage with the intent to mislead someone, the character must make a Deceive Test. He need not make a Deceive Test for every lie, but only when that deception would change someone’s mind, opinion, or actions. Deceive is always an Opposed Test, using your Deceive Skill against the opponent’s Scrutiny. A Deceive Test affects a number of targets equal to the Explorer’s Fellowship Bonus. The targets must be able to see and hear him clearly, either in person or via vox- or pictcaster. They must also speak a common language.
+The Deceive skill enables the Explorer to mislead others as to his true intent. Any time he tells a lie, reveal only part of the truth or spin information to his advantage with the intent to mislead someone, the character must make a Deceive Test. He need not make a Deceive Test for every lie, but only when that deception would change someone’s mind, opinion, or actions. Deceive is always an Opposed Test, using your Deceive Skill against the opponent’s Scrutiny.
+
+A Deceive Test affects a number of targets equal to the Explorer’s Fellowship Bonus. The targets must be able to see and hear him clearly, either in person or via vox- or pictcaster. They must also speak a common language.
 
 ### Con (RT)
 
-The ship’s master or officers can use deception to temporarily increase the crew’s morale during combat by plying them with exaggerated battle reports or idle suppositions concerning what Ork Freebooters do to prisoners. Outside of combat, the Explorer can use this skill to reduce the effect of long warp passages on the crew’s morale. Each failure imposes a cumulative –10 penalty upon subsequent attempts, as character’s audience becomes wise to the deceptions (See page 293).
+The ship’s master or officers can use deception to temporarily increase the crew’s morale during combat by plying them with exaggerated battle reports or idle suppositions concerning what Ork Freebooters do to prisoners.
+
+Outside of combat, the Explorer can use this skill to reduce the effect of long warp passages on the crew’s morale. Each failure imposes a cumulative –10 penalty upon subsequent attempts, as character’s audience becomes wise to the deceptions (See page 293).
 
 _Source: RT Core Rulebook, p. 81_
 
@@ -82,7 +86,11 @@ _Source: DW Core Rulebook, p. 98_
 
 ## Black Crusade
 
-Deceive is the art of lying or fooling others into believing something which is not true. A character skilled in Deceive is adept at convincing others of falsehoods, hiding their true intent from those around them or concealing some of the truth. Deceive can also be used to create a disguise, given the proper time and materials, which can be used to either hide their own appearance or even impersonate the appearance of another. When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed Test (see page 91). Deceive opposes and is opposed by Awareness. The GM may call players to use the Deceive Skill when:
+Deceive is the art of lying or fooling others into believing something which is not true. A character skilled in Deceive is adept at convincing others of falsehoods, hiding their true intent from those around them or concealing some of the truth. Deceive can also be used to create a disguise, given the proper time and materials, which can be used to either hide their own appearance or even impersonate the appearance of another.
+
+When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed Test (see page 91). Deceive opposes and is opposed by Awareness.
+
+The GM may call players to use the Deceive Skill when:
 
 - They want to tell a convincing lie.
 - They wish to distract someone with rambling nonsense.
@@ -108,7 +116,11 @@ _Source: BC Core Rulebook, p. 100_
 
 ## Only War
 
-The Deceive Skill is the art of lying or fooling others into believing something which is not true. A character with this Skill is adept at convincing others of falsehoods, hiding their true intent from those around them, or concealing some of the truth. The Deceive Skill can also be used to create a disguise, given the proper time and materials, which can be used to either hide their own appearance or even impersonate the appearance of another. When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed Test (see page 31). Deceive opposes, and is opposed by, Scrutiny. The GM can call a player to use the Deceive Skill when:
+The Deceive Skill is the art of lying or fooling others into believing something which is not true. A character with this Skill is adept at convincing others of falsehoods, hiding their true intent from those around them, or concealing some of the truth. The Deceive Skill can also be used to create a disguise, given the proper time and materials, which can be used to either hide their own appearance or even impersonate the appearance of another.
+
+When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed Test (see page 31). Deceive opposes, and is opposed by, Scrutiny.
+
+The GM can call a player to use the Deceive Skill when:
 
 - He wants to tell a convincing lie.
 - He wishes to distract someone with rambling nonsense.
@@ -136,7 +148,11 @@ _Source: OW Core Rulebook, p. 121–122_
 
 Acolytes often need to mislead those around them, as the Inquisition’s cause involves secrets that could shatter the minds of unprepared innocents. Perpetrators are seldom cooperative, unless they believe that there might be some reward for their service. No matter the motive or the target, all of these untruths are spoken in the service of the Emperor.
 
-Deceive measures a character’s aptitude for fooling others into believing something that is not true. All who serve an Inquisitor must have some ability in this field, but some become far more specialised in their deceptions. Of course, a Deceive test is only required if the acting character believes he is lying. Relating inaccurate information that the Acolyte believes is true uses the appropriate skill for the situation. When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed test (see page 24). Deceive opposes, and is opposed by, Scrutiny. The GM can call on a player to use the Deceive skill when:
+Deceive measures a character’s aptitude for fooling others into believing something that is not true. All who serve an Inquisitor must have some ability in this field, but some become far more specialised in their deceptions. Of course, a Deceive test is only required if the acting character believes he is lying. Relating inaccurate information that the Acolyte believes is true uses the appropriate skill for the situation.
+
+When Deceive is used against an opponent (such as to convince someone of a lie or fool them with a disguise) it is always an Opposed test (see page 24). Deceive opposes, and is opposed by, Scrutiny.
+
+The GM can call on a player to use the Deceive skill when:
 
 - He wants to tell a convincing lie.
 - He wishes to distract someone with rambling nonsense.

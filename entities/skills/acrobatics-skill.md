@@ -3,7 +3,7 @@ title: "Acrobatics"
 slug: acrobatics-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -108,7 +108,9 @@ Acrobatics covers feats of agile movement, graceful motion, and mastery of balan
 
 ### Contortionist (BC)
 
-A character can use his Acrobatics Skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action a character may make an Acrobatics Skill Test to free themselves from bonds, such as rope, manacles or the like. This test may only be attempted once to escape restraints; if he fails to free themselves the first time then he is simply too tightly bound and unable to contort his way free. The GM may modify this test depending on the quality of the bonds the character is trying to escape from. Characters may also use Acrobatics to escape from a grapple (see page 243) by using their Acrobatics Skill instead of their Agility or Strength when grappling.
+A character can use his Acrobatics Skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action a character may make an Acrobatics Skill Test to free themselves from bonds, such as rope, manacles or the like. This test may only be attempted once to escape restraints; if he fails to free themselves the first time then he is simply too tightly bound and unable to contort his way free. The GM may modify this test depending on the quality of the bonds the character is trying to escape from.
+
+Characters may also use Acrobatics to escape from a grapple (see page 243) by using their Acrobatics Skill instead of their Agility or Strength when grappling.
 
 ### Manoeuvring (BC)
 
@@ -144,7 +146,9 @@ The GM can call on a player to use the Acrobatics Skill when:
 
 ### Contortionist (OW)
 
-A character can use his Acrobatics Skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action, a character may make an Acrobatics Skill Test to free himself from bonds, such as rope, manacles, or the like. This Test can only be attempted once to escape restraints; if the character fails to free himself the first time, then he is simply too tightly bound and unable to contort his way free. The GM can modify this Test depending on the quality of the bonds the character is trying to escape. Characters may also use Acrobatics to escape from a grapple (see page 251) by using their Acrobatics Skill instead of their Agility or Strength when grappling.
+A character can use his Acrobatics Skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action, a character may make an Acrobatics Skill Test to free himself from bonds, such as rope, manacles, or the like. This Test can only be attempted once to escape restraints; if the character fails to free himself the first time, then he is simply too tightly bound and unable to contort his way free. The GM can modify this Test depending on the quality of the bonds the character is trying to escape.
+
+Characters may also use Acrobatics to escape from a grapple (see page 251) by using their Acrobatics Skill instead of their Agility or Strength when grappling.
 
 ### Manoeuvring (OW)
 
@@ -170,7 +174,11 @@ _Source: OW Core Rulebook, p. 117_
 
 ## Dark Heresy (2nd ed.)
 
-Acrobatics covers feats of agile movement, graceful motion, and mastery of balance and form. With this skill, characters can leap nimbly across gaping chasms, maintain their balance on a pitching ship deck, or fall gracefully to the ground without snapping their limbs. In combat, an accomplished acrobat can somersault, flip, or cartwheel away from foes, twisting his body out of reach of his enemy or slipping past foes in a blur of motion. Often, characters develop a knack for Acrobatics as part of their training in another field. A courier or thief might learn these knacks as part of travel through densely populated areas. Gladiators, survivalists, and dancers need to be able to perform acrobatic motions as part of their daily routines. Even a Tech-Adept accustomed to working in particularly confined quarters devotes his daily flesh-exhortations to improving flexibility, so that he might more effectively work within narrow ductwork. The GM can call on a player to use the Acrobatics skill when:
+Acrobatics covers feats of agile movement, graceful motion, and mastery of balance and form. With this skill, characters can leap nimbly across gaping chasms, maintain their balance on a pitching ship deck, or fall gracefully to the ground without snapping their limbs. In combat, an accomplished acrobat can somersault, flip, or cartwheel away from foes, twisting his body out of reach of his enemy or slipping past foes in a blur of motion.
+
+Often, characters develop a knack for Acrobatics as part of their training in another field. A courier or thief might learn these knacks as part of travel through densely populated areas. Gladiators, survivalists, and dancers need to be able to perform acrobatic motions as part of their daily routines. Even a Tech-Adept accustomed to working in particularly confined quarters devotes his daily flesh-exhortations to improving flexibility, so that he might more effectively work within narrow ductwork.
+
+The GM can call on a player to use the Acrobatics skill when:
 
 - He must keep his balance or avoid falling in unstable ground.
 - He wishes to jump down from a height and land well.
@@ -178,7 +186,9 @@ Acrobatics covers feats of agile movement, graceful motion, and mastery of balan
 
 ### Contortionist (DH2)
 
-A character can use his Acrobatics skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action, a character may make an Acrobatics skill test to free himself from bonds, such as rope, manacles, or the like. This test can only be attempted once to escape restraints; if the character fails to free himself the first time, then he is simply too tightly bound and unable to contort his way free. The GM can modify this test depending on the quality of the bonds in this situation. Characters may also use Acrobatics to escape from a grapple (see page 221) by using their Acrobatics skill instead of their Agility or Strength when grappling.
+A character can use his Acrobatics skill to escape from bonds or the grip of a foe by twisting and turning his body. As a Full Action, a character may make an Acrobatics skill test to free himself from bonds, such as rope, manacles, or the like. This test can only be attempted once to escape restraints; if the character fails to free himself the first time, then he is simply too tightly bound and unable to contort his way free. The GM can modify this test depending on the quality of the bonds in this situation.
+
+Characters may also use Acrobatics to escape from a grapple (see page 221) by using their Acrobatics skill instead of their Agility or Strength when grappling.
 
 ### Manoeuvring (DH2)
 

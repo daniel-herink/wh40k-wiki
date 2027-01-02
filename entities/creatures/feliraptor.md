@@ -3,7 +3,7 @@ title: "Feliraptor"
 slug: feliraptor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -47,6 +47,8 @@ _Source: DH1 The Radical's Handbook, p. 142_
 
 ## Description
 
-Very difficult to capture, let alone adapt to a saddle, these massive felines are both rare and much sought after in the noble houses of Calixis. Adapted to cold environs, feliraptors have four main, motive limbs and two much smaller limbs high on their chest. Their oversized, furred paws have large retractable claws, and a razor-sharp set of teeth line their jaws, making them fearsome predators in the wild. Their fur tends toward light dappled greys, with rare darker colourations fetching top prices at beast moots. They tend to bond with a single individual at a time, and can be quite hostile to others, even after relatively long associations. Despite their impressive resistance to injury, they are not long-distance mounts, and can fatigue easily if pressed into this role.
+Very difficult to capture, let alone adapt to a saddle, these massive felines are both rare and much sought after in the noble houses of Calixis. Adapted to cold environs, feliraptors have four main, motive limbs and two much smaller limbs high on their chest. Their oversized, furred paws have large retractable claws, and a razor-sharp set of teeth line their jaws, making them fearsome predators in the wild. Their fur tends toward light dappled greys, with rare darker colourations fetching top prices at beast moots.
+
+They tend to bond with a single individual at a time, and can be quite hostile to others, even after relatively long associations. Despite their impressive resistance to injury, they are not long-distance mounts, and can fatigue easily if pressed into this role.
 
 _Source: DH1 The Radical's Handbook, p. 142_

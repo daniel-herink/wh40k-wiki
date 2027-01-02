@@ -3,7 +3,7 @@ title: "Ship’s Bridges"
 slug: ships-bridges
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -150,6 +150,8 @@ _Source: RT Battlefleet Koronus, p. 33_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | Transports | 1 | 1 | – |
 
-This bridge is designed to appear like that of any normal, lubberly handled commerce vessel’s, while at the same time containing advanced sensors, hidden compartments and complex cryptographic realspace communication voxers designed to converse with a multitude of disreputable crime syndicates and other nefarious organisations. Shady Business: When working towards a Criminal objective, the Explorers earn an additional 50 Achievement points towards completing that objective.
+This bridge is designed to appear like that of any normal, lubberly handled commerce vessel’s, while at the same time containing advanced sensors, hidden compartments and complex cryptographic realspace communication voxers designed to converse with a multitude of disreputable crime syndicates and other nefarious organisations.
+
+Shady Business: When working towards a Criminal objective, the Explorers earn an additional 50 Achievement points towards completing that objective.
 
 _Source: RT Hostile Acquisitions, p. 71_

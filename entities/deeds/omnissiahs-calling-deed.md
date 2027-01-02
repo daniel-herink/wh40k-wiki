@@ -3,7 +3,7 @@ title: "Omnissiah’s Calling"
 slug: omnissiahs-calling-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -34,7 +34,9 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 ## Background
 
-Due to ancient pacts between the Adeptus Mechanicus and Adeptus Astartes, Space Marines with the talents for technology are allowed to train on Mars with the Priesthood of the Omnissiah. It is a long journey and upon returning to their Chapter after years of training, a Techmarine is never viewed the same again by his peers. While on Mars, the Battle-Brother is taught how to work with the Machine Spirits and commune with the Omnissiah. This shift from his primary role as a warrior from his Chapter to a priest of the Machine God places the Techmarine in a strange place between two worlds, not truly belonging to either. The Techmarine is, however, the sole mechanism by which the Space Marines are able to wage war. Without their knowledge, they would be unable to manufacture their power armour they wear, the Rhinos they ride to battle, or the bolt shells they fire. Without the presence of the Techmarines, a Chapter ceases to be able to fight.
+Due to ancient pacts between the Adeptus Mechanicus and Adeptus Astartes, Space Marines with the talents for technology are allowed to train on Mars with the Priesthood of the Omnissiah. It is a long journey and upon returning to their Chapter after years of training, a Techmarine is never viewed the same again by his peers.
+
+While on Mars, the Battle-Brother is taught how to work with the Machine Spirits and commune with the Omnissiah. This shift from his primary role as a warrior from his Chapter to a priest of the Machine God places the Techmarine in a strange place between two worlds, not truly belonging to either. The Techmarine is, however, the sole mechanism by which the Space Marines are able to wage war. Without their knowledge, they would be unable to manufacture their power armour they wear, the Rhinos they ride to battle, or the bolt shells they fire. Without the presence of the Techmarines, a Chapter ceases to be able to fight.
 
 _Source: DW Rites of Battle, p. 86_
 

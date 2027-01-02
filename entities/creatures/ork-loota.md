@@ -3,7 +3,7 @@ title: "Ork Loota"
 slug: ork-loota
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, ow]
 tags: [creature, orks, line-dw, line-ow]
 sources:
@@ -58,7 +58,9 @@ _Source: DW Ark of Lost Souls, p. 122_
 
 ### Description
 
-In such a technology-rich environment as a Space Hulk, it should come as little surprise that the Ork sub-caste known as “Lootas” would be commonplace. Through barter and brute force, Lootas obtain the largest, most powerful Ork-portable firearms possible, and revel in the noise and devastation they can inflict. Lootas tend to operate singly or in small groups, the wealth and prestige demonstrated by their massive guns making them paranoid of other Orks’ intentions.
+In such a technology-rich environment as a Space Hulk, it should come as little surprise that the Ork sub-caste known as “Lootas” would be commonplace. Through barter and brute force, Lootas obtain the largest, most powerful Ork-portable firearms possible, and revel in the noise and devastation they can inflict.
+
+Lootas tend to operate singly or in small groups, the wealth and prestige demonstrated by their massive guns making them paranoid of other Orks’ intentions.
 
 _Source: DW Ark of Lost Souls, p. 122_
 
@@ -108,7 +110,9 @@ Lootas are irrepressible scavengers and thieves, accumulating as much gear as th
 
 #### More Dakka!
 
-GMs who desire an additional level of unpredictably can use the following additional rules for deffguns. Before making an Attack roll with a deffgun, roll on Table 4–1: Deffgun Qualities to determine what Quality the deffgun gains for that Attack. Obviously, these rules could add a considerable number of extra dice rolls to a prolonged combat, so Game Masters might find it more expedient to roll only at the beginning of combat, after a certain number of Rounds have elapsed, or whenever the deffguns are reloaded.
+GMs who desire an additional level of unpredictably can use the following additional rules for deffguns.
+
+Before making an Attack roll with a deffgun, roll on Table 4–1: Deffgun Qualities to determine what Quality the deffgun gains for that Attack. Obviously, these rules could add a considerable number of extra dice rolls to a prolonged combat, so Game Masters might find it more expedient to roll only at the beginning of combat, after a certain number of Rounds have elapsed, or whenever the deffguns are reloaded.
 
 1d10 Weapon Quality 1 Primitive (8) 2 Blast (3) 3 Concussive (2) 4 Flame 5 Shocking 6 Overheats 7 Recharge 8 Snare (3) 9 Smoke (8) 10 Melta
 

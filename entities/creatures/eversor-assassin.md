@@ -3,7 +3,7 @@ title: "Eversor Assassin"
 slug: eversor-assassin
 type: creature
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
@@ -81,7 +81,13 @@ _Source: DH1 Ascension, p. 199_
 
 ### Description
 
-The Officio Assassinorum maintains several Temples of assassins, each specialising in a different art of dealing death. The Vindicare Temple, for example, specialises in more traditional assassinations, such as the sudden shock of an unseen sniper’s bullet. On the other hand, the shapeshifting agents of the Callidus Temple train in infiltrating the organisations of the enemy, disrupting their tactics and guiding them to ruin, before decapitating their leadership with an unexpected strike. However, even amongst them, the Eversor Temple stands apart. There is nothing subtle or secretive about an Eversor Assassin. In fact, they often represent the antithesis of how an assassin normally operates. Each Eversor is a highly trained, mind-wiped killing machine, trained to kill as quickly and brutally as possible. The assassins themselves have been mindprogrammed to the point where there is nothing human left in them; they are simply berserker killers. They must be stowed in cryo-tubes between missions, because they are just as likely to slay allies as enemies. Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical organisations and leave nothing but terror in their wake. Though they have the ability of great stealth, they do not eliminate their targets with any subtlety. With power-sword, neuro-gauntlet, Executor pistol, combat drugs, and melta-bombs, they dispatch their targets in the most horrific and destructive way possible. Even if they are slain, their bodies explode in a wash of bio-toxins and acids, eliminating everyone nearby. Though Eversor Assassins are normally used against the Imperium’s enemies, certain members of the Inquisition have dispatched them against their fellows whom they suspect have gone rogue. The Eversor is perfect for such dark deeds; it is as unquestioning in its orders as it is frighteningly competent.
+The Officio Assassinorum maintains several Temples of assassins, each specialising in a different art of dealing death. The Vindicare Temple, for example, specialises in more traditional assassinations, such as the sudden shock of an unseen sniper’s bullet. On the other hand, the shapeshifting agents of the Callidus Temple train in infiltrating the organisations of the enemy, disrupting their tactics and guiding them to ruin, before decapitating their leadership with an unexpected strike. However, even amongst them, the Eversor Temple stands apart.
+
+There is nothing subtle or secretive about an Eversor Assassin. In fact, they often represent the antithesis of how an assassin normally operates. Each Eversor is a highly trained, mind-wiped killing machine, trained to kill as quickly and brutally as possible. The assassins themselves have been mindprogrammed to the point where there is nothing human left in them; they are simply berserker killers. They must be stowed in cryo-tubes between missions, because they are just as likely to slay allies as enemies.
+
+Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical organisations and leave nothing but terror in their wake. Though they have the ability of great stealth, they do not eliminate their targets with any subtlety. With power-sword, neuro-gauntlet, Executor pistol, combat drugs, and melta-bombs, they dispatch their targets in the most horrific and destructive way possible. Even if they are slain, their bodies explode in a wash of bio-toxins and acids, eliminating everyone nearby.
+
+Though Eversor Assassins are normally used against the Imperium’s enemies, certain members of the Inquisition have dispatched them against their fellows whom they suspect have gone rogue. The Eversor is perfect for such dark deeds; it is as unquestioning in its orders as it is frighteningly competent.
 
 _Source: DH1 Ascension, p. 199–200_
 

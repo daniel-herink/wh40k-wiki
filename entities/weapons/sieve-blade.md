@@ -3,7 +3,7 @@ title: "Sieve Blade"
 slug: sieve-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -23,6 +23,8 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.)
 
-Original examples of this weapon were made from the hollow, spiky fronds of the spindlethorn plant, where it would be loaded with the venomous sap of the same plant for use against predators. While some “purists” insist on a weapon grown in the old ways, similar examples constructed from modern materials have become popular with a number of cults and Assassinorum operatives. The flat sides of the blade have hundreds of tiny holes, allowing the substance inside to spread into any wound it causes. Any hit with a Spindlethorn Sieve Blade that causes at least one Wound will also “inject” a dose of whatever substance its owner has placed in the hollow. However, due to the indiscriminate nature of its delivery system, a dose is expended out of the blade on any hit, not only the attack that inflicts Wounds.
+Original examples of this weapon were made from the hollow, spiky fronds of the spindlethorn plant, where it would be loaded with the venomous sap of the same plant for use against predators. While some “purists” insist on a weapon grown in the old ways, similar examples constructed from modern materials have become popular with a number of cults and Assassinorum operatives. The flat sides of the blade have hundreds of tiny holes, allowing the substance inside to spread into any wound it causes.
+
+Any hit with a Spindlethorn Sieve Blade that causes at least one Wound will also “inject” a dose of whatever substance its owner has placed in the hollow. However, due to the indiscriminate nature of its delivery system, a dose is expended out of the blade on any hit, not only the attack that inflicts Wounds.
 
 _Source: DH1 The Radical's Handbook, p. 153 (described under “Spindlethorn Sieve Blade”)_

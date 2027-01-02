@@ -3,7 +3,7 @@ title: "Rak\u2019Gol Techno-Shaman"
 slug: rakgol-techno-shaman
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, rakgol, line-rt]
 sources:
@@ -56,10 +56,18 @@ _Source: RT The Navis Primer, p. 134_
 
 –Sgt. Voran, speaking to his squad moments before leaping out a void-lock unshielded
 
-An encounter with the Rak’Gol is an encounter with nightmares brought to waking life. A trio of hunters in a remote cave system or hundreds of the beasts crewing a voidship—either spells horrifying, panic-filled doom for the unfortunates who the Rak’Gol have marked for death. It is a rare event to stumble into a chance meeting with members of the Rak’Gol race. They do not talk to other races or trade with them. They hunt them. They harvest them for their technology and their knowledge. Other races are used to sharpen the murderous skills of the Rak’Gol, to enhance their capabilities, and to lead them ever closer to caches of Yu’Vath artefacts. In short, a confrontation with the Rak’Gol means that their prey has something the creatures want, and terror, fear, and savage destruction can help the hunters get it.
+An encounter with the Rak’Gol is an encounter with nightmares brought to waking life. A trio of hunters in a remote cave system or hundreds of the beasts crewing a voidship—either spells horrifying, panic-filled doom for the unfortunates who the Rak’Gol have marked for death.
+
+It is a rare event to stumble into a chance meeting with members of the Rak’Gol race. They do not talk to other races or trade with them. They hunt them. They harvest them for their technology and their knowledge. Other races are used to sharpen the murderous skills of the Rak’Gol, to enhance their capabilities, and to lead them ever closer to caches of Yu’Vath artefacts. In short, a confrontation with the Rak’Gol means that their prey has something the creatures want, and terror, fear, and savage destruction can help the hunters get it.
 
 ### Techno-Shamans
 
-Rak’Gol hunting parties, and by extension their ships’ compliments, sometimes contain one or more psykers, or Techno-Shamans. The normal prey of a Rak’Gol hunting party is weak in comparison to the beasts that stalk them. For these hunts, a pack of three to ten Rak’Gol hunters is more than sufficient to ensure that no being escapes. Sometimes, for unknown reasons, a Techno-Shaman may lead the hunt. These creatures are terrifying destroyers, blurring the line between mind and machine and unleashing brutal torrents of invisible annihilation from strange, crystalline implants that seem to have grown into their bodies. Some superstitious voidsmen also claim that these abominations have the ability to corrupt machine spirits to their own destructive ends, though numerous reputable Explorators in the Expanse have dismissed these claims as both heretical and ridiculous. Available Imperial records do not spell out reasons for the difference between normal Rak’Gol attacks and these other, more disturbing accounts. Deeper research and bribes to the right officials, however, get access to accounts that are not part of the standard Imperial documentation. These backroom conversations and hurriedly relayed transmissions show that there is one connecting factor between all appearances of Techno-Shamans: the lost technology and lore of the long-dead Yu’Vath. If the target of a Rak’Gol hunting party contains a person with either an artefact of Yu’Vath origin or knowledge (subconscious or otherwise) of Yu’Vath technology, then a Techno-Shaman may well lead the marauders, guiding them to this individual for some unknown, sinister purpose.
+Rak’Gol hunting parties, and by extension their ships’ compliments, sometimes contain one or more psykers, or Techno-Shamans. The normal prey of a Rak’Gol hunting party is weak in comparison to the beasts that stalk them. For these hunts, a pack of three to ten Rak’Gol hunters is more than sufficient to ensure that no being escapes.
+
+Sometimes, for unknown reasons, a Techno-Shaman may lead the hunt. These creatures are terrifying destroyers, blurring the line between mind and machine and unleashing brutal torrents of invisible annihilation from strange, crystalline implants that seem to have grown into their bodies. Some superstitious voidsmen also claim that these abominations have the ability to corrupt machine spirits to their own destructive ends, though numerous reputable Explorators in the Expanse have dismissed these claims as both heretical and ridiculous.
+
+Available Imperial records do not spell out reasons for the difference between normal Rak’Gol attacks and these other, more disturbing accounts. Deeper research and bribes to the right officials, however, get access to accounts that are not part of the standard Imperial documentation. These backroom conversations and hurriedly relayed transmissions show that there is one connecting factor between all appearances of Techno-Shamans: the lost technology and lore of the long-dead Yu’Vath.
+
+If the target of a Rak’Gol hunting party contains a person with either an artefact of Yu’Vath origin or knowledge (subconscious or otherwise) of Yu’Vath technology, then a Techno-Shaman may well lead the marauders, guiding them to this individual for some unknown, sinister purpose.
 
 _Source: RT The Navis Primer, p. 134_

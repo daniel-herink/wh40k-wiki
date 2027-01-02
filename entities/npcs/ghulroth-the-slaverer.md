@@ -3,7 +3,7 @@ title: "Ghulroth the Slaverer"
 slug: ghulroth-the-slaverer
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, daemons-of-nurgle, line-dw]
 sources:
@@ -39,7 +39,9 @@ sources:
 
 ### Special rules
 
-**Disgusting Stench:** Ghulroth’s smell is so terrible as to be an almost palpable, physical entity that follows the horrible beast wherever it goes. Nothing aside from its pungent odour can be smelled or tasted when it is near, and the stench even affects vision, making eyes water and sting and imposing a –20 penalty on all Perception Tests using sight. A successful Hard (–20) Toughness Test when wearing a respirator will remove the penalties on sightbased Perception Tests. However, the stench is so powerful that respirators do not allow failed Toughness Tests to be rerolled against it. In addition, anyone within 10 metres of Ghulroth suffers a –20 to his Ballistic Skill and Weapon Skill. This penalty can be negated in the same manner as described above. It is important to note that Battle-Brothers in their power armour are immune to the effects of the Harbinger’s stench, although even they can smell a whiff of it through their Osmotic Gill Life Sustainer. Despite their implants and amazing fortitude however, Battle-Brothers who go into battle without their helmets are affected by Ghulroth’s stench along with any security forces that the Kill-team may have in company.
+**Disgusting Stench:** Ghulroth’s smell is so terrible as to be an almost palpable, physical entity that follows the horrible beast wherever it goes. Nothing aside from its pungent odour can be smelled or tasted when it is near, and the stench even affects vision, making eyes water and sting and imposing a –20 penalty on all Perception Tests using sight. A successful Hard (–20) Toughness Test when wearing a respirator will remove the penalties on sightbased Perception Tests. However, the stench is so powerful that respirators do not allow failed Toughness Tests to be rerolled against it. In addition, anyone within 10 metres of Ghulroth suffers a –20 to his Ballistic Skill and Weapon Skill. This penalty can be negated in the same manner as described above.
+
+It is important to note that Battle-Brothers in their power armour are immune to the effects of the Harbinger’s stench, although even they can smell a whiff of it through their Osmotic Gill Life Sustainer. Despite their implants and amazing fortitude however, Battle-Brothers who go into battle without their helmets are affected by Ghulroth’s stench along with any security forces that the Kill-team may have in company.
 
 **Infected Wounds:** Any injuries inflicted by Ghulroth, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing infected wounds requires a Very Hard (–30) [Medicae](../skills/medicae-skill.md) Test and access to a well-stocked medicae facility.
 

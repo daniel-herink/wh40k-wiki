@@ -3,7 +3,7 @@ title: "Cobra-class Destroyer"
 slug: cobra-class-destroyer
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, raider, line-rt]
 sources:

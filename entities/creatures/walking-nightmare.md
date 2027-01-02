@@ -3,7 +3,7 @@ title: "Walking Nightmare"
 slug: walking-nightmare
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, daemons-unaligned, line-rt]
 sources:
@@ -48,6 +48,8 @@ _Source: RT Edge of the Abyss, p. 88_
 
 ## Description
 
-Of all the dark fates that can befall a ship is the Warp should its Gellar field flicker or fall, the worst is the manifestation of a Greater Daemon. Born of nameless horrors and inhuman hatred, an entity of this magnitude is almost impossible to stop by mortal hands. Powerful beyond belief, this lord of darkness desires no more than to drag the screaming souls of its victims back to the abyssal depths of the hell-void from which it came. Such horrifying entities are thankfully rare, but many voidsmen tell tales of such creatures manifesting aboard a vessel. Such stories inevitably end with the “walking nightmare” departing, leaving a drifting charnel-tomb in its wake.
+Of all the dark fates that can befall a ship is the Warp should its Gellar field flicker or fall, the worst is the manifestation of a Greater Daemon. Born of nameless horrors and inhuman hatred, an entity of this magnitude is almost impossible to stop by mortal hands. Powerful beyond belief, this lord of darkness desires no more than to drag the screaming souls of its victims back to the abyssal depths of the hell-void from which it came.
+
+Such horrifying entities are thankfully rare, but many voidsmen tell tales of such creatures manifesting aboard a vessel. Such stories inevitably end with the “walking nightmare” departing, leaving a drifting charnel-tomb in its wake.
 
 _Source: RT Edge of the Abyss, p. 88_

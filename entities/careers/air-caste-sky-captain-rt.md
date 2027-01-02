@@ -3,7 +3,7 @@ title: "Air Caste Sky Captain (RT)"
 slug: air-caste-sky-captain-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan

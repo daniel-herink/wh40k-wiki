@@ -3,7 +3,7 @@ title: "Cyber-Mastiff"
 slug: cyber-mastiff
 type: creature
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [creature, cyber-and-psyber-animals, line-dh1, line-bc]
 sources:
@@ -63,7 +63,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 144_
 
 ### Orders to Cyber-Constructs
 
-It is not unheard of for individuals who are not Cyber-Mastiff handlers, or who are not equipped with a Constructer Interface to make use of Cyber-Constructs. While a trained Adeptus Mechanicus agent, with the proper augmetics is vastly more capable of repairing, controlling, and training these creatures, they are not alone in their use. Anyone equipped with a Constructer Array can program his Cyber-Construct to obey the vocal (or vox) commands of another agent. This is limited, and cogitation patterns that would normally process evasion and attack movements must instead decipher human speach and intent. To avoid confusion, many users give the beast a designation, commands may be easily addressed, so that it does not interpret random words in other discussion as an order. It requires an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to order a Cyber-Construct to obey the commands of another. This test requires that the user be able to physically adjust the Cyber-Construct, and takes 1 hour. Once so ordered, the creature cannot benefit from the Constructor-Interface until the process has been repeated (this includes uploaded patterns). The following vocal (or vox) commands may be given by users without a Constructor Interface:
+It is not unheard of for individuals who are not Cyber-Mastiff handlers, or who are not equipped with a Constructer Interface to make use of Cyber-Constructs. While a trained Adeptus Mechanicus agent, with the proper augmetics is vastly more capable of repairing, controlling, and training these creatures, they are not alone in their use.
+
+Anyone equipped with a Constructer Array can program his Cyber-Construct to obey the vocal (or vox) commands of another agent. This is limited, and cogitation patterns that would normally process evasion and attack movements must instead decipher human speach and intent. To avoid confusion, many users give the beast a designation, commands may be easily addressed, so that it does not interpret random words in other discussion as an order.
+
+It requires an Ordinary (+10) [Tech-Use](../skills/tech-use-skill.md) Test to order a Cyber-Construct to obey the commands of another. This test requires that the user be able to physically adjust the Cyber-Construct, and takes 1 hour. Once so ordered, the creature cannot benefit from the Constructor-Interface until the process has been repeated (this includes uploaded patterns).
+
+The following vocal (or vox) commands may be given by users without a Constructor Interface:
 
 **Attack**
 

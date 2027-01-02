@@ -3,7 +3,7 @@ title: "Infused Knowledge"
 slug: infused-knowledge
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -46,7 +46,9 @@ _Source: BC Core Rulebook, p. 127_
 
 ### Only War
 
-The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and learning. The character counts as having all [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills at Rank 1 (Known) (basically they know something about everything). If they wish to later improve their Lore Skills, these advances must be bought using Experience Points (from Rank 1) as normal. Such is their skill, they also add one Degree of Success to any successful Common or Scholastic Lore Tests.
+The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and learning. The character counts as having all [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills at Rank 1 (Known) (basically they know something about everything). If they wish to later improve their Lore Skills, these advances must be bought using Experience Points (from Rank 1) as normal.
+
+Such is their skill, they also add one Degree of Success to any successful Common or [Scholastic Lore](../skills/scholastic-lore-skill.md) Tests.
 
 _Source: OW Core Rulebook, p. 147_
 

@@ -3,7 +3,7 @@ title: "Customised Tauros Assault Vehicle"
 slug: customised-tauros-assault-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [ow]
 tags: [vehicle, imperial-guard, line-ow]
 sources:
@@ -46,6 +46,8 @@ sources:
 
 ## Description
 
-During a period of service alongside the Elysian 13th early in his career, Lord Commissar Salieri became convinced that their rapid strike vehicle, the four-wheeled Tauros Assault Vehicle, was the pinnacle of Imperial Guard ground craft, as it allowed him to deliver the Emperor’s judgement with greatest haste. Since then, the Commissar Lord has secured one of these vehicles whenever possible. Fitted space for extra passengers and a nonstandard heavy bolter, “The Emperor’s Pious Retributor,” as Salieri calls this Tauros, is a terror of the battlefield, speeding across the ash-choked dunes to deliver death to the heretics.
+During a period of service alongside the Elysian 13th early in his career, Lord Commissar Salieri became convinced that their rapid strike vehicle, the four-wheeled Tauros Assault Vehicle, was the pinnacle of Imperial Guard ground craft, as it allowed him to deliver the Emperor’s judgement with greatest haste.
+
+Since then, the Commissar Lord has secured one of these vehicles whenever possible. Fitted space for extra passengers and a nonstandard heavy bolter, “The Emperor’s Pious Retributor,” as Salieri calls this Tauros, is a terror of the battlefield, speeding across the ash-choked dunes to deliver death to the heretics.
 
 _Source: OW Final Testament, p. 140_

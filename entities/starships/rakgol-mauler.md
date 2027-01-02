@@ -3,7 +3,7 @@ title: "Rak’Gol Mauler"
 slug: rakgol-mauler
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, rakgol, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Less common than other Rak’Gol escort craft, the “Mauler”-class frigates are still far more commonly seen than any lone explorer or trader would like. These vessels vary—often dramatically—in their precise secondary armaments, defences, and appearance. They are, however, distinguished by their primary weapon, clusters of torpedo tubes. These tubes are almost always loaded with boarding torpedoes, offering another method for the vicious Rak’Gol to enter into direct melee with their prey. Like other smaller Rak’Gol warships (see edge of The aBySS), Maulers generally travel without the support of other vessels. In these cases, the vessels begin firing salvo after salvo of torpedoes towards their victims the instant that they enter range. Maulers then continue to close to bring their howler cannons into play. In the rarer cases where a Reaver is part of a mixed squadron, they generally hang back, firing continuous salvoes of torpedoes, while vessels with shorter ranged weapons close.
+Less common than other Rak’Gol escort craft, the “Mauler”-class frigates are still far more commonly seen than any lone explorer or trader would like. These vessels vary—often dramatically—in their precise secondary armaments, defences, and appearance. They are, however, distinguished by their primary weapon, clusters of torpedo tubes. These tubes are almost always loaded with boarding torpedoes, offering another method for the vicious Rak’Gol to enter into direct melee with their prey.
+
+Like other smaller Rak’Gol warships (see edge of The aBySS), Maulers generally travel without the support of other vessels. In these cases, the vessels begin firing salvo after salvo of torpedoes towards their victims the instant that they enter range. Maulers then continue to close to bring their howler cannons into play. In the rarer cases where a Reaver is part of a mixed squadron, they generally hang back, firing continuous salvoes of torpedoes, while vessels with shorter ranged weapons close.
 
 ## Essential Components
 
@@ -49,7 +51,11 @@ Less common than other Rak’Gol escort craft, the “Mauler”-class frigates a
 
 ## Carmine Claw
 
-Numerous Imperial vessels have recorded conflicts with this Rak’Gol Mauler The Carmine Claw is best known for a series of raids that it carried out near Naduesh in 739.M41. Exhibiting an unexpected level of cunning, the xenos craft would lay in wait for incoming merchant vessels, attacking only after determining that the prey was isolated. In spite of their distinctive engine flare, the Carmine Claw repeatedly hid behind moons, asteroids, and other small bodies. The series of attacks ended after the craft finally attempted an assault against an orbiting merchant space station. The station was badly damaged, but not destroyed. It remains unclear both why the Carmine Claw ceased its attack and why it withdrew from the Naduesh system. Uncharacteristically, the invaders took a number of Imperial starship repair parts with them when they withdrew. Since that time, the xenos vessel has always been encountered alone. While it has continued to use a technique of laying in wait for prey, it has also made a few bold assaults on orbital stations. There have been very mixed reports suggesting that the vessel may either be much more, or much less, durable than is characteristic of Rak’Gol starships.
+Numerous Imperial vessels have recorded conflicts with this Rak’Gol Mauler The Carmine Claw is best known for a series of raids that it carried out near Naduesh in 739.M41. Exhibiting an unexpected level of cunning, the xenos craft would lay in wait for incoming merchant vessels, attacking only after determining that the prey was isolated. In spite of their distinctive engine flare, the Carmine Claw repeatedly hid behind moons, asteroids, and other small bodies.
+
+The series of attacks ended after the craft finally attempted an assault against an orbiting merchant space station. The station was badly damaged, but not destroyed. It remains unclear both why the Carmine Claw ceased its attack and why it withdrew from the Naduesh system. Uncharacteristically, the invaders took a number of Imperial starship repair parts with them when they withdrew.
+
+Since that time, the xenos vessel has always been encountered alone. While it has continued to use a technique of laying in wait for prey, it has also made a few bold assaults on orbital stations. There have been very mixed reports suggesting that the vessel may either be much more, or much less, durable than is characteristic of Rak’Gol starships.
 
 **The following rules apply only to the Carmine Claw, not other Maulers:** Jury-rigged: When this vessel suffers a critical hit, the attacker may roll twice on the chart choose which result to apply.
 
@@ -57,6 +63,10 @@ Numerous Imperial vessels have recorded conflicts with this Rak’Gol Mauler The
 
 ## Using Rak’Gol Ships
 
-When using Rak’Gol forces, a GM’s tactics should be extremely blunt. A lone Rak’Gol starship always closes to short range to employ rapidfire weapons. As it closes, it launches attack craft and boarding torpedoes. These are soon supported by an endless series of brutal boarding attempts. These xenos use anything capable of void travel to maximise the number of boarders. Even as boarders or raiders engage their targets, other Rak’Gol vessels continue to hammer away at their targets with short-range macroweapons. These tactics are employed no matter the ship type. GMs should consider a Rak’Gol ship a fair challenge for a comparable vessel. The only exception is the Butcher, which is as dangerous as a frigate or light cruiser, not a transport. Rak’Gol vessels almost never flee. Instead, they continue to send boarders until the prey is overcome or their starship is emptied.
+When using Rak’Gol forces, a GM’s tactics should be extremely blunt. A lone Rak’Gol starship always closes to short range to employ rapidfire weapons. As it closes, it launches attack craft and boarding torpedoes. These are soon supported by an endless series of brutal boarding attempts. These xenos use anything capable of void travel to maximise the number of boarders. Even as boarders or raiders engage their targets, other Rak’Gol vessels continue to hammer away at their targets with short-range macroweapons. These tactics are employed no matter the ship type.
+
+GMs should consider a Rak’Gol ship a fair challenge for a comparable vessel. The only exception is the Butcher, which is as dangerous as a frigate or light cruiser, not a transport.
+
+Rak’Gol vessels almost never flee. Instead, they continue to send boarders until the prey is overcome or their starship is emptied.
 
 _Source: RT Battlefleet Koronus, p. 100_

@@ -3,7 +3,7 @@ title: "Mekboy"
 slug: mekboy
 type: creature
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, bc, ow]
 tags: [creature, orks, line-rt, line-bc, line-ow]
 sources:
@@ -89,7 +89,9 @@ _Source: RT The Koronus Bestiary, p. 77_
 
 –Rekrench da Unlucky, Ork Mekboy
 
-Ork technology has been the subject of much study and debate throughout the Imperium, and entire teams of the Adeptus Mechanicus have dedicated years of their lives to researching it. How it functions—when all laws of science say it should not—is something that only the Mekboyz can ever truly know. The life of a Mek is a perilous one filled with excitement, danger, and often death—for one cannot have amazing technological advances without risks. Ork Kaptins and Warbosses know this fact all too well and make sure that Mek workshops and foundries are located a safe distance from the rest of the warband. The hustle and bustle of these areas in an Ork encampment are both fascinating and terrifying at the same time as hundreds of Grots scurry to and fro dragging supplies to their masters. The crackle of electricity, the hum of the plasma coils, and the whine of the saws all blend together into a symphony of crazed invention. The machines of war created by a Mek are truly unique creations embodying the Ork way of life.
+Ork technology has been the subject of much study and debate throughout the Imperium, and entire teams of the Adeptus Mechanicus have dedicated years of their lives to researching it. How it functions—when all laws of science say it should not—is something that only the Mekboyz can ever truly know.
+
+The life of a Mek is a perilous one filled with excitement, danger, and often death—for one cannot have amazing technological advances without risks. Ork Kaptins and Warbosses know this fact all too well and make sure that Mek workshops and foundries are located a safe distance from the rest of the warband. The hustle and bustle of these areas in an Ork encampment are both fascinating and terrifying at the same time as hundreds of Grots scurry to and fro dragging supplies to their masters. The crackle of electricity, the hum of the plasma coils, and the whine of the saws all blend together into a symphony of crazed invention. The machines of war created by a Mek are truly unique creations embodying the Ork way of life.
 
 _Source: RT The Koronus Bestiary, p. 77_
 
@@ -135,7 +137,11 @@ _Source: BC Tome of Blood, p. 83_
 
 ### Description
 
-The erstwhile leaders and providers for the Orks of Berin, Mekboyz fill a vital role in Ork Kulture. They are similar in appearance to other Orks, although tend to wear better armour and carry bizarre looking, and often very dangerous, weapons. They are larger than Ork Boyz; the confidence their position has given them and constant need to establish their authority over other Orks has resulted in a number of Mekboyz on Berin developing into a warlord role. These Orks are referred to as Big Meks, and their exploits have created both mythic legends in Ork Kulture and mythic craters on the planet. Orks possess a little-understood form of genetic memory, and are born with pre-learned, instinctive knowledge. This is most prevalent in the Mekboyz ability to design and construct weapons, armour, and vehicles despite having no training or contact with other Orks. Mekboyz far removed from each other are also somehow create remarkably similar devices. Those of Berin are particularly adept at creating explosives, perhaps as there are few metals to make more elaborate items. Where other Orks are content use whatever slab of metal or random Squig they can find to make war, the Mekboyz are constantly inventing new ways to make things explode. These explosives are now used in everything they construct, from highly volatile fuels to their rokkit launchas and buggy busta grenades. Another important task that the Mekboyz complete is the construction of transport, without which survival on Berin would not be possible. Many Berin tribes become obsessed with speed, and their Mekboyz are often found tinkering with sleds and buggies. There is little that Mekboyz love more than trying to coax more and more performance out of their beloved creations, all the while muttering about how much Squig-power a new engine has or how quickly it can reach “Waaagh!” velocity.
+The erstwhile leaders and providers for the Orks of Berin, Mekboyz fill a vital role in Ork Kulture. They are similar in appearance to other Orks, although tend to wear better armour and carry bizarre looking, and often very dangerous, weapons. They are larger than Ork Boyz; the confidence their position has given them and constant need to establish their authority over other Orks has resulted in a number of Mekboyz on Berin developing into a warlord role. These Orks are referred to as Big Meks, and their exploits have created both mythic legends in Ork Kulture and mythic craters on the planet.
+
+Orks possess a little-understood form of genetic memory, and are born with pre-learned, instinctive knowledge. This is most prevalent in the Mekboyz ability to design and construct weapons, armour, and vehicles despite having no training or contact with other Orks. Mekboyz far removed from each other are also somehow create remarkably similar devices. Those of Berin are particularly adept at creating explosives, perhaps as there are few metals to make more elaborate items. Where other Orks are content use whatever slab of metal or random Squig they can find to make war, the Mekboyz are constantly inventing new ways to make things explode. These explosives are now used in everything they construct, from highly volatile fuels to their rokkit launchas and buggy busta grenades.
+
+Another important task that the Mekboyz complete is the construction of transport, without which survival on Berin would not be possible. Many Berin tribes become obsessed with speed, and their Mekboyz are often found tinkering with sleds and buggies. There is little that Mekboyz love more than trying to coax more and more performance out of their beloved creations, all the while muttering about how much Squig-power a new engine has or how quickly it can reach “Waaagh!” velocity.
 
 _Source: BC Tome of Blood, p. 83_
 

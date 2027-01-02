@@ -2,8 +2,8 @@
 title: Using Skills
 slug: using-skills
 type: rules
-created: 2026-12-29
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -137,7 +137,9 @@ _Source: RT Core Rulebook, p. 75, 77_
 
 ## Deathwatch
 
-Knowledge and training are as vital to a soldier’s success in war as his weapons, armour, and comrades. The Adeptus Astartes are no exception to this. Space Marines prize knowledge and study all things that will help them defeat their foes and do their duty to the Emperor. This can range from obviously belligerent Skills like Tactics, Demolition and Command; the eminently useful Skills such as the Medicae, Dodge and Tech-Use, and also the more subtle Skills like Concealment, Ciphers and the various Lores. Skills also form a substantial part of the arsenal of a Battle-Brother’s foes, providing these adversaries with more tools to confound and confront the players’ Kill-team. Choosing appropriate Skills is an essential part of fleshing out the character concept, as they represent a character’s specialised training. This chapter details how to obtain Skills, the specific types of Skills, and all the detailed descriptions that combine with the rules presented in Chapter VII: Playing the Game to use them effectively in adventures.
+Knowledge and training are as vital to a soldier’s success in war as his weapons, armour, and comrades. The Adeptus Astartes are no exception to this. Space Marines prize knowledge and study all things that will help them defeat their foes and do their duty to the Emperor. This can range from obviously belligerent Skills like Tactics, Demolition and Command; the eminently useful Skills such as the Medicae, Dodge and Tech-Use, and also the more subtle Skills like Concealment, Ciphers and the various Lores. Skills also form a substantial part of the arsenal of a Battle-Brother’s foes, providing these adversaries with more tools to confound and confront the players’ Kill-team.
+
+Choosing appropriate Skills is an essential part of fleshing out the character concept, as they represent a character’s specialised training. This chapter details how to obtain Skills, the specific types of Skills, and all the detailed descriptions that combine with the rules presented in Chapter VII: Playing the Game to use them effectively in adventures.
 
 ### Gaining Skills (DW)
 
@@ -203,7 +205,9 @@ Skills can be used in a wide variety of situations from deciphering an ancient a
 
 ### Untrained Skill Use (BC)
 
-It is unlikely that a character is trained in the use of every Skill; focusing instead on the mastery of a few and proficient knowledge of a handful of others. However, a character can still use Skills in which they have no training when needs must, such as attempting to hide from an enraged Flesh Hound or trying to climb out of a pit of corpses before drowning in rotting flesh. In these instances the character makes a Skill Test as normal but suffers a –20 penalty in addition to any other modifiers. There are several exceptions to this rule, but only when dealing with certain Skills which require a level of ability that cannot be attempted by the untrained, such as knowledge of the dark history of a particular daemon prince, commanding a Mars-class Battlecruiser, or speaking fluently with an Eldar Corsair in its own language. Which Skills are Specialist Skills is indicated both in the Skill list.
+It is unlikely that a character is trained in the use of every Skill; focusing instead on the mastery of a few and proficient knowledge of a handful of others. However, a character can still use Skills in which they have no training when needs must, such as attempting to hide from an enraged Flesh Hound or trying to climb out of a pit of corpses before drowning in rotting flesh. In these instances the character makes a Skill Test as normal but suffers a –20 penalty in addition to any other modifiers.
+
+There are several exceptions to this rule, but only when dealing with certain Skills which require a level of ability that cannot be attempted by the untrained, such as knowledge of the dark history of a particular daemon prince, commanding a Mars-class Battlecruiser, or speaking fluently with an Eldar Corsair in its own language. Which Skills are Specialist Skills is indicated both in the Skill list.
 
 #### Special Uses (BC)
 
@@ -211,7 +215,9 @@ Several Skill entries have subsections that detail a specific, focused use outsi
 
 ### Specialist Skills (BC)
 
-Some Skills are not just one Skill but many, representing a specialisation within the Skill itself. These are known as Specialist Skills and whenever a character learns a Specialist Skill they must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people and events, the ability to read and understands maps as well as the ability to plot a course across a world or the stars themselves, and the ability to speak, read or understand one of the countless languages, codes or glyphs used by the races of the 41st millennium. A character may take a Specialist Skill more than once, taking a new speciality each time he takes the Skill. If a character takes a Specialist Skill more than once (each time choosing a new speciality), each speciality is treated as a separate Skill and must be advanced in Rank individually.
+Some Skills are not just one Skill but many, representing a specialisation within the Skill itself. These are known as Specialist Skills and whenever a character learns a Specialist Skill they must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people and events, the ability to read and understands maps as well as the ability to plot a course across a world or the stars themselves, and the ability to speak, read or understand one of the countless languages, codes or glyphs used by the races of the 41st millennium.
+
+A character may take a Specialist Skill more than once, taking a new speciality each time he takes the Skill. If a character takes a Specialist Skill more than once (each time choosing a new speciality), each speciality is treated as a separate Skill and must be advanced in Rank individually.
 
 **Example:** Nick is taking a new Skill for his character Azlyon. He decides to have Azlyon learn the Operator Skill so that he can drive a newly acquired dust-skiff. Azlyon already has the Operator Skill with a specialisation in Spacecraft, and so takes Operator with a specialisation in Skimmer as a new Skill. Though it uses the same base characteristic, for all purposes Nick treats this as adding a new Skill to his character.
 
@@ -276,7 +282,9 @@ Skills can be used in a wide variety of situations from navigating the surface o
 
 ### Untrained Skill Use (OW)
 
-It is unlikely that a character will be trained in the use of every Skill, instead focusing on the mastery of a few and a general knowledge of a handful of others. A character can, however, still use Skills in which he has no training when needs must, such as attempting to hide from a stalking group of Dark Eldar Wyches or trying to climb the walls of a fortress before being consumed by a horde of hungry battle squigs. In these instances, the character makes a Skill Test as normal but suffers a –20 penalty in addition to any other modifiers. The only exception to this rule is Specialist Skills which require a level of ability that cannot be attempted by the untrained, such as knowledge of ancient rites of the Adeptus Mechanicus, commanding a Mars Class Cruiser, or speaking fluently with an Eldar Corsair in its own language. Which Skills are Specialist Skills is indicated both in the Skill list below and the individual Skill descriptions.
+It is unlikely that a character will be trained in the use of every Skill, instead focusing on the mastery of a few and a general knowledge of a handful of others. A character can, however, still use Skills in which he has no training when needs must, such as attempting to hide from a stalking group of Dark Eldar Wyches or trying to climb the walls of a fortress before being consumed by a horde of hungry battle squigs. In these instances, the character makes a Skill Test as normal but suffers a –20 penalty in addition to any other modifiers.
+
+The only exception to this rule is Specialist Skills which require a level of ability that cannot be attempted by the untrained, such as knowledge of ancient rites of the Adeptus Mechanicus, commanding a Mars Class Cruiser, or speaking fluently with an Eldar Corsair in its own language. Which Skills are Specialist Skills is indicated both in the Skill list below and the individual Skill descriptions.
 
 #### Special Uses (OW)
 
@@ -284,7 +292,11 @@ Several Skill entries have subsections that detail a specific, focused use outsi
 
 ### Specialist Skills (OW)
 
-Some Skills are not just one Skill but many, representing a specialisation within the Skill itself. These are known as Specialist Skills and whenever a character learns a Specialist Skill, he must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people, and events; the ability to control, drive, or pilot particular types of vehicles and equipment; the ability to read and understand maps as well as the ability to plot a course across a world or the stars themselves; and the ability to speak, read, or understand one of the countless languages, codes, or glyphs used by the races of the 41st Millennium. A character can take a Specialist Skill more than once, taking a new speciality each time he takes the Skill. If a character takes a Specialist Skill more than once (each with its own speciality), then for all intents and purposes these are treated as separate Skills and must be advanced in Rank individually. A list of the individual specialities within each Specialist Skill can be found within the individual Skill descriptions.
+Some Skills are not just one Skill but many, representing a specialisation within the Skill itself. These are known as Specialist Skills and whenever a character learns a Specialist Skill, he must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people, and events; the ability to control, drive, or pilot particular types of vehicles and equipment; the ability to read and understand maps as well as the ability to plot a course across a world or the stars themselves; and the ability to speak, read, or understand one of the countless languages, codes, or glyphs used by the races of the 41st Millennium.
+
+A character can take a Specialist Skill more than once, taking a new speciality each time he takes the Skill. If a character takes a Specialist Skill more than once (each with its own speciality), then for all intents and purposes these are treated as separate Skills and must be advanced in Rank individually.
+
+A list of the individual specialities within each Specialist Skill can be found within the individual Skill descriptions.
 
 ### Skill Descriptors (OW)
 
@@ -339,11 +351,15 @@ _Source: OW Core Rulebook, p. 113–115_
 
 ### Using Skills (DH2)
 
-Throughout the course of a game session, the Game Master frequently calls upon players to make skill tests for their characters. These should be conducted in any circumstance where success or failure might have a meaningful impact upon the scenario. Routine tasks attempted under normal conditions should never require a test. However, if there is a reasonable chance of failure due to environmental conditions or circumstance, even a routine test might be relevant. When a character uses a skill to perform a task, he must succeed at a skill test. The procedure follows the test rules presented in Chapter I: Playing the Game (see page 21): the player rolls, compares the result to the characteristic best suited to the task and, if the result is equal to or less than the skill rating, the check succeeds. Modifiers are applied to take into account any environmental factors, as well as the character’s rank with the applicable skill.
+Throughout the course of a game session, the Game Master frequently calls upon players to make skill tests for their characters. These should be conducted in any circumstance where success or failure might have a meaningful impact upon the scenario. Routine tasks attempted under normal conditions should never require a test. However, if there is a reasonable chance of failure due to environmental conditions or circumstance, even a routine test might be relevant.
+
+When a character uses a skill to perform a task, he must succeed at a skill test. The procedure follows the test rules presented in Chapter I: Playing the Game (see page 21): the player rolls, compares the result to the characteristic best suited to the task and, if the result is equal to or less than the skill rating, the check succeeds. Modifiers are applied to take into account any environmental factors, as well as the character’s rank with the applicable skill.
 
 #### Untrained Skill Use (DH2)
 
-It is unlikely that a character will be trained in the use of every skill, instead focusing on the mastery of a few and a general knowledge of a handful of others. A character can, however, still use skills in which he has no training when needs must, such as attempting to hide from a slavering group of mutants or frantically deciphering the coded messages in an ancient tome. In these instances, the character makes a skill test as normal but suffers a –20 penalty in addition to any other modifiers. The only exceptions to this rule are Specialist skills (see below) which require a level of ability that simply cannot be attempted by the untrained. These could include knowledge of ancient rites of the Adeptus Mechanicus, commanding a Mars Class Cruiser, or speaking fluently with an Eldar Corsair in its own xenos language. Specialist skills are indicated as such both in Table 3–3: Skill List on page 99 and the individual skill descriptions.
+It is unlikely that a character will be trained in the use of every skill, instead focusing on the mastery of a few and a general knowledge of a handful of others. A character can, however, still use skills in which he has no training when needs must, such as attempting to hide from a slavering group of mutants or frantically deciphering the coded messages in an ancient tome. In these instances, the character makes a skill test as normal but suffers a –20 penalty in addition to any other modifiers.
+
+The only exceptions to this rule are Specialist skills (see below) which require a level of ability that simply cannot be attempted by the untrained. These could include knowledge of ancient rites of the Adeptus Mechanicus, commanding a Mars Class Cruiser, or speaking fluently with an Eldar Corsair in its own xenos language. Specialist skills are indicated as such both in Table 3–3: Skill List on page 99 and the individual skill descriptions.
 
 #### Special Uses (DH2)
 
@@ -351,7 +367,11 @@ Several skill entries have subsections that detail a specific, focused use outsi
 
 #### Specialist Skills (DH2)
 
-Some skills are not just one skill but many, representing a specialisation within the skill itself. These are known as Specialist skills, and whenever a character learns a Specialist skill, he must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people, and events; the ability to control, drive, or pilot particular types of vehicles and equipment; the ability to read and understand maps, as well as the ability to plot a course across a world or the stars themselves; and the ability to speak, read, or understand one of the countless languages, codes, or glyphs used by the races of the st 41 Millennium. A character can take a Specialist skill more than once, taking a new speciality each time he takes the skill. If he takes a Specialist skill more than once (each with its own speciality), then these are treated as separate skills and must be advanced in rank individually. A list of the individual specialities within each Specialist skill can be found within the individual skill descriptions.
+Some skills are not just one skill but many, representing a specialisation within the skill itself. These are known as Specialist skills, and whenever a character learns a Specialist skill, he must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people, and events; the ability to control, drive, or pilot particular types of vehicles and equipment; the ability to read and understand maps, as well as the ability to plot a course across a world or the stars themselves; and the ability to speak, read, or understand one of the countless languages, codes, or glyphs used by the races of the st 41 Millennium.
+
+A character can take a Specialist skill more than once, taking a new speciality each time he takes the skill. If he takes a Specialist skill more than once (each with its own speciality), then these are treated as separate skills and must be advanced in rank individually.
+
+A list of the individual specialities within each Specialist skill can be found within the individual skill descriptions.
 
 #### Time and Skill Tests (DH2)
 
@@ -361,7 +381,13 @@ Each skill entry includes guidance on the average amount of time that skill usua
 
 #### Trying Again (DH2)
 
-Many tasks can be attempted repeatedly with few consequences until a character finally succeeds. A character using Inquiry to research vital information might decide, for example, he will keep examining data until he finally finds the vital clue necessary to answer a crucial question. In such a situation the GM could determine how long this might take based on a single roll, with the character’s only cost the narrative time and effort involved, rather than have the player make a series of rolls until he is successful. Other tasks can have serious repercussions if failed. A character attempting to bypass an alarm system might trigger a response on a failed [Security](../skills/security-skill.md) test, and further attempts might have to be made while avoiding a patrol sent to investigate the first failure. Some tasks can only be attempted once, and there is no second chance. A character attempting to leap a chasm could face serious damage or even death on a failed [Athletics](../skills/athletics-skill.md) test. If a character uses Operate to land an Arvus lighter and rolls poorly, the craft might crash into the docking bay, destroying the ship and its crew. Where appropriate, a skill entry lists whether it can be attempted more than once, and gives suggestions for the consequences of failure. GMs must be familiar with these options, but can temper them given the particular circumstance of the attempt. A character who failed a test that normally only has a single opportunity might have an additional chance if there are mitigating circumstances. Similarly, a test that could normally be repeated indefinitely might have situational constraints that prevent further opportunities.
+Many tasks can be attempted repeatedly with few consequences until a character finally succeeds. A character using Inquiry to research vital information might decide, for example, he will keep examining data until he finally finds the vital clue necessary to answer a crucial question. In such a situation the GM could determine how long this might take based on a single roll, with the character’s only cost the narrative time and effort involved, rather than have the player make a series of rolls until he is successful.
+
+Other tasks can have serious repercussions if failed. A character attempting to bypass an alarm system might trigger a response on a failed [Security](../skills/security-skill.md) test, and further attempts might have to be made while avoiding a patrol sent to investigate the first failure.
+
+Some tasks can only be attempted once, and there is no second chance. A character attempting to leap a chasm could face serious damage or even death on a failed [Athletics](../skills/athletics-skill.md) test. If a character uses Operate to land an Arvus lighter and rolls poorly, the craft might crash into the docking bay, destroying the ship and its crew.
+
+Where appropriate, a skill entry lists whether it can be attempted more than once, and gives suggestions for the consequences of failure. GMs must be familiar with these options, but can temper them given the particular circumstance of the attempt. A character who failed a test that normally only has a single opportunity might have an additional chance if there are mitigating circumstances. Similarly, a test that could normally be repeated indefinitely might have situational constraints that prevent further opportunities.
 
 #### Skill Descriptors (DH2)
 

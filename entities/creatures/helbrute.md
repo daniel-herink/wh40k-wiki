@@ -3,7 +3,7 @@ title: "Helbrute"
 slug: helbrute
 type: creature
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, chaos-space-marines, line-bc]
 sources:

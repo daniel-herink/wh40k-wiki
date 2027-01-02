@@ -3,7 +3,7 @@ title: "Drugs"
 slug: gear/drugs
 type: gear-category
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs] 
 sources:
@@ -130,7 +130,9 @@ Anything taken for its effect on body or mind. The general rules of each line, w
 
 ### Drugs
 
-Drugs, like poisons, alter the body’s natural processes, but unlike toxins their effects are not always destructive. Their effects can vary from mental pliability to a state of near suspended animation, and thousands of others besides. Many drugs also have the potential to cause addiction, where the desire to use the substance again can override all sanity. This section builds upon the rules presented on page 148 of the Dark Heresy Rulebook and pages 30–31 of the Dark Heresy Game Master’s Kit, adding additional Effect categories and including the possibility for addiction with selected substances. As with poisons, the victim must roll a Toughness Test at the listed modifier for the drug to take effect.
+Drugs, like poisons, alter the body’s natural processes, but unlike toxins their effects are not always destructive. Their effects can vary from mental pliability to a state of near suspended animation, and thousands of others besides. Many drugs also have the potential to cause addiction, where the desire to use the substance again can override all sanity.
+
+This section builds upon the rules presented on page 148 of the Dark Heresy Rulebook and pages 30–31 of the Dark Heresy Game Master’s Kit, adding additional Effect categories and including the possibility for addiction with selected substances. As with poisons, the victim must roll a Toughness Test at the listed modifier for the drug to take effect.
 
 #### Additional Effects
 
@@ -154,7 +156,9 @@ Playing an addicted character is extremely challenging, and GMs should carefully
 
 #### Addiction
 
-Some substances cause effects so compelling that their users cannot help but want more. Those of strong will may withstand these temptations for a time, but continued use erodes even the most stalwart hearts. Those drugs with addictive effects require a series of Willpower Tests using the noted modifier. Even a single test failure will indicate the user must attempt to take another dose of the drug, but once they suffer a number of failures indicated in the text of the substance, they have become addicted, and will take drastic measures to find more, suffering the effects listed for that drug. Further successful WP Tests indicate that an Acolyte has temporarily mastered himself, but is still addicted.
+Some substances cause effects so compelling that their users cannot help but want more. Those of strong will may withstand these temptations for a time, but continued use erodes even the most stalwart hearts.
+
+Those drugs with addictive effects require a series of Willpower Tests using the noted modifier. Even a single test failure will indicate the user must attempt to take another dose of the drug, but once they suffer a number of failures indicated in the text of the substance, they have become addicted, and will take drastic measures to find more, suffering the effects listed for that drug. Further successful WP Tests indicate that an Acolyte has temporarily mastered himself, but is still addicted.
 
 #### Overcoming Addiction
 
@@ -178,7 +182,11 @@ _Source: RT Core Rulebook, p. 143_
 
 ### Dark Eldar Combat Drugs (RT)
 
-Though they drastically shorten the life expectancy of those who take them, drugs and stimulants are in widespread use throughout Dark Eldar society. The fashions and the vagaries of supply and demand commonly influence which ones are used during a given battle or realspace raid, but certain drugs remain popular amongst the inhabitants of the Nexus of Shadows. Dark Eldar combat drugs are designed to enhance Eldar physiology, and do not function in the bodies of any other creature. Any non-Eldar who takes a dose of any of the combat drugs listed below must pass a Hard (–20) Toughness Test or be immediately Stunned for 1d5 Rounds as the chemicals course painfully through a physiology they are not designed to augment. Should this Test result in four or more Degrees of Failure, the character also suffers 1d10 Damage, ignoring Armour and Toughness Bonus, as he suffers a particularly adverse reaction. These drugs are not designed to be used in combination, and an Eldar character attempting to take a second dose of any combat drug while the first is still in effect must also take the Test listed above, regardless of whether it is a second dose of the same drug, or a dose of a new drug. Whether he passes or fails, the character only gains the benefits of the most recent dose of drugs he has taken. All the drugs listed below remain in effect for 50+2d10 minutes unless otherwise noted. Every dose taken inflicts physical and spiritual stress on a character, ageing him and more rapidly thinning his already-hollow soul. Each dose causes 1d5 Corruption Points upon consumption.
+Though they drastically shorten the life expectancy of those who take them, drugs and stimulants are in widespread use throughout Dark Eldar society. The fashions and the vagaries of supply and demand commonly influence which ones are used during a given battle or realspace raid, but certain drugs remain popular amongst the inhabitants of the Nexus of Shadows.
+
+Dark Eldar combat drugs are designed to enhance Eldar physiology, and do not function in the bodies of any other creature. Any non-Eldar who takes a dose of any of the combat drugs listed below must pass a Hard (–20) Toughness Test or be immediately Stunned for 1d5 Rounds as the chemicals course painfully through a physiology they are not designed to augment. Should this Test result in four or more Degrees of Failure, the character also suffers 1d10 Damage, ignoring Armour and Toughness Bonus, as he suffers a particularly adverse reaction. These drugs are not designed to be used in combination, and an Eldar character attempting to take a second dose of any combat drug while the first is still in effect must also take the Test listed above, regardless of whether it is a second dose of the same drug, or a dose of a new drug. Whether he passes or fails, the character only gains the benefits of the most recent dose of drugs he has taken.
+
+All the drugs listed below remain in effect for 50+2d10 minutes unless otherwise noted. Every dose taken inflicts physical and spiritual stress on a character, ageing him and more rapidly thinning his already-hollow soul. Each dose causes 1d5 Corruption Points upon consumption.
 
 This concerns [Accelerai](#accelerai), [Corpse Obmulen](#corpse-obmulen), [Eviscerine](#eviscerine), [Murder's Boon](#murders-boon), [Shudderstep](#shudderstep), [Soul Echo](#soul-echo).
 
@@ -218,7 +226,9 @@ _Source: OW Core Rulebook, p. 200_
 
 ### Excessive Drug Use and Addiction (DH2)
 
-When the same drug is used too often in a short period of time, there is a chance for it to have a diminished effect as the user builds up an immunity or tolerance. A character who uses more than one dose of a given drug in a 24 hour period must make an Ordinary (+10) Toughness test for each use after the first, with a cumulative –10 penalty for each additional dose. If he fails, the drug has no useful effect and further doses do nothing for the next 24 hours. Excessive drug use can also lead to Addiction. Every time the effects of a drug indicated as Addictive wears off, the user must take a Routine (+20) Willpower test with a –5 modifier for every dose taken in the last week. Failure means the user is Addicted and will suffer one level of Fatigue unless he gets another dose within 12 hours (should this dose trigger the Excessive Drug Use test above, he must pass the test to overcome the Fatigue loss). Once per day, the character (should he so choose) can overcome the Addiction by passing Very Hard (–30) tests for both Willpower and Toughness.
+When the same drug is used too often in a short period of time, there is a chance for it to have a diminished effect as the user builds up an immunity or tolerance. A character who uses more than one dose of a given drug in a 24 hour period must make an Ordinary (+10) Toughness test for each use after the first, with a cumulative –10 penalty for each additional dose. If he fails, the drug has no useful effect and further doses do nothing for the next 24 hours.
+
+Excessive drug use can also lead to Addiction. Every time the effects of a drug indicated as Addictive wears off, the user must take a Routine (+20) Willpower test with a –5 modifier for every dose taken in the last week. Failure means the user is Addicted and will suffer one level of Fatigue unless he gets another dose within 12 hours (should this dose trigger the Excessive Drug Use test above, he must pass the test to overcome the Fatigue loss). Once per day, the character (should he so choose) can overcome the Addiction by passing Very Hard (–30) tests for both Willpower and Toughness.
 
 _Source: DH2 Core Rulebook, p. 174_
 
@@ -272,7 +282,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 #### Rogue Trader
 
-The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) [Trade](../skills/trade-skill.md) (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) [Chem-Use](../skills/chem-use-skill.md) Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
+The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins.
+
+Distilling the root into tasteless, odourless form requires a Routine (+20) [Trade](../skills/trade-skill.md) (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) [Chem-Use](../skills/chem-use-skill.md) Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -300,7 +312,9 @@ _Source: RT Into the Storm, p. 135_
 
 #### Rogue Trader
 
-A peculiar fungus native to a few oases on Sideria II, azure cap has bizarre hallucinogenic and physiological effects on humans. Consumed by certain tribes of the indigenous population as part of spiritual or religious rituals, the strange aftereffects of eating the brightly-hued blue mushroom have been noted by certain traders who have visited the world. Any Explorer who ingests a dose of azure cap must make a Difficult (–10) Toughness Test or suffer severe hallucinations. Roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) (see page 126 of the ROGUE TRADER Core Rulebook) to see how the character behaves for the next 1d10 Rounds. Any Explorer who ingests azure cap gains a +20 bonus to all Strength Tests and suffers a –10 penalty on all Perception Tests for 1d5 hours, regardless of whether any hallucinogenic effects occur. When the effects of the azure cap wear off, the user gains 1d5 levels of Fatigue.
+A peculiar fungus native to a few oases on Sideria II, azure cap has bizarre hallucinogenic and physiological effects on humans. Consumed by certain tribes of the indigenous population as part of spiritual or religious rituals, the strange aftereffects of eating the brightly-hued blue mushroom have been noted by certain traders who have visited the world.
+
+Any Explorer who ingests a dose of azure cap must make a Difficult (–10) Toughness Test or suffer severe hallucinations. Roll on [Table 5–5: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#hallucinogen-effects-rt) (see page 126 of the ROGUE TRADER Core Rulebook) to see how the character behaves for the next 1d10 Rounds. Any Explorer who ingests azure cap gains a +20 bonus to all Strength Tests and suffers a –10 penalty on all Perception Tests for 1d5 hours, regardless of whether any hallucinogenic effects occur. When the effects of the azure cap wear off, the user gains 1d5 levels of Fatigue.
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -329,7 +343,9 @@ _Source: BC Tome of Excess, p. 42_
 
 #### Rogue Trader
 
-A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception.
+A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use.
+
+A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -365,7 +381,9 @@ See also: [Delay Agent (Toxin)](poisons.md#delay-agent-toxin).
 
 #### Black Crusade
 
-Also known as Cerulean Flames to the nobility and other social elites and simply Blue to hive gangers, blue fire comes as small crystals that shine as if they had absorbed the sky on a perfectly clear day. When dropped in a vessel of water they dissolve, releasing a heatless flame of an even stronger hue. Users quickly breathe the cold fire into their lungs, where it rapidly travels in shivering tingles through the nerveways to the brain, lighting their eyes into glowing sapphires and igniting psychic consciousness. Blue fire lasts for 1d10 rounds and allows the user to reroll any Focus Power Test attempts made during that time. His soul burns brighter than normal during this time, however, and even Fettered power levels can trigger [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) as if they were Unfettered. The user must also make a Difficult (–10) Willpower Test or gain +1 Corruption Point when using this. This counts as gaining Corruption through a failing.
+Also known as Cerulean Flames to the nobility and other social elites and simply Blue to hive gangers, blue fire comes as small crystals that shine as if they had absorbed the sky on a perfectly clear day. When dropped in a vessel of water they dissolve, releasing a heatless flame of an even stronger hue. Users quickly breathe the cold fire into their lungs, where it rapidly travels in shivering tingles through the nerveways to the brain, lighting their eyes into glowing sapphires and igniting psychic consciousness.
+
+Blue fire lasts for 1d10 rounds and allows the user to reroll any Focus Power Test attempts made during that time. His soul burns brighter than normal during this time, however, and even Fettered power levels can trigger [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) as if they were Unfettered. The user must also make a Difficult (–10) Willpower Test or gain +1 Corruption Point when using this. This counts as gaining Corruption through a failing.
 
 _Source: BC Core Rulebook, p. 182_
 
@@ -379,7 +397,9 @@ _Source: BC Core Rulebook, p. 182_
 
 #### Dark Heresy (1st ed.)
 
-Seen in use at many underhive gatherings in the Drusus Marches, Clear allows a reveller to imbibe huge amounts of alcohol with little or no effect, and can even protect against most common poisons. It is made from a plant native to Monrass, and the tar-like gum is chewed for its poison protection qualities, despite its harshly bitter taste. When taking Clear, the user gains the Decadence Talent and +30 to any Toughness-based tests against passing out or the effects of poisons. Consumers will always face a powerful migraine roughly 3 hours after it is consumed, and must refrain from strenuous work for 1d5 hours.
+Seen in use at many underhive gatherings in the Drusus Marches, Clear allows a reveller to imbibe huge amounts of alcohol with little or no effect, and can even protect against most common poisons. It is made from a plant native to Monrass, and the tar-like gum is chewed for its poison protection qualities, despite its harshly bitter taste.
+
+When taking Clear, the user gains the Decadence Talent and +30 to any Toughness-based tests against passing out or the effects of poisons. Consumers will always face a powerful migraine roughly 3 hours after it is consumed, and must refrain from strenuous work for 1d5 hours.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -453,7 +473,9 @@ _Source: BC Tome of Excess, p. 42_
 
 #### Black Crusade
 
-Though its full name is daemon dust, few use that term openly as loyalist ears may be listening. Others call it bone, for legend has it that this chalky white powder flecked with pink threads is the milled remains of those beings not native to this reality. Still others claim it is the dusty residue they exhaled in deep panting breaths, burning the air with the warp-energies running through their unnatural lungs. Those who sell it only smile softly, knowing that those wise enough to learn the truth are wise enough never to use it. A dose of “dust” or “d” is commonly inhaled through the nostrils or rubbed into the gums and acts quickly, transporting the arcane energies throughout the body and lasting for 2d5 rounds. The user must make a Hard (–20) Willpower Test to keep the drug under control; if successful the user gains the Daemonic Trait. If successful by two Degrees of Success he also gains the Phase Trait; if three or more he also gains the Warp Weapons Trait. If he fails his body is wracked with terrible contortions; he falls to the ground Stunned for the duration and gains a Corruption point for every round it lasts. If he fails by three or more Degrees, he gains one Mutation as well.
+Though its full name is daemon dust, few use that term openly as loyalist ears may be listening. Others call it bone, for legend has it that this chalky white powder flecked with pink threads is the milled remains of those beings not native to this reality. Still others claim it is the dusty residue they exhaled in deep panting breaths, burning the air with the warp-energies running through their unnatural lungs. Those who sell it only smile softly, knowing that those wise enough to learn the truth are wise enough never to use it.
+
+A dose of “dust” or “d” is commonly inhaled through the nostrils or rubbed into the gums and acts quickly, transporting the arcane energies throughout the body and lasting for 2d5 rounds. The user must make a Hard (–20) Willpower Test to keep the drug under control; if successful the user gains the Daemonic Trait. If successful by two Degrees of Success he also gains the Phase Trait; if three or more he also gains the Warp Weapons Trait. If he fails his body is wracked with terrible contortions; he falls to the ground Stunned for the duration and gains a Corruption point for every round it lasts. If he fails by three or more Degrees, he gains one Mutation as well.
 
 _Source: BC Core Rulebook, p. 183_
 
@@ -472,7 +494,9 @@ _Source: BC Core Rulebook, p. 183_
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-This drug can negate the effects of most dangerous gases and toxins if administered fast enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox, however, is both painful and debilitating, causing such unpleasant side effects as vomiting, nose bleeds and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
+This drug can negate the effects of most dangerous gases and toxins if administered fast enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them).
+
+Using de-tox, however, is both painful and debilitating, causing such unpleasant side effects as vomiting, nose bleeds and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
 
 _Source: DH1 Core Rulebook, p. 149_
 
@@ -486,19 +510,25 @@ _Source: DW Core Rulebook, p. 173_
 
 #### Black Crusade
 
-A common component in many combat kits, this powerful drug can negate the effects of most dangerous toxins if administered fast enough. A dose immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox is both painful and debilitating, causing such unpleasant side effects as expulsion of fluids from almost every bodily orifice. Upon taking this drug, a character is stunned for a number of rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means the character suffers no ill-effects.
+A common component in many combat kits, this powerful drug can negate the effects of most dangerous toxins if administered fast enough. A dose immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them).
+
+Using de-tox is both painful and debilitating, causing such unpleasant side effects as expulsion of fluids from almost every bodily orifice. Upon taking this drug, a character is stunned for a number of rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means the character suffers no ill-effects.
 
 _Source: BC Core Rulebook, p. 183_
 
 #### Only War
 
-A common drug distributed by the Departmento Munitorum to squads likely to face chemical warfare, this drug can negate the effects of most dangerous gases and toxins if administered quickly enough. A dose of de-tox immediately ends the ongoing effects of both positive and negative drugs, toxins, or gases affecting the character (unless the description states that de-tox is not effective against them). Using de-tox, however, is both painful and debilitating, and can cause several unpleasant side effects such as vomiting, nose bleeds, and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
+A common drug distributed by the Departmento Munitorum to squads likely to face chemical warfare, this drug can negate the effects of most dangerous gases and toxins if administered quickly enough. A dose of de-tox immediately ends the ongoing effects of both positive and negative drugs, toxins, or gases affecting the character (unless the description states that de-tox is not effective against them).
+
+Using de-tox, however, is both painful and debilitating, and can cause several unpleasant side effects such as vomiting, nose bleeds, and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-De-tox can negate most of the dangerous effects of other drugs or toxins. A dose immediately ends the effects, both positive and negative, for any chemicals the subject has inhaled, ingested, or injected, unless the item specifically states de-tox cannot work against it. Its use is extremely unpleasant, however, with common side-effects so extreme (excessive vomiting and diarrhoea being the mildest) that many would rather abide their current woes. Using de-tox, however, is both painful and debilitating, and can cause several unpleasant side effects such as vomiting, nose bleeds, and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of rounds equal to 1d10 minus his Toughness bonus. A result of 0 or less means that the character suffers no ill effects.
+De-tox can negate most of the dangerous effects of other drugs or toxins. A dose immediately ends the effects, both positive and negative, for any chemicals the subject has inhaled, ingested, or injected, unless the item specifically states de-tox cannot work against it. Its use is extremely unpleasant, however, with common side-effects so extreme (excessive vomiting and diarrhoea being the mildest) that many would rather abide their current woes.
+
+Using de-tox, however, is both painful and debilitating, and can cause several unpleasant side effects such as vomiting, nose bleeds, and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of rounds equal to 1d10 minus his Toughness bonus. A result of 0 or less means that the character suffers no ill effects.
 
 _Source: DH2 Core Rulebook, p. 173_
 
@@ -516,7 +546,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 #### Rogue Trader
 
-Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) [Medicae](../skills/medicae-skill.md) Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
+Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death.
+
+An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) [Medicae](../skills/medicae-skill.md) Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -530,7 +562,9 @@ _Source: RT Faith and Coin, p. 97_
 
 #### Dark Heresy (1st ed.)
 
-One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
+One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits.
+
+Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
 
 _Source: DH1 Disciples of the Dark Gods, p. 74 (described under “Deluvial Tincture (Drug)”)_
 
@@ -544,7 +578,9 @@ _Source: DH1 Disciples of the Dark Gods, p. 74 (described under “Deluvial Tinc
 
 #### Dark Heresy (2nd ed.)
 
-A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifers deep in Hive Desoleum’s lower reaches, this drug has a disorienting, intoxicating effect that causes users to stumble about despite retaining the full spectrum of their senses. Depraved gangers particularly enjoy dosing themselves and then instigating extended gunfights, whirling about drunkenly and watching the havoc of their wayward shots. A dose of lasts 1d10 rounds, and the user immediately suffers 1 Fatigue as his body spins wildly. A character under the effects of the drug can take advantage of the skewed perspective this gives him: once during this time, he may invert the result of any 1d100 roll, exchanging the tens digit for the ones digit (turning a 73 into a 37 or a 91 into a 19, etc.).
+A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifers deep in Hive Desoleum’s lower reaches, this drug has a disorienting, intoxicating effect that causes users to stumble about despite retaining the full spectrum of their senses. Depraved gangers particularly enjoy dosing themselves and then instigating extended gunfights, whirling about drunkenly and watching the havoc of their wayward shots.
+
+A dose of lasts 1d10 rounds, and the user immediately suffers 1 Fatigue as his body spins wildly. A character under the effects of the drug can take advantage of the skewed perspective this gives him: once during this time, he may invert the result of any 1d100 roll, exchanging the tens digit for the ones digit (turning a 73 into a 37 or a 91 into a 19, etc.).
 
 _Source: DH2 Core Rulebook, p. 173_
 
@@ -572,7 +608,9 @@ _Source: DH1 Daemon Hunter, p. 74_
 
 #### Dark Heresy (1st ed.)
 
-Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so. A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to [Survival](../skills/survival-skill.md) Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.
+Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so.
+
+A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to [Survival](../skills/survival-skill.md) Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155 (described under “Dryas (Drug)”)_
 
@@ -600,7 +638,9 @@ _Source: DH2 Enemies Without, p. 103_
 
 #### Dark Heresy (1st ed.)
 
-A powerful inhibition reducer, Eazille or Eaze is smuggled in through Port Wander from regions still unknown; rumours have it as possibly alien in origin. Users report being much more comfortable with even the most depraved or illicit actions when under its influence, with little or no sense of conscience or even devotion to the Emperor. Hive nobles use it to engage in galas catering to the basest of desires. Agents of the Throne might use it to steel themselves for the deepest of undercover work where the slightest hesitation towards heretical sights might spell their death. Repeated use seems to increase the effects and some have forever fallen to this state. Often they realise their danger and attempt to disguise their new behaviours from their peers. Others may simply abandon their old lives and become the worst of wretches, becoming infamous across the sector for their atrocities. When under the effects of Eazille, users will simply ignore the dictates of morality and must succeed on an Ordinary (+10) Willpower Test to ignore their baser instincts. The effects last 1d5 hours +1 hour for every does taken in the last week.
+A powerful inhibition reducer, Eazille or Eaze is smuggled in through Port Wander from regions still unknown; rumours have it as possibly alien in origin. Users report being much more comfortable with even the most depraved or illicit actions when under its influence, with little or no sense of conscience or even devotion to the Emperor. Hive nobles use it to engage in galas catering to the basest of desires. Agents of the Throne might use it to steel themselves for the deepest of undercover work where the slightest hesitation towards heretical sights might spell their death. Repeated use seems to increase the effects and some have forever fallen to this state. Often they realise their danger and attempt to disguise their new behaviours from their peers. Others may simply abandon their old lives and become the worst of wretches, becoming infamous across the sector for their atrocities.
+
+When under the effects of Eazille, users will simply ignore the dictates of morality and must succeed on an Ordinary (+10) Willpower Test to ignore their baser instincts. The effects last 1d5 hours +1 hour for every does taken in the last week.
 
 _Source: DH1 Book of Judgement, p. 71 (described under “Eazielle”)_
 
@@ -682,7 +722,9 @@ _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-Frenzon is a term for a number of combat drugs used in conscript and assault forces, especially in penal legions. A dose creates a fanatical and fearless state, leaving the user ready to fight any foe, no matter how suicidal it may seem. A character using frenzon gains the Frenzy talent and immediately becomes Frenzied. These effects last for the duration of the drug; a single dose of which lasts for 1d10 minutes. Frenzon is Addictive.
+Frenzon is a term for a number of combat drugs used in conscript and assault forces, especially in penal legions. A dose creates a fanatical and fearless state, leaving the user ready to fight any foe, no matter how suicidal it may seem.
+
+A character using frenzon gains the Frenzy talent and immediately becomes Frenzied. These effects last for the duration of the drug; a single dose of which lasts for 1d10 minutes. Frenzon is Addictive.
 
 _Source: DH2 Core Rulebook, p. 174_
 
@@ -701,7 +743,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 #### Rogue Trader
 
-A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary mental discipline to control the sudden surge in power. In psykers, the increase in power the drug induces can be unpredictable, but valuable. Such stimulants, often blended with tiny amounts of slaught, and human blood, have been used by notorious witches and sorcerers in the Koronus Expanse, making the Calixian Ordos ever more eager to outlaw them. In any character without a Psy Rating, use of Geist causes an immediate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) result. In characters with a Psy Rating, a dose of Geist grants the character two additional points of Psy Rating for 1d5+1 minutes. However, the character may not use powers Fettered while under the influence of the drug, and adds +10 to all rolls on the Psychic Phenomena table, in addition to any other modifiers.
+A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary mental discipline to control the sudden surge in power. In psykers, the increase in power the drug induces can be unpredictable, but valuable. Such stimulants, often blended with tiny amounts of slaught, and human blood, have been used by notorious witches and sorcerers in the Koronus Expanse, making the Calixian Ordos ever more eager to outlaw them.
+
+In any character without a Psy Rating, use of Geist causes an immediate [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) result. In characters with a Psy Rating, a dose of Geist grants the character two additional points of Psy Rating for 1d5+1 minutes. However, the character may not use powers Fettered while under the influence of the drug, and adds +10 to all rolls on the Psychic Phenomena table, in addition to any other modifiers.
 
 _Source: RT Hostile Acquisitions, p. 67_
 
@@ -715,7 +759,9 @@ _Source: RT Hostile Acquisitions, p. 67_
 
 #### Dark Heresy (1st ed.)
 
-An incredibly dangerous liquid distilled from the condensed pollen of the Ghostfire flowers of Iocanthos, Ghostfire extract is the material from which the bulk of the Segmentum Obscurus’s versions of Frenzon are actually derived. The potency of the extract is such that the Imperium long ago concluded it was a far better idea to create a “lesser version” than lose soldiers to the overwhelming effects of a pure dose. A dose of Ghostfire pollen extract grants the Fearless and Frenzy talents and the Unnatural Agility (×2) trait. The effects last for 2d10 minutes. As a side effect, however, the user takes 1 point of Damage (ignoring Armour and Toughness Bonus) as he bleeds through his pores.
+An incredibly dangerous liquid distilled from the condensed pollen of the Ghostfire flowers of Iocanthos, Ghostfire extract is the material from which the bulk of the Segmentum Obscurus’s versions of Frenzon are actually derived. The potency of the extract is such that the Imperium long ago concluded it was a far better idea to create a “lesser version” than lose soldiers to the overwhelming effects of a pure dose.
+
+A dose of Ghostfire pollen extract grants the Fearless and Frenzy talents and the Unnatural Agility (×2) trait. The effects last for 2d10 minutes. As a side effect, however, the user takes 1 point of Damage (ignoring Armour and Toughness Bonus) as he bleeds through his pores.
 
 _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Ghostfire Pollen Extract”)_
 
@@ -733,7 +779,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Ghostfire Pol
 
 #### Rogue Trader
 
-A particularly unusual narcotic, Glimmer is a mildly toxic substance which seems to have no other discernible effects when injected, inhaled or ingested. However, when light is filtered through a small quantity of this orange-red fluid, it induces a state of extreme relaxation and apparent intoxication upon any who are exposed to the light. The chemical dries up after a few moments of exposure to bright light, but the resultant luminescence lingers for far longer. Most users are known to share the drug, setting up mirrored rooms and loading glass filters filled with the fluid into the front of glow-lamps. The diffuse ruddy glow of these rooms leaves its occupants in a dreamlike state for around an hour after initial exposure. Addicts often go a step further, applying the substance as eye-drops and taking in the filtered light directly, experiencing the effects far more swiftly and more strongly. Those who use in this way soon become blind, as the substance damages their eyes beyond repair. Using Glimmer imposes a –1d10 penalty to Perception and Willpower for about an hour, and users must make a Challenging (+0) Toughness Test or become unconscious (fall asleep). Nobody is entirely certain of where Glimmer comes from; it simply appeared on the black markets on several worlds about five years ago, proving to be particularly popular amongst the light-obsessed nobles of Scintilla. Rumours persist that vast lakes of the substance exist on a world deep in the Koronus Expanse, under the faint light of an old and dying star. Of similar concern is the fact that the drug seems to have no discernible effects on any creatures except humans.
+A particularly unusual narcotic, Glimmer is a mildly toxic substance which seems to have no other discernible effects when injected, inhaled or ingested. However, when light is filtered through a small quantity of this orange-red fluid, it induces a state of extreme relaxation and apparent intoxication upon any who are exposed to the light. The chemical dries up after a few moments of exposure to bright light, but the resultant luminescence lingers for far longer.
+
+Most users are known to share the drug, setting up mirrored rooms and loading glass filters filled with the fluid into the front of glow-lamps. The diffuse ruddy glow of these rooms leaves its occupants in a dreamlike state for around an hour after initial exposure.
+
+Addicts often go a step further, applying the substance as eye-drops and taking in the filtered light directly, experiencing the effects far more swiftly and more strongly. Those who use in this way soon become blind, as the substance damages their eyes beyond repair.
+
+Using Glimmer imposes a –1d10 penalty to Perception and Willpower for about an hour, and users must make a Challenging (+0) Toughness Test or become unconscious (fall asleep).
+
+Nobody is entirely certain of where Glimmer comes from; it simply appeared on the black markets on several worlds about five years ago, proving to be particularly popular amongst the light-obsessed nobles of Scintilla. Rumours persist that vast lakes of the substance exist on a world deep in the Koronus Expanse, under the faint light of an old and dying star. Of similar concern is the fact that the drug seems to have no discernible effects on any creatures except humans.
 
 _Source: RT Hostile Acquisitions, p. 68_
 
@@ -791,7 +845,9 @@ _Source: DH1 Errata v3.0, p. 14_
 
 #### Rogue Trader
 
-Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours.
+Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours.
+
+A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours.
 
 _Source: RT Hostile Acquisitions, p. 68_
 
@@ -805,7 +861,9 @@ _Source: RT Hostile Acquisitions, p. 68_
 
 #### Dark Heresy (1st ed.)
 
-This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it flows into the neural byways and makes the mind rigid, causing users to be stubborn. Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.
+This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it flows into the neural byways and makes the mind rigid, causing users to be stubborn.
+
+Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -819,7 +877,9 @@ _Source: DH1 Book of Judgement, p. 71_
 
 #### Dark Heresy (1st ed.)
 
-Also known as Glob in the common Penopass hive-slang, Hyperexia is a refined chemical from the wastelands. When ingested in frequent measured doses, it will thicken the skin into a rubbery texture. Consumers will gain a greater tolerance for extremes of heat and cold, allowing them to function normally where others would require specialised clothing. This is especially useful as the Penopassian days can reach sweltering temperatures, and the nights can freeze blood. Hyperexia consumers gain the Resistance (Cold, Heat) Talent and as it drives a much higher metabolic rate, they will suffer 1 point of Fatigue. Hyperexia must be taken at least a dozen times over the course of as many days before it takes effect. After which the user must take one dose every week to maintain their thickened skin.
+Also known as Glob in the common Penopass hive-slang, Hyperexia is a refined chemical from the wastelands. When ingested in frequent measured doses, it will thicken the skin into a rubbery texture. Consumers will gain a greater tolerance for extremes of heat and cold, allowing them to function normally where others would require specialised clothing. This is especially useful as the Penopassian days can reach sweltering temperatures, and the nights can freeze blood.
+
+Hyperexia consumers gain the Resistance (Cold, Heat) Talent and as it drives a much higher metabolic rate, they will suffer 1 point of Fatigue. Hyperexia must be taken at least a dozen times over the course of as many days before it takes effect. After which the user must take one dose every week to maintain their thickened skin.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -847,7 +907,9 @@ _Source: DH2 Enemies Without, p. 103_
 
 #### Dark Heresy (1st ed.)
 
-Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.
+Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half.
+
+Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.
 
 _Source: DH1 Daemon Hunter, p. 75_
 
@@ -861,7 +923,9 @@ _Source: DH1 Daemon Hunter, p. 75_
 
 #### Dark Heresy (1st ed.)
 
-Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to [Awareness](../skills/awareness-skill.md) tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inflict -20 to all vision-based tests for that day.
+Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind.
+
+Users gain +20 to [Awareness](../skills/awareness-skill.md) tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inflict -20 to all vision-based tests for that day.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -907,7 +971,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 #### Dark Heresy (1st ed.)
 
-(Instant / –20 / Psychotropic) Very similar in effect to Lho-Sticks, Lho can be injected or applied via dermal patch. The substance gets into the user’s system, causing the same distinctive scent as the smoked variety, though of lesser intensity. The subject will enter a very relaxed state for 2d5 x 5 minutes. Lho is addictive, requiring a Challenging (+0) WP Test after each week of use, with addiction occurring after 5 failures. Once addicted, the user will suffer a –5 penalty to Toughness, Agility, and Fellowship on any day when he has not used the drug. It takes two weeks to clear one’s system of Lho’s chemical effects. Those that wish to explore the addictive effect of Lho-Sticks can use these addiction rules as well.
+(Instant / –20 / Psychotropic) Very similar in effect to Lho-Sticks, Lho can be injected or applied via dermal patch. The substance gets into the user’s system, causing the same distinctive scent as the smoked variety, though of lesser intensity. The subject will enter a very relaxed state for 2d5 x 5 minutes.
+
+Lho is addictive, requiring a Challenging (+0) WP Test after each week of use, with addiction occurring after 5 failures. Once addicted, the user will suffer a –5 penalty to Toughness, Agility, and Fellowship on any day when he has not used the drug. It takes two weeks to clear one’s system of Lho’s chemical effects. Those that wish to explore the addictive effect of Lho-Sticks can use these addiction rules as well.
 
 _Source: DH1 The Radical's Handbook, p. 161_
 
@@ -979,7 +1045,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 #### Dark Heresy (1st ed.)
 
-The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfi for an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
+The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfi for an unexpected disappearance or bout of madness.
+
+A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
 
 _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”)_
 
@@ -1085,7 +1153,11 @@ _Source: DW Core Rulebook, p. 174_
 
 #### Dark Heresy (1st ed.)
 
-This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all [Carouse](../skills/carouse-skill.md) Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
+This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones.
+
+The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all [Carouse](../skills/carouse-skill.md) Tests. The effects of a single dose lasts 1d5+1 hours.
+
+After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131 (described under “Panimune”)_
 
@@ -1099,7 +1171,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 131 (described under “Panimune”)_
 
 #### Dark Heresy (1st ed.)
 
-(Swift / — / Psychotropic) Also known as “thrill pills,” this drug enhances the subject’s senses at the expense of physical abilities. Some high-born nobles use this substance prior to intense or immersive experiences, such as a play or symphony. Others, however, have discovered it acts as an effective supplement to interrogation, allowing the victim to more fully “appreciate” the skills of the interrogator. Phetamote increases the user’s Perception by 10, but decreases Strength, Toughness, and Agility by 5 each for 1d5 hours. Phetamote is mildly addictive, and requires an Ordinary (+10) Willpower Test after each use, causing addiction after 4 failures. Addicts suffer –10 to their Perception at any time they are not using the drug. It takes 5 days to reverse its addictive effects.
+(Swift / — / Psychotropic) Also known as “thrill pills,” this drug enhances the subject’s senses at the expense of physical abilities. Some high-born nobles use this substance prior to intense or immersive experiences, such as a play or symphony. Others, however, have discovered it acts as an effective supplement to interrogation, allowing the victim to more fully “appreciate” the skills of the interrogator. Phetamote increases the user’s Perception by 10, but decreases Strength, Toughness, and Agility by 5 each for 1d5 hours.
+
+Phetamote is mildly addictive, and requires an Ordinary (+10) Willpower Test after each use, causing addiction after 4 failures. Addicts suffer –10 to their Perception at any time they are not using the drug. It takes 5 days to reverse its addictive effects.
 
 _Source: DH1 The Radical's Handbook, p. 161_
 
@@ -1173,7 +1247,9 @@ _Source: BC Core Rulebook, p. 184_
 
 #### Rogue Trader
 
-Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction. An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).
+Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction.
+
+An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -1299,7 +1375,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 #### Dark Heresy (1st ed.)
 
-Originating in the infamous Hive Volg on Fenksworld, slam is the worst kind of combat drug imaginable. Harvested from the chemical residue found in the intestinal tracts of the man-sized corpse roaches infesting the meat-sumps, it is first crystallised and then ground into a bile-yellow dust. Slam triggers a biological reaction, causing a massive boost in pain resistance and physical power. The user’s muscles and veins visibly spasm and pulse under its influence. Though the effects are short-lived, it is highly sought after despite the long-term damage to the nervous system that even the smallest dose induces. A character who consumes a dose of slam gains the benefits of the Unnatural Strength (× 2) and Unnatural Toughness (× 2) traits for 1d5 Rounds. Once the drug has run its course, a user permanently reduces their Strength and Agility Characteristics by 1d5.
+Originating in the infamous Hive Volg on Fenksworld, slam is the worst kind of combat drug imaginable. Harvested from the chemical residue found in the intestinal tracts of the man-sized corpse roaches infesting the meat-sumps, it is first crystallised and then ground into a bile-yellow dust. Slam triggers a biological reaction, causing a massive boost in pain resistance and physical power. The user’s muscles and veins visibly spasm and pulse under its influence. Though the effects are short-lived, it is highly sought after despite the long-term damage to the nervous system that even the smallest dose induces.
+
+A character who consumes a dose of slam gains the benefits of the Unnatural Strength (× 2) and Unnatural Toughness (× 2) traits for 1d5 Rounds. Once the drug has run its course, a user permanently reduces their Strength and Agility Characteristics by 1d5.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131_
 
@@ -1331,7 +1409,9 @@ _Source: BC Core Rulebook, p. 184_
 
 #### Dark Heresy (2nd ed.)
 
-This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application. Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive.
+This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application.
+
+Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive.
 
 _Source: DH2 Core Rulebook, p. 175_
 
@@ -1364,7 +1444,9 @@ _Source: DH2 Enemies Beyond, p. 88_
 
 #### Dark Heresy (1st ed.)
 
-An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) [Medicae](../skills/medicae-skill.md) Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
+An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura.
+
+Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) [Medicae](../skills/medicae-skill.md) Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131_
 
@@ -1407,13 +1489,23 @@ _Source: BC Tome of Excess, p. 43_
 
 #### Only War
 
-This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from [Table 6–22: Spook Effects](../psychic-rules/random-psychic-powers.md#spook-effects-ow) (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md). Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug would find themselves on the wrong end of a Commissar’s bolt pistol, but addicts will be addicts and it is not uncommon to hear tales of a Guardsman fighting under the influence of spook. The only question he has to ask himself is if the risk of being caught is worth the benefits?
+This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from [Table 6–22: Spook Effects](../psychic-rules/random-psychic-powers.md#spook-effects-ow) (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1.
+
+If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
+
+Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug would find themselves on the wrong end of a Commissar’s bolt pistol, but addicts will be addicts and it is not uncommon to hear tales of a Guardsman fighting under the influence of spook. The only question he has to ask himself is if the risk of being caught is worth the benefits?
 
 _Source: OW Core Rulebook, p. 200_
 
 #### Dark Heresy (2nd ed.)
 
-A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from [Table 5–16: Spook Effects](../psychic-rules/random-psychic-powers.md#spook-effects-dh2) (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1. If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196). Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.
+A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside.
+
+If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from [Table 5–16: Spook Effects](../psychic-rules/random-psychic-powers.md#spook-effects-dh2) (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1.
+
+If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196).
+
+Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.
 
 _Source: DH2 Core Rulebook, p. 175_
 
@@ -1453,7 +1545,9 @@ _Source: RT Into the Storm, p. 135_
 
 #### Black Crusade
 
-Spur is a powerful stimulant that increases overall stamina, ideal for nasty firefights or assaults where a quick burst of energy is literally a lifesaver, but with a serious depressive crash occurring afterwards. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards however the character takes –20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. Spur is very habit forming, and tests to withstand Addiction must be taken at a –10 penalty.
+Spur is a powerful stimulant that increases overall stamina, ideal for nasty firefights or assaults where a quick burst of energy is literally a lifesaver, but with a serious depressive crash occurring afterwards. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards however the character takes –20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active.
+
+Spur is very habit forming, and tests to withstand Addiction must be taken at a –10 penalty.
 
 _Source: BC Core Rulebook, p. 184_
 
@@ -1532,7 +1626,9 @@ _Source: BC Tome of Excess, p. 43_
 
 #### Dark Heresy (1st ed.)
 
-Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes. A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.
+Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes.
+
+A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.
 
 _Source: DH1 The Inquisitor's Handbook, p. 195 (described under “Torpor”)_
 
@@ -1560,7 +1656,11 @@ _Source: DH1 Book of Judgement, p. 72 (described under “The Truth Revealed”)
 
 #### Dark Heresy (1st ed.)
 
-The existence of verita is largely a secret and the Ordos Calixis are very happy to keep it that way. A powerful and singular hallucinogenic, once taken, the drinker’s perceptions shift slowly to reveal the seeming interplay of distant realms, past, present and future; leading its addicts to claim that they can “see through time” to uncover unknown truths and witness incredible visions. Whether verita’s gifts are mere illusions or a sudden immersive vision unfettered by the mortal perceptions of time, is a matter that remains unresolved, but its effects alone are enough to have the Ordos declare it a Moral Threat. The substance’s composition is unknown with many of its trace constituents completely defying analysis. When encountered, it usually takes the form of a viscous deep blue liquid, with a scent suggestive both of flower blossoms and subtle rot. Verita is a drug restricted by its rarity and cost to the very wealthy. Consuming verita imposes a –10 penalty on Willpower Tests and a –20 penalty on Perception Tests for 3d10 minutes. While affected, the imbiber experiences visions and altered perceptions as determined by the GM. The user is always convinced of the truth of these visions and indeed, the contents of their “waking dream” can be valuable for overcoming some challenge or difficulty. Once the drug has run its course, the imbiber must succeed on a Willpower Test or gain 1d5 Insanity Points. Those victims who gain at least 1 Insanity Point also have a 20% chance of gaining 1d5 Corruption Points as well.
+The existence of verita is largely a secret and the Ordos Calixis are very happy to keep it that way. A powerful and singular hallucinogenic, once taken, the drinker’s perceptions shift slowly to reveal the seeming interplay of distant realms, past, present and future; leading its addicts to claim that they can “see through time” to uncover unknown truths and witness incredible visions. Whether verita’s gifts are mere illusions or a sudden immersive vision unfettered by the mortal perceptions of time, is a matter that remains unresolved, but its effects alone are enough to have the Ordos declare it a Moral Threat.
+
+The substance’s composition is unknown with many of its trace constituents completely defying analysis. When encountered, it usually takes the form of a viscous deep blue liquid, with a scent suggestive both of flower blossoms and subtle rot. Verita is a drug restricted by its rarity and cost to the very wealthy.
+
+Consuming verita imposes a –10 penalty on Willpower Tests and a –20 penalty on Perception Tests for 3d10 minutes. While affected, the imbiber experiences visions and altered perceptions as determined by the GM. The user is always convinced of the truth of these visions and indeed, the contents of their “waking dream” can be valuable for overcoming some challenge or difficulty. Once the drug has run its course, the imbiber must succeed on a Willpower Test or gain 1d5 Insanity Points. Those victims who gain at least 1 Insanity Point also have a 20% chance of gaining 1d5 Corruption Points as well.
 
 _Source: DH1 The Inquisitor's Handbook, p. 131_
 

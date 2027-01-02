@@ -3,7 +3,7 @@ title: "Blaise Drajkon, the Oracle"
 slug: blaise-drajkon-the-oracle
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -48,7 +48,9 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 26_
 
 ## Description
 
-The only scion of the powerful Drajkon family of Hive Tertiam, Blaise Drajkon was born with powerful psychic potential. Always an unusually sensitive, keen, and insightful child, upon reaching puberty he began having powerful visions involving religious ecstasy and divine punishment, often accompanied by uncontrollable and painful seizures. As he grew, so did his psychic potential and the frequency of his fits, until he fully manifested his powers at age seventeen. His family was powerful and wealthy enough to keep the young man out of the grasp of the Adeptus Astra Telepathica, but they became increasingly worried as his power increased and his mental and emotional stability eroded. After exhausting more conventional avenues of helping his son come to grips with his horrible gift, Lord Drajkon turned to other, more illicit sources for the answer. Already the head of a leading augmetics consortium, Lord Drajkon delved deep into the dark mysteries of the Magos Biologis. As he exhausted these avenues of research, he turned his increasingly desperate search toward proscribed and heretical technology, falling in with hereteks and radical Magos of the Priesthood of Mars. It was during this time that Lord Drajkon took complete leave of his senses and became a vassal of the Ruinous Powers. Now, after years of gene therapy, neural surgery, and heretical augmentation, his son Blaise Drajkon is at once more and less than human.
+The only scion of the powerful Drajkon family of Hive Tertiam, Blaise Drajkon was born with powerful psychic potential. Always an unusually sensitive, keen, and insightful child, upon reaching puberty he began having powerful visions involving religious ecstasy and divine punishment, often accompanied by uncontrollable and painful seizures. As he grew, so did his psychic potential and the frequency of his fits, until he fully manifested his powers at age seventeen. His family was powerful and wealthy enough to keep the young man out of the grasp of the Adeptus Astra Telepathica, but they became increasingly worried as his power increased and his mental and emotional stability eroded. After exhausting more conventional avenues of helping his son come to grips with his horrible gift, Lord Drajkon turned to other, more illicit sources for the answer.
+
+Already the head of a leading augmetics consortium, Lord Drajkon delved deep into the dark mysteries of the Magos Biologis. As he exhausted these avenues of research, he turned his increasingly desperate search toward proscribed and heretical technology, falling in with hereteks and radical Magos of the Priesthood of Mars. It was during this time that Lord Drajkon took complete leave of his senses and became a vassal of the Ruinous Powers. Now, after years of gene therapy, neural surgery, and heretical augmentation, his son Blaise Drajkon is at once more and less than human.
 
 A strange hybrid of human, machine, and daemon, poor Blaise has had his body, mind, and soul twisted beyond recognition. His limbs are over-long and grafted onto them are dun-coloured, chitinous plates traced with gold circuitry. His twisted hands rest at the end of pale, limp arms, and what can be seen of his face looks like an unsettling fusion of advanced augmetics and circuit-laced chitin. He is permanently melded to his command chair, which boosts his psychic powers and keeps him alive. When he speaks to the Acolytes, he talks in a sing-song voice that belies the madness and rage that boils within him. In all, he is a piteous, but dangerous, opponent and his mere existence is anathema to everything the Imperium of Man stands for.
 

@@ -3,7 +3,7 @@ title: "Daemon Engines"
 slug: daemon-engines
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [bc]
 tags: [rules, dark-arts, line-bc]
 sources:
@@ -76,10 +76,14 @@ The Heretics must determine the Characteristics, Wounds, Binding Strength, Skill
 **Traits:** Daemon Engines gain Traits from several different sources, as listed below:
 
 - The Auto-Stabilised, Daemonforge, Daemon Engine (X) (where X is a value equal to twice the Binding Strength), and Fear (2) Traits.
-- The Machine (X) Trait and Unnatural Strength (X) Traits where X is a value determined by consulting Table 2–8: Daemon Engine Trait Values on page 51.
+- The Machine (X) Trait and Unnatural Strength (X) Traits where X is a value determined by consulting Table 2–8:
+
+  Daemon Engine Trait Values on page 51.
 - A Trait associated with Movement based on the Shell.
 - Up to three Traits from the list of Traits the Daemon trapped within possesses. The Heretics cannot select the Daemonic Trait this way, as it is already encapsulated in the Daemon Engine Trait. The Daemon Engine gains the chosen Traits (provided that the Game Master deems them appropriate).
-- Three randomly generated Traits from Table 2–9: Daemon Engine Traits (see page 51).
+- Three randomly generated Traits from Table 2–9:
+
+  Daemon Engine Traits (see page 51).
 
 **Alignment:** The type of Daemon used to create the Daemon Engine determines the Daemon Engine’s Alignment.
 
@@ -209,12 +213,18 @@ _Source: BC Tome of Decay, p. 50–52, 56, 97_
 
 ### Daemon Engines (BC, Tome of Blood)
 
-Daemon Engines are a bizarre and frightening hybrid of mechanical ingenuity and arcane impossibility. Incorporating the pulsating rage of a Daemon within a base metal form requires strong bindings, powerful enticement or coercion, and blood sacrifice. Each construct acts as both prison and new body for the Daemon, bound into service by its new master but given a corporeal form that it would otherwise struggle to maintain. The Blood Forges of Talax have a unique way of trapping Daemons in their engines. Built into each is a set of bindings known collectively as a Venic Noose, a simple construct filled with the blood of the freshly slain making it almost irresistible to charnel entities and the minions of the Blood God. Once the Daemon emerges to feast on the blood, the noose tightens and the construct is quickly sealed shut around it, locking the Daemon inside. The Daemon’s rage provides the construct with an almost unlimited supply of emotional energy to fuel it. While the process is nowhere near as precise as elsewhere in the Vortex, the shaman-smiths of Talax make some of the most bloodthirsty engines in the Screaming Vortex. They are, however, far from the only ones who manufacture such creations. Regardless of which planet or faction makes them, all Daemon Engines trade the extended durability of a vehicle for the shock and awe factor of daemonic entities striding across the battlefield on legs of metal and ceramite. As a result, all Daemon Engines have the following restrictions:
+Daemon Engines are a bizarre and frightening hybrid of mechanical ingenuity and arcane impossibility. Incorporating the pulsating rage of a Daemon within a base metal form requires strong bindings, powerful enticement or coercion, and blood sacrifice. Each construct acts as both prison and new body for the Daemon, bound into service by its new master but given a corporeal form that it would otherwise struggle to maintain.
+
+The Blood Forges of Talax have a unique way of trapping Daemons in their engines. Built into each is a set of bindings known collectively as a Venic Noose, a simple construct filled with the blood of the freshly slain making it almost irresistible to charnel entities and the minions of the Blood God. Once the Daemon emerges to feast on the blood, the noose tightens and the construct is quickly sealed shut around it, locking the Daemon inside. The Daemon’s rage provides the construct with an almost unlimited supply of emotional energy to fuel it. While the process is nowhere near as precise as elsewhere in the Vortex, the shaman-smiths of Talax make some of the most bloodthirsty engines in the Screaming Vortex.
+
+They are, however, far from the only ones who manufacture such creations. Regardless of which planet or faction makes them, all Daemon Engines trade the extended durability of a vehicle for the shock and awe factor of daemonic entities striding across the battlefield on legs of metal and ceramite. As a result, all Daemon Engines have the following restrictions:
 
 - Daemon Engines use a living creature stat-line as they are considered sentient and not mechanical vehicles.
 - All Daemon Engines have the Daemon Engine Trait (see page 114).
 - Any bound crew members cannot be targeted as they are technically part of the construct.
-- Daemon Engines must be Size Massive (7) or larger. Should the engine receive any critical damage, the extent of the damage is not only in the systems needing repair, but also in the loosening of the Venic Noose or other binding mechanisms which holds the Daemon in place. As the knots relax, the Daemon is able to shuck its bindings and begin to exert its own control over the engine. Should the Daemon break entirely free and compromise the integrity of the engine itself, any creature in the daemon’s path is likely to face a Daemonic Entity of significant power head-on. If a Daemon Engine takes critical damage, consult Table 3–8: Daemon Engine Critical Hit Chart to see the extent of the damage to the internal systems.
+- Daemon Engines must be Size Massive (7) or larger.
+
+  Should the engine receive any critical damage, the extent of the damage is not only in the systems needing repair, but also in the loosening of the Venic Noose or other binding mechanisms which holds the Daemon in place. As the knots relax, the Daemon is able to shuck its bindings and begin to exert its own control over the engine. Should the Daemon break entirely free and compromise the integrity of the engine itself, any creature in the daemon’s path is likely to face a Daemonic Entity of significant power head-on. If a Daemon Engine takes critical damage, consult Table 3–8: Daemon Engine Critical Hit Chart to see the extent of the damage to the internal systems.
 
 **Table 3–8: Daemon Engine Critical Hit Chart**
 
@@ -239,7 +249,9 @@ All Daemon Engines have the following restrictions:
 - Daemon Engines use a living creature profile as they are sentient.
 - All Daemon Engines have the Daemon Engine Trait (see page 86).
 - Any bound crew members cannot be targeted as they are technically part of the construct.
-- They must be Size (7) or larger. Should the engine receive any Critical Damage, the extent of the injury is not only in the systems needing repair, but also in the other binding mechanisms which hold the Daemon in place. As the bindings unravel, the Daemon is able to taste the material world on its own again and it becomes more active in trying to escape. Should the Daemon break entirely free and compromise the integrity of the engine itself, any creature in the Daemon’s path is likely to face a Daemonic Entity of significant power head-on. If a Daemon Engine takes Critical Damage, consult Table 3–9: Daemon Engine Critical Hit Chart on page 86 to see the extent of the damage to the internal systems.
+- They must be Size (7) or larger.
+
+  Should the engine receive any Critical Damage, the extent of the injury is not only in the systems needing repair, but also in the other binding mechanisms which hold the Daemon in place. As the bindings unravel, the Daemon is able to taste the material world on its own again and it becomes more active in trying to escape. Should the Daemon break entirely free and compromise the integrity of the engine itself, any creature in the Daemon’s path is likely to face a Daemonic Entity of significant power head-on. If a Daemon Engine takes Critical Damage, consult Table 3–9: Daemon Engine Critical Hit Chart on page 86 to see the extent of the damage to the internal systems.
 
 Unless otherwise stated as belonging to a specific Chaos Power, Daemon Engines can be aligned with any of the four Chaos Gods and can then take any of the Traits listed for that God. Traits for Tzeentch and Khorne are found in The Tome of Fate and The Tome of Blood, respectively.
 
@@ -257,11 +269,15 @@ _Source: BC Tome of Excess, p. 86–88_
 
 ### Daemon Engines (BC, Tome of Fate)
 
-Daemon engines are bizarre and frightening hybrids of mechanical ingenuity and arcane impossibility. Fusing a daemon to a mechanical construct requires the most precise calculations on both ends of the ætheric spectrum. Any mistake in the incantation often lets the daemon loose, or worse. Any defect in the construction results in the daemon having complete control of a mechanism of mass destruction that was to be its prison. As a result, the forge-masters of all three cities take extreme precautions to prevent mishaps, or at least contain them quickly. Unlike vehicles or war engines, daemon engines trade off the overt durability of total mechanisation for increasing their shock value through fear and warp-spawned abilities. As a result, all daemon engines have the following restrictions:
+Daemon engines are bizarre and frightening hybrids of mechanical ingenuity and arcane impossibility. Fusing a daemon to a mechanical construct requires the most precise calculations on both ends of the ætheric spectrum. Any mistake in the incantation often lets the daemon loose, or worse. Any defect in the construction results in the daemon having complete control of a mechanism of mass destruction that was to be its prison. As a result, the forge-masters of all three cities take extreme precautions to prevent mishaps, or at least contain them quickly.
+
+Unlike vehicles or war engines, daemon engines trade off the overt durability of total mechanisation for increasing their shock value through fear and warp-spawned abilities. As a result, all daemon engines have the following restrictions:
 
 - As they are sentient, daemon engines use regular living creature’s stat-line and overall rules.
 - All daemon engines have the Daemon Engine Trait (see below).
-- Any crew bound inside or to the engine cannot be separately targeted as they are melded into the construct. Should the engine receive Critical Damage, the extent of the damage is measured not only in the systems needing repair, but also in the unravelling of the carefully laid runes and bindings upon the daemon inside. As these bindings are ruined, the daemonic entity may try to exert itself and break the holds the sorcerers have placed on it. If it breaks free, woe to anyone nearby as a daemon’s anger knows no limit! Use Table 3–3: Daemon Engine Critical Hit Chart on page 82 for determining Critical Damage on a daemon engine.
+- Any crew bound inside or to the engine cannot be separately targeted as they are melded into the construct.
+
+  Should the engine receive Critical Damage, the extent of the damage is measured not only in the systems needing repair, but also in the unravelling of the carefully laid runes and bindings upon the daemon inside. As these bindings are ruined, the daemonic entity may try to exert itself and break the holds the sorcerers have placed on it. If it breaks free, woe to anyone nearby as a daemon’s anger knows no limit! Use Table 3–3: Daemon Engine Critical Hit Chart on page 82 for determining Critical Damage on a daemon engine.
 
 **Table 3–3: Daemon Engine Critical Hit Chart**
 

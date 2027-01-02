@@ -3,7 +3,7 @@ title: "Sense Mechanism"
 slug: sense-mechanism
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, divination, line-dh1, line-rt]
 sources:
@@ -39,6 +39,10 @@ _Source: DH1 The Radical's Handbook, p. 150_
 
 ### Rogue Trader
 
-You automatically detect the form and location of all constructs and machinery within Range. Walls, and physical obstacles in excess of 1 metre thick, and living creatures block this Technique. Overbleed 5: Increase this Technique’s Range by 25m, OR increase the distance this Technique can penetrate walls and other physical obstacles by 1 metre OR you learn one of the following pieces of information about the detected constructions and machines: Whether they are Xenos in origin, whether they are tainted by Chaos, OR how prominent the machine spirit within is (this is usually a rough measure of its complexity and how advanced its technology is). At the beginning of each Round you sustain this Technique, you may change its Overbleed Bonuses as you wish.
+You automatically detect the form and location of all constructs and machinery within Range. Walls, and physical obstacles in excess of 1 metre thick, and living creatures block this Technique.
+
+Overbleed 5: Increase this Technique’s Range by 25m, OR increase the distance this Technique can penetrate walls and other physical obstacles by 1 metre OR you learn one of the following pieces of information about the detected constructions and machines: Whether they are Xenos in origin, whether they are tainted by Chaos, OR how prominent the machine spirit within is (this is usually a rough measure of its complexity and how advanced its technology is).
+
+At the beginning of each Round you sustain this Technique, you may change its Overbleed Bonuses as you wish.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 1_

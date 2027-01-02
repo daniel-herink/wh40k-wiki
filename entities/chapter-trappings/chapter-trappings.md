@@ -3,7 +3,7 @@ title: "Chapter Trappings"
 slug: chapter-trappings
 type: gear-category
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [gear, chapter-trapping, line-dw]
 sources:
@@ -155,7 +155,9 @@ _Source: DW Core Rulebook, p. 171_
 
 ### Grisly Trophies
 
-While all Space Marine Chapters have been known to collect trophies from their vanquished foes, such as battle standards, skulls, or battered suits of armour and weapons, in the heat of battle a Flesh Tearer may claim a more grisly trophy from those he kills such as bloody heads or bleeding hearts. These trophies are a primal symbol for the Flesh Tearer of his dominance over the foe—an animalistic response to triumphing in battle and proving one’s strength. While they might fill the Battle-Brother with righteous rage and purpose, calming his Black Rage for a time, they can be repellent to other Space Marines and alarming to lesser warriors who might well wonder if it is to be their head adorning the Battle-Brothers armour next. A Battle-Brother of the Flesh Tearers Chapter may either begin play with Grisly Trophies or acquire them after a mission. Such trophies inevitably decay over time and the GM may require the PC to collect new ones for his Battle-Brother from time to time. While wearing or carrying grisly trophies, the Flesh Tearer gains a +10 to any Willpower Tests to resist the effects of either the Black Rage or the Red Thirst. However, their presence makes those around him more aware of the savage nature of his Chapter, and the Disposition of any NPC Space Marines he must interact with are automatically reduced by two steps. Other kinds of warriors (such as Imperial commanders or civilian populations) will always react with fear or revulsion toward the Battle-Brothers unless they are equally barbaric.
+While all Space Marine Chapters have been known to collect trophies from their vanquished foes, such as battle standards, skulls, or battered suits of armour and weapons, in the heat of battle a Flesh Tearer may claim a more grisly trophy from those he kills such as bloody heads or bleeding hearts. These trophies are a primal symbol for the Flesh Tearer of his dominance over the foe—an animalistic response to triumphing in battle and proving one’s strength. While they might fill the Battle-Brother with righteous rage and purpose, calming his Black Rage for a time, they can be repellent to other Space Marines and alarming to lesser warriors who might well wonder if it is to be their head adorning the Battle-Brothers armour next.
+
+A Battle-Brother of the Flesh Tearers Chapter may either begin play with Grisly Trophies or acquire them after a mission. Such trophies inevitably decay over time and the GM may require the PC to collect new ones for his Battle-Brother from time to time. While wearing or carrying grisly trophies, the Flesh Tearer gains a +10 to any Willpower Tests to resist the effects of either the Black Rage or the Red Thirst. However, their presence makes those around him more aware of the savage nature of his Chapter, and the Disposition of any NPC Space Marines he must interact with are automatically reduced by two steps. Other kinds of warriors (such as Imperial commanders or civilian populations) will always react with fear or revulsion toward the Battle-Brothers unless they are equally barbaric.
 
 _Source: DW Honour the Chapter, p. 58_
 
@@ -203,7 +205,9 @@ _Source: DW First Founding, p. 14_
 
 ### Crusader Medallions
 
-Many members of the Marines Errant have been part of an Imperial crusade at some point during their lifetimes. Those that come to the Deathwatch are usually veterans of such glorious endeavours and wear the badges of their valour on their armour. Crusader medallions come in many forms, and are either symbols painted onto the greaves or braces of a Battle-Brother’s power armour or can be actual medals fixed to his weapons, chest plate, or helmet. The presence of these tokens marks out the Battle-Brother as a crusader and will increase the respect of his peers, though it can also alienate others as every crusade comes with both great victories and bitter defeats. A Marines Errant Battle-Brother can choose to have Crusader Medallions as part of his starting gear, reflecting his time before he joined the Deathwatch. If he does he can choose to use them to improve the Disposition of those he meets that might have participated in the crusade or heard of its deeds. If he does so, then the GM should roll a d10: on a 1-3 the NPC has not heard of the crusade, on a 4-8 the NPC was part of the same crusade or has high regard for those that were and improves his Disposition to the Battle-Brother by one step, on a 9-10 the crusade has a dark meaning for the NPC (he lost too many brothers during it or it reminds him of a shameful incident) and his Disposition is reduced by one step toward the Battle-Brother.
+Many members of the Marines Errant have been part of an Imperial crusade at some point during their lifetimes. Those that come to the Deathwatch are usually veterans of such glorious endeavours and wear the badges of their valour on their armour. Crusader medallions come in many forms, and are either symbols painted onto the greaves or braces of a Battle-Brother’s power armour or can be actual medals fixed to his weapons, chest plate, or helmet. The presence of these tokens marks out the Battle-Brother as a crusader and will increase the respect of his peers, though it can also alienate others as every crusade comes with both great victories and bitter defeats.
+
+A Marines Errant Battle-Brother can choose to have Crusader Medallions as part of his starting gear, reflecting his time before he joined the Deathwatch. If he does he can choose to use them to improve the Disposition of those he meets that might have participated in the crusade or heard of its deeds. If he does so, then the GM should roll a d10: on a 1-3 the NPC has not heard of the crusade, on a 4-8 the NPC was part of the same crusade or has high regard for those that were and improves his Disposition to the Battle-Brother by one step, on a 9-10 the crusade has a dark meaning for the NPC (he lost too many brothers during it or it reminds him of a shameful incident) and his Disposition is reduced by one step toward the Battle-Brother.
 
 _Source: DW Honour the Chapter, p. 50_
 
@@ -219,7 +223,9 @@ _Source: DW Honour the Chapter, p. 82_
 
 ### Marksman Combat Sight
 
-As part of their exceptional marksman training, the Raptors stationed in the Jericho Reach have developed a number of combat sights for use with their weapons, incorporating various aspects of standard Imperial sights but enhanced and improved by the skills of the Chapter’s Tech-Marines. A Raptors Battle-Brother may begin play with a Combat Sight specially developed for his own needs, one he will have trained with and adjusted to his own unique abilities. A Combat Sight has been specially configured for its user and will only grant its full effects to the Battle-Brother it was intended for, its size, shape, and focus matching that Battle-Brother’s own physiology and marksman style. When a Battle-Brother selects a Combat Sight, he chooses two effects from the list below, which become incorporated into his sight. These effects cannot be changed later, and even if the sight is replaced by the Chapter will remain the same. Combat sights can only be attached to pistol and basic weapons, and a weapon may only ever have one sight at any one time.
+As part of their exceptional marksman training, the Raptors stationed in the Jericho Reach have developed a number of combat sights for use with their weapons, incorporating various aspects of standard Imperial sights but enhanced and improved by the skills of the Chapter’s Tech-Marines. A Raptors Battle-Brother may begin play with a Combat Sight specially developed for his own needs, one he will have trained with and adjusted to his own unique abilities. A Combat Sight has been specially configured for its user and will only grant its full effects to the Battle-Brother it was intended for, its size, shape, and focus matching that Battle-Brother’s own physiology and marksman style.
+
+When a Battle-Brother selects a Combat Sight, he chooses two effects from the list below, which become incorporated into his sight. These effects cannot be changed later, and even if the sight is replaced by the Chapter will remain the same. Combat sights can only be attached to pistol and basic weapons, and a weapon may only ever have one sight at any one time.
 
 - Laser Tracer: The sight projects an invisible laser targeter which can only be seen by special filters (built into the lenses of the Space Marine’s helmet). This provides a +10 bonus to hit against targets when taking single shots.
 - Long Range Imaging: More sophisticated than a simple telescopic sight, the Imager brings all targets into stark relief even at long ranges. This sight increases the Range value of any pistol to which it is attached by 10 metres and the Range value of any basic weapon by 20 metres.
@@ -250,7 +256,9 @@ _Source: DW First Founding, p. 20_
 
 ### Icon of the Scorpion
 
-The Red Scorpions often adorn their wargear with an engraved image of their Chapter namesake. These small talisman-like icons remind the bearer of their Chapter’s heritage and their constant drive to purge corruption without as well as within. Bolstered by his conviction, a Red Scorpion Battle-Brother who possesses an Icon of the Scorpion gains a significant resistance to the taint of Chaos. Any time the Battle-Brother would gain a number of Corruption Points, he may make a Challenging (+0) Willpower Test. If this Test is successful, the number of Corruption Points gained is reduced by 1.
+The Red Scorpions often adorn their wargear with an engraved image of their Chapter namesake. These small talisman-like icons remind the bearer of their Chapter’s heritage and their constant drive to purge corruption without as well as within.
+
+Bolstered by his conviction, a Red Scorpion Battle-Brother who possesses an Icon of the Scorpion gains a significant resistance to the taint of Chaos. Any time the Battle-Brother would gain a number of Corruption Points, he may make a Challenging (+0) Willpower Test. If this Test is successful, the number of Corruption Points gained is reduced by 1.
 
 _Source: DW Honour the Chapter, p. 42_
 

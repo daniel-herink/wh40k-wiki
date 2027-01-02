@@ -3,7 +3,7 @@ title: "Behemoth"
 slug: behemoth
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -50,7 +50,9 @@ _Source: RT Stars of Inequity, p. 37_
 
 ## Description
 
-Some worlds support populations of vast, lumbering creatures, capable of rivalling or even dwarfing battle tanks and shuttles with their bulk. These beasts are typically placid and unaggressive, but supremely confident against smaller threats. The incredible demands of supporting life at this scale rarely allow for such species to be particularly numerous or social, so they often roam alone across vast expanses. Their territorial instincts do not usually extend to sentient life, such as humans, but even the most staid and unresponsive of their kind would likely take the arrival of a prefabricated base or the passage of vehicles as an invasion of their domain. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
+Some worlds support populations of vast, lumbering creatures, capable of rivalling or even dwarfing battle tanks and shuttles with their bulk. These beasts are typically placid and unaggressive, but supremely confident against smaller threats. The incredible demands of supporting life at this scale rarely allow for such species to be particularly numerous or social, so they often roam alone across vast expanses. Their territorial instincts do not usually extend to sentient life, such as humans, but even the most staid and unresponsive of their kind would likely take the arrival of a prefabricated base or the passage of vehicles as an invasion of their domain.
+
+The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 - Beyond Challenge: The threats of lesser life forms mean almost nothing to this species. They receive all of the Talents listed in the Profile, instead of choosing one.
 - Impossible Grace: The speed and agility of this species is far beyond what could reasonably be expected of such creatures. Increase the creature’s Agility Characteristic by 20.

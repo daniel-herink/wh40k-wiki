@@ -3,7 +3,7 @@ title: "Treasure Generator"
 slug: treasure-generator
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, planetside-adventures, line-rt]
 sources:
@@ -24,7 +24,9 @@ sources:
 
 ## Treasure Generator
 
-Besides the lure of adventure and fame, Rogue Traders and Explorers journey into the uncharted reaches of the Koronus Expanse in search of fortune and treasures beyond reckoning. Though Halo Artefacts are the most infamous objects smuggled from the corpse-stars and lost worlds beyond the Maw, many other treasures still wait to be discovered (or re-discovered) by Mankind. From weapons and devices crafted tens of millennia ago, during the Dark Age of Technology, to strange relics of long-dead xenos, to obscure items whose origins are a mystery to even the most knowledgeable technographer, the spoils of a thousand worlds await the intrepid Explorer. This section deals with some of the rare and strange weapons and artefacts the Explorers might discover while delving into the darkest regions of the Expanse. GMs can use the following tables to create brand new weapons, armour, and other items from scratch, or pick and choose elements to create customised treasures for their campaigns.
+Besides the lure of adventure and fame, Rogue Traders and Explorers journey into the uncharted reaches of the Koronus Expanse in search of fortune and treasures beyond reckoning. Though Halo Artefacts are the most infamous objects smuggled from the corpse-stars and lost worlds beyond the Maw, many other treasures still wait to be discovered (or re-discovered) by Mankind. From weapons and devices crafted tens of millennia ago, during the Dark Age of Technology, to strange relics of long-dead xenos, to obscure items whose origins are a mystery to even the most knowledgeable technographer, the spoils of a thousand worlds await the intrepid Explorer.
+
+This section deals with some of the rare and strange weapons and artefacts the Explorers might discover while delving into the darkest regions of the Expanse. GMs can use the following tables to create brand new weapons, armour, and other items from scratch, or pick and choose elements to create customised treasures for their campaigns.
 
 ## Treasure Type
 
@@ -42,7 +44,11 @@ When the Explorers encounter a cache of lost treasure, the GM can use [Table 2�
 
 ### All That Glitters...
 
-The galaxy is filled with boundless riches, weapons and artefacts fashioned on a million different worlds, across hundreds of millennia. In the wilds of the Halo Stars, wonders beyond imagining wait to be discovered, but not all treasures gleam with the same lustre. New and unique rewards and loot can supply a satisfying conclusion to a hard-fought battle or tough Endeavour. GMs can use the Treasure Generator to quickly create items with extraordinary qualities, but a bit of creativity can add significantly to their allure. Giving an item a bit of colour and history can bring it to life, and working it organically into the narrative of an adventure can make it a far more memorable and cherished prize. Finding a xenos power sword or unknown plasma gun is fine, but taking a glimmersteel demiklaive from the lifeless hands of a defeated Crow Spirit corsair or pulling an ornate plasma gun with a reaction chamber that pulsates with a sickly green aura found in the sarcophagus of an ancient, mummified warrior-king has more brio and appeal. Likewise, GMs should not feel bound by the bonuses and Qualities listed here. A Yu’Vath weapon might fire Warp-impregnated crystal shards, a flamer possessed by the spirit of a Plaguebearer of Nurgle might spew disgusting, corrosive bile instead of flames, or the relic-rifle of Saint Numeri IV might ignore the psychic protections that heretics use to try to hide from their due “redemption” in the eyes of the Emperor.
+The galaxy is filled with boundless riches, weapons and artefacts fashioned on a million different worlds, across hundreds of millennia. In the wilds of the Halo Stars, wonders beyond imagining wait to be discovered, but not all treasures gleam with the same lustre. New and unique rewards and loot can supply a satisfying conclusion to a hard-fought battle or tough Endeavour.
+
+GMs can use the Treasure Generator to quickly create items with extraordinary qualities, but a bit of creativity can add significantly to their allure. Giving an item a bit of colour and history can bring it to life, and working it organically into the narrative of an adventure can make it a far more memorable and cherished prize. Finding a xenos power sword or unknown plasma gun is fine, but taking a glimmersteel demiklaive from the lifeless hands of a defeated Crow Spirit corsair or pulling an ornate plasma gun with a reaction chamber that pulsates with a sickly green aura found in the sarcophagus of an ancient, mummified warrior-king has more brio and appeal.
+
+Likewise, GMs should not feel bound by the bonuses and Qualities listed here. A Yu’Vath weapon might fire Warp-impregnated crystal shards, a flamer possessed by the spirit of a Plaguebearer of Nurgle might spew disgusting, corrosive bile instead of flames, or the relic-rifle of Saint Numeri IV might ignore the psychic protections that heretics use to try to hide from their due “redemption” in the eyes of the Emperor.
 
 ### Melee Weapons
 
@@ -190,7 +196,9 @@ This artefact is well-wrought and finely honed, despite decades or centuries of 
 
 ## Archeotech
 
-Products of the Dark Age of Technology, when Mankind’s technology was at its zenith, these items are remarkable for their craftsmanship, precision, and effectiveness. Archeotech weapons and armour exceed even the finest craftsmanship of the 41st Millennium. When creating an item in this category, the GM should roll once on [Table 2–31](#archeotech): Miracles of the Dark Age. All items from the Dark Age of Technology surpass modern standards— the GM should also roll on [Table 2–34](#origins): Craftsmanship (see page 92), and increase the result of his roll by 3 (to a maximum of 10). The GM should also roll twice on [Table 2–35](#origins): Quirks (see page 92). Unfortunately, because of their venerable designs and the long-lost secrets used to create them, repairing Archeotech treasures (should they become damaged) requires the would-be tinkerer to succeed at a Challenging (+0) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test before he can even make an attempt to repair it.
+Products of the Dark Age of Technology, when Mankind’s technology was at its zenith, these items are remarkable for their craftsmanship, precision, and effectiveness. Archeotech weapons and armour exceed even the finest craftsmanship of the 41st Millennium.
+
+When creating an item in this category, the GM should roll once on [Table 2–31](#archeotech): Miracles of the Dark Age. All items from the Dark Age of Technology surpass modern standards— the GM should also roll on [Table 2–34](#origins): Craftsmanship (see page 92), and increase the result of his roll by 3 (to a maximum of 10). The GM should also roll twice on [Table 2–35](#origins): Quirks (see page 92). Unfortunately, because of their venerable designs and the long-lost secrets used to create them, repairing Archeotech treasures (should they become damaged) requires the would-be tinkerer to succeed at a Challenging (+0) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test before he can even make an attempt to repair it.
 
 **Table 2–31: Miracles of the Dark Age**
 

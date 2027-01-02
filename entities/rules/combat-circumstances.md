@@ -3,7 +3,7 @@ title: "Combat Circumstances"
 slug: combat-circumstances
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -209,7 +209,9 @@ _Source: DH1 Core Rulebook, p. 199–200_
 
 ### Combat Circumstances (RT)
 
-Rogue TRadeR offers endless potential for gripping, dramatic, white-knuckle action. Combat is essential element for such action, and each combat, from simple corridor shoot-outs to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous. Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Explorers should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Explorer. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular test or the outcome of any unusual situation.
+Rogue TRadeR offers endless potential for gripping, dramatic, white-knuckle action. Combat is essential element for such action, and each combat, from simple corridor shoot-outs to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous.
+
+Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Explorers should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Explorer. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular test or the outcome of any unusual situation.
 
 #### Cover (RT)
 
@@ -333,7 +335,9 @@ When a character makes a ranged attack against a target that is two metres away 
 
 #### Prone (RT)
 
-A character is considered Prone any time he lying on the ground. Weapon Skill Tests made to attack Prone targets are Ordinary (+10), but Ballistic Skill Tests made to hit Prone targets are Difficult (–10) unless the attacker is at Point Blank Range. A character who is Prone suffers a –10 penalty to Weapon Skill Tests and a –20 penalty to [Dodge](../skills/dodge-skill.md) Tests. Unless a character is engaged in a Grapple, he can drop Prone as a Free Action.
+A character is considered Prone any time he lying on the ground. Weapon Skill Tests made to attack Prone targets are Ordinary (+10), but Ballistic Skill Tests made to hit Prone targets are Difficult (–10) unless the attacker is at Point Blank Range. A character who is Prone suffers a –10 penalty to Weapon Skill Tests and a –20 penalty to [Dodge](../skills/dodge-skill.md) Tests.
+
+Unless a character is engaged in a Grapple, he can drop Prone as a Free Action.
 
 #### Short Range (RT)
 
@@ -368,7 +372,9 @@ When a character has no idea that he about to be attacked, he is considered an U
 
 #### Weapon Jams (RT)
 
-So capricious is the whim of the 41st Millennium that many of the ranged weapons Explorers use will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round. Note: Some weapons, such as plasma guns, grenades and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
+So capricious is the whim of the 41st Millennium that many of the ranged weapons Explorers use will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round.
+
+Note: Some weapons, such as plasma guns, grenades and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
 
 #### Weather and Unnatural Conditions (RT)
 
@@ -380,7 +386,11 @@ _Source: RT Core Rulebook, p. 247–250_
 
 ### Combat Circumstances (DW)
 
-Deathwatch offers endless potential for gripping, dramatic, white-knuckle action. Combat is an essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous. Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Battle-Brothers should make as much use of beneficial circumstances as possible. A good plan, suitable equipment, or skillful use of tactics can often make the difference between life and death for a character. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the difficulty of any particular test or the outcome of any unusual situation.
+Deathwatch offers endless potential for gripping, dramatic, white-knuckle action. Combat is an essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous.
+
+Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies.
+
+Battle-Brothers should make as much use of beneficial circumstances as possible. A good plan, suitable equipment, or skillful use of tactics can often make the difference between life and death for a character. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the difficulty of any particular test or the outcome of any unusual situation.
 
 #### Cover (DW)
 
@@ -490,7 +500,9 @@ When a character makes a ranged attack against a target that is two metres away 
 
 #### Prone (DW)
 
-A character is considered Prone any time he is lying on the ground. Weapon Skill Tests made to attack Prone targets are Ordinary (+10), but Ballistic Skill Tests made to hit Prone targets are Difficult (–10) unless the attacker is at Point Blank Range. A character who is Prone suffers a –10 penalty to Weapon Skill Tests and a –20 penalty to [Dodge](../skills/dodge-skill.md) Tests. Unless a character is engaged in a Grapple, he can drop Prone as a Free Action.
+A character is considered Prone any time he is lying on the ground. Weapon Skill Tests made to attack Prone targets are Ordinary (+10), but Ballistic Skill Tests made to hit Prone targets are Difficult (–10) unless the attacker is at Point Blank Range. A character who is Prone suffers a –10 penalty to Weapon Skill Tests and a –20 penalty to [Dodge](../skills/dodge-skill.md) Tests.
+
+Unless a character is engaged in a Grapple, he can drop Prone as a Free Action.
 
 #### Short Range (DW)
 
@@ -510,7 +522,9 @@ When a character has no idea that he is about to be attacked, he is considered a
 
 #### Weapon Jams (DW)
 
-Such is the capricious whim of the 41st Millennium that many of the ranged weapons characters use will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has Jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round. Note: Some weapons, such as plasma guns, grenades, and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst, and Suppressing Fire Actions.
+Such is the capricious whim of the 41st Millennium that many of the ranged weapons characters use will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has Jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round.
+
+Note: Some weapons, such as plasma guns, grenades, and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst, and Suppressing Fire Actions.
 
 #### Weather, Smoke, and Unnatural Conditions (DW)
 
@@ -537,7 +551,9 @@ _Source: DW Core Rulebook, p. 247–250_
 
 ### Combat Circumstances (BC)
 
-BLACK CRUSADE offers endless potential for gripping, dramatic, white-knuckle action. Combat is essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous. Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Heretics should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for a Heretic. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular test or the outcome of any unusual situation.
+BLACK CRUSADE offers endless potential for gripping, dramatic, white-knuckle action. Combat is essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous.
+
+Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Heretics should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for a Heretic. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular test or the outcome of any unusual situation.
 
 #### Cover (BC)
 
@@ -637,7 +653,9 @@ When a character has no idea that he about to be attacked, he is considered an U
 
 #### Weapon Jams (BC)
 
-Weapons may jam either through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round. Note: Some weapons, such as plasma guns, grenades and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
+Weapons may jam either through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the test is failed, the weapon is still Jammed, though the character can attempt to clear it again next Round.
+
+Note: Some weapons, such as plasma guns, grenades and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
 
 #### Weather and Unnatural Conditions (BC)
 
@@ -649,7 +667,9 @@ _Source: BC Core Rulebook, p. 246–247_
 
 ### Combat Circumstances (OW)
 
-Only War offers endless potential for gripping, dramatic, white-knuckle action. Combat is an essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous. Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to Tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Player Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Imperial Guardsman. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular Test, or the outcome of any unusual situation.
+Only War offers endless potential for gripping, dramatic, white-knuckle action. Combat is an essential element for such action, and each combat, from simple corridor shootouts to titanic civilisation-crushing battles, should offer unique experiences. The combat circumstances described in this section offer many ways to help make every combat exciting, varied, and dangerous.
+
+Combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Many circumstances alter the difficulty of tasks by providing bonuses or penalties to Tests, while others provide opportunities for characters to leverage good fortune, or exploit misfortunes that befall their enemies. Player Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Imperial Guardsman. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular Test, or the outcome of any unusual situation.
 
 #### Cover (OW)
 
@@ -791,7 +811,9 @@ When a character has no idea that he about to be attacked, he is considered an U
 
 #### Weapon Jams (OW)
 
-Weapons may jam either through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96 to 00 on a Ranged attack, in addition to being an automatic miss, also indicates the weapon has jammed. A jammed weapon cannot be fired until it is cleared. Clearing a jam is a Full Action that requires a Ballistic Skill Test. If the Test is successful then the jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the Test is failed, the weapon is still jammed, though the character can attempt to clear it again next Round. Note: Some weapons, such as plasma guns, grenades, and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter VI: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
+Weapons may jam either through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96 to 00 on a Ranged attack, in addition to being an automatic miss, also indicates the weapon has jammed. A jammed weapon cannot be fired until it is cleared. Clearing a jam is a Full Action that requires a Ballistic Skill Test. If the Test is successful then the jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the Test is failed, the weapon is still jammed, though the character can attempt to clear it again next Round.
+
+Note: Some weapons, such as plasma guns, grenades, and missiles, are particularly dangerous to use. For these weapons, refer to their descriptions and Weapon Special Qualities (see Chapter VI: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
 
 #### Weather and Unnatural Conditions (OW)
 
@@ -803,11 +825,15 @@ _Source: OW Core Rulebook, p. 254–256_
 
 ### Combat Circumstances (DH2)
 
-No two combats ever unfold in the same way; each one is a unique experience with different terrain, environments, weather, and a variety of other factors. Combat circumstances cover any situational effects that have an impact on combat outside of the actions the characters are performing. Many circumstances offer modifications to tests, making them easier or harder to achieve, and often there can be multiple modifications such as fighting in a night-time rainstorm, or a muddy field on a high-grav world. When these combinations occur, simply add the modifiers together (remembering that positive and negative modifiers cancel each other out). This might bring the overall modifier to a very high number, making the test ridiculously easy or essentially impossible, and in these cases the GM can simply declare the test succeeds or fails with no dice roll needed. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the difficulty of any particular test, or the outcome of any unusual situation.
+No two combats ever unfold in the same way; each one is a unique experience with different terrain, environments, weather, and a variety of other factors. Combat circumstances cover any situational effects that have an impact on combat outside of the actions the characters are performing.
+
+Many circumstances offer modifications to tests, making them easier or harder to achieve, and often there can be multiple modifications such as fighting in a night-time rainstorm, or a muddy field on a high-grav world. When these combinations occur, simply add the modifiers together (remembering that positive and negative modifiers cancel each other out). This might bring the overall modifier to a very high number, making the test ridiculously easy or essentially impossible, and in these cases the GM can simply declare the test succeeds or fails with no dice roll needed. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the difficulty of any particular test, or the outcome of any unusual situation.
 
 #### Cover (DH2)
 
-Given the extreme lethality of weapons in the 41st Millennium, taking cover in combat is often an excellent way to survive. When a character hides behind cover in a fire-fight, he conceals a portion of his body, protecting it from enemy fire. There are no penalties to Ballistic Skill tests made to attack targets standing behind cover. However, there is a chance that the shot can hit the cover rather than the target. It is up to the Acolyte to decide which parts of his form he is exposing when behind cover, but as a general rule, a character firing around or over cover will have his Body and Legs concealed. If the shot would hit a location that is concealed behind cover, work out the damage against the Armour points of the cover instead, with any excess being applied to the target as normal (see Table 7–4: Cover Examples for a guide to the Armour points of different kinds of cover). If a Hit Location would benefit from multiple cover bonuses, the character chooses which one he would like to use, and only gains the benefits from that one source.
+Given the extreme lethality of weapons in the 41st Millennium, taking cover in combat is often an excellent way to survive. When a character hides behind cover in a fire-fight, he conceals a portion of his body, protecting it from enemy fire. There are no penalties to Ballistic Skill tests made to attack targets standing behind cover. However, there is a chance that the shot can hit the cover rather than the target. It is up to the Acolyte to decide which parts of his form he is exposing when behind cover, but as a general rule, a character firing around or over cover will have his Body and Legs concealed. If the shot would hit a location that is concealed behind cover, work out the damage against the Armour points of the cover instead, with any excess being applied to the target as normal (see Table 7–4: Cover Examples for a guide to the Armour points of different kinds of cover).
+
+If a Hit Location would benefit from multiple cover bonuses, the character chooses which one he would like to use, and only gains the benefits from that one source.
 
 #### Damaging Cover (DH2)
 

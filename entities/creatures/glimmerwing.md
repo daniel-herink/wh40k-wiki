@@ -3,7 +3,7 @@ title: "Glimmerwing"
 slug: glimmerwing
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -48,6 +48,8 @@ _Source: BC Tome of Fate, p. 44_
 
 ## Description
 
-This creature has been seen accompanying a number of Velklir sorcerer-lords. What purpose they serve in their obsessive study of astronomy is unknown, but these vibrantly coloured winged familiars—not truly alive yet not truly dead—are thought to act as spies and even psychic amplifiers. A Heretic dedicated to Tzeentch and who also possesses the Psyker Trait may take a Glimmerwing as a Greater Minion of Chaos.
+This creature has been seen accompanying a number of Velklir sorcerer-lords. What purpose they serve in their obsessive study of astronomy is unknown, but these vibrantly coloured winged familiars—not truly alive yet not truly dead—are thought to act as spies and even psychic amplifiers.
+
+A Heretic dedicated to Tzeentch and who also possesses the Psyker Trait may take a Glimmerwing as a Greater Minion of Chaos.
 
 _Source: BC Tome of Fate, p. 44_

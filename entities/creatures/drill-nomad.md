@@ -3,7 +3,7 @@ title: "Drill Nomad"
 slug: drill-nomad
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -48,6 +48,8 @@ _Source: BC Tome of Blood, p. 105_
 
 ## Description
 
-The humans that serve aboard the drill rigs spend a challenging existence of conflict and desperation. Few choose this life; most are either born to it or exiled from one of Messia’s cities. For the exiles, only a spectacularly successful mission might provide them with the payments necessary to return to a city with some degree of security. In contrast, those born to the life of a driller look to such a success as a means of preserving their clan’s vital machinery so that future generations may continue to exploit the world’s resources. When travelling upon the daylight side of Messia, the drillrigs attempt to find a secure location so that they might safely burrow deep into the planet’s crust to extract promethium, for daytime means vicious mutant attacks. In contrast, travel across the nightside is only undertaken for prospecting missions as a long stop risks the slower but dangerously powerful hordes that can overcome the security of even a massive rig.
+The humans that serve aboard the drill rigs spend a challenging existence of conflict and desperation. Few choose this life; most are either born to it or exiled from one of Messia’s cities. For the exiles, only a spectacularly successful mission might provide them with the payments necessary to return to a city with some degree of security. In contrast, those born to the life of a driller look to such a success as a means of preserving their clan’s vital machinery so that future generations may continue to exploit the world’s resources.
+
+When travelling upon the daylight side of Messia, the drillrigs attempt to find a secure location so that they might safely burrow deep into the planet’s crust to extract promethium, for daytime means vicious mutant attacks. In contrast, travel across the nightside is only undertaken for prospecting missions as a long stop risks the slower but dangerously powerful hordes that can overcome the security of even a massive rig.
 
 _Source: BC Tome of Blood, p. 105_

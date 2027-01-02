@@ -3,7 +3,7 @@ title: "Nurgling"
 slug: nurgling
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -67,7 +67,9 @@ _Source: DH1 Creatures Anathema, p. 125_
 
 ### Description
 
-…and the Great Father marks out those who are chosen with the gift of his Nurglings. These servants bear on their multitudinous backs his champions and chosen. They will war for them and nurture them and aid them in spreading the gifts of Father Nurgle to the undeserving and unappreciative Imperium of Man… –From a fragment of the Liber Pestilentia Nurglings are the lowest servants of Nurgle, the Chaos God of Decay. These diminutive yet corpulent daemons chatter and squabble amongst themselves, seeming to take delight in malicious mischief. These tiny daemons support the followers of their blasphemous deity in battle by swarming over foes, biting and blinding them. Other Nurglings act as chortling servants, bearing champions of decay into combat atop a pestilential palanquin made up of rotted boards. Quite possibly the most disgusting creatures in existence, Nurglings are covered in horns, pustules, and tumours. These deformities cover every inch of their bodies except for their beady little black eyes and fang–filled oversized mouths. In combat, the Nurglings’ two greatest advantages are their overwhelming numbers and the propensity for foes to underestimate them based on their comical appearance and diminutive size. There exists no more horrible fate than to be devoured alive by a filthy living carpet of tiny daemonic gluttons. Fanatically aggressive and heedless of their own destruction, Nurglings will fling themselves at the enemy in a rolling tide of pestilence.
+…and the Great Father marks out those who are chosen with the gift of his Nurglings. These servants bear on their multitudinous backs his champions and chosen. They will war for them and nurture them and aid them in spreading the gifts of Father Nurgle to the undeserving and unappreciative Imperium of Man… –From a fragment of the Liber Pestilentia Nurglings are the lowest servants of Nurgle, the Chaos God of Decay. These diminutive yet corpulent daemons chatter and squabble amongst themselves, seeming to take delight in malicious mischief. These tiny daemons support the followers of their blasphemous deity in battle by swarming over foes, biting and blinding them. Other Nurglings act as chortling servants, bearing champions of decay into combat atop a pestilential palanquin made up of rotted boards.
+
+Quite possibly the most disgusting creatures in existence, Nurglings are covered in horns, pustules, and tumours. These deformities cover every inch of their bodies except for their beady little black eyes and fang–filled oversized mouths. In combat, the Nurglings’ two greatest advantages are their overwhelming numbers and the propensity for foes to underestimate them based on their comical appearance and diminutive size. There exists no more horrible fate than to be devoured alive by a filthy living carpet of tiny daemonic gluttons. Fanatically aggressive and heedless of their own destruction, Nurglings will fling themselves at the enemy in a rolling tide of pestilence.
 
 Definition: Plague Daemon, Malleus Minima
 

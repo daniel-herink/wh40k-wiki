@@ -3,7 +3,7 @@ title: "Death World"
 slug: death-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, ow, dh2]
 tags: [home-world, line-rt, line-ow, line-dh2]
 sources:
@@ -66,7 +66,11 @@ Upon death worlds, the plants, beasts, and sometimes even the environment itself
 
 #### Life On A Death World
 
-Death worlds, whilst not common within the Imperium, can be found in every segmentum. From the depths of the jungle hell of Catachan to the predator-filled deserts of Luther Mcintyre, death worlds have a well-earned reputation as some of the most dangerous planets in the galaxy. The inhabitants of these worlds are determined, tenacious people, highly valued for their strength and stamina, and are often drawn upon as recruits for both the Imperial Guard and some Space Marine Chapters. For most death worlds, their inhabitants are their only exports. Death worlds vary widely in appearance and environment; some are rich and verdant, stalked by ambulatory, carnivorous plants, whilst others are empty deserts scoured by ionic storms. Each death world presents a thousand new and different ways to die, such as the scythewinds of Mortressa or the corrosive, alkaline storm-mires of Burnscour. Those unlucky enough to be raised on a death world are generally pragmatic and fatalistic. Death is a constant companion, and only by accepting that can a death worlder hope to reach maturity with his sanity intact. Usually, the greatest achievement a death worlder can strive for is to achieve some truly impressive feat before his death, so he will be remembered by his descendants. If a death worlder actually makes it off-world, he is likely to view distant worlds with jaded eyes. After all, he has already seen the worst the galaxy has to offer, for surely nothing can exceed the horrors of his birth world.
+Death worlds, whilst not common within the Imperium, can be found in every segmentum. From the depths of the jungle hell of Catachan to the predator-filled deserts of Luther Mcintyre, death worlds have a well-earned reputation as some of the most dangerous planets in the galaxy. The inhabitants of these worlds are determined, tenacious people, highly valued for their strength and stamina, and are often drawn upon as recruits for both the Imperial Guard and some Space Marine Chapters. For most death worlds, their inhabitants are their only exports.
+
+Death worlds vary widely in appearance and environment; some are rich and verdant, stalked by ambulatory, carnivorous plants, whilst others are empty deserts scoured by ionic storms. Each death world presents a thousand new and different ways to die, such as the scythewinds of Mortressa or the corrosive, alkaline storm-mires of Burnscour.
+
+Those unlucky enough to be raised on a death world are generally pragmatic and fatalistic. Death is a constant companion, and only by accepting that can a death worlder hope to reach maturity with his sanity intact. Usually, the greatest achievement a death worlder can strive for is to achieve some truly impressive feat before his death, so he will be remembered by his descendants. If a death worlder actually makes it off-world, he is likely to view distant worlds with jaded eyes. After all, he has already seen the worst the galaxy has to offer, for surely nothing can exceed the horrors of his birth world.
 
 #### Characters
 

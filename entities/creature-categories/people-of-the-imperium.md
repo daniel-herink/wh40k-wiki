@@ -3,7 +3,7 @@ title: "People of the Imperium"
 slug: people-of-the-imperium
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -447,7 +447,9 @@ The following represents a useful cross-section of mankind as it might well be e
 
 #### The Masses of Humanity
 
-While the individual entries in this section represent important, dangerous, or in other ways interesting NPCs Explorers may encounter, the following can be used as a rough series of templates for the countless common souls of humanity besides, themed towards the hardy survivors of the Koronus Expanse. Humanity has spread across the stars like a plague in uncounted numbers. Many are born into toil and die knowing little else, while others slaved to the Imperium’s labyrinthine bureaucracy spend years copying words from decaying parchment to fresh, never understanding a single word they write. Life beyond the Imperium’s borders is if anything more uncertain and dangerous, with hardscrabble colonists eking out lives on the edge of starvation, threatened at all sides from strange creature, rampaging xenos, and the laughter of thirsting gods.
+While the individual entries in this section represent important, dangerous, or in other ways interesting NPCs Explorers may encounter, the following can be used as a rough series of templates for the countless common souls of humanity besides, themed towards the hardy survivors of the Koronus Expanse.
+
+Humanity has spread across the stars like a plague in uncounted numbers. Many are born into toil and die knowing little else, while others slaved to the Imperium’s labyrinthine bureaucracy spend years copying words from decaying parchment to fresh, never understanding a single word they write. Life beyond the Imperium’s borders is if anything more uncertain and dangerous, with hardscrabble colonists eking out lives on the edge of starvation, threatened at all sides from strange creature, rampaging xenos, and the laughter of thirsting gods.
 
 _Source: RT Core Rulebook, p. 371_
 
@@ -499,7 +501,9 @@ _Source: OW Core Rulebook, p. 372_
 
 ### Luggnum Sewer Rats 3rd Light Infantry
 
-Hailing from a not-so-dissimilar mining world, the Luggnum Sewer Rats were a natural choice for the Imperial action on Hervara. The Sewer Rats’ experience in tunnel-fighting has proved highly effective against the Severan Dominate forces, despite their encounters taking place on the Hervara Excavatory Warriors’s home turf. While the Hervara Excavatory Warriors are also experienced in such environs—indeed, these are the tunnels of their own home world—Luggnum training places a higher emphasis on close-quarters combat. As is the case with most Imperial Guard Regiments, the basic Luggnum infantry squad consists often men, led by a Sergeant, and usually including one weapon specialist with a melta gun— the preferred special weapon of the Luggnum 3rd.
+Hailing from a not-so-dissimilar mining world, the Luggnum Sewer Rats were a natural choice for the Imperial action on Hervara. The Sewer Rats’ experience in tunnel-fighting has proved highly effective against the Severan Dominate forces, despite their encounters taking place on the Hervara Excavatory Warriors’s home turf. While the Hervara Excavatory Warriors are also experienced in such environs—indeed, these are the tunnels of their own home world—Luggnum training places a higher emphasis on close-quarters combat.
+
+As is the case with most Imperial Guard Regiments, the basic Luggnum infantry squad consists often men, led by a Sergeant, and usually including one weapon specialist with a melta gun— the preferred special weapon of the Luggnum 3rd.
 
 _Source: OW Final Testament, p. 129_
 
@@ -513,7 +517,9 @@ _Source: OW Final Testament, p. 130_
 
 ### Tallarn 35th
 
-The 35th Tallarn Desert Raiders have been stationed on Hervara for years, and the difficulties of resupplying their forces have taken a toll. Nevertheless, the hit-and-run tactics employed by the 35th Light Infantry have been extremely successful, largely due to strong support in the form of Sentinel Scout walkers and Rough Riders mounted on hardy Mukaali. Scarcity of materiel has had an unavoidable impact on the regiment’s combat effectiveness, but in true Tallarn fashion, the 35th has refused to acknowledge this hardship. Many of the Tallarn’s skills have translated well to the environs of Hervara. The caustic atmosphere helps conceal ambushes, just like the sandstorms of Tallarn. Tallarn Desert Raiders are also expert tunnel fighters, and they must rely on these skills more and more as losses mount. The basic Tallarn Desert Raiders grouping is the ten-man infantry squad. Squads are led by a Tallarn Sergeant, and usually one Tallarn Guardsman is equipped with a plasma gun. Two Tallarn Guardsman can form a heavy weapons team armed with a missile launcher. As the 35th was under strength when deployed to Hervara, many squads do not match this configuration.
+The 35th Tallarn Desert Raiders have been stationed on Hervara for years, and the difficulties of resupplying their forces have taken a toll. Nevertheless, the hit-and-run tactics employed by the 35th Light Infantry have been extremely successful, largely due to strong support in the form of Sentinel Scout walkers and Rough Riders mounted on hardy Mukaali. Scarcity of materiel has had an unavoidable impact on the regiment’s combat effectiveness, but in true Tallarn fashion, the 35th has refused to acknowledge this hardship. Many of the Tallarn’s skills have translated well to the environs of Hervara. The caustic atmosphere helps conceal ambushes, just like the sandstorms of Tallarn. Tallarn Desert Raiders are also expert tunnel fighters, and they must rely on these skills more and more as losses mount.
+
+The basic Tallarn Desert Raiders grouping is the ten-man infantry squad. Squads are led by a Tallarn Sergeant, and usually one Tallarn Guardsman is equipped with a plasma gun. Two Tallarn Guardsman can form a heavy weapons team armed with a missile launcher. As the 35th was under strength when deployed to Hervara, many squads do not match this configuration.
 
 _Source: OW Final Testament, p. 131_
 

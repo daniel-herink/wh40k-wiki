@@ -3,7 +3,7 @@ title: "True Grit"
 slug: true-grit
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -51,7 +51,9 @@ _Source: RT Core Rulebook, p. 108_
 
 ### Deathwatch
 
-The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage, halve the result (rounding up). Example: Agamemnon takes a grievous wound from a tyranid warrior. After reduction for Armour and Toughness, the Scything Talon strike still does 8 Damage. Unfortunately, it’s been tough going and Agamemnon only has 4 Wounds remaining, which would normally result in 4 points of Critical Damage. However, since he has the True Grit Talent, he only takes 2 points of Critical Damage.
+The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage, halve the result (rounding up).
+
+Example: Agamemnon takes a grievous wound from a tyranid warrior. After reduction for Armour and Toughness, the Scything Talon strike still does 8 Damage. Unfortunately, it’s been tough going and Agamemnon only has 4 Wounds remaining, which would normally result in 4 points of Critical Damage. However, since he has the True Grit Talent, he only takes 2 points of Critical Damage.
 
 _Source: DW Core Rulebook, p. 129_
 

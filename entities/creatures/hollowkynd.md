@@ -3,7 +3,7 @@ title: "Hollowkynd"
 slug: hollowkynd
 type: creature
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, daemons-unaligned, line-bc]
 sources:
@@ -54,6 +54,14 @@ _Source: BC Tome of Fate, p. 93_
 
 ## Description
 
-Many mechanical abominations have been raised upon the Hollows, crafted out of cunning tech-heresy and necessity as tools in a bitter struggle for control of the remaining planet. However, some of the most singular and unusual perversions of technology born on the Hollows are not the product of careful research or mad genius. Rather, they are the result of misfortune and chance, accidents sprung from the acres of unattended technology, broken wiring, and the fumbling efforts of half-functional servitors. One such creature is named the Hollowkynd—shambling humanoid shapes formed of scrap metal, sparking electronics, and broken gears, they wander the Scrapyard and the Shimmering Waste, seeking to find and devour any fleshly creature they can find to ease the torment of their existence. A Hollowkynd’s body has bound within it a gestalt of many tortured machine-spirits. The Hollowkynd constantly keen in binary static, the screams sometimes rising in pitch and volume when tracking prey or leaping to the attack. The howling mob of machine-spirits within a Hollowkynd’s body is nearlymindless with rage, desiring only destruction. Whilst the Hollowkynd’s scrap-metal body is quite dangerous on its own, it is the creature’s ability to interfere with and exert some influence over other technology that truly makes it an exceptional threat. Even the Dark Magos of the Hollows are wary when confronting large packs of Hollowkynd, for battle-servitors and Tech-assassins alike can find themselves greatly hampered, attacking phantoms or tearing at their own implants in a frenzy of self-hatred. Desperate for any advantage he can claim in the war for the Hollows, Magos Onuris has set a number of his finest Idolitrex Magos to the task of finding some way to communicate with the Hollowkynd in hopes of enlisting them against Forge Castir. So far, his efforts have led only to failure.
+Many mechanical abominations have been raised upon the Hollows, crafted out of cunning tech-heresy and necessity as tools in a bitter struggle for control of the remaining planet. However, some of the most singular and unusual perversions of technology born on the Hollows are not the product of careful research or mad genius. Rather, they are the result of misfortune and chance, accidents sprung from the acres of unattended technology, broken wiring, and the fumbling efforts of half-functional servitors.
+
+One such creature is named the Hollowkynd—shambling humanoid shapes formed of scrap metal, sparking electronics, and broken gears, they wander the Scrapyard and the Shimmering Waste, seeking to find and devour any fleshly creature they can find to ease the torment of their existence.
+
+A Hollowkynd’s body has bound within it a gestalt of many tortured machine-spirits. The Hollowkynd constantly keen in binary static, the screams sometimes rising in pitch and volume when tracking prey or leaping to the attack. The howling mob of machine-spirits within a Hollowkynd’s body is nearlymindless with rage, desiring only destruction.
+
+Whilst the Hollowkynd’s scrap-metal body is quite dangerous on its own, it is the creature’s ability to interfere with and exert some influence over other technology that truly makes it an exceptional threat. Even the Dark Magos of the Hollows are wary when confronting large packs of Hollowkynd, for battle-servitors and Tech-assassins alike can find themselves greatly hampered, attacking phantoms or tearing at their own implants in a frenzy of self-hatred.
+
+Desperate for any advantage he can claim in the war for the Hollows, Magos Onuris has set a number of his finest Idolitrex Magos to the task of finding some way to communicate with the Hollowkynd in hopes of enlisting them against Forge Castir. So far, his efforts have led only to failure.
 
 _Source: BC Tome of Fate, p. 92–93_

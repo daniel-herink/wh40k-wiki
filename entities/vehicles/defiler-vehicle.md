@@ -3,7 +3,7 @@ title: "Defiler"
 slug: defiler-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, ow]
 tags: [vehicle, chaos, line-dw, line-ow]
 sources:
@@ -65,11 +65,15 @@ sources:
 
 **Walker:** Walkers are able to ignore penalties for moving through difficult terrain, and negotiate obstacles such as rock slides, tank traps, fallen trees, and shattered buildings without penalty.
 
-**Daemonic Possession:** The Defiler may fire all of its weapons as part of the same Half Action each turn, and may do so even if in melee (though it must do so at different targets than those it is engaged with). If in melee, it may spend an additional Half Action to make one attack. A Defiler counts as having the Lightning Attack Talent. Nobody can ride within a Defiler. Finally, the Defiler ignores the Jarring Blow and Staggered Vehicle Critical Hits, and any other critical effects that might target a pilot—the daemon within simply does not care about such mundane concerns.
+**Daemonic Possession:** The Defiler may fire all of its weapons as part of the same Half Action each turn, and may do so even if in melee (though it must do so at different targets than those it is engaged with). If in melee, it may spend an additional Half Action to make one attack. A Defiler counts as having the Lightning Attack Talent. Nobody can ride within a Defiler.
+
+Finally, the Defiler ignores the Jarring Blow and Staggered Vehicle Critical Hits, and any other critical effects that might target a pilot—the daemon within simply does not care about such mundane concerns.
 
 ### Description
 
-Defilers are terrifying armoured machines, resembling sixlegged metal crabs with a pair of crushing claws and a turret mounting an array of weaponry. However, the truth of a Defiler is much more horrifying. Unlike the vehicles of the Imperium, Defilers do not have pilots. Instead, Chaos Sorcerers use the powers of the warp to trap and bind the essence of powerful deamons within their adamantium frames. These daemon engines stalk the battlefield like living creatures, delighting in the death and mayhem they cause and unconcerned with their own safety. Unless specified otherwise, Defilers follow all the rules for Dreadnoughts.
+Defilers are terrifying armoured machines, resembling sixlegged metal crabs with a pair of crushing claws and a turret mounting an array of weaponry. However, the truth of a Defiler is much more horrifying. Unlike the vehicles of the Imperium, Defilers do not have pilots. Instead, Chaos Sorcerers use the powers of the warp to trap and bind the essence of powerful deamons within their adamantium frames. These daemon engines stalk the battlefield like living creatures, delighting in the death and mayhem they cause and unconcerned with their own safety.
+
+Unless specified otherwise, Defilers follow all the rules for Dreadnoughts.
 
 _Source: DW Rites of Battle, p. 192–193_
 

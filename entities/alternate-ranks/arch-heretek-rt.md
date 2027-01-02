@@ -3,7 +3,7 @@ title: "Arch-Heretek (RT)"
 slug: arch-heretek-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -19,7 +19,11 @@ sources:
 
 –Rephenesti Korvane, Heretek
 
-Pirates and criminals travelling the stars often struggle to maintain the high technology of their ships, lacking the necessary expert personnel to perform the rites of maintenance and appease recalcitrant machine spirits. While some can secure compacts of labour with true Tech-Priests— this is far from the only option. Within the Koronus Expanse there exist those who defy the dictates and traditions of the Adeptus Mechanicus, choosing to experiment with technology and try to understand how it works without the sanction of the Cult Mechanicus. Condemned as techno-heretics, or hereteks, these individuals are hunted for their blasphemous acts, and shown no mercy should they be caught. Many of these individuals flock together for mutual protection and the benefits of their illicit studies. Such groups often find that the employ of pirates and smugglers grants them the freedom and mobility they need to survive, and the opportunity to work with advanced machinery beyond the gaze of the Mechanicus. Over the years, certain hereteks have arisen in the Koronus Expanse accompanied by tales of infamous actions. Whether former members of the Disciples of Thule or agents of the Lathes, their sinister reputations have generated a collective moniker amongst the low-born populaces from Footfall to Damaris. Now in the Expanse a fallen Tech-Priest of sufficient skill and infamy is likely to be labelled an Arch-Heretek by the populace. Though there are no set criteria for what makes an Arch-Heretek, they are often a match for true Tech-Priests and Explorators in terms of their understanding and proficiency with machines. The greatest of them were once Tech-Priests, now turned from the worship of the Omnissiah. Arch-Hereteks are highly valued by voidfaring criminals, both for their expertise in all things technical and their unique abilities.
+Pirates and criminals travelling the stars often struggle to maintain the high technology of their ships, lacking the necessary expert personnel to perform the rites of maintenance and appease recalcitrant machine spirits. While some can secure compacts of labour with true Tech-Priests— this is far from the only option.
+
+Within the Koronus Expanse there exist those who defy the dictates and traditions of the Adeptus Mechanicus, choosing to experiment with technology and try to understand how it works without the sanction of the Cult Mechanicus. Condemned as techno-heretics, or hereteks, these individuals are hunted for their blasphemous acts, and shown no mercy should they be caught. Many of these individuals flock together for mutual protection and the benefits of their illicit studies. Such groups often find that the employ of pirates and smugglers grants them the freedom and mobility they need to survive, and the opportunity to work with advanced machinery beyond the gaze of the Mechanicus.
+
+Over the years, certain hereteks have arisen in the Koronus Expanse accompanied by tales of infamous actions. Whether former members of the Disciples of Thule or agents of the Lathes, their sinister reputations have generated a collective moniker amongst the low-born populaces from Footfall to Damaris. Now in the Expanse a fallen Tech-Priest of sufficient skill and infamy is likely to be labelled an Arch-Heretek by the populace. Though there are no set criteria for what makes an Arch-Heretek, they are often a match for true Tech-Priests and Explorators in terms of their understanding and proficiency with machines. The greatest of them were once Tech-Priests, now turned from the worship of the Omnissiah. Arch-Hereteks are highly valued by voidfaring criminals, both for their expertise in all things technical and their unique abilities.
 
 The Adeptus Mechanicus jealously guard the knowledge they possess, and brutally enforce their monopoly on technological lore. It is easy enough, then, to become a heretek—simply defying their authority over matters technological and scientific is sufficient.
 

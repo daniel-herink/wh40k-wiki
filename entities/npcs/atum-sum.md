@@ -3,7 +3,7 @@ title: "Atum Sum"
 slug: atum-sum
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -53,7 +53,9 @@ _Source: DW First Founding, p. 89_
 
 ## Description
 
-A sorcerer of prodigious ability, Atum Sum is known to the Inquisition as an acolyte of Ahriman, Chief Librarian of the Thousand Sons Traitor Legion. He is steeped in the power of the warp, and a known master of the Daemonic. It is said that the Daemonic servants of Tzeentch attend him as lesser men command the loyalty of stooping servants, though the veracity of this claim seems unlikely to those versed in the ways of the God of Change. Furthermore, he appears to have an uncanny mastery of the ebb and flow of possibility, manipulating the shifting tides of the warp to appear at any time and place he desires. It is doubtless true that Atum Sum is a dire threat to the Imperium, for his appearance is often seen to precipitate Daemonic Incursions of the most destructive kind. Needless to say, Atum Sum’s appearance in the Jericho Reach is a cause for dread, and several groups within the Inquisition have already set in motion plans to discern his purpose and if possible, oppose it. To date, the sorcerer has been encountered in the warzones surrounding the Hadex Anomaly, leading some to suspect that he is involved in some grand scheme to utilise the weird energies streaming from it. Some have even claimed that Atum Sum has conversed with the Anomaly, or with some vast, unknowable intelligence deep inside and beyond it. Whatever the truth, several Inquisitor Lords of the Ordo Chronos were known to be mustering a coalition to stymie his plans when they disappeared, suggesting that his powers are an order of magnitude greater than any had dared believe.
+A sorcerer of prodigious ability, Atum Sum is known to the Inquisition as an acolyte of Ahriman, Chief Librarian of the Thousand Sons Traitor Legion. He is steeped in the power of the warp, and a known master of the Daemonic. It is said that the Daemonic servants of Tzeentch attend him as lesser men command the loyalty of stooping servants, though the veracity of this claim seems unlikely to those versed in the ways of the God of Change. Furthermore, he appears to have an uncanny mastery of the ebb and flow of possibility, manipulating the shifting tides of the warp to appear at any time and place he desires. It is doubtless true that Atum Sum is a dire threat to the Imperium, for his appearance is often seen to precipitate Daemonic Incursions of the most destructive kind.
+
+Needless to say, Atum Sum’s appearance in the Jericho Reach is a cause for dread, and several groups within the Inquisition have already set in motion plans to discern his purpose and if possible, oppose it. To date, the sorcerer has been encountered in the warzones surrounding the Hadex Anomaly, leading some to suspect that he is involved in some grand scheme to utilise the weird energies streaming from it. Some have even claimed that Atum Sum has conversed with the Anomaly, or with some vast, unknowable intelligence deep inside and beyond it. Whatever the truth, several Inquisitor Lords of the Ordo Chronos were known to be mustering a coalition to stymie his plans when they disappeared, suggesting that his powers are an order of magnitude greater than any had dared believe.
 
 ### Using Atum Sun of the Thousand Sons
 
@@ -65,6 +67,8 @@ Atum Sum is the type of character that the GM can use to confound the players at
 |---|---|---|---|
 | Half Action | No | Self | Yes |
 
-The timeless nature of the Warp grants the cunning Sorcerer the means to defy the normal limits of time, hastening his movements and reflexes such that his enemies appear to be moving in slow motion. The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill, Ballistic Skill, and Agility equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
+The timeless nature of the Warp grants the cunning Sorcerer the means to defy the normal limits of time, hastening his movements and reflexes such that his enemies appear to be moving in slow motion.
+
+The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill, Ballistic Skill, and Agility equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
 
 _Source: DW First Founding, p. 89_

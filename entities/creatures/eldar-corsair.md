@@ -3,7 +3,7 @@ title: "Eldar Corsair"
 slug: eldar-corsair
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -60,7 +60,9 @@ _Source: RT Core Rulebook, p. 377_
 
 ### Description
 
-Few humans know much of the enigmatic ancient race know as the Eldar, save reports of haughty disdain, quixotic temperament, powerful technology, and the unnatural and subtle cruelties of merciless raiders who strike like ghostly phantoms. Despite these conflicting reports there are those foolish and wealthy enough to take up the extortionately priced services of these so-called corsairs. Those who do employ the skills of these most efficient mercenaries take a very grave risk. The tales of mastery and splendour in battle attributed to them are almost equalled by those telling of their fickle loyalty, sudden betrayals, and gleeful slaughtering grace, silken armour a-sheen with the blood of former allies. Within the Koronus Expanse the two most infamous groups of eldar corsairs at large are known to humanity as the fickle and deadly mercenaries of the Children of Thorns and the mysterious exterminators called the Crow Spirits.
+Few humans know much of the enigmatic ancient race know as the Eldar, save reports of haughty disdain, quixotic temperament, powerful technology, and the unnatural and subtle cruelties of merciless raiders who strike like ghostly phantoms. Despite these conflicting reports there are those foolish and wealthy enough to take up the extortionately priced services of these so-called corsairs. Those who do employ the skills of these most efficient mercenaries take a very grave risk. The tales of mastery and splendour in battle attributed to them are almost equalled by those telling of their fickle loyalty, sudden betrayals, and gleeful slaughtering grace, silken armour a-sheen with the blood of former allies.
+
+Within the Koronus Expanse the two most infamous groups of eldar corsairs at large are known to humanity as the fickle and deadly mercenaries of the Children of Thorns and the mysterious exterminators called the Crow Spirits.
 
 _Source: RT Core Rulebook, p. 377_
 

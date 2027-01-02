@@ -3,7 +3,7 @@ title: "Archeotech Components"
 slug: archeotech-components
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, archeotech, line-rt]
 sources:
@@ -338,7 +338,11 @@ _Source: RT Battlefleet Koronus, p. 43_
 
 This Component may not be selected more than once per vessel.
 
-The vessel is equipped with an extended energy storage system, enabling it to function for an extended period of time, even when critically damaged. The craftsmanship required to construct these systems has been lost. Those few which remain are reserved for those vessels which have garnered the favour of the Adeptus Mechanicus. Blessing of the Omnissiah: When Crippled, the Captain may choose to have either his Weapon Components or his Speed unaffected by the usual penalties for crippled ships. Volatile: If the Emergency Energy Reserves are damaged, the Component has a 25% chance of exploding. In this event, the Component is destroyed, the ship takes 1d5 damage to Hull Integrity, and a Component of the GM’s choice is set on fire.
+The vessel is equipped with an extended energy storage system, enabling it to function for an extended period of time, even when critically damaged. The craftsmanship required to construct these systems has been lost. Those few which remain are reserved for those vessels which have garnered the favour of the Adeptus Mechanicus.
+
+Blessing of the Omnissiah: When Crippled, the Captain may choose to have either his Weapon Components or his Speed unaffected by the usual penalties for crippled ships.
+
+Volatile: If the Emergency Energy Reserves are damaged, the Component has a 25% chance of exploding. In this event, the Component is destroyed, the ship takes 1d5 damage to Hull Integrity, and a Component of the GM’s choice is set on fire.
 
 _Source: RT Hostile Acquisitions, p. 74_
 
@@ -348,7 +352,13 @@ _Source: RT Hostile Acquisitions, p. 74_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 74 | Raiders, Frigates | 2 | 0 | 3 |
 
-Popular amongst some of the better equipped tramp trader vessels in Winterscale’s Realm, this Component collects ambient gravitons, which may be later launched into the void around the vessel. When so ejected, the resulting gravimetric field disturbance plays havoc with all augur arrays in the region. These fluctuations can be used to grant a vessel the advantage of a surprise attack or a stealthy escape. Convenient Flux: When triggered, all vessels in the star system suffer a –30 to their Detection for 2 Strategic Rounds. Extended Recovery: The Graviton Flare requires twentyfour hours to recharge between uses. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
+Popular amongst some of the better equipped tramp trader vessels in Winterscale’s Realm, this Component collects ambient gravitons, which may be later launched into the void around the vessel. When so ejected, the resulting gravimetric field disturbance plays havoc with all augur arrays in the region. These fluctuations can be used to grant a vessel the advantage of a surprise attack or a stealthy escape.
+
+Convenient Flux: When triggered, all vessels in the star system suffer a –30 to their Detection for 2 Strategic Rounds.
+
+Extended Recovery: The Graviton Flare requires twentyfour hours to recharge between uses.
+
+External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
 
 _Source: RT Hostile Acquisitions, p. 74_
 
@@ -356,7 +366,9 @@ _Source: RT Hostile Acquisitions, p. 74_
 
 The book has no table line for this Component.
 
-These forbidding chambers are lined with rare and exotic psychically neutral materials. The gleaming black walls of the cells in these holds are capable of containing all but the most powerful psykers in relative safety, though Rogue Traders should ask themselves why they would want a hold full of psykers in the first place. Certain organisations have uses for unsanctioned psykers, but the Ordo Hereticus takes an aggressive interest in those who dabble in such a trade. The unscrupulous Rogue Trader Horak Ilganus was drawn, quartered, then placed in stasis at the moment of his death (so he may live forever in agony) by a cabal of Inquisitors on Fenksworld after he purchased just one of these bays. Witch hold: This hold allows transport of up to 100 psykers in solitary containment cells. When secured in a cell, all [Focus Power Tests](../psychic-rules/using-psychic-powers.md) made to activate psychic abilities (or any other tests involving warp powers such as a test to use a Navigator’s warp eye) suffer a –60 penalty. When working towards an appropriate Criminal Objective, the players earn an additional 50 [Achievement Points](../rules/endeavours.md#achievement-points-rt) towards completing that objective. The Keening: Whenever this bay is in use, decrease Morale by 3 as a result of the psychic residue of misery from its prisoners.
+These forbidding chambers are lined with rare and exotic psychically neutral materials. The gleaming black walls of the cells in these holds are capable of containing all but the most powerful psykers in relative safety, though Rogue Traders should ask themselves why they would want a hold full of psykers in the first place. Certain organisations have uses for unsanctioned psykers, but the Ordo Hereticus takes an aggressive interest in those who dabble in such a trade. The unscrupulous Rogue Trader Horak Ilganus was drawn, quartered, then placed in stasis at the moment of his death (so he may live forever in agony) by a cabal of Inquisitors on Fenksworld after he purchased just one of these bays. Witch hold: This hold allows transport of up to 100 psykers in solitary containment cells. When secured in a cell, all [Focus Power Tests](../psychic-rules/using-psychic-powers.md) made to activate psychic abilities (or any other tests involving warp powers such as a test to use a Navigator’s warp eye) suffer a –60 penalty. When working towards an appropriate Criminal Objective, the players earn an additional 50 [Achievement Points](../rules/endeavours.md#achievement-points-rt) towards completing that objective.
+
+The Keening: Whenever this bay is in use, decrease Morale by 3 as a result of the psychic residue of misery from its prisoners.
 
 _Source: RT Hostile Acquisitions, p. 74_
 
@@ -386,7 +398,11 @@ _Source: RT Living Errata v1.4, p. 11_
 | RT Hostile Acquisitions | 74 | Transports, Raiders, Frigates | 2 | 1 | 2 |
 | RT Hostile Acquisitions | 74 | Light Cruisers, Cruisers | 3 | 2 | 3 |
 
-Hated by crewmembers and medicae alike, these induced sleep chambers allow a vessel to place a substantial portion of its crew into suspended animation. This can be used to stretch out the ship’s stores for an extended time. There are, however, countless tales of voidfarers trapped in these chambers for centuries after some tragedy befell their vessels. Unlike the cryo-stasis tubes of the so-called “cold quarters,” induced sleep chambers take much longer to activate and deactivate, and are designed to be used with large masses of crew at a time. Therefore, they are not useful for replenishing small instances of crew loss. Slumbering Crew: When active, the vessel’s Crew Population is decreased by 50 and its Morale is decreased by 5. When the device is deactivated, Crew Population recovers the full 50 points, but Morale does not recover. It takes a full day’s work to awaken all the crew. Stretch the Rations: When in use, a ship may double the time it may remain in the void without suffering Crew Population or Morale Loss.
+Hated by crewmembers and medicae alike, these induced sleep chambers allow a vessel to place a substantial portion of its crew into suspended animation. This can be used to stretch out the ship’s stores for an extended time. There are, however, countless tales of voidfarers trapped in these chambers for centuries after some tragedy befell their vessels. Unlike the cryo-stasis tubes of the so-called “cold quarters,” induced sleep chambers take much longer to activate and deactivate, and are designed to be used with large masses of crew at a time. Therefore, they are not useful for replenishing small instances of crew loss.
+
+Slumbering Crew: When active, the vessel’s Crew Population is decreased by 50 and its Morale is decreased by 5. When the device is deactivated, Crew Population recovers the full 50 points, but Morale does not recover. It takes a full day’s work to awaken all the crew.
+
+Stretch the Rations: When in use, a ship may double the time it may remain in the void without suffering Crew Population or Morale Loss.
 
 _Source: RT Hostile Acquisitions, p. 74_
 
@@ -398,7 +414,11 @@ _Source: RT Hostile Acquisitions, p. 74_
 
 This Component may not be selected more than once per vessel.
 
-An accessory Component to the vessel’s augur array, the Witch Augur grants the vessel the capacity to sense objects in the warp nearby. Though its range is limited, the device can offer an enormous strategic advantage. Plumb the Immaterium: A Navigator may use this device to make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test. If successful, the Navigator can identify nearby vessels (or other large objects) and estimate when and where they are likely to transition out of the warp. For every degree of success, the Navigator can sense objects within a range of about one hour’s travel. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
+An accessory Component to the vessel’s augur array, the Witch Augur grants the vessel the capacity to sense objects in the warp nearby. Though its range is limited, the device can offer an enormous strategic advantage.
+
+Plumb the Immaterium: A Navigator may use this device to make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test. If successful, the Navigator can identify nearby vessels (or other large objects) and estimate when and where they are likely to transition out of the warp. For every degree of success, the Navigator can sense objects within a range of about one hour’s travel.
+
+External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
 
 _Source: RT Hostile Acquisitions, p. 74_
 
@@ -408,6 +428,10 @@ _Source: RT Hostile Acquisitions, p. 74_
 |---|---|---|---|---|---|
 | RT Faith and Coin | 106 | – | 3 | 1 | N/A, Unique |
 
-Few of the discoveries that Keefe made during his years on Everharvest can compare with the “Ubertas” device. An extraordinarily complicated machine approximately the size of a planetary shuttle, this unwieldy contraption is capable of causing any plant life within a focused area to grow at an extraordinary rate, up to many hundred of times faster than standard growth. Unfortunately, merely fixing the device nearly exhausted his resources, and Keefe never discovered a way to replicate its techno-arcane miracles. After his death, the device was declared a sacred relic by the Adeptus Mechanicus. However, when they arrived on Everharvest to claim the device, it had vanished into a deadly jungle of its own creation. Though the acolytes of the Machine God made numerous attempts to reclaim the device, all of the Explorators sent to retrieve it perished in the attempt. The XED1.11178e “Ubertas” device acts as a Ship Component that requires one day and a Hard (–20) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test to install on a ship. As long as it is in working order, it completely provides for all of a single ship’s food supply, and the crew never suffers from Starvation or other consequences of malnutrition. Having a source of good, fresh food for the entire ship increases Morale permanently by 5. Finally, a healthy and well-fed crew is less likely to spread disease. The device grants a +10 bonus to any [Medicae](../skills/medicae-skill.md) Tests to Diagnose and Contain Shipborne Sicknesses. Of course, such an ancient—and useful—component is liable to attract attention, both from fellow Rogue Traders and other characters more unsavoury still.
+Few of the discoveries that Keefe made during his years on Everharvest can compare with the “Ubertas” device. An extraordinarily complicated machine approximately the size of a planetary shuttle, this unwieldy contraption is capable of causing any plant life within a focused area to grow at an extraordinary rate, up to many hundred of times faster than standard growth.
+
+Unfortunately, merely fixing the device nearly exhausted his resources, and Keefe never discovered a way to replicate its techno-arcane miracles. After his death, the device was declared a sacred relic by the Adeptus Mechanicus. However, when they arrived on Everharvest to claim the device, it had vanished into a deadly jungle of its own creation. Though the acolytes of the Machine God made numerous attempts to reclaim the device, all of the Explorators sent to retrieve it perished in the attempt.
+
+The XED1.11178e “Ubertas” device acts as a Ship Component that requires one day and a Hard (–20) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Archeotech) Test to install on a ship. As long as it is in working order, it completely provides for all of a single ship’s food supply, and the crew never suffers from Starvation or other consequences of malnutrition. Having a source of good, fresh food for the entire ship increases Morale permanently by 5. Finally, a healthy and well-fed crew is less likely to spread disease. The device grants a +10 bonus to any [Medicae](../skills/medicae-skill.md) Tests to Diagnose and Contain Shipborne Sicknesses. Of course, such an ancient—and useful—component is liable to attract attention, both from fellow Rogue Traders and other characters more unsavoury still.
 
 _Source: RT Faith and Coin, p. 106_

@@ -3,7 +3,7 @@ title: "Mutations"
 slug: mutations
 type: rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -141,13 +141,19 @@ _Source: RT Core Rulebook, p. 300–301, 369–370_
 
 ## OW
 
-A character’s Corruption Points total is also used to determine the warping effects of Chaos upon his body. As his Corruption builds, his flesh may revolt, twisted by the power of dark gods. For every 30 Corruption Points a character gains, he must make a Test against two Characteristics of his choice or suffer a Minor Mutation (in the form of a Trait). He may not Test against the same Characteristic twice to resist mutation. A player should make a note on his Character Sheet of the Characteristics he has already Tested to resist mutation. Traits that are recommended to inflict on a character as his Minor Mutation include: Blind, Burrower, Dark-sight, Fear (1) Disturbing, Multiple Arms, Natural Armour (4), Natural Weapons, Quadruped, Regeneration, Size (either Hulking or Weedy), Sonar Sense, or Toxic. These Traits can be found on page 154 of Chapter V: Talents and Traits, and the exact cosmetic form they take is left up to the GM.
+A character’s Corruption Points total is also used to determine the warping effects of Chaos upon his body. As his Corruption builds, his flesh may revolt, twisted by the power of dark gods. For every 30 Corruption Points a character gains, he must make a Test against two Characteristics of his choice or suffer a Minor Mutation (in the form of a Trait). He may not Test against the same Characteristic twice to resist mutation. A player should make a note on his Character Sheet of the Characteristics he has already Tested to resist mutation.
+
+Traits that are recommended to inflict on a character as his Minor Mutation include: Blind, Burrower, Dark-sight, Fear (1) Disturbing, Multiple Arms, Natural Armour (4), Natural Weapons, Quadruped, Regeneration, Size (either Hulking or Weedy), Sonar Sense, or Toxic. These Traits can be found on page 154 of Chapter V: Talents and Traits, and the exact cosmetic form they take is left up to the GM.
 
 _Source: OW Core Rulebook, p. 310_
 
 ## DH2
 
-A character’s Corruption points total is also used to determine the terrible effects of Chaos upon his body. As his Corruption builds, his flesh may revolt, twisted by the Dark Gods. Of course, such is the insidious nature of Chaos that it is constantly hunting for weakness in mind and body, testing a character’s defences until it can find a way into his soul. For every 30 Corruption points a character gains, he must make a test against two Characteristics of his choice. He can never test against the same characteristics twice to resist mutation, and should make a note on his Character Sheet of which characteristics he has already used to resist mutation. Failure on either test means he suffers a mutation. The unfortunate Acolyte rolls a 1d100 to gain a random mutation from [Table 8–16: Mutations](#mutations-dh2) on page 292. Should this give him a mutation he already possesses, he must roll again until it results in a fresh mutation. Note that the GM can alternatively select specific mutations and malignancies, to represent unique daemonic energies or the influences of Warp-tainted artefacts. He can also choose to simply apply specific traits as a mutation result, especially Amphibious, Blind, Burrower, Darksight, Fear, Multiple Arms, Natural Armour, Natural Weapons, Quadruped, Regeneration, Size (increase or decrease by one), Sonar Sense, or Toxic.
+A character’s Corruption points total is also used to determine the terrible effects of Chaos upon his body. As his Corruption builds, his flesh may revolt, twisted by the Dark Gods. Of course, such is the insidious nature of Chaos that it is constantly hunting for weakness in mind and body, testing a character’s defences until it can find a way into his soul. For every 30 Corruption points a character gains, he must make a test against two Characteristics of his choice. He can never test against the same characteristics twice to resist mutation, and should make a note on his Character Sheet of which characteristics he has already used to resist mutation.
+
+Failure on either test means he suffers a mutation. The unfortunate Acolyte rolls a 1d100 to gain a random mutation from [Table 8–16: Mutations](#mutations-dh2) on page 292. Should this give him a mutation he already possesses, he must roll again until it results in a fresh mutation.
+
+Note that the GM can alternatively select specific mutations and malignancies, to represent unique daemonic energies or the influences of Warp-tainted artefacts. He can also choose to simply apply specific traits as a mutation result, especially Amphibious, Blind, Burrower, Darksight, Fear, Multiple Arms, Natural Armour, Natural Weapons, Quadruped, Regeneration, Size (increase or decrease by one), Sonar Sense, or Toxic.
 
 ### Mutations (DH2)
 

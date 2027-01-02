@@ -3,7 +3,7 @@ title: "Deathwing Terminator (DW)"
 slug: deathwing-terminator-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -15,7 +15,9 @@ sources:
 
 ## Description
 
-While most other Chapters allow their 1st Company squads to take to the field in a variety of configurations as befits the tactical situation, the entire 1st Company of the Dark Angels Chapter consists of dedicated squads of Terminator armourclad veterans. This elite company is known as the Deathwing, and has a mission that takes precedence over all others, even though they may be called upon to fight a wide range of foes. The Deathwing are tasked with crushing the enemies of the Unforgiven, and there are no greater enemies than the Fallen. Once the Ravenwing has located the enemy, the Deathwing are deployed to destroy them so utterly that not a single trace remains. In the case of the Fallen, the Deathwing cast down all of their works and grind them to dust beneath their ceramite boots, so that none may ever know of the stain cast upon the Unforgiven’s honour by their very existence. The fortunate are destroyed in the unstoppable maelstrom that is a Deathwing assault; the unfortunate are dragged away to the dungeons of the Rock, to suffer the attentions of the Interrogator-Chaplains and to confess their sins in the vain hope of a merciful end. Members of the Deathwing are indoctrinated into the outermost tiers of the Unforgiven’s Inner Circle, and party to the some of the terrible secrets surrounding the existence and nature of the Fallen. Some members of the Deathwing may know the identity of those they fight, while others are unaware they were once loyal Dark Angels, but all members of the Dark Angels 1st Company, and indeed the 1st Company of every Unforgiven
+While most other Chapters allow their 1st Company squads to take to the field in a variety of configurations as befits the tactical situation, the entire 1st Company of the Dark Angels Chapter consists of dedicated squads of Terminator armourclad veterans. This elite company is known as the Deathwing, and has a mission that takes precedence over all others, even though they may be called upon to fight a wide range of foes. The Deathwing are tasked with crushing the enemies of the Unforgiven, and there are no greater enemies than the Fallen. Once the Ravenwing has located the enemy, the Deathwing are deployed to destroy them so utterly that not a single trace remains. In the case of the Fallen, the Deathwing cast down all of their works and grind them to dust beneath their ceramite boots, so that none may ever know of the stain cast upon the Unforgiven’s honour by their very existence. The fortunate are destroyed in the unstoppable maelstrom that is a Deathwing assault; the unfortunate are dragged away to the dungeons of the Rock, to suffer the attentions of the Interrogator-Chaplains and to confess their sins in the vain hope of a merciful end.
+
+Members of the Deathwing are indoctrinated into the outermost tiers of the Unforgiven’s Inner Circle, and party to the some of the terrible secrets surrounding the existence and nature of the Fallen. Some members of the Deathwing may know the identity of those they fight, while others are unaware they were once loyal Dark Angels, but all members of the Dark Angels 1st Company, and indeed the 1st Company of every Unforgiven
 
 ## Requirements
 
@@ -40,7 +42,9 @@ The Dark Angels are known for their stoic and intractable manner, unflinching ag
 
 ## The deathwing and tactical dreadnought armour
 
-Deathwing Terminators are renowned for always taking to the field in their bone-white Terminator armour. However, the nature of the vigil influences the tactics and choices of even the most tradition-bound of Astartes, and many Deathwing who have taken the Apocryphon Oath have chosen to set aside their Terminator Armour when its effect upon the mission would be more detrimental than advantageous. These Battle-Brothers honour the traditions of the Deathwing by taking the bone heraldry and broken sword emblem of their order upon the the right shoulder of their Power Armour in place of the Dark Angel emblem. A Deathwing Terminator must choose to wear either his Terminator Armour or his Power Armour at the start of a mission, and cannot change that choice at any point during the mission.
+Deathwing Terminators are renowned for always taking to the field in their bone-white Terminator armour. However, the nature of the vigil influences the tactics and choices of even the most tradition-bound of Astartes, and many Deathwing who have taken the Apocryphon Oath have chosen to set aside their Terminator Armour when its effect upon the mission would be more detrimental than advantageous. These Battle-Brothers honour the traditions of the Deathwing by taking the bone heraldry and broken sword emblem of their order upon the the right shoulder of their Power Armour in place of the Dark Angel emblem.
+
+A Deathwing Terminator must choose to wear either his Terminator Armour or his Power Armour at the start of a mission, and cannot change that choice at any point during the mission.
 
 ## Advances
 

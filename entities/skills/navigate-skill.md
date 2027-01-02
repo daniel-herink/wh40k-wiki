@@ -3,7 +3,7 @@ title: "Navigate"
 slug: navigate-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,11 @@ sources:
 
 ### Surface (BC)
 
-Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp. Navigation Surface covers the ability to Navigate across terrestrial environments from frozen tundra to sweltering jungles as well as navigating man made environments such as hive cities or subterranean complexes. The GM may call a player to use the Navigate Skill when:
+Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp.
+
+Navigation Surface covers the ability to Navigate across terrestrial environments from frozen tundra to sweltering jungles as well as navigating man made environments such as hive cities or subterranean complexes.
+
+The GM may call a player to use the Navigate Skill when:
 
 - They want to make a journey across unfamiliar terrain.
 - They become lost or wake up in a strange place and need to get their bearings.
@@ -46,7 +50,11 @@ Navigate is the ability to plot a course from one point to another, either on th
 
 ### Stellar (BC)
 
-Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp. Navigation (Stellar) is the ability to plot a course across real space using stars, planets and other celestial phenomena. This ability is primarily used aboard voidships. The GM may call on a player to use the Navigate Stellar Skill when:
+Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp.
+
+Navigation (Stellar) is the ability to plot a course across real space using stars, planets and other celestial phenomena. This ability is primarily used aboard voidships.
+
+The GM may call on a player to use the Navigate Stellar Skill when:
 
 - They want to make a journey across a star system.
 - They find their ship stranded in an unknown region of space.
@@ -64,7 +72,11 @@ Navigate is the ability to plot a course from one point to another, either on th
 
 ### Warp (BC)
 
-Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp. Navigation (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the warp. This is most commonly used by those who must guide voidships with a warp engine through the immaterium. The GM may call on a player to use the Navigate (Warp) Skill when:
+Navigate is the ability to plot a course from one point to another, either on the surface of a planet or across the stars. A character with the Navigate Skill is able to find their way quickly and efficiently even when far from familiar landmarks; this could mean successfully navigating through a dense jungle or a crowded hive city. Navigate can also be used to guide a ship from world to world or through the maelstrom of the warp.
+
+Navigation (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the warp. This is most commonly used by those who must guide voidships with a warp engine through the immaterium.
+
+The GM may call on a player to use the Navigate (Warp) Skill when:
 
 - They must guide a starship through the warp.
 
@@ -104,7 +116,9 @@ Navigate (Surface) covers the ability to Navigate across terrestrial environment
 
 ### Stellar (OW)
 
-Navigate (Stellar) is the ability to plot a course across real space using stars, planets, and other celestial phenomena. This ability is primarily used aboard voidships. The GM can call a player to use the Navigate (Stellar) Skill when:
+Navigate (Stellar) is the ability to plot a course across real space using stars, planets, and other celestial phenomena. This ability is primarily used aboard voidships.
+
+The GM can call a player to use the Navigate (Stellar) Skill when:
 
 - He wants to make a journey across a star system.
 - He finds his ship stranded in an unknown region of space.
@@ -122,7 +136,9 @@ Navigate (Stellar) is the ability to plot a course across real space using stars
 
 ### Warp (OW)
 
-Navigate (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the Warp. This is most commonly used by those who must guide voidships with a warp engine through the immaterium. The GM can call a player to use the Navigate (Warp) Skill when:
+Navigate (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the Warp. This is most commonly used by those who must guide voidships with a warp engine through the immaterium.
+
+The GM can call a player to use the Navigate (Warp) Skill when:
 
 - He must guide a starship through the Warp.
 
@@ -140,11 +156,17 @@ _Source: OW Core Rulebook, p. 128_
 
 ## Dark Heresy (2nd ed.)
 
-Acolytes charged with investigating threats against humanity must often travel to foreign locations in order to perform their holy duties. Heresy can lurk anywhere, hidden within a planet’s depths or even in the dank corridors of a voidcraft. At times, characters might even need to travel among inhuman passages designed by xenos sensibilities. Navigate represents the ability to plot and follow a course from one point to another, either on the surface of a planet or across the stars. In order to use this skill, the character must have access to a map of the relevant region. Alternatively, Navigate can also be used to generate a map or to provide directions to someone unfamiliar with a route. In these cases, the character often starts with only a rough map or a blank parchment and must first construct the guide. The usability of the product created is directly proportionate to the success on the test made to create it. All characters have some basic aptitude with maps, though the subject matter and complexity is relative to their background. A feudal world character might recognise and understand the basics of topographic maps that are completely foreign to a character that came to maturity on a void station. Similarly, a character that is familiar only with travel inside an Imperial hive may be confounded when travelling without man-made landmarks, such as across a barren desert or a trackless sea.
+Acolytes charged with investigating threats against humanity must often travel to foreign locations in order to perform their holy duties. Heresy can lurk anywhere, hidden within a planet’s depths or even in the dank corridors of a voidcraft. At times, characters might even need to travel among inhuman passages designed by xenos sensibilities. Navigate represents the ability to plot and follow a course from one point to another, either on the surface of a planet or across the stars. In order to use this skill, the character must have access to a map of the relevant region.
+
+Alternatively, Navigate can also be used to generate a map or to provide directions to someone unfamiliar with a route. In these cases, the character often starts with only a rough map or a blank parchment and must first construct the guide. The usability of the product created is directly proportionate to the success on the test made to create it.
+
+All characters have some basic aptitude with maps, though the subject matter and complexity is relative to their background. A feudal world character might recognise and understand the basics of topographic maps that are completely foreign to a character that came to maturity on a void station. Similarly, a character that is familiar only with travel inside an Imperial hive may be confounded when travelling without man-made landmarks, such as across a barren desert or a trackless sea.
 
 ### Surface (DH2)
 
-Navigate (Surface) covers the ability to navigate across terrestrial environments from frozen tundra to sweltering jungles, as well as navigating man-made environments such as hive cities or subterranean complexes. The Game Master can call on a player to use the Navigate (Surface) skill when:
+Navigate (Surface) covers the ability to navigate across terrestrial environments from frozen tundra to sweltering jungles, as well as navigating man-made environments such as hive cities or subterranean complexes.
+
+The Game Master can call on a player to use the Navigate (Surface) skill when:
 
 - He wants to make a journey across unfamiliar terrain.
 - He is lost and needs to get his bearings in a strange place.
@@ -182,7 +204,9 @@ The Game Master can call on a player to use the Navigate (Stellar) skill when:
 
 ### Warp (DH2)
 
-Navigate (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the Warp. This is most commonly used by those who must guide voidships with a Warp engine through the Immaterium. This can range from Navigators using their mutant powers to plot courses using the Astronomican to normal humans navigating shorter passages with Warp charts on familiar, stable routes. The Game Master can call on a player to use the Navigate (Warp) skill when:
+Navigate (Warp) is the rare ability to navigate not reality, but the shifting and ever-changing vista of the Warp. This is most commonly used by those who must guide voidships with a Warp engine through the Immaterium. This can range from Navigators using their mutant powers to plot courses using the Astronomican to normal humans navigating shorter passages with Warp charts on familiar, stable routes.
+
+The Game Master can call on a player to use the Navigate (Warp) skill when:
 
 - He must guide a starship through the Warp.
 - He needs to convert a journey into a Warp route chart.

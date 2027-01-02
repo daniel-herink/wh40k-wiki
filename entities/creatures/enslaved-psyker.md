@@ -3,7 +3,7 @@ title: "Enslaved Psyker"
 slug: enslaved-psyker
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -51,6 +51,8 @@ _Source: DW Ark of Lost Souls, p. 139_
 
 ## Description
 
-The need of a waiting Enslaver to prepare to bring its kin forth makes psykers a valuable resource. As with the scores of other Mind Slaves, an Enslaver will maintain as many enslaved psykers as it can. The role of the psyker in an Enslaver’s plans means that they are difficult to sustain and require extensive preparation to make them ready to serve as future Warp Gates. Moderately powerful psykers in their own right, they serve as extensions of the Enslaver’s will, and they can be transmuted into Warp Gates in a relatively short space of time—a terrifying prospect, as this comes with the promise of more Enslavers entering the material universe.
+The need of a waiting Enslaver to prepare to bring its kin forth makes psykers a valuable resource. As with the scores of other Mind Slaves, an Enslaver will maintain as many enslaved psykers as it can. The role of the psyker in an Enslaver’s plans means that they are difficult to sustain and require extensive preparation to make them ready to serve as future Warp Gates.
+
+Moderately powerful psykers in their own right, they serve as extensions of the Enslaver’s will, and they can be transmuted into Warp Gates in a relatively short space of time—a terrifying prospect, as this comes with the promise of more Enslavers entering the material universe.
 
 _Source: DW Ark of Lost Souls, p. 139_

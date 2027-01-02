@@ -3,7 +3,7 @@ title: "Fleshwrought Drake"
 slug: fleshwrought-drake
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -47,6 +47,8 @@ _Source: RT The Soul Reaver, p. 134_
 
 ## Description
 
-Holding a place of pride within the Withered Blade’s beast cages, these monstrosities were once entirely mundane Carnosaurs on a distant, nameless primordial world. Favoured upon their acquisition for their simplicity and the spectacle of their size and power, these creatures have been slain on countless occasions and resurrected each time by the labours of Haemonculi, who have not hesitated to improve upon the creatures. Now, a Fleshwrought Drake is a hybrid of flesh and venom, its decayed muscles renewed by hypersteroids and vivisectgrafts, its blood replaced by a deadly mixture of unnatural chemicals, and its bestial mind supplanted by Drecarus’ own invention, the spider-like Effigy Matrix.
+Holding a place of pride within the Withered Blade’s beast cages, these monstrosities were once entirely mundane Carnosaurs on a distant, nameless primordial world. Favoured upon their acquisition for their simplicity and the spectacle of their size and power, these creatures have been slain on countless occasions and resurrected each time by the labours of Haemonculi, who have not hesitated to improve upon the creatures.
+
+Now, a Fleshwrought Drake is a hybrid of flesh and venom, its decayed muscles renewed by hypersteroids and vivisectgrafts, its blood replaced by a deadly mixture of unnatural chemicals, and its bestial mind supplanted by Drecarus’ own invention, the spider-like Effigy Matrix.
 
 _Source: RT The Soul Reaver, p. 134_

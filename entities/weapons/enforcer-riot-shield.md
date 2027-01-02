@@ -3,7 +3,7 @@ title: "Enforcer Riot Shield"
 slug: enforcer-riot-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -25,7 +25,9 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.)
 
-These transparent circular shields have a diameter of about 2 feet, and are constructed of lightweight polycarbonate that offers protection against impact attacks and limited protection against many other types of assault. Because the shield is attached at the wrist, an Enforcer may prefer this shield over other protection, as it keeps his hand free to operate other equipment (such as a vox) or a pistol. These shields offer +3 AP against attacks made against the body and one arm from weapons with the [Primitive](../qualities/primitive-quality.md) quality, and +1 AP to attacks of all other kinds made against the same areas. An Acolyte using an Enforcer riot shield may still carry and manipulate objects in his shield hand, up to pistol-sized weapons.
+These transparent circular shields have a diameter of about 2 feet, and are constructed of lightweight polycarbonate that offers protection against impact attacks and limited protection against many other types of assault. Because the shield is attached at the wrist, an Enforcer may prefer this shield over other protection, as it keeps his hand free to operate other equipment (such as a vox) or a pistol.
+
+These shields offer +3 AP against attacks made against the body and one arm from weapons with the [Primitive](../qualities/primitive-quality.md) quality, and +1 AP to attacks of all other kinds made against the same areas. An Acolyte using an Enforcer riot shield may still carry and manipulate objects in his shield hand, up to pistol-sized weapons.
 
 _Source: DH1 Book of Judgement, p. 67_
 

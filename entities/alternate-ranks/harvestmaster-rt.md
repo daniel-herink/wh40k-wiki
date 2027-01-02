@@ -3,7 +3,7 @@ title: "Harvestmaster (RT)"
 slug: harvestmaster-rt
 type: alternate-rank
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -20,7 +20,13 @@ sources:
 
 Source Disclaimer: This rank is a purely non-canonical fluff, and revolves around vehicle specialists. This would grant the ability to become a master of the Hive Fleets, a Triarch Praetorian, or Tomb Blade pilot.
 
-The Lost Dynasty, while spread thin, still has a respectable stockpile of vehicles, aircraft, and starships. When they need be brought to bear against the enemies of the Dynasty, responsibility turns to the Necron Harvestmaster. Masters of all that move the Necron War Machine, Harvestmasters have access to command protocols that teach them a variety of vital skills without which any Dynasty could not function. Whether it be the mobilization of the various barges to assault massive hosts of enemies, the reclimation of fallen Necrons with an Ark, Engaging in hit and run maneuvers with Necron Fighters, or traversing the stars with Voidships of Living Metal, the Harvestmaster is suited to the challenge. Needing to be able to adapt to the chaos of battle and be able to run the myriad of systems that these vehicles require, Harvestmasters had a large portion of their previous minds left intact. Freed from normal restrictions, many of the Reawakened Necrons of the Lost Dynasty have seen the benefit of having these powerful war machines on their side, and have begun learning the art of their use. Their final, and arguably most important, responsibility, falls in the navigation through the Dolmen Gates. The Dolmen Gates, opening up into the Webway, are not an easy realm to traverse, and the eddies, currents, and damaged sections that lie within could tear even a Necron fleet to tiny pieces. Harvestmasters utilize their enhanced understanding of this method of travel to safely guide their fellows through the dangerous paths.
+The Lost Dynasty, while spread thin, still has a respectable stockpile of vehicles, aircraft, and starships. When they need be brought to bear against the enemies of the Dynasty, responsibility turns to the Necron Harvestmaster.
+
+Masters of all that move the Necron War Machine, Harvestmasters have access to command protocols that teach them a variety of vital skills without which any Dynasty could not function. Whether it be the mobilization of the various barges to assault massive hosts of enemies, the reclimation of fallen Necrons with an Ark, Engaging in hit and run maneuvers with Necron Fighters, or traversing the stars with Voidships of Living Metal, the Harvestmaster is suited to the challenge.
+
+Needing to be able to adapt to the chaos of battle and be able to run the myriad of systems that these vehicles require, Harvestmasters had a large portion of their previous minds left intact. Freed from normal restrictions, many of the Reawakened Necrons of the Lost Dynasty have seen the benefit of having these powerful war machines on their side, and have begun learning the art of their use.
+
+Their final, and arguably most important, responsibility, falls in the navigation through the Dolmen Gates. The Dolmen Gates, opening up into the Webway, are not an easy realm to traverse, and the eddies, currents, and damaged sections that lie within could tear even a Necron fleet to tiny pieces. Harvestmasters utilize their enhanced understanding of this method of travel to safely guide their fellows through the dangerous paths.
 
 ## Requirements
 

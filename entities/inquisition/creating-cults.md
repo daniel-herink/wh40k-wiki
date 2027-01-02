@@ -3,7 +3,7 @@ title: "Creating Cults"
 slug: creating-cults
 type: rules
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh2]
 tags: [rules, inquisition, line-dh2]
 sources:
@@ -23,11 +23,15 @@ sources:
 
 ### Creating Cults (DH2)
 
-The varieties of heresy and sedition are as vast as the populations of humans across the galaxy. On every world, a thousand new ways exist to flout the rule of the Imperium. Acolytes working to oppose the Enemy Within must become accustomed to the infinite variations of its workings, and learn to see past the surface to the rot beneath. This section offers narrative aids to GMs for creating varied and interesting cults for use in their Hereticus-themed adventures in the Askellon Sector. Details such as the cult’s origin, leadership, and practices can be generated randomly, or the tables can be used as inspiration for custom creations.
+The varieties of heresy and sedition are as vast as the populations of humans across the galaxy. On every world, a thousand new ways exist to flout the rule of the Imperium. Acolytes working to oppose the Enemy Within must become accustomed to the infinite variations of its workings, and learn to see past the surface to the rot beneath.
+
+This section offers narrative aids to GMs for creating varied and interesting cults for use in their Hereticus-themed adventures in the Askellon Sector. Details such as the cult’s origin, leadership, and practices can be generated randomly, or the tables can be used as inspiration for custom creations.
 
 ### Cult Backgrounds (DH2)
 
-Few things influence a cult’s nature and structure as much as its origins. Although many of the most powerful and influential cults spread through a wide range of cultures and organisations, even they are beholden to the past. Some sign of the cult’s inception typically shows through in their rituals and devotions, and for younger or more localised cults, these signs may dominate the foul groups entirely. Game Masters can roll on either Table 3–1: Cults of Society or Table 3–2: Cults of Idea (on page 128) to begin development of a new cult. Societal cults are especially common, as they easily spread along the lines of class or culture that spawned them. They are also the most mutable, and many widespread cults of this nature find their members completely unable to recognise their farther-flung fellows. Much rarer but perhaps more dangerous are ideological cults, devoted to an abstract concept. There are few things more dangerous to the Imperium than a deviant mind allowed to think freely, and these groups cultivate them as their primary resource for whatever poisonous cause they seek to enact.
+Few things influence a cult’s nature and structure as much as its origins. Although many of the most powerful and influential cults spread through a wide range of cultures and organisations, even they are beholden to the past. Some sign of the cult’s inception typically shows through in their rituals and devotions, and for younger or more localised cults, these signs may dominate the foul groups entirely.
+
+Game Masters can roll on either Table 3–1: Cults of Society or Table 3–2: Cults of Idea (on page 128) to begin development of a new cult. Societal cults are especially common, as they easily spread along the lines of class or culture that spawned them. They are also the most mutable, and many widespread cults of this nature find their members completely unable to recognise their farther-flung fellows. Much rarer but perhaps more dangerous are ideological cults, devoted to an abstract concept. There are few things more dangerous to the Imperium than a deviant mind allowed to think freely, and these groups cultivate them as their primary resource for whatever poisonous cause they seek to enact.
 
 **Table 3–1: Cults of Society**
 
@@ -55,7 +59,9 @@ Few things influence a cult’s nature and structure as much as its origins. Alt
 
 ### Cult Leaders (DH2)
 
-The leader of a cult shapes his group in dramatic ways. Whether he uses personal charisma, threats of force, or unholy powers of witchcraft, a cult leader almost inevitably installs himself as the central figure in the life of each and every one of his followers. Even when operating with a more subtle touch, a cult leader’s power to influence through manipulation and misdirection is not to be underestimated. Given all this, generating details about the cult leader can be crucial in allowing the GM to make a cult memorable—above and beyond any need for a villain at the end of the story arc. Table 3–3: The Cult Leader and Table 3–4: Leadership Style (both on page 129) provide ideas for the origin and leadership style of the cult leader, elements which should have a strong impact on how his presence is felt throughout any relevant adventures.
+The leader of a cult shapes his group in dramatic ways. Whether he uses personal charisma, threats of force, or unholy powers of witchcraft, a cult leader almost inevitably installs himself as the central figure in the life of each and every one of his followers. Even when operating with a more subtle touch, a cult leader’s power to influence through manipulation and misdirection is not to be underestimated.
+
+Given all this, generating details about the cult leader can be crucial in allowing the GM to make a cult memorable—above and beyond any need for a villain at the end of the story arc. Table 3–3: The Cult Leader and Table 3–4: Leadership Style (both on page 129) provide ideas for the origin and leadership style of the cult leader, elements which should have a strong impact on how his presence is felt throughout any relevant adventures.
 
 **Table 3–3: The Cult Leader**
 

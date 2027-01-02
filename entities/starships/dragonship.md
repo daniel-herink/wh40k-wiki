@@ -3,7 +3,7 @@ title: "Dragonship"
 slug: dragonship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ## Description
 
-The name “dragonship” doesn’t refer to a specific Eldar vessel per se, but instead to a wide variety of similar ships designed along t h e same basic layout. These ships are usually identifiable by their size—they’re among the largest in the Eldar fleet, and by the use of the name “dragon” as part of the ship’s class. In fact, the Eldar often give them unique names based on their weapon configurations and roles in battle. For example, the Ghost Dragon is so named because they have virtually no crew and are instead piloted solely by the ship’s Infinity Circuit, where void Dragons are equipped for extended operations away from the craftworld. Craftworld Kaelor utilises the Night Dragons—designed to be hard to detect and possess highly-advanced auger arrays, Nova Dragons—armed almost exclusively with starcannon cluster batteries to serve as close-in support during fleet actions, and Star Dragons—which use massed pulsar lances to engage enemy vessels. There may be other Dragons as well, with different weaponry and uses.
+The name “dragonship” doesn’t refer to a specific Eldar vessel per se, but instead to a wide variety of similar ships designed along t h e same basic layout. These ships are usually identifiable by their size—they’re among the largest in the Eldar fleet, and by the use of the name “dragon” as part of the ship’s class. In fact, the Eldar often give them unique names based on their weapon configurations and roles in battle.
+
+For example, the Ghost Dragon is so named because they have virtually no crew and are instead piloted solely by the ship’s Infinity Circuit, where void Dragons are equipped for extended operations away from the craftworld. Craftworld Kaelor utilises the Night Dragons—designed to be hard to detect and possess highly-advanced auger arrays, Nova Dragons—armed almost exclusively with starcannon cluster batteries to serve as close-in support during fleet actions, and Star Dragons—which use massed pulsar lances to engage enemy vessels. There may be other Dragons as well, with different weaponry and uses.
 
 ## Essential Components
 
@@ -105,6 +107,8 @@ The following modifiers apply to the Dragonship (this may change depending on wh
 
 ## Using Wraithships and Dragonships
 
-Craftworld Eldar capital ships are a rare and highly dangerous sight in the Koronus Expanse, and Explorers should seldom encounter one randomly. Unlike Eldar Corsairs, the ships of a Craftworld are akin to an Eldar navy, and thus are only deployed in specific actions. Should one or more Craftworld Eldar vessels appear, it should be for a reason. Aside from Void Dragons, these vessels are seldom encountered on their own. They are more likely to operate as part of a squadron, or at the least with a squadron of Shadowhunter escorts. Their tactics vary depending on their weapon loadout—carrier vessels are likely to remain on the edges of a combat launching attack craft, while those with more Pulsar Lances and macroweapons are likely to close to do more damage. Craftworld Eldar capital ships generally retreat if reduced to five or less Hull Integrity.
+Craftworld Eldar capital ships are a rare and highly dangerous sight in the Koronus Expanse, and Explorers should seldom encounter one randomly. Unlike Eldar Corsairs, the ships of a Craftworld are akin to an Eldar navy, and thus are only deployed in specific actions. Should one or more Craftworld Eldar vessels appear, it should be for a reason.
+
+Aside from Void Dragons, these vessels are seldom encountered on their own. They are more likely to operate as part of a squadron, or at the least with a squadron of Shadowhunter escorts. Their tactics vary depending on their weapon loadout—carrier vessels are likely to remain on the edges of a combat launching attack craft, while those with more Pulsar Lances and macroweapons are likely to close to do more damage. Craftworld Eldar capital ships generally retreat if reduced to five or less Hull Integrity.
 
 _Source: RT Battlefleet Koronus, p. 94–95_

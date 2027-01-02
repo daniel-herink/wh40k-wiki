@@ -3,7 +3,7 @@ title: "Fire Barrage"
 slug: fire-barrage
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, pyromancy, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Black Crusade
 
-A more complicated and nuanced version of the simple fire bolt, the psyker catches up multiple bolts of fire from a single source and hurls them in a buzzing swarm at his intended target. Fire Barrage is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-bc) that requires a source of flame to manifest, as per the open flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the caster scores four or more Degrees of Success, any targets hit are also set on fire.
+A more complicated and nuanced version of the simple fire bolt, the psyker catches up multiple bolts of fire from a single source and hurls them in a buzzing swarm at his intended target.
+
+Fire Barrage is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-bc) that requires a source of flame to manifest, as per the open flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the caster scores four or more Degrees of Success, any targets hit are also set on fire.
 
 Also known as: Flamer’s Caress, The Second Canticle of Loringor.
 

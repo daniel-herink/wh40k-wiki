@@ -3,7 +3,7 @@ title: "Charm"
 slug: charm-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -47,7 +47,9 @@ One of the more vital tools available to Acolytes in their pursuit of the witch 
 
 #### Compel
 
-You can convince a target to do something they otherwise might not do by laying it on thick with flattery or encouragement. You can compel the target, effectively improving his Disposition by two-steps instead of the normal one-step, by accepting a –20 penalty to your Charm Test. The target does as you ask, but afterwards he is entitled to an Intelligence Test to realise he has been used. If he succeeds, his Disposition worsens by three steps. On a failed Charm Test to compel, the target’s Disposition drops by one-step.
+You can convince a target to do something they otherwise might not do by laying it on thick with flattery or encouragement. You can compel the target, effectively improving his Disposition by two-steps instead of the normal one-step, by accepting a –20 penalty to your Charm Test. The target does as you ask, but afterwards he is entitled to an Intelligence Test to realise he has been used. If he succeeds, his Disposition worsens by three steps.
+
+On a failed Charm Test to compel, the target’s Disposition drops by one-step.
 
 #### First Impressions
 
@@ -57,23 +59,31 @@ _Source: DH1 The Inquisitor's Handbook, p. 227_
 
 ### Disarm (DH1)
 
-You are able to convince others of your honesty and sincerity, paving the way for later lies and betrayal. Various forms of deception become easier after captivating an audience with your charms. A successful Charm Test reduces the Test Difficulty of a subsequent [Deceive](../skills/deceive-skill.md) or [Disguise](../skills/disguise-skill.md) Test by one level. Failure on the roll increases the difficulty by one level. As with Compel from page 226 of The Inquisitor’s Handbook, you may attempt to gain a reduction of two levels by accepting a –20 modifier to your Charm test, but with an appropriate GM-dictated outrage if they discover the deception.
+You are able to convince others of your honesty and sincerity, paving the way for later lies and betrayal. Various forms of deception become easier after captivating an audience with your charms.
+
+A successful Charm Test reduces the Test Difficulty of a subsequent [Deceive](../skills/deceive-skill.md) or [Disguise](../skills/disguise-skill.md) Test by one level. Failure on the roll increases the difficulty by one level. As with Compel from page 226 of The Inquisitor’s Handbook, you may attempt to gain a reduction of two levels by accepting a –20 modifier to your Charm test, but with an appropriate GM-dictated outrage if they discover the deception.
 
 _Source: DH1 The Radical's Handbook, p. 143_
 
 ## Rogue Trader
 
-The Explorer can use the Charm Skill to improve the disposition of others towards him, making a Charm Test whenever he wishes to change the minds of an individual or small group. He need not make a Charm Test each time he speaks with others in a pleasant manner, but only when he wishes to change their opinion, disposition, or convince them to do something. All Charm Tests are Opposed by Willpower and can affect a number of targets equal to the Explorer’s Fellowship Bonus. His targets must be able to see and hear clearly, and share a common language.
+The Explorer can use the Charm Skill to improve the disposition of others towards him, making a Charm Test whenever he wishes to change the minds of an individual or small group. He need not make a Charm Test each time he speaks with others in a pleasant manner, but only when he wishes to change their opinion, disposition, or convince them to do something.
+
+All Charm Tests are Opposed by Willpower and can affect a number of targets equal to the Explorer’s Fellowship Bonus. His targets must be able to see and hear clearly, and share a common language.
 
 ### Inspire (RT)
 
-Those in a position of authority can use the Charm skill to inspire a group-related test, either with positive or negative reinforcement. Success provides a +10 bonus to the next Skill Test of the motivated group. Thus, the ship’s priest might inspire the gunnery crews to greater effort, or the Explorator might speed the efforts of the Tech-adepts under his command by putting the fear of the Omnissiah into them! When used on board a starship during combat, this is known as the Put Your Backs Into It! Action (see page 218). Characters can also use this skill as an Extended Test for purposes on improving morale on board their vessel. (See page 226).
+Those in a position of authority can use the Charm skill to inspire a group-related test, either with positive or negative reinforcement. Success provides a +10 bonus to the next Skill Test of the motivated group. Thus, the ship’s priest might inspire the gunnery crews to greater effort, or the Explorator might speed the efforts of the Tech-adepts under his command by putting the fear of the Omnissiah into them! When used on board a starship during combat, this is known as the Put Your Backs Into It! Action (see page 218).
+
+Characters can also use this skill as an Extended Test for purposes on improving morale on board their vessel. (See page 226).
 
 _Source: RT Core Rulebook, p. 79_
 
 ## Deathwatch
 
-The character can use Charm Skill to improve the disposition of others towards him, making a Charm Test whenever he wishes to change the minds of an individual or small group. The character need not make a Charm Test each time he speaks with others in a pleasant manner, but only when he wishes to change their opinion or disposition, or convince them to do something. All Charm Tests are opposed by Willpower and can affect a number of targets equal to the character’s Fellowship Bonus. The targets must be able to see and hear the character clearly, and share a common language.
+The character can use Charm Skill to improve the disposition of others towards him, making a Charm Test whenever he wishes to change the minds of an individual or small group. The character need not make a Charm Test each time he speaks with others in a pleasant manner, but only when he wishes to change their opinion or disposition, or convince them to do something.
+
+All Charm Tests are opposed by Willpower and can affect a number of targets equal to the character’s Fellowship Bonus. The targets must be able to see and hear the character clearly, and share a common language.
 
 ### Inspire (DW)
 
@@ -83,7 +93,11 @@ _Source: DW Core Rulebook, p. 96_
 
 ## Black Crusade
 
-Charm is the ability to sway the reactions of others or impress people with a smile and kind word. A character with the Charm Skill can turn a hostile situation into a friendly one or ingratiate their way into secure places past suspicious guards. Charm need not be used whenever a character speaks to someone in a pleasant manner, but should be used whenever he wishes to modify a character’s disposition and opinions, or persuade them to do something they may not have any interest or reason to do. When Charm is used against an opponent (such as to change their mood) it is an Opposed Test (see page 91). Charm is opposed by Willpower. The GM may call on players to use the Charm Skill when:
+Charm is the ability to sway the reactions of others or impress people with a smile and kind word. A character with the Charm Skill can turn a hostile situation into a friendly one or ingratiate their way into secure places past suspicious guards. Charm need not be used whenever a character speaks to someone in a pleasant manner, but should be used whenever he wishes to modify a character’s disposition and opinions, or persuade them to do something they may not have any interest or reason to do.
+
+When Charm is used against an opponent (such as to change their mood) it is an Opposed Test (see page 91). Charm is opposed by Willpower.
+
+The GM may call on players to use the Charm Skill when:
 
 - They want to make someone like them.
 - They wish to distract someone by drawing their focus away from others
@@ -105,7 +119,11 @@ _Source: BC Core Rulebook, p. 97_
 
 ## Only War
 
-Charm is the ability to sway the reactions of others or impress people with a smile and kind word. A character Skilled in Charm can turn a hostile situation into a friendly one or ingratiate their way into secure places past suspicious guards. Charm need not be used whenever a character speaks to someone in a pleasant manner, but should be used whenever he wishes to modify a character’s disposition, opinions, or convince the other character to do something he might not have any interest or reason to do. When Charm is used against an opponent (such as to change their mood) it is an Opposed Test (see page 31). Charm is opposed by Willpower. The GM can call a player to use the Charm Skill when:
+Charm is the ability to sway the reactions of others or impress people with a smile and kind word. A character Skilled in Charm can turn a hostile situation into a friendly one or ingratiate their way into secure places past suspicious guards. Charm need not be used whenever a character speaks to someone in a pleasant manner, but should be used whenever he wishes to modify a character’s disposition, opinions, or convince the other character to do something he might not have any interest or reason to do.
+
+When Charm is used against an opponent (such as to change their mood) it is an Opposed Test (see page 31). Charm is opposed by Willpower.
+
+The GM can call a player to use the Charm Skill when:
 
 - He wants to make someone like him for whatever reason.
 - He wishes to distract someone by drawing their focus away from others.
@@ -127,7 +145,13 @@ _Source: OW Core Rulebook, p. 119_
 
 ## Dark Heresy (2nd ed.)
 
-Charm is a measure of a character’s knack for impressing people and swaying their reactions. The acting character’s attitude is key in distinguishing between this and other types of Interaction skills. Charm requires the Acolyte to assume a non-hostile attitude and not make any explicit or implicit threats. Instead, the character’s persuasive efforts are dependent upon perceived generosity and good intentions. Such an approach may be completely foreign to some Acolytes, who find persuasion more appealing when matched with force or logic. Others, particularly those who come from luxury or who are masters of manipulation, might use this as their favoured approach to all problems. Often, bonuses or penalties can result from a character’s appearance and style of dress. Refer to Chapter VIII: Narrative Tools for more information on social interaction. When Charm is used against an opponent (such as to change his mood) it is an Opposed test (see page 24). Charm is opposed by Willpower. The GM can call on a player to use the Charm skill when:
+Charm is a measure of a character’s knack for impressing people and swaying their reactions. The acting character’s attitude is key in distinguishing between this and other types of Interaction skills. Charm requires the Acolyte to assume a non-hostile attitude and not make any explicit or implicit threats. Instead, the character’s persuasive efforts are dependent upon perceived generosity and good intentions.
+
+Such an approach may be completely foreign to some Acolytes, who find persuasion more appealing when matched with force or logic. Others, particularly those who come from luxury or who are masters of manipulation, might use this as their favoured approach to all problems. Often, bonuses or penalties can result from a character’s appearance and style of dress. Refer to Chapter VIII: Narrative Tools for more information on social interaction.
+
+When Charm is used against an opponent (such as to change his mood) it is an Opposed test (see page 24). Charm is opposed by Willpower.
+
+The GM can call on a player to use the Charm skill when:
 
 - He wants to make someone like him for whatever reason.
 - He wishes to distract someone by drawing his focus away from others.

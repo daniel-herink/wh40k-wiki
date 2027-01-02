@@ -3,7 +3,7 @@ title: "Chaos Hell Blade Fighter"
 slug: chaos-hell-blade-fighter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [vehicle, aircraft-and-attack-craft, line-rt, line-dw]
 sources:
@@ -54,7 +54,9 @@ sources:
 
 ### Description
 
-There are some Inquisitors of the Ordo Malleus who believe that the Chaos Hell Blade (among other designs) is a creation of renegade Tech-Priests upon a corrupted, Traitor Forge world within the Eye of Terror. This planet is named Xana II, and it is speculated that many of the war machines found amongst Chaos forces are produced there. The Chaos Hell Blade is a fast, agile, and well-armed fightercraft piloted by corrupted servitors, cursed souls that have been hard-wired into the cockpit for the rest of their miserable lives. Horrific wails and screams issue forth from the fighter’s narrow profile as it slices through the skies.
+There are some Inquisitors of the Ordo Malleus who believe that the Chaos Hell Blade (among other designs) is a creation of renegade Tech-Priests upon a corrupted, Traitor Forge world within the Eye of Terror. This planet is named Xana II, and it is speculated that many of the war machines found amongst Chaos forces are produced there.
+
+The Chaos Hell Blade is a fast, agile, and well-armed fightercraft piloted by corrupted servitors, cursed souls that have been hard-wired into the cockpit for the rest of their miserable lives. Horrific wails and screams issue forth from the fighter’s narrow profile as it slices through the skies.
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 67_
 
@@ -90,6 +92,8 @@ _Source: RT Warpstorm 2: Citadel of Skulls, p. 67_
 
 ### Description
 
-There are some Inquisitors of the Ordo Malleus who believe that the Chaos Hell Blade (among other designs) is a creation of renegade Tech-Priests upon a corrupted, Traitor Forge world within the Eye of Terror. This planet is named Xana II, and it is speculated that many of the war machines found amongst Chaos forces are produced there. The Chaos Hell Blade is a fast, agile, and well-armed fightercraft piloted by corrupted servitors, cursed souls that have been hard-wired into the cockpit for the rest of their miserable lives. Horrific wails and screams issue forth from the fighter’s narrow profile as it slices through the skies.
+There are some Inquisitors of the Ordo Malleus who believe that the Chaos Hell Blade (among other designs) is a creation of renegade Tech-Priests upon a corrupted, Traitor Forge world within the Eye of Terror. This planet is named Xana II, and it is speculated that many of the war machines found amongst Chaos forces are produced there.
+
+The Chaos Hell Blade is a fast, agile, and well-armed fightercraft piloted by corrupted servitors, cursed souls that have been hard-wired into the cockpit for the rest of their miserable lives. Horrific wails and screams issue forth from the fighter’s narrow profile as it slices through the skies.
 
 _Source: DW Rites of Battle, p. 191_

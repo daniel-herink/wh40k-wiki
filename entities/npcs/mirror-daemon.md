@@ -3,7 +3,7 @@ title: "Mirror Daemon"
 slug: mirror-daemon
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, daemons-unaligned, line-dh1]
 sources:
@@ -39,7 +39,11 @@ _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 59_
 
 ## Description
 
-If the Mirror Daemon’s plan reaches near-fulfilment and only one or two of the fragments of the mirror remain to assemble the shattered glass, it will grow strong enough to manifest a spectral presence outside its prison. Even though this is a merest sliver of the daemon’s power, it can still make for a terrifying opponent if its wrath is provoked. Thanks, however, to Haarlock’s bindings, it cannot leave the Folly, nor can it or anyone it possesses touch the fragments of the mirror. If the daemon is reduced to zero Wounds, it is not destroyed. Instead, it flees howling in outrage back to the mirror and cannot manifest itself again for 1d5 hours.
+If the Mirror Daemon’s plan reaches near-fulfilment and only one or two of the fragments of the mirror remain to assemble the shattered glass, it will grow strong enough to manifest a spectral presence outside its prison. Even though this is a merest sliver of the daemon’s power, it can still make for a terrifying opponent if its wrath is provoked.
+
+Thanks, however, to Haarlock’s bindings, it cannot leave the Folly, nor can it or anyone it possesses touch the fragments of the mirror.
+
+If the daemon is reduced to zero Wounds, it is not destroyed. Instead, it flees howling in outrage back to the mirror and cannot manifest itself again for 1d5 hours.
 
 ### Improved Natural Weapons (Trait)
 

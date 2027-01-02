@@ -2,8 +2,8 @@
 title: "Variant Equipment Patterns"
 slug: variant-equipment-patterns
 type: rules
-created: 2026-12-29
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [ow]
 tags: [rules, line-ow]
 sources:

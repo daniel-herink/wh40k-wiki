@@ -3,7 +3,7 @@ title: "Lure of the Void"
 slug: lure-of-the-void
 type: index
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [rt]
 tags: [origin-path, index, line-rt]
 sources:
@@ -36,7 +36,9 @@ _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 
 ## About this stage
 
-Few Imperial citizens ever see beyond the narrow horizons of faith, toil, and the vicissitudes of life upon a single world. Many do not even recognize that anything lies beyond their appointed cycle of birth, service in the God-Emperor’s name for as long as they remain capable, and burial in the very place they lived all their life. Such is the price paid to keep at bay the corruptions that inevitably accompany freedom and knowledge. Yet there are bright sparks amidst the darkness of ignorance. It is a continuing, strange miracle of human nature that from the downtrodden, planet-bound masses arise adventurous, ambitious, and sometimes twisted or rebellious souls who seek more, or have it thrust upon them by uncaring fate. It is these men and women who through endeavour, fortune, or the turning of great events strike off from their home world and set foot on a greater stage.
+Few Imperial citizens ever see beyond the narrow horizons of faith, toil, and the vicissitudes of life upon a single world. Many do not even recognize that anything lies beyond their appointed cycle of birth, service in the God-Emperor’s name for as long as they remain capable, and burial in the very place they lived all their life. Such is the price paid to keep at bay the corruptions that inevitably accompany freedom and knowledge.
+
+Yet there are bright sparks amidst the darkness of ignorance. It is a continuing, strange miracle of human nature that from the downtrodden, planet-bound masses arise adventurous, ambitious, and sometimes twisted or rebellious souls who seek more, or have it thrust upon them by uncaring fate. It is these men and women who through endeavour, fortune, or the turning of great events strike off from their home world and set foot on a greater stage.
 
 _Source: RT Core Rulebook, p. 26_
 

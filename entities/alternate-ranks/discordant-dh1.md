@@ -3,7 +3,7 @@ title: "Discordant (DH1)"
 slug: discordant-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -19,7 +19,11 @@ sources:
 
 –Arch-Legos Breathed, while in an audience with Arch-Magos Mat Aleph Xenon
 
-There are tales told in the dark and shadowy hovels that are home to the Lathe-World workers. There, in the smoke and haze, while drinking bottles of locally-made spirits, one can hear rumours and stories of a kind told nowhere else. One such story, tells of those who have become more than human. Those who can reach out and, with a thought, access and disrupt the most holy machines of the Omnissiah. Those who work the forges hold these beings in equal parts horror and awe. Some who toil in the Lathes might see them as liberators from the crushing labour and despair of their forge emplacement, while others might cringe at the chaos and disruption such monstrosities might bring to the order and structure of the workers’ lives. These beings, which the Lathes formally label Discordants, are still more rumour than reality. Such data that exists on them indicates that they are extremely rare, possibly one in a trillion within the Calixis Sector. Once born, many Discordants never realise their frightening potential, as their ability stays quiescent until stress or high emotion triggers it in a moment of need. Once active, they soon realise there are many who will hunt them relentlessly, either to exploit or destroy.
+There are tales told in the dark and shadowy hovels that are home to the Lathe-World workers. There, in the smoke and haze, while drinking bottles of locally-made spirits, one can hear rumours and stories of a kind told nowhere else. One such story, tells of those who have become more than human. Those who can reach out and, with a thought, access and disrupt the most holy machines of the Omnissiah. Those who work the forges hold these beings in equal parts horror and awe. Some who toil in the Lathes might see them as liberators from the crushing labour and despair of their forge emplacement, while others might cringe at the chaos and disruption such monstrosities might bring to the order and structure of the workers’ lives.
+
+These beings, which the Lathes formally label Discordants, are still more rumour than reality. Such data that exists on them indicates that they are extremely rare, possibly one in a trillion within the Calixis Sector. Once born, many Discordants never realise their frightening potential, as their ability stays quiescent until stress or high emotion triggers it in a moment of need.
+
+Once active, they soon realise there are many who will hunt them relentlessly, either to exploit or destroy.
 
 Nearly any character can become a Discordant, yet to do so places the character in extreme danger. Discordants are anathema to almost everything in the Calixis Sector. Their ability to quiet a machine-spirit is horrifying, not only to the Mechanicum, but also to those who rely on those very technologies. Those who are not trying to destroy the character will instead want to capture him and find out how he can do such a thing. Taking this Package could very well result in not only the character, but anyone the character is with, to be hunted down or worse. While this can allow for exciting gameplay, a player must understand exactly the risks he is introducing for his character and fellow Acolytes.
 

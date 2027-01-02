@@ -3,7 +3,7 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -54,7 +54,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 176_
 
 #### Rogue Trader – Faith and Coin
 
-Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective antiinfantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
+Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective antiinfantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets.
+
+The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
 
 _Source: RT Faith and Coin, p. 83_
 
@@ -72,7 +74,9 @@ _Source: RT The Fringe is Yours, p. 98 (fan)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective anti-infantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
+Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective anti-infantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets.
+
+The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 78 (fan)_
 
@@ -87,7 +91,9 @@ _Source: RT Legends of the Expanse (2-9-18), p. 78 (fan)_
 
 #### Black Crusade, Only War
 
-An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon that uses dense solid shells to punch through armour. Though unable to fully penetrate the ceramite of Space Marine power armour, they decimate light to medium vehicles and see widespread use in the Imperial Guard and many renegade armies. The M34 autocannon is an older version of a common Imperial Guard pattern in the Jericho Reach, and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move and set up.
+An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon that uses dense solid shells to punch through armour. Though unable to fully penetrate the ceramite of Space Marine power armour, they decimate light to medium vehicles and see widespread use in the Imperial Guard and many renegade armies.
+
+The M34 autocannon is an older version of a common Imperial Guard pattern in the Jericho Reach, and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move and set up.
 
 _Source: BC Core Rulebook, p. 157_
 

@@ -3,7 +3,7 @@ title: "Captain Anja Shen"
 slug: captain-anja-shen
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -44,6 +44,8 @@ _Source: RT The Soul Reaver, p. 131_
 
 ## Description
 
-One of numerous voidborn pirates who ply the routes around Footfall, Captain Shen gained name for herself and her vessel until it vanished without a trace, like so many other ships in the Koronus Expanse. The Hostile Transaction was captured and dragged away by vessels belonging to the Kabal of the Splintered Talon, one more prize for the Archon’s trophy vaults and another haul of slaves to fill the Withered Blade’s arena for a short span of time. Being condemned to the arena is perhaps a kinder fate for Shen and her crew than any other that could have awaited them. At least within the arena they are offered the chance—albeit a slim chance—to survive long enough to determine a method of escape. Having eluded Imperial Navy patrols and avoided the reprisals of rivals and victims alike, Anja Shen prides herself on being able to slip out of unpleasant situations, though this current predicament is taking longer than usual to crack. Nonetheless, she is not without a trick or two—a digital laser is concealed within a compartment within her bionic arm. That she has not been forced to give it up is more due to the amusement of the Dark Eldar at this human’s attempts to cheat death than because of her own talent for subterfuge, but her captors may have allowed her to keep just the advantage she needs to escape.
+One of numerous voidborn pirates who ply the routes around Footfall, Captain Shen gained name for herself and her vessel until it vanished without a trace, like so many other ships in the Koronus Expanse. The Hostile Transaction was captured and dragged away by vessels belonging to the Kabal of the Splintered Talon, one more prize for the Archon’s trophy vaults and another haul of slaves to fill the Withered Blade’s arena for a short span of time.
+
+Being condemned to the arena is perhaps a kinder fate for Shen and her crew than any other that could have awaited them. At least within the arena they are offered the chance—albeit a slim chance—to survive long enough to determine a method of escape. Having eluded Imperial Navy patrols and avoided the reprisals of rivals and victims alike, Anja Shen prides herself on being able to slip out of unpleasant situations, though this current predicament is taking longer than usual to crack. Nonetheless, she is not without a trick or two—a digital laser is concealed within a compartment within her bionic arm. That she has not been forced to give it up is more due to the amusement of the Dark Eldar at this human’s attempts to cheat death than because of her own talent for subterfuge, but her captors may have allowed her to keep just the advantage she needs to escape.
 
 _Source: RT The Soul Reaver, p. 130–131_

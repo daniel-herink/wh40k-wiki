@@ -3,7 +3,7 @@ title: "Sinophian Bore Worm"
 slug: sinophian-bore-worm
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -49,7 +49,11 @@ _Source: DH1 Creatures Anathema, p. 63_
 
 ## Description
 
-A small, aggressive beast with a voracious and insatiable appetite, the Sinophian Boreworm is as dangerous as it is unnerving to look at. Normally a pallid length of bristly segments, Boreworms have such semitransparent flesh as to render their internal organs visible in faint light. The “head” of the animal is marked by a circle of hooks, designed to dig into exposed flesh, while the gullet is lined with rings of teeth. Able to feed on virtually any source of flesh, the Boreworm uses these teeth to literally chew its way inside of a corpse or living creature. As it feeds, the worm becomes flush with blood, and more than one brave man has felt a rush of horror at seeing the scarlet length of a Boreworm, slick with blood and slime, emerge from a body, its hooked anterior questing about for more. In the wild, Boreworms prefer long–dead corpses, devouring flesh too rotten for larger scavengers. They’ll also attach themselves to anything desperate enough to grub amid the remains, eating the luckless animal from the inside out. Those few human victims who have survived a Boreworm’s attack state they can feel every twist and turn the Boreworm makes inside their bodies. Only a precious few can deal with the sensation and seek help—most commit suicide, indirectly serving the worm’s desire for a meal. After a time inside a victim, the worm starts to break apart, each segment quickly maturing into a fully mobile worm itself. If caught early, Boreworm infection can be cured with a combination of surgery and chemical treatments. However, once the worm starts to break up, death is almost certain.
+A small, aggressive beast with a voracious and insatiable appetite, the Sinophian Boreworm is as dangerous as it is unnerving to look at. Normally a pallid length of bristly segments, Boreworms have such semitransparent flesh as to render their internal organs visible in faint light. The “head” of the animal is marked by a circle of hooks, designed to dig into exposed flesh, while the gullet is lined with rings of teeth. Able to feed on virtually any source of flesh, the Boreworm uses these teeth to literally chew its way inside of a corpse or living creature. As it feeds, the worm becomes flush with blood, and more than one brave man has felt a rush of horror at seeing the scarlet length of a Boreworm, slick with blood and slime, emerge from a body, its hooked anterior questing about for more.
+
+In the wild, Boreworms prefer long–dead corpses, devouring flesh too rotten for larger scavengers. They’ll also attach themselves to anything desperate enough to grub amid the remains, eating the luckless animal from the inside out. Those few human victims who have survived a Boreworm’s attack state they can feel every twist and turn the Boreworm makes inside their bodies. Only a precious few can deal with the sensation and seek help—most commit suicide, indirectly serving the worm’s desire for a meal.
+
+After a time inside a victim, the worm starts to break apart, each segment quickly maturing into a fully mobile worm itself. If caught early, Boreworm infection can be cured with a combination of surgery and chemical treatments. However, once the worm starts to break up, death is almost certain.
 
 ### Adventure Seed
 

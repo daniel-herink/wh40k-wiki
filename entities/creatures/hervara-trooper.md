@@ -3,7 +3,7 @@ title: "Hervara Trooper"
 slug: hervara-trooper
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -56,6 +56,8 @@ _Source: OW Final Testament, p. 125_
 
 ## Description
 
-The standing armies of Hervara are well-suited to fighting in the caverns and tunnels of their world. After all, most were raised working in the very mines that make their planet worth defending to the Severan Dominate. While not generally as well-equipped as the Imperial Guard, the Hervara Excavatory Warriors received sufficient materiel from the Departmento Munitorum before their treachery that they are better armed than the forces of the Severan Dominate on many worlds. The majority of the Hervara Excavatory Warriors sided with the Severan Dominate, although those who remained loyal to the Emperor were instrumental in the early stages of the Imperial assault on Hervara. For the bulk of the Hervara Excavatory Warriors, regardless of whether they have a stake in the Severan Dominate cause or were simply following orders, every last one realises the price for treason, and fights desperately to hold on to their world. The Hervara Excavatory Warriors’s mining experience has proven quite advantageous in the struggle against the Imperial Guard. In addition to navigating the tunnels of their world more easily than the Imperial attackers, the Hervara Excavatory Warriors have found that the demolition charges used in mining, and their experience in using them, can be employed to deadly effect in ambushes, and also function as capable anti-tank weapons when properly deployed.
+The standing armies of Hervara are well-suited to fighting in the caverns and tunnels of their world. After all, most were raised working in the very mines that make their planet worth defending to the Severan Dominate. While not generally as well-equipped as the Imperial Guard, the Hervara Excavatory Warriors received sufficient materiel from the Departmento Munitorum before their treachery that they are better armed than the forces of the Severan Dominate on many worlds. The majority of the Hervara Excavatory Warriors sided with the Severan Dominate, although those who remained loyal to the Emperor were instrumental in the early stages of the Imperial assault on Hervara. For the bulk of the Hervara Excavatory Warriors, regardless of whether they have a stake in the Severan Dominate cause or were simply following orders, every last one realises the price for treason, and fights desperately to hold on to their world.
+
+The Hervara Excavatory Warriors’s mining experience has proven quite advantageous in the struggle against the Imperial Guard. In addition to navigating the tunnels of their world more easily than the Imperial attackers, the Hervara Excavatory Warriors have found that the demolition charges used in mining, and their experience in using them, can be employed to deadly effect in ambushes, and also function as capable anti-tank weapons when properly deployed.
 
 _Source: OW Final Testament, p. 125_

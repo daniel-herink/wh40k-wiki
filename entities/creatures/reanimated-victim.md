@@ -3,7 +3,7 @@ title: "Reanimated Victim"
 slug: reanimated-victim
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, risen-dead, line-dh1]
 sources:
@@ -46,6 +46,10 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32_
 
 These foul creatures are the pathetic remnants of those victims that Gustavus murdered in the hidden laboratory. They are reanimated by his evil will and have no consciousness of their own. They shamble forward to claw at foes, trying to grapple and overwhelm them, and have no concept of selfpreservation. Once Gustavus is dispatched they immediately crumble to dust.
 
-Gustavus fully intends to kill these intruders, but he is also willing to indulge his arrogance by explaining a little of what he is trying to achieve. If the Acolytes try to bluff or sweet-talk their way out of the situation, Gustavus finds an excuse to explain his purpose. “This is my life’s work. I seek nothing less than eternal life! Thanks to an intercession by a most gracious patron, I am but a few experiments away from the ritual that will endow me with life everlasting. The living are fuel, you see. Fuel for this process. For how can life be created but from life? Few of these people were missed. I have had hardly anyone asking after a missing relative. The only trouble came from the Astropath Hadria, and I saw to it that she shall interfere no more. What think you, then, of my work? It is as much an art as a science.” “I see I deal with lesser minds after all. How terribly ordinary you are. And so your fate shall be most ordinary, too, reduced to mere ingredients for the whims of a greater man!”
+Gustavus fully intends to kill these intruders, but he is also willing to indulge his arrogance by explaining a little of what he is trying to achieve. If the Acolytes try to bluff or sweet-talk their way out of the situation, Gustavus finds an excuse to explain his purpose.
+
+“This is my life’s work. I seek nothing less than eternal life! Thanks to an intercession by a most gracious patron, I am but a few experiments away from the ritual that will endow me with life everlasting. The living are fuel, you see. Fuel for this process. For how can life be created but from life? Few of these people were missed. I have had hardly anyone asking after a missing relative. The only trouble came from the Astropath Hadria, and I saw to it that she shall interfere no more. What think you, then, of my work? It is as much an art as a science.”
+
+“I see I deal with lesser minds after all. How terribly ordinary you are. And so your fate shall be most ordinary, too, reduced to mere ingredients for the whims of a greater man!”
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32_

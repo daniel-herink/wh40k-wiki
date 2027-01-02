@@ -3,7 +3,7 @@ title: "Psychokinetic Storm"
 slug: psychokinetic-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, telekinesis, line-dh1, line-rt]
 sources:
@@ -39,6 +39,10 @@ _Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 
-Raises a tumult of squalling winds, causing small objects to jump and topple, glass to shatter, electrical contacts to short and spark, flames to leap, cogitators to spit gibberish and other distracting phenomena. Each round everything within the radius other than the user suffers 1d10 I Primitive damage, and a -10 penalty to their [Focus Power Tests](../psychic-rules/using-psychic-powers.md), and all Tests utilizing the Weapon Skill, Ballistic Skill, Intelligence, Perception and Agility characteristics. Further, everything within the radius, including the user suffers an additional -20 to their [Awareness](../skills/awareness-skill.md), [Invocation](../skills/invocation-skill.md) and [Tech Use](../skills/tech-use-skill.md) Tests. Overbleed 10: Double the Technique’s Range. Note: I did partake of some creative license with respect to this Technique’s mechanical effects, since its original ones made little sense given its fluff description. Feel free to use the original effects if desired.
+Raises a tumult of squalling winds, causing small objects to jump and topple, glass to shatter, electrical contacts to short and spark, flames to leap, cogitators to spit gibberish and other distracting phenomena.
+
+Each round everything within the radius other than the user suffers 1d10 I Primitive damage, and a -10 penalty to their [Focus Power Tests](../psychic-rules/using-psychic-powers.md), and all Tests utilizing the Weapon Skill, Ballistic Skill, Intelligence, Perception and Agility characteristics.
+
+Further, everything within the radius, including the user suffers an additional -20 to their [Awareness](../skills/awareness-skill.md), [Invocation](../skills/invocation-skill.md) and [Tech Use](../skills/tech-use-skill.md) Tests. Overbleed 10: Double the Technique’s Range. Note: I did partake of some creative license with respect to this Technique’s mechanical effects, since its original ones made little sense given its fluff description. Feel free to use the original effects if desired.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_

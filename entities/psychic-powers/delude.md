@@ -3,7 +3,7 @@ title: "Delude"
 slug: delude
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
@@ -47,7 +47,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 5_
 
 ### Black Crusade
 
-The psyker clouds the target’s perceptions, tricking him into feeling that the psyker is someone to be trusted implicitly, reacting positively to interactions with him. The deceptive potential of psykers is a constant fear for the authorities of the Imperium and for good reason, as renegade witches throughout the history of mankind have used their powers to subvert and defy authority figures. The psyker must nominate a single target within range and line of sight, who may resist with a Willpower Test. While this power remains in effect, the psyker gains a +5 x Psy Rating bonus to all Interaction Skill Tests against that target. Note that this power is not “mind control” as such and the psyker cannot force others to act against their better judgement or harm themselves, nor does it obscure acts of overt hostility by the psyker.
+The psyker clouds the target’s perceptions, tricking him into feeling that the psyker is someone to be trusted implicitly, reacting positively to interactions with him. The deceptive potential of psykers is a constant fear for the authorities of the Imperium and for good reason, as renegade witches throughout the history of mankind have used their powers to subvert and defy authority figures.
+
+The psyker must nominate a single target within range and line of sight, who may resist with a Willpower Test. While this power remains in effect, the psyker gains a +5 x Psy Rating bonus to all Interaction Skill Tests against that target. Note that this power is not “mind control” as such and the psyker cannot force others to act against their better judgement or harm themselves, nor does it obscure acts of overt hostility by the psyker.
 
 Also known as: Witch’s Deception, Obfuscate.
 

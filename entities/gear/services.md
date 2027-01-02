@@ -2,8 +2,8 @@
 title: Services
 slug: services
 type: rules
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [rules, line-dh1, line-dh2]
 sources:
@@ -77,7 +77,9 @@ _Source: DH1 Core Rulebook, p. 153_
 
 ### Services (DH2)
 
-Services represent the many mundane requirements that Acolytes need to not only exist from day to day, but also to travel across the sector to prosecute their holy charge. Necessities such as a base of operations, food and provisions, and modes of transportation: all these and more are perhaps less thrilling than combat, but just as essential to a successful investigation. These are near limitless in scope, and can vary wildly from world to world. As such, Game Masters should create appropriate services and their levels of availability to match the adventure. The examples in Table 5–18: Services can be used as guidelines for this process, to give Acolytes a rough idea of what they may face. Note that some can, at the GM’s discretion, increase or decrease the group’s Subtlety level.
+Services represent the many mundane requirements that Acolytes need to not only exist from day to day, but also to travel across the sector to prosecute their holy charge. Necessities such as a base of operations, food and provisions, and modes of transportation: all these and more are perhaps less thrilling than combat, but just as essential to a successful investigation.
+
+These are near limitless in scope, and can vary wildly from world to world. As such, Game Masters should create appropriate services and their levels of availability to match the adventure. The examples in Table 5–18: Services can be used as guidelines for this process, to give Acolytes a rough idea of what they may face. Note that some can, at the GM’s discretion, increase or decrease the group’s Subtlety level.
 
 **Accommodations:** This covers all manner of rented lodgings for a single night’s stay, from crude tavern dosses to the glittering suites of a high spire.
 

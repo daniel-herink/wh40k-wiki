@@ -3,7 +3,7 @@ title: "Bolt of Change"
 slug: bolt-of-change
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, dw, bc]
 tags: [psychic-power, tzeentch-powers, chaos-psychic-powers, line-dh1, line-dw, line-bc]
 sources:
@@ -56,7 +56,9 @@ Same text in: DW The Traitor Legions (2-9-18) (fan), p. 63.
 
 ### Black Crusade
 
-The Sorcerer focuses his will and his wrath into a searing bolt of warp-flame—often red, due to the pervasive lore of the many-coloured fires of Tzeentch—that reduces enemies to twitching masses of mutating gore, or swirling whirlwinds of iridescent ash. Few substances can withstand the corrupting energies of a Bolt of Change. Bolt of Change is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) that deals Xd10 Energy Damage with a Pen of 9 (where X equals the sorcerer’s Psy Rating), and with the [Felling](../qualities/felling-quality.md) (Psy Rating) Quality. In addition, a living creature struck by a Bolt of Change must immediately make a Challenging (+0) Toughness Test. Failure indicates that the target gains 1d5 Corruption Points for every Degree of Failure. Five or more Degrees of Failure indicates that the target becomes subject to swift and catastrophic mutation, transforming into a Chaos Spawn that swiftly collapses into a puddle of shrieking ichor.
+The Sorcerer focuses his will and his wrath into a searing bolt of warp-flame—often red, due to the pervasive lore of the many-coloured fires of Tzeentch—that reduces enemies to twitching masses of mutating gore, or swirling whirlwinds of iridescent ash. Few substances can withstand the corrupting energies of a Bolt of Change.
+
+Bolt of Change is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) that deals Xd10 Energy Damage with a Pen of 9 (where X equals the sorcerer’s Psy Rating), and with the [Felling](../qualities/felling-quality.md) (Psy Rating) Quality. In addition, a living creature struck by a Bolt of Change must immediately make a Challenging (+0) Toughness Test. Failure indicates that the target gains 1d5 Corruption Points for every Degree of Failure. Five or more Degrees of Failure indicates that the target becomes subject to swift and catastrophic mutation, transforming into a Chaos Spawn that swiftly collapses into a puddle of shrieking ichor.
 
 Also known as: Crimson Fire of Tzeentch, M’Kachan’s Wrath, The Inevitable Gift.
 

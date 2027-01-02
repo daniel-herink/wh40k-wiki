@@ -3,7 +3,7 @@ title: "Attack Squig"
 slug: attack-squig
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [creature, orks, line-dh1, line-rt]
 sources:
@@ -56,7 +56,11 @@ _Source: DH1 Creatures Anathema, p. 102_
 
 ### Description
 
-An integral part of the greenskin ecosystem, almost always to be found in large numbers in the same area as the Ork, are the unusual beasts affectionately known as Squigs. There are countless breeds of Squig, so much so that Imperial xenologists have all but given up trying to catalogue them. Some Squigs are used for medicinal purposes, others for the natural oils that they secrete, and most for food. But, the Orks’ favourite use for a Squig is setting it on their enemies, and there are no better Squigs for that purpose than the Attack Squig. The term “Attack Squig” is a catch–all name for various fungal beasts of a hostile nature, all of which are employed by the Orks in a similar fashion to the way a human might make use of a particularly vicious dog. The most infamous of Attack Squigs is the Ravenous Face–Biter, appropriately named for the way in which it tries to bite the faces off of its enemies, ravenously. Other less well known, but no less vicious, varieties include the Drooling Snapjaw and the Pig–eyed Gouger. An Attack Squig is mostly mouth, which in turn is mostly teeth. Most Squigs are short, fat, stubby creatures, little more than two to three feet in length, propelled along in a mixture of leaps and lurches by two powerful legs. They all, without exception, have ravenous appetites and stomachs that can hold improbable quantities of food.
+An integral part of the greenskin ecosystem, almost always to be found in large numbers in the same area as the Ork, are the unusual beasts affectionately known as Squigs. There are countless breeds of Squig, so much so that Imperial xenologists have all but given up trying to catalogue them. Some Squigs are used for medicinal purposes, others for the natural oils that they secrete, and most for food. But, the Orks’ favourite use for a Squig is setting it on their enemies, and there are no better Squigs for that purpose than the Attack Squig.
+
+The term “Attack Squig” is a catch–all name for various fungal beasts of a hostile nature, all of which are employed by the Orks in a similar fashion to the way a human might make use of a particularly vicious dog. The most infamous of Attack Squigs is the Ravenous Face–Biter, appropriately named for the way in which it tries to bite the faces off of its enemies, ravenously. Other less well known, but no less vicious, varieties include the Drooling Snapjaw and the Pig–eyed Gouger.
+
+An Attack Squig is mostly mouth, which in turn is mostly teeth. Most Squigs are short, fat, stubby creatures, little more than two to three feet in length, propelled along in a mixture of leaps and lurches by two powerful legs. They all, without exception, have ravenous appetites and stomachs that can hold improbable quantities of food.
 
 #### Adventure Seed
 

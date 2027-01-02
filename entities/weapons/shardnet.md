@@ -3,7 +3,7 @@ title: "Shardnet"
 slug: shardnet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,7 +23,9 @@ class: ["Melee/ Thrown"]
 
 ### Rogue Trader
 
-Shardnets are a wire mesh covered in tiny barbs that dig into flesh and tear with every moment of struggle, while simultaneously administering electrical shocks that render a victim incapable of self-defence and cause him to jerk and twitch against the barbed net. A shardnet’s Crippling Damage continues only while the target is immobilised by the [Snare](../qualities/snare-quality.md) Quality, but will trigger every time the target attempts to get free, which in turn may cause the [Shocking](../qualities/shocking-quality.md) Quality to take effect again.
+Shardnets are a wire mesh covered in tiny barbs that dig into flesh and tear with every moment of struggle, while simultaneously administering electrical shocks that render a victim incapable of self-defence and cause him to jerk and twitch against the barbed net.
+
+A shardnet’s Crippling Damage continues only while the target is immobilised by the [Snare](../qualities/snare-quality.md) Quality, but will trigger every time the target attempts to get free, which in turn may cause the [Shocking](../qualities/shocking-quality.md) Quality to take effect again.
 
 _Source: RT The Soul Reaver, p. 115_
 

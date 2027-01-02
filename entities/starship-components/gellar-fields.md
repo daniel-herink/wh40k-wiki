@@ -3,7 +3,7 @@ title: "Gellar Fields"
 slug: gellar-fields
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -88,7 +88,11 @@ _Source: RT Battlefleet Koronus, p. 33_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | Transports, Raiders | 0 | 0 | – |
 
-In an effort to decrease the number of devices that needed regular maintenance and repair, the adepts of the Mezoa forge world deduced a mechanism to combine the Geller Field with the void shield system. The results of the modification remain controversial. Several of the vessels initially used for testing purposes have not successfully completed their tests. Nonetheless, the system has been implemented on a number of vessels used for shorter range transits. Poorly Tuned: Because the system serves double duty, it is less effective as a Geller Field. The vessel suffers a +5 penalty to all rolls on the Warp Travel Encounters Table. Dependent Systems: If the vessel’s void shield is damaged by a Critical Hit, the Geller Field is damaged as well.
+In an effort to decrease the number of devices that needed regular maintenance and repair, the adepts of the Mezoa forge world deduced a mechanism to combine the Geller Field with the void shield system. The results of the modification remain controversial. Several of the vessels initially used for testing purposes have not successfully completed their tests. Nonetheless, the system has been implemented on a number of vessels used for shorter range transits.
+
+Poorly Tuned: Because the system serves double duty, it is less effective as a Geller Field. The vessel suffers a +5 penalty to all rolls on the Warp Travel Encounters Table.
+
+Dependent Systems: If the vessel’s void shield is damaged by a Critical Hit, the Geller Field is damaged as well.
 
 _Source: RT Hostile Acquisitions, p. 71_
 

@@ -3,7 +3,7 @@ title: "Fallen Demagogue"
 slug: fallen-demagogue
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -57,6 +57,8 @@ _Source: BC Core Rulebook, p. 362_
 
 ## Description
 
-Among the teeming masses of the Imperium, it is the rare man who walks a lighted path. Ignorance is a virtue and knowledge only breeds doubt. For citizens of the Imperium, the words of a powerful orator are worth far more than enlightenment and whole crusades have begun on the passionate words of a blazing zealot. That the populace of the Imperium is so easily swayed by such speeches is both a blessing and a curse, for such zealotry can easily be turned against mankind. When a great persuader of men falls from his standing within the Imperium to the worship of the dark powers, he becomes a powerful force for his new masters, fomenting rebellion and sedition throughout entire systems. When bolstered by the powers of Chaos, these agitators become forces of change, infecting the minds of their listeners with visions of glorious anarchy and destruction. Demagogues command the fanatical loyalty of dozens, if not thousands, of devotees, each of whom would rush headlong into the flame should he merely suggest it. This level of control can be far more dangerous than even the most powerful weaponry or sorcery, and few of the great rebellions and heresies throughout Imperial history have come to pass without the igniting spark of such instigators. However, only the most cunning agitators can provoke the masses from behind the scenes, inspiring chaos and rebellion in their followers while remaining hidden from the burning gaze of the Inquisition.
+Among the teeming masses of the Imperium, it is the rare man who walks a lighted path. Ignorance is a virtue and knowledge only breeds doubt. For citizens of the Imperium, the words of a powerful orator are worth far more than enlightenment and whole crusades have begun on the passionate words of a blazing zealot. That the populace of the Imperium is so easily swayed by such speeches is both a blessing and a curse, for such zealotry can easily be turned against mankind. When a great persuader of men falls from his standing within the Imperium to the worship of the dark powers, he becomes a powerful force for his new masters, fomenting rebellion and sedition throughout entire systems.
+
+When bolstered by the powers of Chaos, these agitators become forces of change, infecting the minds of their listeners with visions of glorious anarchy and destruction. Demagogues command the fanatical loyalty of dozens, if not thousands, of devotees, each of whom would rush headlong into the flame should he merely suggest it. This level of control can be far more dangerous than even the most powerful weaponry or sorcery, and few of the great rebellions and heresies throughout Imperial history have come to pass without the igniting spark of such instigators. However, only the most cunning agitators can provoke the masses from behind the scenes, inspiring chaos and rebellion in their followers while remaining hidden from the burning gaze of the Inquisition.
 
 _Source: BC Core Rulebook, p. 362_

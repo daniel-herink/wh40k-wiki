@@ -3,7 +3,7 @@ title: "Untouchable"
 slug: untouchable-background
 type: background-package
 created: 2026-12-24
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -36,7 +36,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ### The Untouchable and the Profane
 
-An untouchable (thanks to his special nature) is spared some of both the perils of interaction with the Warp and some of its potential powers and benifits. An untouchable may not for example, under any normal circumstances enter into a [Dark Pact](../dark-arts/dark-pacts.md) with a warp entity or receive the benefits of beneficial psychic powers, sorcery or true faith. They may not learn sorcery or take any talents associated with it and may not have faith talents (see pages 50-51 of The Inquisitor’s Handbook). A force weapon, [daemon weapon](../dark-arts/daemon-weapons.md), or occult artefact (or the like) in the hands of an untouchable is merely a weapon or object of its type. The untouchable may not unleash or benefit from any of the weapon’s special powers or abilities, or (in the case of a daemon weapon) master it. However, the same also applies to such items and weapons used against the untouchable. Other than base damage listed (a sword in the guts is still a sword in the guts after all) any other particular effect such a weapon would normally have on the untouchable is likewise ignored. Because of their unique place in the universe of Dark Heresy, untouchables in games may bring up odd questions about their nature in the rules and options such characters may take. In all cases it is up to the GM’s own good sense and judgment to decide how they are handled.
+An untouchable (thanks to his special nature) is spared some of both the perils of interaction with the Warp and some of its potential powers and benifits. An untouchable may not for example, under any normal circumstances enter into a [Dark Pact](../dark-arts/dark-pacts.md) with a warp entity or receive the benefits of beneficial psychic powers, sorcery or true faith. They may not learn sorcery or take any talents associated with it and may not have faith talents (see pages 50-51 of The Inquisitor’s Handbook). A force weapon, [daemon weapon](../dark-arts/daemon-weapons.md), or occult artefact (or the like) in the hands of an untouchable is merely a weapon or object of its type. The untouchable may not unleash or benefit from any of the weapon’s special powers or abilities, or (in the case of a daemon weapon) master it. However, the same also applies to such items and weapons used against the untouchable. Other than base damage listed (a sword in the guts is still a sword in the guts after all) any other particular effect such a weapon would normally have on the untouchable is likewise ignored.
+
+Because of their unique place in the universe of Dark Heresy, untouchables in games may bring up odd questions about their nature in the rules and options such characters may take. In all cases it is up to the GM’s own good sense and judgment to decide how they are handled.
 
 ## Background
 

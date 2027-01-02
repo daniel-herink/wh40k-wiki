@@ -3,7 +3,7 @@ title: "Endure Flames"
 slug: endure-flames
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, pyromancy, line-dh1, line-rt]
 sources:
@@ -37,6 +37,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 28_
 
 ### Rogue Trader
 
-You are immune to Damage from Fire and Fire based weaponry. Further, you are impervious to the effects of extreme environmental heat, and reduce the Damage dealt to you by Plasma, Las and Melta weaponry by half before reduction by your Toughness Bonus and Armour. The effects of this power extend to your gear and clothing. Overbleed 10: Reduce the Damage dealt to you by Plasma, Las, and Melta weaponry by an additional 1 point.
+You are immune to Damage from Fire and Fire based weaponry. Further, you are impervious to the effects of extreme environmental heat, and reduce the Damage dealt to you by Plasma, Las and Melta weaponry by half before reduction by your Toughness Bonus and Armour.
+
+The effects of this power extend to your gear and clothing. Overbleed 10: Reduce the Damage dealt to you by Plasma, Las, and Melta weaponry by an additional 1 point.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 8_

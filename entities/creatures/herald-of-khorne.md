@@ -3,7 +3,7 @@ title: "Herald of Khorne"
 slug: herald-of-khorne
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [creature, daemons-of-khorne, line-dh1, line-dh2]
 sources:
@@ -65,7 +65,13 @@ _Source: DH1 Ascension, p. 205_
 
 ### Description
 
-The Blood God counts servants beyond numbers in his ranks—hordes of bloodletters, flesh-hounds, juggernauts, and many more fight eternal war in his name, against whoever stands in their path. All of Khorne’s servants are dangerous as only daemons can be. However, infinitely more menacing than the creatures that make up the faceless ranks of the Skull Lord’s army, are those he chooses to lead it. These Heralds of Khorne are emissaries of slaughter and death. They are terrible to behold in battle, and truly there are few mortals that can best their martial prowess. Only Khorne’s dread Bloodthirsters are more deadly. However, Heralds are more than just a deadly opponent. They are icons of Khorne made animate, and on the field of battle their presence spurs their fellow Daemons to ever-greater acts of bloodshed. Heralds of Khorne appear as larger versions of their lesser bloodletter kin, clad in smoking bronze armour and wielding gigantic hell-blades. The most powerful amongst them have been known to tame the infamous and frenzied juggernaughts and ride them into battle like psychotic steeds. Unlike the lower daemons, Heralds are also allowed a certain freedom of action, though none would consider it true free-will. Nevertheless, they organise the Blood God’s lesser minions, and are often seen leading contingents of daemons into battle, even directing assaults if a Bloodthirster is not present. This, of course, does not stop them from being at the forefront of every charge, always eager to spill more blood in their master’s name.
+The Blood God counts servants beyond numbers in his ranks—hordes of bloodletters, flesh-hounds, juggernauts, and many more fight eternal war in his name, against whoever stands in their path. All of Khorne’s servants are dangerous as only daemons can be. However, infinitely more menacing than the creatures that make up the faceless ranks of the Skull Lord’s army, are those he chooses to lead it.
+
+These Heralds of Khorne are emissaries of slaughter and death. They are terrible to behold in battle, and truly there are few mortals that can best their martial prowess. Only Khorne’s dread Bloodthirsters are more deadly. However, Heralds are more than just a deadly opponent. They are icons of Khorne made animate, and on the field of battle their presence spurs their fellow Daemons to ever-greater acts of bloodshed.
+
+Heralds of Khorne appear as larger versions of their lesser bloodletter kin, clad in smoking bronze armour and wielding gigantic hell-blades. The most powerful amongst them have been known to tame the infamous and frenzied juggernaughts and ride them into battle like psychotic steeds.
+
+Unlike the lower daemons, Heralds are also allowed a certain freedom of action, though none would consider it true free-will. Nevertheless, they organise the Blood God’s lesser minions, and are often seen leading contingents of daemons into battle, even directing assaults if a Bloodthirster is not present. This, of course, does not stop them from being at the forefront of every charge, always eager to spill more blood in their master’s name.
 
 _Source: DH1 Ascension, p. 204–205_
 

@@ -3,7 +3,7 @@ title: "Swarm"
 slug: swarm
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [trait, creature-trait, line-rt, line-bc]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 ### Rogue Trader – Faith and Coin
 
-Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws. A creature with the Swarm Trait is different from a normal creature in the following ways:
+Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws.
+
+A creature with the Swarm Trait is different from a normal creature in the following ways:
 
 - A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat.
 - A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the [Blast](../qualities/blast-quality.md), [Flame](../qualities/flame-quality.md), or [Scatter](../qualities/scatter-quality.md) Quality by half.

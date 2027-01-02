@@ -3,7 +3,7 @@ title: "Prescience"
 slug: prescience
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Only War
 
-The psyker taps into the immaterium, using its energies to spread his senses over the battle, seeing what is, what has been, and what will be. By focussing this Warpsight to a razor’s edge he can guide his allies’ aims, directing their attacks to strike home. For the duration of this power, a number of allies within range equal to the Psyker’s Psy Rating, plus the psyker himself, gain a bonus to their Weapon Skill and Ballistic Skill equal to twice the psyker’s Psy Rating. Allies affected by this power lose its benefit as soon as they move out of range.
+The psyker taps into the immaterium, using its energies to spread his senses over the battle, seeing what is, what has been, and what will be. By focussing this Warpsight to a razor’s edge he can guide his allies’ aims, directing their attacks to strike home.
+
+For the duration of this power, a number of allies within range equal to the Psyker’s Psy Rating, plus the psyker himself, gain a bonus to their Weapon Skill and Ballistic Skill equal to twice the psyker’s Psy Rating. Allies affected by this power lose its benefit as soon as they move out of range.
 
 _Source: OW Core Rulebook, p. 232_
 

@@ -3,7 +3,7 @@ title: "Stigmartus Ogryn Brute"
 slug: stigmartus-ogryn-brute
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -50,6 +50,8 @@ _Source: DW The Achilus Assault, p. 74_
 
 ## Description
 
-The Stigmartus occasionally field units composed of massive Ogryns—enormous, simple-minded mutants that have been trained for nothing more than savage aggression. These Ogryn brutes often serve the Stigmartus as shock troops, spearheading assaults by soaking up firepower that would stagger or stop most other infantry. Amongst the Stigmartus in the Acheros Salient, Ogryn Brutes are often used as part of a heavy weapons team—the Ogryns lug various heavy weapons such as autocannons and missile launchers into position and hold the weapon steady so that the Stigmartus Infantryman gunner can fire the weapon more accurately.
+The Stigmartus occasionally field units composed of massive Ogryns—enormous, simple-minded mutants that have been trained for nothing more than savage aggression. These Ogryn brutes often serve the Stigmartus as shock troops, spearheading assaults by soaking up firepower that would stagger or stop most other infantry.
+
+Amongst the Stigmartus in the Acheros Salient, Ogryn Brutes are often used as part of a heavy weapons team—the Ogryns lug various heavy weapons such as autocannons and missile launchers into position and hold the weapon steady so that the Stigmartus Infantryman gunner can fire the weapon more accurately.
 
 _Source: DW The Achilus Assault, p. 74_

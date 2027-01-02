@@ -3,7 +3,7 @@ title: "Apex Predator"
 slug: apex-predator
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -44,7 +44,9 @@ _Source: RT Stars of Inequity, p. 36_
 
 ## Description
 
-A powerful or vicious species can rise to the peak of the local food chain, dominating its entire habitat, or even spreading across the planet. The qualities required to rise in this manner usually vary from world to world. On less sparser planets, a predator unchallenged across the whole of a continent might barely rate the notice of desperate beast traders, while the more competitive Death worlds might have countless different, hyper-evolved killing machines for even the smallest changes in climate and terrain. Even the less impressive cases can cause serious problems to Rogue Traders setting up insufficiently fortified operations on their worlds. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
+A powerful or vicious species can rise to the peak of the local food chain, dominating its entire habitat, or even spreading across the planet. The qualities required to rise in this manner usually vary from world to world. On less sparser planets, a predator unchallenged across the whole of a continent might barely rate the notice of desperate beast traders, while the more competitive Death worlds might have countless different, hyper-evolved killing machines for even the smallest changes in climate and terrain. Even the less impressive cases can cause serious problems to Rogue Traders setting up insufficiently fortified operations on their worlds.
+
+The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 - Adapted: The creature hunts along a variety of different strategies, and can overcome almost any kind of prey that draws its attention. Choose one or more additional Talents or Traits from among the options presented in the Profile.
 - Brute: Raw physical power and might are the primary weapons of this species. Increase the creature’s Size to Hulking or Enormous. Increase Strength and Toughness by up to 10 each. The creature gains between 3 and 6 additional Wounds. At the GM’s discretion, he can reduce the Agility of such creatures by –15.

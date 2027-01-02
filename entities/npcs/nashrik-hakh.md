@@ -3,7 +3,7 @@ title: "Nashrik Hakh"
 slug: nashrik-hakh
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, tau-empire, line-rt]
 sources:
@@ -45,6 +45,8 @@ _Source: RT The Soul Reaver, p. 132_
 
 ## Description
 
-Captured alongside the remnants of a cadre of Tau, Nashrik Hakh has survived where many of her kin have not. The strength, agility, sensory acuity, and most of all the genetic pliancy of the Kroot saw her kindred divided between the laboratories of Drecarus and the fighting pits of the Withered Blade. Of the former, none but Drecarus know their fates. Of the latter, only Nashrik survives, her kin having been driven like beasts into the arena time and again without respite. Nashrik herself is far from intact. Having triumphed in an early battle, she took the opportunity to sate her hunger upon the cadaver of her foe, only to find that the Wyches’ drugpolluted flesh reacted poorly with her physiology. She struggles to maintain her sense of self against the toxins that seared her brain as they flooded her body, but the senseless ferocity of a feral oblivion grows nearer with every passing day.
+Captured alongside the remnants of a cadre of Tau, Nashrik Hakh has survived where many of her kin have not. The strength, agility, sensory acuity, and most of all the genetic pliancy of the Kroot saw her kindred divided between the laboratories of Drecarus and the fighting pits of the Withered Blade. Of the former, none but Drecarus know their fates. Of the latter, only Nashrik survives, her kin having been driven like beasts into the arena time and again without respite.
+
+Nashrik herself is far from intact. Having triumphed in an early battle, she took the opportunity to sate her hunger upon the cadaver of her foe, only to find that the Wyches’ drugpolluted flesh reacted poorly with her physiology. She struggles to maintain her sense of self against the toxins that seared her brain as they flooded her body, but the senseless ferocity of a feral oblivion grows nearer with every passing day.
 
 _Source: RT The Soul Reaver, p. 132_

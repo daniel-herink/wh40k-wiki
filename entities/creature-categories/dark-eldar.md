@@ -3,7 +3,7 @@ title: "Dark Eldar"
 slug: dark-eldar
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -71,7 +71,9 @@ sources:
 
 ### Dark Eldar
 
-Wicked slavers and pirates, the Dark Eldar traverse the galaxy through their hidden Webway, striking without warning and leaving only terror and destruction in their wake. Knowing little of either, few people recognise the difference between the Dark Eldar and their tamer cousins, but those that do know what terrible fate lies in store for the ignorant souls who regard the Dark Eldar as anything other than pure evil. The Dark Eldar represent the worst tendencies of the Eldar race from before the Fall. Unwilling or unable to abandon their vile ways, the Dark Eldar live in constant terror of Slaanesh. The Lord of Dark Delights claims a tight hold on the soul of every Dark Eldar, forever draining their essence to feed his own wicked thirst. To stave off this draining, the Dark Eldar indulge in deeds of the vilest sadism imaginable, performing acts of terror and pain on others so that their victim’s suffering might, for a time, replenish their own withering souls. For those dedicated to the Dark Gods, the Dark Eldar represent tempestuous neutrality. Sometimes allies, sometimes bitter rivals, the servants of Chaos and the Dark Eldar keep a watchful eye on one another, neither ever truly trusting the other, but occasionally working to the same ends. Among the devotees of Chaos, it is whispered that a few of their number have even lived among the fallen Eldar and learned the secrets of their tortures and flesh-shaping, though it is certain that even these daring souls only ever scratched the surface of the Dark Eldar’s vast well of arcane knowledge.
+Wicked slavers and pirates, the Dark Eldar traverse the galaxy through their hidden Webway, striking without warning and leaving only terror and destruction in their wake. Knowing little of either, few people recognise the difference between the Dark Eldar and their tamer cousins, but those that do know what terrible fate lies in store for the ignorant souls who regard the Dark Eldar as anything other than pure evil. The Dark Eldar represent the worst tendencies of the Eldar race from before the Fall. Unwilling or unable to abandon their vile ways, the Dark Eldar live in constant terror of Slaanesh. The Lord of Dark Delights claims a tight hold on the soul of every Dark Eldar, forever draining their essence to feed his own wicked thirst. To stave off this draining, the Dark Eldar indulge in deeds of the vilest sadism imaginable, performing acts of terror and pain on others so that their victim’s suffering might, for a time, replenish their own withering souls.
+
+For those dedicated to the Dark Gods, the Dark Eldar represent tempestuous neutrality. Sometimes allies, sometimes bitter rivals, the servants of Chaos and the Dark Eldar keep a watchful eye on one another, neither ever truly trusting the other, but occasionally working to the same ends. Among the devotees of Chaos, it is whispered that a few of their number have even lived among the fallen Eldar and learned the secrets of their tortures and flesh-shaping, though it is certain that even these daring souls only ever scratched the surface of the Dark Eldar’s vast well of arcane knowledge.
 
 _Source: BC Core Rulebook, p. 374_
 

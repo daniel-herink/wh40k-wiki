@@ -3,7 +3,7 @@ title: "Librarian Dreadnought (DW)"
 slug: librarian-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -14,7 +14,9 @@ sources:
 
 ## Description
 
-A tiny number of Furioso Dreadnoughts house crippled Librarians, creating something terrifying and powerful, towering mechanical warriors wreathed in actinic lightning and wielding deadly weaponry. For a Librarian to be interred within a Furioso Dreadnought, there are additional requirements above and beyond those for any other Blood Angels Space Marine—only the strongestwilled and most capable of Librarians can endure the struggles of interment within a Dreadnought sarcophagus, and few are worthy of such an honourable and challenging duty.
+A tiny number of Furioso Dreadnoughts house crippled Librarians, creating something terrifying and powerful, towering mechanical warriors wreathed in actinic lightning and wielding deadly weaponry.
+
+For a Librarian to be interred within a Furioso Dreadnought, there are additional requirements above and beyond those for any other Blood Angels Space Marine—only the strongestwilled and most capable of Librarians can endure the struggles of interment within a Dreadnought sarcophagus, and few are worthy of such an honourable and challenging duty.
 
 ## Requirements
 

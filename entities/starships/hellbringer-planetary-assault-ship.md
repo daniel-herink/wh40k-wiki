@@ -3,7 +3,7 @@ title: "Hellbringer Planetary Assault Ship"
 slug: hellbringer-planetary-assault-ship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -60,6 +60,10 @@ To date seventeen known human populations have been gutted and left as cratered 
 
 ## Using Chaos Warships
 
-The forces of Chaos are the archetypal opponents of the forces of the Imperium, and this is apparent in their opposing warships. Chaos warships are generally faster than their Imperial counterparts and armed with longerrange lances and macrobatteries. However they lack armoured prows and many torpedoes, relying on attack craft instead. In combat, Chaos ships try and stand clear of the gun range of their opposition, trying to pound them as long as possible with their longer reach and attack craft before closing. In some cases (the Idolator and Slaughter being two examples) this isn’t possible, in which case the ships use their superior speed to close fast before the enemy is aware of them. One thing to keep in mind when using these ships is what their motivation is. Chaos ships might be opportunistic pirates, or they might be part of an organized force. Their motivations determine what level of opposition they will take on, and how much damage they take before they attempt to flee (if they flee at all).
+The forces of Chaos are the archetypal opponents of the forces of the Imperium, and this is apparent in their opposing warships.
+
+Chaos warships are generally faster than their Imperial counterparts and armed with longerrange lances and macrobatteries. However they lack armoured prows and many torpedoes, relying on attack craft instead. In combat, Chaos ships try and stand clear of the gun range of their opposition, trying to pound them as long as possible with their longer reach and attack craft before closing. In some cases (the Idolator and Slaughter being two examples) this isn’t possible, in which case the ships use their superior speed to close fast before the enemy is aware of them.
+
+One thing to keep in mind when using these ships is what their motivation is. Chaos ships might be opportunistic pirates, or they might be part of an organized force. Their motivations determine what level of opposition they will take on, and how much damage they take before they attempt to flee (if they flee at all).
 
 _Source: RT Battlefleet Koronus, p. 105–106_

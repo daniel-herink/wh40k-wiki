@@ -3,7 +3,7 @@ title: "Regenerate"
 slug: regenerate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -37,7 +37,11 @@ _Source: DH1 Core Rulebook, p. 171_
 
 ### Rogue Trader
 
-At the beginning of each Round, the user removes a number of Wounds, Characteristic Damage and Fatigue levels equal to the user’s Psy Rating (minimum 1, remove Critical Damage first). Once all Wounds and Characteristic Damages have been removed, the user begins to regenerate lost organs, limbs and other body parts, unless these have been replaced by bionics/cybernetics. The user also removes any [Blood Loss](../rules/injury-and-healing.md) condition, and is immune to the Blood Loss condition while this Technique is sustained and in effect. Overbleed 10: Remove an additional Wound OR point of Characteristic Damage OR Fatigue level.
+At the beginning of each Round, the user removes a number of Wounds, Characteristic Damage and Fatigue levels equal to the user’s Psy Rating (minimum 1, remove Critical Damage first).
+
+Once all Wounds and Characteristic Damages have been removed, the user begins to regenerate lost organs, limbs and other body parts, unless these have been replaced by bionics/cybernetics.
+
+The user also removes any [Blood Loss](../rules/injury-and-healing.md) condition, and is immune to the Blood Loss condition while this Technique is sustained and in effect. Overbleed 10: Remove an additional Wound OR point of Characteristic Damage OR Fatigue level.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
 

@@ -3,7 +3,7 @@ title: "Divination"
 slug: divination
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -132,13 +132,17 @@ The warp is beyond time and physical dimension, and a cunning psyker can gaze in
 
 _Source: BC Core Rulebook, p. 213_
 
-Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, this discipline is not an easy one to master—to look upon the warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr. Unlike most powers, some of those in the Divination discipline make [Focus Power Tests](../psychic-rules/using-psychic-powers.md) based on Psyniscience instead of Willpower, as they are far more reliant on the awareness of the psyker than his strength of mind.
+Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, this discipline is not an easy one to master—to look upon the warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr.
+
+Unlike most powers, some of those in the Divination discipline make [Focus Power Tests](../psychic-rules/using-psychic-powers.md) based on Psyniscience instead of Willpower, as they are far more reliant on the awareness of the psyker than his strength of mind.
 
 _Source: BC Core Rulebook, p. 227_
 
 ### OW Core Rulebook
 
-Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, to look upon the Warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr. Example Minor Manifestations: Gain a vague feeling about future events. Cause a small event of fortune or misfortune to befall a nearby character (finding a lho-stick on the ground, tripping on a root).
+Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, to look upon the Warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr.
+
+Example Minor Manifestations: Gain a vague feeling about future events. Cause a small event of fortune or misfortune to befall a nearby character (finding a lho-stick on the ground, tripping on a root).
 
 _Source: OW Core Rulebook, p. 232_
 
@@ -150,7 +154,11 @@ _Source: DH2 Core Rulebook, p. 204_
 
 #### Gm Guidance: Divination
 
-Some Divination powers allow a psyker to see visions of the past or future. Because these powers function primarily in a narrative fashion, their use could pose difficulties; no matter how well he prepares, no GM can be certain of how the events of the game will proceed. GMs have options when it comes to adjudicating players’ use of these powers. It is helpful to first determine what the player is trying to accomplish through using the power. Depending on this it may not be necessary for the GM to describe the character’s visions in detail. In some cases, it is sufficient to grant the psyker a bonus to any tests to which his vision is relevant. Another difficulty comes from the very nature of divination. Investigations are a major part of DARK HERESY, and it would not do to allow an Acolyte to solve a mystery through the single use of a psychic power. Fortunately for the GM, the Warp and fate are fickle and mutable things. The GM can and should be vague in his descriptions of revealed visions; faces, environments, and other details can be hazy and indistinct. Bearing this in mind, the GM can provide enough information to assist the player, without giving away any plot-breaking details. The GM should also remember that the psyker does not necessarily see visions pertaining to his goal. However, GMs should take care to ensure that a player gains something through successful use of Divination powers. Any use of psychic ability includes an element of risk, though; visions are often devoid of context, which poses the danger of acting on incomplete information. In the end, GMs should view players’ use of Divination not as a problem, but as an opportunity. The GM has complete control, ultimately, over what information players obtain. By giving some thought to it, a GM can provide information to keep the players on the right track, or even introduce new plot seeds, without making things too easy.
+Some Divination powers allow a psyker to see visions of the past or future. Because these powers function primarily in a narrative fashion, their use could pose difficulties; no matter how well he prepares, no GM can be certain of how the events of the game will proceed. GMs have options when it comes to adjudicating players’ use of these powers. It is helpful to first determine what the player is trying to accomplish through using the power. Depending on this it may not be necessary for the GM to describe the character’s visions in detail. In some cases, it is sufficient to grant the psyker a bonus to any tests to which his vision is relevant.
+
+Another difficulty comes from the very nature of divination. Investigations are a major part of DARK HERESY, and it would not do to allow an Acolyte to solve a mystery through the single use of a psychic power. Fortunately for the GM, the Warp and fate are fickle and mutable things. The GM can and should be vague in his descriptions of revealed visions; faces, environments, and other details can be hazy and indistinct. Bearing this in mind, the GM can provide enough information to assist the player, without giving away any plot-breaking details. The GM should also remember that the psyker does not necessarily see visions pertaining to his goal. However, GMs should take care to ensure that a player gains something through successful use of Divination powers. Any use of psychic ability includes an element of risk, though; visions are often devoid of context, which poses the danger of acting on incomplete information.
+
+In the end, GMs should view players’ use of Divination not as a problem, but as an opportunity. The GM has complete control, ultimately, over what information players obtain. By giving some thought to it, a GM can provide information to keep the players on the right track, or even introduce new plot seeds, without making things too easy.
 
 _Source: DH2 Core Rulebook, p. 205_
 

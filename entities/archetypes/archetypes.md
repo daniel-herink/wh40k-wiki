@@ -3,7 +3,7 @@ title: "Archetypes (BC)"
 slug: archetypes
 type: index
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc]
 tags: [archetype, index, line-bc]
 sources:
@@ -126,7 +126,13 @@ _Source: BC Core Rulebook, p. 51_
 
 ## General rules
 
-Fictitious characters can generally be categorised into specific roles that they play within a story. These roles, like the young warrior, the elder sage, or the kind-hearted rogue, are sometimes referred to as Archetypes. Characters in BLACK CRUSADE are often wildly different due to the free-form character advancement system. However, Archetypes are a broad grouping of character types that help give some definition to a character concept. The next stage in character creation is to select the sort of Archetype that a character could play during adventures in the BLACK CRUSADE setting. Many players may already have appropriate concepts in mind, in which case selecting their character’s Archetype should be a straightforward process. Alternatively, it might be that a character’s starting Characteristics suggest a strong proclivity for a certain path. This section presents eight common Archetypes for heroes of Chaos. Four of these are focused on Chaos Space Marine characters and four are intended for human characters. At this stage, players should review their options, then select one of the racially appropriate paths. Keep in mind that this choice is very likely to have a strong influence on the types of situations that spotlight the character during game play. Each character must select one and only one Archetype. Each Archetype also has a Special Ability, unique to that Archetype. By selecting the Archetype, characters gain access to that Special Ability as well, and may use it as long as the character exists.
+Fictitious characters can generally be categorised into specific roles that they play within a story. These roles, like the young warrior, the elder sage, or the kind-hearted rogue, are sometimes referred to as Archetypes. Characters in BLACK CRUSADE are often wildly different due to the free-form character advancement system. However, Archetypes are a broad grouping of character types that help give some definition to a character concept.
+
+The next stage in character creation is to select the sort of Archetype that a character could play during adventures in the BLACK CRUSADE setting. Many players may already have appropriate concepts in mind, in which case selecting their character’s Archetype should be a straightforward process. Alternatively, it might be that a character’s starting Characteristics suggest a strong proclivity for a certain path.
+
+This section presents eight common Archetypes for heroes of Chaos. Four of these are focused on Chaos Space Marine characters and four are intended for human characters. At this stage, players should review their options, then select one of the racially appropriate paths. Keep in mind that this choice is very likely to have a strong influence on the types of situations that spotlight the character during game play. Each character must select one and only one Archetype.
+
+Each Archetype also has a Special Ability, unique to that Archetype. By selecting the Archetype, characters gain access to that Special Ability as well, and may use it as long as the character exists.
 
 _Source: BC Core Rulebook, p. 54_
 

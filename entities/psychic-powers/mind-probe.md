@@ -3,7 +3,7 @@ title: "Mind Probe"
 slug: mind-probe
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw, bc]
 tags: [psychic-power, telepathy, line-rt, line-dw, line-bc]
 sources:
@@ -38,7 +38,11 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Rogue Trader
 
-This technique allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond. It takes 5 rounds of sustained effort to complete the mind probe. The psyker must win an Opposed Willpower Test to successfully establish the forced link to the target’s mind. Each Round, the psyker digs successively deeper into the subject’s consciousness. If the psyker wins the Opposed Willpower Test, he gleans certain information from the target’s mind, depending on what level of contact he has achieved (see Table 6–6: Mind Probe). If the psyker fails the Opposed Willpower Test, the probe is rebuffed, the technique fails, and the psyker suffers one level of [Fatigue](../rules/injury-and-healing.md) for every degree of failure. This is also not a gentle process, brute force is a factor, and the target will be aware that his mind is being plundered. However, the psyker retains any knowledge he received at each level he successfully attained. If the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to the Opposed Willpower Test and can only use this technique at the Fettered Psychic Strength.
+This technique allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond.
+
+It takes 5 rounds of sustained effort to complete the mind probe. The psyker must win an Opposed Willpower Test to successfully establish the forced link to the target’s mind. Each Round, the psyker digs successively deeper into the subject’s consciousness. If the psyker wins the Opposed Willpower Test, he gleans certain information from the target’s mind, depending on what level of contact he has achieved (see Table 6–6: Mind Probe). If the psyker fails the Opposed Willpower Test, the probe is rebuffed, the technique fails, and the psyker suffers one level of [Fatigue](../rules/injury-and-healing.md) for every degree of failure. This is also not a gentle process, brute force is a factor, and the target will be aware that his mind is being plundered. However, the psyker retains any knowledge he received at each level he successfully attained.
+
+If the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to the Opposed Willpower Test and can only use this technique at the Fettered Psychic Strength.
 
 **Table 6–6: Mind Probe**
 
@@ -72,7 +76,11 @@ _Source: DW Core Rulebook, p. 192_
 
 ### Black Crusade
 
-The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) for any round after the first). If the psyker wins the Focus Power Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point. A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
+The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes.
+
+It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) for any round after the first). If the psyker wins the Focus Power Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point.
+
+A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
 
 **Table 6–4: Mind Probe**
 

@@ -3,7 +3,7 @@ title: "Inquisitor Antonia Mesmeron"
 slug: inquisitor-antonia-mesmeron
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, inquisition, line-dh1]
 sources:
@@ -52,11 +52,15 @@ _Source: DH1 Disciples of the Dark Gods, p. 187_
 
 ## Description
 
-Antonia Mesmeron is a follower of the obscure Oblationist school of Radicalism. She believes that the powers of the warp, the weapons of the alien, and the devices of the unclean are utterly corrupting and any who truck with them must face the ultimate sanction. Yet to the Oblationist, only through the weapons of the enemy can the enemy be defeated and so those of pure soul must embrace the damnation and sacrifice themselves for the future of the Imperium. Her unknown master passed this doctrine to Mesmeron long ago, and her conviction in its truth has only deepened in the years that she has roamed the stars seeking out the weak and misguided who have fallen to the temptations of the warp or the whispers of the alien. Her approach is that of a righteous executioner who rips out heresy root and branch when it is discovered without remorse or distinction of innocence. Wielding weapons of unspeakable horror and sorcerous power, she usually personally removes the root of a heresy and instigates a storm of purges that removes any possibility of corruption remaining. Then, as quickly as it began, the storm passes and Mesmeron is gone.
+Antonia Mesmeron is a follower of the obscure Oblationist school of Radicalism. She believes that the powers of the warp, the weapons of the alien, and the devices of the unclean are utterly corrupting and any who truck with them must face the ultimate sanction. Yet to the Oblationist, only through the weapons of the enemy can the enemy be defeated and so those of pure soul must embrace the damnation and sacrifice themselves for the future of the Imperium.
+
+Her unknown master passed this doctrine to Mesmeron long ago, and her conviction in its truth has only deepened in the years that she has roamed the stars seeking out the weak and misguided who have fallen to the temptations of the warp or the whispers of the alien. Her approach is that of a righteous executioner who rips out heresy root and branch when it is discovered without remorse or distinction of innocence. Wielding weapons of unspeakable horror and sorcerous power, she usually personally removes the root of a heresy and instigates a storm of purges that removes any possibility of corruption remaining. Then, as quickly as it began, the storm passes and Mesmeron is gone.
 
 ### In the Service of Antonia Mesmeron
 
-Mesmeron works from the shadows, and those who serve her usually do so in ignorance of the identity of their master, nor do most know that they are acolytes of the Inquisition. She has no qualms about sacrificing their lives or worse as she feels necessary. Indeed, Mesmeron is believed long lost by most in the Holy Ordos that have heard of her name, and, even in Ordo Malleus where she once served openly, she is thought to be dead—although some no doubt know the truth. Many of those agents that the rogue Daemonhunter employs operate on the fringe of the Imperium as freelance infiltrators, mercenaries, and assassins. Mesmeron has many links to extremist sects and fanatic vigilante groups of the Imperial Creed. Very few truly know just what and who they serve, and these act as Mesmeron’s trusted agents, organizing the activities of her unwitting pawns and hirelings. Mesmeron has good reason for this extreme level of secrecy—her presence and activities in Calixis must remain secret, as the depth of Radicalism to which she has descended could well begin a sector-wide manhunt were they to become known to the wider Inquisition.
+Mesmeron works from the shadows, and those who serve her usually do so in ignorance of the identity of their master, nor do most know that they are acolytes of the Inquisition. She has no qualms about sacrificing their lives or worse as she feels necessary. Indeed, Mesmeron is believed long lost by most in the Holy Ordos that have heard of her name, and, even in Ordo Malleus where she once served openly, she is thought to be dead—although some no doubt know the truth. Many of those agents that the rogue Daemonhunter employs operate on the fringe of the Imperium as freelance infiltrators, mercenaries, and assassins.
+
+Mesmeron has many links to extremist sects and fanatic vigilante groups of the Imperial Creed. Very few truly know just what and who they serve, and these act as Mesmeron’s trusted agents, organizing the activities of her unwitting pawns and hirelings. Mesmeron has good reason for this extreme level of secrecy—her presence and activities in Calixis must remain secret, as the depth of Radicalism to which she has descended could well begin a sector-wide manhunt were they to become known to the wider Inquisition.
 
 ### Secret Agendas and Hidden Truths
 

@@ -3,7 +3,7 @@ title: "Sump Hound"
 slug: sump-hound
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -41,6 +41,10 @@ sources:
 
 **Toxic Maw:** Cranium Hound has Toxic Maw.
 
-**Frenzied with Hunger:** The four sump hounds and their cranium hound pack leader are frenzied with hunger. If the cranium hound is killed and only one or two hounds are left, the survivors flee. Otherwise they fight to the death. The body looks, from its piecemeal plate armour, to be that of a Skarit’s Dragons member, relatively young but with plenty of scars suggesting a violent life. He has been killed by dozens of stab wounds to the abdomen, far in excess of what would be required to kill him. On the body is a flintlock pistol and, unlike the poorly maintained guns of most gangers,it looks like an antique that has been well cared for, with a grip inscribed with filigree and a finely machined barrel and mechanism. The body does not have any powder or shot on it, so it seems the gun was carried as a keepsake or good luck charm rather than a weapon. On the gun butt are inscribed the words “To Khol, With Pride, Your Father.” An Ordinary (+10) [Inquiry](../skills/inquiry-skill.md) Test yields the information that Khol was a ganger born in Blinding Gulch, whose family still lives in a shack with a distinctive yellow-painted corrugated iron roof. A Challenging (+0) [Search](../skills/search-skill.md) Test of the hollow turns up a palm-sized iron icon shaped like a horned bull's head in a circle. It looks like it was worn as a pendant. An Easy (+30) [Psyniscience](../skills/psyniscience-skill.md) Test detects an aura of extreme anger and bloodlust emanating from the icon, along with the psychic stench of fresh blood.
+**Frenzied with Hunger:** The four sump hounds and their cranium hound pack leader are frenzied with hunger. If the cranium hound is killed and only one or two hounds are left, the survivors flee. Otherwise they fight to the death.
+
+The body looks, from its piecemeal plate armour, to be that of a Skarit’s Dragons member, relatively young but with plenty of scars suggesting a violent life. He has been killed by dozens of stab wounds to the abdomen, far in excess of what would be required to kill him. On the body is a flintlock pistol and, unlike the poorly maintained guns of most gangers,it looks like an antique that has been well cared for, with a grip inscribed with filigree and a finely machined barrel and mechanism. The body does not have any powder or shot on it, so it seems the gun was carried as a keepsake or good luck charm rather than a weapon. On the gun butt are inscribed the words “To Khol, With Pride, Your Father.” An Ordinary (+10) [Inquiry](../skills/inquiry-skill.md) Test yields the information that Khol was a ganger born in Blinding Gulch, whose family still lives in a shack with a distinctive yellow-painted corrugated iron roof.
+
+A Challenging (+0) [Search](../skills/search-skill.md) Test of the hollow turns up a palm-sized iron icon shaped like a horned bull's head in a circle. It looks like it was worn as a pendant. An Easy (+30) [Psyniscience](../skills/psyniscience-skill.md) Test detects an aura of extreme anger and bloodlust emanating from the icon, along with the psychic stench of fresh blood.
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 39_

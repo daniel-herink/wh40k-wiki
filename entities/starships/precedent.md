@@ -3,7 +3,7 @@ title: "Precedent"
 slug: precedent
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ## Description
 
-Swift enough to keep pace with smaller, lighter raiders, and nimble through the Immaterium, the Precedent is the other vessel purchased by Judge Envedine. The Precedent is another archaic ship class of unknown origin, but has proved herself solid and dependable and thus is held in good regard by her crew. Though less well-equipped to serve as a centre of law enforcement than the larger Intervention, it is still sufficient to deal with most of the day-to-day policing required of a precinct, and the ship’s speed allows her to more easily and more effectively reach the worlds along her patrol route, sending for assistance if the situation proves too difficult to resolve alone.
+Swift enough to keep pace with smaller, lighter raiders, and nimble through the Immaterium, the Precedent is the other vessel purchased by Judge Envedine. The Precedent is another archaic ship class of unknown origin, but has proved herself solid and dependable and thus is held in good regard by her crew.
+
+Though less well-equipped to serve as a centre of law enforcement than the larger Intervention, it is still sufficient to deal with most of the day-to-day policing required of a precinct, and the ship’s speed allows her to more easily and more effectively reach the worlds along her patrol route, sending for assistance if the situation proves too difficult to resolve alone.
 
 ## Essential Components
 

@@ -3,7 +3,7 @@ title: "Orca Dropship"
 slug: orca-dropship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -43,7 +43,9 @@ sources:
 
 ## Description
 
-The Tau Empire utilises a form of grav-technology similar to that of the Imperium’s, but their war vehicles are designed to be used by the diminutive Fire Caste. This means that only Tau Fire Warriors and Pathfinders can effectively operate these vehicles in the field, and any human (or Space Marine) attempting to drive a Tau vehicle suffers a –30 penalty to his [Drive](../skills/drive-skill.md) (Skimmers) Skill. This penalty may be reduced to –10 if the Space Marine uses his Omophagea Implant (see page 36 in the DEATHWATCH Rulebook) on a suitable Fire Warrior corpse. The purpose of these vehicles is to provide the Tau with fire support and transportation on the battlefield. It should go without saying that Tau vehicles cannot be requisitioned by Space Marines!
+The Tau Empire utilises a form of grav-technology similar to that of the Imperium’s, but their war vehicles are designed to be used by the diminutive Fire Caste. This means that only Tau Fire Warriors and Pathfinders can effectively operate these vehicles in the field, and any human (or Space Marine) attempting to drive a Tau vehicle suffers a –30 penalty to his [Drive](../skills/drive-skill.md) (Skimmers) Skill. This penalty may be reduced to –10 if the Space Marine uses his Omophagea Implant (see page 36 in the DEATHWATCH Rulebook) on a suitable Fire Warrior corpse.
+
+The purpose of these vehicles is to provide the Tau with fire support and transportation on the battlefield. It should go without saying that Tau vehicles cannot be requisitioned by Space Marines!
 
 The Orca features a ventral turret for sweeping a landing zone clear of light resistance and it is fast and manoeuvrable for its size and bulky appearance.
 

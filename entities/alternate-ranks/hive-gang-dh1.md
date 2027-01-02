@@ -3,7 +3,7 @@ title: "Hive Gang (DH1)"
 slug: hive-gang-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -14,7 +14,9 @@ sources:
 
 ## Description
 
-Deep below the towering hive complexes of worlds like Scintilla are the underhives. These nearly lawless mazes of steel are home to hive gangs and mutants. It is to this world that many criminals flee, in the hopes of avoiding detection. Many secrets have fallen deep within the underhive, and many of these secrets can be dangerous if left unexposed to the light of the God-Emperor. In order to better uncover these underhive secrets, some Calixian Inquisitors have created cells of Acolytes whose sole purpose it is to become a Hive Gang and operate within the bowels of one of the Calixis Sector's many hive cities. They may find themselves operating without support for years (or longer), reporting back to their Inquisitor at dead drops or through secure vox-channels. This information is invaluable, the members are trained to look for anything suspicious and are good at finding it.
+Deep below the towering hive complexes of worlds like Scintilla are the underhives. These nearly lawless mazes of steel are home to hive gangs and mutants. It is to this world that many criminals flee, in the hopes of avoiding detection. Many secrets have fallen deep within the underhive, and many of these secrets can be dangerous if left unexposed to the light of the God-Emperor.
+
+In order to better uncover these underhive secrets, some Calixian Inquisitors have created cells of Acolytes whose sole purpose it is to become a Hive Gang and operate within the bowels of one of the Calixis Sector's many hive cities. They may find themselves operating without support for years (or longer), reporting back to their Inquisitor at dead drops or through secure vox-channels. This information is invaluable, the members are trained to look for anything suspicious and are good at finding it.
 
 Blending In: Hive Worlder's gain Tech-Use as a trained Skill. Other Acolytes gain Tech-Use as an untrained Basic Skill and gain Speak Language (Hive Dialect) as a trained Basic Skill.
 

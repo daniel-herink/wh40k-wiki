@@ -3,7 +3,7 @@ title: "Corsair Prince (RT)"
 slug: corsair-prince-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [alternate-rank, line-rt, fan-made]
 authority: fan
@@ -18,7 +18,9 @@ sources:
 
 ## Description
 
-Not all Corsairs turn to the path of Piracy, and serve a more pragmatic purpose. Fostering trade between groups of wayward Eldar and even between themselves and the Imperium of Man, these Corsairs bring the lifeblood of supplies to their steadily declining homewords, though they are never truly trusted by the Craftworld defenders. An Eldar Corsair band is usually led by a member of the Eldar nobility with the title of prince (or princess) who has chosen the Path of the Outcast. To a human these Eldar might seem aloof and arrogant, but the remnants of the lost Eldar empire's ancient aristocracy are natural leaders, brilliant tacticians and bold warriors in battle.
+Not all Corsairs turn to the path of Piracy, and serve a more pragmatic purpose. Fostering trade between groups of wayward Eldar and even between themselves and the Imperium of Man, these Corsairs bring the lifeblood of supplies to their steadily declining homewords, though they are never truly trusted by the Craftworld defenders.
+
+An Eldar Corsair band is usually led by a member of the Eldar nobility with the title of prince (or princess) who has chosen the Path of the Outcast. To a human these Eldar might seem aloof and arrogant, but the remnants of the lost Eldar empire's ancient aristocracy are natural leaders, brilliant tacticians and bold warriors in battle.
 
 ## Requirements
 

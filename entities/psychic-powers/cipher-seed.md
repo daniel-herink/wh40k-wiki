@@ -3,7 +3,7 @@ title: "Cipher Seed"
 slug: cipher-seed
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -37,6 +37,8 @@ _Source: DH1 The Radical's Handbook, p. 149_
 
 ### Rogue Trader
 
-The user psionically attaches an image or phrase to an individual which is triggered into the mind of the target via touch. The target unknowingly carries it with him until touched by the proper, designated individual. The image or message passes into the mind of the recipient upon contact. The message can be any image or symbol or sentence of no more than 5 words. Overbleed 5: Double the number of words or images permitted; this is multiplicative with other Overbleed bonuses.
+The user psionically attaches an image or phrase to an individual which is triggered into the mind of the target via touch. The target unknowingly carries it with him until touched by the proper, designated individual.
+
+The image or message passes into the mind of the recipient upon contact. The message can be any image or symbol or sentence of no more than 5 words. Overbleed 5: Double the number of words or images permitted; this is multiplicative with other Overbleed bonuses.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_

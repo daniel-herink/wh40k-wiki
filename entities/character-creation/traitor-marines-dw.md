@@ -3,7 +3,7 @@ title: "Traitor Marines (DW)"
 slug: traitor-marines-dw
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, character-creation, traitor-legion, line-dw, fan-made]
 authority: fan
@@ -83,7 +83,9 @@ _Source: DW The Traitor Legions (2-9-18), p. 61 (fan)_
 
 ## Advances
 
-Beyond specializations, Traitor Legionnaires have a series of communal skills that can be developed in any of the various warbands. The Traitor Legionnaire Career Path consists of the General Space Marine Advances (pp 60-63) and Deathwatch Advances (pp 64-65) found in the Deathwatch Core Rulebook, but with the following changes listed below.
+Beyond specializations, Traitor Legionnaires have a series of communal skills that can be developed in any of the various warbands.
+
+The Traitor Legionnaire Career Path consists of the General Space Marine Advances (pp 60-63) and Deathwatch Advances (pp 64-65) found in the Deathwatch Core Rulebook, but with the following changes listed below.
 
 **General Space Marine Advance Changes:** No Changes
 

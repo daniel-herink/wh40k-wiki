@@ -3,7 +3,7 @@ title: "Errata and FAQ: Dark Heresy (2nd ed.)"
 slug: errata-dh2
 type: errata
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [errata, line-dh2]
 sources:
@@ -583,7 +583,9 @@ Concerning the Desperado’s Move and Shoot role bonus (page 66):
 
 **Question:** How does the [Linguistics](../skills/linguistics-skill.md) skill (page 106) and the Trade (Linguist) talent on page 118 differ? They both seem to cover the same ability and subject matter.
 
-**Answer:** The [Linguistics](../skills/linguistics-skill.md) skill represents careful study of one specific language or writing of his choosing, which is represented in the Specialisation applied. As a note, this is beyond the functional literacy that essentially every member of the Imperium possesses, so that Guardsmen of the Astra Militarum can obey basic orders, for example. The skill also represents greater mastery of the subject matter, such as following complex literary allusions or crafting a witty rejoinder filled with flowery metaphors. Any hiver can scribble a simple label on an container or vox a warning across his hab that all comprehend, even without any ranks in Linguistics. Trade (Linguist) is more concerning the study and analysis of language itself rather than learning to read and write one specific tongue. With this skill, an Acolyte can detect similarities with one language to others, trace a dead language back to its original source, or deconstruct a language into root origins. Rather than gaining master of a specific language, this skill allows the Acolyte to possibly gain insight into totally unfamiliar languages or even create brand new ones which the warband could use as verbal or written shorthand to confound its enemies.
+**Answer:** The [Linguistics](../skills/linguistics-skill.md) skill represents careful study of one specific language or writing of his choosing, which is represented in the Specialisation applied. As a note, this is beyond the functional literacy that essentially every member of the Imperium possesses, so that Guardsmen of the Astra Militarum can obey basic orders, for example. The skill also represents greater mastery of the subject matter, such as following complex literary allusions or crafting a witty rejoinder filled with flowery metaphors. Any hiver can scribble a simple label on an container or vox a warning across his hab that all comprehend, even without any ranks in Linguistics.
+
+Trade (Linguist) is more concerning the study and analysis of language itself rather than learning to read and write one specific tongue. With this skill, an Acolyte can detect similarities with one language to others, trace a dead language back to its original source, or deconstruct a language into root origins. Rather than gaining master of a specific language, this skill allows the Acolyte to possibly gain insight into totally unfamiliar languages or even create brand new ones which the warband could use as verbal or written shorthand to confound its enemies.
 
 **On:** [Linguistics](../skills/linguistics-skill.md)
 

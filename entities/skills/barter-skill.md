@@ -3,7 +3,7 @@ title: "Barter"
 slug: barter-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [skill, line-dh1, line-rt]
 sources:
@@ -43,6 +43,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 226_
 
 ## Rogue Trader
 
-The Barter skill allows the Explorer to negotiate better prices or exchange for goods and services. This can modify the Acquisition Modifier for items where the price is not set, but rather the result of negotiation. Thus, the Explorer could not use it to change the cost for promethium at an Imperial Guard depot, but he could definitely use it to haggle with the representatives of House Dimico over the cost of equipping his personal guard with handcrafted bolters. All Barter Tests are Opposed, as they involve interaction by their very nature. Barter may sometimes be used to assist with Acquisition Tests (see page 271).
+The Barter skill allows the Explorer to negotiate better prices or exchange for goods and services. This can modify the Acquisition Modifier for items where the price is not set, but rather the result of negotiation. Thus, the Explorer could not use it to change the cost for promethium at an Imperial Guard depot, but he could definitely use it to haggle with the representatives of House Dimico over the cost of equipping his personal guard with handcrafted bolters. All Barter Tests are Opposed, as they involve interaction by their very nature.
+
+Barter may sometimes be used to assist with Acquisition Tests (see page 271).
 
 _Source: RT Core Rulebook, p. 78_

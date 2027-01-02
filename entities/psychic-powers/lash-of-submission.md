@@ -3,7 +3,7 @@ title: "Lash of Submission"
 slug: lash-of-submission
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, slaanesh-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Slaanesh Powers](../psychic-disciplines/slaanesh-powers.md)
 
 ### Black Crusade
 
-The Sorcerer projects a lurid, glowing cord of energy that wraps itself around his enemies, worming itself into their minds and overwhelming their will for a few brief moments. Many sorcerers take a perverse pleasure in making others dance like puppets for them, becoming enthralled by the power and dominance they can exert and delighting in the horrific acts they can make others perform. The Sorcerer nominates a single creature within range and line of sight, which may resist the power using a Willpower Test. If the test is failed, then the creature’s actions, for a number of turns equal to the Sorcerer’s Psy Rating, are chosen by the Sorcerer instead. The victim may only perform a single half action each turn he is controlled, and may not perform any action with the Concentration subtype.
+The Sorcerer projects a lurid, glowing cord of energy that wraps itself around his enemies, worming itself into their minds and overwhelming their will for a few brief moments. Many sorcerers take a perverse pleasure in making others dance like puppets for them, becoming enthralled by the power and dominance they can exert and delighting in the horrific acts they can make others perform.
+
+The Sorcerer nominates a single creature within range and line of sight, which may resist the power using a Willpower Test. If the test is failed, then the creature’s actions, for a number of turns equal to the Sorcerer’s Psy Rating, are chosen by the Sorcerer instead. The victim may only perform a single half action each turn he is controlled, and may not perform any action with the Concentration subtype.
 
 Also known as: Bond of Dominion, Beam of Slaanesh.
 

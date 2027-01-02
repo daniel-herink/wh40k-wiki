@@ -3,7 +3,7 @@ title: "Tau Heavy Gun Drone"
 slug: tau-heavy-gun-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -46,6 +46,8 @@ _Source: DW The Achilus Assault, p. 112_
 
 ## Description
 
-The Tau Empire makes extensive use of machine-intelligences known as drones. All drones consist of an advanced processor unit that—individually—has only a basic intelligence on par with that of a small animal. These intelligences always seem to be programmed for self-preservation, and are likely to flee rather than face certain destruction. Drones are commonly configured to accept regular orders from a Tau controller, but drones are also capable of being networked together into teams, which significantly increases the intelligence and processing speed of all networked drones. These drone teams also have a higher capability for independent action. Some of the largest drones yet identified are the Heavy Gun Drones, far more massive than the standard Gun Drone and capable of carrying multiple heavy weapons to lend direct fire support to Fire Warrior Cadres.
+The Tau Empire makes extensive use of machine-intelligences known as drones. All drones consist of an advanced processor unit that—individually—has only a basic intelligence on par with that of a small animal. These intelligences always seem to be programmed for self-preservation, and are likely to flee rather than face certain destruction. Drones are commonly configured to accept regular orders from a Tau controller, but drones are also capable of being networked together into teams, which significantly increases the intelligence and processing speed of all networked drones. These drone teams also have a higher capability for independent action.
+
+Some of the largest drones yet identified are the Heavy Gun Drones, far more massive than the standard Gun Drone and capable of carrying multiple heavy weapons to lend direct fire support to Fire Warrior Cadres.
 
 _Source: DW The Achilus Assault, p. 112_

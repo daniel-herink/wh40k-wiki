@@ -3,7 +3,7 @@ title: "Gretchin Slave"
 slug: gretchin-slave
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -51,6 +51,8 @@ _Source: DW Ark of Lost Souls, p. 121_
 
 ## Description
 
-The subservient greenskin race known as gretchin, or “grots” to their Ork masters, are found everywhere there are Orks. Gretchin form the core of the workforce that feeds and supplies the Ork hordes, toiling endlessly and constantly terrified of savage retribution or unthinking brutality from their overlords. Individual gretchin are physically feeble, though perhaps somewhat more robust than their scrawny forms may suggest. They are, however, sneaky and cunning in a way that most Orks aren’t. Particularly ambitious or lucky gretchin can even rise to become the personal servants of powerful Orks, sparing them the worst that society can throw at their wretched kind. The small size and nimble fingers of gretchin make them useful assistants to Mekboyz and, in this capacity, gretchin aboard a Space Hulk may find themselves ranging out into the derelict “wastelands” for scrap in large mobs, struggling to drag away chunks of a starship’s ancient carcass in the vain hope of not being kicked in the face so hard when they return. At times, some particularly put-upon mobs of gretchin decide to try to establish themselves away from the tyranny of the Orks, leading to small encampments of “rebel grots” that loot and steal all they can from their former masters while proclaiming independence. Those few Orks who care to think about what the gretchin are up to tend to put an end to these rebellions fairly swiftly.
+The subservient greenskin race known as gretchin, or “grots” to their Ork masters, are found everywhere there are Orks. Gretchin form the core of the workforce that feeds and supplies the Ork hordes, toiling endlessly and constantly terrified of savage retribution or unthinking brutality from their overlords. Individual gretchin are physically feeble, though perhaps somewhat more robust than their scrawny forms may suggest. They are, however, sneaky and cunning in a way that most Orks aren’t. Particularly ambitious or lucky gretchin can even rise to become the personal servants of powerful Orks, sparing them the worst that society can throw at their wretched kind.
+
+The small size and nimble fingers of gretchin make them useful assistants to Mekboyz and, in this capacity, gretchin aboard a Space Hulk may find themselves ranging out into the derelict “wastelands” for scrap in large mobs, struggling to drag away chunks of a starship’s ancient carcass in the vain hope of not being kicked in the face so hard when they return. At times, some particularly put-upon mobs of gretchin decide to try to establish themselves away from the tyranny of the Orks, leading to small encampments of “rebel grots” that loot and steal all they can from their former masters while proclaiming independence. Those few Orks who care to think about what the gretchin are up to tend to put an end to these rebellions fairly swiftly.
 
 _Source: DW Ark of Lost Souls, p. 121_

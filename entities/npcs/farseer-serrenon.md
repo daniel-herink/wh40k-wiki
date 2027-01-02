@@ -3,7 +3,7 @@ title: "Farseer Serrenon"
 slug: farseer-serrenon
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -36,6 +36,8 @@ _Source: RT Lure of the Expanse, p. 132_
 
 ## Description
 
-The Farseers of the Eldar are the leaders of their people, guiding them with their ability to see the myriad possible futures and select the most advantageous. They are also prodigiously powerful psykers, and prove highly dangerous opponents. Serrenon is a respected seer amongst the inhabitants of Craftworld Kaelor. He is one of the many Eldar sent by his craftworld to the Expanse to work with the Twilight Swords. However, he sees the protection of the Dread Pearl as a sacred duty, and will not shirk from it willingly.
+The Farseers of the Eldar are the leaders of their people, guiding them with their ability to see the myriad possible futures and select the most advantageous. They are also prodigiously powerful psykers, and prove highly dangerous opponents.
+
+Serrenon is a respected seer amongst the inhabitants of Craftworld Kaelor. He is one of the many Eldar sent by his craftworld to the Expanse to work with the Twilight Swords. However, he sees the protection of the Dread Pearl as a sacred duty, and will not shirk from it willingly.
 
 _Source: RT Lure of the Expanse, p. 132_

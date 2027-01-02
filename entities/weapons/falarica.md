@@ -3,7 +3,7 @@ title: "Falarica"
 slug: falarica
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,7 +23,9 @@ class: ["Thrown"]
 
 ### Rogue Trader
 
-A heavy javelin with a long, thin iron or steel tip and shank attached to a wooden haft, the falarica is commonly used as a shock weapon by the warriors of Setabi V. Thrown with considerable force, the sharp metal head is able to penetrate light armour. The Setabians often bind combustible materials to the metal shaft, in order to use the falarica as an incendiary weapon, making it all the more dangerous in combat. Targets struck by a falarica must make a Routine (+20) Agility Test to avoid catching on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook).
+A heavy javelin with a long, thin iron or steel tip and shank attached to a wooden haft, the falarica is commonly used as a shock weapon by the warriors of Setabi V. Thrown with considerable force, the sharp metal head is able to penetrate light armour. The Setabians often bind combustible materials to the metal shaft, in order to use the falarica as an incendiary weapon, making it all the more dangerous in combat.
+
+Targets struck by a falarica must make a Routine (+20) Agility Test to avoid catching on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook).
 
 _Source: RT Faith and Coin, p. 85_
 

@@ -3,7 +3,7 @@ title: "Ork Wrekka"
 slug: ork-wrekka
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, orks, line-dw]
 sources:
@@ -54,6 +54,8 @@ _Source: DW Ark of Lost Souls, p. 121_
 
 ## Description
 
-Orks are relatively adaptable creatures, able to take advantage of almost any condition or circumstance. Travelling aboard a Space Hulk—while an abhorrent prospect by any human reasoning— is no different. Indeed, Orks are known to thrive in the face of adversity, becoming stronger and more dangerous in hostile conditions such as wars of attrition or predator-filled wilderness. Ork Mekboyz can manufacture or jury-rig life sustainers and create sufficiently habitable conditions, a need for raw materials to fuel their industry and create munitions and war engines for the perpetual war effort of the greenskins requires Orks to travel out into the inhospitable derelicts with powerful cutting tools and explosive charges. That these devices make for brutally effective weapons means that these Orks are also well equipped to fight anything that confronts them.
+Orks are relatively adaptable creatures, able to take advantage of almost any condition or circumstance. Travelling aboard a Space Hulk—while an abhorrent prospect by any human reasoning— is no different. Indeed, Orks are known to thrive in the face of adversity, becoming stronger and more dangerous in hostile conditions such as wars of attrition or predator-filled wilderness.
+
+Ork Mekboyz can manufacture or jury-rig life sustainers and create sufficiently habitable conditions, a need for raw materials to fuel their industry and create munitions and war engines for the perpetual war effort of the greenskins requires Orks to travel out into the inhospitable derelicts with powerful cutting tools and explosive charges. That these devices make for brutally effective weapons means that these Orks are also well equipped to fight anything that confronts them.
 
 _Source: DW Ark of Lost Souls, p. 121_

@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import errata_overlay  # noqa: E402
+import paragraph_breaks  # noqa: E402
 import quality_links  # noqa: E402
 import rule_links  # noqa: E402
 import skill_links  # noqa: E402
@@ -124,7 +125,7 @@ def write_page(path: Path, text: str, old: str | None = None) -> bool:
     Returns True if the content (ignoring dates) changed."""
     text = BROKEN.sub(r"\1-to-\2", text)
     text = errata_overlay.add(add_versions(add_deeds(text, path), path), path)
-    text = skill_links.add(quality_links.add(rule_links.add(tidy_lists(text, path.stem), path.parent.name), path), path)
+    text = skill_links.add(quality_links.add(rule_links.add(paragraph_breaks.add(tidy_lists(text, path.stem)), path.parent.name), path), path)
     if old is None and path.exists():
         old = path.read_text()
     if old:

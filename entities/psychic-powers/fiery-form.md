@@ -3,7 +3,7 @@ title: "Fiery Form"
 slug: fiery-form
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-The psyker engulfs his own body in the fire of the Warp. It spreads over every inch of his skin, transforming his very flesh into living Warpfire. Reborn a being of living flame, the psyker burns everything he touches, transforming his surrounding into a burning hellscape with every step he takes. While this power is in effect, all of the psyker’s melee attacks deal addition Energy Damage equal to his Psy Rating and gain the [Flame](../qualities/flame-quality.md) Quality. In addition, at the end of each of the psyker’s Turns in which he sustains this power he emits a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-ow) centred on himself with a radius equal to his Psy Rating. All creatures within the area of effect, with the exception of the psyker, suffer 1d10 + Psy Rating Energy Damage with a Pen of 0 and the [Flame](../qualities/flame-quality.md) Quality.
+The psyker engulfs his own body in the fire of the Warp. It spreads over every inch of his skin, transforming his very flesh into living Warpfire. Reborn a being of living flame, the psyker burns everything he touches, transforming his surrounding into a burning hellscape with every step he takes.
+
+While this power is in effect, all of the psyker’s melee attacks deal addition Energy Damage equal to his Psy Rating and gain the [Flame](../qualities/flame-quality.md) Quality. In addition, at the end of each of the psyker’s Turns in which he sustains this power he emits a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-ow) centred on himself with a radius equal to his Psy Rating. All creatures within the area of effect, with the exception of the psyker, suffer 1d10 + Psy Rating Energy Damage with a Pen of 0 and the [Flame](../qualities/flame-quality.md) Quality.
 
 _Source: OW Core Rulebook, p. 234_
 

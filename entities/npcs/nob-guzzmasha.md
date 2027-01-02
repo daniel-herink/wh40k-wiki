@@ -3,7 +3,7 @@ title: "Nob Guzzmasha"
 slug: nob-guzzmasha
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -51,6 +51,8 @@ _Source: OW Final Testament, p. 143_
 
 ## Description
 
-After weeks on guard duty at Boss Garbark’s orders, Guzzmasha is spoiling for a fight even more than usual. The Nob has been venting his frustration on the Boyz under his command, and is completely unable to temper his bloodlust when presented with ‘umie interlopers. After suffering so much abuse from Guzzmasha, his Boyz are also more than ready to unleash their pent-up aggression. In battle, Guzzmasha dives right in, with little thought to tactics and none to his own defence, trusting in his prized Mega-Armour to protect him. Guzzmasha’s power klaw is a devastating weapon, augmenting his own strength. With it, the ferocious Nob is easily capable of ripping an armoured man apart in a single blow. After so many weeks of boredom, Guzzmasha is thrilled at the chance to hurl himself headlong into combat and rip his enemies apart. If Guzzmasha fires his shoota, it is likely only as an afterthought, or as a way to make more noise.
+After weeks on guard duty at Boss Garbark’s orders, Guzzmasha is spoiling for a fight even more than usual. The Nob has been venting his frustration on the Boyz under his command, and is completely unable to temper his bloodlust when presented with ‘umie interlopers. After suffering so much abuse from Guzzmasha, his Boyz are also more than ready to unleash their pent-up aggression.
+
+In battle, Guzzmasha dives right in, with little thought to tactics and none to his own defence, trusting in his prized Mega-Armour to protect him. Guzzmasha’s power klaw is a devastating weapon, augmenting his own strength. With it, the ferocious Nob is easily capable of ripping an armoured man apart in a single blow. After so many weeks of boredom, Guzzmasha is thrilled at the chance to hurl himself headlong into combat and rip his enemies apart. If Guzzmasha fires his shoota, it is likely only as an afterthought, or as a way to make more noise.
 
 _Source: OW Final Testament, p. 143_

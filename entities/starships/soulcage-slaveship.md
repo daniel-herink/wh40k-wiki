@@ -3,7 +3,7 @@ title: "Soulcage Slaveship"
 slug: soulcage-slaveship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Unlike many Chaos vessels, the transports found in the Expanse classified as Soulcages rarely see combat. Instead they roam the Expanse, following in the wake of wolfpacks and pirates to purchase, barter, or swindle for those unfortunate enough to be taken alive. Most are an essential part of a Warlord’s fleet, though some operate independently, risking possible attack for the heavier profits to be made. Almost all Soulcages are converted from captured Imperial transports. After profaning any Imperial icons and sanctifying the ship with the sigils and icons of their new masters, the interior cargo bays replaced by deck after deck of slave pens. By the hundreds of thousands, flesh and spirits are broken to create new servants of Chaos. Unable to escape the corruption surrounding them as the tainted air, constant blasphemous chanting, and senseless tortures all work to destroy their souls. Forced to worship at profane shrines and branded with despoiling icons, they are perverted into mindless thralls, ready to fight or die as their master’s desire. Properly prepared, they fetch fine profits at Chaos or even xenos controlled worlds. However, some remain untainted, kept in stasis pods to preserve their purity for ritual sacrifices, meals, or other gruesome fates.
+Unlike many Chaos vessels, the transports found in the Expanse classified as Soulcages rarely see combat. Instead they roam the Expanse, following in the wake of wolfpacks and pirates to purchase, barter, or swindle for those unfortunate enough to be taken alive. Most are an essential part of a Warlord’s fleet, though some operate independently, risking possible attack for the heavier profits to be made.
+
+Almost all Soulcages are converted from captured Imperial transports. After profaning any Imperial icons and sanctifying the ship with the sigils and icons of their new masters, the interior cargo bays replaced by deck after deck of slave pens. By the hundreds of thousands, flesh and spirits are broken to create new servants of Chaos. Unable to escape the corruption surrounding them as the tainted air, constant blasphemous chanting, and senseless tortures all work to destroy their souls. Forced to worship at profane shrines and branded with despoiling icons, they are perverted into mindless thralls, ready to fight or die as their master’s desire. Properly prepared, they fetch fine profits at Chaos or even xenos controlled worlds. However, some remain untainted, kept in stasis pods to preserve their purity for ritual sacrifices, meals, or other gruesome fates.
 
 ## Essential Components
 

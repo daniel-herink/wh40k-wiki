@@ -3,7 +3,7 @@ title: "Survivor of the Red Cages (DH1)"
 slug: survivor-of-the-red-cages-dh1
 type: campaign-package
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [campaign-package, line-dh1]
 sources:
@@ -31,7 +31,11 @@ Apply the listed effects if you are using the Survivor of the Red Cages Elite Ca
 
 ## How the package is used
 
-How a player uses an Elite Campaign Package depends on whether the character is already part of the campaign or is being introduced to the campaign. Existing Characters: For characters that survive a particular episode of a campaign, the Elite Advance Package (see page 86 in The Inquisitor’s Handbook) linked to that episode automatically becomes available to them at the end of the episode. There is no experience point cost to make the Elite Campaign Package available: survival is enough. For example, at the end of Tattered Fates, the Survivor of the Red Cages Elite Campaign Package becomes available to all Acolytes who survived the events described in this book. New players: For characters that are introduced at the end of an episode, the GM makes the Elite Campaign Package available to the player when he creates his character. If the Elite Campaign Package is used, the new character gains the automatic benefits and penalties listed for new characters and may use any experience points he has to spend on Advances from the Elite Campaign Package or on those from his normal career.
+How a player uses an Elite Campaign Package depends on whether the character is already part of the campaign or is being introduced to the campaign.
+
+Existing Characters: For characters that survive a particular episode of a campaign, the Elite Advance Package (see page 86 in The Inquisitor’s Handbook) linked to that episode automatically becomes available to them at the end of the episode. There is no experience point cost to make the Elite Campaign Package available: survival is enough. For example, at the end of Tattered Fates, the Survivor of the Red Cages Elite Campaign Package becomes available to all Acolytes who survived the events described in this book.
+
+New players: For characters that are introduced at the end of an episode, the GM makes the Elite Campaign Package available to the player when he creates his character. If the Elite Campaign Package is used, the new character gains the automatic benefits and penalties listed for new characters and may use any experience points he has to spend on Advances from the Elite Campaign Package or on those from his normal career.
 
 Note: When a player is creating a new character and using an Elite Campaign Package, he may disregard the prerequisites for Talents granted by the Elite Campaign Package.
 

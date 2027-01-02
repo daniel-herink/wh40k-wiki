@@ -3,7 +3,7 @@ title: "Shock Staff"
 slug: shock-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -27,7 +27,9 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.) – Daemon Hunter
 
-These staves are popular amongst the Scholariate at Arms, feature a crackling electrical tip capable of delivering a highvoltage shock. Nothing quells a volatile situation quite like the sight of a would-be attacker writhing in pain at an Acolyte’s feet, ready for interrogation. In addition to the obvious martial benefits, the Shock Staff often finds utilitarian benfit in the hands of aging Banishers or other Inquisitorial staff that simply find walking long distances on foot exhausting. When not activated the weapon is almost impossible to distinquish from a simple iron or steel walking staff, imposing a -20 modifier on any attempts to identify it as a weapon.
+These staves are popular amongst the Scholariate at Arms, feature a crackling electrical tip capable of delivering a highvoltage shock. Nothing quells a volatile situation quite like the sight of a would-be attacker writhing in pain at an Acolyte’s feet, ready for interrogation. In addition to the obvious martial benefits, the Shock Staff often finds utilitarian benfit in the hands of aging Banishers or other Inquisitorial staff that simply find walking long distances on foot exhausting.
+
+When not activated the weapon is almost impossible to distinquish from a simple iron or steel walking staff, imposing a -20 modifier on any attempts to identify it as a weapon.
 
 _Source: DH1 Daemon Hunter, p. 71_
 

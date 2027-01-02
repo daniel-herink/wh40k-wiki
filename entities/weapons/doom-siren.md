@@ -3,7 +3,7 @@ title: "Doom Siren"
 slug: doom-siren
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -36,13 +36,17 @@ Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 ### Black Crusade
 
-The Doom Siren is an arrangement of pipes and tubes that connects to a helmet and magnifies the bearer’s war cries and howls of ecstatic pleasure into a manic shockwave of destruction. The Doom Siren mounts onto the bearer’s shoulders, leaving both of the bearer’s hands free to carry other weapons or perform other tasks.
+The Doom Siren is an arrangement of pipes and tubes that connects to a helmet and magnifies the bearer’s war cries and howls of ecstatic pleasure into a manic shockwave of destruction.
+
+The Doom Siren mounts onto the bearer’s shoulders, leaving both of the bearer’s hands free to carry other weapons or perform other tasks.
 
 _Source: BC Core Rulebook, p. 161_
 
 ## Category notes
 
-**Using Sonic Weaponry** (BC Core Rulebook, p. 162): Sonic Weapons do not require ammunition as other weapons do. Instead they are designed to amplify and focus noise into a weapon. They often do require some sort of power source. Most Sonic Weapons, specifically those designed for the Noise Marines of Slaanesh, are designed to be hooked into the bearer’s power armour, drawing directly from the armour’s power supply. To use a Sonic Weapon, the bearer must be wearing a set of power armour (Legion, Human, or light). The Sonic Weapon has cables and leads that are attached directly into the armour’s power supply. As long as the armour has power, the Sonic Weapon functions, and does not require reloading or ammunition.
+**Using Sonic Weaponry** (BC Core Rulebook, p. 162): Sonic Weapons do not require ammunition as other weapons do. Instead they are designed to amplify and focus noise into a weapon. They often do require some sort of power source. Most Sonic Weapons, specifically those designed for the Noise Marines of Slaanesh, are designed to be hooked into the bearer’s power armour, drawing directly from the armour’s power supply.
+
+To use a Sonic Weapon, the bearer must be wearing a set of power armour (Legion, Human, or light). The Sonic Weapon has cables and leads that are attached directly into the armour’s power supply. As long as the armour has power, the Sonic Weapon functions, and does not require reloading or ammunition.
 
 ## Table notes
 

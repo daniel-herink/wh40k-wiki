@@ -3,7 +3,7 @@ title: "Caecilius Vraine, the False Ignato"
 slug: caecilius-vraine-the-false-ignato
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -32,7 +32,13 @@ sources:
 
 **Gear:** The Icon of Divine Mandate
 
-**Psychic Powers:** Vraine knows every Psychic Power from the Telepathy and [Biomancy](../psychic-disciplines/biomancy.md) disciplines. *The Icon of Divine Mandate: This symbol of Ignato's authority also generates a powerful force field fuelled by the bearer's own force of will. Any time Ignato suffers one or more Wounds from an attack he may make a Challenging (+0) Willpower Test. If he achieves one or more Degrees of Success the attack is ignored. As soon as he is attacked Vraine leaps into the air, using his ability to hover to stay out of the way of melee attacks. He prefers to use Terrify to incapacitate foes before he uses Constrict on the weakest looking victim. If he is reduced below 10 Wounds he will use Corpus Conversion to fuel a Psychic Shriek before choking another victim. Should the Acolytes subdue and capture Vraine instead of killing him, Vraine uses a psychic suicide method to destroy his conscious mind, leaving himself an empty shell capable only of the most basic functions of life. His eyes roll back in his head and a trickle of blood runs from his ear. Though Vraine continues to live, his mind is utterly blank and interrogating him yields nothing. When Vraine is dead (or his mind is destroyed), the whole cathedral shakes. The glowglobes overhead flicker and several burst and wink out, leaving the Garden of Repose swathed in shadows. The whole cathedral is darkened, with the echo of Vrain's dying mind having rippled through the whole building. Most of the power in the building goes out. The security system protecting the Arch-Cardinal's Quarters fails and the Acolytes are now able to access it freely. If it does not occur to them to check out the Arch-Cardinal's Quarters, they might pass it on their way out and see the door hanging open, or Lector Xavieticus can find them and, if the Acolytes tell him that they have defeated "Ignato," he can suggest they check his Quarters for evidence about his crimes.
+**Psychic Powers:** Vraine knows every Psychic Power from the Telepathy and [Biomancy](../psychic-disciplines/biomancy.md) disciplines. *The Icon of Divine Mandate: This symbol of Ignato's authority also generates a powerful force field fuelled by the bearer's own force of will. Any time Ignato suffers one or more Wounds from an attack he may make a Challenging (+0) Willpower Test. If he achieves one or more Degrees of Success the attack is ignored.
+
+As soon as he is attacked Vraine leaps into the air, using his ability to hover to stay out of the way of melee attacks. He prefers to use Terrify to incapacitate foes before he uses Constrict on the weakest looking victim. If he is reduced below 10 Wounds he will use Corpus Conversion to fuel a Psychic Shriek before choking another victim.
+
+Should the Acolytes subdue and capture Vraine instead of killing him, Vraine uses a psychic suicide method to destroy his conscious mind, leaving himself an empty shell capable only of the most basic functions of life. His eyes roll back in his head and a trickle of blood runs from his ear. Though Vraine continues to live, his mind is utterly blank and interrogating him yields nothing.
+
+When Vraine is dead (or his mind is destroyed), the whole cathedral shakes. The glowglobes overhead flicker and several burst and wink out, leaving the Garden of Repose swathed in shadows. The whole cathedral is darkened, with the echo of Vrain's dying mind having rippled through the whole building. Most of the power in the building goes out. The security system protecting the Arch-Cardinal's Quarters fails and the Acolytes are now able to access it freely. If it does not occur to them to check out the Arch-Cardinal's Quarters, they might pass it on their way out and see the door hanging open, or Lector Xavieticus can find them and, if the Acolytes tell him that they have defeated "Ignato," he can suggest they check his Quarters for evidence about his crimes.
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

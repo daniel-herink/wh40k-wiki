@@ -3,7 +3,7 @@ title: "Rak\u2019Gol Scout"
 slug: rakgol-scout
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, rakgol, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Stars of Inequity, p. 83_
 
 ## Description
 
-Striking from the blackest reaches of the Alenic Depths, the violent and cruel Rak’Gol have become the byword for death and terror in the Koronus Expanse. Horrific, eight-limbed monstrosities, twisted and Warped, the Rak’Gol seem to exist only for slaughter, descending on ships and isolated colonies like a plague, and disappearing again into the cold depths of the void. Though the underlying impetus for the Rak’Gol’s seemingly random attacks remains a mystery, those who suffer their predations rarely live to tell the tale. Rak’Gol Carvers are a subset of this species that have recently been seen spearheading their lightning assaults. These creatures are slightly smaller than many of their compatriots, though they still tower over humans, built for speed in lieu of raw power and armed with savage melee weapons. Their presence is often a precursor to the larger Marauders, Broodmasters, Abominations, and occasionally, the dreaded Techno-Shamans.
+Striking from the blackest reaches of the Alenic Depths, the violent and cruel Rak’Gol have become the byword for death and terror in the Koronus Expanse. Horrific, eight-limbed monstrosities, twisted and Warped, the Rak’Gol seem to exist only for slaughter, descending on ships and isolated colonies like a plague, and disappearing again into the cold depths of the void. Though the underlying impetus for the Rak’Gol’s seemingly random attacks remains a mystery, those who suffer their predations rarely live to tell the tale.
+
+Rak’Gol Carvers are a subset of this species that have recently been seen spearheading their lightning assaults. These creatures are slightly smaller than many of their compatriots, though they still tower over humans, built for speed in lieu of raw power and armed with savage melee weapons. Their presence is often a precursor to the larger Marauders, Broodmasters, Abominations, and occasionally, the dreaded Techno-Shamans.
 
 _Source: RT Stars of Inequity, p. 83_

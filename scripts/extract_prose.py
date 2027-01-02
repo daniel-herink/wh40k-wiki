@@ -274,6 +274,7 @@ def extract_page(page, zones: list[dict] | None = None, join: str = "") -> tuple
             continue
         lines, line_sizes, line_leads, line_fonts, line_max, sizes, bold = [], [], [], [], [], [], 0
         line_ends = []          # (right edge, width of the first word)
+        line_starts = []        # left edge
         # Group surviving glyphs by baseline. Ghost-layered PDFs (Rites of Battle) make MuPDF emit dozens of
         # tiny "lines" on one baseline ('Dem', 'em', 'emea'...); rendering each separately gives "D em ea no ur".
         rows: dict[float, list[dict]] = {}
@@ -327,10 +328,11 @@ def extract_page(page, zones: list[dict] | None = None, join: str = "") -> tuple
                     word.append(g)
                 line_ends.append((max(g["bbox"][2] for g in ink), word[-1]["bbox"][2] - word[0]["bbox"][0])
                                  if ink else (0.0, 0.0))
+                line_starts.append(min((g["bbox"][0] for g in ink), default=0.0))
         if lines:
             sizes.sort()
             blocks.append({"bbox": b["bbox"], "lines": lines, "line_sizes": line_sizes, "line_leads": line_leads,
-                           "line_fonts": line_fonts, "line_max": line_max, "line_ends": line_ends,
+                           "line_fonts": line_fonts, "line_max": line_max, "line_ends": line_ends, "line_starts": line_starts,
                            "size": sizes[len(sizes) // 2], "bold": bold > len(sizes) / 2})
     # one placeholder per structured table, positioned where the table sits so reading_order() places it
     for i, z in enumerate(zones):
@@ -427,6 +429,7 @@ def reading_order(blocks: list[dict], width: float, cols3: list[float] = ()) -> 
 # books set without automatic hyphenation: a hyphen at a line end belongs to the word ("air-to-air", "Lock-On")
 REAL_HYPHENS = {"ow-aces-and-eagles"}
 keep_hyphens = False      # set by extract_book() for the book at hand
+use_indents = False       # --indent-breaks; only for data/paragraph_breaks.json (paragraph_breaks.py)
 
 
 def dehyphenate(lines: list[str]) -> str:
@@ -515,7 +518,7 @@ TWO_LINE_HEADS = {"dw-the-emperor-s-angels-8-10-2018"}      # a heading line rig
 def split_bold_heads(ordered: list[dict], fonts: tuple[str, ...], two_lines: bool = False) -> list[dict]:
     """Each line set wholly in a heading font becomes a block of its own ("head": True); the rest keeps its order. Labels
     ("Prerequisites:"), pull-out sentences and table heads are not headings."""
-    keys = ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends")
+    keys = ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends", "line_starts")
     out = []
     for b in ordered:
         n = len(b.get("lines", []))
@@ -557,6 +560,18 @@ def label_breaks(lines: list[str], ends: list[tuple[float, float]], right: float
     return out
 
 
+def indent_breaks(lines: list[str], starts: list[float]) -> set[int]:
+    """Indexes of lines that start a new paragraph marked only by an indent. An indent counts when the lines before and
+    after it stand at the same left edge; lines beside a drop cap or a picture are indented in groups and do not. Once
+    an indent is known, it also counts on the last line of the block and on paragraphs of a single line."""
+    def opens(i):
+        return re.search(r"[.!?:”\"’)…]$", lines[i - 1].rstrip()) and re.match(r"[“\"‘'(]?[A-Z0-9]", lines[i])
+    sure = {i: starts[i] - starts[i + 1] for i in range(1, len(lines) - 1)
+            if 5 < starts[i] - starts[i + 1] < 25 and abs(starts[i - 1] - starts[i + 1]) < 1.5 and opens(i)}
+    edges = {(round(starts[i + 1]), round(d)) for i, d in sure.items()}
+    return set(sure) | {i for i in range(1, len(lines)) if opens(i) and any(abs(starts[i] - e - d) < 1.5 for e, d in edges)}
+
+
 def render_block(b: dict, body_size: float, book_body_font: str | None = None,
                  page_tables: list[dict] | None = None) -> str:
     """Split leading heading-sized lines (run-in headings like 'BREAKING A HORDE When...') from body text."""
@@ -594,7 +609,10 @@ def render_block(b: dict, body_size: float, book_body_font: str | None = None,
     body_font = max(tally, key=tally.get) if tally else None
     ends = b.get("line_ends", [])[n_head:]
     breaks = label_breaks(lines, ends, b["bbox"][2]) if len(ends) == len(lines) else set()
-    # paragraphs: break before every line that opens with a run-in heading, and around talent labels
+    starts = b.get("line_starts", [])[n_head:]
+    if use_indents and len(starts) == len(lines):
+        breaks |= indent_breaks(lines, starts)
+    # paragraphs: break before every line that opens with a run-in heading or an indent, and around talent labels
     paras, cur, cur_head = [], [], None
     for i, ln in enumerate(lines):
         prev = lines[i - 1] if i else None
@@ -834,7 +852,8 @@ def drop_scrambled(text: str, right: str) -> str:
 
 
 def extract_book(job: dict) -> dict:
-    global keep_hyphens
+    global keep_hyphens, use_indents
+    use_indents = job.get("indents", False)
     keep_hyphens = job["slug"] in REAL_HYPHENS
     import fitz
     src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
@@ -913,7 +932,7 @@ def extract_book(job: dict) -> dict:
             for b in ordered:       # a drop cap alone on its line leaves an empty line behind
                 if b.get("lines") and any(not ln for ln in b["lines"]):
                     keep = [j for j, ln in enumerate(b["lines"]) if ln]
-                    for key in ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends"):
+                    for key in ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends", "line_starts"):
                         if key in b:
                             b[key] = [b[key][j] for j in keep]
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
@@ -977,6 +996,7 @@ def main() -> int:
     ap.add_argument("--only", nargs="*", help="restrict to these slugs")
     ap.add_argument("--overwrite", action="store_true")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--indent-breaks", action="store_true", help="also break paragraphs at first-line indents (see paragraph_breaks.py)")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
 
@@ -993,7 +1013,7 @@ def main() -> int:
             continue
         jobs.append({"src": str(args.collection_dir / r["path"]), "rel": r["path"], "slug": r["slug"],
                      "line": r["line"], "book_type": r["book_type"], "authority": r["authority"],
-                     "out_md": str(out_md), "out_stats": str(d / f"{r['slug']}-stats.json")})
+                     "indents": args.indent_breaks, "out_md": str(out_md), "out_stats": str(d / f"{r['slug']}-stats.json")})
     print(f"{len(jobs)} books to extract, {skipped} already done (use --overwrite to redo)", flush=True)
     failures = 0
     with concurrent.futures.ProcessPoolExecutor(args.workers) as ex:

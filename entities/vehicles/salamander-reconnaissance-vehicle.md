@@ -3,7 +3,7 @@ title: "Salamander Reconnaissance Vehicle"
 slug: salamander-reconnaissance-vehicle
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:

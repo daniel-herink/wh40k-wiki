@@ -3,7 +3,7 @@ title: "Dark Cabalist"
 slug: dark-cabalist
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, heretics-and-cultists, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Hostile Acquisitions, p. 126_
 
 ## Description
 
-This Rogue Psyker example is a cabal of cultists devoted to the Dark Gods. Their Origin is Faith Found Wanting, represented by skills such as Forbidden Lore, Ciphers (Occult), and Secret Tongue (Cult) as well as the Dark Soul talent. After Faith Found Wanting, Vendetta is selected and filled out with the [Tracking](../skills/tracking-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) skills in addition to the Peer (Underworld) talent, all showing the cabal’s desire to get revenge by successfully tracking their mark and securing allies to assist them. Each cabalist also carries a memento as a reminder of why it is that he hunts the Rogue Trader and his crew. Following Vendetta is the Paranoid Savant from Devices and Downfalls. The Light Sleeper and Paranoia talents fit well alongside some buffed up Investigation Skills such as Common Lore, Forbidden Lore, and Logic. Also, Telepathy and Divination are appropriate Psychic Disciplines due to their focus on information gain and transmission. Reputation is selected from the next row and thus their Fellowship is perhaps higher than one would normally expect from a cabalist and several Interaction based skills help them with social manoeuvrability. Finally, the psykers need a few skills, talents, powers, and equipment specifically appropriate to those who traffic with the warp.
+This Rogue Psyker example is a cabal of cultists devoted to the Dark Gods. Their Origin is Faith Found Wanting, represented by skills such as Forbidden Lore, Ciphers (Occult), and Secret Tongue (Cult) as well as the Dark Soul talent. After Faith Found Wanting, Vendetta is selected and filled out with the [Tracking](../skills/tracking-skill.md), [Shadowing](../skills/shadowing-skill.md), and [Silent Move](../skills/silent-move-skill.md) skills in addition to the Peer (Underworld) talent, all showing the cabal’s desire to get revenge by successfully tracking their mark and securing allies to assist them. Each cabalist also carries a memento as a reminder of why it is that he hunts the Rogue Trader and his crew. Following Vendetta is the Paranoid Savant from Devices and Downfalls.
+
+The Light Sleeper and Paranoia talents fit well alongside some buffed up Investigation Skills such as Common Lore, Forbidden Lore, and Logic. Also, Telepathy and Divination are appropriate Psychic Disciplines due to their focus on information gain and transmission. Reputation is selected from the next row and thus their Fellowship is perhaps higher than one would normally expect from a cabalist and several Interaction based skills help them with social manoeuvrability. Finally, the psykers need a few skills, talents, powers, and equipment specifically appropriate to those who traffic with the warp.
 
 _Source: RT Hostile Acquisitions, p. 126_

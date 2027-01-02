@@ -3,7 +3,7 @@ title: "Rune shield"
 slug: rune-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -22,7 +22,9 @@ sources:
 
 ### Black Crusade
 
-On rare occasions a Daemon may be ensnared within an object not intended to kill, such as a shield. Daemons trapped in this manner are driven mad as the very vessel they inhabit curtails their need to destroy. Every waking moment the Daemon within seeks to free itself, and if it does, the Daemon usually destroys its former home with a kind of vindictive cruelty reserved only for its most hated enemies. On rare occasions the shield is left behind—scarred black by the very fires of the Warp—and often some level of malice is retained, as if the Daemon’s caged fury is imprinted upon the shield. A rune shield provides +1AP to the body as well as the arm that it is attached to, plus additional points of AP equal to the Heretic’s Corruption Bonus (e.g., if the Heretic has a Corruption Bonus of 4, a runeshield provides +5AP).
+On rare occasions a Daemon may be ensnared within an object not intended to kill, such as a shield. Daemons trapped in this manner are driven mad as the very vessel they inhabit curtails their need to destroy. Every waking moment the Daemon within seeks to free itself, and if it does, the Daemon usually destroys its former home with a kind of vindictive cruelty reserved only for its most hated enemies. On rare occasions the shield is left behind—scarred black by the very fires of the Warp—and often some level of malice is retained, as if the Daemon’s caged fury is imprinted upon the shield.
+
+A rune shield provides +1AP to the body as well as the arm that it is attached to, plus additional points of AP equal to the Heretic’s Corruption Bonus (e.g., if the Heretic has a Corruption Bonus of 4, a runeshield provides +5AP).
 
 _Source: BC Tome of Blood, p. 40_
 

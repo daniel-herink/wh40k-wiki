@@ -3,7 +3,7 @@ title: "Dark Angels"
 slug: dark-angels
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -21,11 +21,21 @@ sources:
 
 ## Characters of the Chapter
 
-The Space Marines of the Dark Angels Chapter are cunning warriors who often rely on the precise application of overwhelming firepower to defeat their foes. Dark Angels Space Marines gain the following benefits: +5 Ballistic Skill, +5 Intelligence, and the Stoic Defence Solo Mode ability (see page 217).
+The Space Marines of the Dark Angels Chapter are cunning warriors who often rely on the precise application of overwhelming firepower to defeat their foes.
+
+Dark Angels Space Marines gain the following benefits: +5 Ballistic Skill, +5 Intelligence, and the Stoic Defence Solo Mode ability (see page 217).
 
 ## Demeanour: Sons of the Lion
 
-Sons of The Lion is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Dark Angels Chapter. Although only the upper echelons of the Chapter are aware of the awful truth of the Dark Angels’ past, even those newly recruited are possessed of a secretive, even introverted nature. The idea that outsiders are not to be trusted is drilled into the recruits from an early stage, and they are tested continuously to ensure their compliance until it becomes second nature. After all, a brother who cannot be entirely trusted to keep the Chapter’s secrets is unlikely to advance through its ranks. Although the Dark Angels have fought beside all of the branches of the Imperium’s vast military machine, they prefer to stand beside other Space Marines. Many, even brother Astartes, find the Dark Angels aloof and uncommunicative. The Dark Angels, for their part are impatient and unforgiving with strangers who pry into their affairs. In truth, those Dark Angels who are aware of the existence of the Fallen are ever watchful for any sign of their activity, and will abandon whatever mission they are about should they gain any clue that one is nearby. In theory, even a Dark Angel seconded to the Deathwatch could go “off mission” in this manner, although the annals of Watch Fortress Erioch do not relate any such incident taking place. The Dark Angels are also notoriously intolerant of non-humans and will often refuse to fight alongside armies that include abhuman warriors or alien races. They are highly suspicious of outsiders and often appear unreasonably aloof and intransigent. Indeed, there have been a number of occasions where Dark Angels have withdrawn suddenly and with no explanation from a warzone when confronted by an Inquisitor or missionary. Despite such incidents, many Dark Angels have served with distinction and honour in the Deathwatch. Their taciturn nature and stubborn refusal to accept anything other than total victory over their foes has served the Deathwatch well, and several noted Watch Commanders are drawn from the Chapter. These keep in close contact with one another, coordinating the efforts of the Deathwatch across entire sectors of the Imperium.
+Sons of The Lion is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Dark Angels Chapter.
+
+Although only the upper echelons of the Chapter are aware of the awful truth of the Dark Angels’ past, even those newly recruited are possessed of a secretive, even introverted nature. The idea that outsiders are not to be trusted is drilled into the recruits from an early stage, and they are tested continuously to ensure their compliance until it becomes second nature. After all, a brother who cannot be entirely trusted to keep the Chapter’s secrets is unlikely to advance through its ranks.
+
+Although the Dark Angels have fought beside all of the branches of the Imperium’s vast military machine, they prefer to stand beside other Space Marines. Many, even brother Astartes, find the Dark Angels aloof and uncommunicative. The Dark Angels, for their part are impatient and unforgiving with strangers who pry into their affairs. In truth, those Dark Angels who are aware of the existence of the Fallen are ever watchful for any sign of their activity, and will abandon whatever mission they are about should they gain any clue that one is nearby. In theory, even a Dark Angel seconded to the Deathwatch could go “off mission” in this manner, although the annals of Watch Fortress Erioch do not relate any such incident taking place.
+
+The Dark Angels are also notoriously intolerant of non-humans and will often refuse to fight alongside armies that include abhuman warriors or alien races. They are highly suspicious of outsiders and often appear unreasonably aloof and intransigent. Indeed, there have been a number of occasions where Dark Angels have withdrawn suddenly and with no explanation from a warzone when confronted by an Inquisitor or missionary.
+
+Despite such incidents, many Dark Angels have served with distinction and honour in the Deathwatch. Their taciturn nature and stubborn refusal to accept anything other than total victory over their foes has served the Deathwatch well, and several noted Watch Commanders are drawn from the Chapter. These keep in close contact with one another, coordinating the efforts of the Deathwatch across entire sectors of the Imperium.
 
 ## Combat Doctrine
 
@@ -73,7 +83,9 @@ _Source: DW First Founding, p. 53_
 
 How Oaths work is described under [Oath-Taking](../rules/missions.md#oath-taking-dw).
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Dark Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Dark Angels do not suffer those who stand against Mankind, or those who rebel or betray. Many are the litanies of retribution and declarations of hatred intoned upon the eve of battle by the Dark Angels, but all have a singular purpose—to incite the servants of the Emperor to wrath and retribution. A Dark Angel enacts vengeance not only for the acts already committed against Mankind, but is also vigilant for all those misdeeds yet to come, and by swearing this oath, exhorts his allies to do likewise.
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Dark Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook.
+
+The Dark Angels do not suffer those who stand against Mankind, or those who rebel or betray. Many are the litanies of retribution and declarations of hatred intoned upon the eve of battle by the Dark Angels, but all have a singular purpose—to incite the servants of the Emperor to wrath and retribution. A Dark Angel enacts vengeance not only for the acts already committed against Mankind, but is also vigilant for all those misdeeds yet to come, and by swearing this oath, exhorts his allies to do likewise.
 
 **Prerequisite:** Any Battle-Brother of the Dark Angels Chapter.
 

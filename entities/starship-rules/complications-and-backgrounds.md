@@ -3,7 +3,7 @@ title: "Complications and Backgrounds"
 slug: complications-and-backgrounds
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -20,7 +20,13 @@ sources:
 
 ### Complications
 
-All voidships have a story. Many are thousands of years old, and some were laid down while the Emperor led humanity on the Great Crusade. In that time they have watched the millennia of history come and go, seen the tides of war ebb and flow, experienced hundreds of captains, thousands of crew. Due to this, a ship is more than a collection of tech-systems and armour plating. Any veteran voidsman knows a ship has its quirks and vagaries. Some vessels leap eagerly at the first hint of battle, their drives burning hot and their auger arrays probing eagerly. Others falter at danger, their systems shorting and sputtering until the vessel turns tail and flees. Some ships are solid and dependable, their systems lasting long beyond their date of operations. Others play tricks on their crew, phantom returns ghosting the auspex displays and strange sounds whisper on the internal vox. A good voidsman knows the personality of his ship, and treats it like another member of the crew. In game, these are represented by the ship’s Complications. Complications have benefits and detriments that make a ship unique. There are two different types of Complications. Past Histories offer details about the ship’s construction or salvage, and the issues that may arise from its past. Machine Spirit Oddities describe the strange personality quirks the ship’s machine spirit has picked up over the millennia. While not “alive” or even self-aware, anyone who has been aboard a starship will swear that they have desires and fears, and perform some tasks more willingly than others. Before creating a ship, the ship’s captain should roll once on each chart to determine which Complications his ship suffers from, and note each down on his ship’s sheet.
+All voidships have a story. Many are thousands of years old, and some were laid down while the Emperor led humanity on the Great Crusade. In that time they have watched the millennia of history come and go, seen the tides of war ebb and flow, experienced hundreds of captains, thousands of crew.
+
+Due to this, a ship is more than a collection of tech-systems and armour plating. Any veteran voidsman knows a ship has its quirks and vagaries. Some vessels leap eagerly at the first hint of battle, their drives burning hot and their auger arrays probing eagerly. Others falter at danger, their systems shorting and sputtering until the vessel turns tail and flees. Some ships are solid and dependable, their systems lasting long beyond their date of operations. Others play tricks on their crew, phantom returns ghosting the auspex displays and strange sounds whisper on the internal vox. A good voidsman knows the personality of his ship, and treats it like another member of the crew.
+
+In game, these are represented by the ship’s Complications. Complications have benefits and detriments that make a ship unique. There are two different types of Complications. Past Histories offer details about the ship’s construction or salvage, and the issues that may arise from its past. Machine Spirit Oddities describe the strange personality quirks the ship’s machine spirit has picked up over the millennia. While not “alive” or even self-aware, anyone who has been aboard a starship will swear that they have desires and fears, and perform some tasks more willingly than others.
+
+Before creating a ship, the ship’s captain should roll once on each chart to determine which Complications his ship suffers from, and note each down on his ship’s sheet.
 
 **Table 8–1: Machine Spirit Oddities**
 

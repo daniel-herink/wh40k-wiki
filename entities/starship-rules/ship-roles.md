@@ -3,7 +3,7 @@ title: "Ship Roles"
 slug: ship-roles
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -36,7 +36,9 @@ It is important to note, Ship Roles should not automatically be used to determin
 
 #### Why Roles?
 
-Separating Roles from Careers allows a bit more freedom in concept, so that a given Career doesn’t automatically lock a character into only one role on board the Rogue Trader’s vessel—although some careers, particularly the Rogue Trader, Navigator, and Astropath Transcendent, are limited in the Roles they can occupy. Additionally, Careers from the DARK HERESY game can fit into Roles in a ROGUE TRADER game with little difficulty. Roles are entirely optional; if a character chooses not to fill a Role on the ship, that Role should be taken by an NPC under the Game Master’s control if and when it becomes needed. Whether or not to flesh out a Role’s subordinates with personalities and motivations is up the Game Master and Explorers to discuss: how much of a focus on the Rogue Trader’s crew and internal machinations do they want in the game?
+Separating Roles from Careers allows a bit more freedom in concept, so that a given Career doesn’t automatically lock a character into only one role on board the Rogue Trader’s vessel—although some careers, particularly the Rogue Trader, Navigator, and Astropath Transcendent, are limited in the Roles they can occupy. Additionally, Careers from the DARK HERESY game can fit into Roles in a ROGUE TRADER game with little difficulty.
+
+Roles are entirely optional; if a character chooses not to fill a Role on the ship, that Role should be taken by an NPC under the Game Master’s control if and when it becomes needed. Whether or not to flesh out a Role’s subordinates with personalities and motivations is up the Game Master and Explorers to discuss: how much of a focus on the Rogue Trader’s crew and internal machinations do they want in the game?
 
 ### Rank One
 

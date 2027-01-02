@@ -3,7 +3,7 @@ title: "Territories and Landmarks"
 slug: territories-and-landmarks
 type: rules
 created: 2026-12-27
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, world-generator, line-rt]
 sources:
@@ -19,11 +19,17 @@ sources:
 
 ## Environments
 
-Planets can appear deceptively uniform from the bridge of an orbiting voidship, dwarfed as they are by the vastness of the surrounding expanse of the void. Upon descent to the surface, such illusions are invariably quashed. What seemed like faint details from on high resolve themselves into high mountains and glittering seas, as impressive as any view from space. Even the most jaded Rogue Traders can be awed by the newly discovered features of an unexplored planet, and the sights that have never before known the gaze of Mankind. Not all the sights of a planet are breathtaking natural wonders, and it is generally assumed that the majority of a planet’s surface is taken up by terrain elements typical to the planet’s defining traits. For many worlds, this means a barren, stony plain, perhaps covered in frost or searing sands, as appropriate to the climate. Habitable worlds generally have more variation, but in general, it can be assumed that there are tropical regions at the equator, and arctic areas near the poles, and a variety of different biomes between these two extremes. The more noteworthy or defining features of a Planet’s Environments are divided into Territories, the major terrain types, and Landmarks, specific, unique terrain features particular to certain locations (see page 32).
+Planets can appear deceptively uniform from the bridge of an orbiting voidship, dwarfed as they are by the vastness of the surrounding expanse of the void. Upon descent to the surface, such illusions are invariably quashed. What seemed like faint details from on high resolve themselves into high mountains and glittering seas, as impressive as any view from space. Even the most jaded Rogue Traders can be awed by the newly discovered features of an unexplored planet, and the sights that have never before known the gaze of Mankind.
+
+Not all the sights of a planet are breathtaking natural wonders, and it is generally assumed that the majority of a planet’s surface is taken up by terrain elements typical to the planet’s defining traits. For many worlds, this means a barren, stony plain, perhaps covered in frost or searing sands, as appropriate to the climate. Habitable worlds generally have more variation, but in general, it can be assumed that there are tropical regions at the equator, and arctic areas near the poles, and a variety of different biomes between these two extremes.
+
+The more noteworthy or defining features of a Planet’s Environments are divided into Territories, the major terrain types, and Landmarks, specific, unique terrain features particular to certain locations (see page 32).
 
 ### Territories
 
-The landscapes of undiscovered worlds can be rife with exotic features, and even the seemingly familiar can hide bizarre secrets. It is the privilege and the duty of a Rogue Trader to set foot upon these worlds, to chart their hidden wilds, and to bring them to heel, in the name of the Emperor. This task inevitably leads Rogue Traders though lands undreamed of within the boundaries of the Imperium, and through great danger, to incredible reward. These exotic lands are referred to as Territories, defined in terms of their Base Terrain and certain Territory Traits. They are most common on worlds with an active ecosystem shaping the land, and many types of Territories can only be found on such worlds. The number of Territories generated for a given Planet is based on its Body and Habitability. For each Planet, roll 1d5 and then consult the modifiers on [Table 1–13](#territories): Number of Territories to determine the appropriate number of Territories By default, Planets without a Habitability result of Limited Ecosystem or Verdant do not generate Territories randomly, although they can include one or more appropriately selected examples, at the GM’s discretion. To generate specific Territories, roll on [Table 1–14](#base-terrain): Base Terrain, and then roll 1d5–2 (to a minimum of 1) times on the appropriate section of [Table 1–15](#territory-traits): Territory Traits (see page 26), applying all results.
+The landscapes of undiscovered worlds can be rife with exotic features, and even the seemingly familiar can hide bizarre secrets. It is the privilege and the duty of a Rogue Trader to set foot upon these worlds, to chart their hidden wilds, and to bring them to heel, in the name of the Emperor. This task inevitably leads Rogue Traders though lands undreamed of within the boundaries of the Imperium, and through great danger, to incredible reward.
+
+These exotic lands are referred to as Territories, defined in terms of their Base Terrain and certain Territory Traits. They are most common on worlds with an active ecosystem shaping the land, and many types of Territories can only be found on such worlds. The number of Territories generated for a given Planet is based on its Body and Habitability. For each Planet, roll 1d5 and then consult the modifiers on [Table 1–13](#territories): Number of Territories to determine the appropriate number of Territories By default, Planets without a Habitability result of Limited Ecosystem or Verdant do not generate Territories randomly, although they can include one or more appropriately selected examples, at the GM’s discretion. To generate specific Territories, roll on [Table 1–14](#base-terrain): Base Terrain, and then roll 1d5–2 (to a minimum of 1) times on the appropriate section of [Table 1–15](#territory-traits): Territory Traits (see page 26), applying all results.
 
 While Territories define the general areas that cover the surface of a Planet, Encounter Sites (see page 58) are designed to give the Game Master more information about the specific sites of interest that define a Planet. Encounter Sites are usually found within Territories, and so Game Masters might wish to apply the important effects of Territory Traits to any Encounter Sites that the Explorers choose to visit within a particular Territory.
 
@@ -58,7 +64,9 @@ A Forest is primarily defined by an abundance of large-scale flora, although the
 
 #### Mountain Range
 
-The serried peaks of a Mountain Range are a presence as impressive in their sum as any single towering peak. Though they are not individually as large as Mountain Landmarks, the individual elements of a mountain range are nonetheless quite impressive, in most cases. Sometimes a range is found that trades frost-capped peaks for volcanic fissures, making for a Territory more perilous than most. Mountain Ranges grant Explorers who can see them a +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests when they can be used as a point of reference, in the same manner as Landmarks.
+The serried peaks of a Mountain Range are a presence as impressive in their sum as any single towering peak. Though they are not individually as large as Mountain Landmarks, the individual elements of a mountain range are nonetheless quite impressive, in most cases. Sometimes a range is found that trades frost-capped peaks for volcanic fissures, making for a Territory more perilous than most.
+
+Mountain Ranges grant Explorers who can see them a +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests when they can be used as a point of reference, in the same manner as Landmarks.
 
 #### Plains
 
@@ -70,7 +78,9 @@ In a galaxy where there might not be enough water to fill a Grox trough in a who
 
 #### Wasteland
 
-A Wasteland can be a frozen tundra or a scorching ocean of sand dunes, or many other things in between. In all cases, these lands are defined by being inimical to life. They are not merely full of danger, as a Swamp or predatorhaunted Forest might be, but are dangers in themselves. Not even the native flora or fauna can easily live in a Wasteland, where water is scarce, and the very air can be cruel. Wastelands are frequently found in regions of extreme heat or cold. At the GM’s discretion, a Wasteland can have an additional instance of the Extreme Temperature Territory Trait, in addition to whatever it generates randomly.
+A Wasteland can be a frozen tundra or a scorching ocean of sand dunes, or many other things in between. In all cases, these lands are defined by being inimical to life. They are not merely full of danger, as a Swamp or predatorhaunted Forest might be, but are dangers in themselves. Not even the native flora or fauna can easily live in a Wasteland, where water is scarce, and the very air can be cruel.
+
+Wastelands are frequently found in regions of extreme heat or cold. At the GM’s discretion, a Wasteland can have an additional instance of the Extreme Temperature Territory Trait, in addition to whatever it generates randomly.
 
 ### Territory Traits
 
@@ -174,7 +184,9 @@ Most of the peaks in this Mountain Range are dwarfed by a single larger example,
 
 #### Notable Species
 
-One of the Planet’s more noteworthy native species is found only in this Territory. Generate a new species for this purpose, using the rules presented below. In some cases, this Trait can indicate the presence of an unusual, local variation of a more widespread species. Such examples tend to be dramatically different from other specimens in colouration, temperament, or physique, and might have special adaptations to better exploit the Territory in which they live. These changes can be more pronounced than regional variation might otherwise provide. At the GM’s discretion, this species could be the source of one of the Planet’s Organic Compound Resources.
+One of the Planet’s more noteworthy native species is found only in this Territory. Generate a new species for this purpose, using the rules presented below. In some cases, this Trait can indicate the presence of an unusual, local variation of a more widespread species. Such examples tend to be dramatically different from other specimens in colouration, temperament, or physique, and might have special adaptations to better exploit the Territory in which they live. These changes can be more pronounced than regional variation might otherwise provide.
+
+At the GM’s discretion, this species could be the source of one of the Planet’s Organic Compound Resources.
 
 #### Ruined
 
@@ -198,7 +210,11 @@ The marshy pools here are not merely foul, but very nearly cauldrons of plague. 
 
 ### Landmarks
 
-All worlds have unique Landmarks, shaped by local conditions. The defining trait shared by all such features is a titanic presence that dominates the local landscape, but they can be found in an incredible variety of forms. A Landmark can as easily be a whirlpool or reef within the ocean as a mountain range stretching across the land, and could even be a persistent weather pattern of particular strength. Landmarks are defined as belonging to one of two categories. General Landmarks can be found on any sort of Planet, and are usually geological in origin. Exceptional Landmarks are formed from conditions not present on every Planet, and can only be found on Planets where those conditions reign. At the GM’s discretion, a variant on some Exceptional Landmarks could be found on a Planet that could not normally support it, provided the variation is appropriate to the new context. Landmarks exist within a Planet’s given Territories. Regardless of the specific nature of a Landmark, it grants Explorers who can see or otherwise locate it a +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests. The number of Landmarks in a Territory are determined by the Body of the Planet. A Small Planet has 1d5 Landmarks per Territory, a Large Planet has 1d5+2 Landmarks per Territory, and a Vast Planet has 1d5+3 Landmarks per Territory. For each one, roll on [Table 1–23](#landmarks): Landmarks, re-rolling results of Exceptional Landmark if none are valid. The Landmarks listed here other than Perpetual Storm are usually not present on Gas Giants.
+All worlds have unique Landmarks, shaped by local conditions. The defining trait shared by all such features is a titanic presence that dominates the local landscape, but they can be found in an incredible variety of forms. A Landmark can as easily be a whirlpool or reef within the ocean as a mountain range stretching across the land, and could even be a persistent weather pattern of particular strength.
+
+Landmarks are defined as belonging to one of two categories. General Landmarks can be found on any sort of Planet, and are usually geological in origin. Exceptional Landmarks are formed from conditions not present on every Planet, and can only be found on Planets where those conditions reign. At the GM’s discretion, a variant on some Exceptional Landmarks could be found on a Planet that could not normally support it, provided the variation is appropriate to the new context. Landmarks exist within a Planet’s given Territories. Regardless of the specific nature of a Landmark, it grants Explorers who can see or otherwise locate it a +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests.
+
+The number of Landmarks in a Territory are determined by the Body of the Planet. A Small Planet has 1d5 Landmarks per Territory, a Large Planet has 1d5+2 Landmarks per Territory, and a Vast Planet has 1d5+3 Landmarks per Territory. For each one, roll on [Table 1–23](#landmarks): Landmarks, re-rolling results of Exceptional Landmark if none are valid. The Landmarks listed here other than Perpetual Storm are usually not present on Gas Giants.
 
 **Table 1–23: Landmarks**
 
@@ -217,7 +233,9 @@ Canyon Landmarks usually take the form of a vast trench, carved into the soil or
 
 #### Cave Network (General)
 
-Extensive ranges of tunnels and caves can be found beneath the surface of many worlds. Systems of this sort that also connect to the lands above can represent an unusual form of Landmark. In some cases, a single cavern of immense proportions can be a Landmark instead, but it is rare for a natural cavern to remain stable at such a size. Landmarks of this sort cannot normally be used as a reference point for [Navigation](../skills/navigation-skill.md) (Surface) Tests. At the GM’s discretion, it might be possible for Explorers to follow their course with a scanner or similar technology, and gain the navigational benefits through the device.
+Extensive ranges of tunnels and caves can be found beneath the surface of many worlds. Systems of this sort that also connect to the lands above can represent an unusual form of Landmark. In some cases, a single cavern of immense proportions can be a Landmark instead, but it is rare for a natural cavern to remain stable at such a size.
+
+Landmarks of this sort cannot normally be used as a reference point for [Navigation](../skills/navigation-skill.md) (Surface) Tests. At the GM’s discretion, it might be possible for Explorers to follow their course with a scanner or similar technology, and gain the navigational benefits through the device.
 
 #### Crater (General)
 
@@ -225,15 +243,21 @@ In most cases, a Crater Landmark represents the impact point of an object origin
 
 #### Glacier (Exceptional)
 
-These Landmarks are often found on ice worlds, or near the polar regions of worlds with an abundant supply of water. These huge, frozen mountains are usually formed of ice, although the range of substances that they could contain is greatly expanded on the coldest worlds. Glaciers are only found on Planets with a Climate result of Ice World, or a Habitability result of Trapped Water or higher.
+These Landmarks are often found on ice worlds, or near the polar regions of worlds with an abundant supply of water. These huge, frozen mountains are usually formed of ice, although the range of substances that they could contain is greatly expanded on the coldest worlds.
+
+Glaciers are only found on Planets with a Climate result of Ice World, or a Habitability result of Trapped Water or higher.
 
 #### Inland Sea (Exceptional)
 
-The lakes of some worlds are so big as to stretch the definition of the word, demanding a more appropriate term to describe their expansiveness. Such features are common on worlds with an undivided landmass, although they can potentially be found wherever there is a continent large enough to surround one. Any sufficiently large, land-locked body of water can be an Inland Sea Landmark. Inland Seas are normally only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. At the GM’s discretion, a frozen version can be found on Planets with a Habitability result of Trapped Water. The Landmark also represents phenomena like reservoirs of fluid chemicals such as quicksilver, which can be found on a Planet without any water.
+The lakes of some worlds are so big as to stretch the definition of the word, demanding a more appropriate term to describe their expansiveness. Such features are common on worlds with an undivided landmass, although they can potentially be found wherever there is a continent large enough to surround one. Any sufficiently large, land-locked body of water can be an Inland Sea Landmark.
+
+Inland Seas are normally only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. At the GM’s discretion, a frozen version can be found on Planets with a Habitability result of Trapped Water. The Landmark also represents phenomena like reservoirs of fluid chemicals such as quicksilver, which can be found on a Planet without any water.
 
 #### Mountain (General)
 
-Whether solitary or part of an extended range, Mountain Landmarks are among the most impressive sights on any world that features them. These towering peaks can extend to twenty kilometres in height, or more. More than one Rogue Trader has set the seat of their authority on a colonised world, atop the highest mountain that could be found. Such fortresses offer unparalleled protection from ground attack, as well as making excellent locations for surface-based defence lasers and similar weapons. The awe-inspiring view can prove a valuable reminder of the Rogue Trader’s power to visitors, as well. The vast size and rigid definition of Mountain Landmarks makes them the ideal visual cue. Using Mountains to as reference grants an additional +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests..
+Whether solitary or part of an extended range, Mountain Landmarks are among the most impressive sights on any world that features them. These towering peaks can extend to twenty kilometres in height, or more. More than one Rogue Trader has set the seat of their authority on a colonised world, atop the highest mountain that could be found. Such fortresses offer unparalleled protection from ground attack, as well as making excellent locations for surface-based defence lasers and similar weapons. The awe-inspiring view can prove a valuable reminder of the Rogue Trader’s power to visitors, as well.
+
+The vast size and rigid definition of Mountain Landmarks makes them the ideal visual cue. Using Mountains to as reference grants an additional +10 bonus to [Navigate](../skills/navigate-skill.md) (Surface) Tests..
 
 #### Perpetual Storm (Exceptional)
 
@@ -243,7 +267,9 @@ Unusual atmospheric conditions can result in persistent or even wholly stable we
 
 #### Reef (Exceptional)
 
-Oceanic reefs are typically too limited in size or spread to qualify as a Landmark, but some worlds house notable exceptions. In some cases, these vast formations are created by thousands of generations of native aquatic life, while others represent eroded tracts of coastline, or even sunken continents. Reefs are often spread out over a wider area than other Landmarks, making up what they lack in height through an impressive amount of coverage. Reefs can only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. At the GM’s discretion, the remnants of a Reef can be found on a Planet without water, indicating the presence of ancient oceans on a Planet where they no longer exist. The largest of these extinct reefs provide an additional Navigation bonus, in the same manner as a Mountain.
+Oceanic reefs are typically too limited in size or spread to qualify as a Landmark, but some worlds house notable exceptions. In some cases, these vast formations are created by thousands of generations of native aquatic life, while others represent eroded tracts of coastline, or even sunken continents. Reefs are often spread out over a wider area than other Landmarks, making up what they lack in height through an impressive amount of coverage.
+
+Reefs can only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. At the GM’s discretion, the remnants of a Reef can be found on a Planet without water, indicating the presence of ancient oceans on a Planet where they no longer exist. The largest of these extinct reefs provide an additional Navigation bonus, in the same manner as a Mountain.
 
 #### Volcano (General)
 
@@ -251,6 +277,8 @@ Volcanoes can take a wide variety of forms, varying in size and shape based on t
 
 #### Whirlpool (Exceptional)
 
-Certain tidal forces can create a vortex in the oceans of a world that churns and seethes without end. They are usually lethal to any efforts at nautical travel in its vicinity, but even the land is not be wholly safe from its influence. Whirlpools that lie near a shoreline sometimes exacerbate issues with local tectonics, causing tremors or earthquakes, and eventually tearing the entire coast apart. Whirlpools can only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. In addition, they are rarely found on Planets without at least two Orbital Features influencing the tides.
+Certain tidal forces can create a vortex in the oceans of a world that churns and seethes without end. They are usually lethal to any efforts at nautical travel in its vicinity, but even the land is not be wholly safe from its influence. Whirlpools that lie near a shoreline sometimes exacerbate issues with local tectonics, causing tremors or earthquakes, and eventually tearing the entire coast apart.
+
+Whirlpools can only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. In addition, they are rarely found on Planets without at least two Orbital Features influencing the tides.
 
 _Source: RT Stars of Inequity, p. 25–34_

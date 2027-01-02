@@ -3,7 +3,7 @@ title: "Eldar Biting Blade"
 slug: eldar-biting-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -28,7 +28,9 @@ class: ["Melee"]
 
 ### Rogue Trader – Hostile Acquisitions
 
-Reminiscent of the massive eviscerators used by zealots within the Imperium, Biting Blades are long-bladed, two-handed chainswords. However, where eviscerators are heavy, noisy machines, Biting Blades are slender and quiet, but no less deadly for their relatively light weight. Wielded properly, the razorsharp teeth can tear through flesh and bone with horrific speed, and a skilled warrior can cleave a man in two without difficulty. For every two degrees of success scored when rolling to hit with a Biting Blade, the weapons’ deals 2 additional damage.
+Reminiscent of the massive eviscerators used by zealots within the Imperium, Biting Blades are long-bladed, two-handed chainswords. However, where eviscerators are heavy, noisy machines, Biting Blades are slender and quiet, but no less deadly for their relatively light weight. Wielded properly, the razorsharp teeth can tear through flesh and bone with horrific speed, and a skilled warrior can cleave a man in two without difficulty.
+
+For every two degrees of success scored when rolling to hit with a Biting Blade, the weapons’ deals 2 additional damage.
 
 _Source: RT Hostile Acquisitions, p. 56_
 

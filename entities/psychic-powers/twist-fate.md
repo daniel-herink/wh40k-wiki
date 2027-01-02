@@ -3,7 +3,7 @@ title: "Twist Fate"
 slug: twist-fate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dw]
 tags: [psychic-power, eldar-voidsinger, line-dw]
 sources:
@@ -28,6 +28,8 @@ Discipline: [Eldar Voidsinger](../psychic-disciplines/eldar-voidsinger.md)
 
 ### Deathwatch
 
-The Voidsinger has long practiced plucking the the strands of destiny to change her own fate, and her powers have grown inestimable as her own doom approaches. When the Voidsinger is targeted by an attack or harmful Psychic Power, she may use Twist Fate as a Reaction. If she wins the Opposed Test against her attacker, she may choose a new target for the attack within PR metres.
+The Voidsinger has long practiced plucking the the strands of destiny to change her own fate, and her powers have grown inestimable as her own doom approaches.
+
+When the Voidsinger is targeted by an attack or harmful Psychic Power, she may use Twist Fate as a Reaction. If she wins the Opposed Test against her attacker, she may choose a new target for the attack within PR metres.
 
 _Source: DW The Outer Reach, p. 60_

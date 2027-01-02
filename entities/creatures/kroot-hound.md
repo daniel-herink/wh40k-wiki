@@ -3,7 +3,7 @@ title: "Kroot Hound"
 slug: kroot-hound
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, bc, ow]
 tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
@@ -65,7 +65,13 @@ _Source: DW Mark of the Xenos, p. 29_
 
 –Scout Captain Khorvah, Volg 91st Light Infantry
 
-As the name suggests, Kroot Hounds are dog-like creatures of the Kroot genus, evolved to a standstill as savage and agile attack beasts. Kroot Hounds are highly intelligent in a bestial sort of way, and well able to understand the instructions of their handlers. They are also highly temperamental, and prone to attacking their keepers should they get the opportunity. Those Kroot tasked with keeping the Kroot Hounds in line are often covered in scars, but they develop a close bond with their charges over time and act as one in the field. The beasts are the size of a large dog, with a series of sensory ganglia running along their spine with which they are able to detect the presence of enemies and prey even within very dense terrain. They are wiry of frame, yet just like the Kroot themselves, possessed of a toughness that belies their apparent fragility. Facially, Kroot Hounds are ugly beasts, and they share the underbite beak of the Carnivores. Kroot Hounds serve many functions within Kroot society. They serve as watch-beasts in Kroot settlements, both the permanent ones on Pech and the other Kroot worlds, as well as the temporary encampments that spring up wherever the Kroot travel. In this role, they are able to detect the approach of even the stealthiest foe, through a combination of sensory input gathered by the ganglia along their backs. Should any creature other than one of the Kroot genus approach, the Kroot Hounds emit a fearful shrieking and snarling sufficient to deter most infiltrators from pressing on. When accompanied by a handler, the Kroot Hounds can be trained to emit low sounds that do not alert the intruder to discovery, allowing the Kroot to set up and spring an ambush on their foolhardy foe, who soon after is likely to become the Kroot’s next meal. Kroot Hounds are often used to patrol the area around a Kroot camp. If there are no Tau around, the Kroot sometimes set the hounds free in the knowledge that they will hunt as a pack as they do in the forests of Pech, ambushing any they encounter and bringing them down with ruthless efficiency. If there are Tau or other allies in the vicinity, the pack is accompanied by one or more Kroot handlers in order to avoid any unpleasant incidents.
+As the name suggests, Kroot Hounds are dog-like creatures of the Kroot genus, evolved to a standstill as savage and agile attack beasts. Kroot Hounds are highly intelligent in a bestial sort of way, and well able to understand the instructions of their handlers. They are also highly temperamental, and prone to attacking their keepers should they get the opportunity. Those Kroot tasked with keeping the Kroot Hounds in line are often covered in scars, but they develop a close bond with their charges over time and act as one in the field.
+
+The beasts are the size of a large dog, with a series of sensory ganglia running along their spine with which they are able to detect the presence of enemies and prey even within very dense terrain. They are wiry of frame, yet just like the Kroot themselves, possessed of a toughness that belies their apparent fragility. Facially, Kroot Hounds are ugly beasts, and they share the underbite beak of the Carnivores.
+
+Kroot Hounds serve many functions within Kroot society. They serve as watch-beasts in Kroot settlements, both the permanent ones on Pech and the other Kroot worlds, as well as the temporary encampments that spring up wherever the Kroot travel. In this role, they are able to detect the approach of even the stealthiest foe, through a combination of sensory input gathered by the ganglia along their backs. Should any creature other than one of the Kroot genus approach, the Kroot Hounds emit a fearful shrieking and snarling sufficient to deter most infiltrators from pressing on. When accompanied by a handler, the Kroot Hounds can be trained to emit low sounds that do not alert the intruder to discovery, allowing the Kroot to set up and spring an ambush on their foolhardy foe, who soon after is likely to become the Kroot’s next meal.
+
+Kroot Hounds are often used to patrol the area around a Kroot camp. If there are no Tau around, the Kroot sometimes set the hounds free in the knowledge that they will hunt as a pack as they do in the forests of Pech, ambushing any they encounter and bringing them down with ruthless efficiency. If there are Tau or other allies in the vicinity, the pack is accompanied by one or more Kroot handlers in order to avoid any unpleasant incidents.
 
 #### Adventure Seed
 
@@ -141,7 +147,9 @@ _Source: BC Tome of Blood, p. 79_
 
 ### Description
 
-Slender, swift, and deadly, this divergent species has earned its place in Kroot society as trackers and hunting beasts almost without peer. They resemble quadrupedal Kroot warriors, but have longer and narrower heads, with a more pronounced beak and extended nasal cavity granting the hound a prodigious sense of smell. Their clawed legs have developed long, knifelike claws for ripping at a downed foe. Kroot Hounds possess simple minds, little higher than most primitive beasts of the swamp. They are an evolutionary dead end, however, devolved to a state that no Shaper can breed back to sentience. They are capable of learning simple commands and fighting with basic tactics to best aid hunting parties. It is a rare warband that ventures into the swamps without several of these skilled killers leading the chase.
+Slender, swift, and deadly, this divergent species has earned its place in Kroot society as trackers and hunting beasts almost without peer. They resemble quadrupedal Kroot warriors, but have longer and narrower heads, with a more pronounced beak and extended nasal cavity granting the hound a prodigious sense of smell. Their clawed legs have developed long, knifelike claws for ripping at a downed foe.
+
+Kroot Hounds possess simple minds, little higher than most primitive beasts of the swamp. They are an evolutionary dead end, however, devolved to a state that no Shaper can breed back to sentience. They are capable of learning simple commands and fighting with basic tactics to best aid hunting parties. It is a rare warband that ventures into the swamps without several of these skilled killers leading the chase.
 
 _Source: BC Tome of Blood, p. 79–80_
 

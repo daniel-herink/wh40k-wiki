@@ -3,7 +3,7 @@ title: "Right Gear for the Job"
 slug: right-gear-for-the-job-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -32,7 +32,9 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 Tactical Marines are the backbone of every Chapter. Making up the bulk of the troops and well-versed in all forms of combat, Tactical Marines ensure that where firepower is needed, they are there. Traditionally armed with bolters, grenades, and combat knives, these warriors hold the battle lines strong and make sure that the specialists can focus on their targets.
 
-Where the Tactical Marines in most Chapters provide backup for the specialists in their team, Deathwatch Tactical Marines are often given specialised gear to augment their utilitarian role. Many of the bolters in the Deathwatch are fitted with fire selectors with ammunition geared for specific threats or occasionally specialised scopes. As a Tactical Marine in your Chapter, you have found a talent with a specific weapon or piece of wargear.
+Where the Tactical Marines in most Chapters provide backup for the specialists in their team, Deathwatch Tactical Marines are often given specialised gear to augment their utilitarian role. Many of the bolters in the Deathwatch are fitted with fire selectors with ammunition geared for specific threats or occasionally specialised scopes.
+
+As a Tactical Marine in your Chapter, you have found a talent with a specific weapon or piece of wargear.
 
 _Source: DW Rites of Battle, p. 86_
 

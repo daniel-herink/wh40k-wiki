@@ -3,7 +3,7 @@ title: "Suggestion"
 slug: suggestion
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [psychic-power, minor-psychic-powers, line-dh1, line-dh2]
 sources:
@@ -31,7 +31,13 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You introduce a single telepathic suggestion into a target’s psyche, making him more open to a line of thought, experience a brief sensation, lend credence to what you are saying, or momentarily experience an emotional state of your choosing. The psyker and the target make Opposed Willpower Tests. If the psyker wins the contest of wills, he can introduce a suggestion into the target’s mind. This in not true mind control in the sense of the Compulsion power, but rather a subtle manipulation of the victim’s perception and attitudes. You could, for example, convince a target that he likes you, that he is hungry, that he’s seen your identity card, or that what you say is likely to be true, or create a sudden feeling that there is a scorpion crawling up a guard’s back. You could not, however, get him to perform specific actions that are entirely out of character, believe things that are utterly implausible, change his fundamental beliefs, or harm himself. Special: This power is best used in conjunction with an Interaction Skill (e.g., striking fear into the heart of an informer who you are questioning, or charming the clerk into believing that he really has met you before in his master’s company, etc.). You gain a +20 bonus for using an Interaction Skill in this way.
+You introduce a single telepathic suggestion into a target’s psyche, making him more open to a line of thought, experience a brief sensation, lend credence to what you are saying, or momentarily experience an emotional state of your choosing.
+
+The psyker and the target make Opposed Willpower Tests. If the psyker wins the contest of wills, he can introduce a suggestion into the target’s mind.
+
+This in not true mind control in the sense of the Compulsion power, but rather a subtle manipulation of the victim’s perception and attitudes. You could, for example, convince a target that he likes you, that he is hungry, that he’s seen your identity card, or that what you say is likely to be true, or create a sudden feeling that there is a scorpion crawling up a guard’s back. You could not, however, get him to perform specific actions that are entirely out of character, believe things that are utterly implausible, change his fundamental beliefs, or harm himself.
+
+Special: This power is best used in conjunction with an Interaction Skill (e.g., striking fear into the heart of an informer who you are questioning, or charming the clerk into believing that he really has met you before in his master’s company, etc.). You gain a +20 bonus for using an Interaction Skill in this way.
 
 _Source: DH1 Disciples of the Dark Gods, p. 29_
 

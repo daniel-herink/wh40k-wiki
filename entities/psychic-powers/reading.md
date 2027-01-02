@@ -3,7 +3,7 @@ title: "Reading"
 slug: reading
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dw]
 tags: [psychic-power, divination, line-dw]
 sources:
@@ -28,7 +28,9 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Deathwatch
 
-Diviners can read a person’s aura, the unconscious projection of his being in to the Warp. This is a very pale shadow, unnoticed by most beings, but a diviner can study this aura to learn about the person. When the psyker activates divination, he can attempt to read the aura of any person he can see. The level of information he gains depends on the PR at which he manifests the power as detailed on Table 6–11: Reading. A psyker can only maintain this power on one target. If he wishes to divine the well-being of a different person, he must activate the power again.
+Diviners can read a person’s aura, the unconscious projection of his being in to the Warp. This is a very pale shadow, unnoticed by most beings, but a diviner can study this aura to learn about the person. When the psyker activates divination, he can attempt to read the aura of any person he can see. The level of information he gains depends on the PR at which he manifests the power as detailed on Table 6–11: Reading.
+
+A psyker can only maintain this power on one target. If he wishes to divine the well-being of a different person, he must activate the power again.
 
 **Table 6–11: Reading**
 

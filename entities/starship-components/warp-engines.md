@@ -3,7 +3,7 @@ title: "Warp Engines"
 slug: warp-engines
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -128,7 +128,13 @@ _Source: RT Battlefleet Koronus, p. 32–33_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | Transports, Raiders, Frigates | 10 | 11 | +1 |
 
-For some vessels, a safe journey is far more important than a timely one. The risks of warp travel are astronomical, and anything that can offset those risks can be of tremendous value because Ships and their cargo are phenomenally expensive assets. Conversely, just supplying a ship is a costly undertaking. The longer the journey, the greater the profit margin must be in order to offset the costs in maintenance, supplies, and crew. Ride the Shallows: Double the base travel time for a journey through the Immaterium. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test. Steady as She Goes: Add a +20 bonus, cumulative with any applicable bonus for Assessing Warp Conditions, to any tests made on Table 7–4: Warp Travel Encounters (see Rogue Trader page 186). Quiet Entrance: When leaving the warp, the vessel has ample time to accurately position itself. Any tests the Navigator makes to fix the exit point gain a +10 bonus.
+For some vessels, a safe journey is far more important than a timely one. The risks of warp travel are astronomical, and anything that can offset those risks can be of tremendous value because Ships and their cargo are phenomenally expensive assets. Conversely, just supplying a ship is a costly undertaking. The longer the journey, the greater the profit margin must be in order to offset the costs in maintenance, supplies, and crew.
+
+Ride the Shallows: Double the base travel time for a journey through the Immaterium. It may be further modified by the results of the [Navigation](../skills/navigation-skill.md) (Warp) Test.
+
+Steady as She Goes: Add a +20 bonus, cumulative with any applicable bonus for Assessing Warp Conditions, to any tests made on Table 7–4: Warp Travel Encounters (see Rogue Trader page 186).
+
+Quiet Entrance: When leaving the warp, the vessel has ample time to accurately position itself. Any tests the Navigator makes to fix the exit point gain a +10 bonus.
 
 _Source: RT Hostile Acquisitions, p. 70_
 
@@ -138,6 +144,12 @@ _Source: RT Hostile Acquisitions, p. 70_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | Transports, Raiders, Frigates | 10 | 10 | – |
 
-This variant on the warp engine was designed for vessels following well established routes through the Immaterium between relatively nearby systems, and for three centuries the Kormisoshi Shipyards installed a small number of the engines in select starships. The design intent was for these ships to travel without a Navigator. The Navis Nobilite has lodged many formal complaints against the use of these designs, but due to their limitations, and the speed of Imperial bureaucracy, they remain in (very rare) use. Adopting one of these warp engines is sure to bring the wrath of the Navis Nobilite upon a Rogue Trader. These vessels can only ride the currents of the warp to follow a calculated jump (see the Rogue TRadeR Core Rulebook page 183). Multiple redundant cogitation systems aid in finding safe passage. However, the systems required for a Navigator to interface with the Warp Engine are not present. Mysteries of the Warp: No warp assessment is possible, so the dangers of the Immaterium are increased. When using this system, the vessel must make a daily test on Table 7-4: Warp Travel Encounters (see Rogue Trader page 185). Static System: The Klenova Warp Engine is not compatible with a Navigator’s Powers or any Components or other systems that modify warp travel.
+This variant on the warp engine was designed for vessels following well established routes through the Immaterium between relatively nearby systems, and for three centuries the Kormisoshi Shipyards installed a small number of the engines in select starships. The design intent was for these ships to travel without a Navigator. The Navis Nobilite has lodged many formal complaints against the use of these designs, but due to their limitations, and the speed of Imperial bureaucracy, they remain in (very rare) use. Adopting one of these warp engines is sure to bring the wrath of the Navis Nobilite upon a Rogue Trader.
+
+These vessels can only ride the currents of the warp to follow a calculated jump (see the Rogue TRadeR Core Rulebook page 183). Multiple redundant cogitation systems aid in finding safe passage. However, the systems required for a Navigator to interface with the Warp Engine are not present.
+
+Mysteries of the Warp: No warp assessment is possible, so the dangers of the Immaterium are increased. When using this system, the vessel must make a daily test on Table 7-4: Warp Travel Encounters (see Rogue Trader page 185).
+
+Static System: The Klenova Warp Engine is not compatible with a Navigator’s Powers or any Components or other systems that modify warp travel.
 
 _Source: RT Hostile Acquisitions, p. 70–71_

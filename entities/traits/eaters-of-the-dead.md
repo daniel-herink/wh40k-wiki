@@ -3,7 +3,7 @@ title: "Eaters of the Dead"
 slug: eaters-of-the-dead
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -33,7 +33,9 @@ aliases: ["Eater of the Dead"]
 
 ### Rogue Trader, Deathwatch – Mark of the Xenos
 
-Kroot are infamous for their practice of devouring the corpses of their foes. If necessary, they will even turn cannibal and eat Kroot corpses. A Kroot who devours a fresh corpse (the GM has discretion to decide what qualifies as “fresh”— typically, the corpse must have been killed no more than 24 hours previously, and the corpse must be that of an organic creature; no daemons or machines!) gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive (typically three). These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Unlike normal Wounds, these bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. In addition, a Kroot who consumes a fresh corpse heals at twice the normal rate and adds one additional bonus Wound to any wounds healed through any other means (i.e., psychic healing, etc.) for a number of hours equal to his Toughness Bonus. A Kroot can only receive bonus Wounds from one consumed corpse at a time. If a Kroot consumes a corpse while benefiting from bonus Wounds from a previous corpse, he loses the previous bonus Wounds and gains bonus Wounds from the new corpse instead.
+Kroot are infamous for their practice of devouring the corpses of their foes. If necessary, they will even turn cannibal and eat Kroot corpses. A Kroot who devours a fresh corpse (the GM has discretion to decide what qualifies as “fresh”— typically, the corpse must have been killed no more than 24 hours previously, and the corpse must be that of an organic creature; no daemons or machines!) gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive (typically three). These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Unlike normal Wounds, these bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. In addition, a Kroot who consumes a fresh corpse heals at twice the normal rate and adds one additional bonus Wound to any wounds healed through any other means (i.e., psychic healing, etc.) for a number of hours equal to his Toughness Bonus. A Kroot can only receive bonus Wounds from one consumed corpse at a time.
+
+If a Kroot consumes a corpse while benefiting from bonus Wounds from a previous corpse, he loses the previous bonus Wounds and gains bonus Wounds from the new corpse instead.
 
 _Source: RT Into the Storm, p. 50_
 

@@ -3,7 +3,7 @@ title: "Pure Faith"
 slug: pure-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -36,7 +36,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 51_
 
 ### Dark Heresy (1st ed.) – Blood of Martyrs
 
-Among the teeming billions of the faithful, a rare handful of individuals are truly touched by the God-Emperor’s divine hand. These servants are shielded from the power of warp by the blessed light of Terra and their own unwavering faith in the destiny and righteousness of the Master of Mankind. Characters with this Talent gain access to the following abilities:
+Among the teeming billions of the faithful, a rare handful of individuals are truly touched by the God-Emperor’s divine hand. These servants are shielded from the power of warp by the blessed light of Terra and their own unwavering faith in the destiny and righteousness of the Master of Mankind.
+
+Characters with this Talent gain access to the following abilities:
 
 - They are completely immune to Daemonic Presence and are unaffected by it.
 - They may spend a Fate Point to ignore a Fear Test (see Dark Heresy page 232). They must do so as soon as the Fear Test would be required and before any rolls are made.
@@ -47,6 +49,12 @@ _Source: DH1 Blood of Martyrs, p. 102_
 
 ### Rogue Trader
 
-The Explorer’s faith in the God Emperor of Mankind, his divine power and grace, is total and complete. This faith wraps around him and suffuses his soul, armouring him against the foul influences and weapons of the heretic. Pure Faith provides all of the following benefits: The Explorer is always immune to the effects of Daemonic Presence including the negative modifiers to his Willpower. The Explorer may spend a Fate Point to not take Fear Tests, not acquire Insanity Points, and not gain any Corruption Points. These safeguards remain for the duration of the encounter. The Explorer may burn a Fate Point to resist the effects of any single daemonic or psychic attack, effectively allowing him to emerge unscathed as if by a miracle.
+The Explorer’s faith in the God Emperor of Mankind, his divine power and grace, is total and complete. This faith wraps around him and suffuses his soul, armouring him against the foul influences and weapons of the heretic. Pure Faith provides all of the following benefits:
+
+The Explorer is always immune to the effects of Daemonic Presence including the negative modifiers to his Willpower.
+
+The Explorer may spend a Fate Point to not take Fear Tests, not acquire Insanity Points, and not gain any Corruption Points. These safeguards remain for the duration of the encounter.
+
+The Explorer may burn a Fate Point to resist the effects of any single daemonic or psychic attack, effectively allowing him to emerge unscathed as if by a miracle.
 
 _Source: RT Core Rulebook, p. 105_

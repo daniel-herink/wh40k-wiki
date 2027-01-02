@@ -3,7 +3,7 @@ title: "Renegade Reaver"
 slug: renegade-reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, chaos-space-marines, line-dw]
 sources:
@@ -49,6 +49,8 @@ _Source: DW Ark of Lost Souls, p. 129_
 
 ## Description
 
-Mortal servants of Chaos, traitor voidsmen, or murderous pirates, Renegade Reavers are almost universally devoid of mercy and compassion. Armed with simple weapons, these damned souls are driven by their own wanton desires and fear of their dark masters. A screaming, blood-soaked horde, Renegade Reavers are a threat to Adeptus Astartes warriors only in overwhelming numbers.
+Mortal servants of Chaos, traitor voidsmen, or murderous pirates, Renegade Reavers are almost universally devoid of mercy and compassion. Armed with simple weapons, these damned souls are driven by their own wanton desires and fear of their dark masters.
+
+A screaming, blood-soaked horde, Renegade Reavers are a threat to Adeptus Astartes warriors only in overwhelming numbers.
 
 _Source: DW Ark of Lost Souls, p. 129_

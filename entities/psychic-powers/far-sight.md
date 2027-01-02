@@ -3,7 +3,7 @@ title: "Far Sight"
 slug: far-sight
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, divination, line-dh1, line-rt]
 sources:
@@ -43,6 +43,8 @@ _Source: DH1 Core Rulebook, p. 173_
 
 ### Rogue Trader
 
-Your vision moves to a fixed spot of your choice anywhere within Range. If this would cause your vision to materialize within a solid object, the Technique fails automatically. You can turn your vantage up to 90 degrees as a Half Action while sustaining this Technique. Far Sight does not grant you special vision, and does not extend your hearing, though it can be used in conjunction with other Techniques such as Soul Sight that are active on your person. This Technique is disorientating, restricting you to a Half Action each round, and imposing a -30 penalty to all Tests prompted by actions with the Concentration, Movement and Attack subtypes while active and sustained. Overbleed 10: Increase this Technique’s effective Psy Rating by 1.
+Your vision moves to a fixed spot of your choice anywhere within Range. If this would cause your vision to materialize within a solid object, the Technique fails automatically. You can turn your vantage up to 90 degrees as a Half Action while sustaining this Technique.
+
+Far Sight does not grant you special vision, and does not extend your hearing, though it can be used in conjunction with other Techniques such as Soul Sight that are active on your person. This Technique is disorientating, restricting you to a Half Action each round, and imposing a -30 penalty to all Tests prompted by actions with the Concentration, Movement and Attack subtypes while active and sustained. Overbleed 10: Increase this Technique’s effective Psy Rating by 1.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_

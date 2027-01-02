@@ -3,7 +3,7 @@ title: "Interdepartmental Co-operation (DH1)"
 slug: interdepartmental-co-operation-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -14,7 +14,9 @@ sources:
 
 ## Description
 
-The Adeptus Arbites and the Holy Ordos of the Inquisition have found themselves pursuing the same criminal element on numerous occasions within the Calixis Sector. It is not surprising, as once one turns their back upon the Laws of the God-Emperor of Mankind, there is nothing to stop their further slide into acts of heresy. It is likely, for this reason, that Inquisitors see Arbitrators as perfect Acolytes. In the process of persuing their duties many Inquisitors make contacts within the Adeptus Arbites, and vice versa. It is, therefore, no surprise that a cell of Acolytes may find themselves tasked with aiding the Adeptus Arbites with a particularly problematic investigation.
+The Adeptus Arbites and the Holy Ordos of the Inquisition have found themselves pursuing the same criminal element on numerous occasions within the Calixis Sector. It is not surprising, as once one turns their back upon the Laws of the God-Emperor of Mankind, there is nothing to stop their further slide into acts of heresy.
+
+It is likely, for this reason, that Inquisitors see Arbitrators as perfect Acolytes. In the process of persuing their duties many Inquisitors make contacts within the Adeptus Arbites, and vice versa. It is, therefore, no surprise that a cell of Acolytes may find themselves tasked with aiding the Adeptus Arbites with a particularly problematic investigation.
 
 Cross Training: Each Acolyte is trained in one of the following: Common Lore (Adeptus Astartes), Common Lore (Imperium), Inquiry, Search, or Scrutiny.
 

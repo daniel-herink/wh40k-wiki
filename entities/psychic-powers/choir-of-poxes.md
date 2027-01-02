@@ -3,7 +3,7 @@ title: "Choir of Poxes"
 slug: choir-of-poxes
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, nurgle-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Nurgle Powers](../psychic-disciplines/nurgle-powers.md)
 
 ### Black Crusade
 
-As enacted by Nurgle’s daemonic legions, the Sorcerer’s throat rattles with the names of every disease he has ever suffered from, and every disease that Nurgle has ever gifted mortals with. Those caught within earshot of this pestilential incantation find themselves wracked with spasms of pain and delirium, as the Sorcerer speaks the true names of different diseases, invoking plagues both ancient and yet to occur. Creatures caught within range of this power may oppose the [Focus Power Test](../psychic-rules/using-psychic-powers.md) with a Toughness Test, suffering an additional –10 penalty if they have the Heightened Senses (Hearing) Talent. Any creature that fails to resist this power takes 1d10 + Psy Rating Damage and is stunned until the start of its next turn.
+As enacted by Nurgle’s daemonic legions, the Sorcerer’s throat rattles with the names of every disease he has ever suffered from, and every disease that Nurgle has ever gifted mortals with. Those caught within earshot of this pestilential incantation find themselves wracked with spasms of pain and delirium, as the Sorcerer speaks the true names of different diseases, invoking plagues both ancient and yet to occur.
+
+Creatures caught within range of this power may oppose the [Focus Power Test](../psychic-rules/using-psychic-powers.md) with a Toughness Test, suffering an additional –10 penalty if they have the Heightened Senses (Hearing) Talent. Any creature that fails to resist this power takes 1d10 + Psy Rating Damage and is stunned until the start of its next turn.
 
 Also known as: Litany of Pestilence, Delirious Chant.
 

@@ -3,7 +3,7 @@ title: "Wrack"
 slug: wrack
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow, dh2]
 tags: [creature, dark-eldar, line-rt, line-ow, line-dh2]
 sources:
@@ -58,7 +58,9 @@ _Source: RT The Soul Reaver, p. 127_
 
 ### Description
 
-Drecarus and his coven have countless thousands of assistants, collectively known as Wracks. These degraded, twisted beings no longer resemble the Dark Eldar they once were, but rather the abominations they have chosen to become, resorting to gruesome transformative surgeries in order to stave off the ennui that comes from centuries of debauched experience. Wracks one day hope to ascend to the ranks of the Haemonculi themselves, though whether or not any amongst them has ever done so is unknown. The Haemonculi, careful with their secrets and essentially immortal, have little room for rivals, only servants, slaves, and subjects. Each Wrack is, however, a capable torturer, alchemist, and physician in its own right, for few Haemonculi are inclined to the indignities of manual labour and instead command their minions to perform the procedures they direct. Some Wracks take the bizarre, specialised results of their masters’ dark science onto the battlefield, and equip themselves with liquifier guns, hexrifles, and even stranger contraptions that bring death and pain to their enemies.
+Drecarus and his coven have countless thousands of assistants, collectively known as Wracks. These degraded, twisted beings no longer resemble the Dark Eldar they once were, but rather the abominations they have chosen to become, resorting to gruesome transformative surgeries in order to stave off the ennui that comes from centuries of debauched experience.
+
+Wracks one day hope to ascend to the ranks of the Haemonculi themselves, though whether or not any amongst them has ever done so is unknown. The Haemonculi, careful with their secrets and essentially immortal, have little room for rivals, only servants, slaves, and subjects. Each Wrack is, however, a capable torturer, alchemist, and physician in its own right, for few Haemonculi are inclined to the indignities of manual labour and instead command their minions to perform the procedures they direct. Some Wracks take the bizarre, specialised results of their masters’ dark science onto the battlefield, and equip themselves with liquifier guns, hexrifles, and even stranger contraptions that bring death and pain to their enemies.
 
 #### Altered Physique (Trait)
 
@@ -109,7 +111,9 @@ _Source: OW Core Rulebook, p. 360_
 
 ### Description
 
-There are no other beings in the galaxy who understand the arts of fleshcraft and torture as well the Haemonculi of the Dark Eldar. Their talent is bred from both a sadistic drive to inflict pain and a narcissistic urge to one day use their accumulated knowledge to create the ultimate weapon. Nowhere are the twisted talents of the Haemonculi more apparent than in the Wracks that often accompany them onto the battlefield. Wracks, as abominable as it may seem, are the aftermath of terrible experiments performed on completely willing subjects. Wracks are the servants, orderlies, and assistants of the Haemonculi; fawning sycophants who have flocked to the side of their masters so that they might know the sharp kiss of his knife, or taste the sweet sickness of his potions. To better serve their master, Wracks are mutilated and dismembered, then rebuilt; stronger, inured to pain, and half mad from the process. Wracks are each uniquely hideous, transformed bodily into incarnations of pain and dark science. Beyond their chemical and surgical enhancements, many Haemonculi equip their servants with fell weapons built directly into their flesh— wicked electro-corrosive Agonisers, acid-spewing Liquefier Guns, and will-sapping Mindphase Gauntlets. On the battlefield, Wracks often form the retinue of their Haemonculus master, slavishly defending him from harm and using their armaments to eviscerate any who pose a threat.
+There are no other beings in the galaxy who understand the arts of fleshcraft and torture as well the Haemonculi of the Dark Eldar. Their talent is bred from both a sadistic drive to inflict pain and a narcissistic urge to one day use their accumulated knowledge to create the ultimate weapon. Nowhere are the twisted talents of the Haemonculi more apparent than in the Wracks that often accompany them onto the battlefield. Wracks, as abominable as it may seem, are the aftermath of terrible experiments performed on completely willing subjects. Wracks are the servants, orderlies, and assistants of the Haemonculi; fawning sycophants who have flocked to the side of their masters so that they might know the sharp kiss of his knife, or taste the sweet sickness of his potions.
+
+To better serve their master, Wracks are mutilated and dismembered, then rebuilt; stronger, inured to pain, and half mad from the process. Wracks are each uniquely hideous, transformed bodily into incarnations of pain and dark science. Beyond their chemical and surgical enhancements, many Haemonculi equip their servants with fell weapons built directly into their flesh— wicked electro-corrosive Agonisers, acid-spewing Liquefier Guns, and will-sapping Mindphase Gauntlets. On the battlefield, Wracks often form the retinue of their Haemonculus master, slavishly defending him from harm and using their armaments to eviscerate any who pose a threat.
 
 _Source: OW Core Rulebook, p. 360_
 

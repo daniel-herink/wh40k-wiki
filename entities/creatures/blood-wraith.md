@@ -3,7 +3,7 @@ title: "Blood Wraith"
 slug: blood-wraith
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -80,7 +80,9 @@ _Source: DH1 Disciples of the Dark Gods, p. 163_
 
 ## Description
 
-A Blood Wraith is a murderous parasitic entity formed from the fusion of a daemonic manifestation and a human victim, driven by malignant intelligence and an unquenchable thirst for slaughter. The daemon fuses with a living host, snuffing out the soul within and riding the body as its vessel of murder until released by the body’s death. Although consumed by bloodlust and hunger, the Blood Wraith is no mere berserker or mindless beast, but patient, calculating, and cruel. It delights in the terror that its actions sow. However, sooner or later it will succumb to its infernal need to rip open the weak flesh of men and bathe in the red rain. The following profile details a Blood Wraith when it has possessed a living host, using the Imperial Citizen from Dark Heresy as an example of a possessed hab worker. The second profile illustrates the daemonic essence when it has been released from its earthly vessel.
+A Blood Wraith is a murderous parasitic entity formed from the fusion of a daemonic manifestation and a human victim, driven by malignant intelligence and an unquenchable thirst for slaughter. The daemon fuses with a living host, snuffing out the soul within and riding the body as its vessel of murder until released by the body’s death. Although consumed by bloodlust and hunger, the Blood Wraith is no mere berserker or mindless beast, but patient, calculating, and cruel. It delights in the terror that its actions sow. However, sooner or later it will succumb to its infernal need to rip open the weak flesh of men and bathe in the red rain.
+
+The following profile details a Blood Wraith when it has possessed a living host, using the Imperial Citizen from Dark Heresy as an example of a possessed hab worker. The second profile illustrates the daemonic essence when it has been released from its earthly vessel.
 
 ### From Blood Born
 

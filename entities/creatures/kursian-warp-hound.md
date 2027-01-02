@@ -3,7 +3,7 @@ title: "Kursian Warp Hound"
 slug: kursian-warp-hound
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, beasts-and-monsters, line-bc]
 sources:
@@ -51,6 +51,8 @@ _Source: BC Tome of Blood, p. 100_
 
 ## Description
 
-Perhaps the most iconic of all the mutated beasts of Kurse are the massive animals known as Warp Hounds. These enormous creatures are prized both as prey during illicit hunts on the surface as well as their inevitable appearance in the fighting pits. They also are favoured as guard animals for those warlords and adepts able to pay for their training and upkeep. There is a fabled connection between Kursian Warp Hounds and the Serenisian War Hounds of legend, but it is unknown if they are direct descendants of these noble creatures, or of their handlers, or an unholy, Warp-spawned amalgam of the two. It is clear that these hounds are cunning and devious, however, often seen as more intelligent than the human heirs of Serenis. Warp Hounds are truly enormous beasts, nearly the size of an armoured tank. Covered in hides that seem to incorporate leather, fur, and scales in a confusing conglomeration, their skin often proof against all but the most modern of weapons. In appearance, the hounds seem to trace their origins back through canine, lizard, and the ancient Terran rhinoceros, and its fearsome visage most likely spurred the legends that speak of these creatures as servants of dark masters, often sent to punish the weakwilled and the cowardly. Further abilities to sniff out psykers, and a rumoured resistance to psychic powers, have never been substantiated.
+Perhaps the most iconic of all the mutated beasts of Kurse are the massive animals known as Warp Hounds. These enormous creatures are prized both as prey during illicit hunts on the surface as well as their inevitable appearance in the fighting pits. They also are favoured as guard animals for those warlords and adepts able to pay for their training and upkeep. There is a fabled connection between Kursian Warp Hounds and the Serenisian War Hounds of legend, but it is unknown if they are direct descendants of these noble creatures, or of their handlers, or an unholy, Warp-spawned amalgam of the two. It is clear that these hounds are cunning and devious, however, often seen as more intelligent than the human heirs of Serenis.
+
+Warp Hounds are truly enormous beasts, nearly the size of an armoured tank. Covered in hides that seem to incorporate leather, fur, and scales in a confusing conglomeration, their skin often proof against all but the most modern of weapons. In appearance, the hounds seem to trace their origins back through canine, lizard, and the ancient Terran rhinoceros, and its fearsome visage most likely spurred the legends that speak of these creatures as servants of dark masters, often sent to punish the weakwilled and the cowardly. Further abilities to sniff out psykers, and a rumoured resistance to psychic powers, have never been substantiated.
 
 _Source: BC Tome of Blood, p. 100_

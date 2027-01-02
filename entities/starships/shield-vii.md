@@ -3,7 +3,7 @@ title: "Shield VII"
 slug: shield-vii
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Designed for system defence, monitors are slow and cumbersome, but well-armed and extremely resilient. The Bastion-class is one specific design of a type of ship that exists all across the Imperium, favoured within the Calixis Sector for its reliability and relative ease of repair. Dozens of Bastion-class defence monitors exist in the system fleets of hundreds of worlds across the Calixis Sector, and ones crewed by Imperial Navy personnel help guard major ports and facilities such as Port Wrath, Port Wander, Scintilla, Sepheris Secundus and Iocanthus. The Shield VII is, as its name suggests, the seventh ship of Shield squadron, itself one of three squadrons of system ships of various kinds that exist to patrol and defend the Thical system. The vessel itself is fairly unremarkable—like most system ships, it isn’t equipped with a warp drive, and thus it has never been outside of its system, and it conforms exactly to the same standard design that all ships of its class follow (the design is similar to other patterns of defence monitors found across the Sector, however local manufacture leads to minor deviations).
+Designed for system defence, monitors are slow and cumbersome, but well-armed and extremely resilient. The Bastion-class is one specific design of a type of ship that exists all across the Imperium, favoured within the Calixis Sector for its reliability and relative ease of repair. Dozens of Bastion-class defence monitors exist in the system fleets of hundreds of worlds across the Calixis Sector, and ones crewed by Imperial Navy personnel help guard major ports and facilities such as Port Wrath, Port Wander, Scintilla, Sepheris Secundus and Iocanthus.
+
+The Shield VII is, as its name suggests, the seventh ship of Shield squadron, itself one of three squadrons of system ships of various kinds that exist to patrol and defend the Thical system. The vessel itself is fairly unremarkable—like most system ships, it isn’t equipped with a warp drive, and thus it has never been outside of its system, and it conforms exactly to the same standard design that all ships of its class follow (the design is similar to other patterns of defence monitors found across the Sector, however local manufacture leads to minor deviations).
 
 ## Essential Components
 

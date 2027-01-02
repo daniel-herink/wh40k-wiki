@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -191,7 +191,11 @@ _Source: DH2 Enemies Beyond, p. 41_
 
 #### Rogue Trader
 
-The bizarre warp technology of the Stryxis produces many wondrous and terrible things, devices that slay without wounding and burn the soul rather than the flesh. One of the deadliest of these horrific weapons has been dubbed the Aetherflare, which unleashes bursts of luminous energy that coils like mist. Few survive exposure to these weapons, leaving behind corpses that display no signs of what claimed their lives. The blast of an Aetherflare ignores Armour, Toughness, cover and psychic defences, searing the souls of those caught within it. However, the effect does not damage non-living items, machines or any creature with the Daemonic Trait or the Machine Trait (5+). In addition, the Aetherflare’s effects are blocked by contact with hexagrammic wards, untouchables or a similar psychic blank or ward (such as a starship’s Gellar field). Aetherflares may only be thrown by hand—they may not be loaded into launchers.
+The bizarre warp technology of the Stryxis produces many wondrous and terrible things, devices that slay without wounding and burn the soul rather than the flesh. One of the deadliest of these horrific weapons has been dubbed the Aetherflare, which unleashes bursts of luminous energy that coils like mist. Few survive exposure to these weapons, leaving behind corpses that display no signs of what claimed their lives.
+
+The blast of an Aetherflare ignores Armour, Toughness, cover and psychic defences, searing the souls of those caught within it. However, the effect does not damage non-living items, machines or any creature with the Daemonic Trait or the Machine Trait (5+). In addition, the Aetherflare’s effects are blocked by contact with hexagrammic wards, untouchables or a similar psychic blank or ward (such as a starship’s Gellar field).
+
+Aetherflares may only be thrown by hand—they may not be loaded into launchers.
 
 _Source: RT Hostile Acquisitions, p. 53 (described under “Stryxis Aetherflare”)_
 
@@ -271,7 +275,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 
 #### Deathwatch
 
-A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
+A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons.
+
+Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
 
 _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Grenades & Missiles”)_
 
@@ -307,7 +313,9 @@ _Source: DW Living Errata v1.1, p. 14_
 
 #### Deathwatch
 
-A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
+A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons.
+
+Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
 
 _Source: DW Rites of Battle, p. 137 (described under “Astartes Anti-plant Grenades & Missiles”)_
 
@@ -609,7 +617,9 @@ _Source: DW Living Errata v1.1, p. 12_
 
 #### Deathwatch
 
-Photo-visors and similar ocular protection are common among the Deathwatch’s foes. This more powerful version of a flash grenade was designed to overpower standard input filtering. Each sphere contains a minute amount of plasma suspended in carbon gas. When ignited, the resulting fusion is similar to the effect of a collapsing star, and the emitted light achieves an extreme absolute magnitude. However, the ability to thwart auto-senses is a double-edged sword for Battle-Brothers, and nova grenades must be strategically utilised lest they blind their own forces. In addition to taking damage from the shock wave, anyone within the Blast radius must make a Very Hard (–30) Toughness Test or be Blinded (see page 260) for 1d10 Rounds. Photo-visors, autosenses, and similar vision protection decreases this Test to Difficult (–10). Anyone within 20 metres of the detonation point must make a normal Toughness Test or be Blinded for 1d5 Rounds (identical to a flash grenade—vision protection works normally).
+Photo-visors and similar ocular protection are common among the Deathwatch’s foes. This more powerful version of a flash grenade was designed to overpower standard input filtering. Each sphere contains a minute amount of plasma suspended in carbon gas. When ignited, the resulting fusion is similar to the effect of a collapsing star, and the emitted light achieves an extreme absolute magnitude. However, the ability to thwart auto-senses is a double-edged sword for Battle-Brothers, and nova grenades must be strategically utilised lest they blind their own forces.
+
+In addition to taking damage from the shock wave, anyone within the Blast radius must make a Very Hard (–30) Toughness Test or be Blinded (see page 260) for 1d10 Rounds. Photo-visors, autosenses, and similar vision protection decreases this Test to Difficult (–10). Anyone within 20 metres of the detonation point must make a normal Toughness Test or be Blinded for 1d5 Rounds (identical to a flash grenade—vision protection works normally).
 
 _Source: DW Core Rulebook, p. 152_
 
@@ -699,7 +709,9 @@ _Source: DW Living Errata v1.1, p. 12_
 
 #### Deathwatch
 
-Stasis fields are used throughout the Imperium to hold time at bay, essentially trapping whatever is inside them in a single moment. Uses run from mundane food storage to the preservation of the Ultramarine’s Primarch. A stasis grenade is simply an impacttriggered version of the same technology, most commonly used to temporarily neutralize a threat. To call a stasis grenade rare and dangerous is a grave understatement. One may occasionally be distributed along with the general Requisition Points for a Mission if the Watch Captain deems necessary, but a stasis grenade may never be Requisitioned through the usual means.
+Stasis fields are used throughout the Imperium to hold time at bay, essentially trapping whatever is inside them in a single moment. Uses run from mundane food storage to the preservation of the Ultramarine’s Primarch. A stasis grenade is simply an impacttriggered version of the same technology, most commonly used to temporarily neutralize a threat.
+
+To call a stasis grenade rare and dangerous is a grave understatement. One may occasionally be distributed along with the general Requisition Points for a Mission if the Watch Captain deems necessary, but a stasis grenade may never be Requisitioned through the usual means.
 
 _Source: DW Core Rulebook, p. 152_
 
@@ -769,7 +781,9 @@ Same text in: DW The Traitor Legions (2-9-18) p. 64 (fan).
 
 #### Black Crusade
 
-Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination. These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the [Toxic](../qualities/toxic-quality.md) Quality. Again, this damage ignores armour unless environmentally sealed.
+Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination.
+
+These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the [Toxic](../qualities/toxic-quality.md) Quality. Again, this damage ignores armour unless environmentally sealed.
 
 _Source: BC Core Rulebook, p. 160_
 
@@ -1023,7 +1037,9 @@ _Source: DW Living Errata v1.1, p. 14_
 
 #### Rogue Trader
 
-Cyclonic missiles operate on a principle similar to their much larger cousins, the cyclonic torpedoes used by Inquisitors to deliver the ultimate sanction against a planet: Exterminatus. These munitions are jealously guarded by the Holy Ordos, and it is a capital crime for even a Rogue Trader to possess one. Despite this prohibition, cyclonic missiles occasionally make their way onto the black market, and enterprising Rogue Traders frequently skirt Imperial law to obtain them. Encased in a metallic hydrogen and deuterium shell, the missile’s warhead explodes in a massive fireball that burns hotter than the surface of most stars. Targets caught in the blast radius of a cyclonic missile suffer the Damage as normal and must also make a Difficult (–10) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook); anything within 10 metres of the edge of the blast takes no Damage from the explosion, but must make a Challenging (+0) Agility Test or catch on fire.
+Cyclonic missiles operate on a principle similar to their much larger cousins, the cyclonic torpedoes used by Inquisitors to deliver the ultimate sanction against a planet: Exterminatus. These munitions are jealously guarded by the Holy Ordos, and it is a capital crime for even a Rogue Trader to possess one. Despite this prohibition, cyclonic missiles occasionally make their way onto the black market, and enterprising Rogue Traders frequently skirt Imperial law to obtain them. Encased in a metallic hydrogen and deuterium shell, the missile’s warhead explodes in a massive fireball that burns hotter than the surface of most stars.
+
+Targets caught in the blast radius of a cyclonic missile suffer the Damage as normal and must also make a Difficult (–10) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook); anything within 10 metres of the edge of the blast takes no Damage from the explosion, but must make a Challenging (+0) Agility Test or catch on fire.
 
 _Source: RT Faith and Coin, p. 87_
 
@@ -1608,7 +1624,9 @@ _Source: RT Living Errata v1.4, p. 9_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-This missile launcher is often mounted on vehicles and fires a specialised krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard missiles, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A hunter-killer missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missile Launchers cannot be loaded with unusual ammo.
+This missile launcher is often mounted on vehicles and fires a specialised krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard missiles, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only.
+
+A hunter-killer missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missile Launchers cannot be loaded with unusual ammo.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 128 (fan)_
 
@@ -1840,7 +1858,9 @@ _Source: DH2 Enemies Without, p. 53_
 
 #### Rogue Trader
 
-Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful [Dodge](../skills/dodge-skill.md) Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
+Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire.
+
+An Explorer firing a life-seeker missile may make a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful [Dodge](../skills/dodge-skill.md) Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
 
 _Source: RT Faith and Coin, p. 87_
 
@@ -1886,7 +1906,11 @@ _Source: OW Hammer of the Emperor, p. 116_
 
 #### Rogue Trader
 
-A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
+A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately.
+
+A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not.
+
+Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
 
 _Source: RT Hostile Acquisitions, p. 52 (from the surrounding text; the book gives this item no description of its own)_
 
@@ -1900,7 +1924,11 @@ _Source: RT Hostile Acquisitions, p. 52 (from the surrounding text; the book giv
 
 #### Rogue Trader
 
-A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
+A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately.
+
+A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not.
+
+Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
 
 _Source: RT Hostile Acquisitions, p. 52 (from the surrounding text; the book gives this item no description of its own)_
 
@@ -2169,7 +2197,9 @@ _Source: RT Core Rulebook, p. 127_
 
 ### Category notes
 
-**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents.
+**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use.
+
+Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents.
 
 ## Psychotroke Grenade
 
@@ -2188,7 +2218,9 @@ _Source: DH1 Daemon Hunter, p. 69_
 
 #### Dark Heresy (2nd ed.)
 
-Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on [Table 5–3: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#dark-heresy-2nd-ed) from page 146 of the DARK HERESY Core Rulebook.
+Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection.
+
+Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on [Table 5–3: Hallucinogen Effects](../qualities/hallucinogenic-quality.md#dark-heresy-2nd-ed) from page 146 of the DARK HERESY Core Rulebook.
 
 _Source: DH2 Enemies Within, p. 45_
 
@@ -2205,13 +2237,19 @@ _Source: DH2 Enemies Within, p. 45_
 
 #### Dark Heresy (1st ed.)
 
-Terrifying to psykers, Psyk-Out grenades are extremely rare and controlled weapons, typically available only to the most fervent and loyal of the Imperium’s servants. Manufactured solely on Holy Terra, Psyk-Out grenades contain minute dust particles which are impregnated with negative psychic energies. The exact manufacture of these items is a secret to all but the highest powers of the Imperium, and the loss or battlefield theft of these weapons has been cause for entire Imperial Guard regiments to be dispatched to ensure they do not fall into the hands of xenos or heretical forces. Any Psyker within the blast radius of a psyk-out grenade when it explodes, or entering the dust field before it dissipates, must make a Very Hard (–30) Willpower Test. Psykers who fail the Test lose 1 Psy Rating for each degree of failure. Psy-Rating lost this way returns at the rate of 1 Psy Rating every six hours. In addition, a Psyker who loses two or more Psy Rating from the Psyk-Out grenade automatically suffers [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) when manifesting a psychic power for 10 rounds minus his Willpower Bonus after being affected by the grenade. The dust from the Psyk-Out grenade lingers in the area of the blast for five rounds after the explosion. Any Psyker who attempts to manifest a psychic power within the area of the blast before the dust has dispersed automatically fails.
+Terrifying to psykers, Psyk-Out grenades are extremely rare and controlled weapons, typically available only to the most fervent and loyal of the Imperium’s servants. Manufactured solely on Holy Terra, Psyk-Out grenades contain minute dust particles which are impregnated with negative psychic energies. The exact manufacture of these items is a secret to all but the highest powers of the Imperium, and the loss or battlefield theft of these weapons has been cause for entire Imperial Guard regiments to be dispatched to ensure they do not fall into the hands of xenos or heretical forces.
+
+Any Psyker within the blast radius of a psyk-out grenade when it explodes, or entering the dust field before it dissipates, must make a Very Hard (–30) Willpower Test. Psykers who fail the Test lose 1 Psy Rating for each degree of failure. Psy-Rating lost this way returns at the rate of 1 Psy Rating every six hours. In addition, a Psyker who loses two or more Psy Rating from the Psyk-Out grenade automatically suffers [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) when manifesting a psychic power for 10 rounds minus his Willpower Bonus after being affected by the grenade.
+
+The dust from the Psyk-Out grenade lingers in the area of the blast for five rounds after the explosion. Any Psyker who attempts to manifest a psychic power within the area of the blast before the dust has dispersed automatically fails.
 
 _Source: DH1 Daemon Hunter, p. 69_
 
 #### Rogue Trader
 
-A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp. Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds.
+A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp.
+
+Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds.
 
 _Source: RT Faith and Coin, p. 86_
 
@@ -2223,7 +2261,9 @@ _Source: DH2 Enemies Beyond, p. 42_
 
 #### Dark Heresy (2nd ed.) – Enemies Within
 
-These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its [Smoke](../qualities/smoke-quality.md) quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
+These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp.
+
+Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its [Smoke](../qualities/smoke-quality.md) quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Enemies Within, p. 45_
 
@@ -2255,7 +2295,11 @@ _Source: DH1 The Lathe Worlds, p. 65_
 
 #### Rogue Trader
 
-Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. It is powerful enough, however, to leave those affected severely weakened and vomiting blood for hours. In addition to the damage dealt by the blast of radiation, a victim hit by it must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
+Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment.
+
+The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. It is powerful enough, however, to leave those affected severely weakened and vomiting blood for hours.
+
+In addition to the damage dealt by the blast of radiation, a victim hit by it must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
 
 _Source: RT Hostile Acquisitions, p. 52_
 
@@ -2272,13 +2316,17 @@ _Source: RT Hostile Acquisitions, p. 52_
 
 #### Dark Heresy (1st ed.)
 
-The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. In addition to the damage dealt by the blast of radiation, a victim hit by the blast must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
+The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected.
+
+In addition to the damage dealt by the blast of radiation, a victim hit by the blast must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
 
 _Source: DH1 Daemon Hunter, p. 69_
 
 #### Rogue Trader
 
-Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation. In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test.
+Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation.
+
+In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test.
 
 _Source: RT Faith and Coin, p. 87_
 
@@ -2290,7 +2338,9 @@ _Source: BC Tome of Decay, p. 45_
 
 #### Dark Heresy (2nd ed.)
 
-Difficult to find or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
+Difficult to find or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality.
+
+When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
 
 _Source: DH2 Enemies Within, p. 45_
 
@@ -2458,7 +2508,9 @@ _Source: RT Into the Storm, p. 144_
 
 #### Dark Heresy (2nd ed.)
 
-A terror weapon available only in Askellon’s most illicit of black markets, the spore bomb is a small stasis chamber that contains a large dose of fresh Temperance mind-mould spores. A spore outbreak can last for months, making this heretical device a terrible danger in densely packed habs and a great concern to numerous Askellian Inquisitors. Any character within the blast radius of a spore bomb suffers the effects described under mind-mould (see page 403 of the DARK HERESY Core Rulebook).
+A terror weapon available only in Askellon’s most illicit of black markets, the spore bomb is a small stasis chamber that contains a large dose of fresh Temperance mind-mould spores. A spore outbreak can last for months, making this heretical device a terrible danger in densely packed habs and a great concern to numerous Askellian Inquisitors.
+
+Any character within the blast radius of a spore bomb suffers the effects described under mind-mould (see page 403 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Enemies Within, p. 46_
 
@@ -2680,7 +2732,9 @@ _Source: RT Into the Storm, p. 118_
 
 #### Dark Heresy (2nd ed.)
 
-Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos. When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it suffers a –20 penalty to the tests it makes for this trait until the end of the encounter
+Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos.
+
+When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it suffers a –20 penalty to the tests it makes for this trait until the end of the encounter
 
 _Source: DH2 Enemies Within, p. 46_
 
@@ -2753,13 +2807,19 @@ _Source: RT Living Errata v1.4, p. 4_
 
 #### Rogue Trader
 
-Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear. Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results.
+Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear.
+
+Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results.
 
 _Source: RT Faith and Coin, p. 87_
 
 #### Deathwatch
 
-This dreaded example of lost technology tears open the very fabric of reality, creating a rift into the warp. Needless to say, the results of such a desperate action are highly unpredictable and almost as likely to backfire on he who used it. For all the nightmarish stories of daemons crawling through the breach, and vortexes that still re-appear like phantoms on old battlefields, there is no better way to ensure a threat is utterly destroyed than to see it sucked into the immaterium. The secrets of vortex grenades are jealously guarded by the Adeptus Mechanicus, and some question whether Forge Worlds capable of their manufacture still exist. Certainly, their supply in the Adeptus Astartes seems ever-dwindling, and it is a dire threat indeed that warrants their precious and perilous expenditure. Like stasis grenades, a single grenade may only be allotted at the Watch Captain’s option. The vortex grenade has a radius of 3 metres. Anyone within this area can spend his Reaction to attempt to Dodge out of it before the rift fully forms (see Dodging Area Effects on page 238). Those who fail, along with everything else in the area, are dragged into the warp, never to be seen again. Each Round, the capricious vortex winks in and out of existence. It has a 50% chance of closing permanently when this happens. Otherwise, it reappears 2d10 metres in a random direction from its last manifestation—see the Scatter Diagram on page 248.
+This dreaded example of lost technology tears open the very fabric of reality, creating a rift into the warp. Needless to say, the results of such a desperate action are highly unpredictable and almost as likely to backfire on he who used it. For all the nightmarish stories of daemons crawling through the breach, and vortexes that still re-appear like phantoms on old battlefields, there is no better way to ensure a threat is utterly destroyed than to see it sucked into the immaterium.
+
+The secrets of vortex grenades are jealously guarded by the Adeptus Mechanicus, and some question whether Forge Worlds capable of their manufacture still exist. Certainly, their supply in the Adeptus Astartes seems ever-dwindling, and it is a dire threat indeed that warrants their precious and perilous expenditure. Like stasis grenades, a single grenade may only be allotted at the Watch Captain’s option.
+
+The vortex grenade has a radius of 3 metres. Anyone within this area can spend his Reaction to attempt to Dodge out of it before the rift fully forms (see Dodging Area Effects on page 238). Those who fail, along with everything else in the area, are dragged into the warp, never to be seen again. Each Round, the capricious vortex winks in and out of existence. It has a 50% chance of closing permanently when this happens. Otherwise, it reappears 2d10 metres in a random direction from its last manifestation—see the Scatter Diagram on page 248.
 
 _Source: DW Core Rulebook, p. 153_
 
@@ -2842,7 +2902,9 @@ _Source: RT Hostile Acquisitions, p. 53 (described under “Web”)_
 
 #### Dark Heresy (2nd ed.)
 
-Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
+Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution.
+
+Whenever a character begins his turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Enemies Within, p. 46_
 
@@ -2864,7 +2926,9 @@ _Source: DH2 Enemies Beyond, p. 42_
 
 Applies to: Astartes weapons (Deathwatch, and the Grey Knight weapons in DH1 Daemon Hunter) used by anyone who is not a Space Marine.
 
-Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
+Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons.
+
+Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
 
 _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
@@ -2872,6 +2936,8 @@ _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not a Chaos Space Marine.
 
-The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
+The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all.
+
+In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
 
 _Source: BC Core Rulebook, p. 167_

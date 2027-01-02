@@ -3,7 +3,7 @@ title: "Vectori-Strain Genestealer"
 slug: vectori-strain-genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -49,7 +49,9 @@ _Source: DW Ark of Lost Souls, p. 132_
 
 ## Description
 
-The Vectori strain represents a classification of Genestealers adopted by the Jericho Deathwatch to refer to the unique Genestealer breed encountered aboard the Space Hulk Mortis Thule. More agile than the purestrains from which all Genestealers derive, this xenos breed is well adapted to moving swiftly and silently through confined spaces, while their lower body mass reduces the energy required of their bodies, allowing them to operate effectively for longer periods without sustenance. Vectori Genestealers are nimble and stealthy hunters, operating with a focus and efficiency natural to creatures for which economy of energy is an essential facet of survival. However, their lighter physiology makes them ill-suited to direct shock tactics, and their bodies are not as durable as those of purestrains.
+The Vectori strain represents a classification of Genestealers adopted by the Jericho Deathwatch to refer to the unique Genestealer breed encountered aboard the Space Hulk Mortis Thule. More agile than the purestrains from which all Genestealers derive, this xenos breed is well adapted to moving swiftly and silently through confined spaces, while their lower body mass reduces the energy required of their bodies, allowing them to operate effectively for longer periods without sustenance.
+
+Vectori Genestealers are nimble and stealthy hunters, operating with a focus and efficiency natural to creatures for which economy of energy is an essential facet of survival. However, their lighter physiology makes them ill-suited to direct shock tactics, and their bodies are not as durable as those of purestrains.
 
 **Biomorphs:** At the GM’s discretion, Vectori-strain Genestealers may be given either or both of the following Biomorphs:
 

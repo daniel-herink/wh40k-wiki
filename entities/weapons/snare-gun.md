@@ -3,7 +3,7 @@ title: "Snare Gun"
 slug: snare-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -27,6 +27,8 @@ _※ DH1 The Radical's Handbook p. 153: RoF printed as “1/–/–”, correcte
 
 **Class:** Basic (SP)
 
-When bringing one’s quarry in alive is of tantamount importance, those without access to more sophisticated weapons (such as webbers) will resort to this more simple, yet still effective weapon. It fires a snare at the end of a spool of thin adamantine cable, lassoing the target and allowing them to be reeled in. The spool has a quick release so if the quarry becomes too much to handle, the entire weapon isn’t lost. When struck by this weapon, the snared victim makes an Opposed Test using their Strength or Agility against the firer’s Strength to break free.
+When bringing one’s quarry in alive is of tantamount importance, those without access to more sophisticated weapons (such as webbers) will resort to this more simple, yet still effective weapon. It fires a snare at the end of a spool of thin adamantine cable, lassoing the target and allowing them to be reeled in. The spool has a quick release so if the quarry becomes too much to handle, the entire weapon isn’t lost.
+
+When struck by this weapon, the snared victim makes an Opposed Test using their Strength or Agility against the firer’s Strength to break free.
 
 _Source: DH1 The Radical's Handbook, p. 153_

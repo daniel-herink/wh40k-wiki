@@ -3,7 +3,7 @@ title: "Common Lore"
 slug: common-lore-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -66,7 +66,9 @@ _Source: DH1 Core Rulebook, p. 100–101_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium, Machine Cult, Tech, Underworld and War. Other Common Lores may be available at the GMs discretion. Much as its name suggests, the Common Lore skill is possessed by every Acolyte in some capacity, representing the little snippets of local knowledge and information picked up when growing up in a place or inside an organisation. Such knowledge, whilst overshadowed by more scholarly Skills, should never be underestimated, as knowing just the right thing to say, place to hide or contact to meet can be the difference between success and failure, life and death.
+Skill Group: Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium, Machine Cult, Tech, Underworld and War. Other Common Lores may be available at the GMs discretion.
+
+Much as its name suggests, the Common Lore skill is possessed by every Acolyte in some capacity, representing the little snippets of local knowledge and information picked up when growing up in a place or inside an organisation. Such knowledge, whilst overshadowed by more scholarly Skills, should never be underestimated, as knowing just the right thing to say, place to hide or contact to meet can be the difference between success and failure, life and death.
 
 #### Famous Stratagems
 
@@ -82,7 +84,9 @@ A little knowledge about an organisation’s practises and procedures goes a lon
 
 #### Red Tape
 
-Knowledge of the inside workings of the Administratum can give you the means to cut through endless layers of bureaucracy. When requesting information or assistance from the Administratum as part of an investigation, you may make a Common Lore (Administratum) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Test. If successful, you may reduce the time taken by a further two hours for every degree of success. Alternatively, you can attempt to delay an attempt to get information by an enemy, increasing the time taken by two hours for every degree of success. On a failed Test, you increase the time taken by two hours plus two hours for every degree of failure, or if delaying an enemy, decrease the time taken by two hours plus two hours for every degree of failure.
+Knowledge of the inside workings of the Administratum can give you the means to cut through endless layers of bureaucracy. When requesting information or assistance from the Administratum as part of an investigation, you may make a Common Lore (Administratum) or [Scholastic Lore](../skills/scholastic-lore-skill.md) (Bureaucracy) Test. If successful, you may reduce the time taken by a further two hours for every degree of success. Alternatively, you can attempt to delay an attempt to get information by an enemy, increasing the time taken by two hours for every degree of success.
+
+On a failed Test, you increase the time taken by two hours plus two hours for every degree of failure, or if delaying an enemy, decrease the time taken by two hours plus two hours for every degree of failure.
 
 **Example:** In the effort to track down a bit of elusive information, you research in the depths of an Administratum building, requesting data-slates on various suspects. As normal, you Test Scholastic Lore. Since the investigation counts as Drudging, it normally takes 24 hours. However, you succeeded on the Test, roll a 2 on your 1d10 and add your Intelligence Bonus of 5 for a total of 7. The investigation now takes 17 hours. But, you are in a bit of a hurry so try to cut through the red tape. You make a Common Lore (Administratum) Test and get two degrees of success. The investigation is further reduced by four hours, to 13 hours. Still a long night, but not as long now that the bureaucrats are on your side.
 
@@ -92,7 +96,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 229_
 
 **Skill groups:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Mechanicus, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperial Navy, Imperium, Koronous Expanse, Navis Nobilite, Rogue Traders, Tech, War
 
-The Common Lore Skill allows the Explorer to recall general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning, and Forbidden Lore, which involves hidden or proscribed knowledge, in that it deals with basic information learned from prolonged exposure to a culture or area. The GM will determine what extra information to provide for additional Degrees of Success.
+The Common Lore Skill allows the Explorer to recall general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning, and Forbidden Lore, which involves hidden or proscribed knowledge, in that it deals with basic information learned from prolonged exposure to a culture or area.
+
+The GM will determine what extra information to provide for additional Degrees of Success.
 
 - **Adeptus Arbites:** Knowledge of the various arms and subsects of the Arbites, including details of rank structure, common procedures, and the basic tenants of Imperial Justice.
 - **Adeptus Astra Telepathica:** Knowledge of how psykers are recruited and trained for the Adeptus Terra, including how Astropaths are used throughout the Imperium, and the basics of sending and receiving astro-telepathic messages.
@@ -149,7 +155,9 @@ _Source: RT Necron Character Guide (6-22-17), p. 30_
 
 **Skill groups:** Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Administratum, Deathwatch, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperial Navy, Imperium, Jericho Reach, Tech, War
 
-The Common Lore skill allows the character to recall general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This skill differs from Scholastic Lore, which represents scholarly learning, and Forbidden Lore, which involves hidden or proscribed knowledge, in that it deals with basic information learned from prolonged exposure to a culture or area. Success in a Common Lore Test indicates the character recalls general information about the subject. The GM determines what extra information to provide for additional Degrees of Success.
+The Common Lore skill allows the character to recall general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This skill differs from Scholastic Lore, which represents scholarly learning, and Forbidden Lore, which involves hidden or proscribed knowledge, in that it deals with basic information learned from prolonged exposure to a culture or area.
+
+Success in a Common Lore Test indicates the character recalls general information about the subject. The GM determines what extra information to provide for additional Degrees of Success.
 
 - **Adeptus Arbites:** Knowledge of the various arms and sub-sects of the Adeptus Arbites, including such things as rank structure, common procedures, and the basic tenets of Imperial justice.
 - **Adeptus Astartes:** An understanding of the role, function, and nature of the famed Imperial Space Marines, as well as a knowledge of the commonly known Chapters and their practices and areas of operation.
@@ -169,7 +177,11 @@ _Source: DW Core Rulebook, p. 101_
 
 ## Black Crusade
 
-All Common Lore Skills represent the common knowledge an individual might know about general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike other Skills, Common Lore has multiple Specialisations. See page 91 for more information on how these Specialisations work. The Specialisations for this Skill are as follows: Adeptus Arbites: Knowledge of the various arms and sub-sects of the Arbites, including details of rank structure, common procedures, and the basic tenets of Imperial Justice.
+All Common Lore Skills represent the common knowledge an individual might know about general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area.
+
+Unlike other Skills, Common Lore has multiple Specialisations. See page 91 for more information on how these Specialisations work. The Specialisations for this Skill are as follows:
+
+Adeptus Arbites: Knowledge of the various arms and sub-sects of the Arbites, including details of rank structure, common procedures, and the basic tenets of Imperial Justice.
 
 - **Adeptus Astra Telepathica:** Knowledge of how psykers are recruited and trained for the Adeptus Terra, including how Astropaths are used throughout the Imperium, and the basics of sending and receiving astro-telepathic messages.
 - **Adeptus Mechanicus:** A general understanding of the symbols and practices of the Adeptus Mechanicus. For Heretics, this also includes a general understanding of those who left the hidebound strictures of the Mechanicus to strike out on their own.
@@ -206,7 +218,11 @@ _Source: BC Core Rulebook, p. 99–100_
 
 ## Only War
 
-All Common Lore Skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike other Skills, Common Lore has multiple Specialisations. See page 113 for more information on how these Specialisations work. The Specialisations for this Skill are as follows: Adeptus Arbites: Knowledge of the various arms and subsects of the Arbites, including details of rank structure, common procedures, and the basic tenants of Imperial Justice.
+All Common Lore Skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area.
+
+Unlike other Skills, Common Lore has multiple Specialisations. See page 113 for more information on how these Specialisations work. The Specialisations for this Skill are as follows:
+
+Adeptus Arbites: Knowledge of the various arms and subsects of the Arbites, including details of rank structure, common procedures, and the basic tenants of Imperial Justice.
 
 - **Adeptus Astra Telepathica:** Knowledge of how psykers are recruited and trained, including how Astropaths are used throughout the Imperium, and the basics of astro-telepathy.
 - **Adeptus Mechanicus:** A general understanding of the symbols and practices of the Adeptus Mechanicus.
@@ -245,7 +261,9 @@ _Source: OW Core Rulebook, p. 121_
 
 ## Dark Heresy (2nd ed.)
 
-All Common Lore skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. Such information is deeper than mere knowledge of the subject’s existence, and more reflects a degree of familiarity that indicates a measure of dedicated interest in the area. This skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike some other skills, Common Lore has multiple Specialisations (see page 95 for more information on how Specialisations work). The Specialisations for this skill are as follows: Adepta Sororitas: Knowledge of the women of the Adepta Sororitas and their spiritual culture, as well as their highly specialised equipment.
+All Common Lore skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. Such information is deeper than mere knowledge of the subject’s existence, and more reflects a degree of familiarity that indicates a measure of dedicated interest in the area. This skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area.
+
+Unlike some other skills, Common Lore has multiple Specialisations (see page 95 for more information on how Specialisations work). The Specialisations for this skill are as follows: Adepta Sororitas: Knowledge of the women of the Adepta Sororitas and their spiritual culture, as well as their highly specialised equipment.
 
 - **Adeptus Arbites:** Knowledge of its various arms and sub-sects, including details of rank structure, common procedures, and the basic tenets of Imperial Justice.
 - **Adeptus Astartes:** Information concerning the physiologically and psychologically modified Space Marines, the Imperium’s most potent defenders. Few outside their ranks gain such knowledge, which can include the culture of a Chapter and its history, wargear, unusual physiology, and battle cants.

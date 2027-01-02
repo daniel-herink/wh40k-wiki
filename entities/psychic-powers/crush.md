@@ -3,7 +3,7 @@ title: "Crush"
 slug: crush
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, telekinesis, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Only War
 
-The psyker extends his hand towards his foe and clenches his fist. As he presses his finger tighter and tighter together, invisible forces push in on his target from all sides, crushing flesh, armour, and bone alike. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it suffers 1d10 + Psy Rating Impact Damage with a Pen of 2 to the Body Location and counts as being affected by the [Snare](../qualities/snare-quality.md) Quality with a value equal to half the psyker’s Psy Rating rounded down.
+The psyker extends his hand towards his foe and clenches his fist. As he presses his finger tighter and tighter together, invisible forces push in on his target from all sides, crushing flesh, armour, and bone alike.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, it suffers 1d10 + Psy Rating Impact Damage with a Pen of 2 to the Body Location and counts as being affected by the [Snare](../qualities/snare-quality.md) Quality with a value equal to half the psyker’s Psy Rating rounded down.
 
 _Source: OW Core Rulebook, p. 235_
 

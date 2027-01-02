@@ -3,7 +3,7 @@ title: "XV8 Crisis Battlesuit"
 slug: xv8-crisis-battlesuit
 type: armour
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

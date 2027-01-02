@@ -3,7 +3,7 @@ title: "Exorcist-class Grand Cruiser"
 slug: exorcist-class-grand-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, grand-cruiser, line-rt]
 sources:
@@ -36,7 +36,9 @@ sources:
 
 ## Description
 
-The Exorcist was originally developed for long range patrols, capable of extended self sufficiency. Operating with a handful of escorts, Exorcists brought the flag to far-flung corners of the galaxy. However, over the millennia the Exorcist has been replaced by ships such as the Mars battlecruiser, though some were kept on in reserve fleets or requisitioned for long patrols. This falling out of favour has meant that many Exorcists have ended up in the hands of Rogue Traders, who find their self sufficiency and large hanger bays quite useful for their needs. Beyond the light of the Imperium, a vessel capable of long cruises and able to defend itself is quite useful, and the rugged Exorcist fits the bill well.
+The Exorcist was originally developed for long range patrols, capable of extended self sufficiency. Operating with a handful of escorts, Exorcists brought the flag to far-flung corners of the galaxy. However, over the millennia the Exorcist has been replaced by ships such as the Mars battlecruiser, though some were kept on in reserve fleets or requisitioned for long patrols.
+
+This falling out of favour has meant that many Exorcists have ended up in the hands of Rogue Traders, who find their self sufficiency and large hanger bays quite useful for their needs. Beyond the light of the Imperium, a vessel capable of long cruises and able to defend itself is quite useful, and the rugged Exorcist fits the bill well.
 
 _Source: RT Battlefleet Koronus, p. 22_
 

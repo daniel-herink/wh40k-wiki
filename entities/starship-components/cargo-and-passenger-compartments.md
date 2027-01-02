@@ -3,7 +3,7 @@ title: "Cargo and Passenger Compartments"
 slug: cargo-and-passenger-compartments
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -162,6 +162,10 @@ _Source: RT Battlefleet Koronus, p. 38–39_
 
 This Component may not be selected more than once per vessel.
 
-When smuggling goods, it can be essential to be able to get rid of those goods in a hurry. Sometimes, there’s an unexpected Imperial entanglement. Other times, that entanglement is something even less savoury. In any case, there are times where it is far wiser to have an empty cargo bay than one filled with expensive, but inconvenient, goods. This bay is ready for those times. Stowed and Secured: When working towards a Trade objective, the players earn an additional 75 Achievement Points towards completing that objective. Quick Exit: As a free action, a member of the bridge crew may open the cargo hatches to forcibly eject all of the cargo into the void and initiate an immediate cleansing of the hold.
+When smuggling goods, it can be essential to be able to get rid of those goods in a hurry. Sometimes, there’s an unexpected Imperial entanglement. Other times, that entanglement is something even less savoury. In any case, there are times where it is far wiser to have an empty cargo bay than one filled with expensive, but inconvenient, goods. This bay is ready for those times.
+
+Stowed and Secured: When working towards a Trade objective, the players earn an additional 75 Achievement Points towards completing that objective.
+
+Quick Exit: As a free action, a member of the bridge crew may open the cargo hatches to forcibly eject all of the cargo into the void and initiate an immediate cleansing of the hold.
 
 _Source: RT Hostile Acquisitions, p. 72_

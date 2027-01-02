@@ -3,7 +3,7 @@ title: "Magos Vathek"
 slug: magos-vathek
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -60,10 +60,14 @@ _Source: DH1 Ascension, p. 202_
 
 ## Description
 
-Magos Vathek is a rogue heretek the Adeptus Mechanicus would dearly love to see put down, although they have been singularly unforthcoming to the agents of the Inquisition as to exactly who he was before he rebelled against Mars’ (and the Imperium’s) authority. It is believed he was an Explorator attached to the fleets of Arch-magos Thule, and that something in the depths of space drove him insane. Now he is hunted equally by the Inquisition and the Machine Cult. Vathek’s goals are well known to the Inquisition (though no less dire for that). He is obsessed with the manipulation of dark technologies to perfect a means of preserving life within previously dead tissue. To this end, he has exhaustively researched and uncovered countless banned and heretical technologies. Some are far older than the Imperium, while others are even xenos in origin. In addition, thousands of Imperial citizens have died in his vile experiments, or even worse, been prolonged in some horrific ‘unlife.’ To the Inquisition, Vathek is a highly dangerous threat to the Imperium who must be eliminated at all costs, and they are willing to pursue him to the darkest corners of the Calixis Sector. This zeal in hunting him is only exceeded by the Mechanicus, who constantly have dozens of kill-teams pursuing him.
+Magos Vathek is a rogue heretek the Adeptus Mechanicus would dearly love to see put down, although they have been singularly unforthcoming to the agents of the Inquisition as to exactly who he was before he rebelled against Mars’ (and the Imperium’s) authority. It is believed he was an Explorator attached to the fleets of Arch-magos Thule, and that something in the depths of space drove him insane. Now he is hunted equally by the Inquisition and the Machine Cult.
+
+Vathek’s goals are well known to the Inquisition (though no less dire for that). He is obsessed with the manipulation of dark technologies to perfect a means of preserving life within previously dead tissue. To this end, he has exhaustively researched and uncovered countless banned and heretical technologies. Some are far older than the Imperium, while others are even xenos in origin. In addition, thousands of Imperial citizens have died in his vile experiments, or even worse, been prolonged in some horrific ‘unlife.’ To the Inquisition, Vathek is a highly dangerous threat to the Imperium who must be eliminated at all costs, and they are willing to pursue him to the darkest corners of the Calixis Sector. This zeal in hunting him is only exceeded by the Mechanicus, who constantly have dozens of kill-teams pursuing him.
 
 ### Running Vathek
 
-Magos Vathek is an archetypical mad scientist, an insane genius willing to sacrifice everything to learn his secrets. Therefore, he is most likely to be found in locations where he may work undisturbed, such as backwater planets without substantial Imperial presence, or the darkest depths of a hive world. Vathek is also extremely solitary, and is unlikely to join forces with local recidivist or criminal elements. Simply put, he has no interest in their goals or motivations, and they have nothing to provide him, save further subjects for his experiments. This does not mean, however, that Vathek is alone or vulnerable in his laboratories. As a former tech-magos, he is likely to set up a wide variety of security systems ranging from las-trips to proximity mines, and have a veritable army of servitors (or reanimated corpses) he can throw at his enemies.
+Magos Vathek is an archetypical mad scientist, an insane genius willing to sacrifice everything to learn his secrets. Therefore, he is most likely to be found in locations where he may work undisturbed, such as backwater planets without substantial Imperial presence, or the darkest depths of a hive world. Vathek is also extremely solitary, and is unlikely to join forces with local recidivist or criminal elements. Simply put, he has no interest in their goals or motivations, and they have nothing to provide him, save further subjects for his experiments.
+
+This does not mean, however, that Vathek is alone or vulnerable in his laboratories. As a former tech-magos, he is likely to set up a wide variety of security systems ranging from las-trips to proximity mines, and have a veritable army of servitors (or reanimated corpses) he can throw at his enemies.
 
 _Source: DH1 Ascension, p. 202–203_

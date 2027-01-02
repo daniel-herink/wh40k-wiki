@@ -3,7 +3,7 @@ title: "Consumables"
 slug: gear/consumables
 type: gear-category
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, consumables] 
 sources:
@@ -72,7 +72,9 @@ Food, drink, smokes, medical supplies, oils and repair materials. Some lines tre
 
 #### Black Crusade
 
-Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them. Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage ([Poor Craftsmanship](../qualities/craftsmanship.md) is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.
+Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them.
+
+Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage ([Poor Craftsmanship](../qualities/craftsmanship.md) is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.
 
 _Source: BC Core Rulebook, p. 182_
 
@@ -327,7 +329,9 @@ See also: [Medikit (Advanced)](#medikit-advanced).
 
 #### Rogue Trader
 
-Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful [Medicae](../skills/medicae-skill.md) Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
+Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer.
+
+An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful [Medicae](../skills/medicae-skill.md) Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
 
 _Source: RT Faith and Coin, p. 97_
 
@@ -368,7 +372,9 @@ _Source: RT Living Errata v1.4, p. 4_
 
 #### Deathwatch
 
-The tool of an Apothecary’s trade, a narthecium contains implements specially designed for Space Marine physiology and for performing first aid without having to remove the patient’s power armour. It also comprises various counterseptics, skin patches, transfusions and other compounds engineered for the Space Marines’ physiology, and several stasis tubes for storing recovered gene-seed. A narthecium grants a +20 Bonus to [Medicae](../skills/medicae-skill.md) Tests made on a Space Marine patient. It also raises the Threshold at which the patient is considered Lightly Damaged to 3 times his Toughness Bonus, and doubles the amount of damage healed by first aid. A narthecium also holds ten doses of any one drug. The drug must be acquired separately.
+The tool of an Apothecary’s trade, a narthecium contains implements specially designed for Space Marine physiology and for performing first aid without having to remove the patient’s power armour. It also comprises various counterseptics, skin patches, transfusions and other compounds engineered for the Space Marines’ physiology, and several stasis tubes for storing recovered gene-seed.
+
+A narthecium grants a +20 Bonus to [Medicae](../skills/medicae-skill.md) Tests made on a Space Marine patient. It also raises the Threshold at which the patient is considered Lightly Damaged to 3 times his Toughness Bonus, and doubles the amount of damage healed by first aid. A narthecium also holds ten doses of any one drug. The drug must be acquired separately.
 
 _Source: DW Core Rulebook, p. 174_
 
@@ -413,7 +419,9 @@ _Source: RT Into the Storm, p. 135_
 
 #### Dark Heresy (1st ed.)
 
-“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component. Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the [Medicae](../skills/medicae-skill.md) skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.
+“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component.
+
+Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the [Medicae](../skills/medicae-skill.md) skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155_
 
@@ -469,7 +477,9 @@ _Source: RT Into the Storm, p. 135_
 
 #### Dark Heresy (1st ed.)
 
-The world of Dusk is far more famed for its extreme deadliness than the rare few creatures that can aid one’s life instead of quickly ending it. Still, it is from the swamps of Dusk that the exceedingly useful ration grubs hail. Originally discovered during a survey by an Adeptus Mechanicus Genetor explorator team, ration grubs are a phenomenally rich source of nutrients. A single freeze-dried grub, which is about the size of a man’s thumb, provides a subsistence level of nutrients sufficient for a full day, however, the grub’s indescribably foul taste and trace toxins make it a poor choice for a long term diet. Some seasoned travellers like to joke that, as natives of Dusk, ration grubs continue to be deadly to one’s appetite if nothing else.
+The world of Dusk is far more famed for its extreme deadliness than the rare few creatures that can aid one’s life instead of quickly ending it. Still, it is from the swamps of Dusk that the exceedingly useful ration grubs hail. Originally discovered during a survey by an Adeptus Mechanicus Genetor explorator team, ration grubs are a phenomenally rich source of nutrients. A single freeze-dried grub, which is about the size of a man’s thumb, provides a subsistence level of nutrients sufficient for a full day, however, the grub’s indescribably foul taste and trace toxins make it a poor choice for a long term diet.
+
+Some seasoned travellers like to joke that, as natives of Dusk, ration grubs continue to be deadly to one’s appetite if nothing else.
 
 _Source: DH1 The Inquisitor's Handbook, p. 156_
 
@@ -493,7 +503,9 @@ Same text in: RT Core Rulebook p. 143.
 
 #### Dark Heresy (2nd ed.)
 
-These small pouches contain concentrated or dehydrated foodstuffs suitable for one complete meal, and also include vitamin supplements, water puri-tabs, a protein bar, and heating pellets. Well-made packs are actually quite palatable, but even a master Ratling chef would have difficulty with the poor ingredients used in cheaper packs. Besides the benefits of holding off starvation, ration packs can help to keep an Acolyte effective in the field. Eating one or more ration packs (or other, comparable meals) during a period of rest of at least two hours removes one additional level of [Fatigue](../rules/injury-and-healing.md).
+These small pouches contain concentrated or dehydrated foodstuffs suitable for one complete meal, and also include vitamin supplements, water puri-tabs, a protein bar, and heating pellets. Well-made packs are actually quite palatable, but even a master Ratling chef would have difficulty with the poor ingredients used in cheaper packs.
+
+Besides the benefits of holding off starvation, ration packs can help to keep an Acolyte effective in the field. Eating one or more ration packs (or other, comparable meals) during a period of rest of at least two hours removes one additional level of [Fatigue](../rules/injury-and-healing.md).
 
 _Source: DH2 Core Rulebook, p. 174_
 
@@ -539,7 +551,9 @@ _Source: OW Core Rulebook, p. 200_
 
 #### Dark Heresy (2nd ed.)
 
-These common beverages offer a mild stimulant effect as well as pleasing taste. Hot recaf starts many days across the sector, from Imperial Guardsmen fighting on combat lines against the xenos threat to Acolytes striving to stay alert on an all-night vigil near a suspected cult hideout. Consuming recaf helps to hone senses dulled by exhaustion, and a dose removes one level of Fatigue from the character. The cumulative penalty to Toughness tests taken for consuming additional doses of recaf is –20 instead of the normal –10.
+These common beverages offer a mild stimulant effect as well as pleasing taste. Hot recaf starts many days across the sector, from Imperial Guardsmen fighting on combat lines against the xenos threat to Acolytes striving to stay alert on an all-night vigil near a suspected cult hideout.
+
+Consuming recaf helps to hone senses dulled by exhaustion, and a dose removes one level of Fatigue from the character. The cumulative penalty to Toughness tests taken for consuming additional doses of recaf is –20 instead of the normal –10.
 
 _Source: DH2 Core Rulebook, p. 174_
 
@@ -630,7 +644,11 @@ _Source: DH2 Core Rulebook, p. 174_
 
 #### Dark Heresy (1st ed.)
 
-Originating from the planet of Munsk in the Josian Reach, spirit tonic is an alcoholic brew produced mainly on the northern continent. Its ingredients are not wildly known, though, there are rumours that the corpses of the small rodents dominating that area of the planet may be the primary ingredient, however, such whispers have yet to be proven. Regardless, steed tonic is infamous for its wretched flavour, inspiring many theories about just what exactly is in it. Known to its detractors as “coward juice”, consuming a measure of this foul fluid inspires a degree of “courage” to the imbiber. The natives of Munsk believe a swig can dull the pangs of fear and thus nearly all warriors drink the fluid before hunting, waging war or confronting their spouse. This vile concoction conceals a powerful narcotic poison, once ingested it grants a +10 bonus on all Fear Tests made for the next 1d5 hours. However, it impairs judgment, inflicting a –10 penalty on all Intelligence based Tests during this period. This substance is also addictive and more than capable of inflicting permanent brain damage in a frequent user.
+Originating from the planet of Munsk in the Josian Reach, spirit tonic is an alcoholic brew produced mainly on the northern continent. Its ingredients are not wildly known, though, there are rumours that the corpses of the small rodents dominating that area of the planet may be the primary ingredient, however, such whispers have yet to be proven. Regardless, steed tonic is infamous for its wretched flavour, inspiring many theories about just what exactly is in it.
+
+Known to its detractors as “coward juice”, consuming a measure of this foul fluid inspires a degree of “courage” to the imbiber. The natives of Munsk believe a swig can dull the pangs of fear and thus nearly all warriors drink the fluid before hunting, waging war or confronting their spouse.
+
+This vile concoction conceals a powerful narcotic poison, once ingested it grants a +10 bonus on all Fear Tests made for the next 1d5 hours. However, it impairs judgment, inflicting a –10 penalty on all Intelligence based Tests during this period. This substance is also addictive and more than capable of inflicting permanent brain damage in a frequent user.
 
 _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Spirit Tonic, Munsk”)_
 
@@ -648,7 +666,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Spirit Tonic,
 
 #### Dark Heresy (1st ed.)
 
-The Styger is a beast of burden found on Fervious. Shortly after a Styger gives birth to a whelp, it produces a viscous fluid on which its young feeds. So thick is this vile substance that when a human consumes it, the milk coats the throat, windpipe and stomach for up to a day after being ingested. As well as being full of nutrients and proteins, the people of Fervious have found that the milk engenders resilience to poisons and toxins. The Styger milk is so effective at neutralizing toxins that all Fervious’s nobles, as a matter of course, drink it before eating. This has led to substantial trade for Styger dairy farmers who, before the discovery of the milk’s benefits, were nothing more than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly. Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.
+The Styger is a beast of burden found on Fervious. Shortly after a Styger gives birth to a whelp, it produces a viscous fluid on which its young feeds. So thick is this vile substance that when a human consumes it, the milk coats the throat, windpipe and stomach for up to a day after being ingested. As well as being full of nutrients and proteins, the people of Fervious have found that the milk engenders resilience to poisons and toxins.
+
+The Styger milk is so effective at neutralizing toxins that all Fervious’s nobles, as a matter of course, drink it before eating. This has led to substantial trade for Styger dairy farmers who, before the discovery of the milk’s benefits, were nothing more than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly.
+
+Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.
 
 _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Styger Milk, Fervious”)_
 

@@ -2,8 +2,8 @@
 title: Using Armour
 slug: using-armour
 type: rules
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -49,7 +49,9 @@ _Source: DH1 Core Rulebook, p. 145_
 
 ## Rogue Trader
 
-The 41st Millennium is not only filled with dangerous enemies but also dangerous weapons, either of which could easily maim or kill in a heartbeat. Nearly every race in the galaxy has developed protective measures, ranging from simple animal skins to highly sophisticated powered shells and protective energy fields. Depending on the society, even civilians may wear armour in their daily routine. When one routinely operates beyond the fringes of the Imperium, this is even more essential, for while opportunities await with each new voyage, so too do grave dangers and unknown threats. Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description.
+The 41st Millennium is not only filled with dangerous enemies but also dangerous weapons, either of which could easily maim or kill in a heartbeat. Nearly every race in the galaxy has developed protective measures, ranging from simple animal skins to highly sophisticated powered shells and protective energy fields. Depending on the society, even civilians may wear armour in their daily routine. When one routinely operates beyond the fringes of the Imperium, this is even more essential, for while opportunities await with each new voyage, so too do grave dangers and unknown threats.
+
+Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description.
 
 **Armour Type:** The type of armour it is.
 
@@ -69,7 +71,9 @@ _Source: RT Core Rulebook, p. 138_
 
 ## Deathwatch
 
-In the 41st Millennium mankind faces not just the alien menace, but treachery and war from within. Protective measures have multiplied and diversified with every threat. While the Space Marines rely on various forms of their signature power armour, the common Imperial citizen must settle for far less advanced means of defence. Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description:
+In the 41st Millennium mankind faces not just the alien menace, but treachery and war from within. Protective measures have multiplied and diversified with every threat. While the Space Marines rely on various forms of their signature power armour, the common Imperial citizen must settle for far less advanced means of defence.
+
+Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description:
 
 **Armour Type:** The type of armour it is.
 
@@ -103,7 +107,9 @@ _Source: DW Core Rulebook, p. 164_
 
 ## Black Crusade
 
-It is a true indication of Imperial hypocrisy that though the sheep prattle on about how their faith in their False Emperor is their best defence, almost all go into battle layered in as much armour as possible. A Heretic knows better; there may be gods watching and perhaps aiding him as it suits them, but it is his own responsibility to defend himself against a hostile galaxy. This may range from millennia-old suits of power armour that predate the Imperium itself to the latest protective energy fields stolen from assassinated planetary governors. Combat squads of course will wear military armour, whilst saboteurs or terrorists must rely on less obvious defensive gear such as simple padded cloaks. Whatever the form, armour provides Armour Points (AP) to various locations on a character’s body. In addition some kinds of armour have special properties noted in their description.
+It is a true indication of Imperial hypocrisy that though the sheep prattle on about how their faith in their False Emperor is their best defence, almost all go into battle layered in as much armour as possible. A Heretic knows better; there may be gods watching and perhaps aiding him as it suits them, but it is his own responsibility to defend himself against a hostile galaxy. This may range from millennia-old suits of power armour that predate the Imperium itself to the latest protective energy fields stolen from assassinated planetary governors. Combat squads of course will wear military armour, whilst saboteurs or terrorists must rely on less obvious defensive gear such as simple padded cloaks.
+
+Whatever the form, armour provides Armour Points (AP) to various locations on a character’s body. In addition some kinds of armour have special properties noted in their description.
 
 **Armour Type:** The type of armour it is.
 
@@ -123,7 +129,11 @@ _Source: BC Core Rulebook, p. 174_
 
 ### Power Armour Sub-Systems (BC)
 
-Power armour is more than simply protective gear. It is also defined by its numerous sub-systems, a host of devices that augment the wearer’s combat prowess until he is the consummate warrior. Some of these systems are shared across human and Legion power armour, while others are limited to the Traitor Adeptus Astartes only. However, the Disciples of Chaos do not have access to the resources of the Imperium, including its massive foundries, forges, manufactorums, and supply depots. Many suits of power armour were originally Imperial in manufacture, having fallen into the hands of renegades centuries or even millennia ago. Though they may have started with their systems entirely intact, years without proper maintenance and replacement parts means certain sub-systems may no longer be operable. Whenever someone obtains (or begins play) with a suit of power armour, they may choose three sub-systems from the following lists as sub-systems that are still operational. Legion power armour and human power armour may select sub-systems from the general power armour sub-systems list. In addition, Legion power armour may select from the Legion power armour sub-systems list.
+Power armour is more than simply protective gear. It is also defined by its numerous sub-systems, a host of devices that augment the wearer’s combat prowess until he is the consummate warrior. Some of these systems are shared across human and Legion power armour, while others are limited to the Traitor Adeptus Astartes only.
+
+However, the Disciples of Chaos do not have access to the resources of the Imperium, including its massive foundries, forges, manufactorums, and supply depots. Many suits of power armour were originally Imperial in manufacture, having fallen into the hands of renegades centuries or even millennia ago. Though they may have started with their systems entirely intact, years without proper maintenance and replacement parts means certain sub-systems may no longer be operable.
+
+Whenever someone obtains (or begins play) with a suit of power armour, they may choose three sub-systems from the following lists as sub-systems that are still operational. Legion power armour and human power armour may select sub-systems from the general power armour sub-systems list. In addition, Legion power armour may select from the Legion power armour sub-systems list.
 
 #### General Power Armour Sub-Systems (BC)
 
@@ -167,7 +177,9 @@ _Source: BC Core Rulebook, p. 176–177_
 
 ## Only War
 
-The 41st Millennium is not only filled with dangerous enemies, but also dangerous weapons, any of which can maim or kill in a heartbeat. Nearly every race in the galaxy has developed protective measures, ranging from simple animal skins to highly sophisticated powered shells and protective energy fields. Depending on the society, even civilians may wear armour in their daily routine. When one routinely operates in the warzones of the Imperium, this is even more essential. Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description.
+The 41st Millennium is not only filled with dangerous enemies, but also dangerous weapons, any of which can maim or kill in a heartbeat. Nearly every race in the galaxy has developed protective measures, ranging from simple animal skins to highly sophisticated powered shells and protective energy fields. Depending on the society, even civilians may wear armour in their daily routine. When one routinely operates in the warzones of the Imperium, this is even more essential.
+
+Armour provides Armour Points (AP) to various locations on a character’s body. In addition, some kinds of armour have special properties noted in their description.
 
 **Armour Type:** The type of armour it is.
 

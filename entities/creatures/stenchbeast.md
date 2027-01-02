@@ -3,7 +3,7 @@ title: "Stenchbeast"
 slug: stenchbeast
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -50,11 +50,19 @@ _Source: DH1 Creatures Anathema, p. 67_
 
 ## Description
 
-In the fetid wastes of Strank lives the infamous Stenchbeast, a creature so pungent in aroma it’s become a byword for anything foul and odorous in Calixis Sector. While most consider it to be nothing more than a metaphor for filth and the fuel for many a crude, lowbrow joke, the truth is horrible. Stenchbeasts have a corpulent human–like form and, if capable of standing erect, would be nearly three metres in height. Normally, they wallow on all fours in the dark waters of the swamps in which they dwell, grunting and bellowing to each other as they feed on tender water plants and small animals too slow to escape from them. Covered in rolls of fat, it’s a wonder they can move their vast bulks, but they are swifter than they appear, and a charging Stenchbeast can be a fearsome sight indeed. Their once–human faces are bloated and bestial, with pig–like eyes and heavy jowls. Their hair is lank and greasy and grows in thickets along the neck, spine, and lower abdomen. The hide of a Stenchbeast is a maze of cracks and fissures, each split showing multiple layers of rotting flesh underneath. The outer layers of skin often slough off in great sheets, only to be consumed in turn by the Stenchbeast itself. This cycle of decay and renewal results in the horrid stink that gives the Stenchbeast its name and sector–wide renown. Each creature emits an eye–watering reek capable of eventually defeating even the most advanced respirators. When attacked, a Stenchbeast usually tries to rush its attacker, attempting to bowl it over so it can trample it into the muck and mire of the swamp. While its teeth are too small to be of any use, a Stenchbeast still retains a semblance of human hands, which it uses to push a foe under the water’s surface, seeking to simultaneously pummel and drown its opponent.
+In the fetid wastes of Strank lives the infamous Stenchbeast, a creature so pungent in aroma it’s become a byword for anything foul and odorous in Calixis Sector. While most consider it to be nothing more than a metaphor for filth and the fuel for many a crude, lowbrow joke, the truth is horrible.
+
+Stenchbeasts have a corpulent human–like form and, if capable of standing erect, would be nearly three metres in height. Normally, they wallow on all fours in the dark waters of the swamps in which they dwell, grunting and bellowing to each other as they feed on tender water plants and small animals too slow to escape from them. Covered in rolls of fat, it’s a wonder they can move their vast bulks, but they are swifter than they appear, and a charging Stenchbeast can be a fearsome sight indeed. Their once–human faces are bloated and bestial, with pig–like eyes and heavy jowls. Their hair is lank and greasy and grows in thickets along the neck, spine, and lower abdomen.
+
+The hide of a Stenchbeast is a maze of cracks and fissures, each split showing multiple layers of rotting flesh underneath. The outer layers of skin often slough off in great sheets, only to be consumed in turn by the Stenchbeast itself. This cycle of decay and renewal results in the horrid stink that gives the Stenchbeast its name and sector–wide renown. Each creature emits an eye–watering reek capable of eventually defeating even the most advanced respirators.
+
+When attacked, a Stenchbeast usually tries to rush its attacker, attempting to bowl it over so it can trample it into the muck and mire of the swamp. While its teeth are too small to be of any use, a Stenchbeast still retains a semblance of human hands, which it uses to push a foe under the water’s surface, seeking to simultaneously pummel and drown its opponent.
 
 ### Adventure Seed
 
-Sent to eradicate the Stenchbeasts on Strank, the Acolytes are tasked with finding Interrogator Sarangaas, who vanished on Strank while investigating the same creatures himself. Once the Acolytes start to search for the Stenchbeasts, the GM then introduces some of the rumours surrounding the creatures—such as their supposed immortality due to Warp contact. This information leads to the temple where some of the original colonists worshipped the Ruinous Powers. There, the Acolytes find more Stenchbeasts, including some that haven’t sunk into mindless bestiality, as well as the altar where cultists sacrifice their fellow citizens of Strank to nameless warp–spawned horrors.
+Sent to eradicate the Stenchbeasts on Strank, the Acolytes are tasked with finding Interrogator Sarangaas, who vanished on Strank while investigating the same creatures himself.
+
+Once the Acolytes start to search for the Stenchbeasts, the GM then introduces some of the rumours surrounding the creatures—such as their supposed immortality due to Warp contact. This information leads to the temple where some of the original colonists worshipped the Ruinous Powers. There, the Acolytes find more Stenchbeasts, including some that haven’t sunk into mindless bestiality, as well as the altar where cultists sacrifice their fellow citizens of Strank to nameless warp–spawned horrors.
 
 ### From the journals of Inquisitor Felroth Gelt 401.737.M41
 

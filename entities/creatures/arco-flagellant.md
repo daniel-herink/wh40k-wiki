@@ -3,7 +3,7 @@ title: "Arco-flagellant"
 slug: arco-flagellant
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [creature, servitors-and-servo-skulls, line-dh1, line-dh2]
 sources:
@@ -98,7 +98,13 @@ _Source: DH1 Disciples of the Dark Gods, p. 40_
 
 ### Description
 
-Arco-flagellants are heretics who have been implanted with brutal weaponry and drug injectors and boosted by muscle grafts so that they become terrifying cyborg berserkers who can be unleashed on those who have fallen in the sight of the Emperor. The sentence of arco-flagellation is reserved for the worst of sinners and heretics. The condemned are mentally and physically transformed into engines of destruction, kept in check by a pacifier helm. With a word, the implanted aggression inhibitors and stream of sacred chanting from the pacifier helm shuts down. Then, huge quantities of combat drugs, muscle stimulators, and pain suppressors are dumped into the arco-flagellant’s body, instantly turning it into a superhuman blur of taut muscle and thrashing weapons. Arco-flagellants are created and controlled by the Ecclesiarchy, though thanks to the Temple Tendency’s infiltrations, the cult has gained the use of a number of these once-human weapons. The Temple has even turned a small number of kidnapped Ecclesiarchy priests into arco-flagellants in a spiteful reversal of the Ecclesiarchy’s own justice. The arco-flagellant profile is presented in two modes: active and passive. Although the abilities vary, Wounds are carried over between the two modes, and severe injures sustained in the active mode may cause the creature to drop dead once deactivated.
+Arco-flagellants are heretics who have been implanted with brutal weaponry and drug injectors and boosted by muscle grafts so that they become terrifying cyborg berserkers who can be unleashed on those who have fallen in the sight of the Emperor. The sentence of arco-flagellation is reserved for the worst of sinners and heretics. The condemned are mentally and physically transformed into engines of destruction, kept in check by a pacifier helm.
+
+With a word, the implanted aggression inhibitors and stream of sacred chanting from the pacifier helm shuts down. Then, huge quantities of combat drugs, muscle stimulators, and pain suppressors are dumped into the arco-flagellant’s body, instantly turning it into a superhuman blur of taut muscle and thrashing weapons.
+
+Arco-flagellants are created and controlled by the Ecclesiarchy, though thanks to the Temple Tendency’s infiltrations, the cult has gained the use of a number of these once-human weapons. The Temple has even turned a small number of kidnapped Ecclesiarchy priests into arco-flagellants in a spiteful reversal of the Ecclesiarchy’s own justice.
+
+The arco-flagellant profile is presented in two modes: active and passive. Although the abilities vary, Wounds are carried over between the two modes, and severe injures sustained in the active mode may cause the creature to drop dead once deactivated.
 
 _Source: DH1 Disciples of the Dark Gods, p. 40_
 
@@ -174,7 +180,11 @@ _Source: DH1 Blood of Martyrs, p. 123_
 
 ### Description
 
-For those heretics found guilty of heresies of insufficient severity to warrant immediate execution, there is another fate in store: arco-flagellation. An arco-flagellant undergoes an extended program of surgical modification, including muscle grafts, combat drug injections, and cyberneticallyimplanted weaponry. At the same time, the subject’s mind is reconditioned to turn him into a berserk killing machine who seeks only to destroy enemies of the Emperor. Normally, an arco-flagellant is kept calm through the use of a sealed pacifier helmet. The helmet floods the arcoflagellant’s senses with sacred images and songs, which renders the arco-flagellant virtually unresponsive to outside stimuli. However, once the proper activation word is given, the sensory input stops and a cocktail of combat drugs and stimulants are pumped in the arco-flagellant’s body, turning the once-passive cyborg into a frightening and fearless combatant that exists only to destroy everything it sees. The use of a deactivation word will cause the arco-flagellant to shut down and resume its passive state. The arco-flagellant profile presents both the passive and active modes. Wounds suffered in one mode are carried over to the other. Thus, it’s possible for an arco-flagellant in active mode to suffer sufficient wounds to cause it to collapse once it reverts to passive mode.
+For those heretics found guilty of heresies of insufficient severity to warrant immediate execution, there is another fate in store: arco-flagellation. An arco-flagellant undergoes an extended program of surgical modification, including muscle grafts, combat drug injections, and cyberneticallyimplanted weaponry. At the same time, the subject’s mind is reconditioned to turn him into a berserk killing machine who seeks only to destroy enemies of the Emperor.
+
+Normally, an arco-flagellant is kept calm through the use of a sealed pacifier helmet. The helmet floods the arcoflagellant’s senses with sacred images and songs, which renders the arco-flagellant virtually unresponsive to outside stimuli. However, once the proper activation word is given, the sensory input stops and a cocktail of combat drugs and stimulants are pumped in the arco-flagellant’s body, turning the once-passive cyborg into a frightening and fearless combatant that exists only to destroy everything it sees. The use of a deactivation word will cause the arco-flagellant to shut down and resume its passive state.
+
+The arco-flagellant profile presents both the passive and active modes. Wounds suffered in one mode are carried over to the other. Thus, it’s possible for an arco-flagellant in active mode to suffer sufficient wounds to cause it to collapse once it reverts to passive mode.
 
 _Source: DH1 Blood of Martyrs, p. 123_
 

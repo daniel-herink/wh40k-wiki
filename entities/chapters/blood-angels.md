@@ -3,7 +3,7 @@ title: "Blood Angels"
 slug: blood-angels
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -19,15 +19,23 @@ sources:
 
 ## Characters of the Chapter
 
-The Blood Angels’ battle honours encompass millennia of victories, many purchased with ferocity in close-quarters combat. Blood Angels Space Marines have developed great manual dexterity and coordination in the pursuit of art, due to their exceptionally long life spans. Blood Angels Space Marines gain the following benefits: +5 Weapon Skill, +5 Agility, and the Blood Frenzy Solo Mode ability (see page 217).
+The Blood Angels’ battle honours encompass millennia of victories, many purchased with ferocity in close-quarters combat. Blood Angels Space Marines have developed great manual dexterity and coordination in the pursuit of art, due to their exceptionally long life spans.
+
+Blood Angels Space Marines gain the following benefits: +5 Weapon Skill, +5 Agility, and the Blood Frenzy Solo Mode ability (see page 217).
 
 ## Demeanour: The Red Thirst
 
-The Red Thirst is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Blood Angels Chapter. Deep within the psyche of every Blood Angel is a destructive yearning, a battle fury and blood hunger that must be held in abeyance in every waking moment. Few Battle-Brothers can hold the Red Thirst in check unceasingly—it is far from unknown for Blood Angels to temporarily succumb to its lure at the height of battle. The Red Thirst is the Blood Angels’ darkest secret and greatest curse, but it is also their greatest salvation—for it brings with it a humility and understanding of their own failings which make them truly the most noble of the Space Marines.
+The Red Thirst is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Blood Angels Chapter. Deep within the psyche of every Blood Angel is a destructive yearning, a battle fury and blood hunger that must be held in abeyance in every waking moment. Few Battle-Brothers can hold the Red Thirst in check unceasingly—it is far from unknown for Blood Angels to temporarily succumb to its lure at the height of battle.
+
+The Red Thirst is the Blood Angels’ darkest secret and greatest curse, but it is also their greatest salvation—for it brings with it a humility and understanding of their own failings which make them truly the most noble of the Space Marines.
 
 ## Combat Doctrine
 
-The Blood Angels adhere closely to the organisation laid down in Roboute Guilliman’s Codex Astartes, and the Chapter’s Battle-Brothers are equipped in a similar manner to most other Space Marines. The Battle-Brothers often display a savage desire to engage their foes in the fury of close combat, their rage growing all the stronger the closer to succumbing to the Red Thirst the Blood Angel steps. Most of the time, the Blood Angels are able to hold their curse in check, but those they engage in assault soon discover the bloodthirsty savagery of the sons of Sanguinius. Blood Angels are unique amongst the Space Marines in that their gene-seed contains the encoded experience of their Primarch, and most deeply imprinted of all is the memory of Sanguinius’ final battle with Horus. Sometimes, on the eve of battle, an event or circumstance will trigger this embedded memory and the Battle-Brother’s mind is suddenly wrenched into the distant past. The Black Rage overcomes the Blood Angel as the memories and consciousness of Sanguinius intrude upon his mind, and dire events ten thousand years old flood into the present. A warrior overcome with the Black Rage appears half mad with fury; he is unable to distinguish past from present and does not recognise his comrades. He may believe he is Sanguinius upon the eve of his destruction, and the bloody battles of the Horus Heresy are raging all around him. Such a Battle-Brother stands at the end of his travails, for his path leads only to the Death Company, where he and the Chapter’s other damned souls will fight one final battle in Sanguinius’ name under the guidance of a Chaplain. These individuals each fight their own battle, perhaps believing themselves to be waging the wars of the Horus Heresy at the side of their beloved primarch. Death for the members of the Death Company is a blessed mercy, for those not consumed in the cleansing fires of battle must be restrained and imprisoned, for their safety and that of their brethren, until the next battle.
+The Blood Angels adhere closely to the organisation laid down in Roboute Guilliman’s Codex Astartes, and the Chapter’s Battle-Brothers are equipped in a similar manner to most other Space Marines. The Battle-Brothers often display a savage desire to engage their foes in the fury of close combat, their rage growing all the stronger the closer to succumbing to the Red Thirst the Blood Angel steps. Most of the time, the Blood Angels are able to hold their curse in check, but those they engage in assault soon discover the bloodthirsty savagery of the sons of Sanguinius.
+
+Blood Angels are unique amongst the Space Marines in that their gene-seed contains the encoded experience of their Primarch, and most deeply imprinted of all is the memory of Sanguinius’ final battle with Horus. Sometimes, on the eve of battle, an event or circumstance will trigger this embedded memory and the Battle-Brother’s mind is suddenly wrenched into the distant past. The Black Rage overcomes the Blood Angel as the memories and consciousness of Sanguinius intrude upon his mind, and dire events ten thousand years old flood into the present.
+
+A warrior overcome with the Black Rage appears half mad with fury; he is unable to distinguish past from present and does not recognise his comrades. He may believe he is Sanguinius upon the eve of his destruction, and the bloody battles of the Horus Heresy are raging all around him. Such a Battle-Brother stands at the end of his travails, for his path leads only to the Death Company, where he and the Chapter’s other damned souls will fight one final battle in Sanguinius’ name under the guidance of a Chaplain. These individuals each fight their own battle, perhaps believing themselves to be waging the wars of the Horus Heresy at the side of their beloved primarch. Death for the members of the Death Company is a blessed mercy, for those not consumed in the cleansing fires of battle must be restrained and imprisoned, for their safety and that of their brethren, until the next battle.
 
 ## Pasts
 
@@ -71,7 +79,9 @@ _Source: DW First Founding, p. 46_
 
 How Oaths work is described under [Oath-Taking](../rules/missions.md#oath-taking-dw).
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Blood Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Blood Angels, like their Primarch, believe absolutely in the promise of a better future for Mankind, citing their transformation from wretched wasteland dwellers to beings of angelic mien as an example of this. Blood Angels Space Marines strive to protect that hope, even if it takes the final breath of the very last Son of Sanguinius to bring about that future.
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Blood Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook.
+
+The Blood Angels, like their Primarch, believe absolutely in the promise of a better future for Mankind, citing their transformation from wretched wasteland dwellers to beings of angelic mien as an example of this. Blood Angels Space Marines strive to protect that hope, even if it takes the final breath of the very last Son of Sanguinius to bring about that future.
 
 **Prerequisite:** Any Battle-Brother of the Blood Angels Chapter
 

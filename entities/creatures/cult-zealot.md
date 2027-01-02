@@ -3,7 +3,7 @@ title: "Cult Zealot"
 slug: cult-zealot
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -45,6 +45,8 @@ _Source: BC Core Rulebook, p. 361_
 
 ## Description
 
-The lowliest of mortal worshippers of the Chaos gods, but also the most numerous, are the members of the secretive cults throughout the Imperium. Found among nearly every strata of Imperial society, few suspect their true motivations. These wretched cowards embrace the darkness inwardly while performing the duties of their regular life unchanged, refusing to make their twisted faith known for fear of torture and death. When discovered, their true devotion exposed for all to see, these vile souls are driven mad by the prospect of the purge which awaits them, doing whatever it takes to flee if possible or, if not, to silence those who know their secret. Coming as they do from nearly any level of Imperial station, cultists bring a variety of arms to bear. When confronted directly, they use whatever they have at their disposal to protect themselves and fulfil the will of their gods. Many cultists possess a fanatical devotion to their patron deity and would rather sacrifice themselves than see their master’s plans foiled.
+The lowliest of mortal worshippers of the Chaos gods, but also the most numerous, are the members of the secretive cults throughout the Imperium. Found among nearly every strata of Imperial society, few suspect their true motivations. These wretched cowards embrace the darkness inwardly while performing the duties of their regular life unchanged, refusing to make their twisted faith known for fear of torture and death. When discovered, their true devotion exposed for all to see, these vile souls are driven mad by the prospect of the purge which awaits them, doing whatever it takes to flee if possible or, if not, to silence those who know their secret.
+
+Coming as they do from nearly any level of Imperial station, cultists bring a variety of arms to bear. When confronted directly, they use whatever they have at their disposal to protect themselves and fulfil the will of their gods. Many cultists possess a fanatical devotion to their patron deity and would rather sacrifice themselves than see their master’s plans foiled.
 
 _Source: BC Core Rulebook, p. 361_

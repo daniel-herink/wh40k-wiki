@@ -3,7 +3,7 @@ title: "Carrack-class Transport"
 slug: carrack-class-transport
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, transport, line-rt]
 sources:
@@ -31,6 +31,8 @@ sources:
 
 ## Description
 
-The Carrack class is a recent attempt to recreate the ancient star galleon concept. The increasing impression amongst commercial shipbuilders—in common with many citizens of the Imperium—is that the galaxy is becoming a more dangerous place, and that the end times are fast approaching. Certain Chartist captains place their faith in solidly built, well armed freighters, designed from the ground up to be capable of carrying heavy loads while also tackling light raiders or other miscreants. The Carrack class is a product of the shipyards that sit on the adjoining edges of the Calixis and Ixianid Sectors, where travellers must often stand alone against the foulest of terrors that boil up from the depths of intergalactic space. Robust and vigourous, these stout craft give the lie to the trite accusation that Imperial shipbuilding is a dying art. Though the design is less than 1,000 years old, these ships are as bold and strong as any transport of their size in the history of the Imperium, and have driven off many ill-advised pirate raids.
+The Carrack class is a recent attempt to recreate the ancient star galleon concept. The increasing impression amongst commercial shipbuilders—in common with many citizens of the Imperium—is that the galaxy is becoming a more dangerous place, and that the end times are fast approaching. Certain Chartist captains place their faith in solidly built, well armed freighters, designed from the ground up to be capable of carrying heavy loads while also tackling light raiders or other miscreants.
+
+The Carrack class is a product of the shipyards that sit on the adjoining edges of the Calixis and Ixianid Sectors, where travellers must often stand alone against the foulest of terrors that boil up from the depths of intergalactic space. Robust and vigourous, these stout craft give the lie to the trite accusation that Imperial shipbuilding is a dying art. Though the design is less than 1,000 years old, these ships are as bold and strong as any transport of their size in the history of the Imperium, and have driven off many ill-advised pirate raids.
 
 _Source: RT Battlefleet Koronus, p. 30_

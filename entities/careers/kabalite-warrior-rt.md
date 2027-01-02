@@ -3,7 +3,7 @@ title: "Kabalite Warrior (RT)"
 slug: kabalite-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -24,7 +24,15 @@ sources:
 
 –Anshir Kaelath, of the Kabal of the Shadowed Thorns
 
-The Kabal of the Shadowed Thorns are one of a number of Kabals who are known to sell their services to the wealthy and powerful of other species. Willing to raid and murder for raw materials, slaves, or any number of more esoteric “prices,” their services are at once remorselessly vicious and wreathed in guile and secrecy, performed swiftly and with little or no trace of their passage but the carnage they have wrought. The scale of these services varies immensely, from singular raids at a particular time and place, to massive campaigns of terror and bloodshed, to the protracted assistance of a small group of warriors. At times, single agents of the Kabal will be loaned to aid in the endeavours of a client. These solitary warriors are deadly examples of their kind, and though they loathe mixing with lesser creatures, they are willing to put aside their revulsion for the sake of their mission. Even then, many refuse to lower themselves to the level of conversing with their erstwhile employers in their own language, favouring sophisticated translator devices that convert their complex, harsh argot into the crude tongue of their employers. All Eldar live for centuries if allowed to carry out a natural lifespan. Though most Dark Eldar lives are abruptly ended by the blades, projectiles, or venoms of enemies or rivals, the strong and the cunning can endure for millennia, and even slip through the grasp of mortal wounds, thanks to the dark secrets of the Haemonculi. Dark Eldar who survive and ascend to such heights are ageless terrors, swifter than human thought and capable of feats of appalling prowess when fuelled by the agonies of their many victims. They can dance through the fleeting gaps in deadly bursts of automatic fire and shear through foes at a tremendous rate in close combat or with vicious and exotic firearms, their power and dread majesty growing with each act of unspeakable violence that they inflict. Such is the puissance of this dark legacy that even the rank and file, half-born shock troops of the Dark Eldar share in a measure of this might, and can use it to their own ends on their relentless quest to claw their way up into the ranks of the great lords and masters of fear.
+The Kabal of the Shadowed Thorns are one of a number of Kabals who are known to sell their services to the wealthy and powerful of other species. Willing to raid and murder for raw materials, slaves, or any number of more esoteric “prices,” their services are at once remorselessly vicious and wreathed in guile and secrecy, performed swiftly and with little or no trace of their passage but the carnage they have wrought. The scale of these services varies immensely, from singular raids at a particular time and place, to massive campaigns of terror and bloodshed, to the protracted assistance of a small group of warriors.
+
+At times, single agents of the Kabal will be loaned to aid in the endeavours of a client. These solitary warriors are deadly examples of their kind, and though they loathe mixing with lesser creatures, they are willing to put aside their revulsion for the sake of their mission. Even then, many refuse to lower themselves to the level of conversing with their erstwhile employers in their own language, favouring sophisticated translator devices that convert their complex, harsh argot into the crude tongue of their employers.
+
+All Eldar live for centuries if allowed to carry out a natural lifespan. Though most Dark Eldar lives are abruptly ended by the blades, projectiles, or venoms of enemies or rivals, the strong and the cunning can endure for millennia, and even slip through the grasp of mortal wounds, thanks to the dark secrets of the Haemonculi.
+
+Dark Eldar who survive and ascend to such heights are ageless terrors, swifter than human thought and capable of feats of appalling prowess when fuelled by the agonies of their many victims. They can dance through the fleeting gaps in deadly bursts of automatic fire and shear through foes at a tremendous rate in close combat or with vicious and exotic firearms, their power and dread majesty growing with each act of unspeakable violence that they inflict.
+
+Such is the puissance of this dark legacy that even the rank and file, half-born shock troops of the Dark Eldar share in a measure of this might, and can use it to their own ends on their relentless quest to claw their way up into the ranks of the great lords and masters of fear.
 
 _Source: RT The Soul Reaver, p. 103_
 

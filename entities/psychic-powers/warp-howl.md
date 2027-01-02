@@ -3,7 +3,7 @@ title: "Warp Howl"
 slug: warp-howl
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -39,6 +39,10 @@ _Source: DH1 Core Rulebook, p. 169_
 
 ### Rogue Trader
 
-The user creates a deafening screech of noise across the Immaterium that tears through into reality with a cacophonous burst. All sound related Perception based Tests made in Range automatically fail for 1 Round. Those in Range must then make a Toughness Test at a penalty equal to this Technique’s effective Psy Rating times 5 or receive an equal penalty to all sound related Perception based Tests for 1 Round plus 1 Round per Degree of Failure. Those who fail this Toughness Test by 5 or more Degrees are [Stunned](../rules/injury-and-healing.md) for 1 Round, and Deafened for 1d10 times Psy Rating minutes. Creatures with the Heightened Senses (Sound) Talent or similar Talents or Traits double all penalties and durations. Creatures with no auditory senses are immune to this Technique’s effects. Hearing protection may offer bonuses to the Test. Overbleed 10: Increase this Technique’s effective Psy Rating by 1, or increase its duration for 1 Turn.
+The user creates a deafening screech of noise across the Immaterium that tears through into reality with a cacophonous burst. All sound related Perception based Tests made in Range automatically fail for 1 Round.
+
+Those in Range must then make a Toughness Test at a penalty equal to this Technique’s effective Psy Rating times 5 or receive an equal penalty to all sound related Perception based Tests for 1 Round plus 1 Round per Degree of Failure. Those who fail this Toughness Test by 5 or more Degrees are [Stunned](../rules/injury-and-healing.md) for 1 Round, and Deafened for 1d10 times Psy Rating minutes.
+
+Creatures with the Heightened Senses (Sound) Talent or similar Talents or Traits double all penalties and durations. Creatures with no auditory senses are immune to this Technique’s effects. Hearing protection may offer bonuses to the Test. Overbleed 10: Increase this Technique’s effective Psy Rating by 1, or increase its duration for 1 Turn.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_

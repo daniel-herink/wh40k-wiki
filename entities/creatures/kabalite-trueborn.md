@@ -3,7 +3,7 @@ title: "Kabalite Trueborn"
 slug: kabalite-trueborn
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -62,7 +62,9 @@ _Source: RT The Soul Reaver, p. 124_
 
 ### Description
 
-Unlike the exiled Shadowed Thorns Kabal, the Kabal of the Splintered Talon has long maintained a large cadre of Kabalite Trueborn. Trueborn are raised to regard those around them with contempt and derision, viewing themselves as superior. To their credit, this is often the case, with the long and ruthless upbringing of a Trueborn child creating a killer with prowess equal to its arrogance and ambition. Amongst the Splintered Talon Kabal, rapid-firing shardcarbines and long, serrated blades of exquisite quality are some of the most fashionable weapons. Beyond the easy reach of many half-born warriors, these deadly implements form the common armament of many Trueborn within the Kabal. However, the wealth and power of even the least influential of Trueborn is sufficient for them to enter battle with deadlier and more exotic weaponry more often, and many choose to carry splinter cannons, shredders, blasters, and dark lances with which to obliterate their prey.
+Unlike the exiled Shadowed Thorns Kabal, the Kabal of the Splintered Talon has long maintained a large cadre of Kabalite Trueborn. Trueborn are raised to regard those around them with contempt and derision, viewing themselves as superior. To their credit, this is often the case, with the long and ruthless upbringing of a Trueborn child creating a killer with prowess equal to its arrogance and ambition.
+
+Amongst the Splintered Talon Kabal, rapid-firing shardcarbines and long, serrated blades of exquisite quality are some of the most fashionable weapons. Beyond the easy reach of many half-born warriors, these deadly implements form the common armament of many Trueborn within the Kabal. However, the wealth and power of even the least influential of Trueborn is sufficient for them to enter battle with deadlier and more exotic weaponry more often, and many choose to carry splinter cannons, shredders, blasters, and dark lances with which to obliterate their prey.
 
 _Source: RT The Soul Reaver, p. 124_
 

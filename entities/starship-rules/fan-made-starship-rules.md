@@ -3,7 +3,7 @@ title: "Fan-Made Starship Rules"
 slug: fan-made-starship-rules
 type: rules
 created: 2026-12-27
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, starship, fan-made, line-rt]
 sources:
@@ -24,31 +24,59 @@ _Fan-made material._
 
 The guide also repeats the Eldar rules of [Battlefleet Koronus](eldar-starships.md) (p. 69–72, 74).
 
-**Traversing the Webway:** Eldar do not usually travel by way of the Warp, but by that of the Webway, a series of interconnected gates located throughout the immaterium. The Webway is a comparatively safer method of traversing the void, and lessens the chance of incursions while en route. To travel through the Webway, utilize the same method detailed in the Rogue Trader Core Rulebook for traversing the warp, but utilize the [Navigate](../skills/navigate-skill.md) (Webway) skill instead. Should the initial location or entry into the Webway check fail, the rest of the process continues utilizing the standard rolls and modifiers presented in the Rogue Trader Core Rulebook as the ship passes through a breached section of Webway, and is subjected to standard rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table. Should the initial checks be successful, the process continues as detailed, but apply a +20 bonus to all rolls made on the Perils of the Warp table due to the Webway's relatively safer nature. If utilizing the Perils of the Warp chart presented in The Navis Primer, this would become a -20. Modifiers from components or high skill checks add together with this bonus, reflecting the relatively safer nature of the Webway.
+**Traversing the Webway:** Eldar do not usually travel by way of the Warp, but by that of the Webway, a series of interconnected gates located throughout the immaterium. The Webway is a comparatively safer method of traversing the void, and lessens the chance of incursions while en route.
 
-**Conventional Warp Travel:** Eldar Warp Plotters may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
+To travel through the Webway, utilize the same method detailed in the Rogue Trader Core Rulebook for traversing the warp, but utilize the [Navigate](../skills/navigate-skill.md) (Webway) skill instead. Should the initial location or entry into the Webway check fail, the rest of the process continues utilizing the standard rolls and modifiers presented in the Rogue Trader Core Rulebook as the ship passes through a breached section of Webway, and is subjected to standard rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table.
+
+Should the initial checks be successful, the process continues as detailed, but apply a +20 bonus to all rolls made on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table due to the Webway's relatively safer nature. If utilizing the Perils of the Warp chart presented in The Navis Primer, this would become a -20.
+
+Modifiers from components or high skill checks add together with this bonus, reflecting the relatively safer nature of the Webway.
+
+**Conventional Warp Travel:**
+
+Eldar Warp Plotters may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
 
 Eldar Starships are constructed much in the same way as Imperial Starships, with some differences to the rules. Begin by selecting a Hull from the Eldar Hull Types, and note whether or not it is a Craftworld hull or not, as that will apply bonuses mentioned on page 71. After this is done, proceed with selecting Essential Components, checking below to make sure what parts and effects are available.
 
-**Essential Components:** Essential Components are required for a starship to function. A ship must have one (no more) Component from each of the following categories, lest the ship lose some vital function. Without a life sustainer, for instance, the vessel is nothing more than a cold and empty tomb, while a ship would be blind and deaf without an auger array.
+**Essential Components:**
+
+Essential Components are required for a starship to function. A ship must have one (no more) Component from each of the following categories, lest the ship lose some vital function. Without a life sustainer, for instance, the vessel is nothing more than a cold and empty tomb, while a ship would be blind and deaf without an auger array.
 
 **Solar Sails:** Note: This component replaces Plasma Drives The Eldar disdain the use of brutish plasma drives, and instead soar across the void powered by the light of stars, caught in vast solar sails that extend from the ship like wings. This both powers the ship and provides propulsion. A solar sail allows an Eldar ship to move, and provides it with power. In addition, it provides some of the benefits mentioned on page 71. Statistics regarding power are included on page 79.
 
-**Warp Plotter:** This mysterious component allows Eldar Vessels to traverse the immateriam. For statistics, it functions identically to the Imperial Warp Drive, but also allows travel in the Webway. Utilize Warp Drive Statistics in the Rogue Trader Core Rulebook and other supplements with the same benefits and restrictions, but note that any bonuses to Navigation (Warp) also apply to Navigation (Webway).
+**Warp Plotter:**
 
-**Runecaster:** This component provides protection to the ship as it traverses the immaterium. For statistics utilize Imperial Gellar Field Statistics in the Rogue Trader Core Rulebook and other supplements with the same benefits and restrictions, but the protection extends to the Webway. Any bonuses to Navigation (Warp) also apply to Navigation (Webway).
+This mysterious component allows Eldar Vessels to traverse the immateriam. For statistics, it functions identically to the Imperial Warp Drive, but also allows travel in the Webway. Utilize Warp Drive Statistics in the Rogue Trader Core Rulebook and other supplements with the same benefits and restrictions, but note that any bonuses to Navigation (Warp) also apply to Navigation (Webway).
 
-**Holo Field:** This component replaces the Void Shield component on Imperial ships, and grants some of the ship abilities described on page 71, namely Holographic Cloaking and Eldar Defensive Doctrine. The Holo Field's Space and Power Requirements are included on page 79.
+**Runecaster:**
 
-**Eldar Bridge:** Eldar bridges function much the same as Imperial ones, and and as such provide the same bonuses. Utilize Imperial Bridge Components with the same statistics, benefits, and restrictions presented in the Rogue Trader Core Rulebook and other supplements.
+This component provides protection to the ship as it traverses the immaterium. For statistics utilize Imperial Gellar Field Statistics in the Rogue Trader Core Rulebook and other supplements with the same benefits and restrictions, but the protection extends to the Webway. Any bonuses to Navigation (Warp) also apply to Navigation (Webway).
 
-**Eldar Life Sustainer:** Eldar Life Sustainers fill a vital role, providing a ship with clean air and water. Eldar Life Sustainers function with the same statistics, benefits and restrictions as Life Sustainers in the Rogue Trader Core Rulebook and other supplements.
+**Holo Field:**
 
-**Eldar Crew Quarters:** Even the lowliest crew require bunks and messhalls to live in, and on Eldar ships this is no different. Eldar Crew Quarters have the same statistics, benefits, and restrictions in the Rogue Trader Core Rulebook and other supplements.
+This component replaces the Void Shield component on Imperial ships, and grants some of the ship abilities described on page 71, namely Holographic Cloaking and Eldar Defensive Doctrine. The Holo Field's Space and Power Requirements are included on page 79.
 
-**Eldar Sensor Array:** The starship’s eyes, allowing it to ‘see’ space far beyond the range of normal eyesight. Eldar Sensor Arrays function with the same benefits, statistics, and restrictions as Auger Arrays in the Rogue Trader Core Rulebook and other supplements.
+**Eldar Bridge:**
 
-**Essential Component Notes:** While mechanically the same, the appearence of these various ship components is wildy divergent from those of the Imperium of Man. Components may not be given to Imperial vessels unless already the rules already exist in a Xenotech ship section. Those not proficient with Wraithbone suffer a -20 to all tests when attempting to work with the technology. (Eldar are considered to be proficient)
+Eldar bridges function much the same as Imperial ones, and and as such provide the same bonuses. Utilize Imperial Bridge Components with the same statistics, benefits, and restrictions presented in the Rogue Trader Core Rulebook and other supplements.
+
+**Eldar Life Sustainer:**
+
+Eldar Life Sustainers fill a vital role, providing a ship with clean air and water. Eldar Life Sustainers function with the same statistics, benefits and restrictions as Life Sustainers in the Rogue Trader Core Rulebook and other supplements.
+
+**Eldar Crew Quarters:**
+
+Even the lowliest crew require bunks and messhalls to live in, and on Eldar ships this is no different. Eldar Crew Quarters have the same statistics, benefits, and restrictions in the Rogue Trader Core Rulebook and other supplements.
+
+**Eldar Sensor Array:**
+
+The starship’s eyes, allowing it to ‘see’ space far beyond the range of normal eyesight. Eldar Sensor Arrays function with the same benefits, statistics, and restrictions as Auger Arrays in the Rogue Trader Core Rulebook and other supplements.
+
+**Essential Component Notes:**
+
+While mechanically the same, the appearence of these various ship components is wildy divergent from those of the Imperium of Man. Components may not be given to Imperial vessels unless already the rules already exist in a Xenotech ship section.
+
+Those not proficient with Wraithbone suffer a -20 to all tests when attempting to work with the technology. (Eldar are considered to be proficient)
 
 **Supplemental Component Notes:** Eldar ships may purchase Eldar equivalent of any Imperial Supplemental Component, provided there would logically be one.
 
@@ -121,9 +149,17 @@ Necron Vessels are destroyed under the same condition as Imperial vessels.
 
 ### Traversing the Webway (Necrons)
 
-Necrons do not usually travel by way of the Warp, but by that of the Webway, a series of interconnected gates located throughout the immaterium. The Webway is a comparatively safer method of traversing the void, and lessens the chance of incursions while en route. To travel through the Webway, utilize the same method detailed in the Rogue Trader Core Rulebook for traversing the warp, but utilize the [Navigate](../skills/navigate-skill.md) (Webway) skill instead. Should the initial location or entry into the Webway check fail, the rest of the process continues utilizing the standard rolls and modifiers presented in the Rogue Trader Core Rulebook as the ship passes through a breached section of Webway, and is subjected to standard rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table. Should the initial checks be successful, the process continues as detailed, but apply a +20 bonus to all rolls made on the Perils of the Warp table due to the Webway's relatively safer nature. If utilizing the Perils of the Warp chart presented in The Navis Primer, this would become a -20 (Whichever is most beneficial to Explorers). Modifiers from components or high skill checks add together with this bonus, reflecting the relatively safer nature of the Webway.
+Necrons do not usually travel by way of the Warp, but by that of the Webway, a series of interconnected gates located throughout the immaterium. The Webway is a comparatively safer method of traversing the void, and lessens the chance of incursions while en route.
 
-**Conventional Warp Travel:** Necron Dolmen gate Generators may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
+To travel through the Webway, utilize the same method detailed in the Rogue Trader Core Rulebook for traversing the warp, but utilize the [Navigate](../skills/navigate-skill.md) (Webway) skill instead. Should the initial location or entry into the Webway check fail, the rest of the process continues utilizing the standard rolls and modifiers presented in the Rogue Trader Core Rulebook as the ship passes through a breached section of Webway, and is subjected to standard rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table.
+
+Should the initial checks be successful, the process continues as detailed, but apply a +20 bonus to all rolls made on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-rt) table due to the Webway's relatively safer nature. If utilizing the Perils of the Warp chart presented in The Navis Primer, this would become a -20 (Whichever is most beneficial to Explorers).
+
+Modifiers from components or high skill checks add together with this bonus, reflecting the relatively safer nature of the Webway.
+
+**Conventional Warp Travel:**
+
+Necron Dolmen gate Generators may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
 
 _Source: RT Necron Character Guide (6-22-17), p. 47 (fan)_
 

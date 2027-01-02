@@ -3,7 +3,7 @@ title: "Memory of Lament"
 slug: memory-of-lament
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ## Description
 
-A swift and deadly vessel, the Memory of Lament leaves few survivors in its wake. Faster and more agile than the larger Eldar cruisers, it is more than capable of eluding even the most determined pursuit or running down fleeing prey with terrifying ease, and sightings of it are few and far between. First identified during the Battle of Agusia in 742.M41, allied to the fleet of Rogue Traders as they descended upon the pirates and renegades for what would be the largest naval battle of recent decades within the Expanse, the Memory of Lament is thought to have been active within the region for far longer. In recent decades, confirmed sightings of the Memory of Lament have remained scarce, but rumours of its presence—for Eldar ships are seldom easy to conclusively identify, due to their disruptive Holo Fields—can be found all over the Expanse; sometimes providing unrequested aid to humans, while at other times attacking without mercy or warning.
+A swift and deadly vessel, the Memory of Lament leaves few survivors in its wake. Faster and more agile than the larger Eldar cruisers, it is more than capable of eluding even the most determined pursuit or running down fleeing prey with terrifying ease, and sightings of it are few and far between. First identified during the Battle of Agusia in 742.M41, allied to the fleet of Rogue Traders as they descended upon the pirates and renegades for what would be the largest naval battle of recent decades within the Expanse, the Memory of Lament is thought to have been active within the region for far longer.
+
+In recent decades, confirmed sightings of the Memory of Lament have remained scarce, but rumours of its presence—for Eldar ships are seldom easy to conclusively identify, due to their disruptive Holo Fields—can be found all over the Expanse; sometimes providing unrequested aid to humans, while at other times attacking without mercy or warning.
 
 ## Essential Components
 

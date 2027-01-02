@@ -3,7 +3,7 @@ title: "Master Rothber Sydom"
 slug: master-rothber-sydom
 type: npc
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -63,8 +63,16 @@ _Source: DH1 Ascension, p. 251_
 
 ### Master Rothber Sydom
 
-A living poison within the gathering, a monster hiding in plain sight, Rothber Sydom is a nightmarishly powerful Rogue Psyker and servant of the twisted and feared Chaos cult known as the Menagerie. Creatures of lies and guises, the Menagerie’s corrupt servants are deeply imbedded on Malfi, and the cult’s baleful influence is steadily growing. Masquerading as a merchant’s factor of the Skaelen-Har Hegemony (see page 214 of Dark Heresy for more information on this group) come to make due reverence to the new Archimandrite, Sydom is here to shepherd the execution of his cult’s plan to ensure the new Archimandrite dies before he can take up office. This act is designed to further weaken the Malfian church, sow distrust and discord among the nobility, and lead to quite delightfully damaging threads pulled in fate’s weave. Sydom’s lies are faultless, and his persona as a slightly overwhelmed, utterly earnest, and somewhat dull merchant is entirely convincing. Beneath this, ravening madness crawls. Most dangerous of all, Sydom is subtle and only reveals his true nature when he holds the advantage or if cornered. Faction (Skaelen-Har Hegemony/The Menagerie Cult): Sydom and those servants with him are members of the sector-wide Commercia agency, the Skaelen-Har Hegemony. Despite Sydom’s declarations, they make little attempt to open negotiations with anyone and largely keep themselves to themselves. Just how an ‘unknown’ like Sydom has gained a place at the investiture is not a matter that holds up to much scrutiny. Rather, it just seems to have ‘happened.’ Sydom’s true allegiance lies with the baleful Warp-cult known as the Menagerie, devoted to Chaos as mutator of flesh and soul. More information on the menagerie cult can be found on page 152 of Disciples of the Dark Gods.
+A living poison within the gathering, a monster hiding in plain sight, Rothber Sydom is a nightmarishly powerful Rogue Psyker and servant of the twisted and feared Chaos cult known as the Menagerie. Creatures of lies and guises, the Menagerie’s corrupt servants are deeply imbedded on Malfi, and the cult’s baleful influence is steadily growing. Masquerading as a merchant’s factor of the Skaelen-Har Hegemony (see page 214 of Dark Heresy for more information on this group) come to make due reverence to the new Archimandrite, Sydom is here to shepherd the execution of his cult’s plan to ensure the new Archimandrite dies before he can take up office. This act is designed to further weaken the Malfian church, sow distrust and discord among the nobility, and lead to quite delightfully damaging threads pulled in fate’s weave.
 
-Motivation: Sydom is here to ensure his pawn, the fallen priest Deacon Ensor, kills the Archimandrite, and if discovered, some other juicy target is blamed for the deed—the better to spread discord and damage. Beyond this, Sydom is one of the Menagerie first and foremost; a being of tangled lies, false shapes and shifting horror, a twisted sculptor of flesh and mind, devoted to the screaming dissolution of humanity into the seething embrace of Chaos. Allies: None, although Ensor is his puppet in the murder conspiracy. Given his powers, he can consume and twist others to his will. Enemies: If discovered, all present are Sydom’s implacable enemies. Even his pawn Ensor would rather kill himself that knowingly serve Chaos. Unfortunately his master’s true allegiance remains unknown to him.
+Sydom’s lies are faultless, and his persona as a slightly overwhelmed, utterly earnest, and somewhat dull merchant is entirely convincing. Beneath this, ravening madness crawls. Most dangerous of all, Sydom is subtle and only reveals his true nature when he holds the advantage or if cornered.
+
+Faction (Skaelen-Har Hegemony/The Menagerie Cult): Sydom and those servants with him are members of the sector-wide Commercia agency, the Skaelen-Har Hegemony. Despite Sydom’s declarations, they make little attempt to open negotiations with anyone and largely keep themselves to themselves. Just how an ‘unknown’ like Sydom has gained a place at the investiture is not a matter that holds up to much scrutiny. Rather, it just seems to have ‘happened.’ Sydom’s true allegiance lies with the baleful Warp-cult known as the Menagerie, devoted to Chaos as mutator of flesh and soul. More information on the menagerie cult can be found on page 152 of Disciples of the Dark Gods.
+
+Motivation: Sydom is here to ensure his pawn, the fallen priest Deacon Ensor, kills the Archimandrite, and if discovered, some other juicy target is blamed for the deed—the better to spread discord and damage. Beyond this, Sydom is one of the Menagerie first and foremost; a being of tangled lies, false shapes and shifting horror, a twisted sculptor of flesh and mind, devoted to the screaming dissolution of humanity into the seething embrace of Chaos.
+
+Allies: None, although Ensor is his puppet in the murder conspiracy. Given his powers, he can consume and twist others to his will.
+
+Enemies: If discovered, all present are Sydom’s implacable enemies. Even his pawn Ensor would rather kill himself that knowingly serve Chaos. Unfortunately his master’s true allegiance remains unknown to him.
 
 _Source: DH1 Ascension, p. 251, 223_

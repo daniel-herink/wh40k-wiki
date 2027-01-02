@@ -3,7 +3,7 @@ title: "The Cerberus"
 slug: the-cerberus
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -30,7 +30,11 @@ sources:
 
 ## Description
 
-The first ship in Sarvus Trask’s fleet and the ancestral flagship of his dynstasy, the Cerberus is an old ship with a service record spanning centuries. Originally, it served as a pilgrim vessel before being purchased by Rogue Trader Elayna Trask in 402. M41. Since that time, the Cerberus has been heavily modified into a fast and extremely well-armed raider to match the original capabilities of its hull. The ship contains immense and powerful plasma batteries along with some proscribed xenotech grav-sails—the source of which remains a secret held only by the Trask family records. The ship is crewed by a crack group of experienced voidfarers, kept well-motivated by the (so-far) astounding success of Trask’s endeavours amongst the stars. Many of the crew, however, spread stories that the ship itself is haunted by the spirit of Elayna Trask. It is said that she guides her heir through visions and dreams, although many dismiss such tales as mere excuses for Sarvus Trask’s numerous eccentricities.
+The first ship in Sarvus Trask’s fleet and the ancestral flagship of his dynstasy, the Cerberus is an old ship with a service record spanning centuries. Originally, it served as a pilgrim vessel before being purchased by Rogue Trader Elayna Trask in 402. M41.
+
+Since that time, the Cerberus has been heavily modified into a fast and extremely well-armed raider to match the original capabilities of its hull. The ship contains immense and powerful plasma batteries along with some proscribed xenotech grav-sails—the source of which remains a secret held only by the Trask family records. The ship is crewed by a crack group of experienced voidfarers, kept well-motivated by the (so-far) astounding success of Trask’s endeavours amongst the stars.
+
+Many of the crew, however, spread stories that the ship itself is haunted by the spirit of Elayna Trask. It is said that she guides her heir through visions and dreams, although many dismiss such tales as mere excuses for Sarvus Trask’s numerous eccentricities.
 
 ## Essential Components
 

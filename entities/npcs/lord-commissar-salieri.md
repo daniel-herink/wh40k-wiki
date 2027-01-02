@@ -3,7 +3,7 @@ title: "Lord Commissar Salieri"
 slug: lord-commissar-salieri
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -47,6 +47,8 @@ _Source: OW Final Testament, p. 137_
 
 ## Description
 
-The son of senior Departmento Munitorum adepts lost to the Warp, Ayus Salieri was raised from infancy by the tutors and drill-abbots of the Schola Progenium. After a brief period serving in the Storm Trooper companies, during which time he displayed a natural aptitude for leadership and a steely resolve, Salieri was inducted into the Commissariat. Salieri’s career as an Imperial Commissar is long and distinguished, and it has been said that he can turn the tide of battle with a single shot. Of course, the shot in question is typically directed at a cowardly or incompetent Imperial officer. Salieri’s uncompromising skill, courage, and prowess have gained him the recognition and respect of his peers and superiors, and the fear of those under his command. As zealous and by the book as he is, however, Salieri is no fool, and realises that, occasionally, circumstances warrant subtler methods. In his heavy, black flak coat and peaked cap, emblazoned with a death’s head, and the gleaming gas mask he has taken to wearing in Hervara’s harsh environs, Salieri perfectly embodies the dread aspect of an Imperial Commissar. Icons of his faith and devotion to the Imperium adorn Salieri’s armour and uniform as fury and fanaticism are engraved indelibly in his iron mind.
+The son of senior Departmento Munitorum adepts lost to the Warp, Ayus Salieri was raised from infancy by the tutors and drill-abbots of the Schola Progenium. After a brief period serving in the Storm Trooper companies, during which time he displayed a natural aptitude for leadership and a steely resolve, Salieri was inducted into the Commissariat. Salieri’s career as an Imperial Commissar is long and distinguished, and it has been said that he can turn the tide of battle with a single shot. Of course, the shot in question is typically directed at a cowardly or incompetent Imperial officer. Salieri’s uncompromising skill, courage, and prowess have gained him the recognition and respect of his peers and superiors, and the fear of those under his command. As zealous and by the book as he is, however, Salieri is no fool, and realises that, occasionally, circumstances warrant subtler methods.
+
+In his heavy, black flak coat and peaked cap, emblazoned with a death’s head, and the gleaming gas mask he has taken to wearing in Hervara’s harsh environs, Salieri perfectly embodies the dread aspect of an Imperial Commissar. Icons of his faith and devotion to the Imperium adorn Salieri’s armour and uniform as fury and fanaticism are engraved indelibly in his iron mind.
 
 _Source: OW Final Testament, p. 137_

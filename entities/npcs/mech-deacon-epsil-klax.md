@@ -3,7 +3,7 @@ title: "Mech-Deacon Epsil Klax"
 slug: mech-deacon-epsil-klax
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -53,6 +53,8 @@ _Source: OW Final Testament, p. 137_
 
 ## Description
 
-An aged Tech-Priest extensively blessed with the True Flesh, Mech-Deacon Epsil Klax’s assignment to Hervara is an ignominious one, the result of disastrous experiments in years past. For the Mech-Deacon, the discovery of the Ordinatus is truly a blessing from the Omnissiah, an opportunity to redeem his past failures. Klax has devoted all of his resources to researching the Ordinatus, even calling in a favour with the Departmento Munitorum for a squad of Storm Troopers to confirm the presence of the Ordinatus and reclaim it. In his obsession, Klax has completely isolated himself, especially from others of his order, who he believes wish to interfere with his precious research into the Ordinatus. Swathed in the red robes of his order and encircled by undulating mechadendrites, Klax can only be identified as human by the withered flesh of his right hand. While not a front-line combatant, Mech-Deacon Klax’s augmentations make him formidable. His bionic body is very durable, and the finely-attenuated servos and fibre-bundles of his bionic limbs enhance his might beyond the limits of mere flesh. Klax’s research into the Ordinatus has consumed him, and the paranoid Mech-Deacon would die before giving up his records.
+An aged Tech-Priest extensively blessed with the True Flesh, Mech-Deacon Epsil Klax’s assignment to Hervara is an ignominious one, the result of disastrous experiments in years past. For the Mech-Deacon, the discovery of the Ordinatus is truly a blessing from the Omnissiah, an opportunity to redeem his past failures. Klax has devoted all of his resources to researching the Ordinatus, even calling in a favour with the Departmento Munitorum for a squad of Storm Troopers to confirm the presence of the Ordinatus and reclaim it. In his obsession, Klax has completely isolated himself, especially from others of his order, who he believes wish to interfere with his precious research into the Ordinatus. Swathed in the red robes of his order and encircled by undulating mechadendrites, Klax can only be identified as human by the withered flesh of his right hand.
+
+While not a front-line combatant, Mech-Deacon Klax’s augmentations make him formidable. His bionic body is very durable, and the finely-attenuated servos and fibre-bundles of his bionic limbs enhance his might beyond the limits of mere flesh. Klax’s research into the Ordinatus has consumed him, and the paranoid Mech-Deacon would die before giving up his records.
 
 _Source: OW Final Testament, p. 137_

@@ -3,7 +3,7 @@ title: "Forbidden Lore"
 slug: forbidden-lore-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -68,7 +68,9 @@ _Source: DH1 Core Rulebook, p. 103–104_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Adeptus Mechanicus, Archeotech, The Black Library, Cults, Daemonology, Heresy, Inquisition, Mutants, Ordos, Psykers, Warp and Xenos. For all an Inquisitor might try to school his Acolytes in treating Forbidden Lore with fear and caution, few listen and often find out more than they probably should. The wariest of Acolytes keep this knowledge safe for times of great need—the more foolhardy are likely to find themselves in trouble indeed.
+Skill Group: Adeptus Mechanicus, Archeotech, The Black Library, Cults, Daemonology, Heresy, Inquisition, Mutants, Ordos, Psykers, Warp and Xenos.
+
+For all an Inquisitor might try to school his Acolytes in treating Forbidden Lore with fear and caution, few listen and often find out more than they probably should. The wariest of Acolytes keep this knowledge safe for times of great need—the more foolhardy are likely to find themselves in trouble indeed.
 
 #### Forbidden Goods
 
@@ -143,7 +145,11 @@ _Source: DW Core Rulebook, p. 101–102_
 
 ### Forbidden Lore (Chapter) (DW)
 
-Forbidden Lore skills represent knowledge usually kept under the highest secrecy, veiled beneath layers of ciphers and requiring great authority to reveal (see page 100 in the Deathwatch Rulebook). The Skill Group Forbidden Lore (Chapter) provides extensive knowledge about a single Space Marine Chapter, including that Chapter’s battles, defeats, enemies, and heroes. This Skill Group also encompasses specific knowledge of the Chapter’s mysteries, rituals, observances, core philosophies, and hidden truths. At the GM’s discretion, the Forbidden Lore (Chapter) Skill may be made available as an elite advance for 100 xp to any Space Marines involved in a Chapter Mystery as described in this supplement. Note: For record-keeping purposes on the character sheet, this Skill Group should replace “Chapter” with the name of the specific Chapter to which it applies.
+Forbidden Lore skills represent knowledge usually kept under the highest secrecy, veiled beneath layers of ciphers and requiring great authority to reveal (see page 100 in the Deathwatch Rulebook). The Skill Group Forbidden Lore (Chapter) provides extensive knowledge about a single Space Marine Chapter, including that Chapter’s battles, defeats, enemies, and heroes. This Skill Group also encompasses specific knowledge of the Chapter’s mysteries, rituals, observances, core philosophies, and hidden truths.
+
+At the GM’s discretion, the Forbidden Lore (Chapter) Skill may be made available as an elite advance for 100 xp to any Space Marines involved in a Chapter Mystery as described in this supplement.
+
+Note: For record-keeping purposes on the character sheet, this Skill Group should replace “Chapter” with the name of the specific Chapter to which it applies.
 
 _Source: DW The Nemesis Incident, p. 7_
 
@@ -161,7 +167,11 @@ _Source: DW The Outer Reach, p. 31_
 
 ## Black Crusade
 
-All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge. Though a Heretic in BLACK CRUSADE has nothing but contempt for the Imperium’s restrictions, such knowledge is forbidden for a reason, and is often highly dangerous. In other cases, those within the group in question wish to keep such knowledge secret, and may go great lengths to ensure this. Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 91. The Specialisations are as follows: Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, common beliefs, core philosophies, and specific knowledge of the Universal Laws.
+All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge. Though a Heretic in BLACK CRUSADE has nothing but contempt for the Imperium’s restrictions, such knowledge is forbidden for a reason, and is often highly dangerous. In other cases, those within the group in question wish to keep such knowledge secret, and may go great lengths to ensure this.
+
+Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 91. The Specialisations are as follows:
+
+Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, common beliefs, core philosophies, and specific knowledge of the Universal Laws.
 
 - **Adeptus Astartes:** Knowledge of the practices, organisation, and homeworlds of the Imperial Space Marines and their Chapters including blasphemous knowledge of their rites, rituals, and beliefs.
 - **Codex Astartes:** Understanding and interpreting the Codex Astartes and how it relates to the organisation, deployment, and tactics of the Space Marine Chapters.
@@ -177,7 +187,9 @@ All Forbidden Lore Skills represent knowledge forbidden or hidden to the average
 - **The Warp:** An understanding of the energy of the warp, its interaction and interrelation with realspace, and how its tides and eddies affect travel between the stars.
 - **Xenos:** Knowledge of the minor and major alien species known to the Imperium, the threat they pose, and their general appearance.
 
-A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success. The GM can require a player to make a Forbidden Lore Test when he:
+A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success.
+
+The GM can require a player to make a Forbidden Lore Test when he:
 
 - Seeks information about potential cults active on an Imperial world.
 - Wishes to learn about the dangers the Inquisition may pose to a potential undertaking.
@@ -204,7 +216,11 @@ _Source: BC Core Rulebook, p. 101_
 
 ## Only War
 
-All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge and is often sufficient to warrant termination at the hands of the Inquisition, so a character must tread carefully when revealing what he knows. Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 113. The Specialisations are as follows: Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, beliefs, core philosophies, and specific knowledge of the Universal Laws.
+All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge and is often sufficient to warrant termination at the hands of the Inquisition, so a character must tread carefully when revealing what he knows.
+
+Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 113. The Specialisations are as follows:
+
+Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, beliefs, core philosophies, and specific knowledge of the Universal Laws.
 
 - **Adeptus Astartes:** Knowledge of the practices, organisation, and home worlds of the Imperial Space Marines and their Chapters including blasphemous knowledge of their rites, rituals, and beliefs.
 - **Codex Astartes:** Understanding and interpreting the Codex Astartes and how it relates to the organisation, deployment, and tactics of the Space Marine Chapters.
@@ -220,7 +236,9 @@ All Forbidden Lore Skills represent knowledge forbidden or hidden to the average
 - **The Warp:** An understanding of the energy of the warp, its interaction and interrelation with realspace, and how its tides and eddies affect travel between the stars.
 - **Xenos:** Knowledge of the minor and major alien species known to the Imperium, the threat they pose, and their general appearance.
 
-A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success. The GM can call a player to make a Forbidden Lore Test when:
+A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success.
+
+The GM can call a player to make a Forbidden Lore Test when:
 
 - He seeks information about potential cults active on an Imperial world.
 - He wishes to learn about the dangers the Inquisition may pose to a potential undertaking.
@@ -247,7 +265,9 @@ _Source: OW Core Rulebook, p. 122–123_
 
 ## Dark Heresy (2nd ed.)
 
-All Forbidden Lore skills represent information proscribed or hidden from the average Imperial citizen. In many cases, it is a heinous crime to even possess such data and can quickly draw Inquisitorial attention (even if the possessor himself is working for an Inquisitor). Forbidden Lore has several different Specialisations (see page 95) as listed below. These include all Common Lore (page 102) and Scholastic Lore (page 113) Specialisations, as each area also has blasphemous and dangerous knowledge beyond what is generally known, or secrets the group obsessively keeps to itself: Archaeotech: Knowledge of the great, lost tech devices of times past, and clues to their mysterious functions and purposes.
+All Forbidden Lore skills represent information proscribed or hidden from the average Imperial citizen. In many cases, it is a heinous crime to even possess such data and can quickly draw Inquisitorial attention (even if the possessor himself is working for an Inquisitor).
+
+Forbidden Lore has several different Specialisations (see page 95) as listed below. These include all Common Lore (page 102) and Scholastic Lore (page 113) Specialisations, as each area also has blasphemous and dangerous knowledge beyond what is generally known, or secrets the group obsessively keeps to itself: Archaeotech: Knowledge of the great, lost tech devices of times past, and clues to their mysterious functions and purposes.
 
 - **Chaos Space Marines:** Information concerning those Adeptus Astartes who turned traitor, as well as the paths they embrace and the equipment they use.
 - **Criminal Cartels and Smugglers:** Information regarding organised groups that flout the Emperor’s Law in Askellon, such as those engaging in the Faceless Trade of proscribed artefacts.
@@ -262,7 +282,9 @@ All Forbidden Lore skills represent information proscribed or hidden from the av
 - **The Warp:** An understanding of the energy of the Immaterium, its interaction and interrelation with realspace, and how its tides and eddies affect travel between the stars.
 - **Xenos:** Knowledge of the minor and major alien species known to the Imperium, the threat they pose to Mankind, and their general appearance. The character should specify which xenos race in which he is specialising (for example, Xenos–Craftworld Eldar or Xenos–Orks) as each is a different Specialisation.
 
-A successful Forbidden Lore test imparts information from the GM to the player. The GM may impart more information if the test scores additional degrees of success. The GM can have a player make a Forbidden Lore test when:
+A successful Forbidden Lore test imparts information from the GM to the player. The GM may impart more information if the test scores additional degrees of success.
+
+The GM can have a player make a Forbidden Lore test when:
 
 - He seeks information about potential cult activity.
 - He seeks to learn about the operations of the dreaded Eldar.

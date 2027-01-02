@@ -3,7 +3,7 @@ title: "Gore Thirster"
 slug: gore-thirster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,7 +29,9 @@ _Source: DH1 The Radical's Handbook, p. 181_
 
 ## Special rules
 
-Gore Thirster contains a Bound Daemon (WP 44) with the Hell Spite, Life Bane, and Demand of Blood (see below) attributes. Demand of Blood: Gore Thirster’s appetite for blood and death is such that should it not be sated, it will take what it requires from its wielder. Should Gore Thirster be used to strike a target and fail to cause any damage (after reductions for armour and Toughness Bonus have been applied) it will inflict 1d5 R damage to the wielder with no reduction for Armour or Toughness bonus.
+Gore Thirster contains a Bound Daemon (WP 44) with the Hell Spite, Life Bane, and Demand of Blood (see below) attributes.
+
+Demand of Blood: Gore Thirster’s appetite for blood and death is such that should it not be sated, it will take what it requires from its wielder. Should Gore Thirster be used to strike a target and fail to cause any damage (after reductions for armour and Toughness Bonus have been applied) it will inflict 1d5 R damage to the wielder with no reduction for Armour or Toughness bonus.
 
 _Source: DH1 The Radical's Handbook, p. 181_
 

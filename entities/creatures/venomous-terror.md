@@ -3,7 +3,7 @@ title: "Venomous Terror"
 slug: venomous-terror
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -44,7 +44,9 @@ _Source: RT Stars of Inequity, p. 39_
 
 ## Description
 
-Some species manage to carve a secure place in their home world’s ecosystem not through cunning or power, but through adaptations that can trivialise any amount of greater strength. While a survey of various death worlds turns up a succession of predators perfectly adapted to killing each other, each more deadly than the last, many life forms survive harsh environments by remaining inedible, and therefore uninvolved in such struggles. The poisons that serve to deter predators are often harnessed towards hunting some other sort of prey, but there are also many creatures that would seem utterly inoffensive were it not for the horrible deaths of any creature provoking them. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
+Some species manage to carve a secure place in their home world’s ecosystem not through cunning or power, but through adaptations that can trivialise any amount of greater strength. While a survey of various death worlds turns up a succession of predators perfectly adapted to killing each other, each more deadly than the last, many life forms survive harsh environments by remaining inedible, and therefore uninvolved in such struggles. The poisons that serve to deter predators are often harnessed towards hunting some other sort of prey, but there are also many creatures that would seem utterly inoffensive were it not for the horrible deaths of any creature provoking them.
+
+The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 - Deadly Touch: The merest brush against the skin of this creature is enough to deliver its venom. Attacks with the creature’s Natural Weapons do not need to do Damage past an Explorer’s Toughness Bonus to deliver their poison, although they must still penetrate Armour. An Explorer who exposes his bare skin to the creature must make a Toughness Test as if struck from the creature’s Toxic Natural Weapons. This effect cannot be combined with the modifications from Poisonous Presence.
 - Delirium Bringer: Those who survive the creature’s poison are often afflicted with madness from its lingering touch. Targets exposed to the creature’s Toxic effects must make a further Challenging (+0) Toughness Test to resist the poison’s secondary effects. Failure affects the target as if he had succumbed to a Hallucinogen Grenade (see pages 125–126 of the ROGUE TRADER Core Rulebook), and inflicts 1 Insanity Point for every two Degrees of Failure. At the GM’s discretion, a creature with Potent Toxins applies that modifier to the difficulty of the Test to resist this effect, as well.

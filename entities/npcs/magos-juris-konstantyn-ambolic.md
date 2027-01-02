@@ -3,7 +3,7 @@ title: "Magos Juris Konstantyn Ambolic"
 slug: magos-juris-konstantyn-ambolic
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -51,6 +51,10 @@ _Source: RT Hostile Acquisitions, p. 87_
 
 –Witch Hunter Calan Rykehuss, Ordo Hereticus
 
-Scarcely little more than scraps of flesh sustained by arcane machinery, Konstantyn Ambolic long ago suffered near-fatal injuries after a confrontation with a cell from the heretek organisation known as the Logicians. Rebuilt thanks to the skill of his colleagues, Ambolic’s resurrection resulted in his being shorn of all emotion save for a fierce loathing for hereteks. Soon after, he took up the mantle of Magos Juris, and began to methodically hunt every heretek known to the Adeptus Mechanicus leadership within the Calixis Sector. In the four centuries since the beginning of his crusade, Ambolic has been responsible for capturing hundreds of hereteks, leaving a trail of destruction in his wake. Ambolic has little consideration for the lives of either his servants or the teeming masses of humanity, and will do whatever he deems necessary to accomplish his goals, an attitude that has won him allies amongst the most hard-line of Magi and several extremely ruthless Inquisitors. Ambolic is almost entirely without emotion, his scorn for criminals aside, and fears nothing. His cybernetic body is extremely resilient and fitted with additional armour plating to reinforce it further, allowing him to shrug off all but the most potent of attacks without difficulty. His appearance is carefully engineered to intimidate, and the sight of bullets and lasbolts pattering ineffectually from his metal skin only adds to the dread he inspires amongst those he chooses to confront personally.
+Scarcely little more than scraps of flesh sustained by arcane machinery, Konstantyn Ambolic long ago suffered near-fatal injuries after a confrontation with a cell from the heretek organisation known as the Logicians. Rebuilt thanks to the skill of his colleagues, Ambolic’s resurrection resulted in his being shorn of all emotion save for a fierce loathing for hereteks. Soon after, he took up the mantle of Magos Juris, and began to methodically hunt every heretek known to the Adeptus Mechanicus leadership within the Calixis Sector.
+
+In the four centuries since the beginning of his crusade, Ambolic has been responsible for capturing hundreds of hereteks, leaving a trail of destruction in his wake. Ambolic has little consideration for the lives of either his servants or the teeming masses of humanity, and will do whatever he deems necessary to accomplish his goals, an attitude that has won him allies amongst the most hard-line of Magi and several extremely ruthless Inquisitors.
+
+Ambolic is almost entirely without emotion, his scorn for criminals aside, and fears nothing. His cybernetic body is extremely resilient and fitted with additional armour plating to reinforce it further, allowing him to shrug off all but the most potent of attacks without difficulty. His appearance is carefully engineered to intimidate, and the sight of bullets and lasbolts pattering ineffectually from his metal skin only adds to the dread he inspires amongst those he chooses to confront personally.
 
 _Source: RT Hostile Acquisitions, p. 87_

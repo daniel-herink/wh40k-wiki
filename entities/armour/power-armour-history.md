@@ -2,8 +2,8 @@
 title: "Power Armour History"
 slug: power-armour-history
 type: rules
-created: 2026-12-29
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -46,7 +46,9 @@ _Source: DW Core Rulebook, p. 162–163_
 
 ### Choosing Your Power Armour (DW)
 
-When generating your Deathwatch character, he comes equipped with a suit of Astartes Power Armour as standard-issue gear. The rules presented on these pages allow you to generate which Mark of armour this is, and then develop a rich and detailed history for the suit. The first step is to roll a d10 on the table below—it takes into account the relative numbers of the different Marks in deployment during the 41st Millennium, Mk7 being the most common. You will see that Marks 1, 2 and 3 are not included on the table. They are exceptionally rare and not in general usage by Space Marine Battle Companies. However, such ancient suits may still feature in your games, as we will discuss shortly. Players may of course reach an agreement with the GM to forego the table and choose instead, often because they have a particularly interesting back-story in mind! The basic rules for each Mark of armour are given here, but that’s just half the story—the second step is to create the history of your character’s power armour, and this is addressed on page 153.
+When generating your Deathwatch character, he comes equipped with a suit of Astartes Power Armour as standard-issue gear. The rules presented on these pages allow you to generate which Mark of armour this is, and then develop a rich and detailed history for the suit. The first step is to roll a d10 on the table below—it takes into account the relative numbers of the different Marks in deployment during the 41st Millennium, Mk7 being the most common. You will see that Marks 1, 2 and 3 are not included on the table. They are exceptionally rare and not in general usage by Space Marine Battle Companies. However, such ancient suits may still feature in your games, as we will discuss shortly. Players may of course reach an agreement with the GM to forego the table and choose instead, often because they have a particularly interesting back-story in mind!
+
+The basic rules for each Mark of armour are given here, but that’s just half the story—the second step is to create the history of your character’s power armour, and this is addressed on page 153.
 
 **Table 3–9: Standard Issue Power Armour Marks**
 
@@ -60,7 +62,11 @@ When generating your Deathwatch character, he comes equipped with a suit of Asta
 
 ### Further History Tables (DW)
 
-The Deathwatch Rulebook allows you to roll up a history for your character’s power armour, giving a hint of the great deeds achieved by previous wearers of the suit, and the distinct personality developed by its Machine Spirit. Presented on the following pages are expanded rules for generating the history of your armour, including three new tables of heroic feats, battle damage and calamitous occurrences, to add to the table already in the main book. This is especially useful in conjunction with the different Marks of power armour already covered, because the older types of armour have born witness to even more cataclysmic conflicts and devastating wars. Because of this, the older your character’s suit of armour is (in terms of its Mark), the more times you roll on the History Tables, as detailed in the last column of Table 3–8 on page 151. You will find that what the older Marks lack in terms of protection, they make up for with their character. For each roll you are permitted on the History Tables, first roll 1d5 to determine which table to use. Re-roll any duplicate results—you should only roll once on any given History Table for a single suit of armour.
+The Deathwatch Rulebook allows you to roll up a history for your character’s power armour, giving a hint of the great deeds achieved by previous wearers of the suit, and the distinct personality developed by its Machine Spirit. Presented on the following pages are expanded rules for generating the history of your armour, including three new tables of heroic feats, battle damage and calamitous occurrences, to add to the table already in the main book.
+
+This is especially useful in conjunction with the different Marks of power armour already covered, because the older types of armour have born witness to even more cataclysmic conflicts and devastating wars. Because of this, the older your character’s suit of armour is (in terms of its Mark), the more times you roll on the History Tables, as detailed in the last column of Table 3–8 on page 151. You will find that what the older Marks lack in terms of protection, they make up for with their character.
+
+For each roll you are permitted on the History Tables, first roll 1d5 to determine which table to use. Re-roll any duplicate results—you should only roll once on any given History Table for a single suit of armour.
 
 **Table 3–10: Choosing a History Table**
 
@@ -114,11 +120,15 @@ The book prints 7–9 and 9–10; a 9 fits both rows.
 
 \* Results 7–10 are really just examples of power armour suits that have unique elements crafted into them. Players should feel free to come up with different names. You could even change the details entirely and ask your GM to devise suitable rules along similar lines to those here.
 
-Players may, if their GM concurs, ignore this roll and simply choose if they have a great role-playing idea that fits well with a particular History Table (though multiple rolls on the same table are still not advised). Whichever table is used, players may (just like in the main book) modify the result of the roll by 1 up or down, to get a result they like. Finally, having made your rolls, remember to flesh out the details of the events in question. If you have made two or more rolls, then these could have been the results of separate occasions or one momentous action—the choice is yours.
+Players may, if their GM concurs, ignore this roll and simply choose if they have a great role-playing idea that fits well with a particular History Table (though multiple rolls on the same table are still not advised). Whichever table is used, players may (just like in the main book) modify the result of the roll by 1 up or down, to get a result they like.
+
+Finally, having made your rolls, remember to flesh out the details of the events in question. If you have made two or more rolls, then these could have been the results of separate occasions or one momentous action—the choice is yours.
 
 #### Older Armour in Your Games (DW)
 
-You will have noticed that power armour Marks 1 through 3 are not available when generating a Deathwatch character—these ancient suits are incredibly rare and are not in general use. They have been worn by many legendary heroes, and have been present at, and scarred by, some of the crucial turning points in the history of the Imperium. This is also why we have not simply given them a few extra rolls on the History Tables. Each of these suits is a unique relic, and has its own individual story. So if one is to appear in your game, the GM needs to come up with its own particular tale of epic deeds. Then, having created an armoured suit, the GM can work it into an adventure as an interesting side-mission or even the primary objective. The armour would be priceless as a Chapter relic or for its ancient technology. A Mk1 suit has a particular value, because it is contemporaneous with the Emperor himself when he walked the Earth. The armour would almost certainly have been in His presence, possibly touched by His hand, and its wearer strode the same battlefields. Should rumours of such a suit emerge, the Ecclesiarchy would be eager to claim it as a religious icon. However, the Adeptus Mechanicus might also desire its secrets, and the Successor Chapters to the suit’s Legion of origin would wish to reclaim this proud artefact of their past. Meanwhile, the forces of Chaos would want to defile and destroy such a powerful Imperial symbol. So what are the Kill-team’s orders? Who will they side with? Or do they wish to claim the armour for themselves?
+You will have noticed that power armour Marks 1 through 3 are not available when generating a Deathwatch character—these ancient suits are incredibly rare and are not in general use. They have been worn by many legendary heroes, and have been present at, and scarred by, some of the crucial turning points in the history of the Imperium. This is also why we have not simply given them a few extra rolls on the History Tables. Each of these suits is a unique relic, and has its own individual story. So if one is to appear in your game, the GM needs to come up with its own particular tale of epic deeds.
+
+Then, having created an armoured suit, the GM can work it into an adventure as an interesting side-mission or even the primary objective. The armour would be priceless as a Chapter relic or for its ancient technology. A Mk1 suit has a particular value, because it is contemporaneous with the Emperor himself when he walked the Earth. The armour would almost certainly have been in His presence, possibly touched by His hand, and its wearer strode the same battlefields. Should rumours of such a suit emerge, the Ecclesiarchy would be eager to claim it as a religious icon. However, the Adeptus Mechanicus might also desire its secrets, and the Successor Chapters to the suit’s Legion of origin would wish to reclaim this proud artefact of their past. Meanwhile, the forces of Chaos would want to defile and destroy such a powerful Imperial symbol. So what are the Kill-team’s orders? Who will they side with? Or do they wish to claim the armour for themselves?
 
 ### Going Without a Helmet (DW)
 

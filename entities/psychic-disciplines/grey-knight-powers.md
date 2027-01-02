@@ -3,7 +3,7 @@ title: "Grey Knight Powers"
 slug: grey-knight-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-discipline, line-dh1]
 sources:
@@ -44,7 +44,9 @@ sources:
 
 –Inquisitor Hele of the Ordo Sicarius
 
-The Grey Knights’ selection of psychic powers has been formed over a millennia of against the worst monsters the galaxy has to offer. While these powers are most commonly used by Grey Knight Librarians, it is not unheard of for an Ordo Malleus Inquisitor to learn these abilities or a Primaris Psyker to train in this rare Discipline. The psychic powers of the Daemonhunter are not subtle—they are weapons of war against the foes of the God-Emperor of Mankind. The GM should be careful about allowing low rank characters to have access to this Discipline—it is a powerful Discipline and the Grey Knights are unlikely to teach it to anyone who has not earned their respect. asCeNsION characters might only know a single ability from the Grey Knight Discipline, and even that knowledge would be a powerful and treasured secret outside the Grey Knights chapter.
+The Grey Knights’ selection of psychic powers has been formed over a millennia of against the worst monsters the galaxy has to offer. While these powers are most commonly used by Grey Knight Librarians, it is not unheard of for an Ordo Malleus Inquisitor to learn these abilities or a Primaris Psyker to train in this rare Discipline. The psychic powers of the Daemonhunter are not subtle—they are weapons of war against the foes of the God-Emperor of Mankind.
+
+The GM should be careful about allowing low rank characters to have access to this Discipline—it is a powerful Discipline and the Grey Knights are unlikely to teach it to anyone who has not earned their respect. asCeNsION characters might only know a single ability from the Grey Knight Discipline, and even that knowledge would be a powerful and treasured secret outside the Grey Knights chapter.
 
 _Source: DH1 Daemon Hunter, p. 129_
 

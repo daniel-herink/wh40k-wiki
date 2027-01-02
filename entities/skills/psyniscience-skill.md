@@ -3,7 +3,7 @@ title: "Psyniscience"
 slug: psyniscience-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -170,7 +170,13 @@ _Source: OW Core Rulebook, p. 130_
 
 ## Dark Heresy (2nd ed.)
 
-Those with the Psyniscience skill sense the currents and eddies of the Warp and Immaterium. Characters can use the skill to detect the presence or absence of Daemons and the use of psychic powers. Psyniscience also allows detection of psychic phenomena, disturbances, voids, or other areas where the flow of the Immaterium has been unsettled or disrupted. The difficulty for a Psyniscience test is based upon the potency of any nearby Warp activity. In general, the more powerful the activity, the easier it may be to sense. At the same time, by attempting to identify such a presence, a character must temporarily open his mind to its influence. Particularly potent threats may be able to seize this opportunity, and react aggressively to the probe. While subtler activity is far less dangerous to the acting character, it is also far more difficult to sense. To purchase this skill, the character must have a special ability stating he has access to it (such as the Psyker trait), reflecting his attunement to the Warp. Unless otherwise noted, he can use the Psyniscience skill to detect entities, locales, and events up to a number of kilometres away equal to his Perception bonus. The GM can, though, alter this range depending on the situation. A character who is not a psyker can also use this skill, representing his ability to recognise the subtle phenomena, such as strange patterns of dust motes or odd sensory distortions, which often accompany psychic disturbances. The general results of Psyniscience tests are summarized on Table 3–4: Psyniscience Results. The GM can call on a player to use the Psyniscience skill when:
+Those with the Psyniscience skill sense the currents and eddies of the Warp and Immaterium. Characters can use the skill to detect the presence or absence of Daemons and the use of psychic powers. Psyniscience also allows detection of psychic phenomena, disturbances, voids, or other areas where the flow of the Immaterium has been unsettled or disrupted.
+
+The difficulty for a Psyniscience test is based upon the potency of any nearby Warp activity. In general, the more powerful the activity, the easier it may be to sense. At the same time, by attempting to identify such a presence, a character must temporarily open his mind to its influence. Particularly potent threats may be able to seize this opportunity, and react aggressively to the probe. While subtler activity is far less dangerous to the acting character, it is also far more difficult to sense.
+
+To purchase this skill, the character must have a special ability stating he has access to it (such as the Psyker trait), reflecting his attunement to the Warp. Unless otherwise noted, he can use the Psyniscience skill to detect entities, locales, and events up to a number of kilometres away equal to his Perception bonus. The GM can, though, alter this range depending on the situation. A character who is not a psyker can also use this skill, representing his ability to recognise the subtle phenomena, such as strange patterns of dust motes or odd sensory distortions, which often accompany psychic disturbances. The general results of Psyniscience tests are summarized on Table 3–4: Psyniscience Results.
+
+The GM can call on a player to use the Psyniscience skill when:
 
 - He is hunting for the location of a Daemon.
 - He wishes to determine whether a psyker has used his powers recently in the area.

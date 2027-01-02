@@ -3,7 +3,7 @@ title: "Tattered Magos"
 slug: tattered-magos
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -44,6 +44,8 @@ _Source: DH1 The Lathe Worlds, p. 101_
 
 ## Description
 
-There are many whispered half-truths and rumours among the scattered dwellers of Lacuna. One such tale is that of the Tattered Magos, a ghostly apparition and supposed denizen of the Warp that stalks the planet’s fabled darkness. Legends say that he was once a renowned Tech-Priest who disappeared during a catastrophic meltdown that obliterated his lab, as well as any knowledge of his rumoured experiments involving Warp energy. Whatever his purpose, something must have gone terribly wrong—or incredibly right—as, when next he was seen, the Magos was quite changed. The Tattered Magos is known to manifest as a spectral apparition, shrouded in charred and tattered robes, with mechadendrites and cybernetics that show signs of damage and scorching. Caught between the physical and immaterial realms, the Magos is able to pass between the two at will, but appears unable to remain in one or the other indefinitely. He can only fully manifest within the physical realm for a brief time, and his appearance often alters by decades or even centuries from one manifestation to the next. Whether or not this ghostly figure has any reasons for remaining on Lacuna is unknown.
+There are many whispered half-truths and rumours among the scattered dwellers of Lacuna. One such tale is that of the Tattered Magos, a ghostly apparition and supposed denizen of the Warp that stalks the planet’s fabled darkness. Legends say that he was once a renowned Tech-Priest who disappeared during a catastrophic meltdown that obliterated his lab, as well as any knowledge of his rumoured experiments involving Warp energy. Whatever his purpose, something must have gone terribly wrong—or incredibly right—as, when next he was seen, the Magos was quite changed.
+
+The Tattered Magos is known to manifest as a spectral apparition, shrouded in charred and tattered robes, with mechadendrites and cybernetics that show signs of damage and scorching. Caught between the physical and immaterial realms, the Magos is able to pass between the two at will, but appears unable to remain in one or the other indefinitely. He can only fully manifest within the physical realm for a brief time, and his appearance often alters by decades or even centuries from one manifestation to the next. Whether or not this ghostly figure has any reasons for remaining on Lacuna is unknown.
 
 _Source: DH1 The Lathe Worlds, p. 100–101_

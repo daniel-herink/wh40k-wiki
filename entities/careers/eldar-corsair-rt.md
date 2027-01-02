@@ -3,7 +3,7 @@ title: "Eldar Corsair (RT)"
 slug: eldar-corsair-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan

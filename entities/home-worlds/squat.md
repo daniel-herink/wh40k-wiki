@@ -3,7 +3,7 @@ title: "Squat"
 slug: squat
 type: home-world
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [home-world, fan-made, line-dh1]
 sources:
@@ -43,7 +43,9 @@ sources:
 
 #### Non-Imperial
 
-This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests relating to the Imperium of Man.
+This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait.
+
+The character suffers a -10 penalty on all [Common Lore](../skills/common-lore-skill.md), [Forbidden Lore](../skills/forbidden-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) tests relating to the Imperium of Man.
 
 #### Not Quite Human
 

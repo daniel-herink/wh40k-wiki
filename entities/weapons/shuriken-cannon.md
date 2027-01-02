@@ -3,7 +3,7 @@ title: "Shuriken Cannon"
 slug: shuriken-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -27,7 +27,11 @@ class: ["Heavy"]
 
 ### Rogue Trader
 
-To the Shuriken Catapult as the Heavy Bolter is to the Boltgun, Shuriken Cannons are a common support weapon amongst Eldar forces, variously carried by an Eldar warrior, mounted on a floating gun carriage or fitted to a vehicle. Extremely light for their size, Shuriken Cannons are capable of unleashing a deadly torrent of blades at speeds sufficient to dismember or decapitate men or to pierce the armoured hides of all but the toughest vehicles. Because of the Eldar mastery of anti-grav technology, some Shuriken Cannons are fitted with systems equivalent to the suspensors occasionally used on Imperial heavy weaponry. Weapons so upgraded are Extremely Rare, and count their operators as having the Auto-stabilised Trait—they are always considered to be braced and the weapon may be fired on semi- or full-auto as a Half Action. This weapon may use any specialist shuriken ammunition.
+To the Shuriken Catapult as the Heavy Bolter is to the Boltgun, Shuriken Cannons are a common support weapon amongst Eldar forces, variously carried by an Eldar warrior, mounted on a floating gun carriage or fitted to a vehicle. Extremely light for their size, Shuriken Cannons are capable of unleashing a deadly torrent of blades at speeds sufficient to dismember or decapitate men or to pierce the armoured hides of all but the toughest vehicles.
+
+Because of the Eldar mastery of anti-grav technology, some Shuriken Cannons are fitted with systems equivalent to the suspensors occasionally used on Imperial heavy weaponry. Weapons so upgraded are Extremely Rare, and count their operators as having the Auto-stabilised Trait—they are always considered to be braced and the weapon may be fired on semi- or full-auto as a Half Action.
+
+This weapon may use any specialist shuriken ammunition.
 
 _Source: RT Hostile Acquisitions, p. 54 (described under “Eldar Shuriken Cannon”)_
 

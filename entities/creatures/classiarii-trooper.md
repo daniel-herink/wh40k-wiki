@@ -3,7 +3,7 @@ title: "Classiarii Trooper"
 slug: classiarii-trooper
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -57,6 +57,8 @@ _Source: RT Hostile Acquisitions, p. 88_
 
 ## Description
 
-The Skitarii forces of the Adeptus Mechanicus take a variety of forms. On warships and Explorator vessels operating within the Koronus Expanse and the Calixis Sector, specially-created armsmen-Skitarii are a necessity, serving as boarding parties, security personnel and bodyguards where other forms of Skitarii would be impractical. Within the Mechanicus territories of the Calixis Sector, these warriors are known as Classiarii, a term of obscure meaning within the ancient traditions of the Calixian Mechanicus, believed to mean “mariners.” Nigh-impervious to vacuum, fitted with thick, implanted armour, and equipped with an array of implanted weaponry, a Classiarius trooper is literally built for ship-to-ship combat.
+The Skitarii forces of the Adeptus Mechanicus take a variety of forms. On warships and Explorator vessels operating within the Koronus Expanse and the Calixis Sector, specially-created armsmen-Skitarii are a necessity, serving as boarding parties, security personnel and bodyguards where other forms of Skitarii would be impractical. Within the Mechanicus territories of the Calixis Sector, these warriors are known as Classiarii, a term of obscure meaning within the ancient traditions of the Calixian Mechanicus, believed to mean “mariners.”
+
+Nigh-impervious to vacuum, fitted with thick, implanted armour, and equipped with an array of implanted weaponry, a Classiarius trooper is literally built for ship-to-ship combat.
 
 _Source: RT Hostile Acquisitions, p. 88_

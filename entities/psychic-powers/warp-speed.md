@@ -3,7 +3,7 @@ title: "Warp Speed"
 slug: warp-speed
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-The immaterium flows through the psyker, allowing him the means to defy the limits of time, hastening his movements and reflexes far beyond the range of any human. He becomes but a blur to his enemies, striking out with lightning speed. The psyker gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility Traits, all at values equal to his Psy Rating.
+The immaterium flows through the psyker, allowing him the means to defy the limits of time, hastening his movements and reflexes far beyond the range of any human. He becomes but a blur to his enemies, striking out with lightning speed.
+
+The psyker gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility Traits, all at values equal to his Psy Rating.
 
 _Source: OW Core Rulebook, p. 231_
 

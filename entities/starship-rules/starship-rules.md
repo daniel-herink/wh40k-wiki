@@ -3,7 +3,7 @@ title: "Starship Rules"
 slug: starship-rules
 type: index
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, starship, index, line-rt]
 sources:

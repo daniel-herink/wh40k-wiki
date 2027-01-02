@@ -3,7 +3,7 @@ title: "Blinding Flash"
 slug: blinding-flash
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, pyromancy, line-dh1, line-rt]
 sources:
@@ -39,6 +39,8 @@ _Source: DH1 Core Rulebook, p. 175_
 
 ### Rogue Trader
 
-All those within Range must make an Agility Test (those with appropriate glare shielding or beings that don’t have visual sensory organs are immune) or be blinded for a number of rounds equal to 1d10 times the user’s Psy Rating. Blinded targets automatically fail vision-based Tests, move at half normal speed, and take a -20 penalty on any Test that involves fighting, movement or reactions. The user may blind himself with this Technique. Overbleed 10: Increase this Technique’s effective Psy Rating by 1, OR worsen the difficulty of the Agility Test by one step.
+All those within Range must make an Agility Test (those with appropriate glare shielding or beings that don’t have visual sensory organs are immune) or be blinded for a number of rounds equal to 1d10 times the user’s Psy Rating.
+
+Blinded targets automatically fail vision-based Tests, move at half normal speed, and take a -20 penalty on any Test that involves fighting, movement or reactions. The user may blind himself with this Technique. Overbleed 10: Increase this Technique’s effective Psy Rating by 1, OR worsen the difficulty of the Agility Test by one step.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 8_

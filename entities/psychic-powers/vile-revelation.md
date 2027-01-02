@@ -3,7 +3,7 @@ title: "Vile Revelation"
 slug: vile-revelation
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, tzeentch-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
 
 ### Black Crusade
 
-The Sorcerer feels the shifts and flows of the warp keenly, and can discern brief slivers of events yet to come from this morass of swirling potential. Many Sorcerers are driven mad by the visions they receive from the Immaterium. While this power remains in effect, the Sorcerer can see enough of the future to grant him an advantage in his endeavours. The Sorcerer gains a bonus on all tests while this power remains in effect equal to twice his Psy Rating. However, he suffers 1d5 points of Intelligence Damage every turn this power is in effect.
+The Sorcerer feels the shifts and flows of the warp keenly, and can discern brief slivers of events yet to come from this morass of swirling potential. Many Sorcerers are driven mad by the visions they receive from the Immaterium.
+
+While this power remains in effect, the Sorcerer can see enough of the future to grant him an advantage in his endeavours. The Sorcerer gains a bonus on all tests while this power remains in effect equal to twice his Psy Rating. However, he suffers 1d5 points of Intelligence Damage every turn this power is in effect.
 
 Also known as: Orange Fire of Prophecy, Harrowing Glimpse of Destiny, The Unforeseen Future.
 

@@ -3,7 +3,7 @@ title: "Heavy Stubber"
 slug: heavy-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -50,13 +50,17 @@ _Source: DH1 Core Rulebook, p. 134_
 
 #### Black Crusade
 
-The heavy stubber is a popular weapon amongst military forces and gangers alike, as—like most solid projectile weaponry—they are easily maintained and reasonably reliable. Heavy stubbers are large, belt-fed heavy weapons, often with long vented barrels. Though not as devastating as a heavy bolter or autocannon, they lay down an impressive rate of fire and can shred infantry and unarmoured vehicles. Heavy stubbers are typically employed with a bipod or tripod mount to avoid the punishing recoil, though some tough individuals may be able to carry them with extensive bracing harnesses or suspensors. Many patterns use an ammunition belt of 100 rounds, though this often requires a loader to ensure the feed doesn’t jam. However, heavy stubbers can also be purchased with a smaller drum magazine of 40 rounds that does not require a loader.
+The heavy stubber is a popular weapon amongst military forces and gangers alike, as—like most solid projectile weaponry—they are easily maintained and reasonably reliable. Heavy stubbers are large, belt-fed heavy weapons, often with long vented barrels. Though not as devastating as a heavy bolter or autocannon, they lay down an impressive rate of fire and can shred infantry and unarmoured vehicles.
+
+Heavy stubbers are typically employed with a bipod or tripod mount to avoid the punishing recoil, though some tough individuals may be able to carry them with extensive bracing harnesses or suspensors. Many patterns use an ammunition belt of 100 rounds, though this often requires a loader to ensure the feed doesn’t jam. However, heavy stubbers can also be purchased with a smaller drum magazine of 40 rounds that does not require a loader.
 
 _Source: BC Core Rulebook, p. 157_
 
 #### Only War
 
-Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths through light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful. Lighter than most other heavy weapons, the heavy stubber can be used hand-held, but a bipod mount can be employed by those seeking to avoid the jarring recoil, and it is often utilized as a defensive anti-infantry weapon mounted on vehicles. The Orthlack pattern, manufactured for planetary defence force armouries in the Calixis Sector and widely exported, uses an ammunition belt that allows for long firing periods, while the locally copied “Ursid” pattern, supposedly originating on the war world of Zayth, is more compact and uses a smaller ammunition drum which most users find easier to port and reload.
+Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths through light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful.
+
+Lighter than most other heavy weapons, the heavy stubber can be used hand-held, but a bipod mount can be employed by those seeking to avoid the jarring recoil, and it is often utilized as a defensive anti-infantry weapon mounted on vehicles. The Orthlack pattern, manufactured for planetary defence force armouries in the Calixis Sector and widely exported, uses an ammunition belt that allows for long firing periods, while the locally copied “Ursid” pattern, supposedly originating on the war world of Zayth, is more compact and uses a smaller ammunition drum which most users find easier to port and reload.
 
 _Source: OW Core Rulebook, p. 179_
 
@@ -82,7 +86,9 @@ _Source: RT The Fringe is Yours, p. 97 (fan)_
 
 #### Rogue Trader
 
-Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths though light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful. Lighter than most other heavy weapons, the heavy stubber is commonly used hand-held but a bipod mount can be employed by those seeking to avoid the jarring recoil. The Orthlackpattern, manufactured for planetary defence force armouries in the Calixis sector and widely exported, uses an ammunition belt which allows for long firing periods, while the locally copied ‘Ursid’ pattern supposedly originating on the war world of Zayth is more compact and uses a smaller ammunition drum which most users find easier to port and reload.
+Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths though light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful.
+
+Lighter than most other heavy weapons, the heavy stubber is commonly used hand-held but a bipod mount can be employed by those seeking to avoid the jarring recoil. The Orthlackpattern, manufactured for planetary defence force armouries in the Calixis sector and widely exported, uses an ammunition belt which allows for long firing periods, while the locally copied ‘Ursid’ pattern supposedly originating on the war world of Zayth is more compact and uses a smaller ammunition drum which most users find easier to port and reload.
 
 _Source: RT Core Rulebook, p. 122 (described under “Heavy Stubber”)_
 

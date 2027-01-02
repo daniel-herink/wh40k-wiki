@@ -3,7 +3,7 @@ title: "Chrono-gladiator"
 slug: chrono-gladiator
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, tech-heresy-and-constructs, line-rt]
 sources:
@@ -40,6 +40,8 @@ _Source: RT The Soul Reaver, p. 133_
 
 ## Description
 
-It was a glorious day for the Cult of the Withered Blade when they first learned of the concept of chrono-gladiators from the chatter of slaves. The human whose idle words had brought it to their attention was subsequently rewarded by being transformed into the first of many such creatures produced for the cult. A chrono-gladiator is a warrior living on borrowed time—each one is fitted with devices that will slay him when his own personal clock reaches zero. The only way to increase the time remaining is to kill. The Cult of the Withered Blade has ordered the creation of countless of chrono-gladiators by captured Tech-Priests. Each is subjected to horrific torments and forcibly addicted to a unique cocktail of combat stimulants and pain suppressants. Injectors within their bodies provide the chemicals with every life they take, but the doses provide only brief respite. The quantities within each gland are small, and the withdrawal symptoms are lethal, resulting in agonising pain as their bodily fluids react violently, and then explosively, with one another. To ensure that the deaths of chrono-gladiators are not wasted, they are held in stasis between battles.
+It was a glorious day for the Cult of the Withered Blade when they first learned of the concept of chrono-gladiators from the chatter of slaves. The human whose idle words had brought it to their attention was subsequently rewarded by being transformed into the first of many such creatures produced for the cult. A chrono-gladiator is a warrior living on borrowed time—each one is fitted with devices that will slay him when his own personal clock reaches zero. The only way to increase the time remaining is to kill.
+
+The Cult of the Withered Blade has ordered the creation of countless of chrono-gladiators by captured Tech-Priests. Each is subjected to horrific torments and forcibly addicted to a unique cocktail of combat stimulants and pain suppressants. Injectors within their bodies provide the chemicals with every life they take, but the doses provide only brief respite. The quantities within each gland are small, and the withdrawal symptoms are lethal, resulting in agonising pain as their bodily fluids react violently, and then explosively, with one another. To ensure that the deaths of chrono-gladiators are not wasted, they are held in stasis between battles.
 
 _Source: RT The Soul Reaver, p. 133_

@@ -3,7 +3,7 @@ title: "Mind Link"
 slug: mind-link
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
@@ -38,7 +38,9 @@ _Source: RT Core Rulebook, p. 164_
 
 ### Black Crusade
 
-A natural development of the simplest telepathic techniques, the psyker forms a lingering mental bond between himself and several others, allowing them to share thoughts over considerable distances. Chaos cultists regard such communication as the speech of the daemonic, a truer, purer way of conveying information, and secret organisations of all kinds value the swift and silent communion that telepathy allows. While this power remains in effect, a number of willing creatures equal to the psyker’s Willpower Bonus are mentally linked, allowing them to communicate instantly and silently. This power requires line of sight between the psyker and all the other participants at the moment the power is used, but once the power is in effect, line of sight is no longer necessary.
+A natural development of the simplest telepathic techniques, the psyker forms a lingering mental bond between himself and several others, allowing them to share thoughts over considerable distances. Chaos cultists regard such communication as the speech of the daemonic, a truer, purer way of conveying information, and secret organisations of all kinds value the swift and silent communion that telepathy allows.
+
+While this power remains in effect, a number of willing creatures equal to the psyker’s Willpower Bonus are mentally linked, allowing them to communicate instantly and silently. This power requires line of sight between the psyker and all the other participants at the moment the power is used, but once the power is in effect, line of sight is no longer necessary.
 
 Also known as: Warp Whisper, Silent Voice.
 

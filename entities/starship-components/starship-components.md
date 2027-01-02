@@ -3,7 +3,7 @@ title: "Starship Components"
 slug: starship-components
 type: index
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, index, line-rt]
 sources:
@@ -83,7 +83,13 @@ _Source: RT Hostile Acquisitions, p. 70_
 
 ## Supplemental Components
 
-Supplemental Components are not required for a starship to function, though they may be highly recommended. Unlike Essential Components, multiples of the same type of Component or even duplicates of the same Component may be installed on a ship, unless specifically stated otherwise. When installing Weapon Components, they must be placed in one of the starship’s Weapon Capacity slots. For example, a starship that has a Weapon Capacity of Dorsal 1 and Prow 1 can have one dorsal weapon and one prow weapon, no more. If a lance weapon is installed on a vessel of frigate size or smaller (transports and raiders, for example), it must be installed in a prow weapon slot. Lances are large and cumbersome weapons and in respects to smaller vessels, can only be installed on ships specifically designed to carry them. If a ship of frigate size or smaller does not have a prow weapon slot, it cannot carry a lance. Certain Weapon Components may only be installed in certain classes of ships, or in certain Weapon Capacity slots.
+Supplemental Components are not required for a starship to function, though they may be highly recommended. Unlike Essential Components, multiples of the same type of Component or even duplicates of the same Component may be installed on a ship, unless specifically stated otherwise.
+
+When installing Weapon Components, they must be placed in one of the starship’s Weapon Capacity slots. For example, a starship that has a Weapon Capacity of Dorsal 1 and Prow 1 can have one dorsal weapon and one prow weapon, no more.
+
+If a lance weapon is installed on a vessel of frigate size or smaller (transports and raiders, for example), it must be installed in a prow weapon slot. Lances are large and cumbersome weapons and in respects to smaller vessels, can only be installed on ships specifically designed to carry them. If a ship of frigate size or smaller does not have a prow weapon slot, it cannot carry a lance.
+
+Certain Weapon Components may only be installed in certain classes of ships, or in certain Weapon Capacity slots.
 
 _Source: RT Core Rulebook, p. 203_
 

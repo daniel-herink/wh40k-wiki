@@ -3,7 +3,7 @@ title: "Host of Fiends"
 slug: host-of-fiends
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-The veil between reality and the warp is made thin and porous, allowing even the least of daemons to scratch and claw at the edge of the universe, their distant shrieks and howls and the nightmarish images they produce tormenting all mortals within their reach. Those who call such forces into being revel in the blasphemy they inflict and the suffering that comes from their presence. All of the Sorcerer’s enemies within range of this power suffer a –2 x PR penalty to all Willpower Tests. In addition, every time a creature affected by this power fails a Willpower Test, they gain 1d5 Corruption Points for every Degree of Failure.
+The veil between reality and the warp is made thin and porous, allowing even the least of daemons to scratch and claw at the edge of the universe, their distant shrieks and howls and the nightmarish images they produce tormenting all mortals within their reach. Those who call such forces into being revel in the blasphemy they inflict and the suffering that comes from their presence.
+
+All of the Sorcerer’s enemies within range of this power suffer a –2 x PR penalty to all Willpower Tests. In addition, every time a creature affected by this power fails a Willpower Test, they gain 1d5 Corruption Points for every Degree of Failure.
 
 Also known as: Cavalcade of Horrors, Cacophonous Mass.
 

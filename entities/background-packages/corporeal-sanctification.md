@@ -3,7 +3,7 @@ title: "Corporeal Sanctification"
 slug: corporeal-sanctification
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -41,6 +41,8 @@ Many Inquisitors of the Ordo Malleus expend considerable effort to make sure tha
 
 ## Background
 
-With the constant threat of Daemonic incursions from various sources within and without, the Ordo Malleus within the Calixis Sector has taken a unique approach to combating these foes. Through various rituals, both mystical and technological, the Ordo has been able to cover individuals with ritual warding glyphs that repel daemons. Without a Psyker’s mental strength to power these wards, the symbols are carved directly into the recipient’s bones and flesh. While this is an incredibly painful process, the results are worth it, as the recipient of this distinct honour becomes one of the finest weapons against Daemons in the Malleus arsenal. The one downside is that the warding process affects individuals differently. Some say this is due to the persons own psyche fuelling the wards in subtly different ways. Others, primarily Monodominant Inquisitors, feel that the entire process is corrupt and should be ended immediately. A character taking this Background Package has been taken at a very young age by the Ordo Malleus Calixian, and has been inscribed with very powerful warding sigils and symbols. Most normal Imperial society will shy away from this person as even if they do not understand what the symbols mean, as they tend to provoke a very primal fear within people. Inquisitors and other scholars see the character as an instrument of the God-Emperor's divine will and tend to be less wary around him.
+With the constant threat of Daemonic incursions from various sources within and without, the Ordo Malleus within the Calixis Sector has taken a unique approach to combating these foes. Through various rituals, both mystical and technological, the Ordo has been able to cover individuals with ritual warding glyphs that repel daemons. Without a Psyker’s mental strength to power these wards, the symbols are carved directly into the recipient’s bones and flesh. While this is an incredibly painful process, the results are worth it, as the recipient of this distinct honour becomes one of the finest weapons against Daemons in the Malleus arsenal. The one downside is that the warding process affects individuals differently. Some say this is due to the persons own psyche fuelling the wards in subtly different ways. Others, primarily Monodominant Inquisitors, feel that the entire process is corrupt and should be ended immediately.
+
+A character taking this Background Package has been taken at a very young age by the Ordo Malleus Calixian, and has been inscribed with very powerful warding sigils and symbols. Most normal Imperial society will shy away from this person as even if they do not understand what the symbols mean, as they tend to provoke a very primal fear within people. Inquisitors and other scholars see the character as an instrument of the God-Emperor's divine will and tend to be less wary around him.
 
 _Source: DH1 Daemon Hunter, p. 44_

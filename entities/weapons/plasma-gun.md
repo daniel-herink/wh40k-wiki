@@ -3,7 +3,7 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,7 +29,9 @@ aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfu
 
 **Plasma Weapons** (DH1 Core Rulebook, p. 135): Plasma weapons represent an almost lost art for the Imperium. The secrets of their manufacture are now known to but a handful of the inner circle of the Adeptus Mechanicus Magos Munitorum and their tech-adept artisans. They function by using sturdy flasks of hydrogen suspended in a photonic state to provide the fuel needed for the plasma reaction. This photohydrogen fuel core gives off tremendous heat when fired and the firer often must wait for the core to cool and recharge between shots. To use the various classes of plasma weapons you must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents.
 
-**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
+**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use.
+
+Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
 
 **Plasma Weapons** (RT Faith and Coin, p. 84): Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them.
 
@@ -41,7 +43,9 @@ aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfu
 
 Applies to: Ryza-pattern plasma weapons.
 
-Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the [Blast](../qualities/blast-quality.md) Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the [Recharge](../qualities/recharge-quality.md) Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
+Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels.
+
+A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the [Blast](../qualities/blast-quality.md) Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the [Recharge](../qualities/recharge-quality.md) Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
 
 _Source: DH1 Ascension, p. 141_
 
@@ -127,7 +131,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern 
 
 #### Dark Heresy (1st ed.)
 
-The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
+The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons.
+
+The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
 
 _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
 

@@ -3,7 +3,7 @@ title: "Weapon Specialist (OW)"
 slug: weapon-specialist-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -90,6 +90,12 @@ _Source: OW Core Rulebook, p. 85–86_
 
 –Tactica Imperialis
 
-In the Imperial Guard, all specialists play an important role, whether it be to lead, to heal, to pilot various vehicles and war machines, or to lay down suppressive fire with massive weapons, it is vital to the success of the Imperial Guard. But despite their important role, they all only exist to support and supplement the true power of the Imperial Guard—the endless ranks of lasgun-toting Guardsmen. The men and women who make up these ranks of Guardsmen are not distracted by the burdens of leadership, or the difficulties of dealing with strange technology. Instead, they are able to focus all their attention on being the best soldiers they can be, and fighting their righteous war in the name of the God-Emperor. This singular focus allows these individuals to quickly become masters of the lasgun, focussing all their attention on the task of bringing death to the enemies of the Imperium. In Only War, those Guardsmen who focus on perfecting their combat abilities fall under the Weapons Specialist Speciality. Not simply limited to the ubiquitous lasgun, a Weapons Specialist could be a Catachan Jungle Fighter using his shotgun and knife to stalk his prey, a Vostroyan Firstborn cracking enemy vehicles with a meltagun, or a Cadian daring enough to carry a plasmagun into the battlefield. Whatever their weapon of choice, these Guardsmen make up the backbone of the Hammer of the Emperor, and are a force to be reckoned with. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–5: Weapon Specialist Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
+In the Imperial Guard, all specialists play an important role, whether it be to lead, to heal, to pilot various vehicles and war machines, or to lay down suppressive fire with massive weapons, it is vital to the success of the Imperial Guard. But despite their important role, they all only exist to support and supplement the true power of the Imperial Guard—the endless ranks of lasgun-toting Guardsmen.
+
+The men and women who make up these ranks of Guardsmen are not distracted by the burdens of leadership, or the difficulties of dealing with strange technology. Instead, they are able to focus all their attention on being the best soldiers they can be, and fighting their righteous war in the name of the God-Emperor. This singular focus allows these individuals to quickly become masters of the lasgun, focussing all their attention on the task of bringing death to the enemies of the Imperium.
+
+In Only War, those Guardsmen who focus on perfecting their combat abilities fall under the Weapons Specialist Speciality. Not simply limited to the ubiquitous lasgun, a Weapons Specialist could be a Catachan Jungle Fighter using his shotgun and knife to stalk his prey, a Vostroyan Firstborn cracking enemy vehicles with a meltagun, or a Cadian daring enough to carry a plasmagun into the battlefield. Whatever their weapon of choice, these Guardsmen make up the backbone of the Hammer of the Emperor, and are a force to be reckoned with.
+
+New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–5: Weapon Specialist Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
 _Source: OW Core Rulebook, p. 85–86_

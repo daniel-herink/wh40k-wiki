@@ -3,7 +3,7 @@ title: "Tests"
 slug: tests
 type: rules
 created: 2026-12-27
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -193,7 +193,9 @@ Tests are the basic way of determining success or failure in a game of Rogue TRa
 
 ### Skill Tests (RT)
 
-The most common type of test an explorer performs during the game is Skill Tests. Each Skill is governed by a characteristic. For example, the [Dodge](../skills/dodge-skill.md) Skill is governed by the Agility Characteristic. To make a Skill Test, add any relevant modifiers to the skill’s governing Characteristic, then make a percentage roll. If the result is equal to or less than the modified Characteristic, the test succeeds. If the result is greater than the modified Characteristic, the test fails. Success is more likely to occur in a Skill Test where the character has training in the Skill. An explorer can still attempt a Skill Test with an Untrained Basic Skill, but in such cases, the governing Characteristic is halved (round down). If a Untrained Basic Skill Test involves situational modifiers, those modifiers are applied after the governing characteristic is halved. A character cannot attempt a Skill Test with an Untrained Advanced Skill.
+The most common type of test an explorer performs during the game is Skill Tests. Each Skill is governed by a characteristic. For example, the [Dodge](../skills/dodge-skill.md) Skill is governed by the Agility Characteristic. To make a Skill Test, add any relevant modifiers to the skill’s governing Characteristic, then make a percentage roll. If the result is equal to or less than the modified Characteristic, the test succeeds. If the result is greater than the modified Characteristic, the test fails.
+
+Success is more likely to occur in a Skill Test where the character has training in the Skill. An explorer can still attempt a Skill Test with an Untrained Basic Skill, but in such cases, the governing Characteristic is halved (round down). If a Untrained Basic Skill Test involves situational modifiers, those modifiers are applied after the governing characteristic is halved. A character cannot attempt a Skill Test with an Untrained Advanced Skill.
 
 **Table 9–1: Skill Tests**
 
@@ -204,11 +206,15 @@ The most common type of test an explorer performs during the game is Skill Tests
 | Trained Basic or Advanced Skill | Test at full Characteristic |
 | Mastered Basic or Advanced Skill | Test at full Characteristic +10 or +20 |
 
-**Example:** Drake wants to slip past a guard so he can gain access to a highsecurity area. The GM declares that Silent Move is most appropriate for this situation, which is a Skill governed by Agility. Drake’s Agility is 34, but he doesn’t have training in Silent Move. Since Silent Move is a Basic Skill, Drake can still make the attempt at half his normal Agility, which is 17. Drake’s player makes a percentile roll and gets a 29, which is higher than 17, so the test fails. The guard, now alerted to Drake’s presence, hits Drake with a shock maul. Drake has one chance to avoid the attack by attempting a [Dodge](../skills/dodge-skill.md) Test. Dodge is a Basic Skill governed by Agility, and Drake has Training in Dodge, so he gets to use his full Agility score for the test, which is 34. Drake’s player makes a percentile roll and gets a 33—a narrow success! Drake dodges the attack just in time.
+**Example:** Drake wants to slip past a guard so he can gain access to a highsecurity area. The GM declares that Silent Move is most appropriate for this situation, which is a Skill governed by Agility. Drake’s Agility is 34, but he doesn’t have training in Silent Move. Since Silent Move is a Basic Skill, Drake can still make the attempt at half his normal Agility, which is 17. Drake’s player makes a percentile roll and gets a 29, which is higher than 17, so the test fails.
+
+The guard, now alerted to Drake’s presence, hits Drake with a shock maul. Drake has one chance to avoid the attack by attempting a [Dodge](../skills/dodge-skill.md) Test. Dodge is a Basic Skill governed by Agility, and Drake has Training in Dodge, so he gets to use his full Agility score for the test, which is 34. Drake’s player makes a percentile roll and gets a 33—a narrow success! Drake dodges the attack just in time.
 
 ### Characteristic Tests (RT)
 
-Sometimes an explorer wants to attempt something not covered by a Skill. In such cases, a Characteristic Test can be used instead of a Skill Test. The GM determines the most appropriate Characteristic for the test, and then the player makes a percentage roll. If the roll is equal to or less than the Characteristic, the test succeeds. If the roll is greater than the Characteristic, the test fails. It is important to note that, despite their names, both Weapons Skill and Ballistics Skill are Characteristics.
+Sometimes an explorer wants to attempt something not covered by a Skill. In such cases, a Characteristic Test can be used instead of a Skill Test. The GM determines the most appropriate Characteristic for the test, and then the player makes a percentage roll. If the roll is equal to or less than the Characteristic, the test succeeds. If the roll is greater than the Characteristic, the test fails.
+
+It is important to note that, despite their names, both Weapons Skill and Ballistics Skill are Characteristics.
 
 Characteristic Example Tests Weapon Skill Make an attack with a melee weapon. Ballistic Skill Make an attack with a ranged weapon.
 
@@ -238,7 +244,9 @@ Notice a hidden enemy, locate a secret Perception door, gauge another person’s
 
 ### Degrees of Success and Failure (RT)
 
-For most tests, it is enough to know whether a character succeeded or failed. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important with social Skills, such as Charm and Inquiry, as well certain combat situations, such firing a gun capable of a semi-automatic or fully automatic burst. Measuring degrees of success and failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. For each full 10 points by which the Characteristic was exceeded, one degree of success is achieved. Conversely, for each 10 full points by which the test failed, one degree of failure is gained.
+For most tests, it is enough to know whether a character succeeded or failed. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important with social Skills, such as Charm and Inquiry, as well certain combat situations, such firing a gun capable of a semi-automatic or fully automatic burst.
+
+Measuring degrees of success and failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. For each full 10 points by which the Characteristic was exceeded, one degree of success is achieved. Conversely, for each 10 full points by which the test failed, one degree of failure is gained.
 
 **Example:** Yolanda’s freighter has been intercepted by patrol ships from a nearby planet who are demanding a hefty 20% of Yolanda’s precious cargo as a “safety tax.” Yolanda doesn’t want stir up a lot of trouble, so she tries to negotiate with the patrol. The GM calls for a [Barter](../skills/barter-skill.md) Skill Test. Yolanda’s Fellowship is 42, and she has Barter trained. Her player makes a percentage roll and gets an 18! Yolanda not only succeeds, she achieves two degrees of success (success because her roll was 42 or less, one degree of success because her roll was 32 or less, and a second degree of success because her roll was 22 or less). The GM rules that Yolanda manages to talk the patrol into reducing their tax to only 5% of the cargo.
 
@@ -248,13 +256,19 @@ Some tasks are quite complicated and may take extra time or effort to finish. In
 
 ### Opposed Tests (RT)
 
-Sometimes an explorer needs to test himself against an opponent. This is known as an Opposed Test. For example, if an explorer needed to hide from a guard, he could test his [Concealment](../skills/concealment-skill.md) Skill against the guard’s [Awareness](../skills/awareness-skill.md) Skill. In an Opposed Skill Test, both participants make tests normally. Whoever succeeds at his test wins. If both participants succeed, the one with the most degrees of success wins. If the both degrees of success are the same, the highest Characteristic Bonus wins. If the result is still a tie, the lowest dice roll wins. Should both parties fail, one of two things occurs. Either there is a stalemate and nothing happens or both parties should re-roll until there is a clear winner.
+Sometimes an explorer needs to test himself against an opponent. This is known as an Opposed Test. For example, if an explorer needed to hide from a guard, he could test his [Concealment](../skills/concealment-skill.md) Skill against the guard’s [Awareness](../skills/awareness-skill.md) Skill.
+
+In an Opposed Skill Test, both participants make tests normally. Whoever succeeds at his test wins. If both participants succeed, the one with the most degrees of success wins. If the both degrees of success are the same, the highest Characteristic Bonus wins. If the result is still a tie, the lowest dice roll wins.
+
+Should both parties fail, one of two things occurs. Either there is a stalemate and nothing happens or both parties should re-roll until there is a clear winner.
 
 **Example:** Drake is trying to convince a planet’s security director that his cargo load of high explosives is for the iron mining conglomerate, and in no way will the cargo fall into the hands of the local rebels. The GM knows Drake’s true intentions and calls for a Drake to make a [Deceive](../skills/deceive-skill.md) Test, which will be opposed by the security director’s [Scrutiny](../skills/scrutiny-skill.md) Test. Drake’s player rolls and succeeds. The GM rolls for the security director and succeeds with one degree of success, which causes him to win the Opposed Test. The security director doesn’t buy Drake’s story and has the cargo impounded.
 
 ### Test Difficulty (RT)
 
-Not all tests are equal. A routine landing at a spaceport and navigating a dense asteroid field at high speed may both require Piloting Tests, but the latter is clearly harder than the former. This is where test difficulty and the roll of the GM both come into play. In some cases, the difficulty of a test is pre-determined by the rules; in other cases, the GM should decide the difficulty and consult Table 9-3: Test Difficulty to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
+Not all tests are equal. A routine landing at a spaceport and navigating a dense asteroid field at high speed may both require Piloting Tests, but the latter is clearly harder than the former. This is where test difficulty and the roll of the GM both come into play.
+
+In some cases, the difficulty of a test is pre-determined by the rules; in other cases, the GM should decide the difficulty and consult Table 9-3: Test Difficulty to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
 
 **Example:** Yolanda has discovered some ancient documents that could be a clue in her search for lost Imperial technology, if only she can parse the content. The GM calls for a Hard (–20) Scholastic Lore: Legend Test. Yolanda’s Intelligence is 44, and she has Scholastic Lore: Legend trained, but because of the difficulty of the test, she subtracts 20 from her Intelligence, which means she needs to roll 24 or less on her percentage roll to succeed.
 
@@ -312,9 +326,15 @@ Tests are the basic way of determining success or failure in DEATHWATCH. When a 
 
 The most common type of test a Battle-Brother performs during the game is the Skill Test. Each Skill is governed by a Characteristic. For example, the [Dodge](../skills/dodge-skill.md) Skill is governed by the Agility Characteristic. To make a Skill Test, add any relevant modifiers to the Skill’s governing Characteristic, then make a percentage roll. If the result is equal to or less than the modified Characteristic, the test succeeds. If the result is greater than the modified Characteristic, the test fails.
 
-Success is more likely to occur in a Skill Test where the character has Training in the Skill. A Battle-Brother can still attempt a Skill Test with an Untrained Basic Skill, but in such cases, the governing Characteristic is halved (round down). A character cannot attempt a Skill Test with an Untrained Advanced Skill. Many Talents can improve a Battle-Brother’s chances of success at a Skill Test, as can Skill Mastery. It is important to note that, despite their names, both Weapons Skill and Ballistics Skill are Characteristics. See Characteristic Tests on page 203.
+Success is more likely to occur in a Skill Test where the character has Training in the Skill. A Battle-Brother can still attempt a Skill Test with an Untrained Basic Skill, but in such cases, the governing Characteristic is halved (round down). A character cannot attempt a Skill Test with an Untrained Advanced Skill.
 
-**Example:** Brother Ulfric is chasing down an Eldar guardian before he can alert his nearby patrol. The slippery alien scrambles down an incline to escape the charging Space Marine. To climb down the cliff, the GM decides that Brother Ulfric must make a [Climb](../skills/climb-skill.md) test, which is a skill governed by Strength. Ulfric’ Strength is 41, but he doesn’t have training in Climb. Since Climb is a Basic Skill, Ulfric can still make the attempt at half his normal Strength, which is 20. Ulfric’s player makes a percentile roll and gets a 29, which is higher than 20, so the test fails and Ulfric falls instead. Undaunted by his fall and still in pursuit of the Eldar, Ulfric plunges after the xenos into a fast-flowing stream. This calls for Ulfric to make a [Swim](../skills/swim-skill.md) Test. Swim is a Basic Skill governed by Strength, and Ulfric has Training in Swim, so he gets to use his full Strength score for the test, which is 41. Ulfric’s player makes a percentile roll and gets a 33—a success! Ulfric manages to catch the alien and drown him quietly in the river, maintaining his team’s secrecy.
+Many Talents can improve a Battle-Brother’s chances of success at a Skill Test, as can Skill Mastery.
+
+It is important to note that, despite their names, both Weapons Skill and Ballistics Skill are Characteristics. See Characteristic Tests on page 203.
+
+**Example:** Brother Ulfric is chasing down an Eldar guardian before he can alert his nearby patrol. The slippery alien scrambles down an incline to escape the charging Space Marine. To climb down the cliff, the GM decides that Brother Ulfric must make a [Climb](../skills/climb-skill.md) test, which is a skill governed by Strength. Ulfric’ Strength is 41, but he doesn’t have training in Climb. Since Climb is a Basic Skill, Ulfric can still make the attempt at half his normal Strength, which is 20. Ulfric’s player makes a percentile roll and gets a 29, which is higher than 20, so the test fails and Ulfric falls instead.
+
+Undaunted by his fall and still in pursuit of the Eldar, Ulfric plunges after the xenos into a fast-flowing stream. This calls for Ulfric to make a [Swim](../skills/swim-skill.md) Test. Swim is a Basic Skill governed by Strength, and Ulfric has Training in Swim, so he gets to use his full Strength score for the test, which is 41. Ulfric’s player makes a percentile roll and gets a 33—a success! Ulfric manages to catch the alien and drown him quietly in the river, maintaining his team’s secrecy.
 
 ### Characteristic Tests (DW)
 
@@ -322,7 +342,9 @@ Sometimes a Battle-Brother wants to attempt something not covered by a Skill. In
 
 #### Degrees of Success and Failure (DW)
 
-For most tests, it is enough to know whether a character succeeded or failed. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important with social skills, such as Charm and Inquiry, as well as certain combat situations, such as firing a gun capable of a semi-automatic or fully automatic burst. Measuring Degrees of Success and Failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. For each full 10 points by which the Characteristic was exceeded, one Degree of Success is achieved. Conversely, for each 10 full points by which the test failed, one Degree of Failure is gained.
+For most tests, it is enough to know whether a character succeeded or failed. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important with social skills, such as Charm and Inquiry, as well as certain combat situations, such as firing a gun capable of a semi-automatic or fully automatic burst.
+
+Measuring Degrees of Success and Failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. For each full 10 points by which the Characteristic was exceeded, one Degree of Success is achieved. Conversely, for each 10 full points by which the test failed, one Degree of Failure is gained.
 
 **Example:** Brother Ulfric is clearing a corridor in a space hulk with his Kill-team. Seeing shapes moving in the shadowy distance, he opens fire with his storm bolter, spraying the dark with incandescing bolt rounds. Ulfric’s player makes a roll against his character’s WS of 45, scoring a 23. This beats his Characteristic by 22 indicating 2 Degrees of Success. Ulfric’s accurate fire means the bulk of his rounds smash home into his foes.
 
@@ -332,7 +354,11 @@ Some tasks are quite complicated and may take extra time to finish. In these cas
 
 #### Opposed Tests (DW)
 
-Sometimes a Battle-Brother needs to test himself against an opponent. This is known as an Opposed Test. For example, if a character needed to hide from an enemy scout, he could test his [Concealment](../skills/concealment-skill.md) Skill against the scout’s [Awareness](../skills/awareness-skill.md) Skill. In an Opposed Skill Test, both participants make tests normally. Whoever succeeds at his test wins. If both participants succeed, the one with the most Degrees of Success wins. If both Degrees of Success are the same, the highest Characteristic Bonus wins. If the result is still a tie, the lowest dice roll wins. Should both parties fail, one of two things occurs. Either there is a stalemate and nothing happens or both parties should re-roll until there is a clear winner.
+Sometimes a Battle-Brother needs to test himself against an opponent. This is known as an Opposed Test. For example, if a character needed to hide from an enemy scout, he could test his [Concealment](../skills/concealment-skill.md) Skill against the scout’s [Awareness](../skills/awareness-skill.md) Skill.
+
+In an Opposed Skill Test, both participants make tests normally. Whoever succeeds at his test wins. If both participants succeed, the one with the most Degrees of Success wins. If both Degrees of Success are the same, the highest Characteristic Bonus wins. If the result is still a tie, the lowest dice roll wins.
+
+Should both parties fail, one of two things occurs. Either there is a stalemate and nothing happens or both parties should re-roll until there is a clear winner.
 
 **Example:** Ulfric is trying to force open a bunker door while a group of terrified traitor guardsmen try to hold it closed. The GM decides this is an opposed Strength, and so Ulfric’s player rolls against his character’s Strength of 41, while the GM roll against the collective guardsmen Strength of 35. Ulfric’ player rolls a 31, passing his test, while the GM rolls a 30 for the guardsmen. As they both passed, the winner is determined by who passed by the most. This is Ulfric, passing by 10 compared to the guardsmen’s 5. Flinging the door open, Ulfric storms into the bunker to deliver the Emperor’s justice to the traitors.
 
@@ -350,7 +376,9 @@ _Source: DW Living Errata v1.1, p. 4_
 
 #### Test Difficulty (DW)
 
-Not all tests are equal. Setting a melta bomb on a stationary bunker and placing the same bomb on a moving battle tank while under fire may both require [Demolition](../skills/demolition-skill.md) Tests, but the latter is clearly harder than the former. But how much harder is one from the other? This is where test difficulty and the roll of the GM both come into play. In some cases, the difficulty of a test is pre-determined by the rules; in other cases, the GM should decide the difficulty and consult Table 7–3: Test Difficulty, below, to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
+Not all tests are equal. Setting a melta bomb on a stationary bunker and placing the same bomb on a moving battle tank while under fire may both require [Demolition](../skills/demolition-skill.md) Tests, but the latter is clearly harder than the former. But how much harder is one from the other? This is where test difficulty and the roll of the GM both come into play.
+
+In some cases, the difficulty of a test is pre-determined by the rules; in other cases, the GM should decide the difficulty and consult Table 7–3: Test Difficulty, below, to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
 
 **Table 7–1: Skill Tests**
 
@@ -432,7 +460,9 @@ Although technically all actions require Tests, in practice, this would greatly 
 
 ### Skill Tests (BC)
 
-The Skill Test is the most common test performed in BLACK CRUSADE. Each Skill is governed by a corresponding Characteristic, which sets the base level of the skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied. Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 90.
+The Skill Test is the most common test performed in BLACK CRUSADE. Each Skill is governed by a corresponding Characteristic, which sets the base level of the skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied.
+
+Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 90.
 
 **Example:** Emir, a corrupt Tech-Priest, is attempting to decipher an ancient technical treatise found in a ruined hive. Due to the highly complex nature of the text, and its antiquity, the GM decides that this is a Hard (–20) [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Adeptus Mechanicus) Test. Under ideal circumstances, Emir would make this test against his Intelligence of 40. However, as this is a Hard Test, he suffers a –20 to his Characteristic and must roll under a 20 to succeed.
 
@@ -456,7 +486,9 @@ _Source: BC Errata, p. 5_
 
 ### Degrees of Success and Failure (BC)
 
-During a BLACK CRUSADE game, knowing whether a test has succeeded or failed is typically sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon. Measuring a character’s Degrees of Success or Failure is a rather straightforward process. Once the percentage roll for the test is made, compare the outcome of the roll with the modified Characteristic score. If the roll is lower than the Characteristic, the character has gained one Degree of Success. Furthermore, every 10 points by which the test succeeds grants yet another Degree of Success. Conversely, if the roll is higher than the Characteristic, the character has gained one Degree of Failure, and gains an additional Degree of Failure for every additional 10 points rolled over the Characteristic.
+During a BLACK CRUSADE game, knowing whether a test has succeeded or failed is typically sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon.
+
+Measuring a character’s Degrees of Success or Failure is a rather straightforward process. Once the percentage roll for the test is made, compare the outcome of the roll with the modified Characteristic score. If the roll is lower than the Characteristic, the character has gained one Degree of Success. Furthermore, every 10 points by which the test succeeds grants yet another Degree of Success. Conversely, if the roll is higher than the Characteristic, the character has gained one Degree of Failure, and gains an additional Degree of Failure for every additional 10 points rolled over the Characteristic.
 
 **Table 1–2: Characteristic Tests**
 
@@ -481,19 +513,25 @@ Occasionally, a character attempts a task so complicated that it requires quite 
 
 ### Opposed Tests (BC)
 
-There are times when a character needs to test himself against a foe, and times like these call for an Opposed Test. In an Opposed Test, each participant makes their appropriate test normally and whoever succeeds wins the test. If both parties succeed, the party with the most Degrees of Success wins the test. If the number of successes is equal, then the party with the highest Characteristic bonus wins. If the result is still a tie, then the lowest die roll wins. Should both parties fail, then one of two things occurs: either the test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate, and is left to the GM’s discretion.
+There are times when a character needs to test himself against a foe, and times like these call for an Opposed Test. In an Opposed Test, each participant makes their appropriate test normally and whoever succeeds wins the test. If both parties succeed, the party with the most Degrees of Success wins the test. If the number of successes is equal, then the party with the highest Characteristic bonus wins. If the result is still a tie, then the lowest die roll wins.
+
+Should both parties fail, then one of two things occurs: either the test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate, and is left to the GM’s discretion.
 
 **Example:** Haargoth is attempting to wrest the Chapter banner from an Iron Hands Standard Bearer, and the GM calls for an opposed Strength Test. Haargoth’s player rolls against his character’s Strength of 48 while the GM rolls against the Standard Bearer’s strength of 50. Haargoth’s player rolls a 47, a success but only just. The GM rolls a 19 and succeeds with three levels of success, a much better roll than Haargoth’s. The Iron Hands Standard Bearer maintains his grip on the sacred colours and proceeds to smash Haargoth across the face with the heavy staff upon which the standard is mounted.
 
 ### Test Difficulty (BC)
 
-No two tests are created equal. Piloting a skimmer across an open field is one thing, while racing through a ruined, debrischoked cityscape while under heavy fire is quite another. Both require Pilot: Skimmer tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is piloting a skimmer through a war-torn city? This is where test difficulty and the Game Master’s discretion come into play. While the difficulty of a given test is occasionally clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–3: Test Difficulty to find the appropriate modifier. The difficulty modifier is then applied to the governing Characteristic associated with the test before the percentile roll is made.
+No two tests are created equal. Piloting a skimmer across an open field is one thing, while racing through a ruined, debrischoked cityscape while under heavy fire is quite another. Both require Pilot: Skimmer tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is piloting a skimmer through a war-torn city? This is where test difficulty and the Game Master’s discretion come into play.
+
+While the difficulty of a given test is occasionally clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–3: Test Difficulty to find the appropriate modifier. The difficulty modifier is then applied to the governing Characteristic associated with the test before the percentile roll is made.
 
 **Example:** Haargoth is attempting to decipher a particularly complicated section of an ancient heretical text regarding known Daemon Princes. Due to the age of the text and its mind-bending nature, the Game Master decrees that this a Hard (–20) [Forbidden Lore](../skills/forbidden-lore-skill.md) (Daemonology) Test. Normally Haargoth would test against his Intelligence of 38. In this instance, however (as this is a Hard test), he suffers a –20 penalty to his Characteristic and must roll an 18 or less to pass the test.
 
 #### Assistance (BC)
 
-While going it alone certainly allows a character to reap a greater part of the glory and rewards of a given venture, it is not always the best or most prudent course of action. There are times during a BLACK CRUSADE game when a task is so great, an obstacle so insurmountable, or an enemy so implacable, that the only way for the players to succeed is to work together, pooling their skills and resources. During a complicated or delicate test (and with the Game Master’s permission), the character performing the test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the test rolls the dice, but every other character giving assistance reduces the difficulty of the test by one step (see Table 1–3: Test Difficulty). If the test succeeds, the character performing the test gains an extra Degree of Success.
+While going it alone certainly allows a character to reap a greater part of the glory and rewards of a given venture, it is not always the best or most prudent course of action. There are times during a BLACK CRUSADE game when a task is so great, an obstacle so insurmountable, or an enemy so implacable, that the only way for the players to succeed is to work together, pooling their skills and resources.
+
+During a complicated or delicate test (and with the Game Master’s permission), the character performing the test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the test rolls the dice, but every other character giving assistance reduces the difficulty of the test by one step (see Table 1–3: Test Difficulty). If the test succeeds, the character performing the test gains an extra Degree of Success.
 
 #### Limits on Assistance (BC)
 
@@ -552,7 +590,9 @@ Although technically all actions require Tests, in practice, this would greatly 
 
 ### Skill Tests (OW)
 
-The Skill Test is the most common Test performed in ONLY WAR. Each Skill is governed by a corresponding Characteristic, which sets the base level of the Skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the Core Mechanic is used. The player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied. Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 112.
+The Skill Test is the most common Test performed in ONLY WAR. Each Skill is governed by a corresponding Characteristic, which sets the base level of the Skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the Core Mechanic is used. The player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied.
+
+Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 112.
 
 **Example:** Guardsman Darius is trying to get some green conscripts to join him in an attack on an enemy outpost. Due to the risky nature of the demand, the GM decides that this requires a [Command](../skills/command-skill.md) Test. If he had been trained in the ways of commanding men, Darius would make this Test against his Fellowship of 33. However, as he is untrained in this particular Skill, he suffers a –20 to his Characteristic and must roll under 13 to succeed.
 
@@ -588,7 +628,9 @@ Occasionally, a character will attempt a task so complicated that it will requir
 
 ### Opposed Tests (OW)
 
-There are times when a character needs to Test himself against a foe, and times like these call for an Opposed Test. In an Opposed Test, each participant makes his appropriate Test normally and whoever succeeds wins the Test. If both parties succeed, the party with the most Degrees of Success wins the Test. If the number of successes is equal, then the party with the highest Characteristic bonus wins. If the result is still a tie, then the lowest die roll wins. Should both parties fail, then one of two things occurs: either the Test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate and is left to the GM’s discretion.
+There are times when a character needs to Test himself against a foe, and times like these call for an Opposed Test. In an Opposed Test, each participant makes his appropriate Test normally and whoever succeeds wins the Test. If both parties succeed, the party with the most Degrees of Success wins the Test. If the number of successes is equal, then the party with the highest Characteristic bonus wins. If the result is still a tie, then the lowest die roll wins.
+
+Should both parties fail, then one of two things occurs: either the Test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate and is left to the GM’s discretion.
 
 **Example:** Darius is on the front line of a battle against the ferocious Iron ‘Orde Orks. As they clash in battle, an Ork Boy attempts to grab the lasgun out of Darius’ hands and the GM calls for an opposed Strength Test. Darius’ player rolls against his character’s Strength of 36 while the GM rolls against the Ork Boy’s Strength of 45. Darius’ player rolls a 34, a success but only just. The GM rolls a 13 and succeeds with four Degrees of Success, a much better roll than Darius’. The Ork Boy rips the lasgun from Darius’ hands, leaving the Guardsman defenceless in the heat of battle.
 
@@ -608,13 +650,17 @@ _Source: OW Living Errata v1.0, p. 5_
 
 ### Test Difficulty (OW)
 
-No two Tests are created equal. Piloting a skimmer across an open field is one thing, while racing through a ruined, debrischoked cityscape while under heavy fire is quite another. Both require [Operate](../skills/operate-skill.md) (Surface) Tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is piloting a skimmer through a war-torn city? This is where Test difficulty and the Game Master’s discretion come into play. While the difficulty of a given Test is sometimes clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–3: Test Difficulty below to find the appropriate modifier. The difficulty modifier is then applied to the governing Characteristic associated with the Test before the percentile roll is made.
+No two Tests are created equal. Piloting a skimmer across an open field is one thing, while racing through a ruined, debrischoked cityscape while under heavy fire is quite another. Both require [Operate](../skills/operate-skill.md) (Surface) Tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is piloting a skimmer through a war-torn city? This is where Test difficulty and the Game Master’s discretion come into play.
+
+While the difficulty of a given Test is sometimes clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–3: Test Difficulty below to find the appropriate modifier. The difficulty modifier is then applied to the governing Characteristic associated with the Test before the percentile roll is made.
 
 **Example:** Darius is attempting to ascertain the squad’s location on an alien world using only the ancient and outdated maps provided by the Departmento Munitorum. Due to the age of the maps, the Game Master decrees that this a Hard (–20) [Navigation](../skills/navigation-skill.md) (Surface) Test. Normally, Darius would Test against his Intelligence of 38. In this instance, however (as this is a Hard Test), he suffers a –20 penalty to his Characteristic and must roll an 18 or less to pass the Test.
 
 #### Assistance (OW)
 
-Imperial Guardsmen are seldom alone, often relying on the teamwork of their squad to get them through tough situations. There are commonly times during an ONLY WAR game when a task will be too great, an obstacle too insurmountable, or an enemy too implacable, for a lone Guardsman to succeed. The only way for the players to succeed at such a task is to pool their skills and resources and work together. During a complicated or delicate Test (and with the Game Master’s permission), the character performing the Test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the Test rolls the dice, but every other character giving assistance reduces the difficulty of the Test by one step (see Table 1–3: Test Difficulty). If the Test succeeds, the character performing the Test gains an extra Degree of Success.
+Imperial Guardsmen are seldom alone, often relying on the teamwork of their squad to get them through tough situations. There are commonly times during an ONLY WAR game when a task will be too great, an obstacle too insurmountable, or an enemy too implacable, for a lone Guardsman to succeed. The only way for the players to succeed at such a task is to pool their skills and resources and work together.
+
+During a complicated or delicate Test (and with the Game Master’s permission), the character performing the Test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the Test rolls the dice, but every other character giving assistance reduces the difficulty of the Test by one step (see Table 1–3: Test Difficulty). If the Test succeeds, the character performing the Test gains an extra Degree of Success.
 
 #### Limits on Assistance (OW)
 
@@ -652,13 +698,19 @@ _Source: OW Core Rulebook, p. 30–33_
 
 ### Game Dice (DH2)
 
-Dice rolls in DARK HERESY use only ten-sided polyhedral dice. These are used for three different types of rolls: the d10 roll, the d5 roll, and the percentile (d100) roll. d10 Roll: When required to make a d10 roll, the player or GM rolls a number often-sided dice indicated before the “d” and adds them together to create the final result. For example, a 3d10 roll would consist of three dice rolled and added together (for a total result between 3 and 30). If there is no number before the “d,” it is assumed to be a 1. d5 Roll: This follows the same process as above, but the player or GM divides the result on each ten-sided die by two and rounds up, to create a result between 1 and 5 for each die. Percentile (d100) Roll: When required to make a percentile roll, the player or GM generates a number between 1 and 100 by rolling two ten-sided dice. One (designated before the roll) is the tens digit; the other is the ones digit. Two 0s represents 100. These tests are commonly abbreviated as “d100” in the text.
+Dice rolls in DARK HERESY use only ten-sided polyhedral dice. These are used for three different types of rolls: the d10 roll, the d5 roll, and the percentile (d100) roll. d10 Roll: When required to make a d10 roll, the player or GM rolls a number often-sided dice indicated before the “d” and adds them together to create the final result. For example, a 3d10 roll would consist of three dice rolled and added together (for a total result between 3 and 30). If there is no number before the “d,” it is assumed to be a 1. d5 Roll: This follows the same process as above, but the player or GM divides the result on each ten-sided die by two and rounds up, to create a result between 1 and 5 for each die.
 
-Often the rules can call for a dice roll with a fixed modifier to gain a value, such as 2d10+5 or 1d5–1. In this case, the result from the dice is added or subtracted to the fixed modifier to gain the final result. Note that if the final result is less than zero then it counts as zero (unless a rule particularly states otherwise). Sometimes, a special rule can allow a player to re-roll the dice. When this happens, the second result must be used, even if it is worse than the original result.
+Percentile (d100) Roll: When required to make a percentile roll, the player or GM generates a number between 1 and 100 by rolling two ten-sided dice. One (designated before the roll) is the tens digit; the other is the ones digit. Two 0s represents 100. These tests are commonly abbreviated as “d100” in the text.
+
+Often the rules can call for a dice roll with a fixed modifier to gain a value, such as 2d10+5 or 1d5–1. In this case, the result from the dice is added or subtracted to the fixed modifier to gain the final result. Note that if the final result is less than zero then it counts as zero (unless a rule particularly states otherwise).
+
+Sometimes, a special rule can allow a player to re-roll the dice. When this happens, the second result must be used, even if it is worse than the original result.
 
 #### Rounding and Multiplying (DH2)
 
-If a fraction is generated when dividing, unless specified otherwise round the result up, even if the fraction is less than one-half. When two or more multipliers apply to a value, add them together to form a single multiple, with each multiplier beyond the first adding 1 less than its value to the first multiplier. Thus a double (x2) and a double (x2) applied to the same number results in a triple (x3, as 2 + 1 = 3).
+If a fraction is generated when dividing, unless specified otherwise round the result up, even if the fraction is less than one-half.
+
+When two or more multipliers apply to a value, add them together to form a single multiple, with each multiplier beyond the first adding 1 less than its value to the first multiplier. Thus a double (x2) and a double (x2) applied to the same number results in a triple (x3, as 2 + 1 = 3).
 
 #### The Core Mechanic (DH2)
 
@@ -713,7 +765,9 @@ Although technically all actions require tests, in practice this would greatly s
 
 ### Degrees of Success and Failure (DH2)
 
-During a DARK HERESY game, knowing whether a test has succeeded or failed is often sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon, which can score additional hits depending on the roll. Measuring a character’s degrees of success or failure is a rather straightforward process. Once the percentile roll for the test is made, compare the outcome of the roll with the modified characteristic score. If the roll is equal to or lower than the characteristic, the character has gained one degree of success (DoS). He also gains additional degrees of success equal to the tens digit of the target value minus the tens digit of the roll. Conversely, if the roll is higher than the characteristic, the character has gained one degree of failure (DoF), and gains additional degrees of failure equal to the tens digit of the roll minus the tens digit of the target value.
+During a DARK HERESY game, knowing whether a test has succeeded or failed is often sufficient. There are times, however, when it is helpful to know just how well a character has succeeded at a given task, or just how badly he has failed. This is of particular importance with social skills, such as Charm and Inquiry, as well as during some combat situations such as when firing an automatic weapon, which can score additional hits depending on the roll.
+
+Measuring a character’s degrees of success or failure is a rather straightforward process. Once the percentile roll for the test is made, compare the outcome of the roll with the modified characteristic score. If the roll is equal to or lower than the characteristic, the character has gained one degree of success (DoS). He also gains additional degrees of success equal to the tens digit of the target value minus the tens digit of the roll. Conversely, if the roll is higher than the characteristic, the character has gained one degree of failure (DoF), and gains additional degrees of failure equal to the tens digit of the roll minus the tens digit of the target value.
 
 EXAMPLE Rhia has snuck into the outpost, and now is waiting to ambush the cultists with her autogun as they arrive. She fires the moment they appear over a pile of ancient debris, and her player makes a Ballistic Skill test to see how well she did. Rhia has a Ballistic Skill of 51, and her player rolls a 13—a great shot! Rhia gets one degree of success for succeeding the test, plus an additional 4 DoS for the difference between 5 and 1 (the tens digits of 51 and 13). Many of the cultists are sure to be hit and hopefully eradicated, the proper fate for any heretic.
 
@@ -723,7 +777,9 @@ Occasionally, a character will attempt a task so complicated that it requires qu
 
 #### Opposed Tests (DH2)
 
-There are times when a character needs to test himself against a foe, and times like these call for an Opposed test. In an Opposed test, each participant makes his appropriate test normally and whoever succeeds wins the test. If both parties succeed, the party with the most degrees of success wins the test. If the number of successes is equal, then the party with the highest characteristic bonus wins. If there is still a tie, then the lowest die roll wins. Should both parties fail, then one of two things occurs: either the test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate and is left to the GM’s discretion.
+There are times when a character needs to test himself against a foe, and times like these call for an Opposed test. In an Opposed test, each participant makes his appropriate test normally and whoever succeeds wins the test. If both parties succeed, the party with the most degrees of success wins the test. If the number of successes is equal, then the party with the highest characteristic bonus wins. If there is still a tie, then the lowest die roll wins.
+
+Should both parties fail, then one of two things occurs: either the test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate and is left to the GM’s discretion.
 
 EXAMPLE A hidden cultist springs up from behind Rhia, and attempts to pull her autogun away to use it himself—probably on her! The GM calls for an Opposed Strength test to determine who gets control of the weapon. Rhia’s player rolls against her Strength of 34 and scores a 22 for 2 degrees of success. The GM roll for the cultist, scoring a 22 as well, but the cultist has a Strength of just 28 he only scores 1 degree of success. Rhia maintains control over her trusty autogun, and can continue to cleanse the area of the foul cultists.
 
@@ -743,7 +799,11 @@ _Source: DH2 Errata and FAQ v1.2, p. 7_
 
 ### Test Difficulty (DH2)
 
-No two tests are created equal. Driving an autocarriage across an open field is one thing, while racing through a ruined, debrischoked underhive while under heavy fire is quite another. Both require [Operate](../skills/operate-skill.md) (Surface) tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is it to drive the autocarriage through the underhive? This is where test difficulty and the GM’s discretion come into play. While the difficulty of a given test is sometimes clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–2: Test Difficulties on page 25 to find the appropriate modifier. The difficulty modifier is then applied to the governing characteristic associated with the test before the percentile roll is made. Some tests can even require multiple modifiers depending on the various factors involved in the attempt. In these cases, the modifiers are added to create the final bonus or penalty to be applied. Regardless of the source or combined sources, no final bonus can ever exceed +60 and no final penalty can exceed –60. If no modifier is listed when a test is described, the test begins as Challenging (+0).
+No two tests are created equal. Driving an autocarriage across an open field is one thing, while racing through a ruined, debrischoked underhive while under heavy fire is quite another. Both require [Operate](../skills/operate-skill.md) (Surface) tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is it to drive the autocarriage through the underhive? This is where test difficulty and the GM’s discretion come into play.
+
+While the difficulty of a given test is sometimes clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–2: Test Difficulties on page 25 to find the appropriate modifier. The difficulty modifier is then applied to the governing characteristic associated with the test before the percentile roll is made. Some tests can even require multiple modifiers depending on the various factors involved in the attempt. In these cases, the modifiers are added to create the final bonus or penalty to be applied.
+
+Regardless of the source or combined sources, no final bonus can ever exceed +60 and no final penalty can exceed –60. If no modifier is listed when a test is described, the test begins as Challenging (+0).
 
 EXAMPLE Rhia has dispatched the cultists, and now wishes to quickly search the decrepit hovel for further information on their activities. It is dark, and she is in a hurry and also unfamiliar with the location. The GM decides to impose a –20 penalty on her attempt, meaning instead of needing to score equal to or under her Perception of 42 on the [Awareness](../skills/awareness-skill.md) test, she now needs to roll a 22 or less. The Emperor is surely with her this day, as she gets a 21 and discovers an unfamiliar mechanical object secreted deep in the dank bowels underneath the outpost.
 
@@ -781,7 +841,9 @@ _Source: DH2 Errata and FAQ v1.2, p. 7_
 
 #### Assistance (DH2)
 
-Acolytes must depend on each other to succeed, and should always be ready to assist fellow members of their warband to combat the enemies of Mankind. There are commonly times during a DARK HERESY game when a task will be too great, an obstacle too insurmountable, or an enemy too implacable, for a lone Acolyte to succeed. The only way for the players to succeed at such a task is to pool their skills and resources to work together. During a complicated or delicate test (and with the Game Master’s permission), the character performing the test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the test rolls the dice, but he gains a +10 bonus for each character giving assistance to him.
+Acolytes must depend on each other to succeed, and should always be ready to assist fellow members of their warband to combat the enemies of Mankind. There are commonly times during a DARK HERESY game when a task will be too great, an obstacle too insurmountable, or an enemy too implacable, for a lone Acolyte to succeed. The only way for the players to succeed at such a task is to pool their skills and resources to work together.
+
+During a complicated or delicate test (and with the Game Master’s permission), the character performing the test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the test rolls the dice, but he gains a +10 bonus for each character giving assistance to him.
 
 #### Limits on Assistance (DH2)
 

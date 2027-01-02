@@ -3,7 +3,7 @@ title: "The Flesh is Weak"
 slug: the-flesh-is-weak
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -34,7 +34,9 @@ aliases: ["The Flesh is Weak (X)"]
 
 ### Dark Heresy (1st ed.) – The Lathe Worlds: The Flesh is Weak (X)
 
-The Acolyte’s body has undergone significant bionic replacement, to the point that he is far more machine than man. This Talent grants the character the Machine Trait (see page 330, DARK HERESY Core Rulebook) with Armour Points equal to the number of times this Talent is taken. The Acolyte may purchase this Talent multiple times, in accordance with his Career Path. In this case, note the number of times this Talent has been taken (e.g. The Flesh is Weak [3]). The Flesh is Weak is available to Tech-Priests at Rank 2, Rank 4, Rank 6, and Rank 8. It costs 100 xp at Ranks 2 and 4, 200 xp at Rank 6, and 300 xp at Rank 8.
+The Acolyte’s body has undergone significant bionic replacement, to the point that he is far more machine than man. This Talent grants the character the Machine Trait (see page 330, DARK HERESY Core Rulebook) with Armour Points equal to the number of times this Talent is taken. The Acolyte may purchase this Talent multiple times, in accordance with his Career Path. In this case, note the number of times this Talent has been taken (e.g. The Flesh is Weak [3]).
+
+The Flesh is Weak is available to Tech-Priests at Rank 2, Rank 4, Rank 6, and Rank 8. It costs 100 xp at Ranks 2 and 4, 200 xp at Rank 6, and 300 xp at Rank 8.
 
 _Source: DH1 The Lathe Worlds, p. 58_
 

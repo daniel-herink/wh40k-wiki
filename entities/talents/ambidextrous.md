@@ -3,7 +3,7 @@ title: "Ambidextrous"
 slug: ambidextrous
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -40,7 +40,9 @@ _Source: DH1 Core Rulebook, p. 114_
 
 ### Rogue Trader, Deathwatch, Black Crusade, Only War
 
-This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The Explorer can use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
+This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The Explorer can use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand.
+
+Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
 
 _Source: RT Core Rulebook, p. 95_
 

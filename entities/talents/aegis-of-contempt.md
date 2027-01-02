@@ -3,7 +3,7 @@ title: "Aegis of Contempt"
 slug: aegis-of-contempt
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -22,6 +22,8 @@ sources:
 
 ### Dark Heresy (2nd ed.)
 
-The Inquisitor wards his mind and soul to withstand the influence of the Archenemy of Mankind. Just as his Acolytes help him to guard Mankind against such damnation, so does he guard them, strengthening their resolve with benedictions of hatred and cleansing prayers. Whenever this character or an ally within 10 metres gains Corruption, reduce the amount gained by 1 to a minimum of 0. In addition, an ally within 10 metres can spend a [Fate point](../rules/fate-points.md#using-fate-points-dh2) to gain 0 Corruption instead. These effects do not stack when there are multiple characters with this talent within range.
+The Inquisitor wards his mind and soul to withstand the influence of the Archenemy of Mankind. Just as his Acolytes help him to guard Mankind against such damnation, so does he guard them, strengthening their resolve with benedictions of hatred and cleansing prayers.
+
+Whenever this character or an ally within 10 metres gains Corruption, reduce the amount gained by 1 to a minimum of 0. In addition, an ally within 10 metres can spend a [Fate point](../rules/fate-points.md#using-fate-points-dh2) to gain 0 Corruption instead. These effects do not stack when there are multiple characters with this talent within range.
 
 _Source: DH2 Enemies Within, p. 58_

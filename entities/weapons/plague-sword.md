@@ -3,7 +3,7 @@ title: "Plague Sword"
 slug: plague-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -26,7 +26,9 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.)
 
-Dripping with poisons and disease distilled from contagions from across the galaxy (and some places unimaginable), the Plaguesword is capable of felling even the most powerful of the Emperor's servants. Favored by the Plaguebearers of Nurgle, these weapons are most commonly rusting glaives, although maces or short spears have also been reported by the unlucky survivors of an attack. The GM may wish to have the weapon cause a disease (see page 99) rather than having the [Toxic](../qualities/toxic-quality.md) Quality.
+Dripping with poisons and disease distilled from contagions from across the galaxy (and some places unimaginable), the Plaguesword is capable of felling even the most powerful of the Emperor's servants. Favored by the Plaguebearers of Nurgle, these weapons are most commonly rusting glaives, although maces or short spears have also been reported by the unlucky survivors of an attack.
+
+The GM may wish to have the weapon cause a disease (see page 99) rather than having the [Toxic](../qualities/toxic-quality.md) Quality.
 
 _Source: DH1 Daemon Hunter, p. 103_
 

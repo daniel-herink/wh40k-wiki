@@ -3,7 +3,7 @@ title: "Ratling"
 slug: ratling
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -47,6 +47,10 @@ _Source: OW Core Rulebook, p. 374_
 
 ## Description
 
-Ratlings are a particular species of abhuman, descended from the ancient ancestors of humanity, that have evolved into small, rotund little creatures, no taller than one metre. Due to their small stature, Ratlings are all but useless as warriors on the front lines of combat, but this makes them no less useful to the Imperial Guard. Their small size makes them excellent for infiltration, allowing them to easily sneak by enemy forces, and their amazing eyesight makes them natural marksmen. Many an engagement has been saved from disaster with the well placed round between the eyes of the enemy commander. Ratlings are often deployed ahead of the main force to which they are attached, acting as ranging scouts and vanguard. Squads of Ratlings are also known to have been deployed alone, infiltrating behind enemy lines. There, they act clandestinely; stalking throughout enemy territory, removing enemy officers, key support elements, and generally sowing confusion and fear. It is a sign of the efficacy of Imperial training and indoctrination that a subspecies as detestably cowardly as the Ratlings can be trusted to accept, indeed excel at, such missions. In addition to their battlefield talents, Ratlings are known to have an incredibly love of food. This is beneficial to any unit that happens to have a Ratling deployed with them, as many Ratlings often take up the duty of cooking. However, their love of food can also get them into trouble, as they can eat easily twice their allotment in rations, and will often go to any means to acquire extra food. Luckily for the Ratlings, their small size and infiltration abilities aid them well in avoiding the watchful eye of the Commissars.
+Ratlings are a particular species of abhuman, descended from the ancient ancestors of humanity, that have evolved into small, rotund little creatures, no taller than one metre. Due to their small stature, Ratlings are all but useless as warriors on the front lines of combat, but this makes them no less useful to the Imperial Guard. Their small size makes them excellent for infiltration, allowing them to easily sneak by enemy forces, and their amazing eyesight makes them natural marksmen. Many an engagement has been saved from disaster with the well placed round between the eyes of the enemy commander.
+
+Ratlings are often deployed ahead of the main force to which they are attached, acting as ranging scouts and vanguard. Squads of Ratlings are also known to have been deployed alone, infiltrating behind enemy lines. There, they act clandestinely; stalking throughout enemy territory, removing enemy officers, key support elements, and generally sowing confusion and fear. It is a sign of the efficacy of Imperial training and indoctrination that a subspecies as detestably cowardly as the Ratlings can be trusted to accept, indeed excel at, such missions.
+
+In addition to their battlefield talents, Ratlings are known to have an incredibly love of food. This is beneficial to any unit that happens to have a Ratling deployed with them, as many Ratlings often take up the duty of cooking. However, their love of food can also get them into trouble, as they can eat easily twice their allotment in rations, and will often go to any means to acquire extra food. Luckily for the Ratlings, their small size and infiltration abilities aid them well in avoiding the watchful eye of the Commissars.
 
 _Source: OW Core Rulebook, p. 374_

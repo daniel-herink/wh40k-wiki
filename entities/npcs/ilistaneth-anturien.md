@@ -3,7 +3,7 @@ title: "Ilistaneth Anturien"
 slug: ilistaneth-anturien
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
@@ -55,6 +55,10 @@ _Source: RT Edge of the Abyss, p. 65_
 
 ### Of the Crow Spirits
 
-The Crow Spirits have a long and bloody history, and much of it within the last eleven centuries can be attributed to one being. The deadliest and most experienced warrior of the Crow Spirits, Ilistaneth Anturien has been directly responsible for more death than almost any other individual within the Expanse. Cold and utterly ruthless, Ilistaneth harbours a profound loathing for all that is not Eldar and knows joy only in the moment of triumph. Ilistaneth does not question the instructions given to him by his masters; his hatred for the enemies of his kind dwarfs any empathy he might have for the plight of his targets. A master of many weapons and just as many poisons, Ilistaneth is a terrifying adversary to face, and as many foes have died to his blades with a look of dread upon their face, as have perished at a great distance never knowing the cause of their demise. Ilistaneth possesses a vast and bewildering array of armaments and tools. The most astounding is a Holo-Suit—normally worn by the mysterious Eldar warrior-troubadours known as Harlequins, gifted to him by a troupe of Harlequins as a reward for slaying a target whose fate interfered with their own.
+The Crow Spirits have a long and bloody history, and much of it within the last eleven centuries can be attributed to one being. The deadliest and most experienced warrior of the Crow Spirits, Ilistaneth Anturien has been directly responsible for more death than almost any other individual within the Expanse. Cold and utterly ruthless, Ilistaneth harbours a profound loathing for all that is not Eldar and knows joy only in the moment of triumph.
+
+Ilistaneth does not question the instructions given to him by his masters; his hatred for the enemies of his kind dwarfs any empathy he might have for the plight of his targets. A master of many weapons and just as many poisons, Ilistaneth is a terrifying adversary to face, and as many foes have died to his blades with a look of dread upon their face, as have perished at a great distance never knowing the cause of their demise.
+
+Ilistaneth possesses a vast and bewildering array of armaments and tools. The most astounding is a Holo-Suit—normally worn by the mysterious Eldar warrior-troubadours known as Harlequins, gifted to him by a troupe of Harlequins as a reward for slaying a target whose fate interfered with their own.
 
 _Source: RT Edge of the Abyss, p. 65–66_

@@ -3,7 +3,7 @@ title: "Interrogation"
 slug: interrogation-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -42,31 +42,45 @@ _Source: DH1 Core Rulebook, p. 104_
 
 ### Deceptive Questioning (DH1)
 
-Interrogation need not always be a short process, taking days instead of hours, and also can employ far more subtle methods than chirurgical instruments. If an interrogator has the luxury of time on their side, they can utilize subtle psychological tools to help their quest for information, controlling all access to the outside world and the subject’s perception of reality. If the interrogator changes the time necessary for each test from 1d5 hours to 1d5 days, decrease the level of difficulty by one step. The consequences for failure, however, remain the same.
+Interrogation need not always be a short process, taking days instead of hours, and also can employ far more subtle methods than chirurgical instruments. If an interrogator has the luxury of time on their side, they can utilize subtle psychological tools to help their quest for information, controlling all access to the outside world and the subject’s perception of reality.
+
+If the interrogator changes the time necessary for each test from 1d5 hours to 1d5 days, decrease the level of difficulty by one step. The consequences for failure, however, remain the same.
 
 _Source: DH1 The Radical's Handbook, p. 145_
 
 ### Breaking the Will (DH1)
 
-The goal of interrogation can be things other than information. Over a period of time, captives begin to form a bond with their captors, deprived of any other meaningful sensory input. If you wish to use this technique, the subject must be held in isolation and the duration of the tests will be extended to 1d5 hours as with Deceptive Questioning. These tests can also yield information, but the GM should keep a tally of the cumulative degrees of success and failure. Should the total of one ever exceed the other by 10, one of two things has happened: If successes outweigh failures by 10 or more, the interrogator has broken his subject, who will now give up any information that they may possess. The target also gains 1d5 Insanity Points. If failures total 10 or more than successes, the individual being questioned has managed to form an impenetrable barrier against interrogation, and no more information may be obtained.
+The goal of interrogation can be things other than information. Over a period of time, captives begin to form a bond with their captors, deprived of any other meaningful sensory input. If you wish to use this technique, the subject must be held in isolation and the duration of the tests will be extended to 1d5 hours as with Deceptive Questioning. These tests can also yield information, but the GM should keep a tally of the cumulative degrees of success and failure. Should the total of one ever exceed the other by 10, one of two things has happened:
+
+If successes outweigh failures by 10 or more, the interrogator has broken his subject, who will now give up any information that they may possess. The target also gains 1d5 Insanity Points.
+
+If failures total 10 or more than successes, the individual being questioned has managed to form an impenetrable barrier against interrogation, and no more information may be obtained.
 
 _Source: DH1 The Radical's Handbook, p. 145_
 
 ## Rogue Trader
 
-Interrogation allows the Explorer to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the Difficulty of the Test according to the availability of tools, facilities, and other conditions. Interrogation is always an Opposed Test, pitting the Explorer’s Interrogation Skill against an opponent’s Willpower. If he wins the Opposed Test, the Explorer gets one answer, plus one answer for each Degree of Success. If the opponent wins the Opposed Test, the Explorer gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage, and prevents any further interrogation for 1d5 days. If the Explorer suffers four or more Degrees of Failure, he deals the same Damage and his subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the hands of the Explorer or his allies. Each Interrogation Test inflicts one level of Fatigue on the target.
+Interrogation allows the Explorer to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the Difficulty of the Test according to the availability of tools, facilities, and other conditions.
+
+Interrogation is always an Opposed Test, pitting the Explorer’s Interrogation Skill against an opponent’s Willpower. If he wins the Opposed Test, the Explorer gets one answer, plus one answer for each Degree of Success. If the opponent wins the Opposed Test, the Explorer gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage, and prevents any further interrogation for 1d5 days. If the Explorer suffers four or more Degrees of Failure, he deals the same Damage and his subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the hands of the Explorer or his allies. Each Interrogation Test inflicts one level of Fatigue on the target.
 
 _Source: RT Core Rulebook, p. 83_
 
 ## Deathwatch
 
-The Interrogation skill allows the character to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, interrogation represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities, and other conditions. Interrogation is always an Opposed Test, pitting the character’s Interrogation Skill against an opponent’s Willpower. If the interrogator wins the Opposed Test, he gets one answer plus one answer for each Degree of Success. If the victim wins the Opposed Test, the interrogator get nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the interrogator’s Willpower Bonus in damage against the victim and prevents any further interrogation for 1d5 days. If the interrogator suffers four or more Degrees of Failure, the victim takes the same damage and gains a +30 bonus to Willpower Tests made to resist Interrogation at the hands of the interrogator or his allies. Each Interrogation Test inflicts one level of Fatigue on the target.
+The Interrogation skill allows the character to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, interrogation represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities, and other conditions.
+
+Interrogation is always an Opposed Test, pitting the character’s Interrogation Skill against an opponent’s Willpower. If the interrogator wins the Opposed Test, he gets one answer plus one answer for each Degree of Success. If the victim wins the Opposed Test, the interrogator get nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the interrogator’s Willpower Bonus in damage against the victim and prevents any further interrogation for 1d5 days. If the interrogator suffers four or more Degrees of Failure, the victim takes the same damage and gains a +30 bonus to Willpower Tests made to resist Interrogation at the hands of the interrogator or his allies. Each Interrogation Test inflicts one level of Fatigue on the target.
 
 _Source: DW Core Rulebook, p. 100_
 
 ## Black Crusade
 
-Interrogation allows a character to extract information from an unwilling subject. The application differs from torture, where a subject often says anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities, and other conditions. Interrogation is always an Opposed Test, pitting the character’s [Intimidation](../skills/intimidate-skill.md) Skill against an opponent’s Willpower. If the character wins the Opposed Test, he gets one answer for each Degree of Success. If his opponent wins the Opposed Test, he gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage to the subject, and prevents any further interrogation for 1d5 days. If the character suffers four or more Degrees of Failure, he deals the same Damage and the subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the character’s hands or his allies. Each Interrogation Test inflicts one level of fatigue on the target. The GM can require a player to make an Interrogation Test when he:
+Interrogation allows a character to extract information from an unwilling subject. The application differs from torture, where a subject often says anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities, and other conditions.
+
+Interrogation is always an Opposed Test, pitting the character’s [Intimidation](../skills/intimidate-skill.md) Skill against an opponent’s Willpower. If the character wins the Opposed Test, he gets one answer for each Degree of Success. If his opponent wins the Opposed Test, he gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage to the subject, and prevents any further interrogation for 1d5 days. If the character suffers four or more Degrees of Failure, he deals the same Damage and the subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the character’s hands or his allies. Each Interrogation Test inflicts one level of fatigue on the target.
+
+The GM can require a player to make an Interrogation Test when he:
 
 - Attempts to force an Imperial Adept to reveal information about his superiors.
 - Is attempting to learn about battle plans from an Imperial Guard captain.
@@ -87,7 +101,11 @@ _Source: BC Core Rulebook, p. 102_
 
 ## Only War
 
-Interrogation allows a character to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the Test according to the availability of tools, facilities and other conditions. Interrogation is always an Opposed Test, pitting the character’s [Intimidation](../skills/intimidate-skill.md) Skill against an opponent’s Willpower. If the character wins the Opposed Test, he gets one answer for each Degree of Success. If his opponent wins the Opposed Test, he gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage to the subject, and prevents any further interrogation for 1d5 days. If the character suffers four or more Degrees of Failure, he deals the same Damage and the subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the character’s hands or his allies. Each Interrogation Test inflicts one level of fatigue on the target. The GM can call a player to make an Interrogation Test whe:
+Interrogation allows a character to extract information from an unwilling subject. The application differs from torture, where a subject will frequently say anything to stop the ordeal. Rather, it represents skilled application of psychology, various devices, serums, and other techniques. The GM may modify the difficulty of the Test according to the availability of tools, facilities and other conditions.
+
+Interrogation is always an Opposed Test, pitting the character’s [Intimidation](../skills/intimidate-skill.md) Skill against an opponent’s Willpower. If the character wins the Opposed Test, he gets one answer for each Degree of Success. If his opponent wins the Opposed Test, he gets nothing of worth. Two or more Degrees of Failure inflict 1d10 plus the character’s Willpower Bonus in Damage to the subject, and prevents any further interrogation for 1d5 days. If the character suffers four or more Degrees of Failure, he deals the same Damage and the subject gains a +30 bonus to Willpower Tests made to resist Interrogation at the character’s hands or his allies. Each Interrogation Test inflicts one level of fatigue on the target.
+
+The GM can call a player to make an Interrogation Test whe:
 
 - He attempts to force an Imperial Adept to reveal information about his superiors.
 - He is attempting to learn about battle plans from an Imperial Guard captain.

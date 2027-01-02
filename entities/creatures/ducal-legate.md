@@ -3,7 +3,7 @@ title: "Ducal Legate"
 slug: ducal-legate
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [creature, outlaws-and-renegades, line-ow]
 sources:
@@ -64,7 +64,9 @@ _Source: OW Final Testament, p. 127_
 
 ### Description
 
-Duke Severus the Thirteenth has declared himself the sovereign ruler of numerous worlds with a wide variance in local culture. In order to ensure that his subjects accept the Duke’s authority and reject that of the Imperium, he must have loyal agents to oversee planetary governments and militaries to enforce his will. These loyal men and women are known as Ducal Legates. Answerable only to the Duke himself, Ducal Legates are empowered to take any steps necessary to ensure his will is obeyed. Many of the citizens of the Severan Dominate base their loyalty to the Duke on the belief that his methods are not so pitiless as those of the Imperium. To reinforce this belief, Ducal Legates rely foremost on diplomacy and dialogue. However, should a local ruler or officer prove intractable, Ducal Legates are empowered to serve as judge and executioner. In such cases, those same skills of diplomacy serve to smooth things over with the unfortunate’s peers. Most Legates are not above fabricating crimes and evidence in order to remove undesirable elements quietly. Ducal Legates are just as zealous and ruthless as Imperial Commissars. Whereas Commissars usually make this abundantly clear, Legates tend to conceal it beneath a veneer of cordiality and concern for the local populace. To preserve the reputation of the Duke, Legates prefer to operate through duplicity rather than overt violence. Legates often ask subtle or probing questions in order to direct the actions of local governments, which allows the local population to revel in its supposed “independence” without relinquishing any real control. Of course, they are hardly above using such methods to fulfill their goals if it proves necessary.
+Duke Severus the Thirteenth has declared himself the sovereign ruler of numerous worlds with a wide variance in local culture. In order to ensure that his subjects accept the Duke’s authority and reject that of the Imperium, he must have loyal agents to oversee planetary governments and militaries to enforce his will. These loyal men and women are known as Ducal Legates. Answerable only to the Duke himself, Ducal Legates are empowered to take any steps necessary to ensure his will is obeyed. Many of the citizens of the Severan Dominate base their loyalty to the Duke on the belief that his methods are not so pitiless as those of the Imperium. To reinforce this belief, Ducal Legates rely foremost on diplomacy and dialogue. However, should a local ruler or officer prove intractable, Ducal Legates are empowered to serve as judge and executioner. In such cases, those same skills of diplomacy serve to smooth things over with the unfortunate’s peers. Most Legates are not above fabricating crimes and evidence in order to remove undesirable elements quietly.
+
+Ducal Legates are just as zealous and ruthless as Imperial Commissars. Whereas Commissars usually make this abundantly clear, Legates tend to conceal it beneath a veneer of cordiality and concern for the local populace. To preserve the reputation of the Duke, Legates prefer to operate through duplicity rather than overt violence. Legates often ask subtle or probing questions in order to direct the actions of local governments, which allows the local population to revel in its supposed “independence” without relinquishing any real control. Of course, they are hardly above using such methods to fulfill their goals if it proves necessary.
 
 _Source: OW Final Testament, p. 127_
 

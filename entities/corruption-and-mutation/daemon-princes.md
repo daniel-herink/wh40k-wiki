@@ -3,7 +3,7 @@ title: "Daemon Princes"
 slug: daemon-princes
 type: rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc, dh2]
 tags: [rules, corruption, line-bc, line-dh2]
 sources:

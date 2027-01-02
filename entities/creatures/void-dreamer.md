@@ -3,7 +3,7 @@ title: "Void Dreamer"
 slug: void-dreamer
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -113,6 +113,8 @@ _Source: DW Ark of Lost Souls, p. 127_
 
 ### Description
 
-The Eldar are, and have always been, a psychic people. Since long before Humanity even existed, the Eldar have turned their will and the power of the Warp to their ends, and any Eldar can study the psychic arts if they so choose. It should come as little surprise, then, that Eldar forces are commonly accompanied by psychic individuals—collectively known as Seers—who utilise their powers with subtle finesse to aid their comrades. Eldar Seers do not sculpt the Immaterium with iron will and brute force, but rather derive power from it through insightful observation of its flows and tides, weaving it gently into startlingly potent forms. Amongst the various Corsair fleets can be found a particular type of Seer, known by many names but most commonly referred to as Void Dreamers. These individuals serve as navigators and helmsmen upon Eldar vessels first and foremost, but they also work to ward off the hazards and dangers of the Warp. Within the Warp-tainted confines of a Space Hulk, the insight and protection of a Void Dreamer is invaluable to squads of Corsairs.
+The Eldar are, and have always been, a psychic people. Since long before Humanity even existed, the Eldar have turned their will and the power of the Warp to their ends, and any Eldar can study the psychic arts if they so choose. It should come as little surprise, then, that Eldar forces are commonly accompanied by psychic individuals—collectively known as Seers—who utilise their powers with subtle finesse to aid their comrades. Eldar Seers do not sculpt the Immaterium with iron will and brute force, but rather derive power from it through insightful observation of its flows and tides, weaving it gently into startlingly potent forms.
+
+Amongst the various Corsair fleets can be found a particular type of Seer, known by many names but most commonly referred to as Void Dreamers. These individuals serve as navigators and helmsmen upon Eldar vessels first and foremost, but they also work to ward off the hazards and dangers of the Warp. Within the Warp-tainted confines of a Space Hulk, the insight and protection of a Void Dreamer is invaluable to squads of Corsairs.
 
 _Source: DW Ark of Lost Souls, p. 127_

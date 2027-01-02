@@ -3,7 +3,7 @@ title: "Pyromastery"
 slug: pyromastery
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, pyromancy, line-rt, fan-made]
 sources:
@@ -32,7 +32,9 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 The Pyromancer can call a small flame into his hand. This flame adds 2 Damage and the Energy typing to his unarmed attacks, though is more typically used to set things alight, or serve as fuel for his other Pyrokinetic powers.
 
-The Pyromancer is also able to douse existing flames while this technique is active, in addition to interfering with Fire based weapons like Flamers. At his option, he can douse any flames within the area of effect, or prevent fire based weapons from functioning. Chemically flammable substances like Promethium burst back into flame once they are out of the area of effect. Lastly the Pyromancer can sculpt and control existing flames. At his option he can:
+The Pyromancer is also able to douse existing flames while this technique is active, in addition to interfering with Fire based weapons like Flamers. At his option, he can douse any flames within the area of effect, or prevent fire based weapons from functioning. Chemically flammable substances like Promethium burst back into flame once they are out of the area of effect.
+
+Lastly the Pyromancer can sculpt and control existing flames. At his option he can:
 
 - Double or halve a fire’s area.
 - Spread Fire into a number of adjacent 1 meter squares in any direction equal to the user’s Psy Rating.
@@ -46,7 +48,9 @@ Each turn you sustain this Technique, you may choose only one of these effects t
 - Increase the detail of sculpted fire into easily recognizable images.
 - Double any one numeric parameter of a chosen subeffect of the Technique. For example, you can double or halve again a Fire’s area, spread a fire by double the user’s Psy Rating, etc...
 
-Doublings for multiple Overbleed bonuses used together in this way are multiplicative. At the beginning of each Round you sustain this Technique, you may change its Overbleed Bonuses as you wish. The new Bonuses must not require more total degrees of success in Overbleed to purchase than you rolled during the Focus Power test.
+Doublings for multiple Overbleed bonuses used together in this way are multiplicative.
+
+At the beginning of each Round you sustain this Technique, you may change its Overbleed Bonuses as you wish. The new Bonuses must not require more total degrees of success in Overbleed to purchase than you rolled during the Focus Power test.
 
 **Power Scale:** Reflected primarily in psychic techniques.
 

@@ -3,7 +3,7 @@ title: "Ritual Duel Fighter"
 slug: ritual-duel-fighter-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -39,7 +39,9 @@ Roll 1d5 and apply all of the corresponding changes to your character from Table
 
 ## Background
 
-For many of the Chapters of the Space Marines, a breach of honour is tantamount to a declaration of war. In most cases, it applies only when the honour of the Chapter is affronted by someone outside the Adeptus Astartes… in most cases, but not all of them. Several of the Imperial Fists’ Successor Chapters have been known to take offense with other Space Marine Chapters, but those are usually settled without incident. The genetic sons of Leman Russ and Lion El’Jonson, however, see things very differently. Instead of the non-martial ways to settle their differences, when members of the Space Wolves and Dark Angels meet, one from each of their number must settle the honour duel of their two Chapters. These duels are common whenever these two Chapters meet for the first time in a given region or war zone. Often, the duellists chosen from each Chapter prefer to fight the duel unarmed, more closely echoing the legendary confrontation of the two Primarchs.
+For many of the Chapters of the Space Marines, a breach of honour is tantamount to a declaration of war. In most cases, it applies only when the honour of the Chapter is affronted by someone outside the Adeptus Astartes… in most cases, but not all of them. Several of the Imperial Fists’ Successor Chapters have been known to take offense with other Space Marine Chapters, but those are usually settled without incident. The genetic sons of Leman Russ and Lion El’Jonson, however, see things very differently.
+
+Instead of the non-martial ways to settle their differences, when members of the Space Wolves and Dark Angels meet, one from each of their number must settle the honour duel of their two Chapters. These duels are common whenever these two Chapters meet for the first time in a given region or war zone. Often, the duellists chosen from each Chapter prefer to fight the duel unarmed, more closely echoing the legendary confrontation of the two Primarchs.
 
 You have fought one of these duels against a member of the Dark Angels or Space Wolves. The traditional rules were used for your fight, and you were asked to take on one of their best fighters. Roll below for the result of your duel. You may add +1 to the die roll if you have the Assault Marine Speciality.
 

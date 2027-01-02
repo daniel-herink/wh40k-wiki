@@ -3,7 +3,7 @@ title: "The Widower"
 slug: the-widower
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, daemons-unaligned, line-dh1]
 sources:
@@ -47,6 +47,8 @@ _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 62_
 
 ## Description
 
-The Widower is a nightmare creature. Once human and a scion of the Haarlock bloodline, it has been reborn as a creature of protean form and inhuman strength. Its flesh able to reshape like molten wax, the Widower can appear as a mound of flesh, extend biting mouths and bone-like barbs from its hands, or even wear the skin of another like a vile costume. Note the following profile is for the Widower’s “weakened state” during the Revel of Darkness. Other than at this time, increase its various Unnatural Characteristics by a further degree and add Unnatural Agility (x2) and the Psychic Powers Shape Flesh and See Me Not, both useable without needing to make any Power Rolls.
+The Widower is a nightmare creature. Once human and a scion of the Haarlock bloodline, it has been reborn as a creature of protean form and inhuman strength. Its flesh able to reshape like molten wax, the Widower can appear as a mound of flesh, extend biting mouths and bone-like barbs from its hands, or even wear the skin of another like a vile costume.
+
+Note the following profile is for the Widower’s “weakened state” during the Revel of Darkness. Other than at this time, increase its various Unnatural Characteristics by a further degree and add Unnatural Agility (x2) and the Psychic Powers Shape Flesh and See Me Not, both useable without needing to make any Power Rolls.
 
 _Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 62–63_

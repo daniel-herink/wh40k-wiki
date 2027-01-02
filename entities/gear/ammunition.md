@@ -264,7 +264,11 @@ _Source: DW Core Rulebook, p. 160_
 
 #### Rogue Trader
 
-This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: Bleeder rounds add 3 to the weapon’s Damage against living ‘biological’ targets (targets with the Daemonic or Machine Traits do not suffer the additional Damage). Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly.
+
+Effect: Bleeder rounds add 3 to the weapon’s Damage against living ‘biological’ targets (targets with the Daemonic or Machine Traits do not suffer the additional Damage).
+
+Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
 
 _Source: RT Core Rulebook, p. 137_
 
@@ -336,7 +340,11 @@ _Source: DW Core Rulebook, p. 159_
 
 #### Deathwatch
 
-These shells are packed with tiny explosive pellets and are used to breach doors and hatches for hasty entry. They also make good (if short-ranged) anti-personnel rounds when fired into massed enemies. Effects: Changes the weapon’s damage type to Explosive (X) and reduces its range by half. Used With: Astartes Shotguns, Astartes Assault Shotguns.
+These shells are packed with tiny explosive pellets and are used to breach doors and hatches for hasty entry. They also make good (if short-ranged) anti-personnel rounds when fired into massed enemies.
+
+Effects: Changes the weapon’s damage type to Explosive (X) and reduces its range by half.
+
+Used With: Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -367,7 +375,9 @@ _Source: DW Core Rulebook, p. 159_
 
 #### Only War
 
-Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So, for example, you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers.
+Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So, for example, you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun.
+
+Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers.
 
 _Source: OW Core Rulebook, p. 193_
 
@@ -445,7 +455,9 @@ _Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
 
 #### Rogue Trader
 
-Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
 _Source: RT Core Rulebook, p. 136_
 
@@ -473,7 +485,9 @@ _Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
 
 #### Rogue Trader
 
-Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
 _Source: RT Core Rulebook, p. 136_
 
@@ -501,7 +515,9 @@ _Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
 
 #### Rogue Trader
 
-Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
 _Source: RT Core Rulebook, p. 136_
 
@@ -535,7 +551,11 @@ _Source: RT Faith and Coin, p. 93_
 
 #### Deathwatch
 
-Dragonfire shells replace their main explosive charge with an air-reactive concentrate. When the round detonates, the payload combusts in a burst of fire, offering area saturation comparable to a flamer. Effects: Decrease the weapon’s Damage by 2. Anyone within 2 metres of, and including, the target must succeed on an Agility Test or catch on fire. The firer may choose to target an object or specific area instead of an opponent. In this case the shot is Routine (+20), and everyone in the 2 metre radius must Test to avoid catching fire. Used With: All bolt weapons.
+Dragonfire shells replace their main explosive charge with an air-reactive concentrate. When the round detonates, the payload combusts in a burst of fire, offering area saturation comparable to a flamer.
+
+Effects: Decrease the weapon’s Damage by 2. Anyone within 2 metres of, and including, the target must succeed on an Agility Test or catch on fire. The firer may choose to target an object or specific area instead of an opponent. In this case the shot is Routine (+20), and everyone in the 2 metre radius must Test to avoid catching fire.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -564,7 +584,11 @@ _Source: OW Hammer of the Emperor, p. 124_
 
 #### Dark Heresy (1st ed.)
 
-These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos-Munitorium that provide the Arbites with their sanctioned and ordained arms. Effects: The weapon loses the [Scatter](../qualities/scatter-quality.md) Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire. Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.
+These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos-Munitorium that provide the Arbites with their sanctioned and ordained arms.
+
+Effects: The weapon loses the [Scatter](../qualities/scatter-quality.md) Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire.
+
+Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.
 
 _Source: DH1 Ascension, p. 148_
 
@@ -589,15 +613,21 @@ _Source: DH1 Ascension, p. 149 (described under “Hellfire Round”)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality. These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+The Hellfire round has devastating effects on organic matter— its core is filled with a vial of mutagenic acid. Thousands of armour-piercing micro-needles inject the target with this acid upon impact, eating away flesh and metal alike with horrific speed. Effects: The weapon inflicts +1d10 damage and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality.
+
+These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
 
 _Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
-**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty.
 
-**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
+Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place.
+
+The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exitus Rounds
 
@@ -610,13 +640,17 @@ _Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 #### Dark Heresy (1st ed.)
 
-All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty.
+
+Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
 
 _Source: DH1 Ascension, p. 148 (described under “Exitus Ammunition”)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-All Exitus ammunition (including all special rounds) contain miniaturised cogitator targetingspirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to selfdestruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind. Used With: Exitus Pistol and Exitus Rifle
+All Exitus ammunition (including all special rounds) contain miniaturised cogitator targetingspirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty.
+
+Exitus rounds can also be programmed to selfdestruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind. Used With: Exitus Pistol and Exitus Rifle
 
 _Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
@@ -637,15 +671,21 @@ _Source: DH1 Ascension, p. 149 (described under “Shield-breaker Round”)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round. These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.
+
+These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
 
 _Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
-**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty.
 
-**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
+Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place.
+
+The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exitus Turbo-Penetrator Rounds
 
@@ -664,15 +704,21 @@ _Source: DH1 Ascension, p. 149 (described under “Turbo-penetrator Round”)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-The turbo-penetrator round is a hypervelocity, adamantine jacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait). These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
+The turbo-penetrator round is a hypervelocity, adamantine jacketed shell surrounding a special magno-sealed flux needle. These special rounds are renowned for their ability to pierce nearly any armour, and the hypervelocity shell wreaks havoc upon any target, often by the secondary effects of its passage through the target’s molecular structure. Effects: The weapon inflicts +2d10 Damage and adds +5 to its Penetration. In addition, the weapon ignores any increase to a target’s base Toughness Bonus from the Unnatural Toughness Trait (but does not ignore the Daemonic Trait, nor the Toughness Bonus associated with that Trait).
+
+These rounds are incredibly hard to come by. Each successful check to obtain this ammunition results in one clip of this ammo. It must be reacquisitioned and does not replenish inherently. Used With: Exitus Pistol and Exitus Rifle
 
 _Source: RT Legends of the Expanse (2-9-18), p. 91 (fan)_
 
 ### Category notes
 
-**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty.
 
-**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
+Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+**Special Exitus Ammunition** (DH1 Ascension, p. 148): Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place.
+
+The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
 ## Exotic
 
@@ -693,19 +739,25 @@ _Source: DH1 Core Rulebook, p. 144_
 
 #### Rogue Trader
 
-There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
+There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol.
+
+Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
 
 _Source: RT Core Rulebook, p. 137_
 
 #### Deathwatch
 
-There are many kinds of weapons wielded by the Deathwatch that use unusual types of ammunition, from the special ammunition reloads for digi-weapons, to the finely crafted darts of a needle rifle. Used with: Needle rifles and any other exotic ranged weapons.
+There are many kinds of weapons wielded by the Deathwatch that use unusual types of ammunition, from the special ammunition reloads for digi-weapons, to the finely crafted darts of a needle rifle.
+
+Used with: Needle rifles and any other exotic ranged weapons.
 
 _Source: DW Core Rulebook, p. 159_
 
 #### Only War
 
-There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
+There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol.
+
+Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
 
 _Source: OW Core Rulebook, p. 194_
 
@@ -721,7 +773,11 @@ _Source: OW Core Rulebook, p. 194_
 
 #### Rogue Trader, Only War
 
-Vicious and outlawed on some worlds, these dense shells are designed to shred open after impact, creating huge exit wounds. Effect: Shots fired with these rounds add 1 to both Damage and Penetration. Used With: Stub revolvers, stub automatics, autopistols, and autoguns.
+Vicious and outlawed on some worlds, these dense shells are designed to shred open after impact, creating huge exit wounds.
+
+Effect: Shots fired with these rounds add 1 to both Damage and Penetration.
+
+Used With: Stub revolvers, stub automatics, autopistols, and autoguns.
 
 _Source: RT Core Rulebook, p. 137_
 
@@ -745,7 +801,9 @@ _Source: DH2 Core Rulebook, p. 166_
 
 #### Rogue Trader, Only War
 
-Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the [Primitive](../qualities/primitive-quality.md) quality. Used With: Bows, crossbows, and hand bows.
+Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds.
+
+Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the [Primitive](../qualities/primitive-quality.md) quality. Used With: Bows, crossbows, and hand bows.
 
 _Source: RT Core Rulebook, p. 137 (described under “Explosive Arrows and Quarrels”)_
 
@@ -807,7 +865,11 @@ _Source: OW Shield of Humanity, p. 129_
 
 #### Rogue Trader
 
-Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: Shotguns (all types).
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality.
+
+Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality.
+
+Used With: Shotguns (all types).
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -821,7 +883,11 @@ _Source: RT Hostile Acquisitions, p. 61_
 
 #### Rogue Trader
 
-Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality. Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: Shotguns (all types).
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised mono-edged darts. Far more aerodynamic than normal shot, these darts are more effective at longer ranges, and more capable of piercing light armour than conventional shotgun shells. Some examples of these shells contain toxinimpregnated darts, for additional lethality.
+
+Effect: A shotgun loaded with flechette shells increases its range by 10%, and gains a Penetration of 2. Toxic flechette shells also gain the [Toxic](../qualities/toxic-quality.md) quality.
+
+Used With: Shotguns (all types).
 
 _Source: RT Hostile Acquisitions, p. 61 (described under “Flechette Shells”)_
 
@@ -902,7 +968,11 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 #### Rogue Trader
 
-Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable. Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3. Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.
+Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable.
+
+Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3.
+
+Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -916,7 +986,11 @@ _Source: RT Hostile Acquisitions, p. 61_
 
 #### Rogue Trader
 
-Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).
+Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas.
+
+Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate.
+
+Used With: Shotguns (all kinds).
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -1004,7 +1078,11 @@ _Source: RT Faith and Coin, p. 93_
 
 #### Deathwatch
 
-Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
+Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed.
+
+Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the [Tearing](../qualities/tearing-quality.md) Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the [Blast](../qualities/blast-quality.md) (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -1046,7 +1124,11 @@ _Source: DH1 Core Rulebook, p. 144_
 
 #### Deathwatch
 
-Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
+Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer.
+
+Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal.
+
+Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1060,7 +1142,11 @@ _Source: DW Rites of Battle, p. 141_
 
 #### Deathwatch
 
-The result of early experiments with alternative krak technology, an implosion shell replaces its explosive core with an infinitesimal amount of antimatter; this creates a violently decompressing vacuum when exposed to matter. Like the standard bolt shell, these rounds activate via their mass-reactive core, meaning they embed partially in their target before the implosion takes effect. The round’s force is therefore not directed at cracking open armour, but to collapsing the unfortunate victim’s body from the inside out—enough to debilitate even a Space Marine. Effects: In addition to taking normal damage, a target who takes one or more points of Damage (after Armour and Toughness) from an implosion shell suffers 1d5 points of Agility Damage. Used With: All bolt weapons.
+The result of early experiments with alternative krak technology, an implosion shell replaces its explosive core with an infinitesimal amount of antimatter; this creates a violently decompressing vacuum when exposed to matter. Like the standard bolt shell, these rounds activate via their mass-reactive core, meaning they embed partially in their target before the implosion takes effect. The round’s force is therefore not directed at cracking open armour, but to collapsing the unfortunate victim’s body from the inside out—enough to debilitate even a Space Marine.
+
+Effects: In addition to taking normal damage, a target who takes one or more points of Damage (after Armour and Toughness) from an implosion shell suffers 1d5 points of Agility Damage.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -1074,7 +1160,9 @@ _Source: DW Core Rulebook, p. 160_
 
 #### Rogue Trader
 
-These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy.
+
+Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -1117,7 +1205,11 @@ _Source: RT Faith and Coin, p. 94 (described under “Kraken Bolts and Penetrato
 
 #### Deathwatch
 
-The superior propellants in kraken rounds provide increased range without sacrificing armour penetration, while their ultra-dense adamantine composition and improved explosive charge provide a final burst of force for puncturing the heaviest armours. Effects: The weapon’s Penetration increases to 8, and its Range increases by 50%. Used With: All bolt weapons.
+The superior propellants in kraken rounds provide increased range without sacrificing armour penetration, while their ultra-dense adamantine composition and improved explosive charge provide a final burst of force for puncturing the heaviest armours.
+
+Effects: The weapon’s Penetration increases to 8, and its Range increases by 50%.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
 
@@ -1235,7 +1327,11 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 #### Rogue Trader
 
-An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the [Toxic](../qualities/toxic-quality.md) quality, but increases its damage by 4, changes the damage type to Explosive, and gains the [Tearing](../qualities/tearing-quality.md) quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.
+An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts.
+
+Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the [Toxic](../qualities/toxic-quality.md) quality, but increases its damage by 4, changes the damage type to Explosive, and gains the [Tearing](../qualities/tearing-quality.md) quality.
+
+Used With: Dartcasters, Needle Pistols and Needle Rifles.
 
 _Source: RT Hostile Acquisitions, p. 61_
 
@@ -1319,7 +1415,11 @@ _Source: RT Into the Storm, p. 129_
 
 #### Deathwatch
 
-Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
+Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot.
+
+Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality.
+
+Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1351,7 +1451,9 @@ _Source: OW Shield of Humanity, p. 129_
 
 #### Deathwatch
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and precariously contained within reinforced flasks. It was almost surely a plasma flask whose handling rites were rushed that gave birth to the plasma grenade. Used with: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and precariously contained within reinforced flasks. It was almost surely a plasma flask whose handling rites were rushed that gave birth to the plasma grenade.
+
+Used with: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: DW Core Rulebook, p. 159_
 
@@ -1373,13 +1475,17 @@ _Source: DH1 Core Rulebook, p. 144 (described under “Plasma Flask”)_
 
 #### Rogue Trader
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: RT Core Rulebook, p. 137_
 
 #### Only War
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: OW Core Rulebook, p. 194_
 
@@ -1394,7 +1500,9 @@ _Source: OW Core Rulebook, p. 194_
 
 #### Rogue Trader, Only War
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
 
@@ -1418,13 +1526,17 @@ _Source: DH1 Core Rulebook, p. 144 (described under “Plasma Flask”)_
 
 #### Rogue Trader
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: RT Core Rulebook, p. 137_
 
 #### Only War
 
-Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value.
+
+Used With: Plasma pistols, plasma guns, and plasma cannons.
 
 _Source: OW Core Rulebook, p. 194_
 
@@ -1536,7 +1648,11 @@ _Source: BC Tome of Fate, p. 41_
 
 #### Deathwatch
 
-Razor webs originated in the Calixis Sector, and have made their way into Jericho Reach arsenals during the Crusade. Rather than using the typical sticky bonding agents that form normal webber ammunition, a razor-web is composed of the rare alloys produced in the unique astronomical and gravitic alignment of the Lathe forge worlds. This metal can be used to create super-thin threads that are adamantine-strong and singularly sharp. This deadly mesh is so fine that it is difficult to even see, but the victim’s slightest movements risk shredding him to ribbons. Effects: A webber loaded with razor-webs inflicts an additional –20 penalty on all attempts to escape it. Furthermore, each escape attempt, whether successful or not, deals 2d10 rending damage with a Penetration of 8. Used With: Webbers
+Razor webs originated in the Calixis Sector, and have made their way into Jericho Reach arsenals during the Crusade. Rather than using the typical sticky bonding agents that form normal webber ammunition, a razor-web is composed of the rare alloys produced in the unique astronomical and gravitic alignment of the Lathe forge worlds. This metal can be used to create super-thin threads that are adamantine-strong and singularly sharp. This deadly mesh is so fine that it is difficult to even see, but the victim’s slightest movements risk shredding him to ribbons.
+
+Effects: A webber loaded with razor-webs inflicts an additional –20 penalty on all attempts to escape it. Furthermore, each escape attempt, whether successful or not, deals 2d10 rending damage with a Penetration of 8.
+
+Used With: Webbers
 
 _Source: DW Rites of Battle, p. 141 (described under “Razor-web”)_
 
@@ -1648,7 +1764,11 @@ Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 #### Deathwatch
 
-These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the [Tearing](../qualities/tearing-quality.md) Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.
+These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes.
+
+Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the [Tearing](../qualities/tearing-quality.md) Quality.
+
+Used With: Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1662,7 +1782,11 @@ _Source: DW Rites of Battle, p. 141_
 
 #### Rogue Trader
 
-These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the [Toxic](../qualities/toxic-quality.md) quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
+These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies.
+
+Effect: The shot is considered to have the [Toxic](../qualities/toxic-quality.md) quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3)
+
+Used With: Shuriken Cannons.
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -1733,7 +1857,11 @@ _Source: OW Shield of Humanity, p. 130_
 
 #### Deathwatch
 
-A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality but gain both the [Tearing](../qualities/tearing-quality.md) and [Felling](../qualities/felling-quality.md) (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.
+A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds.
+
+Effects: Shotguns loaded with Slug Rounds lose their [Scatter](../qualities/scatter-quality.md) Quality but gain both the [Tearing](../qualities/tearing-quality.md) and [Felling](../qualities/felling-quality.md) (1) Qualities.
+
+Used With: Astartes Shotgun, Astartes Assault Shotguns.
 
 _Source: DW Rites of Battle, p. 141_
 
@@ -1762,7 +1890,11 @@ _Source: RT Into the Storm, p. 129_
 
 #### Rogue Trader
 
-Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the [Scatter](../qualities/scatter-quality.md) quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).
+Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot.
+
+Effect: Shotguns loaded with solid slugs lose the [Scatter](../qualities/scatter-quality.md) quality, and increase Damage by 1 and Pen by 2.
+
+Used With: Shotguns (all kinds).
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -1782,7 +1914,11 @@ _Source: OW Hammer of the Emperor, p. 124_
 
 #### Deathwatch
 
-Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury. Effects: [Awareness](../skills/awareness-skill.md) Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden). Used With: All bolt weapons.
+Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury.
+
+Effects: [Awareness](../skills/awareness-skill.md) Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden).
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
 
@@ -1814,7 +1950,11 @@ _Source: OW Shield of Humanity, p. 130_
 
 #### Rogue Trader
 
-Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the [Scatter](../qualities/scatter-quality.md) quality, but gain the [Shocking](../qualities/shocking-quality.md) quality. Used With: Shotguns (all kinds).
+Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go.
+
+Effect: Shotguns loaded with stun shells lose the [Scatter](../qualities/scatter-quality.md) quality, but gain the [Shocking](../qualities/shocking-quality.md) quality.
+
+Used With: Shotguns (all kinds).
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -1830,7 +1970,11 @@ _Source: RT Hostile Acquisitions, p. 62_
 
 #### Rogue Trader, Only War
 
-The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, bolters, and heavy bolters.
+The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task.
+
+Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait.
+
+Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Core Rulebook, p. 138_
 
@@ -1912,7 +2056,11 @@ _Source: OW Shield of Humanity, p. 129_
 
 #### Rogue Trader
 
-Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the [Toxic](../qualities/toxic-quality.md) quality. Used With: All Flame weapons.
+Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates.
+
+Effect: Flame weapons loaded with this fuel gain the [Toxic](../qualities/toxic-quality.md) quality.
+
+Used With: All Flame weapons.
 
 _Source: RT Hostile Acquisitions, p. 62_
 
@@ -1954,7 +2102,9 @@ _Source: RT Into the Storm, p. 130_
 
 #### Black Crusade
 
-Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies. The weapon loses its [Tearing](../qualities/tearing-quality.md) Quality, but gains the [Warp Weapon](../qualities/warp-weapon-quality.md) and [Blast](../qualities/blast-quality.md) (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their [Warp Weapon](../qualities/warp-weapon-quality.md) Quality when used against non-living targets.
+Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies.
+
+The weapon loses its [Tearing](../qualities/tearing-quality.md) Quality, but gains the [Warp Weapon](../qualities/warp-weapon-quality.md) and [Blast](../qualities/blast-quality.md) (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their [Warp Weapon](../qualities/warp-weapon-quality.md) Quality when used against non-living targets.
 
 _Source: BC Tome of Fate, p. 41_
 
@@ -1975,7 +2125,11 @@ _Source: RT Faith and Coin, p. 94_
 
 #### Deathwatch
 
-Vengeance rounds were originally created to combat the Adeptus Astartes’ most bitter foe: Chaos Space Marines. Designed to breach power armour of Space Marine calibre, the core of each round contains a spark of unstable matter that creates a micro-fission explosion upon detonation. Each delicately engineered bolt is supremely effective at thwarting armour and eradicating even the most resilient target, but the technology needed to imbue a bolt shell with such power carries great risks. Effects: The weapon gains the [Felling](../qualities/felling-quality.md) (1) Quality, and its Penetration increases to 9. Vengeance rounds detonate prematurely on an attack roll of 91–100. When this happens, the firer suffers explosive damage equal to the weapon’s damage with a Penetration of 5 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if fired with two hands). This automatically causes the weapon to Jam, and happens too quickly to avoid the damage by dropping the weapon. Used With: All bolt weapons.
+Vengeance rounds were originally created to combat the Adeptus Astartes’ most bitter foe: Chaos Space Marines. Designed to breach power armour of Space Marine calibre, the core of each round contains a spark of unstable matter that creates a micro-fission explosion upon detonation. Each delicately engineered bolt is supremely effective at thwarting armour and eradicating even the most resilient target, but the technology needed to imbue a bolt shell with such power carries great risks.
+
+Effects: The weapon gains the [Felling](../qualities/felling-quality.md) (1) Quality, and its Penetration increases to 9. Vengeance rounds detonate prematurely on an attack roll of 91–100. When this happens, the firer suffers explosive damage equal to the weapon’s damage with a Penetration of 5 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if fired with two hands). This automatically causes the weapon to Jam, and happens too quickly to avoid the damage by dropping the weapon.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
 
@@ -1989,7 +2143,11 @@ _Source: DW Core Rulebook, p. 161_
 
 #### Deathwatch
 
-Based on a Black Templars design, these bolts release a small core of neuro-inhibitors laced with warp-reductive compounds that disrupt a creature’s connection to the warp. Effects: In addition to taking normal Damage from the weapon, any creature with a Psy Rating who takes Damage from a witch bolt reduces its Psy Rating by 1 for 1d10 Rounds each time. During this time, the creature may not Push its Psychic Strength. Additionally, creatures with Warp Instability must immediately make a Willpower Test to check for disruption as described in the Trait. Used With: All bolt weapons.
+Based on a Black Templars design, these bolts release a small core of neuro-inhibitors laced with warp-reductive compounds that disrupt a creature’s connection to the warp.
+
+Effects: In addition to taking normal Damage from the weapon, any creature with a Psy Rating who takes Damage from a witch bolt reduces its Psy Rating by 1 for 1d10 Rounds each time. During this time, the creature may not Push its Psychic Strength. Additionally, creatures with Warp Instability must immediately make a Willpower Test to check for disruption as described in the Trait.
+
+Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
 

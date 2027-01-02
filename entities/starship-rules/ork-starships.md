@@ -3,7 +3,7 @@ title: "Ork Starships"
 slug: ork-starships
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, starship, line-rt]
 sources:
@@ -20,11 +20,17 @@ sources:
 
 ### The Orks
 
-The greenskin menace has plagued mankind for uncounted millennia, waging war across the stars in seemingly every corner of the galaxy. Wherever mankind ventures, the Orks are either already there or soon follow, seeking violence and plunder. Orks are savage creatures, regarded by many as little more than mindless beasts incapable of anything but destruction. Alas, Orks are far more than animals. Their technology is surprisingly sophisticated, capable of feats that should be impossible for contraptions of scrap metal and scavenged machinery. From poorly-crafted firearms that should jam at the first shot to clanking behemoths that rival the greatest of Imperial Titans in stature and power, Ork weapons are as dangerous as they are ramshackle. For every resource the Imperium can bring to bear, the Orks can muster something to match it, and are eternally eager to test their might against humanity.
+The greenskin menace has plagued mankind for uncounted millennia, waging war across the stars in seemingly every corner of the galaxy. Wherever mankind ventures, the Orks are either already there or soon follow, seeking violence and plunder. Orks are savage creatures, regarded by many as little more than mindless beasts incapable of anything but destruction.
+
+Alas, Orks are far more than animals. Their technology is surprisingly sophisticated, capable of feats that should be impossible for contraptions of scrap metal and scavenged machinery. From poorly-crafted firearms that should jam at the first shot to clanking behemoths that rival the greatest of Imperial Titans in stature and power, Ork weapons are as dangerous as they are ramshackle. For every resource the Imperium can bring to bear, the Orks can muster something to match it, and are eternally eager to test their might against humanity.
 
 ### Roks and Scrap-Fleets
 
-While not graceful or particularly skilled starfarers, the low cunning and reckless enthusiasm of the Orks combined with their prodigious endurance and unrelenting persistence makes them as deadly in the cold and silent void as they are on the ground. Ork ships are extremely durable, able to withstand greater punishment than an Imperial vessel of similar mass, and often clad in thick armour that turns aside all but the most concerted assaults. Their tactics are simplistic but brutally efficient, flying towards their foes as swiftly as possible, firing all the while. As they close, the holds and caverns of an Ork ship echo with bellowed war cries from the teeming masses of Orks within, eagerly awaiting the moment when they can board an enemy vessel and sate their lust for battle. The heavy armour and massive superstructures of Ork vessels afford them considerable resilience, a trait bolstered further by the innate durability of Ork technology, which remains functional almost in spite of damage. For additional defence, crackling force fields wreathe Ork vessels, whether projected from salvaged void shield generators or bizarre mek-built “kustom” force field projectors. It is in the realm of weaponry that the Orks truly excel. Their starships are more heavily armed than Imperial vessels of comparable size. Massive batteries of macrocannons dot the hulls of every Ork ship, turrets and barrels protruding from every gap in the ship’s hull, capable of battering through a ship’s void shields and ripping chunks out of their hull. In a matter of minutes, an Ork vessel can unleash thousands of shells at a target, filling the void around an enemy with debris, shrapnel and unexploded shells. Powerful, unstable explosive warheads are loaded onto Ork fighta-bommaz and into torpedoes, to be hurled at the enemy with great abandon.
+While not graceful or particularly skilled starfarers, the low cunning and reckless enthusiasm of the Orks combined with their prodigious endurance and unrelenting persistence makes them as deadly in the cold and silent void as they are on the ground. Ork ships are extremely durable, able to withstand greater punishment than an Imperial vessel of similar mass, and often clad in thick armour that turns aside all but the most concerted assaults. Their tactics are simplistic but brutally efficient, flying towards their foes as swiftly as possible, firing all the while. As they close, the holds and caverns of an Ork ship echo with bellowed war cries from the teeming masses of Orks within, eagerly awaiting the moment when they can board an enemy vessel and sate their lust for battle.
+
+The heavy armour and massive superstructures of Ork vessels afford them considerable resilience, a trait bolstered further by the innate durability of Ork technology, which remains functional almost in spite of damage. For additional defence, crackling force fields wreathe Ork vessels, whether projected from salvaged void shield generators or bizarre mek-built “kustom” force field projectors.
+
+It is in the realm of weaponry that the Orks truly excel. Their starships are more heavily armed than Imperial vessels of comparable size. Massive batteries of macrocannons dot the hulls of every Ork ship, turrets and barrels protruding from every gap in the ship’s hull, capable of battering through a ship’s void shields and ripping chunks out of their hull. In a matter of minutes, an Ork vessel can unleash thousands of shells at a target, filling the void around an enemy with debris, shrapnel and unexploded shells. Powerful, unstable explosive warheads are loaded onto Ork fighta-bommaz and into torpedoes, to be hurled at the enemy with great abandon.
 
 ### Ork Components
 
@@ -92,7 +98,11 @@ As with much of Ork technology, Ork Torpedoes are far from reliable, with some f
 
 ### Upgrades
 
-No two Ork ships are alike, even ones built by the same Meks. To represent some of the insane upgrades and “Orky Tech” that goes into making any Ork ship, each ship has a number of randomly generated upgrades. Table 3–1: Ork Ship Upgrades contains upgrades that might be found in every Ork ship, while Table 3–2: Ork Capital Ship Upgrades contains upgrades specific to Ork capital ships. Each Ork vessel entry states how many times a GM should roll on certain tables when using an Ork NPC vessel. Of course, these requirements are not absolute. If a GM prefers he may choose the upgrades instead of rolling randomly (although this is a particularly low and “un-Orky” way of doing things). In addition, however, if the GM needs to create a unique Ork vessel, possibly one that will be a recurring nemesis for the players, he can roll randomly, then select some additional upgrades. For instance, what personal vessel of a dreaded Freebooter Kaptin wouldn’t have a Throne Room, complete with mega-armoured Nobs? In all cases, the Ork ship upgrades are not Components. They cannot be disabled or destroyed by Critical Hits.
+No two Ork ships are alike, even ones built by the same Meks. To represent some of the insane upgrades and “Orky Tech” that goes into making any Ork ship, each ship has a number of randomly generated upgrades. Table 3–1: Ork Ship Upgrades contains upgrades that might be found in every Ork ship, while Table 3–2: Ork Capital Ship Upgrades contains upgrades specific to Ork capital ships.
+
+Each Ork vessel entry states how many times a GM should roll on certain tables when using an Ork NPC vessel. Of course, these requirements are not absolute. If a GM prefers he may choose the upgrades instead of rolling randomly (although this is a particularly low and “un-Orky” way of doing things). In addition, however, if the GM needs to create a unique Ork vessel, possibly one that will be a recurring nemesis for the players, he can roll randomly, then select some additional upgrades. For instance, what personal vessel of a dreaded Freebooter Kaptin wouldn’t have a Throne Room, complete with mega-armoured Nobs?
+
+In all cases, the Ork ship upgrades are not Components. They cannot be disabled or destroyed by Critical Hits.
 
 **Table 3–1: Ork Ship Upgrades**
 

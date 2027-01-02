@@ -3,7 +3,7 @@ title: "Auger Arrays"
 slug: auger-arrays
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -107,6 +107,10 @@ _Source: RT Battlefleet Koronus, p. 34_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | All Ships | 3 | 0 | +1 |
 
-This network of arrays is dependent upon a series of carefully placed and finely tuned receiving antennae and sensors distributed the entire length of the vessel. The increased variety of sensors enables the system to depend upon ambient signals to resolve data rather than broadcasting its own scanning signals. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. No Broadcasting: When on silent running (Rogue Trader, page 218) this vessel may perform any Detection actions without penalty.
+This network of arrays is dependent upon a series of carefully placed and finely tuned receiving antennae and sensors distributed the entire length of the vessel. The increased variety of sensors enables the system to depend upon ambient signals to resolve data rather than broadcasting its own scanning signals.
+
+External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
+
+No Broadcasting: When on silent running (Rogue Trader, page 218) this vessel may perform any Detection actions without penalty.
 
 _Source: RT Hostile Acquisitions, p. 72_

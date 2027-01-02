@@ -3,7 +3,7 @@ title: "Self-Flagellant"
 slug: self-flagellant
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -47,6 +47,8 @@ _Source: DH1 Blood of Martyrs, p. 125_
 
 ## Description
 
-A Cherubim variant, Self-Flagellants are designed to inflict constant corporal mortification on an individual. Normally, this is accomplished through the use of Scoriada, but a particular Self-Flagellant may be programmed to take a character’s food away, interrupt his sleep, howl constantly, tug at his clothes and hair, or otherwise engage in nonstop acts of annoyance. In extreme cases, the Self-Flagellant has been set to inflict actual physical harm, usually by cutting the targeted individual with a small knife or replacing the Scoriada with a Excoriare. However, the Ecclesiarchy takes a dim view of such practices. A variant Self-Flagellant consists of a harness worn on the character’s back. Attached to this harness are one or more arms, each driven by a simple geared mechanism and a power cell, that lash the character with Scoriada. The harness can also act as a cilice if desired.
+A Cherubim variant, Self-Flagellants are designed to inflict constant corporal mortification on an individual. Normally, this is accomplished through the use of Scoriada, but a particular Self-Flagellant may be programmed to take a character’s food away, interrupt his sleep, howl constantly, tug at his clothes and hair, or otherwise engage in nonstop acts of annoyance. In extreme cases, the Self-Flagellant has been set to inflict actual physical harm, usually by cutting the targeted individual with a small knife or replacing the Scoriada with a Excoriare. However, the Ecclesiarchy takes a dim view of such practices.
+
+A variant Self-Flagellant consists of a harness worn on the character’s back. Attached to this harness are one or more arms, each driven by a simple geared mechanism and a power cell, that lash the character with Scoriada. The harness can also act as a cilice if desired.
 
 _Source: DH1 Blood of Martyrs, p. 125_

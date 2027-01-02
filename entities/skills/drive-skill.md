@@ -3,7 +3,7 @@ title: "Drive"
 slug: drive-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -61,7 +61,9 @@ _Source: DH1 Core Rulebook, p. 103_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Ground Vehicle, Hover Vehicle and Walker. Only those Acolytes from the most technologically backward of worlds are incapable of driving a vehicle, but those with the skills to drive under pressure are altogether rarer. But the ability to shake off pursuers through traffic or give chase in a speeder through dangerously built-up streets comes in very handy indeed.
+Skill Group: Ground Vehicle, Hover Vehicle and Walker.
+
+Only those Acolytes from the most technologically backward of worlds are incapable of driving a vehicle, but those with the skills to drive under pressure are altogether rarer. But the ability to shake off pursuers through traffic or give chase in a speeder through dangerously built-up streets comes in very handy indeed.
 
 #### Hiding in Traffic
 

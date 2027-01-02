@@ -3,7 +3,7 @@ title: "Invocation"
 slug: invocation-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -47,12 +47,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 233_
 
 ## Rogue Trader
 
-An Invocation test is a Full Action. For the duration of the round, the Explorer clears his mind of external influence and focuses his will more intently. This may be through recitation of mantras, use of psychic foci, or meditation. A successful test indicates that his mind is ready to channel the warp more intensely than usual while still limiting his exposure. On the next round, the Explorer adds +1 to the final Psy Rating of any Fettered Power Test. Failure on the Invocation Test indicates that the Explorer’s attempts to focus have backfired, and he suffers a –1 penalty to the final Psy Rating of a Fettered Power Test. If this reduces the Psy Rating to zero, the power fails to activate.
+An Invocation test is a Full Action. For the duration of the round, the Explorer clears his mind of external influence and focuses his will more intently. This may be through recitation of mantras, use of psychic foci, or meditation. A successful test indicates that his mind is ready to channel the warp more intensely than usual while still limiting his exposure. On the next round, the Explorer adds +1 to the final Psy Rating of any Fettered Power Test.
+
+Failure on the Invocation Test indicates that the Explorer’s attempts to focus have backfired, and he suffers a –1 penalty to the final Psy Rating of a Fettered Power Test. If this reduces the Psy Rating to zero, the power fails to activate.
 
 _Source: RT Core Rulebook, p. 84_
 
 ## Deathwatch
 
-An Invocation test is a Full Action. For the duration of the Round, the character clears his mind of external influence and focuses his will more intently. This may be through recitation of mantras, use of psychic foci, or meditation. A successful test indicates that the character’s mind is ready to channel a greater amount of the warp than usual, while still limiting his exposure. On the next Round, the character adds +1 to the final Psy Rating of any Fettered Power Test. Failure on the Invocation Test indicates that the character’s attempts to focus have backfired, and he must take a –1 penalty to the final Psy Rating of a Fettered Power Test. If this reduces the Psy Rating to zero, the power fails to activate.
+An Invocation test is a Full Action. For the duration of the Round, the character clears his mind of external influence and focuses his will more intently. This may be through recitation of mantras, use of psychic foci, or meditation. A successful test indicates that the character’s mind is ready to channel a greater amount of the warp than usual, while still limiting his exposure. On the next Round, the character adds +1 to the final Psy Rating of any Fettered Power Test.
+
+Failure on the Invocation Test indicates that the character’s attempts to focus have backfired, and he must take a –1 penalty to the final Psy Rating of a Fettered Power Test. If this reduces the Psy Rating to zero, the power fails to activate.
 
 _Source: DW Core Rulebook, p. 100_

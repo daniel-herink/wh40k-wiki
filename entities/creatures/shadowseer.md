@@ -3,7 +3,7 @@ title: "Shadowseer"
 slug: shadowseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc, dh2]
 tags: [creature, eldar, line-bc, line-dh2]
 sources:
@@ -75,7 +75,11 @@ _Source: BC Core Rulebook, p. 373_
 
 ### Description
 
-Shadowseers are the dreaded psykers of the Harlequins, specialists in manipulation, disorientation, and fear. During performances, Shadowseers act as the storytellers of the troupe. They take on the role of fate, subtly influencing the emotions of the audience with their psychic abilities in order to engage them in the experience fully. Their part in the Dance of Death is little different, though the purpose is far more sinister. They make use of their psychic powers to terrify and disable their foes and protect their own against attack. It is said that the smooth, mirrored surfaces of the featureless masks worn by Shadowseers reflect back the worst nightmares of those who look into them. Psychic amplifiers intensify this effect, preying on a victim’s own fears to incapacitate them. Shadowseers wield powerful hallucination grenades, called creidann, which produce hellish visions in the minds of those caught in their blasts. The Shadowseers enhance these phantasms to reduce their adversaries to trembling heaps, consumed by their own terror. Beyond these simple pieces of equipment, Shadowseers possess incredible psychic talents. They use these powers in concert with their masks and creidann to dishearten their foes completely, that they might be dispatched all the more easily by the troupe. In addition, Shadowseers employ their psychic might to augment the distracting and disorienting nature of their troupe. The troupe’s holo-suits are made all the more potent by the Shadowseer’s ability to confound their opponents, projecting thousands more scintillating forms about the band as they leap and dance across the battlefield.
+Shadowseers are the dreaded psykers of the Harlequins, specialists in manipulation, disorientation, and fear. During performances, Shadowseers act as the storytellers of the troupe. They take on the role of fate, subtly influencing the emotions of the audience with their psychic abilities in order to engage them in the experience fully. Their part in the Dance of Death is little different, though the purpose is far more sinister. They make use of their psychic powers to terrify and disable their foes and protect their own against attack.
+
+It is said that the smooth, mirrored surfaces of the featureless masks worn by Shadowseers reflect back the worst nightmares of those who look into them. Psychic amplifiers intensify this effect, preying on a victim’s own fears to incapacitate them. Shadowseers wield powerful hallucination grenades, called creidann, which produce hellish visions in the minds of those caught in their blasts. The Shadowseers enhance these phantasms to reduce their adversaries to trembling heaps, consumed by their own terror.
+
+Beyond these simple pieces of equipment, Shadowseers possess incredible psychic talents. They use these powers in concert with their masks and creidann to dishearten their foes completely, that they might be dispatched all the more easily by the troupe. In addition, Shadowseers employ their psychic might to augment the distracting and disorienting nature of their troupe. The troupe’s holo-suits are made all the more potent by the Shadowseer’s ability to confound their opponents, projecting thousands more scintillating forms about the band as they leap and dance across the battlefield.
 
 _Source: BC Core Rulebook, p. 373_
 

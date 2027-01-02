@@ -3,7 +3,7 @@ title: "Neural Shredder"
 slug: neural-shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,7 +23,9 @@ class: ["Basic"]
 
 ### Rogue Trader
 
-A strange and rare weapon, the neural shredder uses agonising and little-understood technology to inflict incredible harm upon its victims. As its name indicates, the neural shredder is able to disrupt the neural synapses of living brains, resulting in violent seizures, memory loss, unconsciousness, and horrific death. Since the weapon fires a wave of energy attuned to human and nearhuman brains, the weapon does no damage to non-living material or creatures whose physiology is too far removed from that of humans, and passes straight through most forms of armour. A neural shredder does not inflict Damage as normal. Instead, when an attack from a neural shredder strikes a target, that target suffers 2d10 Intelligence Damage (this Characteristic Damage ignores Armour and Toughness) and must make a Hard (–20) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-rt) for 1 Round. Foes with the Daemonic, Machine, Strange Physiology, or The Stuff of Nightmares Traits are unaffected by this weapon.
+A strange and rare weapon, the neural shredder uses agonising and little-understood technology to inflict incredible harm upon its victims. As its name indicates, the neural shredder is able to disrupt the neural synapses of living brains, resulting in violent seizures, memory loss, unconsciousness, and horrific death. Since the weapon fires a wave of energy attuned to human and nearhuman brains, the weapon does no damage to non-living material or creatures whose physiology is too far removed from that of humans, and passes straight through most forms of armour.
+
+A neural shredder does not inflict Damage as normal. Instead, when an attack from a neural shredder strikes a target, that target suffers 2d10 Intelligence Damage (this Characteristic Damage ignores Armour and Toughness) and must make a Hard (–20) Toughness Test or be [Stunned](../rules/injury-and-healing.md#stunned-rt) for 1 Round. Foes with the Daemonic, Machine, Strange Physiology, or The Stuff of Nightmares Traits are unaffected by this weapon.
 
 _Source: RT Faith and Coin, p. 86_
 

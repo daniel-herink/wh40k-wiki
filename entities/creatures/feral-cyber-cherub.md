@@ -3,7 +3,7 @@ title: "Feral Cyber Cherub"
 slug: feral-cyber-cherub
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -48,7 +48,9 @@ _Source: DH1 The Lathe Worlds, p. 144_
 
 These filthy and raucous creatures are a mockery of the vatgrown constructs that bless more holy places with their presence, and the Emperor alone knows what blasphemous cross-breeding led to their creation.
 
-For ten thousand years, the Tech-Priests of the Adeptus Mechanicus have led the Cult of the Omnissiah. From their bastion Forges on the Lathe Worlds, they control all Holy Technology in the Calixis Sector.
+For ten thousand years, the Tech-Priests of the Adeptus Mechanicus have led the Cult of the Omnissiah.
+
+From their bastion Forges on the Lathe Worlds, they control all Holy Technology in the Calixis Sector.
 
 This book reveals the secret history of the Lathe Worlds, from their mysterious founding to their current struggles against tech-heresy. The High Fabricator of the Lathes oversees these domains, including the dread Panopticon Orbital, Sheol-17’s prison-forges, technofeudal Heterodyne Station, and Morio’s ancient datacrypts.
 

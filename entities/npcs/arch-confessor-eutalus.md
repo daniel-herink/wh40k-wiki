@@ -3,7 +3,7 @@ title: "Arch-Confessor Eutalus"
 slug: arch-confessor-eutalus
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -45,6 +45,12 @@ _Source: DH1 Ascension, p. 247_
 
 Eutalus is an urbane, scholarly looking man of middle years who carries his authority easily and speaks in the sonorous and measured tones of a skilled and practiced orator. Despite the underlying hostility of the other Ministorum clergy present at the investiture towards him—a hostility hidden behind layers of formal manners and respectfulness—the arch-confessor’s smile and indulgent, fatherly manner never falter. Behind his eyes, however, his ruthless mind is continuously plotting his advancement and marking each insult for later vengeance. Eutalus was the candidate put up by the Tarsine Synod for the position of Archimandrite, but as a native born Scintillan he had no chance of victory in the Malfian Ecumenical Synod that awarded the position to Zan. Now, much to his secret anger, he must play the part of the supplicant at the investiture.
 
-Faction (Tarsine Church): Eutalus is a representative of the Tarsine Synod, the most powerful Ecclesiarchical authority within the Calixis sector. While it notionally has overriding authority on all members of the Ministorum in the sector, it does not hold much sway, either spiritually or in terms of direct authority, within the Malfian-sub for historical reasons. Motivation: It is the desire of the Tarsine Synod to extend their control over the Malfian church, a game it has been playing with varied degrees of success for centuries. At this moment, that control is at a low ebb, and Eutalus has been tasked with changing this fact. His personal greed and ambition lead him to do this by any means necessary. Eutalus has a psychopathic personality, albeit a very self-disciplined one, and secretly views anyone he cannot directly control as either an obstacle to be overcome and dominated, or an object of fear to be avoided. Allies: While treated with polite deference and formal respect by the Malfian clergy, who should be his natural allies, there is neither warmth nor genuine friendship between them. The various nobles and Commercia interests treat him with as much respect as he is due by his church rank, but no more. All Eutalus can rely on are his own coterie of underclergy and a few personal bodyguards. Enemies: Other than the sub-surface enmity that the Malfian clergy have for him, Eutalus has no enemies in the gathering, save the ones his personal flaws may create. His position at the gathering makes him a perfect scapegoat for the conspiracy once the hunt for the murderer begins (see part III).
+Faction (Tarsine Church): Eutalus is a representative of the Tarsine Synod, the most powerful Ecclesiarchical authority within the Calixis sector. While it notionally has overriding authority on all members of the Ministorum in the sector, it does not hold much sway, either spiritually or in terms of direct authority, within the Malfian-sub for historical reasons.
+
+Motivation: It is the desire of the Tarsine Synod to extend their control over the Malfian church, a game it has been playing with varied degrees of success for centuries. At this moment, that control is at a low ebb, and Eutalus has been tasked with changing this fact. His personal greed and ambition lead him to do this by any means necessary. Eutalus has a psychopathic personality, albeit a very self-disciplined one, and secretly views anyone he cannot directly control as either an obstacle to be overcome and dominated, or an object of fear to be avoided.
+
+Allies: While treated with polite deference and formal respect by the Malfian clergy, who should be his natural allies, there is neither warmth nor genuine friendship between them. The various nobles and Commercia interests treat him with as much respect as he is due by his church rank, but no more. All Eutalus can rely on are his own coterie of underclergy and a few personal bodyguards.
+
+Enemies: Other than the sub-surface enmity that the Malfian clergy have for him, Eutalus has no enemies in the gathering, save the ones his personal flaws may create. His position at the gathering makes him a perfect scapegoat for the conspiracy once the hunt for the murderer begins (see part III).
 
 _Source: DH1 Ascension, p. 247, 226_

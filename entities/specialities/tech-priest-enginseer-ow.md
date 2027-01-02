@@ -3,7 +3,7 @@ title: "Tech-Priest Enginseer (OW)"
 slug: tech-priest-enginseer-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, support-specialist, line-ow]
 sources:
@@ -99,7 +99,11 @@ _Source: OW Core Rulebook, p. 99–100_
 
 –Magos Aubrey Bessemer
 
-Conspicuous among the regiments of the Imperial Guard in their red Mechanicus robes, their bodies twisted by the numerous holy augmetics that bring them closer to their Omnissiah, the tech mystics of the Priesthood of Mars maintain the Imperial Guard’s vast store of weapons, fighting vehicles, and other various and sundry war materiel. They command armies of mono-task servitors, and bear with them arcane tools, and possess an abundance of knowledge of the sacred machine. Always, they move among their regiments’ armouries, soothing machine spirits, and ensuring that all proper obeisance is made to the Omnissiah. Many Tech-Priests carry incense burners and painstakingly prepared oils with which to soothe and prepare the myriad weapons, vehicles, and other machinery of the Imperial Guard. They serve all across the galaxy with the Imperial Guard at the regimental, company, and squad level, and are expected not only to tend to the machinery, but also to take up arms and, if so called upon, to lay down their lives in defence of the Imperium. They are often directly in harm’s way, rushing into the thick of battle to salve the machine spirits of a wounded Chimera, for example, or bringing their copious engineering knowledge to bear on enemy fortifications and armour, to the great benefit of their squad-mates. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–12: Tech-Priest Enginseer Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
+Conspicuous among the regiments of the Imperial Guard in their red Mechanicus robes, their bodies twisted by the numerous holy augmetics that bring them closer to their Omnissiah, the tech mystics of the Priesthood of Mars maintain the Imperial Guard’s vast store of weapons, fighting vehicles, and other various and sundry war materiel. They command armies of mono-task servitors, and bear with them arcane tools, and possess an abundance of knowledge of the sacred machine. Always, they move among their regiments’ armouries, soothing machine spirits, and ensuring that all proper obeisance is made to the Omnissiah.
+
+Many Tech-Priests carry incense burners and painstakingly prepared oils with which to soothe and prepare the myriad weapons, vehicles, and other machinery of the Imperial Guard. They serve all across the galaxy with the Imperial Guard at the regimental, company, and squad level, and are expected not only to tend to the machinery, but also to take up arms and, if so called upon, to lay down their lives in defence of the Imperium. They are often directly in harm’s way, rushing into the thick of battle to salve the machine spirits of a wounded Chimera, for example, or bringing their copious engineering knowledge to bear on enemy fortifications and armour, to the great benefit of their squad-mates.
+
+New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–12: Tech-Priest Enginseer Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
 _Source: OW Core Rulebook, p. 99–100_
 

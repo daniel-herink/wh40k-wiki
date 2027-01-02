@@ -3,7 +3,7 @@ title: "Captain Elias Shadrack"
 slug: captain-elias-shadrack
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -46,6 +46,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 223_
 
 ### Captain Elias Shadrack
 
-A dour, no-nonsense man with hard eyes that have seen much, Shadrack is a former Imperial Guard Lieutenant who returned broken in body and spirit from the Margin Crusade 11 years ago and who spent a full year recovering in a Hospitaller facility. He has fought hard to be where he is now and sees the captaincy of his ship as some measure of freedom in a universe of shackles and chains. He is more than willing to skirt the edge of the law or even take dangerous jobs, such as this one, if it means keeping his ship flying. He means to see his ship stay in the air and complete his contract—in that order, preferably with a minimum of fuss. He holds no illusions about the nature of his cargo and has posted armed guards at all of the vital areas of the ship. The captain spends much of his time on the command deck (where the Acolytes will need permission to go) or in his stateroom below it, but he will greet the passengers as they come aboard and dine with them and the crew. Captain Elias Shadrack’s profile can be found on page 222.
+A dour, no-nonsense man with hard eyes that have seen much, Shadrack is a former Imperial Guard Lieutenant who returned broken in body and spirit from the Margin Crusade 11 years ago and who spent a full year recovering in a Hospitaller facility. He has fought hard to be where he is now and sees the captaincy of his ship as some measure of freedom in a universe of shackles and chains. He is more than willing to skirt the edge of the law or even take dangerous jobs, such as this one, if it means keeping his ship flying. He means to see his ship stay in the air and complete his contract—in that order, preferably with a minimum of fuss. He holds no illusions about the nature of his cargo and has posted armed guards at all of the vital areas of the ship.
+
+The captain spends much of his time on the command deck (where the Acolytes will need permission to go) or in his stateroom below it, but he will greet the passengers as they come aboard and dine with them and the crew. Captain Elias Shadrack’s profile can be found on page 222.
 
 _Source: DH1 Disciples of the Dark Gods, p. 223, 206_

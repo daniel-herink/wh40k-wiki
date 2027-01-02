@@ -3,7 +3,7 @@ title: "Conversion Field"
 slug: conversion-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -34,18 +34,24 @@ _Source: RT Into the Storm, p. 132 (described under “Conversion Field (Locke-p
 
 ### Black Crusade
 
-Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light.
+Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well.
+
+If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light.
 
 _Source: BC Core Rulebook, p. 179_
 
 ### Only War
 
-Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 183). The character wearing the conversion field is unaffected by this burst.
+Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well.
+
+If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 183). The character wearing the conversion field is unaffected by this burst.
 
 _Source: OW Core Rulebook, p. 197_
 
 ### Dark Heresy (2nd ed.)
 
-Also known as flare fields, these devices convert the energy of an attack into radiated light, often strong enough to act as a blinding visual blast against nearby foes. A more powerful version known as a Rosarius is often granted to members of the Ecclesiarchy to guard against the predations of heretics and the unholy. If the conversion field blocks more than 12 points of damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 158). The character wearing the conversion field is unaffected by this burst.
+Also known as flare fields, these devices convert the energy of an attack into radiated light, often strong enough to act as a blinding visual blast against nearby foes. A more powerful version known as a Rosarius is often granted to members of the Ecclesiarchy to guard against the predations of heretics and the unholy.
+
+If the conversion field blocks more than 12 points of damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 158). The character wearing the conversion field is unaffected by this burst.
 
 _Source: DH2 Core Rulebook, p. 170_

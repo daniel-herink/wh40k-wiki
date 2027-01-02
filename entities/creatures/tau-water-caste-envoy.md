@@ -3,7 +3,7 @@ title: "Tau Water Caste Envoy"
 slug: tau-water-caste-envoy
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -46,6 +46,10 @@ _Source: DW The Achilus Assault, p. 112_
 
 ## Description
 
-Tau of the Water Caste serve the Tau Empire in many ways, most often as traders, merchants, ambassadors, or diplomats. The Water Caste often interact with other races when such is required, and is not the purview of the military-natured Fire Caste. The Water Caste are physically tall and slender compared to other Tau, and often dress in rich robes and headgear. Many Rogue Traders, Planetary Governors, and other Imperial commanders have discovered that the Tau Water Caste possess a smooth manner and a quick, ingratiating tongue that has often gained the Tau an advantage in any negotiation. The Deathwatch has had few dealings with these Tau, but consider them a threat to the Crusade thanks to the Water Caste’s facility for convincing debate (a prime tool for subversion).
+Tau of the Water Caste serve the Tau Empire in many ways, most often as traders, merchants, ambassadors, or diplomats. The Water Caste often interact with other races when such is required, and is not the purview of the military-natured Fire Caste.
+
+The Water Caste are physically tall and slender compared to other Tau, and often dress in rich robes and headgear. Many Rogue Traders, Planetary Governors, and other Imperial commanders have discovered that the Tau Water Caste possess a smooth manner and a quick, ingratiating tongue that has often gained the Tau an advantage in any negotiation.
+
+The Deathwatch has had few dealings with these Tau, but consider them a threat to the Crusade thanks to the Water Caste’s facility for convincing debate (a prime tool for subversion).
 
 _Source: DW The Achilus Assault, p. 112_

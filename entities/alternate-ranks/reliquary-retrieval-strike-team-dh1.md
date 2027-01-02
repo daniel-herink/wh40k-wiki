@@ -3,7 +3,7 @@ title: "Reliquary Retrieval Strike Team (DH1)"
 slug: reliquary-retrieval-strike-team-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [cell-directive, line-dh1]
 sources:
@@ -20,7 +20,9 @@ The curators of the Reliquary assigned to the Scholariate at Arms are extremely 
 
 **Induction Cost:** 100 xp
 
-**Requirements:** The cell must include at least one Acolyte with the Agent of Reliquary 26 Alternate Career rank or take orders from an appropriate NPC in service of Reliquary 26. Picked up a thing or two: Those serving Reliquary 26 often see things that man should not see. Each Acolyte may choose to train in one Scholastic or [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill.
+**Requirements:** The cell must include at least one Acolyte with the Agent of Reliquary 26 Alternate Career rank or take orders from an appropriate NPC in service of Reliquary 26.
+
+Picked up a thing or two: Those serving Reliquary 26 often see things that man should not see. Each Acolyte may choose to train in one Scholastic or [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill.
 
 ## Advances
 

@@ -3,7 +3,7 @@ title: "Purge the Unclean"
 slug: purge-the-unclean
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
@@ -34,6 +34,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 52_
 
 ### Rogue Trader
 
-The Explorer can focus his faith through words, gestures, and force of will such that a daemon may be cowed or cast out by the power of the Emperor. As a half action, the Explorer may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice the character’s Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds. As a full action, the Explorer may spend a Fate Point to speak the rites of exorcism and force out a possessing warp entity from its host. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp entity is driven out of the thing it was possessing and manifests in an adjacent space to its former host. The warp entity may not possess the host again for a number of hours equal to twice character’s Willpower Bonus. As a full action, the Explorer may burn a Fate Point to chant the litanies of detestation to purge a warp entity from reality. He must be actually confronting the thing and not just thinking about it. Test the character’s Willpower; if successful, he deals Damage equal to his Willpower Bonus, plus his Willpower Bonus for each Degree of Success. On a failed Test, the warp creature takes damage equal to the character’s Willpower Bonus. Damage inflicted by this method is not reduced by the creature’s Toughness or Armour.
+The Explorer can focus his faith through words, gestures, and force of will such that a daemon may be cowed or cast out by the power of the Emperor.
+
+As a half action, the Explorer may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice the character’s Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds.
+
+As a full action, the Explorer may spend a Fate Point to speak the rites of exorcism and force out a possessing warp entity from its host. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp entity is driven out of the thing it was possessing and manifests in an adjacent space to its former host. The warp entity may not possess the host again for a number of hours equal to twice character’s Willpower Bonus.
+
+As a full action, the Explorer may burn a Fate Point to chant the litanies of detestation to purge a warp entity from reality. He must be actually confronting the thing and not just thinking about it. Test the character’s Willpower; if successful, he deals Damage equal to his Willpower Bonus, plus his Willpower Bonus for each Degree of Success. On a failed Test, the warp creature takes damage equal to the character’s Willpower Bonus. Damage inflicted by this method is not reduced by the creature’s Toughness or Armour.
 
 _Source: RT Core Rulebook, p. 105_

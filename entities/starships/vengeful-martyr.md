@@ -3,7 +3,7 @@ title: "Vengeful Martyr"
 slug: vengeful-martyr
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ## Description
 
-The lead vessel of patrol group 686, the Vengeful Martyr is an ancient and revered vessel, one of the ships that served in the Angevin Crusade and survived to form the core of Battlefleet Calixis. Broadly speaking, the Vengeful Martyr is somewhat more capable than the average Dauntless-class cruiser, being slightly more resilient and significantly more manoeuvrable than most, and fitted with a rare but potent drive to power its forward lance battery. The Vengeful Martyr has gained something of a reputation in its long history for being an eager warship, unwilling to hide or retreat but always reliable and potent on the attack. A long line of commanding officers have found it challenging to rein in the animal ferocity of the ship, but those who have succeeded have done great things with it.
+The lead vessel of patrol group 686, the Vengeful Martyr is an ancient and revered vessel, one of the ships that served in the Angevin Crusade and survived to form the core of Battlefleet Calixis. Broadly speaking, the Vengeful Martyr is somewhat more capable than the average Dauntless-class cruiser, being slightly more resilient and significantly more manoeuvrable than most, and fitted with a rare but potent drive to power its forward lance battery.
+
+The Vengeful Martyr has gained something of a reputation in its long history for being an eager warship, unwilling to hide or retreat but always reliable and potent on the attack. A long line of commanding officers have found it challenging to rein in the animal ferocity of the ship, but those who have succeeded have done great things with it.
 
 ## Essential Components
 

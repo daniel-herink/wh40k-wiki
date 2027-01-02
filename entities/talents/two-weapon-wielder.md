@@ -3,7 +3,7 @@ title: "Two-Weapon Wielder"
 slug: two-weapon-wielder
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -59,13 +59,19 @@ Same text in: DW Core Rulebook, p. 129.
 
 ### Black Crusade
 
-Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (either melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full-auto burst with a ranged weapon), he may make a Half Action Attack following the same restrictions with the other weapon. (in effect, this allows the character to attack twice in a round; once from each of his weapons). Both tests made to attack with the weapons suffer a –20 penalty. This Talent may be taken twice, each time with a different focus (melee or ranged). If a character possesses both Talents, then he may fight with one melee and one ranged weapon. This talent may be enhanced by the Ambidextrous, Blade Dancer, Gunslinger and Sidearm talents.
+Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (either melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full-auto burst with a ranged weapon), he may make a Half Action Attack following the same restrictions with the other weapon. (in effect, this allows the character to attack twice in a round; once from each of his weapons). Both tests made to attack with the weapons suffer a –20 penalty.
+
+This Talent may be taken twice, each time with a different focus (melee or ranged). If a character possesses both Talents, then he may fight with one melee and one ranged weapon. This talent may be enhanced by the Ambidextrous, Blade Dancer, Gunslinger and Sidearm talents.
 
 _Source: BC Core Rulebook, p. 133_
 
 ### Only War, Dark Heresy (2nd ed.)
 
-Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (ether melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full auto burst with a ranged weapon), he may make a single additional Half Action Attack following the same restrictions with the other weapon. (In effect, this allows the character to attack twice in a Round; once from each of their weapons). Both of these Attacks count as being part of the same Half Action, and both Tests made to attack with the weapons suffer a –20 penalty. This Talent may be taken twice, each time with a different focus (melee or ranged). If a character possesses both Talents, then he may fight with one melee and one ranged weapon. When this Talent is taken with the melee focus it counts as having the Weapon Skill and Finesse Aptitudes, and when it is taken with the ranged focus it counts as having the Ballistic Skill and Finesse Aptitudes. This Talent may be enhanced by the Blade Dancer, Gunslinger, and Sidearm Talents.
+Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (ether melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full auto burst with a ranged weapon), he may make a single additional Half Action Attack following the same restrictions with the other weapon. (In effect, this allows the character to attack twice in a Round; once from each of their weapons). Both of these Attacks count as being part of the same Half Action, and both Tests made to attack with the weapons suffer a –20 penalty.
+
+This Talent may be taken twice, each time with a different focus (melee or ranged). If a character possesses both Talents, then he may fight with one melee and one ranged weapon. When this Talent is taken with the melee focus it counts as having the Weapon Skill and Finesse Aptitudes, and when it is taken with the ranged focus it counts as having the Ballistic Skill and Finesse Aptitudes.
+
+This Talent may be enhanced by the Blade Dancer, Gunslinger, and Sidearm Talents.
 
 _Source: OW Core Rulebook, p. 153_
 

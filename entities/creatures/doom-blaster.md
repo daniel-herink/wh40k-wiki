@@ -3,7 +3,7 @@ title: "Doom Blaster"
 slug: doom-blaster
 type: creature
 created: 2026-12-25
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -51,6 +51,8 @@ _Source: BC Tome of Blood, p. 119_
 
 ## Description
 
-Seldom seen outside of the Vortex and less frequently within it, the Doom Blaster is a rare model for the Lord of Skulls as it is primarily a support engine rather than close quarters warrior. Armed with four heavy mortars, this creation operates far from the front lines, destroying enemies with its long-reaching weapons. Few of Khorne’s Daemons have the willpower to resist the call of blood and stay far enough away for their terrible mortars to achieve maximum carnage, however, making the Doom Blaster a highly sought after and prized commodity in any battle. Though the damage it can cause with its mortars is enough to scare even battle-hardened troops, possibly the most unnerving thing about this engine is its scavenger-like mentality. Very few have seen the shells, known as gravediggers, up close and they are truly horrific things. Made from the bones of those who have fallen to the engine, a Doom Blaster usually lingers on the battlefield for hours to consume the skeletal remains of those it has killed. After consumption, the construct uses its new material to create its ammunition for the next battle, recycling the remains of its victims for endless years. Many believe that each Doom Blaster still has pieces of bone from its first shell, mixing with the blood of the new as the tally of skulls for the Skull Throne escalates.
+Seldom seen outside of the Vortex and less frequently within it, the Doom Blaster is a rare model for the Lord of Skulls as it is primarily a support engine rather than close quarters warrior. Armed with four heavy mortars, this creation operates far from the front lines, destroying enemies with its long-reaching weapons. Few of Khorne’s Daemons have the willpower to resist the call of blood and stay far enough away for their terrible mortars to achieve maximum carnage, however, making the Doom Blaster a highly sought after and prized commodity in any battle.
+
+Though the damage it can cause with its mortars is enough to scare even battle-hardened troops, possibly the most unnerving thing about this engine is its scavenger-like mentality. Very few have seen the shells, known as gravediggers, up close and they are truly horrific things. Made from the bones of those who have fallen to the engine, a Doom Blaster usually lingers on the battlefield for hours to consume the skeletal remains of those it has killed. After consumption, the construct uses its new material to create its ammunition for the next battle, recycling the remains of its victims for endless years. Many believe that each Doom Blaster still has pieces of bone from its first shell, mixing with the blood of the new as the tally of skulls for the Skull Throne escalates.
 
 _Source: BC Tome of Blood, p. 119_

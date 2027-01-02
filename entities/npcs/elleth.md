@@ -3,7 +3,7 @@ title: "El\u2019Leth"
 slug: elleth
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [npc, dark-eldar, line-bc]
 sources:
@@ -53,6 +53,8 @@ A cunning woman, soul-bound to a Slaanesh deamon and possessing a taste for infl
 
 ### NPC Weapon Training and Weapon Damage
 
-In the cases of all NPC profiles, the GM should assume that they are proficient in any weapon they are equipped with. There may be some NPCs where it makes more sense for them not to be able to use a weapon they are carrying, but in general any weapon an adversary possesses is one he’s prepared to use. In addition, all NPC weapon profiles have any damage bonuses from Talents, Strength Bonus, cybernetics, or other augmentations included.
+In the cases of all NPC profiles, the GM should assume that they are proficient in any weapon they are equipped with. There may be some NPCs where it makes more sense for them not to be able to use a weapon they are carrying, but in general any weapon an adversary possesses is one he’s prepared to use.
+
+In addition, all NPC weapon profiles have any damage bonuses from Talents, Strength Bonus, cybernetics, or other augmentations included.
 
 _Source: BC Hand of Corruption, p. 124_

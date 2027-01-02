@@ -3,7 +3,7 @@ title: "Dire Avenger Exarch"
 slug: dire-avenger-exarch
 type: creature
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, eldar, line-dh1]
 sources:
@@ -58,14 +58,22 @@ _Source: DH1 Ascension, p. 207_
 
 ## Description
 
-When the ancient Eldar race walks the path to war, they are led by their Aspect Warriors. These peerless combatants each embody a different aspect of Khaine, the Eldar god of war. The most common Aspect Warriors are the Dire Avengers: consummate soldiers, noble fighters, and merciless foes. The Dire Avengers are adaptable as well, equally able to serve as elite special-operations units or the backbone of an entire Eldar warhost. The Eldar who lead the Aspect Warriors are known as Exarchs. As each Aspect Warrior is an exemplar of a certain style of combat, so is an Exarch the pinnacle of the Aspect Warriors he leads. The Dire Avenger Exarchs are no exception. They are trained to be peerless leaders as well as exemplary soldiers, able to lead their troops in honed battle tactics, and effortlessly decimate their foes. Dire Avengers are able to read and adapt to the ebb and flow of battle, but it is their Exarch who shapes it to his liking. The Dire Avenger Exarch is better equipped than his fellows. His armour, though no less flexible and lightweight, is able to absorb more damage, and his weapons are more impressive as well. Some Exarchs carry one or two Avenger Shuriken catapults, others bear arcane devices able to protect their entire unit, while some even carry the fabled Diresword.
+When the ancient Eldar race walks the path to war, they are led by their Aspect Warriors. These peerless combatants each embody a different aspect of Khaine, the Eldar god of war. The most common Aspect Warriors are the Dire Avengers: consummate soldiers, noble fighters, and merciless foes. The Dire Avengers are adaptable as well, equally able to serve as elite special-operations units or the backbone of an entire Eldar warhost.
+
+The Eldar who lead the Aspect Warriors are known as Exarchs. As each Aspect Warrior is an exemplar of a certain style of combat, so is an Exarch the pinnacle of the Aspect Warriors he leads. The Dire Avenger Exarchs are no exception. They are trained to be peerless leaders as well as exemplary soldiers, able to lead their troops in honed battle tactics, and effortlessly decimate their foes. Dire Avengers are able to read and adapt to the ebb and flow of battle, but it is their Exarch who shapes it to his liking.
+
+The Dire Avenger Exarch is better equipped than his fellows. His armour, though no less flexible and lightweight, is able to absorb more damage, and his weapons are more impressive as well. Some Exarchs carry one or two Avenger Shuriken catapults, others bear arcane devices able to protect their entire unit, while some even carry the fabled Diresword.
 
 ### Diresword
 
-The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh. When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields.
+The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh.
+
+When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields.
 
 ### Shimmershield
 
-The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks. The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg.
+The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks.
+
+The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg.
 
 _Source: DH1 Ascension, p. 207–208_

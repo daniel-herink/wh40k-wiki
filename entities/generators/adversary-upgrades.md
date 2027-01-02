@@ -3,7 +3,7 @@ title: "Adversary Upgrades"
 slug: adversary-upgrades
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, generators, gm, line-dh1]
 sources:
@@ -17,7 +17,15 @@ sources:
 
 ## Above Average Adversaries
 
-Not every fight will feature a truly spectacular and dangerous major villain, but that doesn’t mean many combats can’t have some kind of leader or above–average foe that catches the Acolytes off guard. It’s often a good idea to make at least one of the “faceless masses” of bad guys more than meets the eye, or make him really stand out in some neat fashion. Not only does it add flavour to the encounter, but it gives a natural focal point for the fight as the Acolytes mow through the minions in order to get to “that guy.” Use the following charts to add one or more special adjustments to a stock enemy. One chart deals with inherent abilities and Talents, while the other deals with equipment that might be added to the enemy. Ignore rolls that simply don’t make sense for the enemy in question, and feel free to roll more than once if you really want to beef one of the opponents up. Imagine a Dissolute Noble who rolls 97: Soul-bound, and 06, Cortex Implants (Good). Suddenly, a somewhat plain enemy is now greatly different; a brilliant (Unnatural Intelligence), almost fearless mastermind who hides his heresy behind a facade of jovial bonhomie. He is also an excellent candidate for a [Dark Pact](../dark-arts/dark-pacts.md)...and thus, a memorable adversary is born.
+Not every fight will feature a truly spectacular and dangerous major villain, but that doesn’t mean many combats can’t have some kind of leader or above–average foe that catches the Acolytes off guard. It’s often a good idea to make at least one of the “faceless masses” of bad guys more than meets the eye, or make him really stand out in some neat fashion.
+
+Not only does it add flavour to the encounter, but it gives a natural focal point for the fight as the Acolytes mow through the minions in order to get to “that guy.”
+
+Use the following charts to add one or more special adjustments to a stock enemy. One chart deals with inherent abilities and Talents, while the other deals with equipment that might be added to the enemy.
+
+Ignore rolls that simply don’t make sense for the enemy in question, and feel free to roll more than once if you really want to beef one of the opponents up.
+
+Imagine a Dissolute Noble who rolls 97: Soul-bound, and 06, Cortex Implants (Good). Suddenly, a somewhat plain enemy is now greatly different; a brilliant (Unnatural Intelligence), almost fearless mastermind who hides his heresy behind a facade of jovial bonhomie. He is also an excellent candidate for a [Dark Pact](../dark-arts/dark-pacts.md)...and thus, a memorable adversary is born.
 
 **Table 7–1: Adversary Ability Upgrades**
 

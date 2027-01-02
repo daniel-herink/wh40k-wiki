@@ -3,7 +3,7 @@ title: "Arbitrator Primus Naxander Durantis"
 slug: arbitrator-primus-naxander-durantis
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -50,6 +50,8 @@ _Source: RT Hostile Acquisitions, p. 84_
 
 –Arbitrator Prime Naxander Durantis.
 
-A man with nearly two decades of experience serving with Judge Envedine, Arbitrator Primus Durantis is the commander of the Intervention. Now in his late fifties (and with limited access to rejuvinat drugs), Durantis views his rank with a mixture of honour and resentment, eager to bring justice to the stars but also struggling with the fact that he can no longer so readily lead his men in combat as he did earlier in his career. Unwilling to let all his old duties fall away in place of newer ones, Durantis still interrogates many suspects personally, his scarred visage serving to intimidate the weaker-willed of his captives. He is a shrewd interrogator, having learned a great deal working alongside many skilled chasteners over the years, and his eye for detail is sharper than ever.
+A man with nearly two decades of experience serving with Judge Envedine, Arbitrator Primus Durantis is the commander of the Intervention. Now in his late fifties (and with limited access to rejuvinat drugs), Durantis views his rank with a mixture of honour and resentment, eager to bring justice to the stars but also struggling with the fact that he can no longer so readily lead his men in combat as he did earlier in his career.
+
+Unwilling to let all his old duties fall away in place of newer ones, Durantis still interrogates many suspects personally, his scarred visage serving to intimidate the weaker-willed of his captives. He is a shrewd interrogator, having learned a great deal working alongside many skilled chasteners over the years, and his eye for detail is sharper than ever.
 
 _Source: RT Hostile Acquisitions, p. 84_

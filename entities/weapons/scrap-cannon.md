@@ -3,7 +3,7 @@ title: "Scrap Cannon"
 slug: scrap-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,8 @@ class: ["Heavy"]
 
 **Class:** Heavy (Primitive)
 
-For underhive gangs who cannot steal or buy more effective heavy armament, the best they can bring to a turf war is a scrap cannon. Made from a crudely reinforced length of pipe packed with black powder and rammed with nails, bolts and anything else nasty scraped from the underhive floor. Scrap cannons are hugely unwieldy and not actually very lethal. However, they look scary and make an impressively enormous bang and pyrotechnic blast when fired, added to which the ammo is more or less free! Individuals successfully hit with a scrap cannon must Test for [Pinning](../rules/attacks.md#pinning-dh1). Scrap cannon are Very Rare items outside of the Underhive, and have Average availability in their depths.
+For underhive gangs who cannot steal or buy more effective heavy armament, the best they can bring to a turf war is a scrap cannon. Made from a crudely reinforced length of pipe packed with black powder and rammed with nails, bolts and anything else nasty scraped from the underhive floor. Scrap cannons are hugely unwieldy and not actually very lethal. However, they look scary and make an impressively enormous bang and pyrotechnic blast when fired, added to which the ammo is more or less free!
+
+Individuals successfully hit with a scrap cannon must Test for [Pinning](../rules/attacks.md#pinning-dh1). Scrap cannon are Very Rare items outside of the Underhive, and have Average availability in their depths.
 
 _Source: DH1 The Inquisitor's Handbook, p. 114_

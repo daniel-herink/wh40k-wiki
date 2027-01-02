@@ -3,7 +3,7 @@ title: "Eye of Vengeance"
 slug: eye-of-vengeance
 type: talent
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt, dw, bc, ow, dh2]
 tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:

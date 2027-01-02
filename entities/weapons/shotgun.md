@@ -3,7 +3,7 @@ title: "Shotgun"
 slug: shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -58,7 +58,9 @@ _Source: RT Core Rulebook, p. 122_
 
 #### Black Crusade
 
-Shotguns fire a smoothbore cartridge full of pellets (though some Heretics prefer to fill the cartridge with wire twists or even glass shards for particularly painful wounds), so one shot fires a high-speed cloud of lead. These robust and practical weapons are popular amongst pirate raiders and underhive enforcers, as they can wreak havoc in close quarters. Some shotguns are specifically designed to be used by Space Marines, although most of these were originally possessed by the Space Marine Scouts of loyalist Chapters and “requisitioned” by the Traitor Legionnaires.
+Shotguns fire a smoothbore cartridge full of pellets (though some Heretics prefer to fill the cartridge with wire twists or even glass shards for particularly painful wounds), so one shot fires a high-speed cloud of lead. These robust and practical weapons are popular amongst pirate raiders and underhive enforcers, as they can wreak havoc in close quarters.
+
+Some shotguns are specifically designed to be used by Space Marines, although most of these were originally possessed by the Space Marine Scouts of loyalist Chapters and “requisitioned” by the Traitor Legionnaires.
 
 _Source: BC Core Rulebook, p. 157_
 

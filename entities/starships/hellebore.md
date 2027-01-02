@@ -3,7 +3,7 @@ title: "Hellebore"
 slug: hellebore
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -60,6 +60,8 @@ The following modifiers apply to the Hellebore.
 
 ## Using the Hellebore
 
-The Hellebore is a heavily armed and dangerous frigate, able to deal with many different threats with its wide range of weapons. It is a perfect lone corsair ship for the Explorers to encounter. However, GMs should note that the Hellebore is a very dangerous ship, likely a match for almost any frigate or smaller vessel. The Hellebore uses its superior manoeuvrability to orient itself towards where its opponent’s armour is weakest and launch torpedoes, then close to destroy them with pulsar lances. Since the Eldar are exceptionally cautious combatants, this ship is very likely to flee if it becomes crippled.
+The Hellebore is a heavily armed and dangerous frigate, able to deal with many different threats with its wide range of weapons. It is a perfect lone corsair ship for the Explorers to encounter. However, GMs should note that the Hellebore is a very dangerous ship, likely a match for almost any frigate or smaller vessel.
+
+The Hellebore uses its superior manoeuvrability to orient itself towards where its opponent’s armour is weakest and launch torpedoes, then close to destroy them with pulsar lances. Since the Eldar are exceptionally cautious combatants, this ship is very likely to flee if it becomes crippled.
 
 _Source: RT Battlefleet Koronus, p. 88_

@@ -3,7 +3,7 @@ title: "Incinerator"
 slug: incinerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -25,7 +25,9 @@ class: ["Basic"]
 
 ### Rogue Trader
 
-A heavily modified flamer, the incinerator’s fire projectors and containment vessels have been significantly altered to accommodate its unique fuel, psychically charged promethium. Designed and crafted exclusively on the moon of Deimos by the techno-artisans of the Adeptus Mechanicus these weapons were originally meant only for use by the holy warriors of Titan, the Grey Knights. Inevitably, Daemonhunters of the Holy Ordos, witnessing first-hand the effectiveness of the terrible weapons, sought to obtain their own variants of the incinerators used by the Grey Knights. Fuelled by consecrated promethium and holy oils impregnated with ætheric energies, the azure flames of incinerators burn hotter than any normal fire ever could. Few of these holy flamers can be found outside of the Inquisition, but some have made their way into the hands of the Ecclesiarchy. Most of these are kept in the armouries of the Convent Sanctorum on Ophelia VII, but a few have been given to the Ministorum’s most fervent ambassadors in the Missionarus Galaxia, with which they dispense the Emperor’s mercy to those who refuse to accept the Imperial Creed.
+A heavily modified flamer, the incinerator’s fire projectors and containment vessels have been significantly altered to accommodate its unique fuel, psychically charged promethium. Designed and crafted exclusively on the moon of Deimos by the techno-artisans of the Adeptus Mechanicus these weapons were originally meant only for use by the holy warriors of Titan, the Grey Knights. Inevitably, Daemonhunters of the Holy Ordos, witnessing first-hand the effectiveness of the terrible weapons, sought to obtain their own variants of the incinerators used by the Grey Knights. Fuelled by consecrated promethium and holy oils impregnated with ætheric energies, the azure flames of incinerators burn hotter than any normal fire ever could.
+
+Few of these holy flamers can be found outside of the Inquisition, but some have made their way into the hands of the Ecclesiarchy. Most of these are kept in the armouries of the Convent Sanctorum on Ophelia VII, but a few have been given to the Ministorum’s most fervent ambassadors in the Missionarus Galaxia, with which they dispense the Emperor’s mercy to those who refuse to accept the Imperial Creed.
 
 _Source: RT Faith and Coin, p. 85_
 

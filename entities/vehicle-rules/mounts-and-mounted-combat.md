@@ -3,7 +3,7 @@ title: "Mounts and mounted combat"
 slug: mounts-and-mounted-combat
 type: vehicle-rules
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc, ow]
 tags: [vehicle-rules, line-bc, line-ow]
 sources:
@@ -31,11 +31,17 @@ Heretics are singular individuals, and as such many favour individual transport 
 
 #### Riding to Glory (BC)
 
-Riding a mount requires either the [Operate](../skills/operate-skill.md) (Surface) Skill for bikes, or the [Survival](../skills/survival-skill.md) Skill for living mounts. Skill Tests are not needed for routine riding, but whenever the Heretic attempts something particularly challenging they may be required to pass a Riding Test. These Tests can be Standard or Opposed Tests, depending on the situation. Just like other forms of Skill Test, Riding Tests can be modified due to circumstances. Most Heretics can ride any mount, as long as they are no larger than the mount’s Size Trait; Heretics in Terminator Armour cannot ride due to their cumbersome armour (though they can be passengers in suitably reinforced sidecars).
+Riding a mount requires either the [Operate](../skills/operate-skill.md) (Surface) Skill for bikes, or the [Survival](../skills/survival-skill.md) Skill for living mounts. Skill Tests are not needed for routine riding, but whenever the Heretic attempts something particularly challenging they may be required to pass a Riding Test. These Tests can be Standard or Opposed Tests, depending on the situation. Just like other forms of Skill Test, Riding Tests can be modified due to circumstances.
+
+Most Heretics can ride any mount, as long as they are no larger than the mount’s Size Trait; Heretics in Terminator Armour cannot ride due to their cumbersome armour (though they can be passengers in suitably reinforced sidecars).
 
 #### Movement (BC)
 
-Mounts travel using the Movement values listed for Structured Time. For Narrative Time when travelling long distances, bikes have a Cruising Speed listed whilst living mounts use Table 1–5: Narrative Time Movement from page 39 of the Black Crusade Core Rulebook to derive a similar speed based on their Movement values. Mounted Riders take Environment Tests (see Table 1–6: Treacherous Environment Agility Modifiers on page 40 of the Black Crusade Core Rulebook) with a –20 penalty. A character cannot Climb, Jump, Leap, or Swim while riding, but may attempt Horizontal Leaps of up to his current Movement if he has enough room equal to his current Movement to prepare for the feat. A rider must move at least half of the distance he moved in the preceding Round before making a course adjustment of more than 90 degrees, but can pivot more than once per Turn, provided he moves the appropriate distance each time. A mounted rider has special Movement Actions that he can take during his Turn:
+Mounts travel using the Movement values listed for Structured Time. For Narrative Time when travelling long distances, bikes have a Cruising Speed listed whilst living mounts use Table 1–5: Narrative Time Movement from page 39 of the Black Crusade Core Rulebook to derive a similar speed based on their Movement values.
+
+Mounted Riders take Environment Tests (see Table 1–6: Treacherous Environment Agility Modifiers on page 40 of the Black Crusade Core Rulebook) with a –20 penalty. A character cannot Climb, Jump, Leap, or Swim while riding, but may attempt Horizontal Leaps of up to his current Movement if he has enough room equal to his current Movement to prepare for the feat. A rider must move at least half of the distance he moved in the preceding Round before making a course adjustment of more than 90 degrees, but can pivot more than once per Turn, provided he moves the appropriate distance each time.
+
+A mounted rider has special Movement Actions that he can take during his Turn:
 
 #### Evasive Riding (BC)
 
@@ -70,7 +76,9 @@ Successful hits against mounted characters can strike either the mount or the ri
 
 #### Damaging Mounts (BC)
 
-Bikes use Armour and Structural Integrity to track their status. Like personal body armour, bike armour has Armour Points that reduce Damage from an accident or attack. Much like a Heretic’s Wounds, any Damage the bike’s Armour does not absorb is subtracted from its Structural Integrity. The bike is damaged, and this loss is permanent unless repaired (see Back in the Saddle Again on page 48). Once a bike has taken an amount of Damage equal to its Structural Integrity, it is destroyed. Beasts have Toughness Bonus and Wounds (and may have Armour too). They take Damage like any other creature, but all hits count as Body hits and they die when they suffer Damage that equals or exceeds their Wounds.
+Bikes use Armour and Structural Integrity to track their status. Like personal body armour, bike armour has Armour Points that reduce Damage from an accident or attack. Much like a Heretic’s Wounds, any Damage the bike’s Armour does not absorb is subtracted from its Structural Integrity. The bike is damaged, and this loss is permanent unless repaired (see Back in the Saddle Again on page 48). Once a bike has taken an amount of Damage equal to its Structural Integrity, it is destroyed.
+
+Beasts have Toughness Bonus and Wounds (and may have Armour too). They take Damage like any other creature, but all hits count as Body hits and they die when they suffer Damage that equals or exceeds their Wounds.
 
 #### Crash and Burn (BC)
 

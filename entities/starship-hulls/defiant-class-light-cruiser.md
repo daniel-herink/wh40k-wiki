@@ -3,7 +3,7 @@ title: "Defiant-class Light Cruiser"
 slug: defiant-class-light-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, light-cruiser, line-rt]
 sources:
@@ -34,7 +34,9 @@ sources:
 
 ## Description
 
-A rarer carrier variant of the Endeavour, the Defiant is rarely utilised on its own in the Imperial Navy, as its typical weapons fit leaves it vulnerable to direct attack and totally reliant upon its relatively small number of Furies and Starhawks to defend it. In centuries past, these ships occasionally formed the flagships of long range light recon patrols into the Koronus Expanse, prior to the establishment of the more permanent Passage Watch 27 Est. Even then, some Defiants still remain in service with “Battlefleet Koronus.” A few of these craft have made it into the hands of some richer Rogue Trader dynasties, where they are often utilised as a versatile “second ship,” a supplementary support vessel used to fill gaps in the capabilities of the Trader’s primary flagship.
+A rarer carrier variant of the Endeavour, the Defiant is rarely utilised on its own in the Imperial Navy, as its typical weapons fit leaves it vulnerable to direct attack and totally reliant upon its relatively small number of Furies and Starhawks to defend it. In centuries past, these ships occasionally formed the flagships of long range light recon patrols into the Koronus Expanse, prior to the establishment of the more permanent Passage Watch 27 Est. Even then, some Defiants still remain in service with “Battlefleet Koronus.”
+
+A few of these craft have made it into the hands of some richer Rogue Trader dynasties, where they are often utilised as a versatile “second ship,” a supplementary support vessel used to fill gaps in the capabilities of the Trader’s primary flagship.
 
 _Source: RT Battlefleet Koronus, p. 27_
 

@@ -3,7 +3,7 @@ title: "Archon Zaergarn Kul"
 slug: archon-zaergarn-kul
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -43,6 +43,8 @@ _Source: RT The Soul Reaver, p. 123_
 
 ## Description
 
-Zaergarn Kul is the master of the Nexus of Shadows in name, but in name only. For years, since his demise at the hands of a Mandrake sent by Salaine Morn during their power struggle, his soul has been trapped within the twisted heart of The Soul Reaver. While The Soul Reaver draws power from all of those who die within the Nexus of Shadows, Zaergarn’s assassin attacked him while he was observing the vessel’s tormented heart, bathing in the pain that exuded from it. As such, the warp echo that The Soul Reaver drew out of the dying Zaergarn was particularly potent. Since that day, Zaergarn’s essence has simmered and seethed, trapped within the heart of the voidship but unable to lash out at those who have wronged him because the Nexus of Shadows pulls out all of the energy that the vessel collects. When the Explorers sever The Soul Reaver from the Nexus of Shadows, however, Zaergarn’s echo is able to guide The Soul Reaver down the path of vengeance against Salaine, his killer, and Drecarus, his treacherous ally who stole his Kabal instead of retrieving his soul and resurrecting him. When the Explorers make their way to the heart of The Soul Reaver, the ambient Warp energy flowing from the souls of the dead even allows Zaergarn to control his own corpse, lashing out with the jerking, frenzied motions of a hellish marionette.
+Zaergarn Kul is the master of the Nexus of Shadows in name, but in name only. For years, since his demise at the hands of a Mandrake sent by Salaine Morn during their power struggle, his soul has been trapped within the twisted heart of The Soul Reaver. While The Soul Reaver draws power from all of those who die within the Nexus of Shadows, Zaergarn’s assassin attacked him while he was observing the vessel’s tormented heart, bathing in the pain that exuded from it. As such, the warp echo that The Soul Reaver drew out of the dying Zaergarn was particularly potent.
+
+Since that day, Zaergarn’s essence has simmered and seethed, trapped within the heart of the voidship but unable to lash out at those who have wronged him because the Nexus of Shadows pulls out all of the energy that the vessel collects. When the Explorers sever The Soul Reaver from the Nexus of Shadows, however, Zaergarn’s echo is able to guide The Soul Reaver down the path of vengeance against Salaine, his killer, and Drecarus, his treacherous ally who stole his Kabal instead of retrieving his soul and resurrecting him. When the Explorers make their way to the heart of The Soul Reaver, the ambient Warp energy flowing from the souls of the dead even allows Zaergarn to control his own corpse, lashing out with the jerking, frenzied motions of a hellish marionette.
 
 _Source: RT The Soul Reaver, p. 123_

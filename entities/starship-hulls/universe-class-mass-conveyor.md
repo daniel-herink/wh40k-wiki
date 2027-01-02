@@ -3,7 +3,7 @@ title: "Universe-class Mass Conveyor"
 slug: universe-class-mass-conveyor
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, transport, line-rt]
 sources:
@@ -35,6 +35,8 @@ sources:
 
 ## Description
 
-Amongst the myriad starships that serve the trade lanes in and around the Calixis Sector, some of the largest are the mass conveyors. Stretching some twelve kilometres from stem to stern, a mass conveyor appears at a distance to be a slim, elegant craft. However, as one slowly approaches it, this misleading impression is replaced with a horrified awe, as what appear to be radio masts resolve into gigantic towers the size of hive stacks. The ship’s true scale manifests itself as an observer realises that entire cities twinkle and shimmer along its flanks. To construct a Universe class mass conveyor is a massive undertaking. To build one requires such an immense outlay of resources that they can only be constructed above the richest Imperial worlds and voidstations. They are pure cargo haulers, relatively simple in design, but conceived on a truly epic scale. They are almost self-contained worlds, where entire voidborn communities live out their lives, uncaring as to the vessel’s current owners’ motives or identities. Simply unloading the vessel is a mighty undertaking, requiring months at a time. There are larger ships (the Bountiful Beast of the Calixis Sector is 16 km long, for example, and the Misericord approaches that length while being substantially more massive) but the Universe class still dwarfs most Imperial ships it comes across. It is rare for Rogue Traders to take one of these ships into the Koronus Expanse, as they are slow and inflexible craft. However, everything counts in large amounts.
+Amongst the myriad starships that serve the trade lanes in and around the Calixis Sector, some of the largest are the mass conveyors. Stretching some twelve kilometres from stem to stern, a mass conveyor appears at a distance to be a slim, elegant craft. However, as one slowly approaches it, this misleading impression is replaced with a horrified awe, as what appear to be radio masts resolve into gigantic towers the size of hive stacks. The ship’s true scale manifests itself as an observer realises that entire cities twinkle and shimmer along its flanks. To construct a Universe class mass conveyor is a massive undertaking. To build one requires such an immense outlay of resources that they can only be constructed above the richest Imperial worlds and voidstations. They are pure cargo haulers, relatively simple in design, but conceived on a truly epic scale. They are almost self-contained worlds, where entire voidborn communities live out their lives, uncaring as to the vessel’s current owners’ motives or identities. Simply unloading the vessel is a mighty undertaking, requiring months at a time. There are larger ships (the Bountiful Beast of the Calixis Sector is 16 km long, for example, and the Misericord approaches that length while being substantially more massive) but the Universe class still dwarfs most Imperial ships it comes across.
+
+It is rare for Rogue Traders to take one of these ships into the Koronus Expanse, as they are slow and inflexible craft. However, everything counts in large amounts.
 
 _Source: RT Battlefleet Koronus, p. 31_

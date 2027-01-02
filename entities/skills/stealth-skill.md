@@ -3,7 +3,7 @@ title: "Stealth"
 slug: stealth-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,11 @@ sources:
 
 ## Black Crusade
 
-Stealth is the ability to remain unseen, either while moving through a crowd or the open markets of an Agri-world. A character with the Stealth Skill can move silently or conceal themselves from others, either to escape from their foes or take them by surprise. Stealth also allows a character follow opponents while moving through crowds, following them while not appearing to do so. Finally, Stealth can be used to move quietly. When Stealth is used against an opponent (such as to hide from a foe or shadow a target) it is an Opposed Test (see page 91). Stealth opposes and is opposed by Awareness. The GM may call on players to use the Stealth Skill when:
+Stealth is the ability to remain unseen, either while moving through a crowd or the open markets of an Agri-world. A character with the Stealth Skill can move silently or conceal themselves from others, either to escape from their foes or take them by surprise. Stealth also allows a character follow opponents while moving through crowds, following them while not appearing to do so. Finally, Stealth can be used to move quietly.
+
+When Stealth is used against an opponent (such as to hide from a foe or shadow a target) it is an Opposed Test (see page 91). Stealth opposes and is opposed by Awareness.
+
+The GM may call on players to use the Stealth Skill when:
 
 - They are trying to scout an enemy force.
 - They want to sneak up on a foe and kill him quietly.
@@ -53,7 +57,11 @@ _Source: BC Core Rulebook, p. 111_
 
 ## Only War
 
-Stealth is the ability to remain unseen, while moving through a crowd, the open croplands of an agri world, or the blast craters of no-man’s-land. A character with the Stealth Skill can move silently or conceal themselves from others, either to escape from their foes or take them by surprise. Stealth also allows a character to conceal their actions when in plain sight, such as hiding weapons from someone searching their person. When Stealth is used against an opponent (such as to hide from a foe or shadow a target) it is an Opposed Test (see page 31). Stealth opposes and is opposed by Awareness. The GM can call a player to use the Stealth Skill when:
+Stealth is the ability to remain unseen, while moving through a crowd, the open croplands of an agri world, or the blast craters of no-man’s-land. A character with the Stealth Skill can move silently or conceal themselves from others, either to escape from their foes or take them by surprise. Stealth also allows a character to conceal their actions when in plain sight, such as hiding weapons from someone searching their person.
+
+When Stealth is used against an opponent (such as to hide from a foe or shadow a target) it is an Opposed Test (see page 31). Stealth opposes and is opposed by Awareness.
+
+The GM can call a player to use the Stealth Skill when:
 
 - He wants to scout an enemy force without being detected.
 - He wants to sneak up on a foe and kill him quietly.
@@ -79,7 +87,9 @@ _Source: OW Core Rulebook, p. 133_
 
 ## Dark Heresy (2nd ed.)
 
-Stealth is a measure of a character’s ability to remain unnoticed while moving through the dense crowds of a hive, the open croplands of an agri-world, or the blast craters of a scarred battlefield. In some environments, this requires the character to remain unseen, but in others it is far more important for the character to be inconspicuous. A character that can blend in amongst the massed labourers of a manufactorum might be just as adept at infiltrating a complex as one who might scale the walls in the dead of night. An Acolyte with this skill can move silently or conceal himself from others, either to escape from his foes or take them by surprise. The difficulty for a Stealth test is generally based upon the environment where it is attempted, as well as the character’s outerwear, clothing, and armour. Some gear may assist a character in remaining unseen, though if this equipment is identified, it can often reveal the infiltrator’s true nature. In some instances, defenders might use abilities and equipment that have the potential to offset the character’s own equipment. In these cases, strategy and timing can be crucial to remaining undetected.
+Stealth is a measure of a character’s ability to remain unnoticed while moving through the dense crowds of a hive, the open croplands of an agri-world, or the blast craters of a scarred battlefield. In some environments, this requires the character to remain unseen, but in others it is far more important for the character to be inconspicuous. A character that can blend in amongst the massed labourers of a manufactorum might be just as adept at infiltrating a complex as one who might scale the walls in the dead of night. An Acolyte with this skill can move silently or conceal himself from others, either to escape from his foes or take them by surprise.
+
+The difficulty for a Stealth test is generally based upon the environment where it is attempted, as well as the character’s outerwear, clothing, and armour. Some gear may assist a character in remaining unseen, though if this equipment is identified, it can often reveal the infiltrator’s true nature. In some instances, defenders might use abilities and equipment that have the potential to offset the character’s own equipment. In these cases, strategy and timing can be crucial to remaining undetected.
 
 When Stealth is used against an opponent (such as to hide from a foe or shadow a target) it is an Opposed test (see page 24). Stealth opposes and is opposed by Awareness. The GM can call on a player to use the Stealth skill when:
 

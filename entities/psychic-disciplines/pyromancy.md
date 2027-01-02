@@ -3,7 +3,7 @@ title: "Pyromancy"
 slug: pyromancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -104,7 +104,13 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_
 
 ### BC Tome of Fate
 
-Many disdain the manipulation of fire as a crude and limited psychic discipline, beneath the notice of a true practitioner of the sorcerer’s arts. While this may be true, the ability to incinerate one’s enemies with a gesture does generate a respect all its own. Within the Screaming Vortex, self-styled pyromancers can be found on many worlds. On Q’Sal, the Sok’caleth, or Wielders of the Changing Fire, are a distrusted and even reviled band of mercenary sorcerers, whom are nevertheless often hired to fight in the constant feuds that plague the planet of mystery and magic. On Xurunt, the few psykers that manifest powers most often grow to control the elements, predicting the weather, calling lightning, and whispering over great distances. Thus, the rare fire-caller is a valued treasure indeed, for they are tasked with shaping and forging the metal harvested from the Onir that rise from the world’s depths. A particularly adept fire-caller may be hobbled, his feet removed and placed with iron caps, the better to keep him from fleeing a Xur camp. On Kurse, on the other hand, a pyromancer is hated above all other psy-casters. The shattered and irradiated war-world has some malign effect on the pyromancer’s gifts and he becomes a conduit for the terrible toxins that plague Kurse. His powers do not just burn; they scour with harsh radiation or caustic chem-scalds. Such individuals are inevitably mad, and treated as one might treat a rabid wolf. Of course, there are those sorcerers who count pyromancy as merely one tool amongst many in their arsenal. These individuals are often amongst the most dangerous of foes.
+Many disdain the manipulation of fire as a crude and limited psychic discipline, beneath the notice of a true practitioner of the sorcerer’s arts. While this may be true, the ability to incinerate one’s enemies with a gesture does generate a respect all its own. Within the Screaming Vortex, self-styled pyromancers can be found on many worlds.
+
+On Q’Sal, the Sok’caleth, or Wielders of the Changing Fire, are a distrusted and even reviled band of mercenary sorcerers, whom are nevertheless often hired to fight in the constant feuds that plague the planet of mystery and magic. On Xurunt, the few psykers that manifest powers most often grow to control the elements, predicting the weather, calling lightning, and whispering over great distances. Thus, the rare fire-caller is a valued treasure indeed, for they are tasked with shaping and forging the metal harvested from the Onir that rise from the world’s depths. A particularly adept fire-caller may be hobbled, his feet removed and placed with iron caps, the better to keep him from fleeing a Xur camp.
+
+On Kurse, on the other hand, a pyromancer is hated above all other psy-casters. The shattered and irradiated war-world has some malign effect on the pyromancer’s gifts and he becomes a conduit for the terrible toxins that plague Kurse. His powers do not just burn; they scour with harsh radiation or caustic chem-scalds. Such individuals are inevitably mad, and treated as one might treat a rabid wolf.
+
+Of course, there are those sorcerers who count pyromancy as merely one tool amongst many in their arsenal. These individuals are often amongst the most dangerous of foes.
 
 _Source: BC Tome of Fate, p. 61_
 
@@ -116,7 +122,9 @@ _Source: BC Tome of Fate, p. 61_
 
 ### OW Core Rulebook
 
-The righteous flames will burn away the wickedness, both without and within. Pyromancers are feared by all whom serve with them. They are exactly what the Generals want from their psykers: utter destruction in the most visually potent manner. Example Minor Manifestations: Create a small flame in the palm of the psyker’s hand. Cause all of the candles in a room to simultaneously go out.
+The righteous flames will burn away the wickedness, both without and within. Pyromancers are feared by all whom serve with them. They are exactly what the Generals want from their psykers: utter destruction in the most visually potent manner.
+
+Example Minor Manifestations: Create a small flame in the palm of the psyker’s hand. Cause all of the candles in a room to simultaneously go out.
 
 _Source: OW Core Rulebook, p. 234_
 

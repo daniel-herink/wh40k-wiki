@@ -3,7 +3,7 @@ title: "Heat Lance"
 slug: heat-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,7 +23,9 @@ class: ["Basic"]
 
 ### Rogue Trader
 
-These powerful devices combine the focus and precision of laser weaponry with the searing potency of melta weaponry, creating a weapon able to melt armour plate from further away than most comparable meltaguns, but with the fine precision of the most finely-honed Eldar laser weapon. A heat lance doubles its Penetration value when fired at targets that are within Short Range and closer.
+These powerful devices combine the focus and precision of laser weaponry with the searing potency of melta weaponry, creating a weapon able to melt armour plate from further away than most comparable meltaguns, but with the fine precision of the most finely-honed Eldar laser weapon.
+
+A heat lance doubles its Penetration value when fired at targets that are within Short Range and closer.
 
 _Source: RT The Soul Reaver, p. 111_
 

@@ -3,7 +3,7 @@ title: "Tesla Carbine"
 slug: tesla-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -27,7 +27,9 @@ class: ["Basic"]
 
 ### Black Crusade
 
-Sometimes wielded by Necron Immortals, these bulky, intimidating weapons fire arcs of living lightning capable of melting plasteel and charring flesh. The bolts of lightning fired from a Tesla Carbine arc from target to target, almost as if possessed of a mind of their own, and can decimate whole groups of enemies with a single shot. When a Tesla Carbine rolls a 9 or 10 for damage, or kills or otherwise incapacitates a target, a bolt of electricity arcs to a random target within 15m of the first, scoring an additional hit against that target. This extra hit has the potential to score further hits in the same manner. No roll to hit is needed for these additional attacks, which are applied to the target’s Body location.
+Sometimes wielded by Necron Immortals, these bulky, intimidating weapons fire arcs of living lightning capable of melting plasteel and charring flesh. The bolts of lightning fired from a Tesla Carbine arc from target to target, almost as if possessed of a mind of their own, and can decimate whole groups of enemies with a single shot.
+
+When a Tesla Carbine rolls a 9 or 10 for damage, or kills or otherwise incapacitates a target, a bolt of electricity arcs to a random target within 15m of the first, scoring an additional hit against that target. This extra hit has the potential to score further hits in the same manner. No roll to hit is needed for these additional attacks, which are applied to the target’s Body location.
 
 _Source: BC Tome of Fate, p. 123_
 

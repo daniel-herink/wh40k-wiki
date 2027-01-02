@@ -3,7 +3,7 @@ title: "Chem-Use"
 slug: chem-use-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -56,30 +56,44 @@ Whenever you want to introduce a toxin into a target’s food, drink or air and 
 
 #### Detecting Poisons
 
-You may use Chem-Use when analysing the remains of a victim to detect toxins and chemicals buried in the flesh. Provided you have a toxinwand or a chymistry lab, a successful Chem-Use Test reveals the absence or presence of such a substance. Each degree of success reveals one more component of the substance, including such things as what it is, its method of delivery, and the most likely places where it can be procured. If you lack proper equipment, you take a –20 penalty on your Chem-Use Test. Other factors can modify the Difficulty, including the quality of the remains, attempts to mask the substance chemically, or even the nature of the substance itself.
+You may use Chem-Use when analysing the remains of a victim to detect toxins and chemicals buried in the flesh. Provided you have a toxinwand or a chymistry lab, a successful Chem-Use Test reveals the absence or presence of such a substance. Each degree of success reveals one more component of the substance, including such things as what it is, its method of delivery, and the most likely places where it can be procured.
+
+If you lack proper equipment, you take a –20 penalty on your Chem-Use Test. Other factors can modify the Difficulty, including the quality of the remains, attempts to mask the substance chemically, or even the nature of the substance itself.
 
 _Source: DH1 The Inquisitor's Handbook, p. 227–228_
 
 ### Chemical Interrogation (DH1)
 
-With a suitable supply of truth serums and other drugs, Acolytes can significantly increase their chances of success with an interrogation. Various substances can skew a subject’s perspective and sap his will. An Acolyte that makes a successful Chem-Use Test as part of an investigation gains a +10 bonus to his WP for the following Opposed [Interrogation](../skills/interrogation-skill.md) Test. This bonus does stack with the use of specific drugs, such as Explicator Serum on page 159.
+With a suitable supply of truth serums and other drugs, Acolytes can significantly increase their chances of success with an interrogation. Various substances can skew a subject’s perspective and sap his will.
+
+An Acolyte that makes a successful Chem-Use Test as part of an investigation gains a +10 bonus to his WP for the following Opposed [Interrogation](../skills/interrogation-skill.md) Test. This bonus does stack with the use of specific drugs, such as Explicator Serum on page 159.
 
 _Source: DH1 The Radical's Handbook, p. 143_
 
 ### False Façade (DH1)
 
-A skilled chymist can produce cosmetics and other materials to enhance disguises—anything from a paste that raises actual boils and lesions to skins that enhance prosthetics for mimicking mutations. Many such cosmetics include custom paints that perfectly match the surrounding environment. These concoctions can also provide an advantage in societies that see specific makeup or skin tones as more comely. Given sufficient raw materials, success in a Chem-Use Test will enhance [Disguise](../skills/disguise-skill.md) and [Concealment](../skills/concealment-skill.md) Tests by +10. In situations deemed appropriate by the GM, this could result in +10 to [Charm](../skills/charm-skill.md) Tests instead.
+A skilled chymist can produce cosmetics and other materials to enhance disguises—anything from a paste that raises actual boils and lesions to skins that enhance prosthetics for mimicking mutations. Many such cosmetics include custom paints that perfectly match the surrounding environment. These concoctions can also provide an advantage in societies that see specific makeup or skin tones as more comely.
+
+Given sufficient raw materials, success in a Chem-Use Test will enhance [Disguise](../skills/disguise-skill.md) and [Concealment](../skills/concealment-skill.md) Tests by +10. In situations deemed appropriate by the GM, this could result in +10 to [Charm](../skills/charm-skill.md) Tests instead.
 
 _Source: DH1 The Radical's Handbook, p. 143–144_
 
 ## Rogue Trader
 
-The Chem-Use skill allows the Explorer to safely identify, handle and prepare a variety of chemicals, toxins, poisons, and drugs. While Chem-Use covers the use and basic combination of these substances, the [Trade](../skills/trade-skill.md) (Chymist) skill deals with their manufacture from base components. Success in a Chem-Use Test, modified by the appropriate difficulty for the chemical or drug in question, indicates it has been applied correctly for the desired results. Failure indicates the dose was wasted without effect. See Chapter V: Armoury for more information on drugs, chemicals, and their effects. When using a medicae injector or narthecium, the Skill Test to administer a drug or antidote is reduced to a Half Action. Employing Chem-Use to apply particularly complex combinations of substances or toxins uses an Extended Test of duration and difficulty set by the GM for the treatment in question.
+The Chem-Use skill allows the Explorer to safely identify, handle and prepare a variety of chemicals, toxins, poisons, and drugs. While Chem-Use covers the use and basic combination of these substances, the [Trade](../skills/trade-skill.md) (Chymist) skill deals with their manufacture from base components.
+
+Success in a Chem-Use Test, modified by the appropriate difficulty for the chemical or drug in question, indicates it has been applied correctly for the desired results. Failure indicates the dose was wasted without effect. See Chapter V: Armoury for more information on drugs, chemicals, and their effects.
+
+When using a medicae injector or narthecium, the Skill Test to administer a drug or antidote is reduced to a Half Action.
+
+Employing Chem-Use to apply particularly complex combinations of substances or toxins uses an Extended Test of duration and difficulty set by the GM for the treatment in question.
 
 _Source: RT Core Rulebook, p. 79_
 
 ## Deathwatch
 
-The Chem-Use Skill allows the character to safely identify, handle, and prepare a variety of chemicals, toxins, poisons, and drugs. While Chem-Use covers the use and basic combination of these substances, the [Trade](../skills/trade-skill.md) (Chymist) Skill deals with their manufacture from base components. Success in a Chem-Use Test, modified by the appropriate difficulty for the chemical or drug in question, indicates it has been administered, combined, or otherwise applied correctly, providing the desired results. Failure on the test indicates the dose was wasted without effect. See Chapter V: Armoury for more information on drugs, chemicals, and their effects.
+The Chem-Use Skill allows the character to safely identify, handle, and prepare a variety of chemicals, toxins, poisons, and drugs. While Chem-Use covers the use and basic combination of these substances, the [Trade](../skills/trade-skill.md) (Chymist) Skill deals with their manufacture from base components.
+
+Success in a Chem-Use Test, modified by the appropriate difficulty for the chemical or drug in question, indicates it has been administered, combined, or otherwise applied correctly, providing the desired results. Failure on the test indicates the dose was wasted without effect. See Chapter V: Armoury for more information on drugs, chemicals, and their effects.
 
 _Source: DW Core Rulebook, p. 96_

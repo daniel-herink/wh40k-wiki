@@ -3,7 +3,7 @@ title: "Basilisk"
 slug: basilisk
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
@@ -58,7 +58,9 @@ A number of variants of the Basilisk exist, including several that fully enclose
 
 ## Description
 
-Showing just how multi-purpose the basic Chimera chassis is, the Basilisk is not a transport vehicle at all but is instead the premiere artillery unit of the Imperial Guard. Entire sectors have had their fates decided by the power and roar of the Basilisk’s mighty earthshaker cannon, and, true to its basic construction, it remains one of the more versatile artillery units available to Guard commanders. Basilisk batteries are capable of flattening entire cities, decimating tank formations and cutting a swathe through massed ranks of advancing infantry. This ability stems from the earthshaker artillery shell, a type of ordnance so potent and so powerful that it tends to literally shake its targets apart. Destroying the enemies of the God-Emperor is not the only thing a Basilisk can do, as its main gun can fire a variety of shells in order to support its fellow infantry. Illumination shells can carpet battlefields in daylight, forcing heretics and xenos alike out of the darkness, and smoke shells can keep Imperial Guard infantry and tanks safe as they advance towards their targets. With abilities like these, the Basilisk becomes more than just another artillery piece—it becomes a vital part of the Imperial Guard war machine.
+Showing just how multi-purpose the basic Chimera chassis is, the Basilisk is not a transport vehicle at all but is instead the premiere artillery unit of the Imperial Guard. Entire sectors have had their fates decided by the power and roar of the Basilisk’s mighty earthshaker cannon, and, true to its basic construction, it remains one of the more versatile artillery units available to Guard commanders.
+
+Basilisk batteries are capable of flattening entire cities, decimating tank formations and cutting a swathe through massed ranks of advancing infantry. This ability stems from the earthshaker artillery shell, a type of ordnance so potent and so powerful that it tends to literally shake its targets apart. Destroying the enemies of the God-Emperor is not the only thing a Basilisk can do, as its main gun can fire a variety of shells in order to support its fellow infantry. Illumination shells can carpet battlefields in daylight, forcing heretics and xenos alike out of the darkness, and smoke shells can keep Imperial Guard infantry and tanks safe as they advance towards their targets. With abilities like these, the Basilisk becomes more than just another artillery piece—it becomes a vital part of the Imperial Guard war machine.
 
 _Source: OW Core Rulebook, p. 219_
 

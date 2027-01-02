@@ -3,7 +3,7 @@ title: "Toxic Siphon"
 slug: toxic-siphon
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, biomancy, line-dh1, line-rt, line-bc]
 sources:
@@ -43,13 +43,17 @@ _Source: DH1 Core Rulebook, p. 171_
 
 ### Rogue Trader
 
-Acts as a dose of Detox on a living target within Range, though it costs the target a Full Action as it expels the poison naturally. This Technique also purges infections and diseases, though for each disease to be removed, the user must succeed on a Willpower Test subject to the Difficulty Rating of resisting that disease. Overbleed 5: Increase the Range of this Technique by 10m, OR affect another legal target within Range OR gain a +10 Bonus on the Willpower Test.
+Acts as a dose of Detox on a living target within Range, though it costs the target a Full Action as it expels the poison naturally.
+
+This Technique also purges infections and diseases, though for each disease to be removed, the user must succeed on a Willpower Test subject to the Difficulty Rating of resisting that disease. Overbleed 5: Increase the Range of this Technique by 10m, OR affect another legal target within Range OR gain a +10 Bonus on the Willpower Test.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
 
 ### Black Crusade
 
-When poison or other toxins enter the body and a dose of de-tox is not available, Toxic Siphon can work as a painful, if effective alternative. This power is only tolerable to the subject when compared to the poisons that it will combat, for many have said that they would have perhaps rethought its application if they had known of the deleterious effects. The toxic material immediately exits the unfortunate’s body through the most expedient method possible. The Toxic Siphon removes poisons and other toxins from the target’s body, albeit at a cost. If the psyker succeeds on his [Focus Power Test](../psychic-rules/using-psychic-powers.md), he has successfully identified the locations of the toxins in the target’s body and removes them by uncontrolled vomiting, leaking from the eyes, leaching out of the skin, or by some other unpleasant means. Regardless, the target must make a Challenging (+0) Toughness Test or be stunned for 1d10 rounds minus his Toughness Bonus. A result of zero indicates that he is inured enough to the discomfort or pain caused by the Toxic Siphon and may act normally.
+When poison or other toxins enter the body and a dose of de-tox is not available, Toxic Siphon can work as a painful, if effective alternative. This power is only tolerable to the subject when compared to the poisons that it will combat, for many have said that they would have perhaps rethought its application if they had known of the deleterious effects. The toxic material immediately exits the unfortunate’s body through the most expedient method possible.
+
+The Toxic Siphon removes poisons and other toxins from the target’s body, albeit at a cost. If the psyker succeeds on his [Focus Power Test](../psychic-rules/using-psychic-powers.md), he has successfully identified the locations of the toxins in the target’s body and removes them by uncontrolled vomiting, leaking from the eyes, leaching out of the skin, or by some other unpleasant means. Regardless, the target must make a Challenging (+0) Toughness Test or be stunned for 1d10 rounds minus his Toughness Bonus. A result of zero indicates that he is inured enough to the discomfort or pain caused by the Toxic Siphon and may act normally.
 
 Also known as: Unvenom, Tox Flush.
 

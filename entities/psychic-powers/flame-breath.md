@@ -3,7 +3,7 @@ title: "Flame Breath"
 slug: flame-breath
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-A truly horrifying sight, the psyker faces his enemy, opening his eyes and mouth wide as torrents of psychic flame spew forth from them at his target. This power is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow) that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the [Flame](../qualities/flame-quality.md) Quality.
+A truly horrifying sight, the psyker faces his enemy, opening his eyes and mouth wide as torrents of psychic flame spew forth from them at his target.
+
+This power is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow) that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the [Flame](../qualities/flame-quality.md) Quality.
 
 _Source: OW Core Rulebook, p. 234_
 

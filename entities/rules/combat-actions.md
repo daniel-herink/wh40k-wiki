@@ -3,7 +3,7 @@ title: "Combat Actions"
 slug: combat-actions
 type: rules
 created: 2026-12-27
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -469,7 +469,9 @@ The active character attempts to attack a specific or vulnerable area on his tar
 
 **Type:** Full Action<br>**Subtypes:** Attack, Melee, Movement
 
-The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge. If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
+The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge.
+
+If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
 
 <!-- errata -->
 
@@ -515,7 +517,11 @@ Sometimes the best course of action in combat is to get away from danger by any 
 
 #### Dodging Auto-Fire and Area Effect Attacks (RT)
 
-Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts are especially difficult to avoid. When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Dodge Test automatically fails. When Dodging Fully-Automatic or Semi-Automatic Bursts, each degree of success on the Dodge Test negates one additional hit.
+Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts are especially difficult to avoid.
+
+When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Dodge Test automatically fails.
+
+When Dodging Fully-Automatic or Semi-Automatic Bursts, each degree of success on the [Dodge](../skills/dodge-skill.md) Test negates one additional hit.
 
 **Example:** Confessor Varn, a missionary, has just finished beheading a heretic in the name of the Emperor when he is shot at by a brute with an autogun. The brute fires a Full Auto Burst and gets two degrees of success on his Ballistic Skill Test for a total of three hits on Confessor Varn. Being wise in the ways of the galaxy, Confessor Varn decides to use his Reaction to attempt to Dodge the attack. His Agility is 38 and he has Dodge trained, so he needs to roll 38 or less on his [Dodge](../skills/dodge-skill.md) Test. He rolls a 15 and gets two degrees of success. He has avoided all hits from the Full Auto Burst and escaped all damage—a miracle!
 
@@ -554,7 +560,9 @@ This Action is used to manifest Psychic Powers in combat. Every Psychic Power sp
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The character hurls a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246). The attacker makes a Ballistic Skill Test with a +20 bonus. A dice result of 94 to 00 indicates the weapon has Jammed. If he succeeds, the attack scored a hit normally. Furthermore, each degree of success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 9-5: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test and instead suffers a –10% penalty.
+The character hurls a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246).
+
+The attacker makes a Ballistic Skill Test with a +20 bonus. A dice result of 94 to 00 indicates the weapon has Jammed. If he succeeds, the attack scored a hit normally. Furthermore, each degree of success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 9-5: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test and instead suffers a –10% penalty.
 
 **Table 9–5: Multiple Hits**
 
@@ -587,7 +595,9 @@ _Source: RT Living Errata v1.4, p. 7_
 
 **Type:** Half or Full Action<br>**Subtype:** Attack, Melee
 
-This action is only used when a character is already engaged in a Grapple. See Grappling, page 246, for rules on starting a Grapple. If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
+This action is only used when a character is already engaged in a Grapple. See Grappling, page 246, for rules on starting a Grapple.
+
+If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
 
 #### Controller Grapple Options (RT)
 
@@ -606,7 +616,9 @@ If the active character is the target of the Grapple the first thing he must do 
 - Slip Free: The Grappled target can attempt to wriggle out of the Grapple by making a Challenging (+0) [Contortionist](../skills/contortionist-skill.md) Skill Test. If he succeeds, he slips free and may perform any Half Action.
 - Take Control: The Grappled target can attempt to take control of the Grapple by making an Opposed Strength Test with his Grappling opponent. This test can benefit from Assistance. If the active character wins, he becomes the controller of the Grapple and his opponent becomes the Grappled target. The active character may then immediately perform one of the Controller Grapple Options, but he cannot take any other Half Actions.
 
-**Example:** Brutis, a seneschal, is Grappling a mercenary named Eli atop an elevated platform. It is Brutis’s Turn in the Initiative Order, and since he is in control of the Grapple, he decides to attempt to push Eli toward the edge of the platform. The GM calls for an Opposed Strength Test. Brutis has a Strength of 40 and rolls a 34—a success. Eli has a Strength of 37 and rolls a 68—a failure. Brutis wins the Opposed Test and pushes Eli one metre toward the edge of the platform. Brutis also moves with Eli because he wants to maintain control of the Grapple. On Eli’s Turn, he decides to attempt to take control of the Grapple by making an Opposed Strength Test with Brutis. Eli rolls a 22 and gets one degree of success, and Brutis rolls a 39 and gets a success. Eli wins the Opposed Test because he counted more degrees of success than Brutis. Eli is now in control of the Grapple and will have more options on his next Turn.
+**Example:** Brutis, a seneschal, is Grappling a mercenary named Eli atop an elevated platform. It is Brutis’s Turn in the Initiative Order, and since he is in control of the Grapple, he decides to attempt to push Eli toward the edge of the platform. The GM calls for an Opposed Strength Test. Brutis has a Strength of 40 and rolls a 34—a success. Eli has a Strength of 37 and rolls a 68—a failure. Brutis wins the Opposed Test and pushes Eli one metre toward the edge of the platform. Brutis also moves with Eli because he wants to maintain control of the Grapple.
+
+On Eli’s Turn, he decides to attempt to take control of the Grapple by making an Opposed Strength Test with Brutis. Eli rolls a 22 and gets one degree of success, and Brutis rolls a 39 and gets a success. Eli wins the Opposed Test because he counted more degrees of success than Brutis. Eli is now in control of the Grapple and will have more options on his next Turn.
 
 #### Size Differences (RT)
 
@@ -628,13 +640,23 @@ The character can Jump vertically, or Leap horizontally. If the character is eng
 
 #### Status Conditions (RT)
 
-During combat, a character in Rogue Trader can often end up in various states, usually not to his benefit! A brief overview of some common conditions includes: Helpless (See page 248): Helpless characters can take no actions. A Helpless character is no longer Helpless at the GM’s discretion (when a sleeping character wakes up, when a trapped character breaks free, etc.). Stunned (See page 249): Stunned characters can take no actions. A Stunned Character is no longer Stunned after a set duration (usually one or two Rounds). Also, a Stunned Character can spend a Fate Point to no longer be Stunned. Unaware (See page 249): Unaware characters can take no actions. An Unaware Character is no longer Unaware after he has been attacked (successfully or otherwise!).
+During combat, a character in Rogue Trader can often end up in various states, usually not to his benefit! A brief overview of some common conditions includes:
+
+Helpless (See page 248): Helpless characters can take no actions. A Helpless character is no longer Helpless at the GM’s discretion (when a sleeping character wakes up, when a trapped character breaks free, etc.).
+
+Stunned (See page 249): Stunned characters can take no actions. A Stunned Character is no longer Stunned after a set duration (usually one or two Rounds). Also, a Stunned Character can spend a Fate Point to no longer be Stunned.
+
+Unaware (See page 249): Unaware characters can take no actions. An Unaware Character is no longer Unaware after he has been attacked (successfully or otherwise!).
 
 #### Knock-Down (RT)
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more degrees of success, the target also suffers 1d5– 3+SB damage, with armour counting as double, and one level of Fatigue. If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more degrees of success, the attacker is knocked prone instead. If the attacker spent a Half Action to move before performing the Knock-Down attack, he gains a +10 bonus to the test.
+The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more degrees of success, the target also suffers 1d5– 3+SB damage, with armour counting as double, and one level of Fatigue.
+
+If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more degrees of success, the attacker is knocked prone instead.
+
+If the attacker spent a Half Action to move before performing the Knock-Down attack, he gains a +10 bonus to the test.
 
 #### Manoeuvre (RT)
 
@@ -677,7 +699,13 @@ This action allows the active character to make more than one attack on his Turn
 
 **Type:** Full Action<br>**Subtype:** Attack, Concentration, Ranged
 
-The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, which encompasses a 45 degree arch in the direction that active character is facing. The active character then specifies either Full Auto Burst, Semi-Auto Burst, or Suppressing Fire, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility Bonus acts first. If both characters have the same Agility Bonus, they make an Opposed Agility Test to see who acts first. Additionally, targets caught in the kill zone must make a Hard (–20) Pinning Test or become Pinned (see Pinning on page 248). If a character on Overwatch performs any Actions or Reactions, such as Dodge, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
+The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, which encompasses a 45 degree arch in the direction that active character is facing.
+
+The active character then specifies either Full Auto Burst, Semi-Auto Burst, or Suppressing Fire, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility Bonus acts first. If both characters have the same Agility Bonus, they make an Opposed Agility Test to see who acts first.
+
+Additionally, targets caught in the kill zone must make a Hard (–20) Pinning Test or become Pinned (see Pinning on page 248).
+
+If a character on Overwatch performs any Actions or Reactions, such as Dodge, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
 
 #### Parry (RT)
 
@@ -717,7 +745,9 @@ _Source: RT Living Errata v1.4, p. 7_
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-With cold precision, the active character shoots a burst of semiautomatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246). The attacker makes a Ballistic Skill Test with a +10 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 249). If he succeeds, the attack scores a hit normally. Furthermore, every two degrees of success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 9-5: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test.
+With cold precision, the active character shoots a burst of semiautomatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246).
+
+The attacker makes a Ballistic Skill Test with a +10 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 249). If he succeeds, the attack scores a hit normally. Furthermore, every two degrees of success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 9-5: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test.
 
 **Example:** Titus fires a Semi-Auto Burst with his lasgun at a mutant. The lasgun has a semi-auto Rate of Fire of 3, so regardless of what else happens, Titus expends three shots from his charge pack. Titus’s Ballistic Skill is 42 +10 for firing a Semi-Auto Burst for a modified total of 52. He rolls a 23 on his Ballistic Skill Test and succeeds with two degrees of success (52, 42, 32). Titus scores one hit because he succeeded and one extra hit because of his two degrees of success. The first hit strikes the mutant’s left arm, which is determined by reversing his Ballistic Skill Test roll (52 becomes 25). Table 9-5: Multiple Hits is then consulted which indicates that the second hit also strikes the mutant’s arm. Titus would then make two damage rolls, one for each hit.
 
@@ -747,7 +777,9 @@ If the active character is on the ground, he can stand. If he is already standin
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee or Ranged
 
-The active character makes either one melee attack by testing Weapon Skill, or one ranged attack by testing Ballistic Skill. If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
+The active character makes either one melee attack by testing Weapon Skill, or one ranged attack by testing Ballistic Skill.
+
+If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
 
 #### Stun (RT)
 
@@ -759,7 +791,13 @@ If the active character is unarmed or armed with a melee weapon, he can strike t
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of fully automatic fire (see Rate of Fire, page 114) When Suppressing Fire is declared, the active character establishes a kill zone (or uses one previously established, see Overwatch, page 241), which is any general area, such as a corridor or tree line, that encompasses a 45 degree arch in the direction the active character is facing. Then, the active character fires a fully automatic burst and expends the appropriate ammo. All targets within the kill zone must a Hard (–20) Pinning Test or become Pinned (see page 248). Additionally, the active character must make a Hard (–20) Ballistic Skill Test to determine if his wild spray of gunfire hits anyone, friend or foe, within the kill zone. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 249). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two degrees of success scores an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 9-5: Multiple Hits to determine Hit Locations for f against the same target. The active character cannot choose to fail this Ballistic Skill Test. Note that Suppressing Fire is a separate Full Action from Full Auto Burst and therefore does not benefit from +20 attack bonus Full Auto Burst provides.
+The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of fully automatic fire (see Rate of Fire, page 114) When Suppressing Fire is declared, the active character establishes a kill zone (or uses one previously established, see Overwatch, page 241), which is any general area, such as a corridor or tree line, that encompasses a 45 degree arch in the direction the active character is facing. Then, the active character fires a fully automatic burst and expends the appropriate ammo.
+
+All targets within the kill zone must a Hard (–20) Pinning Test or become Pinned (see page 248).
+
+Additionally, the active character must make a Hard (–20) Ballistic Skill Test to determine if his wild spray of gunfire hits anyone, friend or foe, within the kill zone. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 249). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two degrees of success scores an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 9-5: Multiple Hits to determine Hit Locations for f against the same target. The active character cannot choose to fail this Ballistic Skill Test.
+
+Note that Suppressing Fire is a separate Full Action from Full Auto Burst and therefore does not benefit from +20 attack bonus Full Auto Burst provides.
 
 #### Tactical Advance (RT)
 
@@ -854,7 +892,9 @@ The active character attempts to attack a specific or vulnerable area on his tar
 
 **Type:** Full Action<br>**Subtypes:** Attack, Melee, Movement
 
-The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move. See Table 7–4: Movement (Meters/Round) on page 205. The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge. If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 240.
+The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move. See Table 7–4: Movement (Meters/Round) on page 205. The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge.
+
+If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 240.
 
 #### Combat Abstractions (DW)
 
@@ -898,7 +938,9 @@ _Source: DW Living Errata v1.1, p. 5_
 
 #### Dodging Auto-Fire and Area Effect Attacks (DW)
 
-Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts, are especially difficult to avoid. When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, then the Dodge Test automatically fails. When Dodging Full Auto or Semi-Auto Bursts, each Degree of Success on the Dodge Test negates one additional hit.
+Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts, are especially difficult to avoid.
+
+When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, then the Dodge Test automatically fails. When Dodging Full Auto or Semi-Auto Bursts, each Degree of Success on the Dodge Test negates one additional hit.
 
 **Example:** Brother Tehoc has just finished hacking apart a squad of Chaos cultists in the name of the Emperor when he is shot at by a mutant with a heavy stubber. The mutant fires a Full Auto Burst and gets two Degrees of Success on his Ballistic Skill Test for a total of three hits on Tehoc. A veteran of countless battles, Brother Tehoc’s reflexes kick in and he uses his Reaction to attempt to Dodge the attack. His Agility is 38 and he has Dodge trained, so he needs to roll 38 or less on his [Dodge](../skills/dodge-skill.md) Test. He rolls a 15 and gets two Degrees of Success. He has avoided all hits from the Full Auto Burst and escaped all Damage—now the mutant will pay for his impudence...
 
@@ -943,7 +985,9 @@ This Action is used to manifest Psychic Powers in combat. Every Psychic Power sp
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The character hurls a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this Action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 246). The attacker makes a Ballistic Skill Test with a +20 bonus. A dice result of 94 to 00 indicates the weapon has Jammed. If successful, the attack scores a hit normally. Furthermore, each Degree of Success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic Rate of Fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test and instead suffers a –10% penalty.
+The character hurls a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this Action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 246).
+
+The attacker makes a Ballistic Skill Test with a +20 bonus. A dice result of 94 to 00 indicates the weapon has Jammed. If successful, the attack scores a hit normally. Furthermore, each Degree of Success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic Rate of Fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test and instead suffers a –10% penalty.
 
 **Example:** Brother Tehoc fires a Full-Auto Burst with his storm bolter at a charging Chaos Space Marine. The storm bolter has a full-auto Rate of Fire of 4, so regardless of what else happens, Tehoc expends 4 rounds of ammo. Tehoc’s Ballistic Skill is 45, +20 for firing a Full-Auto Burst, for a modified total of 65. He rolls a 32 on his Ballistic Skill Test and succeeds with three Degrees of Success (65, 55, 45, 35). Tehoc scores one hit because he succeeded and three extra hits because of his three Degrees of Success. The first hit strikes the Chaos Space Marine’s left arm, which is determined by reversing his Ballistic Skill Test roll (32 becomes 23). Table 8–2: Multiple Hits is then consulted which indicates that the second hit also strikes the Traitor Marine’s arm, the third hit strikes his body, and the fourth strikes his head. Tehoc would then make four Damage rolls, one for each hit.
 
@@ -964,7 +1008,9 @@ If the weapon has the [Scatter](../qualities/scatter-quality.md) special quality
 
 **Type:** Half or Full Action<br>**Subtype:** Attack, Melee
 
-This action is only used when a character is already engaged in a Grapple. See Grappling, page 246, for rules on starting a Grapple. If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
+This action is only used when a character is already engaged in a Grapple. See Grappling, page 246, for rules on starting a Grapple.
+
+If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
 
 #### Controller Grapple Options (DW)
 
@@ -1005,7 +1051,11 @@ The character can Jump vertically or Leap horizontally. If the character is enga
 
 **Type:** Half Action<br>**Subtype:** Attack
 
-The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, the target also suffers 1d5–3+SB damage, with Armour Points counting as double, and one level of Fatigue. If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked prone instead. If the attacker spent a Half Action to move before performing the Knock-Down attack, he gains a +10 bonus to the test.
+The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, the target also suffers 1d5–3+SB damage, with Armour Points counting as double, and one level of Fatigue.
+
+If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked prone instead.
+
+If the attacker spent a Half Action to move before performing the Knock-Down attack, he gains a +10 bonus to the test.
 
 #### Manoeuvre (DW)
 
@@ -1052,9 +1102,13 @@ This action allows the active character to make more than one attack on his Turn
 
 **Type:** Full Action<br>**Subtype:** Attack, Concentration, Ranged
 
-The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone, which is any general area, such as a corridor or treeline, that encompasses a 45 degree arc in the direction that active character is facing. The active character then specifies either Full Auto Burst, Semi-Auto Burst, or Suppressing Fire, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility Bonus acts first. If both characters have the same Agility Bonus, they make an Opposed Agility Test to see who acts first.
+The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone, which is any general area, such as a corridor or treeline, that encompasses a 45 degree arc in the direction that active character is facing.
 
-Additionally, targets caught in the kill zone must make a Hard (–20) Pinning Test or become Pinned (see Pinning on page 248). If a character on Overwatch performs any Actions or Reaction, such as Dodge, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
+The active character then specifies either Full Auto Burst, Semi-Auto Burst, or Suppressing Fire, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility Bonus acts first. If both characters have the same Agility Bonus, they make an Opposed Agility Test to see who acts first.
+
+Additionally, targets caught in the kill zone must make a Hard (–20) Pinning Test or become Pinned (see Pinning on page 248).
+
+If a character on Overwatch performs any Actions or Reaction, such as Dodge, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
 
 #### Parry (DW)
 
@@ -1076,7 +1130,9 @@ The active character can reload a ranged weapon. The amount of time the Reload A
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246). The attacker makes a Ballistic Skill Test with a +10 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 249). If he succeeds, the attack scores a hit normally. Furthermore, every two Degrees of Success score an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic Rate of Fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits on page 239 to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test.
+With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 246).
+
+The attacker makes a Ballistic Skill Test with a +10 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 249). If he succeeds, the attack scores a hit normally. Furthermore, every two Degrees of Success score an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic Rate of Fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits on page 239 to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). A character using this Action with a Pistol- or Basic-class weapon may also move up to his Agility Bonus in metres. However, if he does so, he gains no bonus to his Ballistic Skill Test.
 
 **Example:** Helgath fires a Semi-Auto Burst with his boltgun at a mutant. The boltgun has a semi-auto Rate of Fire of 2, so regardless of what else happens, Helgath expends two bolt rounds from his magazine. Helgath’s Ballistic Skill is 42 +10 for firing a Semi-Auto Burst for a modified total of 52. He rolls a 23 on his Ballistic Skill Test and succeeds with two Degrees of Success (52, 42, 32). Helgath scores one hit because he succeeded and one extra hit because of his two Degrees of Success. The first hit strikes the mutant’s left arm, which is determined by reversing his Ballistic Skill Test roll (52 becomes 25). Table 8–2: Multiple Hits is then consulted which indicates that the second hit also strikes the mutant’s arm. Helgath would then make two Damage rolls, one for each hit.
 
@@ -1088,7 +1144,9 @@ If the weapon has the [Scatter](../qualities/scatter-quality.md) special quality
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee or Ranged
 
-The active character makes either one melee attack by testing Weapon Skill, or one ranged attack by testing Ballistic Skill. If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
+The active character makes either one melee attack by testing Weapon Skill, or one ranged attack by testing Ballistic Skill.
+
+If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting damage. See Grappling, page 246.
 
 #### Stun (DW)
 
@@ -1100,7 +1158,13 @@ If the active character is unarmed or armed with a melee weapon, he can strike t
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of fully automatic fire (see Rate of Fire, page 141). When Suppressing Fire is declared, the active character establishes a kill zone (or uses one previously established, see Overwatch, page 241), which is any general area, such as a corridor or treeline, that encompasses a 45 degree arc in the direction the active character is facing. Then, the active character fires a fully automatic burst and expends the appropriate ammo. All targets within the kill zone must take a Hard (–20) Pinning Test or become Pinned (see page 248). Additionally, the active character must make a Hard (–20) Ballistic Skill Test to determine if his wild spray of gunfire hits anyone, friend or foe, within the kill zone. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 249). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success score an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 8–2: Multiple Hits to determine Hit Locations for multiple hits against the same target. The active character cannot choose to fail this Ballistic Skill Test. Note that Suppressing Fire is a separate Full Action from Full Auto Burst and therefore does not benefit from the+20 attack bonus Full Auto Burst provides.
+The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of fully automatic fire (see Rate of Fire, page 141). When Suppressing Fire is declared, the active character establishes a kill zone (or uses one previously established, see Overwatch, page 241), which is any general area, such as a corridor or treeline, that encompasses a 45 degree arc in the direction the active character is facing. Then, the active character fires a fully automatic burst and expends the appropriate ammo.
+
+All targets within the kill zone must take a Hard (–20) Pinning Test or become Pinned (see page 248).
+
+Additionally, the active character must make a Hard (–20) Ballistic Skill Test to determine if his wild spray of gunfire hits anyone, friend or foe, within the kill zone. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 249). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success score an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 8–2: Multiple Hits to determine Hit Locations for multiple hits against the same target. The active character cannot choose to fail this Ballistic Skill Test.
+
+Note that Suppressing Fire is a separate Full Action from Full Auto Burst and therefore does not benefit from the+20 attack bonus Full Auto Burst provides.
 
 #### Stand/Mount (DW)
 
@@ -1132,7 +1196,13 @@ If a player wants to do something not covered by the Actions described here, the
 
 #### Status Conditions (DW)
 
-During combat, a character in Deathwatch can often end up in various states, usually not to his benefit! A brief overview of some common conditions includes: Helpless (See page 248): Helpless characters can take no Actions. A Helpless character is no longer Helpless at the GM’s discretion (when a sleeping character wakes up, when a trapped character breaks free, etc.). Stunned (See page 249): Stunned characters can take no Actions. A Stunned Character is no longer Stunned after a set duration (usually one or two Rounds). Also, a Stunned Character can spend a Fate Point to no longer be Stunned. Unaware (See page 249): Unaware characters can take no Actions. An Unaware Character is no longer Unaware after he has been attacked (successfully or otherwise!).
+During combat, a character in Deathwatch can often end up in various states, usually not to his benefit! A brief overview of some common conditions includes:
+
+Helpless (See page 248): Helpless characters can take no Actions. A Helpless character is no longer Helpless at the GM’s discretion (when a sleeping character wakes up, when a trapped character breaks free, etc.).
+
+Stunned (See page 249): Stunned characters can take no Actions. A Stunned Character is no longer Stunned after a set duration (usually one or two Rounds). Also, a Stunned Character can spend a Fate Point to no longer be Stunned.
+
+Unaware (See page 249): Unaware characters can take no Actions. An Unaware Character is no longer Unaware after he has been attacked (successfully or otherwise!).
 
 _Source: DW Core Rulebook, p. 238–244_
 
@@ -1277,7 +1347,11 @@ Evasion is a Reaction that a character can perform when it is not his Turn. Afte
 
 #### Evading Auto-Fire, Multiple Attacks, and Area Effect Attacks (BC)
 
-Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts,—are especially difficult to avoid. When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, then the Dodge Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each Degree of Success on the Dodge Test negates one additional hit. When Evading Swift or Lightning Attacks, each Degree of Success on the Dodge or [Parry](../skills/parry-skill.md) Test negates one additional hit.
+Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts,—are especially difficult to avoid.
+
+When Dodging an area effect weapon (such as a flamer), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, then the Dodge Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each Degree of Success on the Dodge Test negates one additional hit.
+
+When Evading Swift or Lightning Attacks, each Degree of Success on the [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Test negates one additional hit.
 
 #### Feint (BC)
 
@@ -1315,7 +1389,9 @@ _Source: BC Errata, p. 4_
 
 **Type:** Half or Full Action<br>**Subtype:** Attack, Melee
 
-This action is only used when a character is already engaged in a Grapple. See Grappling, page 241, for rules on starting a Grapple. If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
+This action is only used when a character is already engaged in a Grapple. See Grappling, page 241, for rules on starting a Grapple.
+
+If the active character is controlling the Grapple, the first thing he must do on his Turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as a Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
 
 #### Fleeing and Leaving Melee (BC)
 
@@ -1380,13 +1456,19 @@ The character can Jump vertically, or Leap horizontally. If the character is eng
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, he may choose to inflict 1d5–3+SB Damage and one level of Fatigue on the target. If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked prone instead. If the attacker spent a Half Action to move before performing the Knock Down Attack, he gains a +10 bonus to the test.
+The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, he may choose to inflict 1d5–3+SB Damage and one level of Fatigue on the target. If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked prone instead.
+
+If the attacker spent a Half Action to move before performing the Knock Down Attack, he gains a +10 bonus to the test.
 
 #### Lightning Attack (BC)
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-This action may only be taken if the attacker has the Lightning Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two Weapon Fighting. Unbalanced or Unwieldy melee weapons cannot be used to make a Lightning Attack. The attacker makes a Weapon Skill Test with a –10 bonus. Success indicates he has hit his target with his melee weapon once for every Degree of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 240). If the attacker is wielding a second weapon in his off hand, he may make an additional attack as part of this action. See Two Weapon Fighting on page 242.
+This action may only be taken if the attacker has the Lightning Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two Weapon Fighting. Unbalanced or Unwieldy melee weapons cannot be used to make a Lightning Attack.
+
+The attacker makes a Weapon Skill Test with a –10 bonus. Success indicates he has hit his target with his melee weapon once for every Degree of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 240).
+
+If the attacker is wielding a second weapon in his off hand, he may make an additional attack as part of this action. See Two Weapon Fighting on page 242.
 
 #### Manoeuvre (BC)
 
@@ -1404,7 +1486,11 @@ The active character can spend a Half Action to move a number of metres equal to
 
 **Type:** Full Action<br>**Subtype:** Attack, Concentration, Ranged
 
-The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone consisting of any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction that active character is facing. The active character then specifies either Standard Attack, Full Auto Burst, or Semi-Auto Burst, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility acts first. If both characters have the same Agility, they make an Opposed Agility Test to see who acts first. Additionally, targets caught in the kill zone must make a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 244). If a character on Overwatch performs any Actions or Reactions, such as Evasion, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
+The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone consisting of any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction that active character is facing.
+
+The active character then specifies either Standard Attack, Full Auto Burst, or Semi-Auto Burst, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility acts first. If both characters have the same Agility, they make an Opposed Agility Test to see who acts first.
+
+Additionally, targets caught in the kill zone must make a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 244). If a character on Overwatch performs any Actions or Reactions, such as Evasion, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
 
 #### Ready (BC)
 
@@ -1430,7 +1516,11 @@ This makes the character harder to hit with ranged weapons, but easier prey for 
 
 **Type:** Half Action<br>**Subtype:** Attack, Ranged
 
-With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 242). The attacker makes a Ballistic Skill Test with a +0 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 245). If he hits, he scores a hit for the initial Degree of Success plus an additional hit for every two additional Degrees of Success. The number of extra hits scored in this manner cannot exceed the weapon’s semiautomatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244). If the character is armed with two weapons, he may make a secondary attack with his other weapon as part of this action. See Two Weapon Fighting on page 242.
+With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 242).
+
+The attacker makes a Ballistic Skill Test with a +0 bonus. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 245). If he hits, he scores a hit for the initial Degree of Success plus an additional hit for every two additional Degrees of Success. The number of extra hits scored in this manner cannot exceed the weapon’s semiautomatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 244).
+
+If the character is armed with two weapons, he may make a secondary attack with his other weapon as part of this action. See Two Weapon Fighting on page 242.
 
 #### Stand/Mount (BC)
 
@@ -1442,7 +1532,9 @@ If the active character is on the ground, he can stand. If he is already standin
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee or Ranged
 
-The active character makes either one melee attack by testing Weapon Skill with a +10 bonus or one ranged attack by testing Ballistic Skill with a +10 bonus. Success inflicts one hit on the target. For more information on making a Standard Attack, see page 240. If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 241. If the character is armed with two weapons, he may make a secondary attack with his other weapon as part of this action. See Two Weapon Fighting on page 242.
+The active character makes either one melee attack by testing Weapon Skill with a +10 bonus or one ranged attack by testing Ballistic Skill with a +10 bonus. Success inflicts one hit on the target. For more information on making a Standard Attack, see page 240. If the attacking character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 241.
+
+If the character is armed with two weapons, he may make a secondary attack with his other weapon as part of this action. See Two Weapon Fighting on page 242.
 
 #### Stun (BC)
 
@@ -1456,13 +1548,19 @@ The attacker makes a Hard (–20) Weapon Skill Test. If the attack succeeds, rol
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of semiautomatic or fully automatic fire (see Rate of Fire, page 147). When Suppressing Fire is declared, the active character establishes a kill zone which is any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full-Auto and Semi-Auto Burst Actions) and expends the appropriate ammo. All targets within the kill zone must make a Difficult (–10) Pinning Test or become Pinned (see page 244). If the attacker fired a Full Auto burst, the Pinning Test is Hard (–20) instead. The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst Actions. Instead the character makes a Ballistic Skill Test with a –20 penalty to see if his gunfire has hit anything. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 245). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success scores an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 7–2: Multiple Hits to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill Test.
+The active character unleashes a devastating hail of firepower to force his opponents to take cover. This action requires a weapon capable of semiautomatic or fully automatic fire (see Rate of Fire, page 147). When Suppressing Fire is declared, the active character establishes a kill zone which is any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full-Auto and Semi-Auto Burst Actions) and expends the appropriate ammo.
+
+All targets within the kill zone must make a Difficult (–10) Pinning Test or become Pinned (see page 244). If the attacker fired a Full Auto burst, the Pinning Test is Hard (–20) instead.
+
+The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst Actions. Instead the character makes a Ballistic Skill Test with a –20 penalty to see if his gunfire has hit anything. A roll of 94–100 on the test indicates the weapon has Jammed (see Weapon Jams, page 245). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success scores an extra hit against another random victim. Use of the Suppressive Fire action does not affect the defensive benefits of armour or cover. The number of hits scored may not exceed the weapon’s fully automatic Rate of Fire. Use Table 7–2: Multiple Hits to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill Test.
 
 #### Swift Attack (BC)
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-This action may only be taken if the attacker has the Swift Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two Weapon Fighting. The attacker makes a Weapon Skill Test with a +0 bonus. Success indicates he has hit his target with his melee weapon once for the initial Degree of Success, plus once for every two additional Degrees of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack below).
+This action may only be taken if the attacker has the Swift Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two Weapon Fighting.
+
+The attacker makes a Weapon Skill Test with a +0 bonus. Success indicates he has hit his target with his melee weapon once for the initial Degree of Success, plus once for every two additional Degrees of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack below).
 
 If the character is armed with two weapons, he may make a secondary attack with his other weapon as part of this action. See Two Weapon Fighting on page 242.
 
@@ -1595,7 +1693,9 @@ The character breaks off from melee combat and may take a Half Move. Opponents t
 
 After a character is hit, but before Damage is rolled, the character may attempt to avoid the attack by making a [Dodge](../skills/dodge-skill.md) or [Parry](../skills/parry-skill.md) Test. A character must be aware of the attack in order to make the Test (and cannot be Surprised). If the Test succeeds, the character gets out of the way at the last moment and the attack is considered to have missed (and thus no Damage is rolled). If the Evasion Test fails, the attack connects and deals Damage normally. If the attack is a Ranged Attack, the character must Test his Dodge Skill. If the attack is a Melee Attack, he may Test either his Dodge or his Parry Skill. The default difficulty for this Test is Challenging (+0) before any applicable modifiers. Keep in mind that Reactions cannot be used during the character’s own Turn, so a character cannot Dodge/Parry attacks made via Overwatch, when they flee from combat during their own Turn, and so on.
 
-Evading Auto-Fire, Multiple Attacks, and Area Effect Attacks Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts—are especially difficult to avoid. When Dodging an area effect weapon (such as a weapon with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) Qualities), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, or is unable to be moved out of the way due to an obstruction of some sort (such as when they are within the confines of a tight corridor), then the Dodge Test automatically fails. When Evading Swift Attacks, Lightning Attacks, Full Auto Bursts, Semi-Auto Bursts, or any weapon with the [Twin-Linked](../qualities/twin-linked-quality.md) Quality, each Degree of Success on the Dodge Test negates one additional hit. When Evading weapons with the [Storm](../qualities/storm-quality.md) Quality, each Degree of Success on the Dodge Test negates two hits.
+Evading Auto-Fire, Multiple Attacks, and Area Effect Attacks Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts—are especially difficult to avoid.
+
+When Dodging an area effect weapon (such as a weapon with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) Qualities), a successful [Dodge](../skills/dodge-skill.md) Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack, or is unable to be moved out of the way due to an obstruction of some sort (such as when they are within the confines of a tight corridor), then the Dodge Test automatically fails. When Evading Swift Attacks, Lightning Attacks, Full Auto Bursts, Semi-Auto Bursts, or any weapon with the [Twin-Linked](../qualities/twin-linked-quality.md) Quality, each Degree of Success on the Dodge Test negates one additional hit. When Evading weapons with the [Storm](../qualities/storm-quality.md) Quality, each Degree of Success on the Dodge Test negates two hits.
 
 #### Feint (OW)
 
@@ -1613,7 +1713,11 @@ This Action is used to manifest psychic powers in combat. Every psychic power sp
 
 **Type:** Half Action<br>**Subtype:** Attack, Ranged
 
-The character grips his gun tightly and unleashes a furious burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this Action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 252). The attacker makes a Ballistic Skill Test with a –10 penalty to his attack. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 255). If he succeeds, he scores one hit with his weapon per Degree of Success. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249). If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
+The character grips his gun tightly and unleashes a furious burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this Action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 252).
+
+The attacker makes a Ballistic Skill Test with a –10 penalty to his attack. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 255). If he succeeds, he scores one hit with his weapon per Degree of Success. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249).
+
+If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
 
 #### Grapple (OW)
 
@@ -1667,7 +1771,9 @@ The character can Jump vertically, or Leap horizontally. If the character is eng
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked Prone and must use a Stand Action in his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, he may choose to inflict 1d5–3+SB Damage and one level of Fatigue on the target. If the target wins the Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked Prone instead. If the attacker spent a Half Action to move before performing the Knock Down Attack or combined the Knock Down Action with a Charge Action, he gains a +10 bonus to the Test.
+The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked Prone and must use a Stand Action in his Turn to regain his feet. If the attacker succeeds by two or more Degrees of Success, he may choose to inflict 1d5–3+SB Damage and one level of Fatigue on the target. If the target wins the Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked Prone instead.
+
+If the attacker spent a Half Action to move before performing the Knock Down Attack or combined the Knock Down Action with a Charge Action, he gains a +10 bonus to the Test.
 
 #### Lightning Attack (OW)
 
@@ -1675,7 +1781,9 @@ The attacker smashes his opponent in the hopes of knocking him off his feet. Mak
 
 This Action may only be taken if the attacker has the Lightning Attack Talent. With fury and precision, the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two-Weapon Fighting. Unbalanced or Unwieldy melee weapons cannot be used to make a Lightning Attack.
 
-The attacker makes a Difficult (–10) Weapon Skill Test. Success indicates he has hit his target with his melee weapon once for every Degree of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249). If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
+The attacker makes a Difficult (–10) Weapon Skill Test. Success indicates he has hit his target with his melee weapon once for every Degree of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249).
+
+If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
 
 #### Manoeuvre (OW)
 
@@ -1693,7 +1801,9 @@ The active character can spend a Half Action to move a number of metres equal to
 
 **Type:** Full Action<br>**Subtype:** Attack, Concentration, Ranged
 
-The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone consisting of any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction that the active character is facing. The active character then specifies Standard Attack, Full Auto Burst, or Semi-Auto Burst, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility acts first. If both characters have the same Agility, they make an Opposed Agility Test to see who acts first. Additionally, targets caught in the kill zone must make a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 254). If a character on Overwatch performs any Actions or Reactions, such as Evasion, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
+The active character guards a specific area or target, poised to shoot at an opportune moment. When Overwatch is declared, the active character establishes a kill zone consisting of any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction that the active character is facing. The active character then specifies Standard Attack, Full Auto Burst, or Semi-Auto Burst, along with the conditions under which he will perform the chosen attack. At any time the specified conditions are met before the start of the character’s next Turn, he can perform that attack. If this attack occurs at the same time as another character’s Action, the character with the higher Agility acts first. If both characters have the same Agility, they make an Opposed Agility Test to see who acts first.
+
+Additionally, targets caught in the kill zone must make a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 254). If a character on Overwatch performs any Actions or Reactions, such as Evasion, his Overwatch immediately ends. Note this does not include Free Actions, such as speech.
 
 #### Ready (OW)
 
@@ -1717,7 +1827,11 @@ The active character runs, covering a distance equal to his Run Movement (see Ta
 
 **Type:** Half Action<br>**Subtype:** Attack, Ranged
 
-With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this Action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 252). The attacker makes a Challenging (+0) Ballistic Skill Test. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 255). If he hits, he scores a hit for the initial Degree of Success plus an additional hit for every two additional Degrees of Success. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249). If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
+With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this Action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 252).
+
+The attacker makes a Challenging (+0) Ballistic Skill Test. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 255). If he hits, he scores a hit for the initial Degree of Success plus an additional hit for every two additional Degrees of Success. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249).
+
+If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
 
 #### Stand/Mount/Dismount (OW)
 
@@ -1729,7 +1843,9 @@ If the active character is lying or sitting on the ground, he can stand. If he i
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee or Ranged
 
-The active character makes either one melee attack by making an Ordinary (+10) Weapon Skill Test or one ranged attack by making an Ordinary (+10) Ballistic Skill Test. Success inflicts one hit on the target. For more information on making a Standard Attack, see page 249. If the attacking character is unarmed and engaged in melee, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 251. If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
+The active character makes either one melee attack by making an Ordinary (+10) Weapon Skill Test or one ranged attack by making an Ordinary (+10) Ballistic Skill Test. Success inflicts one hit on the target. For more information on making a Standard Attack, see page 249. If the attacking character is unarmed and engaged in melee, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 251.
+
+If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
 
 #### Stun (OW)
 
@@ -1753,13 +1869,21 @@ _Source: OW Living Errata v1.0, p. 3_
 
 **Type:** Full Action<br>**Subtype:** Attack, Ranged
 
-The active character unleashes a devastating hail of firepower to force his opponents to take cover. This Action requires a weapon capable of semi-automatic or fully automatic fire (see Rate of Fire, page 168). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst Actions) and expends the appropriate ammo. All targets within the kill zone must make a Difficult (–10) Pinning Test or become Pinned (see page 254). If the attacker fired a Full Auto burst, the Pinning Test is Hard (–20) instead. The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst Actions. Instead the character makes a Hard (–20) Ballistic Skill Test to see if his gunfire has hit anything. A roll of 94–100 on the Test indicates the weapon has Jammed (see Weapon Jams, page 255). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success scores an extra hit against another random victim. Use of the Suppressing Fire Action does not affect the defensive benefits of Armour or cover. The number of hits scored may not exceed the weapon’s semi-automatic or fully automatic Rate of Fire. Use Table 8–2: Multiple Hits to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill Test.
+The active character unleashes a devastating hail of firepower to force his opponents to take cover. This Action requires a weapon capable of semi-automatic or fully automatic fire (see Rate of Fire, page 168). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst Actions) and expends the appropriate ammo.
+
+All targets within the kill zone must make a Difficult (–10) Pinning Test or become Pinned (see page 254). If the attacker fired a Full Auto burst, the Pinning Test is Hard (–20) instead.
+
+The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst Actions. Instead the character makes a Hard (–20) Ballistic Skill Test to see if his gunfire has hit anything. A roll of 94–100 on the Test indicates the weapon has Jammed (see Weapon Jams, page 255). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success scores an extra hit against another random victim. Use of the Suppressing Fire Action does not affect the defensive benefits of Armour or cover. The number of hits scored may not exceed the weapon’s semi-automatic or fully automatic Rate of Fire. Use Table 8–2: Multiple Hits to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill Test.
 
 #### Swift Attack (OW)
 
 **Type:** Half Action<br>**Subtype:** Attack, Melee
 
-This Action may only be taken if the attacker has the Swift Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two-Weapon Fighting. The attacker makes a Challenging (+0) Weapon Skill Test. Success indicates he has hit his target with his melee weapon once for the initial Degree of Success, plus once for every two additional Degrees of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack below). If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
+This Action may only be taken if the attacker has the Swift Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two-Weapon Fighting.
+
+The attacker makes a Challenging (+0) Weapon Skill Test. Success indicates he has hit his target with his melee weapon once for the initial Degree of Success, plus once for every two additional Degrees of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack below).
+
+If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two-Weapon Fighting on page 252.
 
 #### Tactical Advance (OW)
 
@@ -1905,7 +2029,9 @@ _Source: DH2 Errata and FAQ v1.2, p. 13_
 
 #### Evading Auto-Fire, Multiple Attacks, and Area Effect Attacks (DH2)
 
-Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts—are especially difficult to avoid. When Dodging an area effect weapon (such as a weapon with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) qualities), a successful [Dodge](../skills/dodge-skill.md) test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility bonus in metres. If the character would need to move further than this to avoid the attack, or is unable to be moved out of the way due to an obstruction of some sort (such as the confines of a tight corridor), then he automatically fails the test. When Evading Swift Attacks, Lightning Attacks, Full Auto Bursts, Semi-Auto Bursts, attacks from weapons with the [Twin-Linked](../qualities/twin-linked-quality.md) quality, or any other attacks that would inflict multiple hits, each degree of success on the Evasion test negates one additional hit. When Evading attacks from weapons with the [Storm](../qualities/storm-quality.md) quality, each degree of success on the test negates two hits. If the character cancels all of the hits an attack would inflict, the attack is considered a miss.
+Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts—are especially difficult to avoid.
+
+When Dodging an area effect weapon (such as a weapon with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) qualities), a successful [Dodge](../skills/dodge-skill.md) test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility bonus in metres. If the character would need to move further than this to avoid the attack, or is unable to be moved out of the way due to an obstruction of some sort (such as the confines of a tight corridor), then he automatically fails the test. When Evading Swift Attacks, Lightning Attacks, Full Auto Bursts, Semi-Auto Bursts, attacks from weapons with the [Twin-Linked](../qualities/twin-linked-quality.md) quality, or any other attacks that would inflict multiple hits, each degree of success on the Evasion test negates one additional hit. When Evading attacks from weapons with the [Storm](../qualities/storm-quality.md) quality, each degree of success on the test negates two hits. If the character cancels all of the hits an attack would inflict, the attack is considered a miss.
 
 #### Feint (DH2)
 
@@ -1931,7 +2057,11 @@ This action is used to manifest psychic powers in combat. Every psychic power sp
 
 **Type:** Half Action<br>**Subtypes:** Attack, Ranged
 
-The character grips his gun tightly and unleashes a furious burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. If the character has such a weapon in each hand, both capable of fully automatic fire, he can fire both with this action (see Two-Weapon Fighting, page 228). If he is wielding a Heavy weapon, it must be braced as normal. The attacker makes a Ballistic Skill test with a –10 penalty to his attack; a dice result of 94 or higher indicates the weapon has jammed (see the Weapon Jams sidebar on page 224). If he succeeds, he scores one hit with his weapon per degree of success. The number of total hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 226). If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action. See Two-Weapon Fighting on page 228 for further details.
+The character grips his gun tightly and unleashes a furious burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. If the character has such a weapon in each hand, both capable of fully automatic fire, he can fire both with this action (see Two-Weapon Fighting, page 228). If he is wielding a Heavy weapon, it must be braced as normal.
+
+The attacker makes a Ballistic Skill test with a –10 penalty to his attack; a dice result of 94 or higher indicates the weapon has jammed (see the Weapon Jams sidebar on page 224). If he succeeds, he scores one hit with his weapon per degree of success. The number of total hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 226).
+
+If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action. See Two-Weapon Fighting on page 228 for further details.
 
 #### Grapple (DH2)
 
@@ -1980,7 +2110,9 @@ The attacker smashes his opponent in the hopes of knocking him off his feet. The
 
 **Type:** Half Action<br>**Subtypes:** Attack, Melee
 
-This action can only be taken if the attacker has the Lightning Attack talent. With fury and precision, the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this action. If he is armed with two melee weapons, he can attack with both as per the rules for Two-Weapon Fighting (page 228). Unbalanced or Unwieldy melee weapons cannot be used to make a Lightning Attack. The attacker makes a Difficult (–10) Weapon Skill test. If he succeeds on the test, he inflicts one hit on his target with his melee weapon for every degree of success he scored on the test. The number of hits scored cannot exceed the attacker’s Weapon Skill bonus. Extra hits can either be allocated to the original target or any other targets the character is engaged in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 226). If the character is armed with two weapons, and has the appropriate talents, he may make a secondary attack with his other weapon as part of this action.
+This action can only be taken if the attacker has the Lightning Attack talent. With fury and precision, the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this action. If he is armed with two melee weapons, he can attack with both as per the rules for Two-Weapon Fighting (page 228). Unbalanced or Unwieldy melee weapons cannot be used to make a Lightning Attack. The attacker makes a Difficult (–10) Weapon Skill test. If he succeeds on the test, he inflicts one hit on his target with his melee weapon for every degree of success he scored on the test. The number of hits scored cannot exceed the attacker’s Weapon Skill bonus. Extra hits can either be allocated to the original target or any other targets the character is engaged in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 226).
+
+If the character is armed with two weapons, and has the appropriate talents, he may make a secondary attack with his other weapon as part of this action.
 
 #### Manoeuvre (DH2)
 
@@ -2059,7 +2191,11 @@ The active character runs, covering a distance up to his Run movement (see page 
 
 **Type:** Half Action<br>**Subtypes:** Attack, Ranged
 
-With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this action. If the character has such a weapon in each hand, both capable of semi-automatic fire, he can fire both with this action (see Two-Weapon Fighting on page 228). If he is wielding a Heavy weapon, it must be braced as normal. The attacker makes a Challenging (+0) Ballistic Skill test. A dice result of 94 or higher indicates the weapon has jammed (see the sidebar on page 224). If he hits, he scores a hit for the initial degree of success plus an additional hit for every two additional degrees of success. The number of total hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits above to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack on page 226). If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action. This follows the standard rules for Two-Weapon Fighting on page 228.
+With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this action. If the character has such a weapon in each hand, both capable of semi-automatic fire, he can fire both with this action (see Two-Weapon Fighting on page 228). If he is wielding a Heavy weapon, it must be braced as normal.
+
+The attacker makes a Challenging (+0) Ballistic Skill test. A dice result of 94 or higher indicates the weapon has jammed (see the sidebar on page 224). If he hits, he scores a hit for the initial degree of success plus an additional hit for every two additional degrees of success. The number of total hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits above to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack on page 226).
+
+If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action. This follows the standard rules for Two-Weapon Fighting on page 228.
 
 ### Spray and Pray (DH2)
 
@@ -2075,7 +2211,9 @@ If the active character is lying or sitting on the ground, he can stand. If he i
 
 **Type:** Half Action<br>**Subtypes:** Attack, Melee or Ranged
 
-The active character makes either one melee attack by making an Ordinary (+10) Weapon Skill test or one ranged attack by making an Ordinary (+10) Ballistic Skill test. Success inflicts one hit on the target. For more information on making an attack, see page 226. If the attacking character is unarmed and engaged in melee, he can attempt to Grapple his opponent instead of inflicting damage (as per page 228). If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action (see the rules for Two-Weapon Fighting on page 228).
+The active character makes either one melee attack by making an Ordinary (+10) Weapon Skill test or one ranged attack by making an Ordinary (+10) Ballistic Skill test. Success inflicts one hit on the target. For more information on making an attack, see page 226. If the attacking character is unarmed and engaged in melee, he can attempt to Grapple his opponent instead of inflicting damage (as per page 228).
+
+If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action (see the rules for Two-Weapon Fighting on page 228).
 
 #### Stun (DH2)
 
@@ -2087,17 +2225,27 @@ If the active character is unarmed or armed with a melee weapon, he can strike t
 
 **Type:** Full Action<br>**Subtypes:** Attack, Ranged
 
-The active character unleashes a hail of firepower to force his opponents to take cover. This action requires a weapon capable of semi-automatic or fully automatic fire (see page 144, Rate of Fire). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 30° (if the weapon is fired in semiautomatic mode) or 45° arc (if full automatic firing is used) in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst actions) and expends the appropriate ammo. All targets within the kill zone must make a Difficult (–10) Pinning test or become Pinned as per page 230. If the attacker fired a Full Auto burst, the Pinning test is Hard (–20) instead. The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst actions. Instead the character makes a Hard (–20) Ballistic Skill test to see if his gunfire has hit anything. A roll of 94–100 on the test indicates the weapon has jammed (see Weapon Jams below). If the Ballistic Skill test succeeds, the GM assigns the hit to a random target within the kill zone, with every extra two degrees of success scoring an extra hit against another random victim. The number of hits scored cannot exceed the weapon’s semi-automatic or fully automatic rate of fire, and use Table 7–2: Multiple Hits on page 223 to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill test.
+The active character unleashes a hail of firepower to force his opponents to take cover. This action requires a weapon capable of semi-automatic or fully automatic fire (see page 144, Rate of Fire). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 30° (if the weapon is fired in semiautomatic mode) or 45° arc (if full automatic firing is used) in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst actions) and expends the appropriate ammo.
+
+All targets within the kill zone must make a Difficult (–10) Pinning test or become Pinned as per page 230. If the attacker fired a Full Auto burst, the Pinning test is Hard (–20) instead.
+
+The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst actions. Instead the character makes a Hard (–20) Ballistic Skill test to see if his gunfire has hit anything. A roll of 94–100 on the test indicates the weapon has jammed (see Weapon Jams below). If the Ballistic Skill test succeeds, the GM assigns the hit to a random target within the kill zone, with every extra two degrees of success scoring an extra hit against another random victim. The number of hits scored cannot exceed the weapon’s semi-automatic or fully automatic rate of fire, and use Table 7–2: Multiple Hits on page 223 to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill test.
 
 ### Weapon Jams (DH2)
 
-Weapons can jam through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96–100 on a Ranged attack indicates the weapon has jammed. This means the attack automatically misses, and the weapon cannot be fired until the jam is cleared. Clearing a jam is a Full Action that requires a Ballistic Skill test. If the character attempting to clear the jam succeeds on the test, then the jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If he fails on the test, the weapon is still jammed, though he can attempt to clear it again next round. Some weapons, such as plasma guns, grenades, and missiles, carry extra risks associated with jamming. For these weapons, refer to their descriptions and weapon special qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of jamming; this is described within the Semi-Auto Burst, Full Auto Burst, and Suppressing Fire actions.
+Weapons can jam through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96–100 on a Ranged attack indicates the weapon has jammed. This means the attack automatically misses, and the weapon cannot be fired until the jam is cleared. Clearing a jam is a Full Action that requires a Ballistic Skill test. If the character attempting to clear the jam succeeds on the test, then the jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If he fails on the test, the weapon is still jammed, though he can attempt to clear it again next round.
+
+Some weapons, such as plasma guns, grenades, and missiles, carry extra risks associated with jamming. For these weapons, refer to their descriptions and weapon special qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of jamming; this is described within the Semi-Auto Burst, Full Auto Burst, and Suppressing Fire actions.
 
 #### Swift Attack (DH2)
 
 **Type:** Half Action<br>**Subtypes:** Attack, Melee
 
-This action may only be taken if the attacker has the Swift Attack talent. With fury and precision, the attacker strikes his target multiple times in close combat. He must be armed with a melee weapon or be able to make unarmed attacks to take this action. If he is armed with two melee weapons, he can attack with both as per the rules for Two-Weapon Fighting (page 228). The attacker makes a Challenging (+0) Weapon Skill test. If he succeeds on the test, he inflicts one hit on his target with his melee weapon for the initial degree of success, plus one hit for every two additional degree of success. The number of hits scored cannot exceed the attacker’s Weapon Skill bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits on page 223 to determine the additional Hit Locations used after the first. If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action (see the rules for Two-Weapon Fighting on page 228).
+This action may only be taken if the attacker has the Swift Attack talent. With fury and precision, the attacker strikes his target multiple times in close combat. He must be armed with a melee weapon or be able to make unarmed attacks to take this action. If he is armed with two melee weapons, he can attack with both as per the rules for Two-Weapon Fighting (page 228).
+
+The attacker makes a Challenging (+0) Weapon Skill test. If he succeeds on the test, he inflicts one hit on his target with his melee weapon for the initial degree of success, plus one hit for every two additional degree of success. The number of hits scored cannot exceed the attacker’s Weapon Skill bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits on page 223 to determine the additional Hit Locations used after the first.
+
+If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action (see the rules for Two-Weapon Fighting on page 228).
 
 #### Tactical Advance (DH2)
 

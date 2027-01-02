@@ -3,7 +3,7 @@ title: "Predator Tank"
 slug: predator-tank
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -49,6 +49,10 @@ sources:
 
 ## Description
 
-The Predator is the main battle tank of the Adeptus Astartes, broadly based on the Rhino STC but featuring improved frontal armour and the capacity to mount sponson- and turretplaced heavy armament. The Predator is well-suited to either holding ground or acting as the spearhead of an armoured assault into heavily-defended enemy territory. The Predator is a design lauded for efficiency, durability, and versatility. The two classes of Predator found amongst most Codex Space Marine Chapters are the Destructor (equipped with a turret-mounted autocannon) and the Annhilator (featuring twin-linked lascannons in the turret). The Destructor pattern is perfect for the suppression of light vehicles or enemy infantry, whilst the Annhilator pattern is deadly to enemy armour. The firepower of both types can be increased by adding sponson-mounted lascannons or heavy bolters, ensuring that a Predator tank need never find itself without the correct weapon for the task at hand. The Predator’s chief role in many Chapters is fire support, and it is thus rarely fielded amongst the Deathwatch. In the Jericho Reach, some Kill-teams are assigned Predators in order to breach a particularly well-defended alien stronghold or to assist beleaguered forces of the Achilus Crusade.
+The Predator is the main battle tank of the Adeptus Astartes, broadly based on the Rhino STC but featuring improved frontal armour and the capacity to mount sponson- and turretplaced heavy armament. The Predator is well-suited to either holding ground or acting as the spearhead of an armoured assault into heavily-defended enemy territory.
+
+The Predator is a design lauded for efficiency, durability, and versatility. The two classes of Predator found amongst most Codex Space Marine Chapters are the Destructor (equipped with a turret-mounted autocannon) and the Annhilator (featuring twin-linked lascannons in the turret). The Destructor pattern is perfect for the suppression of light vehicles or enemy infantry, whilst the Annhilator pattern is deadly to enemy armour. The firepower of both types can be increased by adding sponson-mounted lascannons or heavy bolters, ensuring that a Predator tank need never find itself without the correct weapon for the task at hand.
+
+The Predator’s chief role in many Chapters is fire support, and it is thus rarely fielded amongst the Deathwatch. In the Jericho Reach, some Kill-teams are assigned Predators in order to breach a particularly well-defended alien stronghold or to assist beleaguered forces of the Achilus Crusade.
 
 _Source: DW Rites of Battle, p. 178_

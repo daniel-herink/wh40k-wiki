@@ -3,7 +3,7 @@ title: "Penal Colony"
 slug: penal-colony
 type: home-world
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [home-world, line-ow, line-dh2]
 sources:

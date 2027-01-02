@@ -3,7 +3,7 @@ title: "Brawler (OW)"
 slug: brawler-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, advanced, line-ow]
 sources:
@@ -55,7 +55,9 @@ _Source: OW Hammer of the Emperor, p. 55–58_
 
 –Trooper Hjalti of the Gautlend 81st Rifles
 
-Many squads seem to have amongst their ranks one individual who is significantly bigger, tougher, or more foul-tempered than any of the other members of the unit. Often he is the one that starts fights with rival groups when off duty. Sometimes, he is the one that breaks them up. He is invariably held in great esteem by his squad mates, not least because he is capable banging heads together should the need arise. But aside from his effect on morale while away from the field of battle, the brawler has a significant role to play when the las bolts and shoota rounds are flying thickest. The brawler is the individual who is invariably tasked with leading the charge against the enemy and of engaging the largest, most unpleasant foe he can. In the warzones of the Spinward Front this often means duking it out with the meanest Orks of Waaagh! Grimtoof and so any brawler who has survived even one such encounter is likely to be a giant amongst men and to have very little capacity to feel pain or to accept when he is beaten. These Ork-like qualities serve the units fighting on the Spinward Front well, and so many have amongst their ranks individuals who could be considered brawlers by dint of surviving such conflicts through savage force of arms.
+Many squads seem to have amongst their ranks one individual who is significantly bigger, tougher, or more foul-tempered than any of the other members of the unit. Often he is the one that starts fights with rival groups when off duty. Sometimes, he is the one that breaks them up. He is invariably held in great esteem by his squad mates, not least because he is capable banging heads together should the need arise. But aside from his effect on morale while away from the field of battle, the brawler has a significant role to play when the las bolts and shoota rounds are flying thickest.
+
+The brawler is the individual who is invariably tasked with leading the charge against the enemy and of engaging the largest, most unpleasant foe he can. In the warzones of the Spinward Front this often means duking it out with the meanest Orks of Waaagh! Grimtoof and so any brawler who has survived even one such encounter is likely to be a giant amongst men and to have very little capacity to feel pain or to accept when he is beaten. These Ork-like qualities serve the units fighting on the Spinward Front well, and so many have amongst their ranks individuals who could be considered brawlers by dint of surviving such conflicts through savage force of arms.
 
 Some regiments make specific use of troopers who prove to be especially gifted at melee combat with additional training and equipment and designate them as close combat specialists. In battle, such warriors might perform as line troopers for most of the time, but step to the fore when the time comes to fix bayonets and engage the enemy in the bloody maelstrom of hand-to-hand combat.
 

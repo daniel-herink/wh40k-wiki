@@ -3,7 +3,7 @@ title: "Greel"
 slug: greel
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -47,6 +47,16 @@ _Source: DH1 Disciples of the Dark Gods, p. 227_
 
 ### Greel, the Head Mourner
 
-An immensely tall man, swathed in a black cloak and robes, with a sallow face and sunken eyes, around which are tattooed rivers of black tears flowing across his cheeks. He looks every inch a spectre of death. Greel is the head of the Sorrowful Guild, the pseudoreligious order that maintains the House of Dust and Ash, and the only one of its number who is prepared to speak readily to those attending the auction. Greel is not only the defacto governor of the island, but also the appointed representative of the Haarlock estate. He is dismissive of any talk of missing visitors or Administratum staff, and he will be singularly unhelpful in general, preferring to answer questions in riddles and portentous statements, if he chooses to answer at all. The Mourners of the Sorrowful Guild number around a hundred individuals. They are silent, grim, and pallid figures who move about the Crematoria soundlessly and shrouded in black, so very like the shades they clearly seek to imitate. The Mourners can often be found conducting inscrutable rituals to grieve for and tend the dead. Behind this passive façade, however, they are as fanatical as any raving cultist. They are aided in their task by a number of ashen grey and embalmed looking servitors, including several combat and gun models who guard the Crematoria’s gates and forbidden areas, and a phalanx of servo-skulls and dead-eyed cherubim. Greel and his followers have kept faith with the Haarlock clan—the secret masters of the House of Dust and Ash—over the long centuries, and he and his guild are more than willing to die to see Haarlock’s will done. Important Note: Greel wears a black iron amulet in the shape of a sunburst around his neck as a symbol of his office. This amulet is a key that opens the door in the side of Haarlock’s vault, and is one of the only means of escape. Profiles for Greel and the Mourners can be found on page 226.
+An immensely tall man, swathed in a black cloak and robes, with a sallow face and sunken eyes, around which are tattooed rivers of black tears flowing across his cheeks. He looks every inch a spectre of death.
+
+Greel is the head of the Sorrowful Guild, the pseudoreligious order that maintains the House of Dust and Ash, and the only one of its number who is prepared to speak readily to those attending the auction. Greel is not only the defacto governor of the island, but also the appointed representative of the Haarlock estate. He is dismissive of any talk of missing visitors or Administratum staff, and he will be singularly unhelpful in general, preferring to answer questions in riddles and portentous statements, if he chooses to answer at all.
+
+The Mourners of the Sorrowful Guild number around a hundred individuals. They are silent, grim, and pallid figures who move about the Crematoria soundlessly and shrouded in black, so very like the shades they clearly seek to imitate. The Mourners can often be found conducting inscrutable rituals to grieve for and tend the dead. Behind this passive façade, however, they are as fanatical as any raving cultist. They are aided in their task by a number of ashen grey and embalmed looking servitors, including several combat and gun models who guard the Crematoria’s gates and forbidden areas, and a phalanx of servo-skulls and dead-eyed cherubim.
+
+Greel and his followers have kept faith with the Haarlock clan—the secret masters of the House of Dust and Ash—over the long centuries, and he and his guild are more than willing to die to see Haarlock’s will done.
+
+Important Note: Greel wears a black iron amulet in the shape of a sunburst around his neck as a symbol of his office. This amulet is a key that opens the door in the side of Haarlock’s vault, and is one of the only means of escape.
+
+Profiles for Greel and the Mourners can be found on page 226.
 
 _Source: DH1 Disciples of the Dark Gods, p. 227, 218_

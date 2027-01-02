@@ -3,7 +3,7 @@ title: "Shearing Light"
 slug: shearing-light
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, eldar-void-dreamer, line-rt]
 sources:
@@ -31,7 +31,11 @@ Discipline: [Eldar Void Dreamer](../psychic-disciplines/eldar-void-dreamer.md)
 
 ### Rogue Trader
 
-The psyker focuses on his desire to break through his enemies’ defences and rips a crimson shaft of energy from the Immaterium. This weapon slices through unnatural protection granted by the Warp as easily as through mortal flesh, allowing the Void Dreamer to combat the monsters lurking in the aether. If the psyker succeeds on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), he calls a weapon with the following profile into being: Carmine Lance of Khaine (Melee; 1d10 + X E, Pen X; Tearing) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Tearing), where X equals the psyker’s Psy Rating when he calls it forth. This weapon ignores bonuses to Armour or Toughness and other defences granted by psychic abilities or the Daemonic Trait. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
+The psyker focuses on his desire to break through his enemies’ defences and rips a crimson shaft of energy from the Immaterium. This weapon slices through unnatural protection granted by the Warp as easily as through mortal flesh, allowing the Void Dreamer to combat the monsters lurking in the aether.
+
+If the psyker succeeds on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), he calls a weapon with the following profile into being: Carmine Lance of Khaine (Melee; 1d10 + X E, Pen X; Tearing) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Tearing), where X equals the psyker’s Psy Rating when he calls it forth.
+
+This weapon ignores bonuses to Armour or Toughness and other defences granted by psychic abilities or the Daemonic Trait. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
 
 _Source: RT The Navis Primer, p. 130_
 

@@ -3,7 +3,7 @@ title: "Ptera-Beast"
 slug: ptera-beast
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -44,7 +44,9 @@ _Source: RT Stars of Inequity, p. 37_
 
 ## Description
 
-Flying creatures of significant size are extremely rare, and most exceptions to this rule rely on exploiting conditions specific to the home world of their species. The requirements for flight become increasingly harsh for creatures of great size, and most species cannot harness the necessary power for them. This tends to mean that those larger life forms which do achieve flight are particularly memorable and impressive sights. Many such species draw on resources beyond mere muscle power and wingspan, including lighter-than-air gas sacs, a feverish metabolism, able to generate thermal updrafts from body heat, and even stranger tools. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
+Flying creatures of significant size are extremely rare, and most exceptions to this rule rely on exploiting conditions specific to the home world of their species. The requirements for flight become increasingly harsh for creatures of great size, and most species cannot harness the necessary power for them. This tends to mean that those larger life forms which do achieve flight are particularly memorable and impressive sights. Many such species draw on resources beyond mere muscle power and wingspan, including lighter-than-air gas sacs, a feverish metabolism, able to generate thermal updrafts from body heat, and even stranger tools.
+
+The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 - Aerial Impossibility: While a flyer approaching the size of a grown man is impressive and even awe-inspiring, this species sits on the boundary between ludicrous and terrifying. Although it clearly flies, the vast size and clearly evident mass lifted in the process indicates, to rational observers, that it should not be able to do so. Increase the creature’s Size to Enormous or Massive, and increase its Strength and Toughness by between 15 and 25 each. The creature also gains between 8 and 14 Wounds. Species particularly inclined towards defying the laws of aerodynamics sometimes have the Natural Armour trait, gaining up to 5 APs on all locations.
 - Doom Diver: The hunting tactics of this species revolve around rapid assault from incredible heights. The creature can attempt to Charge an enemy that is up to 50 metres x Agility Bonus, as long as it is at least half that distance above the target. When making such a diving Charge, the creature gains the Berserk Charge Talent and the Brutal Charge Trait. If it dives more than 100 metres, the bonuses from the Berserk Charge Talent and Brutal Charge Trait are doubled, providing a total of +30 Weapon Skill and +6 Damage for the Charge attack.

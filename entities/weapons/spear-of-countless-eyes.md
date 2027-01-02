@@ -3,7 +3,7 @@ title: "Spear of Countless Eyes"
 slug: spear-of-countless-eyes
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,7 +29,9 @@ _Source: DH1 The Radical's Handbook, p. 184 (described under “The Spear of Cou
 
 ## Special rules
 
-The Spear of Countless Eyes contains a Warp Predator (WP 26) with the Hungering and Instinct of the Beast (see below) attributes. Instinct of the Beast: The wielder of The Spear of Countless Eyes gains the Heightened Senses (Sight) talent, in addition to the Dark Sight and Unnatural Senses (15m) Traits.
+The Spear of Countless Eyes contains a Warp Predator (WP 26) with the Hungering and Instinct of the Beast (see below) attributes.
+
+Instinct of the Beast: The wielder of The Spear of Countless Eyes gains the Heightened Senses (Sight) talent, in addition to the Dark Sight and Unnatural Senses (15m) Traits.
 
 _Source: DH1 The Radical's Handbook, p. 184_
 

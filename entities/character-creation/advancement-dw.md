@@ -3,7 +3,7 @@ title: "Advancement (DW)"
 slug: advancement-dw
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, character-creation, line-dw]
 sources:
@@ -21,7 +21,11 @@ sources:
 
 ## Specialities
 
-The Space Marines are the finest warriors of the Imperium of Man, mighty defenders of the Emperor’s domain who routinely face horrific threats to the galaxy. From amongst their august number, you have been chosen for a great honour, and have been seconded to the Deathwatch—an elite force of alien-hunters working handin-hand with the Holy Inquisition. Not all Space Marines serve in the Deathwatch in the same way. Sometimes, a Watch Captain has a need for a Battle-Brother skilled in operating heavy weapons—a Deathwatch Devastator Marine—to suppress Tyranid hordes, or he might require a Deathwatch Apothecary to recover precious samples of alien DNA from a long-forgotten stasis tomb. The psychic talents of a Deathwatch Librarian or the special communion with the machine spirits possessed by a Techmarine are also invaluable tools for the difficult and special nature of the Deathwatch’s missions in the Jericho Reach. Your Speciality represents your character’s aptitude and potential—effectively, your role within the Deathwatch Kill-team. It defines your particular gifts and how you will continue to develop. Your Speciality will define the new abilities you can learn and the areas of responsibility you have within your Kill-team. Part of the fun of Deathwatch is deciding exactly how your character develops within your Speciality—there are many choices available, and no one “right” way of progressing.
+The Space Marines are the finest warriors of the Imperium of Man, mighty defenders of the Emperor’s domain who routinely face horrific threats to the galaxy. From amongst their august number, you have been chosen for a great honour, and have been seconded to the Deathwatch—an elite force of alien-hunters working handin-hand with the Holy Inquisition.
+
+Not all Space Marines serve in the Deathwatch in the same way. Sometimes, a Watch Captain has a need for a Battle-Brother skilled in operating heavy weapons—a Deathwatch Devastator Marine—to suppress Tyranid hordes, or he might require a Deathwatch Apothecary to recover precious samples of alien DNA from a long-forgotten stasis tomb. The psychic talents of a Deathwatch Librarian or the special communion with the machine spirits possessed by a Techmarine are also invaluable tools for the difficult and special nature of the Deathwatch’s missions in the Jericho Reach.
+
+Your Speciality represents your character’s aptitude and potential—effectively, your role within the Deathwatch Kill-team. It defines your particular gifts and how you will continue to develop. Your Speciality will define the new abilities you can learn and the areas of responsibility you have within your Kill-team. Part of the fun of Deathwatch is deciding exactly how your character develops within your Speciality—there are many choices available, and no one “right” way of progressing.
 
 ### Getting Started
 
@@ -43,22 +47,30 @@ _Source: DW Core Rulebook, p. 57_
 
 ## Character Advancements
 
-As you adventure through the 41st Millennium, your character will have plenty of opportunities to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make him unique. There are three types of improvements that you can select for your character:
+As you adventure through the 41st Millennium, your character will have plenty of opportunities to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make him unique.
+
+There are three types of improvements that you can select for your character:
 
 - **Characteristic Advance:** Increases your raw abilities.
 - **Rank Increase:** Opens new training opportunities.
-- **Skill or Talent Advance:** Learn new Skills or Talents, or improve an existing Skill or Talent. In addition to the advances listed for the Ranks in your Speciality, sometimes your GM will allow you to purchase an Elite Advance. See page 59 for more on this.
+- **Skill or Talent Advance:** Learn new Skills or Talents, or improve an existing Skill or Talent.
+
+  In addition to the advances listed for the Ranks in your Speciality, sometimes your GM will allow you to purchase an Elite Advance. See page 59 for more on this.
 
 ### Characteristic Advances
 
-A Characteristic Advance is an increase to your character’s raw abilities. When you buy a Characteristic Advance, you add +5 to the Characteristic on your character sheet. Characteristic Advances are divided into four progression levels. These are as follows:
+A Characteristic Advance is an increase to your character’s raw abilities. When you buy a Characteristic Advance, you add +5 to the Characteristic on your character sheet.
+
+Characteristic Advances are divided into four progression levels. These are as follows:
 
 - **Simple:** A small fulfilment of your potential.
 - **Intermediate:** A significant improvement to your capabilities.
 - **Trained:** Active, focused effort upon improving your prowess.
 - **Expert:** The limit of your natural capabilities.
 
-As you set about increasing a Characteristic, you must progress through each of the progression levels in turn, starting at Simple and ending at Expert. The costs for these increases for each Speciality are listed in the relevant Speciality section in a table, which looks like this:
+As you set about increasing a Characteristic, you must progress through each of the progression levels in turn, starting at Simple and ending at Expert.
+
+The costs for these increases for each Speciality are listed in the relevant Speciality section in a table, which looks like this:
 
 | Characteristic | Simple | Intermediate | Trained | Expert |
 |---|---|---|---|---|
@@ -72,7 +84,13 @@ The costs for Characteristic Advances are cumulative. Thus, you could not just p
 
 ### Ranks
 
-Your Rank is a general measure of your experience and capabilities. It represents the progression of your character’s abilities as he grows in status and prowess. Your Rank is determined by the total amount of Experience Points your character has spent. The Advancement Scheme for each Rank has a combination of Skills and Talents that you may purchase with xp. You may buy Advances from any Rank Advancement Scheme you currently hold or have previously held. As your Rank rises, you have access to more and more Advancement Schemes, and therefore, you have more options on how to customise your character. As with Characteristic Advances, it is easy to gain Ranks to start with, but it becomes progressively harder throughout the life of your character.
+Your Rank is a general measure of your experience and capabilities. It represents the progression of your character’s abilities as he grows in status and prowess. Your Rank is determined by the total amount of Experience Points your character has spent. The Advancement Scheme for each Rank has a combination of Skills and Talents that you may purchase with xp.
+
+You may buy Advances from any Rank Advancement Scheme you currently hold or have previously held.
+
+As your Rank rises, you have access to more and more Advancement Schemes, and therefore, you have more options on how to customise your character.
+
+As with Characteristic Advances, it is easy to gain Ranks to start with, but it becomes progressively harder throughout the life of your character.
 
 ### Gaining Ranks
 
@@ -99,7 +117,11 @@ There are a number of Skills and Talents that are appropriate only for specific 
 
 ### Skill and Talent Advances
 
-A Skill Advance teaches you a new Skill or improves an existing Skill to make it more effective. A Talent Advance gives you a knack or aptitude for something. Depending on your Speciality, some Skills and Talents are easier to learn than others. A Scholarly Librarian, for example, would have to spend far fewer Experience Points to learn a [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill than a Deathwatch Devastator Marine would. The wide range of Skills and Talents allows you to customise your character as you wish. Note that Deathwatch characters may select from four different sources. A Deathwatch Space Marine may choose advances for his appropriate Rank from his home Chapter Advances, Deathwatch Advances, General Space Marine Advances, and the advances for his Speciality. There is no Rank requirement for selecting advances from the Chapter Advances lists.
+A Skill Advance teaches you a new Skill or improves an existing Skill to make it more effective. A Talent Advance gives you a knack or aptitude for something.
+
+Depending on your Speciality, some Skills and Talents are easier to learn than others. A Scholarly Librarian, for example, would have to spend far fewer Experience Points to learn a [Forbidden Lore](../skills/forbidden-lore-skill.md) Skill than a Deathwatch Devastator Marine would. The wide range of Skills and Talents allows you to customise your character as you wish.
+
+Note that Deathwatch characters may select from four different sources. A Deathwatch Space Marine may choose advances for his appropriate Rank from his home Chapter Advances, Deathwatch Advances, General Space Marine Advances, and the advances for his Speciality. There is no Rank requirement for selecting advances from the Chapter Advances lists.
 
 ### Prerequisites
 
@@ -115,11 +137,15 @@ Buying an Advance is simple. Once you have had a good look at your Advancement S
 - Apply any changes to Characteristics, Skills, Talents, or Traits from the Advance.
 - Finally, add the newly spent xp to your spent xp total on your character sheet.
 
-As you undertake missions, you will earn more Experience Points as a reward for good roleplaying, completing mission objectives, and for coming up with clever ideas. These rewards allow you to buy further Advances for your character. Certain Talent Advances have a multiplier listed after their name (x2, x3, etc.). Advances with a multiplier may be purchased multiple times at that Rank, up to a maximum number of times equal to the multiplier. However, this rule does not apply to Advances that are Traits. Instead, the multiplier for a Trait that is also an Advance is usually an indication that the Trait is an Unnatural Characteristic (see page 136 for details).
+As you undertake missions, you will earn more Experience Points as a reward for good roleplaying, completing mission objectives, and for coming up with clever ideas. These rewards allow you to buy further Advances for your character.
+
+Certain Talent Advances have a multiplier listed after their name (x2, x3, etc.). Advances with a multiplier may be purchased multiple times at that Rank, up to a maximum number of times equal to the multiplier. However, this rule does not apply to Advances that are Traits. Instead, the multiplier for a Trait that is also an Advance is usually an indication that the Trait is an Unnatural Characteristic (see page 136 for details).
 
 ### Deciding How to Advance Your Character
 
-Figuring out which Advances you should take can be a little daunting at first. Whilst Characteristic Advances are expensive, they do have wide-ranging effects on your character’s ability. Meanwhile, Skills and Talents are relatively cheap and open a lot of new opportunities. You will need to decide if you want to focus on improving your core abilities, to concentrate on gaining Skills and Talents, or forge a compromise between the two tactics. You can expect to gain around 750 xp with each session of play, provided you are reasonably successful and roleplay well. When planning your Advances, you might find it handy to use that amount as a measure of how long it will take you to gain a certain improvement. For example, a Trained +5 Weapon Skill Advancement that costs 1,000 xp will take roughly two sessions to gain. Meanwhile, a new Talent costing 500 xp could be gained after only a single session of play. If you get stuck, or simply aren’t sure which choice would be a better Advance for your character, ask your GM to help you out.
+Figuring out which Advances you should take can be a little daunting at first. Whilst Characteristic Advances are expensive, they do have wide-ranging effects on your character’s ability. Meanwhile, Skills and Talents are relatively cheap and open a lot of new opportunities. You will need to decide if you want to focus on improving your core abilities, to concentrate on gaining Skills and Talents, or forge a compromise between the two tactics.
+
+You can expect to gain around 750 xp with each session of play, provided you are reasonably successful and roleplay well. When planning your Advances, you might find it handy to use that amount as a measure of how long it will take you to gain a certain improvement. For example, a Trained +5 Weapon Skill Advancement that costs 1,000 xp will take roughly two sessions to gain. Meanwhile, a new Talent costing 500 xp could be gained after only a single session of play. If you get stuck, or simply aren’t sure which choice would be a better Advance for your character, ask your GM to help you out.
 
 ### Elite Advances
 
@@ -129,7 +155,9 @@ Your character is broadly described by his Speciality. However, the Advancements
 - In-character explanation for how you gained the Advance (e.g., “Our Ordo Xenos guide taught me some secret knowledge as repayment for saving his life.”)
 - An offer of how many Experience Points you are willing to pay to gain the Advance (e.g., “I will happily pay 800 xp to learn the [Lore: Forbidden](../skills/forbidden-lore-skill.md) (Mutants) Skill.”)
 
-Your GM may decide not to grant you the Elite Advance, or may demand a higher Experience Point cost than you have suggested. In these cases, gracious acceptance of the GM’s decree is the best course. Your GM may also rule that you need to pass a series of tests in order to successfully learn the requested Skill or Talent. This will usually tie into your explanation for how you gained the Advance (e.g., “Make a [Charm](../skills/charm-skill.md) Test to convince the Ordo Xenos agent to teach you his secret techniques.”). The quest for an Elite Advance can be an adventure in and of itself. Sometimes, your GM will offer you an opportunity to take an Elite Advance as part of the reward for completing an adventure. For example, you may have encountered an influential Inquisitor whilst on a mission. Having protected the Inquisitor from various threats during the mission, your GM may offer you the chance to purchase Peer (Inquisition). Sometimes, these Elite Advances will come with additional side effects, such as Corruption or Insanity Points. Think carefully before accepting such an offer!
+Your GM may decide not to grant you the Elite Advance, or may demand a higher Experience Point cost than you have suggested. In these cases, gracious acceptance of the GM’s decree is the best course. Your GM may also rule that you need to pass a series of tests in order to successfully learn the requested Skill or Talent. This will usually tie into your explanation for how you gained the Advance (e.g., “Make a [Charm](../skills/charm-skill.md) Test to convince the Ordo Xenos agent to teach you his secret techniques.”). The quest for an Elite Advance can be an adventure in and of itself.
+
+Sometimes, your GM will offer you an opportunity to take an Elite Advance as part of the reward for completing an adventure. For example, you may have encountered an influential Inquisitor whilst on a mission. Having protected the Inquisitor from various threats during the mission, your GM may offer you the chance to purchase Peer (Inquisition). Sometimes, these Elite Advances will come with additional side effects, such as Corruption or Insanity Points. Think carefully before accepting such an offer!
 
 ### Creating Your Own Specialities
 
@@ -137,7 +165,9 @@ Whilst the Specialities detailed here are purposely broad in scope, once you’v
 
 ### Completing All the Ranks
 
-Through a combination of skill, audacity, daring, and sheer luck, your character may survive the manifold horrors of the 41st Millennium long enough to progress to the top Rank within his Speciality. In game terms, the character who has attained the top Rank of his Speciality is considered to have completed his initial service in the Deathwatch. The character has now passed beyond the scope of Deathwatch and has entered into the realms of other Warhammer 40,000 roleplaying games. At those rarefied heights, little can stand against such powerful characters. Some may lead massive crusades to conquer worlds for the Imperium or may direct the actions of hundreds of his Battle-Brothers. Others might become a legend that is celebrated in his home Chapter for millennia. There are many options, only limited by your imagination.
+Through a combination of skill, audacity, daring, and sheer luck, your character may survive the manifold horrors of the 41st Millennium long enough to progress to the top Rank within his Speciality. In game terms, the character who has attained the top Rank of his Speciality is considered to have completed his initial service in the Deathwatch. The character has now passed beyond the scope of Deathwatch and has entered into the realms of other Warhammer 40,000 roleplaying games.
+
+At those rarefied heights, little can stand against such powerful characters. Some may lead massive crusades to conquer worlds for the Imperium or may direct the actions of hundreds of his Battle-Brothers. Others might become a legend that is celebrated in his home Chapter for millennia. There are many options, only limited by your imagination.
 
 ### Duplicated Skills and Talents
 

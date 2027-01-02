@@ -3,7 +3,7 @@ title: "Blight-Master Ussax"
 slug: blight-master-ussax
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, chaos-space-marines, line-dw]
 sources:
@@ -54,7 +54,9 @@ _Source: DW First Founding, p. 86_
 
 ## Description
 
-Ussax is a veteran of the Death Guard Traitor Legion, and known as one of the Daemon Primarch Mortarion’s inner circle of sorcerers. He is well known to the Ordo Malleus and to the Grey Knights, having been responsible for countless millions of deaths throughout the millennia. Ussax is held to be one of the most darkly gifted concoctors of blights, afflictions and plagues serving the Death Guard, and his recent appearance in the warzones of the Jericho Reach, attended by a cadre of Plague Marines, is a cause for much concern amongst those with knowledge of what he is capable of. According to recent findings presented to the Chamber of Vigilance, Blight-master Ussax has been present in the Reach for around three years, travelling from one warzone to the next. At each battlefield, he gathers up a grim and unspeakable harvest from the dead and the dying, before returning to some as yet undiscovered fastness to concoct his latest ague. This he then unleashes upon the next battlefield he attends, once more harvesting the bodies of the victims. Thus, so it is feared, the Blight-master is in some blasphemous manner refining his plagues, using he raging conflicts of the Jericho Reach as some vile breeding ground.
+Ussax is a veteran of the Death Guard Traitor Legion, and known as one of the Daemon Primarch Mortarion’s inner circle of sorcerers. He is well known to the Ordo Malleus and to the Grey Knights, having been responsible for countless millions of deaths throughout the millennia. Ussax is held to be one of the most darkly gifted concoctors of blights, afflictions and plagues serving the Death Guard, and his recent appearance in the warzones of the Jericho Reach, attended by a cadre of Plague Marines, is a cause for much concern amongst those with knowledge of what he is capable of.
+
+According to recent findings presented to the Chamber of Vigilance, Blight-master Ussax has been present in the Reach for around three years, travelling from one warzone to the next. At each battlefield, he gathers up a grim and unspeakable harvest from the dead and the dying, before returning to some as yet undiscovered fastness to concoct his latest ague. This he then unleashes upon the next battlefield he attends, once more harvesting the bodies of the victims. Thus, so it is feared, the Blight-master is in some blasphemous manner refining his plagues, using he raging conflicts of the Jericho Reach as some vile breeding ground.
 
 ### Nurgle's Rot
 
@@ -62,7 +64,11 @@ Ussax is a veteran of the Death Guard Traitor Legion, and known as one of the Da
 |---|---|---|---|
 | Half Action | No | 5 metres + Psy Rating radius | Yes |
 
-The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby. The infectious gift of Nurgle is cast outwards to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating damage, with the [Toxic](../qualities/toxic-quality.md) (1d10) quality. The damage from this power ignores Armour unless it is environmentally sealed. While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This effect is in addition to any normal [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw).
+The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby.
+
+The infectious gift of Nurgle is cast outwards to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating damage, with the [Toxic](../qualities/toxic-quality.md) (1d10) quality. The damage from this power ignores Armour unless it is environmentally sealed.
+
+While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This effect is in addition to any normal [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw).
 
 Power page: [Nurgle's Rot](../psychic-powers/nurgles-rot.md)
 

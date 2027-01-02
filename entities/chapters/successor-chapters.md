@@ -3,7 +3,7 @@ title: "Successor Chapters"
 slug: successor-chapters
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -41,7 +41,9 @@ Successor Chapters with a page of their own: [Crimson Fists](crimson-fists.md), 
 
 ## Creating a Successor Chapter Character
 
-The first step in creating a character drawn from one of the Successor Chapters described in this section is to identify which of the Progenitor Legions his Chapter was sired by. The Successors described here all sired from one of the Ultramarines, Blood Angels, Dark Angels or Imperial Fists, and so Successor Chapter characters proceed from that basis. In terms of the rules, the character is counted as a member of his Progenitor Chapter, such as Abilities, Psychic Powers, Curse of the Primarch and the like. For example, a character from the Angels of Absolution, a Successor Chapter of the Dark Angels, uses all of the same rules as a Dark Angels character. However, most people choose to play a Successor Chapter because there is something about its nature or history that appeals. Some have exceptions to the usual rules and specific guidance on getting the most out of roleplaying such a Battle-Brother. Such exceptions are described in the following entries. At this point, some players will be asking why their favourite Successor Chapter isn’t listed here. In such cases, there are several options. The simplest is to pick the Successor that is presented and that most closely resembles the Chapter the player wanted to use. In most cases, the Successors described here have been chosen because they have something interesting or unusual that provides a rich roleplaying experience. Plenty more exist in name only, never having been explored in the vast canon of WARHAMMER 40,000 lore, and so players are free to invent whatever details they desire. Another option is to simply count the Successor as its Progenitor— after all, many Successors do not diverge from the Progenitor’s character and traditions at all. For players and GMs who really like to get creative, the Creating Your Own Chapter Section on page 14 provides a detailed system for inventing your own Space Marine Chapter.
+The first step in creating a character drawn from one of the Successor Chapters described in this section is to identify which of the Progenitor Legions his Chapter was sired by. The Successors described here all sired from one of the Ultramarines, Blood Angels, Dark Angels or Imperial Fists, and so Successor Chapter characters proceed from that basis. In terms of the rules, the character is counted as a member of his Progenitor Chapter, such as Abilities, Psychic Powers, Curse of the Primarch and the like. For example, a character from the Angels of Absolution, a Successor Chapter of the Dark Angels, uses all of the same rules as a Dark Angels character. However, most people choose to play a Successor Chapter because there is something about its nature or history that appeals. Some have exceptions to the usual rules and specific guidance on getting the most out of roleplaying such a Battle-Brother. Such exceptions are described in the following entries.
+
+At this point, some players will be asking why their favourite Successor Chapter isn’t listed here. In such cases, there are several options. The simplest is to pick the Successor that is presented and that most closely resembles the Chapter the player wanted to use. In most cases, the Successors described here have been chosen because they have something interesting or unusual that provides a rich roleplaying experience. Plenty more exist in name only, never having been explored in the vast canon of WARHAMMER 40,000 lore, and so players are free to invent whatever details they desire. Another option is to simply count the Successor as its Progenitor— after all, many Successors do not diverge from the Progenitor’s character and traditions at all. For players and GMs who really like to get creative, the Creating Your Own Chapter Section on page 14 provides a detailed system for inventing your own Space Marine Chapter.
 
 _Source: DW Rites of Battle, p. 53_
 
@@ -203,7 +205,9 @@ Base rules: [Imperial Fists](imperial-fists.md).
 
 ### Hammers of Dorn
 
-Hammer of Dorn characters are created according to the rules given in the DEATHWATCH Rulebook, and those presented for Imperial Fists on page 48. In addition, the following points apply. Rivals and Enemies: The Hammers of Dorn look for rivals amongst both friends and foe. Characters from the Hammers of Dorn Chapter begin the game with the Rivals Talent in regards to Ultramarines, and the Hatred Talent regards to Word Bearers Traitor Legionnaires.
+Hammer of Dorn characters are created according to the rules given in the DEATHWATCH Rulebook, and those presented for Imperial Fists on page 48. In addition, the following points apply.
+
+Rivals and Enemies: The Hammers of Dorn look for rivals amongst both friends and foe. Characters from the Hammers of Dorn Chapter begin the game with the Rivals Talent in regards to Ultramarines, and the Hatred Talent regards to Word Bearers Traitor Legionnaires.
 
 _Source: DW Rites of Battle, p. 69_
 

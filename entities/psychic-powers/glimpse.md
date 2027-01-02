@@ -3,7 +3,7 @@ title: "Glimpse"
 slug: glimpse
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [psychic-power, divination, line-dh1, line-bc]
 sources:
@@ -38,7 +38,9 @@ _Source: DH1 Core Rulebook, p. 173_
 
 ### Black Crusade
 
-The psyker reaches into the warp to grasp a single moment from the possible futures arrayed before him—a moment in which he succeeds at a particular task— and the trials and travails that could prevent that moment coming to pass. Unscrupulous psykers have frequently used this technique to perform all manner of illicit tasks, their uncanny proficiency in a vast range of tasks due as much to prophetic talent as to any mundane skill. The psyker gains a bonus equal to five times his Psy Rating on the first non-Evasion Skill Test he performs before the end of his next turn.
+The psyker reaches into the warp to grasp a single moment from the possible futures arrayed before him—a moment in which he succeeds at a particular task— and the trials and travails that could prevent that moment coming to pass. Unscrupulous psykers have frequently used this technique to perform all manner of illicit tasks, their uncanny proficiency in a vast range of tasks due as much to prophetic talent as to any mundane skill.
+
+The psyker gains a bonus equal to five times his Psy Rating on the first non-Evasion Skill Test he performs before the end of his next turn.
 
 Also known as: Moment of Insight, Witch’s Ruse, Outcome Thief.
 

@@ -3,7 +3,7 @@ title: "Magos Vyakai"
 slug: magos-vyakai
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -52,6 +52,8 @@ _Source: DW Core Rulebook, p. 392_
 
 ## Description
 
-A Magos Biologis of great standing and repute among his fellows in the Adeptus Mechanicus, Vyakai was caught on Tantalus at the time of the Tyranid attack and has used the opportunity to record vital data about the nature of Hive Splinter Dagon and its myriad horrors. His shuttle was brought down over Pyroclast-Gamma-9 while attempting to escape, and he has sought shelter and awaits retrieval by the Deathwatch. Unfortunately things have not gone according to plan and he has been badly injured and suffered extensive cranial damage in battle with a Hormagaunt not long after his last communication with the Deathwatch. Now his half-machine body’s self-repair systems are struggling to keep his wounded brain alive, and its Machine Spirit is methodically fulfilling its last ordered task, to seek refuge and defend itself. See page 381 for details concerning how to communicate with the Magos.
+A Magos Biologis of great standing and repute among his fellows in the Adeptus Mechanicus, Vyakai was caught on Tantalus at the time of the Tyranid attack and has used the opportunity to record vital data about the nature of Hive Splinter Dagon and its myriad horrors. His shuttle was brought down over Pyroclast-Gamma-9 while attempting to escape, and he has sought shelter and awaits retrieval by the Deathwatch. Unfortunately things have not gone according to plan and he has been badly injured and suffered extensive cranial damage in battle with a Hormagaunt not long after his last communication with the Deathwatch. Now his half-machine body’s self-repair systems are struggling to keep his wounded brain alive, and its Machine Spirit is methodically fulfilling its last ordered task, to seek refuge and defend itself.
+
+See page 381 for details concerning how to communicate with the Magos.
 
 _Source: DW Core Rulebook, p. 392_

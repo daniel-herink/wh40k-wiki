@@ -3,7 +3,7 @@ title: "Exploratory Drone"
 slug: exploratory-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -50,6 +50,10 @@ _Source: DW Ark of Lost Souls, p. 124_
 
 ## Description
 
-Though a culture that promotes the sacrifices of the individual for the good of the community, the Tau are few in number and pragmatic in their devotions, seeing no benefit in the expenditure of lives without commensurate gain. As a result, many dangerous or menial tasks are given to drones, limited artificial intellects capable of performing simple tasks alone, or more complex tasks when networked or at the direction of a living overseer. A derivative of the DX-4 Technical Drone, the DX- 11 Exploratory Drone was developed in response to the first encounter with Mortis Thule, alongside the XV-46 Vanguard Battlesuit, and intended to aid those suits in their further forays into Space Hulks. Fitted with limited armament and an array of sensory and high-powered communications equipment, these drones are typically sent off to roam an area autonomously, searching for anything of interest while an operator views their findings and makes command decisions. If threatened, an Exploratory Drone is programmed to conceal itself, transmit an alert, and await instructions, reserving its limited firepower only for moments of absolute necessity or when operating in direct support or defence of its operator. Exploratory Drones typically operate as individual units, regrouping into small squadrons only when instructed, typically during search-and-destroy operations. Their potent sensors and communications, along with their powerful anti-grav motors, allow them to identify, report, and respond quickly to developing situations when properly directed.
+Though a culture that promotes the sacrifices of the individual for the good of the community, the Tau are few in number and pragmatic in their devotions, seeing no benefit in the expenditure of lives without commensurate gain. As a result, many dangerous or menial tasks are given to drones, limited artificial intellects capable of performing simple tasks alone, or more complex tasks when networked or at the direction of a living overseer.
+
+A derivative of the DX-4 Technical Drone, the DX- 11 Exploratory Drone was developed in response to the first encounter with Mortis Thule, alongside the XV-46 Vanguard Battlesuit, and intended to aid those suits in their further forays into Space Hulks. Fitted with limited armament and an array of sensory and high-powered communications equipment, these drones are typically sent off to roam an area autonomously, searching for anything of interest while an operator views their findings and makes command decisions. If threatened, an Exploratory Drone is programmed to conceal itself, transmit an alert, and await instructions, reserving its limited firepower only for moments of absolute necessity or when operating in direct support or defence of its operator.
+
+Exploratory Drones typically operate as individual units, regrouping into small squadrons only when instructed, typically during search-and-destroy operations. Their potent sensors and communications, along with their powerful anti-grav motors, allow them to identify, report, and respond quickly to developing situations when properly directed.
 
 _Source: DW Ark of Lost Souls, p. 124_

@@ -3,7 +3,7 @@ title: "Minor Psychic Powers"
 slug: minor-psychic-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [psychic-discipline, line-dh1, line-dh2]
 sources:
@@ -104,7 +104,13 @@ _Source: DH1 The Radical's Handbook, p. 149_
 
 #### The Question of Psychic Adepts
 
-The Adept Career Path presented in the Dark Heresy Rulebook includes Advances in two of its ranks (Loremaster on page 48 and Magister on page 49 of the Career Paths chapter) that give an Adept character the ability to become a psyker in middle of a campaign. These Advances were intended to represent these characters gaining psychic ability through studying occult mysteries and forbidden lore. It does, however, raise the question of whether these psychic adepts are sanctioned and where their power comes from. Three options for how you may want to deal with these questions are presented here: Sorcery: The psychic powers open to Loremasters and Magisters are in fact knowledge of sorcery gained through forbidden research. Swap the Loremaster’s Psy-Rating 1 Advance for Sorcery and add in Forbidden Lore (Warp) (Int) and Forbidden Lore (Warp) (Int) +10 as two advances for 100 points each. In the Magister rank, remove the Minor Psychic Power and Psy-Rating 2 Advances and swap the Psy-Rating 3 Advance for Master Sorcerer. Sanctioned Psyker: When the Adept takes the Loremaster Psy-Rating 1 Advance, they are trained and sanctioned as a psyker. The character takes a suitable time out from play and gains the Sanctioned Psyker Trait (see page 26 of the Dark Heresy Rulebook). Rogue Psyker: Rather than taking a psy-rating, an Adept who passes through the Loremaster Rank may become a Nascent Psyker (see pages 89-90 of The Inquisitor’s Handbook). If the psychic power involved is suitably ‘discreet,’ the character may not even be aware that he possesses it, (although of course the player does!), and wield it subconsciously, simply believing it to be a ‘knack’ or good fortune, at least at the beginning…
+The Adept Career Path presented in the Dark Heresy Rulebook includes Advances in two of its ranks (Loremaster on page 48 and Magister on page 49 of the Career Paths chapter) that give an Adept character the ability to become a psyker in middle of a campaign. These Advances were intended to represent these characters gaining psychic ability through studying occult mysteries and forbidden lore. It does, however, raise the question of whether these psychic adepts are sanctioned and where their power comes from. Three options for how you may want to deal with these questions are presented here:
+
+Sorcery: The psychic powers open to Loremasters and Magisters are in fact knowledge of sorcery gained through forbidden research. Swap the Loremaster’s Psy-Rating 1 Advance for Sorcery and add in Forbidden Lore (Warp) (Int) and Forbidden Lore (Warp) (Int) +10 as two advances for 100 points each. In the Magister rank, remove the Minor Psychic Power and Psy-Rating 2 Advances and swap the Psy-Rating 3 Advance for Master Sorcerer.
+
+Sanctioned Psyker: When the Adept takes the Loremaster Psy-Rating 1 Advance, they are trained and sanctioned as a psyker. The character takes a suitable time out from play and gains the Sanctioned Psyker Trait (see page 26 of the Dark Heresy Rulebook).
+
+Rogue Psyker: Rather than taking a psy-rating, an Adept who passes through the Loremaster Rank may become a Nascent Psyker (see pages 89-90 of The Inquisitor’s Handbook). If the psychic power involved is suitably ‘discreet,’ the character may not even be aware that he possesses it, (although of course the player does!), and wield it subconsciously, simply believing it to be a ‘knack’ or good fortune, at least at the beginning…
 
 _Source: DH1 The Radical's Handbook, p. 150_
 
@@ -114,7 +120,9 @@ _Source: DH1 The Radical's Handbook, p. 150_
 
 –Kulvin Strein, rogue psyker
 
-The sanctioned psykers of the Adeptus Astra Telepathica undergo rigorous testing and training before they ever receive the opportunity to put their powers to use for the good of the Imperium. An integral part of this training involves learning to structure their innate power in approved applications set down millennia ago, known as disciplines—an appropriate name, for these predetermined uses, rather than dangerous experimentation and openness, reinforce the discipline necessary to avoid the predations of the Warp. Some psykers exhibit powers outside of the disciplines, often without consciously intending to. Such minor powers are most often the purview of the witch and wyrd, those who have not received the training of the Scholastica Psykana. These rogue psykers often exhibit such powers early in life, and many are not even aware of doing so. Some sanctioned psykers learn to forget such abilities during their training, or have the capability forcefully burned from their minds. However, even some sanctioned psykers begin to display such abilities after a time, perhaps as a response to the unexpected and versatile needs of service to an Inquisitor.
+The sanctioned psykers of the Adeptus Astra Telepathica undergo rigorous testing and training before they ever receive the opportunity to put their powers to use for the good of the Imperium. An integral part of this training involves learning to structure their innate power in approved applications set down millennia ago, known as disciplines—an appropriate name, for these predetermined uses, rather than dangerous experimentation and openness, reinforce the discipline necessary to avoid the predations of the Warp.
+
+Some psykers exhibit powers outside of the disciplines, often without consciously intending to. Such minor powers are most often the purview of the witch and wyrd, those who have not received the training of the Scholastica Psykana. These rogue psykers often exhibit such powers early in life, and many are not even aware of doing so. Some sanctioned psykers learn to forget such abilities during their training, or have the capability forcefully burned from their minds. However, even some sanctioned psykers begin to display such abilities after a time, perhaps as a response to the unexpected and versatile needs of service to an Inquisitor.
 
 _Source: DH2 Enemies Within, p. 60_
 

@@ -3,7 +3,7 @@ title: "Mantle of Lies"
 slug: mantle-of-lies
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, tzeentch-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
 
 ### Black Crusade
 
-The Sorcerer calls upon the Weaver of Fates to bless him with the power of confusion. An illusion is woven over the Sorcerer and a target of his choice, and even the closest allies of the victim can seldom see the truth of the matter. The Sorcerer nominates a single enemy within range and line of sight. While this power remains in effect, the Sorcerer appears to be the target, and the target appears to be the Sorcerer. The illusion is almost flawless, and is difficult for even the most careful observers to see through. A creature can attempt an [Awareness](../skills/awareness-skill.md) Test, with a penalty equal to five times the Sorcerer’s Psy Rating, in order to see through the illusion.
+The Sorcerer calls upon the Weaver of Fates to bless him with the power of confusion. An illusion is woven over the Sorcerer and a target of his choice, and even the closest allies of the victim can seldom see the truth of the matter.
+
+The Sorcerer nominates a single enemy within range and line of sight. While this power remains in effect, the Sorcerer appears to be the target, and the target appears to be the Sorcerer. The illusion is almost flawless, and is difficult for even the most careful observers to see through. A creature can attempt an [Awareness](../skills/awareness-skill.md) Test, with a penalty equal to five times the Sorcerer’s Psy Rating, in order to see through the illusion.
 
 Also known as: Changeling, Veil of Illusion.
 

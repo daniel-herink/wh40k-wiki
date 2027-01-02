@@ -3,7 +3,7 @@ title: "Social Conflict"
 slug: social-conflict
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [bc]
 tags: [rules, line-bc]
 sources:
@@ -56,7 +56,9 @@ Before detailing how a Social Conflict works, the Game Master must decide when t
 - Is the conflict likely to be a sustained encounter?
 - Are there spectators present?
 - Will the outcome place the Heretics in peril or gain them a boon?
-- Is the encounter a pivotal moment within the adventure? If the answer is yes to any of the above, then a Social Conflict is more than justified.
+- Is the encounter a pivotal moment within the adventure?
+
+  If the answer is yes to any of the above, then a Social Conflict is more than justified.
 
 #### Optional New Rule: Overawe (BC)
 
@@ -236,7 +238,9 @@ Learning to control and manipulate the mob is a useful ability to have, for a cr
 Before the Heretics can tackle the crowd, the Game Master must define it through two questions:
 
 - How large is the crowd?
-- What is the crowd’s Disposition? The size of the crowd determines its collective Willpower. The crowd’s Disposition decides the Dispostion modifier. See Table 3–2: Size of Crowd and 3–3: Crowd Disposition to determine these levels.
+- What is the crowd’s Disposition?
+
+  The size of the crowd determines its collective Willpower. The crowd’s Disposition decides the Dispostion modifier. See Table 3–2: Size of Crowd and 3–3: Crowd Disposition to determine these levels.
 
 Once a crowd has been defined, the Heretics can try and sway it to their cause. This is performed similarly to a Social Conflict, with some key differences. First, if a Compact is talking to a crowd, then the group must select a speaker. The speaker can receive Assistance from his fellow Heretics as normal. The speaker must note down his Infamy reserve and Willpower as usual. He can attempt to Overawe the audience; to do this the GM assumes the crowd has Infamy equal to its Collective Willpower. A crowd successfully Overawed loses 1d10+10 Willpower instead of the usual d5.
 

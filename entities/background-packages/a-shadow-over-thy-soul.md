@@ -3,7 +3,7 @@ title: "A Shadow Over Thy Soul"
 slug: a-shadow-over-thy-soul
 type: background-package
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -34,7 +34,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-There is nothing more dangerous than the unguarded mind of a psyker. A nascent or unprepared psyker represents a delicious prospect to the things lurking beyond. Most psykers preyed on in this way are driven mad or possessed, and ultimately find their deaths at the Imperium’s hand. A very rare few, though, triumph in their private war by their own strength of mind. Despite such a victory, most who encountered a Daemon in their emergence would be destined for execution as a moral threat by the forces of the Black Ships. No system is perfect and a fraction slip through the net. However, fewer yet survive their training and sanctioning to guard the secret shadow cast on their soul. A psyker who has had such a blight is left unusually resistant to Chaos taint—a fact which may have attracted an Inquisitor who persecutes the corrupting forces of the warp. To them, the psyker’s innate strength is a highly useful asset. The psyker, however, must be exceptionally careful to conceal the full reason for his resilience from his master. Alternatively, the psyker’s past may be the very reason he or she was sought out by an Inquisitor of a more radical doctrine.
+There is nothing more dangerous than the unguarded mind of a psyker. A nascent or unprepared psyker represents a delicious prospect to the things lurking beyond. Most psykers preyed on in this way are driven mad or possessed, and ultimately find their deaths at the Imperium’s hand. A very rare few, though, triumph in their private war by their own strength of mind. Despite such a victory, most who encountered a Daemon in their emergence would be destined for execution as a moral threat by the forces of the Black Ships. No system is perfect and a fraction slip through the net. However, fewer yet survive their training and sanctioning to guard the secret shadow cast on their soul.
+
+A psyker who has had such a blight is left unusually resistant to Chaos taint—a fact which may have attracted an Inquisitor who persecutes the corrupting forces of the warp. To them, the psyker’s innate strength is a highly useful asset. The psyker, however, must be exceptionally careful to conceal the full reason for his resilience from his master. Alternatively, the psyker’s past may be the very reason he or she was sought out by an Inquisitor of a more radical doctrine.
 
 _Source: DH1 The Inquisitor's Handbook, p. 36_
 

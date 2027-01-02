@@ -3,7 +3,7 @@ title: "Commander Li Jacoby"
 slug: commander-li-jacoby
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -51,6 +51,8 @@ _Source: OW Final Testament, p. 135_
 
 ## Description
 
-For a man of his rank, Commander Li Jacoby has comparatively little military command experience, and owes his promotion to the high casualty rate amongst the Hervara Excavatory Warriors rather than to any initiative or outstanding ability on his part. Prior to the secession, Jacoby’s only notable leadership experience was working as a mine foreman. A man of middle age, Li Jacoby’s greying hair and furrowed brow speak to the stresses of combat and responsibility. Commander Jacoby’s black Hervara Excavatory Warriors uniform is patched in several places, and is generally covered in a patina of dust. Jacoby’s loyalty is to his home world, and he views the Imperial forces as invaders. Nonetheless, he longs for the days when the only enemies were the Orks.
+For a man of his rank, Commander Li Jacoby has comparatively little military command experience, and owes his promotion to the high casualty rate amongst the Hervara Excavatory Warriors rather than to any initiative or outstanding ability on his part. Prior to the secession, Jacoby’s only notable leadership experience was working as a mine foreman.
+
+A man of middle age, Li Jacoby’s greying hair and furrowed brow speak to the stresses of combat and responsibility. Commander Jacoby’s black Hervara Excavatory Warriors uniform is patched in several places, and is generally covered in a patina of dust. Jacoby’s loyalty is to his home world, and he views the Imperial forces as invaders. Nonetheless, he longs for the days when the only enemies were the Orks.
 
 _Source: OW Final Testament, p. 135_

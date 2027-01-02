@@ -3,7 +3,7 @@ title: "Distinctions and Marks of Distinction"
 slug: distinctions
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [distinction, line-dw]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 –Brother-Librarian Hancarn of the Novamarines Chapter
 
-Space Marines are among the greatest of the Imperium’s heroes; living gods of war and valour shaped from the flesh of the Emperor himself. It is little wonder then that they are expected to perform superhuman feats and impossible missions the likes of which would smash lesser men to dust on the anvil of war. However, even with such great expectations there are those of the Adeptus Astartes who rise above their brothers and distinguish themselves as true paragons of the Imperium and pinnacles of the Deathwatch or their own Space Marine Chapters. They are heroes the like of which mankind seldom sees, legends among a company of legends, which stand out by the blazing light of their deeds. For these rare individuals there can only be glory and victory, nothing less will suffice. Distinctions are a way of bestowing special abilities on characters who have achieved greatness within the Deathwatch or within the ranks of their own Chapter. This can mean unique sets of skills or talents gained from completing a perilous campaign, such as the battle-hardened Tyrannic War Veterans of the Ultramarines, or it might mean rising into a sacred circle of trust and secrecy, such as joining the legendary Deathwing of the Dark Angels. More simply, a Distinction may be a reward for extreme heroism in battle, or a great deed like saving a world, giving the Battle-Brother the favour of his peers, access to a unique combat technique, or even making him truly fearless. Typically, as a Battle-Brother advances in Rank and survives more and more encounters with the enemy, the chances to gain Distinctions will increase, and most old, hardened veterans of the Deathwatch bear a Distinction or two to show for their time in the service of the Emperor.
+Space Marines are among the greatest of the Imperium’s heroes; living gods of war and valour shaped from the flesh of the Emperor himself. It is little wonder then that they are expected to perform superhuman feats and impossible missions the likes of which would smash lesser men to dust on the anvil of war. However, even with such great expectations there are those of the Adeptus Astartes who rise above their brothers and distinguish themselves as true paragons of the Imperium and pinnacles of the Deathwatch or their own Space Marine Chapters. They are heroes the like of which mankind seldom sees, legends among a company of legends, which stand out by the blazing light of their deeds. For these rare individuals there can only be glory and victory, nothing less will suffice.
+
+Distinctions are a way of bestowing special abilities on characters who have achieved greatness within the Deathwatch or within the ranks of their own Chapter. This can mean unique sets of skills or talents gained from completing a perilous campaign, such as the battle-hardened Tyrannic War Veterans of the Ultramarines, or it might mean rising into a sacred circle of trust and secrecy, such as joining the legendary Deathwing of the Dark Angels. More simply, a Distinction may be a reward for extreme heroism in battle, or a great deed like saving a world, giving the Battle-Brother the favour of his peers, access to a unique combat technique, or even making him truly fearless. Typically, as a Battle-Brother advances in Rank and survives more and more encounters with the enemy, the chances to gain Distinctions will increase, and most old, hardened veterans of the Deathwatch bear a Distinction or two to show for their time in the service of the Emperor.
 
 ## What Are Distinctions?
 

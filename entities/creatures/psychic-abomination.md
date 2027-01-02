@@ -3,7 +3,7 @@ title: "Psychic Abomination"
 slug: psychic-abomination
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
@@ -44,7 +44,9 @@ sources:
 
 ### Special rules
 
-**Also choose one of the following sets:** Puppet Master: Compel, Dominate, See me Not, Seed Mind, Zone of Compulsion, and Soul Killer.
+**Also choose one of the following sets:**
+
+Puppet Master: Compel, Dominate, See me Not, Seed Mind, Zone of Compulsion, and Soul Killer.
 
 **Burning Apocalypse:** Fire Bolt, Fire Storm, Holocaust, Incinerate, Molten Man, and Wall of Fire.
 

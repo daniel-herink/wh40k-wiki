@@ -3,7 +3,7 @@ title: "Leman Russ Demolisher"
 slug: leman-russ-demolisher
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
@@ -63,7 +63,11 @@ sources:
 
 ## Description
 
-The Demolisher gets its name from the enormous siege cannon that sits within its turret. This demolisher cannon fires massive shells that can level buildings, annihilate heavily armoured infantry, and obliterate vehicles in a single hit. However, the main cannon is not the only thing that makes the Demolisher so dangerous and so popular amongst the infantry of the Imperial Guard. Based on the venerable chassis and construction techniques of the Leman Russ, the Demolisher strains its engine by adding even more armour to its rear quarters and thickening the armour in all other locations. This makes it one of the slower vehicles in the Imperial Guard arsenal, almost as slow as some of the colossal super-heavy tanks, but also one of the most resilient. Demolishers can form bulwarks in defensive actions, and a line of these tanks can hold off a determined attacker for hours, if not days, when properly supplied with ammunition. On the offensive, the Demolisher acts as a siege tank, spearheading attacks against the most hardened points of enemy resistance. Often equipped with hull lascannons and exceptionally dangerous sponson weaponry such as plasma cannons and multi-meltas, these siege tanks can blast holes in enemy formations, allowing for faster elements to move in and claim their objectives. The Demolisher is a vital and powerful element of any Armoured Company.
+The Demolisher gets its name from the enormous siege cannon that sits within its turret. This demolisher cannon fires massive shells that can level buildings, annihilate heavily armoured infantry, and obliterate vehicles in a single hit. However, the main cannon is not the only thing that makes the Demolisher so dangerous and so popular amongst the infantry of the Imperial Guard.
+
+Based on the venerable chassis and construction techniques of the Leman Russ, the Demolisher strains its engine by adding even more armour to its rear quarters and thickening the armour in all other locations. This makes it one of the slower vehicles in the Imperial Guard arsenal, almost as slow as some of the colossal super-heavy tanks, but also one of the most resilient. Demolishers can form bulwarks in defensive actions, and a line of these tanks can hold off a determined attacker for hours, if not days, when properly supplied with ammunition.
+
+On the offensive, the Demolisher acts as a siege tank, spearheading attacks against the most hardened points of enemy resistance. Often equipped with hull lascannons and exceptionally dangerous sponson weaponry such as plasma cannons and multi-meltas, these siege tanks can blast holes in enemy formations, allowing for faster elements to move in and claim their objectives. The Demolisher is a vital and powerful element of any Armoured Company.
 
 _Source: OW Core Rulebook, p. 217_
 

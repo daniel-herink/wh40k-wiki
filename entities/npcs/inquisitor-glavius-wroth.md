@@ -3,7 +3,7 @@ title: "Inquisitor Glavius Wroth"
 slug: inquisitor-glavius-wroth
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, inquisition, line-dh1]
 sources:
@@ -50,7 +50,9 @@ Glavius Wroth is a staunch Amalathian, an outspoken champion of order and unity 
 
 ### In the service of Glavius Wroth
 
-Wroth is usually concerned with multiple investigations at any one time, relying on a large network of acolytes. Most of these retainers he controls from a distance via intermediaries and go-betweens, while his personal entourage is constantly changing to suit the needs of his current operations. These operations tend to focus on threats emerging within the body of the Imperium, particularly the divisions of the Adeptus Terra, though he does not limit his concern simply to a particular source of threat. Wroth rarely intervenes personally in an investigation, preferring to use the skills of his acolytes save where only the weight of his personal presence will do. Among his acolytes, Wroth values those that are autonomous and who share both his outlook and fearless devotion to their high callings. Above all, Wroth looks for loyalty and rewards that loyalty in equal measure. Wroth personally vets his acolytes with paramount care and diligence, and as a result trusts them to act without his direct guidance, essentially offering them a free rein under his authority. To those that have met him personally, Wroth seems to be the Inquisition personified, a direct and charismatic leader who inspires devotion and fear with unshakeable purpose and faith, whose gaze misses nothing, and whose only mercy is a swiftly granted demise.
+Wroth is usually concerned with multiple investigations at any one time, relying on a large network of acolytes. Most of these retainers he controls from a distance via intermediaries and go-betweens, while his personal entourage is constantly changing to suit the needs of his current operations. These operations tend to focus on threats emerging within the body of the Imperium, particularly the divisions of the Adeptus Terra, though he does not limit his concern simply to a particular source of threat.
+
+Wroth rarely intervenes personally in an investigation, preferring to use the skills of his acolytes save where only the weight of his personal presence will do. Among his acolytes, Wroth values those that are autonomous and who share both his outlook and fearless devotion to their high callings. Above all, Wroth looks for loyalty and rewards that loyalty in equal measure. Wroth personally vets his acolytes with paramount care and diligence, and as a result trusts them to act without his direct guidance, essentially offering them a free rein under his authority. To those that have met him personally, Wroth seems to be the Inquisition personified, a direct and charismatic leader who inspires devotion and fear with unshakeable purpose and faith, whose gaze misses nothing, and whose only mercy is a swiftly granted demise.
 
 ### Secret Agendas and Hidden Truths
 

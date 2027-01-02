@@ -3,7 +3,7 @@ title: "Beast Slaver"
 slug: beast-slaver
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, outlaws-and-renegades, line-dh1]
 sources:
@@ -52,6 +52,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 90_
 
 ## Description
 
-Each Beast House operation is usually controlled by one or more individuals usually referred to as beast slavers. These men and women are dangerous, often literally insane, and highly skilled in the arts of the hunt. Privy to the inner working of the Beast House and reveling in its excesses, they usually conceal their sadistic leanings and barely controlled savagery under a thin façade, posing as big game hunters, mercenaries, and more legitimate traders. Recruited into the ranks for their innate bloodlust, most are skilled hunters and born killers. For them to have survived and prospered in the Beast House, they have to be human predators as dangerous as any beast they stalk. Many were born on feral worlds or even deathworlds, although a number hail from more civilised climes, but all are true savages at heart. The following profile represents one such beast slaver, but such individuals may vary widely in their nature and skills.
+Each Beast House operation is usually controlled by one or more individuals usually referred to as beast slavers. These men and women are dangerous, often literally insane, and highly skilled in the arts of the hunt. Privy to the inner working of the Beast House and reveling in its excesses, they usually conceal their sadistic leanings and barely controlled savagery under a thin façade, posing as big game hunters, mercenaries, and more legitimate traders. Recruited into the ranks for their innate bloodlust, most are skilled hunters and born killers. For them to have survived and prospered in the Beast House, they have to be human predators as dangerous as any beast they stalk. Many were born on feral worlds or even deathworlds, although a number hail from more civilised climes, but all are true savages at heart.
+
+The following profile represents one such beast slaver, but such individuals may vary widely in their nature and skills.
 
 _Source: DH1 Disciples of the Dark Gods, p. 90_

@@ -3,7 +3,7 @@ title: "Exorcised (DH2)"
 slug: exorcised-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [background, line-dh2]
 sources:

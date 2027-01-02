@@ -3,7 +3,7 @@ title: "Medals and Honours"
 slug: medals-and-honours
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [ow]
 tags: [rules, line-ow]
 sources:
@@ -23,7 +23,9 @@ sources:
 
 ## Only War
 
-Another reward for the players, and one that has effects on the Squad as a whole, is the awarding of Medals and Honours. These awards are given for in-game acts of heroism and bravery, and there are three broad types. There are Imperial Honours, which are found throughout the Imperial Guard; Campaign Honours, which are given out for meritorious action in a given crusade or planetary action; and Regimental Awards, which are unique to each regiment and are often given out for specific rank awards and engagements. While medals and commendations are awarded to individual Squad-members, their mechanical benefits affect the Squad as a whole. Medals and commendations are presented in the following format: Description: A physical description of the medal. Awarded for: An explanation of the feat that a given Player Character or Squad must achieve to qualify for the medal. The medal prerequisites are guidelines, and whether or not they have been fulfilled is always subject to GM approval.
+Another reward for the players, and one that has effects on the Squad as a whole, is the awarding of Medals and Honours. These awards are given for in-game acts of heroism and bravery, and there are three broad types. There are Imperial Honours, which are found throughout the Imperial Guard; Campaign Honours, which are given out for meritorious action in a given crusade or planetary action; and Regimental Awards, which are unique to each regiment and are often given out for specific rank awards and engagements.
+
+While medals and commendations are awarded to individual Squad-members, their mechanical benefits affect the Squad as a whole. Medals and commendations are presented in the following format: Description: A physical description of the medal. Awarded for: An explanation of the feat that a given Player Character or Squad must achieve to qualify for the medal. The medal prerequisites are guidelines, and whether or not they have been fulfilled is always subject to GM approval.
 
 **Squad Bonus:** The mechanical bonus a Squad receives for having (or having had) the medal bearer within its ranks.
 

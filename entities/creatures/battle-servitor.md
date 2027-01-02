@@ -3,7 +3,7 @@ title: "Battle Servitor"
 slug: battle-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [creature, servitors-and-servo-skulls, line-rt, line-dw]
 sources:
@@ -105,6 +105,8 @@ _Source: DW Core Rulebook, p. 377_
 
 ### Description
 
-Many Techmarines upgrade their servitors to assist in battle as well as mechanical rites. Such models are easy to recognise, not just by their bonded weaponry, but also by the muscle grafts and hardened tissues used to make them capable of dealing and withstanding the sort of punishment faced in the duties of the Adeptus Astartes. Servitors that frequently accompany their Masters into combat are often a patchwork of replaced flesh, metal plating, and scars. If a Techmarine requisitions a battle servitor for a Mission, he may also requisition weaponry to install in place of one or both of its servo-fists. This process requires no Tests if performed at a Watch Station with the proper facilities, and takes one hour per weapon.
+Many Techmarines upgrade their servitors to assist in battle as well as mechanical rites. Such models are easy to recognise, not just by their bonded weaponry, but also by the muscle grafts and hardened tissues used to make them capable of dealing and withstanding the sort of punishment faced in the duties of the Adeptus Astartes. Servitors that frequently accompany their Masters into combat are often a patchwork of replaced flesh, metal plating, and scars.
+
+If a Techmarine requisitions a battle servitor for a Mission, he may also requisition weaponry to install in place of one or both of its servo-fists. This process requires no Tests if performed at a Watch Station with the proper facilities, and takes one hour per weapon.
 
 _Source: DW Core Rulebook, p. 377_

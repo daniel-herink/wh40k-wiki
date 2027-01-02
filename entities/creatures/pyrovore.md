@@ -3,7 +3,7 @@ title: "Pyrovore"
 slug: pyrovore
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -50,7 +50,11 @@ _Source: DW The Jericho Reach, p. 188_
 
 ## Description
 
-The Pyrovore is little more than an ambulatory digestive system set in a squat and vicious body, containing nothing that does not serve it in sating the Great Devourer’s hunger. Its role within the Tyranid swarms is to find the choicest morsels of the worlds the Hive Fleet consumes, from living flesh to exotic minerals required by the strange leviathans in orbit above it. Serving the Pyrovore in this function are several unique biomorphs, all of which stem from the volatile and caustic chemicals flowing throughout its alien system. It is this vile arsenal that makes the Pyrovore best engaged at a distance, even by the boldest of Kill-teams. The plumes of corrosive flame sprayed from the weapon-symbiote atop the Pyrovore’s dorsal ridge are mercifully short ranged, but deadly to those caught within. More deadly still is the caustic bile dripping between the Pyrovore’s fangs, which can melt through even the blessed plates of Terminator Armour. Those few who have successfully braved close combat with a Pyrovore rarely repeat the experience, as even the death spasms of this beast can be deadly. An ill-placed final blow will rupture the gastric sacs of the beast and release its chemical payload in one deadly torrent. Some call this the Hive Mind’s revenge for slaying its progeny, but others doubt whether so understandable a motive can truly be ascribed to this most alien of foes.
+The Pyrovore is little more than an ambulatory digestive system set in a squat and vicious body, containing nothing that does not serve it in sating the Great Devourer’s hunger. Its role within the Tyranid swarms is to find the choicest morsels of the worlds the Hive Fleet consumes, from living flesh to exotic minerals required by the strange leviathans in orbit above it. Serving the Pyrovore in this function are several unique biomorphs, all of which stem from the volatile and caustic chemicals flowing throughout its alien system.
+
+It is this vile arsenal that makes the Pyrovore best engaged at a distance, even by the boldest of Kill-teams. The plumes of corrosive flame sprayed from the weapon-symbiote atop the Pyrovore’s dorsal ridge are mercifully short ranged, but deadly to those caught within. More deadly still is the caustic bile dripping between the Pyrovore’s fangs, which can melt through even the blessed plates of Terminator Armour.
+
+Those few who have successfully braved close combat with a Pyrovore rarely repeat the experience, as even the death spasms of this beast can be deadly. An ill-placed final blow will rupture the gastric sacs of the beast and release its chemical payload in one deadly torrent. Some call this the Hive Mind’s revenge for slaying its progeny, but others doubt whether so understandable a motive can truly be ascribed to this most alien of foes.
 
 ### Adventure Seeds
 

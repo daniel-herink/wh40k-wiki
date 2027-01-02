@@ -3,7 +3,7 @@ title: "Mace of Judgement"
 slug: mace-of-judgement
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,7 +29,11 @@ _Source: DH1 The Radical's Handbook, p. 182 (described under “The Mace of Judg
 
 ## Special rules
 
-The Mace of Judgement contains a warp entity of unknown nature (WP 41). It has the Daemon Hater (see below) and Sin of Righteousness (see below) attributes. Daemon Hater: The thing imprisoned within the Mace of Judgement loathes other daemons with a purity and fury that can only be possible from one of their own warp-spawned kind. When the Mace of Judgement strikes a warp entity or any other creature with the Daemonic Trait, it automatically may inflict [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) on a Damage result of 8-10. Sin of Righteousness: A wielder of the Mace of Judgement gains the Fearless and Hatred (all enemies of the wielder) Talents, but also automatically gains an Acute Delusion of Righteousness (see page 237 of The Dark Heresy Rulebook) for as long as the Maul is under their mastery, whether it is in their hand or not.
+The Mace of Judgement contains a warp entity of unknown nature (WP 41). It has the Daemon Hater (see below) and Sin of Righteousness (see below) attributes.
+
+Daemon Hater: The thing imprisoned within the Mace of Judgement loathes other daemons with a purity and fury that can only be possible from one of their own warp-spawned kind. When the Mace of Judgement strikes a warp entity or any other creature with the Daemonic Trait, it automatically may inflict [Righteous Fury](../rules/attacks.md#righteous-fury-dh1) on a Damage result of 8-10.
+
+Sin of Righteousness: A wielder of the Mace of Judgement gains the Fearless and Hatred (all enemies of the wielder) Talents, but also automatically gains an Acute Delusion of Righteousness (see page 237 of The Dark Heresy Rulebook) for as long as the Maul is under their mastery, whether it is in their hand or not.
 
 _Source: DH1 The Radical's Handbook, p. 182_
 

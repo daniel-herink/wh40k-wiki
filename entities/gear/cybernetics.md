@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -185,15 +185,25 @@ _Source: DH1 Core Rulebook, p. 154_
 
 #### Cybernetics (RT)
 
-Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity and even sanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Most Explorers view this as an opportunity as well, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven level of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 112). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics that provide no additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity and even sanity.
+
+While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Most Explorers view this as an opportunity as well, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult.
+
+Due to superstition and the uneven level of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 112). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics that provide no additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
 
 #### Bionic Replacement Limbs and Body Parts (RT)
 
-Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants. Note that bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect.
+
+Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants.
+
+Note that bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
 
 #### Attaching Bionics and Implants (RT)
 
-Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260).
+Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base.
+
+If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260).
 
 #### Bionics and Craftsmanship (RT)
 
@@ -205,7 +215,15 @@ _Source: RT Core Rulebook, p. 148–149, 153_
 
 #### Cybernetics (DW)
 
-Usually Battle-Brothers are augmented with cybernetics due to battle wounds. Requisition and Renown requirements are listed for reference, but with the exception of servo-harnesses and servo-arms (which can connect to and detach from external ports), cybernetics are permanent, usually installed to replace lost functionality from Critical Damage. The craftsmanship of the mechanical replacement varies with the Battle-Brother’s Renown as detailed on Table 5–23: Cybernetic Replacement Craftsmanship. The installation process is only carried out by Apothecaries trained in Astartes physiology, and most operational Watch Stations have the necessary facilities. The operation and recovery takes 2d10- TB days (minimum 1). There are exceptions, such as the Iron Hands and many Techmarines, who embrace the chance to become closer to the machine. A Techmarine may start with a Servo-Arm and one other [Common craftsmanship](../qualities/craftsmanship.md) cybernetic. (In some Chapters, like the Space Wolves, the sacrifice of flesh is required to walk the path of Machine Spirits.) When a Techmarine crosses the Renown threshold to Respected, he may opt to install one Exceptional craftsmanship cybernetic; this may either be a new bionic or an upgrade to an existing system. When a Techmarine become Famed, he may opt to install one Master-Crafted cybernetic. The robust construction of cybernetics adds 2 to the owner’s Toughness Bonus (after Unnatural Toughness) in the relevant location. Damage taken to these locations counts as Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result has a 50% chance of rendering the bionic limb useless; otherwise the durable natures of the appendage and its owner manage to shrug off the effect. Critical Damage to a limb that results in death always has the full effect; it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through the owner with lethal results. Replacement and additional limbs—such as servo-arms— can only be used to perform tasks that the owner already knows how to do. Any bonuses or penalties relate only to Tests made using the bionic limb, and characters that possess two bionic limbs do not double the modifier. It is important to note that the Requisition cost for a Cybernetic is a one-time payment. Once the cybernetic is installed, the character possesses it until he dies.
+Usually Battle-Brothers are augmented with cybernetics due to battle wounds. Requisition and Renown requirements are listed for reference, but with the exception of servo-harnesses and servo-arms (which can connect to and detach from external ports), cybernetics are permanent, usually installed to replace lost functionality from Critical Damage. The craftsmanship of the mechanical replacement varies with the Battle-Brother’s Renown as detailed on Table 5–23: Cybernetic Replacement Craftsmanship. The installation process is only carried out by Apothecaries trained in Astartes physiology, and most operational Watch Stations have the necessary facilities. The operation and recovery takes 2d10- TB days (minimum 1).
+
+There are exceptions, such as the Iron Hands and many Techmarines, who embrace the chance to become closer to the machine. A Techmarine may start with a Servo-Arm and one other [Common craftsmanship](../qualities/craftsmanship.md) cybernetic. (In some Chapters, like the Space Wolves, the sacrifice of flesh is required to walk the path of Machine Spirits.) When a Techmarine crosses the Renown threshold to Respected, he may opt to install one Exceptional craftsmanship cybernetic; this may either be a new bionic or an upgrade to an existing system. When a Techmarine become Famed, he may opt to install one Master-Crafted cybernetic.
+
+The robust construction of cybernetics adds 2 to the owner’s Toughness Bonus (after Unnatural Toughness) in the relevant location. Damage taken to these locations counts as Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result has a 50% chance of rendering the bionic limb useless; otherwise the durable natures of the appendage and its owner manage to shrug off the effect. Critical Damage to a limb that results in death always has the full effect; it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through the owner with lethal results.
+
+Replacement and additional limbs—such as servo-arms— can only be used to perform tasks that the owner already knows how to do. Any bonuses or penalties relate only to Tests made using the bionic limb, and characters that possess two bionic limbs do not double the modifier.
+
+It is important to note that the Requisition cost for a Cybernetic is a one-time payment. Once the cybernetic is installed, the character possesses it until he dies.
 
 **Table 5–21: Cybernetic Replacement Craftsmanship**
 
@@ -221,15 +239,23 @@ _Source: DW Core Rulebook, p. 177–179_
 
 #### Cybernetics (BC)
 
-Mankind has been replacing defective or destroyed body parts for countless ages, so it is no surprise that in these dark millennia that mechanical augmentations and bionic replacements are relatively commonplace. Depending on the individual’s wealth, social status, or role in the vast oppressiveness of Imperial authority, these may range from simple and obvious replacements to sophisticated designs that are not only indistinguishable from the real thing but actually improve performance. For the Heretic, cybernetics represent another tool to use against their hated foes. For many, no matter how much of the corpus becomes brass and plasteel, it is worth the price if it means becoming closer to their grand goal. The Machine Cult venerates such augmentations; it is difficult to find any member of that pedantic organisation without several bionic limbs or mechanical implantations in their misguided quest to attain closeness to their sham Omnissiah. Those who have broken from the sect retain many of their augmentations, and most continue these upgrades— but now with clearer eyes (or reprogrammed bionic versions). For other Heretics, the violence of the struggle means bionic replacements are an inevitability, else they permanently lose use of the limb or other body part forever. The violence also makes replacements and augmentations attractive for superior combat or espionage skills as well. Across Imperial space, the levels of availability for such devices vary with local superstitions and technological levels, as will the reaction to the more overt bionics (which can often be used to a Heretic’s advantage when dealing with backward savages). Each different cybernetic system grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 146). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics. Unless otherwise noted, these provide no additional benefits beyond those of Good Craftsmanship, but are more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrites are considered to be of Good Craftsmanship unless otherwise noted.
+Mankind has been replacing defective or destroyed body parts for countless ages, so it is no surprise that in these dark millennia that mechanical augmentations and bionic replacements are relatively commonplace. Depending on the individual’s wealth, social status, or role in the vast oppressiveness of Imperial authority, these may range from simple and obvious replacements to sophisticated designs that are not only indistinguishable from the real thing but actually improve performance. For the Heretic, cybernetics represent another tool to use against their hated foes. For many, no matter how much of the corpus becomes brass and plasteel, it is worth the price if it means becoming closer to their grand goal.
+
+The Machine Cult venerates such augmentations; it is difficult to find any member of that pedantic organisation without several bionic limbs or mechanical implantations in their misguided quest to attain closeness to their sham Omnissiah. Those who have broken from the sect retain many of their augmentations, and most continue these upgrades— but now with clearer eyes (or reprogrammed bionic versions). For other Heretics, the violence of the struggle means bionic replacements are an inevitability, else they permanently lose use of the limb or other body part forever. The violence also makes replacements and augmentations attractive for superior combat or espionage skills as well.
+
+Across Imperial space, the levels of availability for such devices vary with local superstitions and technological levels, as will the reaction to the more overt bionics (which can often be used to a Heretic’s advantage when dealing with backward savages). Each different cybernetic system grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 146). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics. Unless otherwise noted, these provide no additional benefits beyond those of Good Craftsmanship, but are more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrites are considered to be of Good Craftsmanship unless otherwise noted.
 
 #### Attaching Bionics and Implants (BC)
 
-Simply acquiring implants or bionics is but the first step, as a Heretic will also require both the resources and skilled labour to have them installed. Usually operations of this kind are only available at significant medicae facilities and in societies with ready access to higher technologies, though there are underground resources that can be called upon when necessary. Once a chirurgeon is located who is willing to perform the work, the operation takes 2d10 days, minus one day for each point of the patient’s Toughness Bonus to a minimum of one day (however, the GM can decide certain operations take longer). The GM must make the final determination as to the operation’s overall difficulty; a sufficiently advanced facility may allow it to be considered automatic. A disgraced underhive tech-adept being paid in illegal drugs, on the other hand, might require a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests for success, and failure could lead to such things as permanent crippling or blood loss (see Chapter 1: Playing the Game).
+Simply acquiring implants or bionics is but the first step, as a Heretic will also require both the resources and skilled labour to have them installed. Usually operations of this kind are only available at significant medicae facilities and in societies with ready access to higher technologies, though there are underground resources that can be called upon when necessary.
+
+Once a chirurgeon is located who is willing to perform the work, the operation takes 2d10 days, minus one day for each point of the patient’s Toughness Bonus to a minimum of one day (however, the GM can decide certain operations take longer). The GM must make the final determination as to the operation’s overall difficulty; a sufficiently advanced facility may allow it to be considered automatic. A disgraced underhive tech-adept being paid in illegal drugs, on the other hand, might require a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests for success, and failure could lead to such things as permanent crippling or blood loss (see Chapter 1: Playing the Game).
 
 #### Bionic Replacement Limbs and Body Parts (BC)
 
-Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the host body, as otherwise they might rip themselves out by over-stressing the surrounding tissue. They are generally more robust than flesh, however, and as such add +2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to such locations count towards Damage to the character; Critical Damage dealt to these locations applies as normal but biological damage such as bleeding simply renders the mechanical limb useless as linkages fail or hydraulic fluids leak away. Critical Damage to a limb that results in the owner’s death still causes death, as the limb explodes with terrible shrapnel or discharges lethal currents directly into the body. Note that replacement and additional limbs including mechadendrites can only be used to perform tasks that the owner knows how to do; a Heretic with a Medicae Mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Any bonuses and penalties associated with the mechanical limb relate only to tests made using the limb and characters sporting two bionic limbs do not gain double the bonus; rather they may apply the bonus regardless of which bionic limb they are using.
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the host body, as otherwise they might rip themselves out by over-stressing the surrounding tissue. They are generally more robust than flesh, however, and as such add +2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to such locations count towards Damage to the character; Critical Damage dealt to these locations applies as normal but biological damage such as bleeding simply renders the mechanical limb useless as linkages fail or hydraulic fluids leak away. Critical Damage to a limb that results in the owner’s death still causes death, as the limb explodes with terrible shrapnel or discharges lethal currents directly into the body.
+
+Note that replacement and additional limbs including mechadendrites can only be used to perform tasks that the owner knows how to do; a Heretic with a Medicae Mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Any bonuses and penalties associated with the mechanical limb relate only to tests made using the limb and characters sporting two bionic limbs do not gain double the bonus; rather they may apply the bonus regardless of which bionic limb they are using.
 
 #### Implant Systems (BC)
 
@@ -241,11 +267,17 @@ _Source: BC Core Rulebook, p. 189–190_
 
 #### Cybernetics (OW)
 
-Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Guardsmen often view this as an opportunity, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on Craftsmanship (see page 166). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics, which rarely provide additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity.
+
+While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Guardsmen often view this as an opportunity, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult.
+
+Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on Craftsmanship (see page 166). The exception to this is [Best Craftsmanship](../qualities/craftsmanship.md) cybernetics, which rarely provide additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
 
 #### Bionic Replacement Limbs and Body Parts (OW)
 
-Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to that particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So, for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Note that the bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to that particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect.
+
+Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So, for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) Skill in order to take advantage of the extra abilities the limb grants. Note that the bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
 
 #### Bionics and Craftsmanship (OW)
 
@@ -263,7 +295,9 @@ Due to superstition and the uneven availability of technology across the Imperiu
 
 #### Bionic Replacements (DH2)
 
-Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to— rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness bonus against hits scored to that particular location. Damage taken to these locations counts towards damage to the character, and Critical damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Note that the bonuses and penalties relate only to tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to— rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness bonus against hits scored to that particular location. Damage taken to these locations counts towards damage to the character, and Critical damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect.
+
+Note that the bonuses and penalties relate only to tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
 
 #### Bionics and Craftsmanship (DH2)
 
@@ -281,7 +315,9 @@ _Source: DH2 Core Rulebook, p. 181, 185_
 
 #### Rogue Trader
 
-Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) table. [Good-craftsmanship](../qualities/craftsmanship.md) ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
+Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden.
+
+When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) table. [Good-craftsmanship](../qualities/craftsmanship.md) ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
 
 _Source: RT Hostile Acquisitions, p. 69_
 
@@ -296,7 +332,9 @@ _Source: RT Hostile Acquisitions, p. 69_
 
 #### Dark Heresy (1st ed.)
 
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of [Fatigue](../rules/injury-and-healing.md). The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all [Parry](../skills/parry-skill.md) Tests. The [Pilot](../skills/pilot-skill.md) (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.
+Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders.
+
+The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of [Fatigue](../rules/injury-and-healing.md). The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all [Parry](../skills/parry-skill.md) Tests. The [Pilot](../skills/pilot-skill.md) (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.
 
 _Source: DH1 The Lathe Worlds, p. 66_
 
@@ -316,7 +354,13 @@ _Source: OW Shield of Humanity, p. 132_
 
 #### Deathwatch
 
-Techmarine servo-arms are powerful manipulators tipped with crushing pincers, useful for field repairs and punishing enemies. Ports for these detachable appendages are installed at the shoulder, and the Battle-Brother’s armour must also be upgraded with more powerful gyro-stabilisers to use one effectively. So supported, a servo-arm can lift one side of a Rhino APC to repair a broken tread link. A servo-arm can extend up to 1.5 metres. A Techmarine uses the arm’s Strength value of 75 with Unnatural Strength (X2) rather than his own (this value cannot be increased or decreased through devices or abilities that affect the Techmarine’s strength). The limb’s gripping mandibles allow the Techmarine to lift heavy objects or anchor himself to a suitable point as a Free Action. Astartes servo-arms are more than just repair tools, and make deadly weapons. The Techmarine may strike with the arm as his Reaction for the round, or as a Standard Attack during his turn (so long as the servo-arm only makes one attack per round). This attack uses the Techmarine’s Weapon Skill, and deals 2d10+14 Impact Damage with Pen 10. [Exceptional craftsmanship](../qualities/craftsmanship.md) servoarms increase their Strength value to 85 (increasing damage to 2d10+16) and add a +10 to [Grapple](../rules/combat-actions.md) Tests.
+Techmarine servo-arms are powerful manipulators tipped with crushing pincers, useful for field repairs and punishing enemies. Ports for these detachable appendages are installed at the shoulder, and the Battle-Brother’s armour must also be upgraded with more powerful gyro-stabilisers to use one effectively. So supported, a servo-arm can lift one side of a Rhino APC to repair a broken tread link.
+
+A servo-arm can extend up to 1.5 metres. A Techmarine uses the arm’s Strength value of 75 with Unnatural Strength (X2) rather than his own (this value cannot be increased or decreased through devices or abilities that affect the Techmarine’s strength). The limb’s gripping mandibles allow the Techmarine to lift heavy objects or anchor himself to a suitable point as a Free Action.
+
+Astartes servo-arms are more than just repair tools, and make deadly weapons. The Techmarine may strike with the arm as his Reaction for the round, or as a Standard Attack during his turn (so long as the servo-arm only makes one attack per round). This attack uses the Techmarine’s Weapon Skill, and deals 2d10+14 Impact Damage with Pen 10.
+
+[Exceptional craftsmanship](../qualities/craftsmanship.md) servoarms increase their Strength value to 85 (increasing damage to 2d10+16) and add a +10 to [Grapple](../rules/combat-actions.md) Tests.
 
 _Source: DW Core Rulebook, p. 178_
 
@@ -330,7 +374,9 @@ _Source: DW Core Rulebook, p. 178_
 
 #### Deathwatch
 
-Like a servo-arm, a full servo-harness integrates with the Techmarine’s power armour and is controlled through the same spine interface that makes him one with his armour. Radiating from a boosted fusion backpack capable of powering them all, this cluster of auxiliary limbs aid in battlefield repairs as well as combat. The composition of each servo-harness is unique, customised with the tools most preferred by its previous owners for tending to machine spirits and laying waste to the God-Emperor’s enemies. Some bear only a few appendages, while others are great spiders of diagnostors, interface tines, drills, weapons, plasma cutters, and even more arcane elements that future inheritors may struggle to fully understand. At a minimum, a servo-harness consists of two servo-arms, a Combi-tool, a fyceline torch, and a plasma cutter. The torch is identical to an Astartes flamer. The plasma cutter can cut through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster). It may also be used as though it were an Astartes Plasma Pistol (see page 148) with a Range of 10m and no option to fire on Maximal Mode. The ingenious machine spirit of a servo-harness is capable of far more sublime communion with its master than a simple servo-arm. A character with Talents that make him capable of taking the Multiple Attacks Action may use any weapon (or equivalent) on his servo-harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the Techmarine may use his Reaction to make a single shot or strike with any one weapon on the harness. Exceptional servo-harnesses enhance the servo-arms to Exceptional as discussed above, and add a +5 to all Skill, WS, and BS Tests made using the components of the harness. The Servo-Harness Integration Talent is required in order to use a Servo-Harness.
+Like a servo-arm, a full servo-harness integrates with the Techmarine’s power armour and is controlled through the same spine interface that makes him one with his armour. Radiating from a boosted fusion backpack capable of powering them all, this cluster of auxiliary limbs aid in battlefield repairs as well as combat. The composition of each servo-harness is unique, customised with the tools most preferred by its previous owners for tending to machine spirits and laying waste to the God-Emperor’s enemies. Some bear only a few appendages, while others are great spiders of diagnostors, interface tines, drills, weapons, plasma cutters, and even more arcane elements that future inheritors may struggle to fully understand. At a minimum, a servo-harness consists of two servo-arms, a Combi-tool, a fyceline torch, and a plasma cutter. The torch is identical to an Astartes flamer. The plasma cutter can cut through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster). It may also be used as though it were an Astartes Plasma Pistol (see page 148) with a Range of 10m and no option to fire on Maximal Mode.
+
+The ingenious machine spirit of a servo-harness is capable of far more sublime communion with its master than a simple servo-arm. A character with Talents that make him capable of taking the Multiple Attacks Action may use any weapon (or equivalent) on his servo-harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the Techmarine may use his Reaction to make a single shot or strike with any one weapon on the harness. Exceptional servo-harnesses enhance the servo-arms to Exceptional as discussed above, and add a +5 to all Skill, WS, and BS Tests made using the components of the harness. The Servo-Harness Integration Talent is required in order to use a Servo-Harness.
 
 _Source: DW Core Rulebook, p. 178_
 
@@ -362,25 +408,37 @@ _Source: RT Core Rulebook, p. 149_
 
 #### Dark Heresy (1st ed.)
 
-These are implanted devices duplicating the effects of special sensors. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard auspex (see page 150). Poor systems possess only a single detection ability (either heat, radiation or electromagnetics) and only function within 20 metres. Good systems function as a full auspex but also allow rerolls on all Perception based Tests when using its functions.
+These are implanted devices duplicating the effects of special sensors. In all cases their use requires concentration and a Half Action.
+
+Common systems function identically to a standard auspex (see page 150). Poor systems possess only a single detection ability (either heat, radiation or electromagnetics) and only function within 20 metres. Good systems function as a full auspex but also allow rerolls on all Perception based Tests when using its functions.
 
 _Source: DH1 Core Rulebook, p. 155_
 
 #### Deathwatch
 
-These implanted devices duplicate the effects of sensor systems that go beyond the human horizons of perception. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard handheld auspex (see page 174). Exceptional systems function as a full auspex and also allow re-rolls on Perception based Tests when using its functions.
+These implanted devices duplicate the effects of sensor systems that go beyond the human horizons of perception. In all cases their use requires concentration and a Half Action.
+
+Common systems function identically to a standard handheld auspex (see page 174). Exceptional systems function as a full auspex and also allow re-rolls on Perception based Tests when using its functions.
 
 _Source: DW Core Rulebook, p. 178_
 
 #### Only War
 
-These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action. Common systems function identically to a standard handheld auspex device (see page 200). Poor systems possess only a single detection ability (either heat, radiation, electromagnetics, or very rarely Daemonic taint) and have the limited range of 20 metres. If the augur is set to detect Daemonic taint, it has the possibility to be overwhelmed and malfunction should a Daemon get too close. Good systems function as a full auspex but also allow rerolls on all Perception-based Tests when using its functions. In regards to the Daemonic taint detection, as opposed to the Poor system augur, a Good system cannot be overwhelmed and seems to almost filter out any taint it detects instead of getting backed up by it.
+These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action.
+
+Common systems function identically to a standard handheld auspex device (see page 200).
+
+Poor systems possess only a single detection ability (either heat, radiation, electromagnetics, or very rarely Daemonic taint) and have the limited range of 20 metres. If the augur is set to detect Daemonic taint, it has the possibility to be overwhelmed and malfunction should a Daemon get too close.
+
+Good systems function as a full auspex but also allow rerolls on all Perception-based Tests when using its functions. In regards to the Daemonic taint detection, as opposed to the Poor system augur, a Good system cannot be overwhelmed and seems to almost filter out any taint it detects instead of getting backed up by it.
 
 _Source: OW Core Rulebook, p. 206_
 
 #### Dark Heresy (2nd ed.)
 
-These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action. Common systems function identically to a standard hand-held auspex device (see page 175).
+These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action.
+
+Common systems function identically to a standard hand-held auspex device (see page 175).
 
 - Poor systems possess only a single detection ability (heat, radiation, electromagnetics, or very rarely daemonic taint) and have the limited range of 20 metres. If the augur is set to detect daemonic taint, it has the possibility to be overwhelmed and malfunction should a Warp-denizen get too close.
 - Good systems function as a full auspex, but also allow the character to re-roll all Perception-based tests.
@@ -389,7 +447,9 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ### Category notes
 
-**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or [Blood Loss](../rules/injury-and-healing.md) (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the [Defensive](../qualities/defensive-quality.md) quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
+**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base.
+
+If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even [Tech-Use](../skills/tech-use-skill.md) Tests that could lead to such things as permanent crippling or [Blood Loss](../rules/injury-and-healing.md) (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the [Defensive](../qualities/defensive-quality.md) quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
 
 ## Autosanguine
 
@@ -509,19 +569,27 @@ _Source: DH1 Errata v3.0, p. 9_
 
 #### Dark Heresy (1st ed.)
 
-Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch. Poor versions half the owner’s Agility score where matters of fine dexterity are involved and Weapon Skill and Ballistic Skill Tests take a –10 penalty when using the limb. Good bionic arms provide a +10 bonus on Agility Tests requiring delicate manipulation (such as Sleight of Hand) and add a +10 bonus to Strength Tests using the arm.
+Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch. Poor versions half the owner’s Agility score where matters of fine dexterity are involved and Weapon Skill and Ballistic Skill Tests take a –10 penalty when using the limb.
+
+Good bionic arms provide a +10 bonus on Agility Tests requiring delicate manipulation (such as Sleight of Hand) and add a +10 bonus to Strength Tests using the arm.
 
 _Source: DH1 Core Rulebook, p. 154_
 
 #### Deathwatch
 
-Common versions of these systems replace the function of the Battle-Brother’s arms and hand exactly, retaining his strength, dexterity, and sense of touch. Exceptional bionic arms provide a +10 bonus on Tests requiring delicate manipulation (such as [Tech-Use](../skills/tech-use-skill.md) Tests to repair small circuitry) and add a +10 bonus to Strength Tests using the arm.
+Common versions of these systems replace the function of the Battle-Brother’s arms and hand exactly, retaining his strength, dexterity, and sense of touch.
+
+Exceptional bionic arms provide a +10 bonus on Tests requiring delicate manipulation (such as [Tech-Use](../skills/tech-use-skill.md) Tests to repair small circuitry) and add a +10 bonus to Strength Tests using the arm.
 
 _Source: DW Core Rulebook, p. 178_
 
 #### Black Crusade
 
-One of the more common replacement limbs to be found, [Common Craftsmanship](../qualities/craftsmanship.md) versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
+One of the more common replacement limbs to be found, [Common Craftsmanship](../qualities/craftsmanship.md) versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation.
+
+[Best Craftsmanship](../qualities/craftsmanship.md) arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
 
 _Source: BC Core Rulebook, p. 190_
 
@@ -621,7 +689,11 @@ _Source: DH2 Core Rulebook, p. 182_
 
 #### Black Crusade
 
-In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels. [Poor Craftsmanship](../qualities/craftsmanship.md) models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement. Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to [Athletics](../skills/athletics-skill.md) Tests made to jump or leap.
+In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement.
+
+[Good Craftsmanship](../qualities/craftsmanship.md) level artificial legs grant the owner the Sprint Talent and add a +20 bonus to [Athletics](../skills/athletics-skill.md) Tests made to jump or leap.
 
 _Source: BC Core Rulebook, p. 190 (described under “Bionic Legs”)_
 
@@ -635,7 +707,11 @@ _Source: BC Core Rulebook, p. 190 (described under “Bionic Legs”)_
 
 #### Rogue Trader
 
-Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and [Critical Damage](../rules/critical-damage.md) dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants. Note that bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
+Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to the particular location. Damage taken to these locations counts towards Damage to the character, and [Critical Damage](../rules/critical-damage.md) dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect.
+
+Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So for example, a character with a medicae mechadendrite must have the [Medicae](../skills/medicae-skill.md) skill in order to take advantage of the extra abilities the limb grants.
+
+Note that bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
 
 _Source: RT Core Rulebook, p. 148 (described under “Bionic Replacement Limbs and Body Parts”)_
 
@@ -650,7 +726,11 @@ _Source: RT Core Rulebook, p. 148 (described under “Bionic Replacement Limbs a
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-Common locomotion bionics must be fully integrated into the spine and nervous system to function properly; basic models accomplish this without any loss of function over the human norm. Poor versions halve the character’s Movement Rates (round up), and such characters that attempt to run must succeed on an Agility Test or fall at the end of their movement. Good versions of these systems grant the owner the Sprint talent. In addition they add a +20 bonus to [Athletics](../skills/athletics-skill.md) Tests made to jump or leap.
+Common locomotion bionics must be fully integrated into the spine and nervous system to function properly; basic models accomplish this without any loss of function over the human norm.
+
+Poor versions halve the character’s Movement Rates (round up), and such characters that attempt to run must succeed on an Agility Test or fall at the end of their movement.
+
+Good versions of these systems grant the owner the Sprint talent. In addition they add a +20 bonus to [Athletics](../skills/athletics-skill.md) Tests made to jump or leap.
 
 _Source: DH1 Core Rulebook, p. 155 (described under “Bionic Locomotion (Legs, Hips, Pelvis, etc.)”)_
 
@@ -685,7 +765,11 @@ _Source: DW Core Rulebook, p. 179_
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system. However, they are raucously loud affairs and characters take a –20 penalty to all Silent Move checks. A generally poor oxygen supply to the body means all tests involving strenuous physical activity are increased by one level of Difficulty. Good bionic lungs count as a full life support system (thus if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated), and their presence may be unnoticeable if designed to be so.
+Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons.
+
+Poor bionic lungs offer the same benefits as the Common system. However, they are raucously loud affairs and characters take a –20 penalty to all Silent Move checks. A generally poor oxygen supply to the body means all tests involving strenuous physical activity are increased by one level of Difficulty.
+
+Good bionic lungs count as a full life support system (thus if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated), and their presence may be unnoticeable if designed to be so.
 
 _Source: DH1 Core Rulebook, p. 155_
 
@@ -693,13 +777,19 @@ Same text in: RT Core Rulebook p. 149.
 
 #### Deathwatch
 
-Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Characters with such a system installed gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Exceptional bionic lungs count as a full life support system; if for any reason the user’s power armour loses integrity or his own respiratory system fails, his bionic lungs keep his blood oxygenated. If desired, Exceptional bionic lungs may be designed to go undetected by scans.
+Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Characters with such a system installed gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons.
+
+Exceptional bionic lungs count as a full life support system; if for any reason the user’s power armour loses integrity or his own respiratory system fails, his bionic lungs keep his blood oxygenated. If desired, Exceptional bionic lungs may be designed to go undetected by scans.
 
 _Source: DW Core Rulebook, p. 179_
 
 #### Black Crusade
 
-Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. [Common Craftsmanship](../qualities/craftsmanship.md) bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty. Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.
+Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. [Common Craftsmanship](../qualities/craftsmanship.md) bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons.
+
+Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty.
+
+Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.
 
 _Source: BC Core Rulebook, p. 190_
 
@@ -776,7 +866,13 @@ _Source: RT Into the Storm, p. 142_
 
 #### Black Crusade
 
-Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to [Medicae](../skills/medicae-skill.md) Tests, +5 to [Interrogation](../skills/interrogation-skill.md) Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. [Good Craftsmanship](../qualities/craftsmanship.md) versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the [Toxic](../qualities/toxic-quality.md) (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
+Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister.
+
+The blade-tines grant the Heretic +5 to [Medicae](../skills/medicae-skill.md) Tests, +5 to [Interrogation](../skills/interrogation-skill.md) Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2.
+
+[Good Craftsmanship](../qualities/craftsmanship.md) versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the [Toxic](../qualities/toxic-quality.md) (0) Quality.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
 
 _Source: BC Core Rulebook, p. 191_
 
@@ -838,19 +934,33 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 
 #### Black Crusade
 
-Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb to altering a Heretic from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for player characters (though a Heretic may encounter many an unfortunate fellow Chaos worshipper who has suffered such a fate). Good cerebral implants are very rare even among the elite and powerful, and are exceedingly difficult to arrange, becoming Near Unique in availability. These bestow Unnatural Intelligence (+2) (see page 144) and grants +20 bonuses to Logic and Lore Tests for the superior mental capabilities they now enjoy.
+Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb to altering a Heretic from human to mechanism.
+
+Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship.
+
+Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for player characters (though a Heretic may encounter many an unfortunate fellow Chaos worshipper who has suffered such a fate).
+
+Good cerebral implants are very rare even among the elite and powerful, and are exceedingly difficult to arrange, becoming Near Unique in availability. These bestow Unnatural Intelligence (+2) (see page 144) and grants +20 bonuses to Logic and Lore Tests for the superior mental capabilities they now enjoy.
 
 _Source: BC Core Rulebook, p. 191_
 
 #### Only War
 
-Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb, to altering a character from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship Characteristics. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for Player Characters. Good cerebral implants are very rare even among the high ranking officers of the Guard, and are exceedingly difficult to arrange, becoming Near Unique in availability. These grant the user the Unnatural Intelligence (2) Trait (see page 158) and a +20 bonus to Logic and Lore Tests, thanks to the superior mental capabilities he now enjoys.
+Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb, to altering a character from human to mechanism.
+
+Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship Characteristics.
+
+Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for Player Characters.
+
+Good cerebral implants are very rare even among the high ranking officers of the Guard, and are exceedingly difficult to arrange, becoming Near Unique in availability. These grant the user the Unnatural Intelligence (2) Trait (see page 158) and a +20 bonus to Logic and Lore Tests, thanks to the superior mental capabilities he now enjoys.
 
 _Source: OW Core Rulebook, p. 207_
 
 #### Dark Heresy (2nd ed.)
 
-Commonly used to repair a severely damaged brain or (hopefully) augment its abilities, these often-risky implant systems represent a major step from simply replacing a limb to altering a character from human to mechanism. Common-level implants can restore paralysed and brain-damaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence, and Fellowship characteristics.
+Commonly used to repair a severely damaged brain or (hopefully) augment its abilities, these often-risky implant systems represent a major step from simply replacing a limb to altering a character from human to mechanism.
+
+Common-level implants can restore paralysed and brain-damaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence, and Fellowship characteristics.
 
 - Poor versions restore brain function, but destroy the subject’s personality and memories, rendering them no better than a servitor, and as such are unsuitable for PCs.
 - Good cerebral implants are very rare even among high ranking Imperial officials, and are exceedingly difficult to acquire, becoming Near Unique in Availability. These grant the user the Unnatural Intelligence (2) trait (see page 139) and a +20 bonus to Logic and Lore tests, thanks to the superior mental capabilities he now enjoys.
@@ -895,7 +1005,15 @@ _Source: BC Core Rulebook, p. 191_
 
 #### Dark Heresy (1st ed.)
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action.
+
+Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan.
+
+Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality.
+
+Good: As Common, but the weapon functions as being best craftsmanship.
+
+Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -909,7 +1027,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 #### Dark Heresy (1st ed.)
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action.
+
+Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan.
+
+Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality.
+
+Good: As Common, but the weapon functions as being best craftsmanship.
+
+Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -923,7 +1049,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 #### Dark Heresy (1st ed.)
 
-Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action.
+
+Poor: The bionic weapon functions as normal, but gains the [Unreliable](../qualities/unreliable-quality.md) Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan.
+
+Common: As Poor, but the weapon loses the [Unreliable](../qualities/unreliable-quality.md) Quality.
+
+Good: As Common, but the weapon functions as being best craftsmanship.
+
+Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
@@ -938,7 +1072,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-These systems may be used to repair a severely damaged brain, or seek to augment its abilities. Common cortex implants are used to restore paralysed and brain-damaged individuals to some semblance of normality. The best that can be managed by these systems is a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. In addition, such characters gain 1d10 Insanity Points. Poor cortex implants restore brain function but destroy the personality and memories of the subject, effectively making them a servitor, and are obviously unsuitable for characters. Good cortex implants are extremely rare even among the Mechanicus, and their creation is an almost lost art (therefore they cost ten times the usual cost for a rare item). They grant the trait Unnatural Intelligence (×2) (see page 332) and in addition perform all the functions of a cogitator system. However, characters with this implant gain 1d10 Insanity Points.
+These systems may be used to repair a severely damaged brain, or seek to augment its abilities. Common cortex implants are used to restore paralysed and brain-damaged individuals to some semblance of normality. The best that can be managed by these systems is a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. In addition, such characters gain 1d10 Insanity Points.
+
+Poor cortex implants restore brain function but destroy the personality and memories of the subject, effectively making them a servitor, and are obviously unsuitable for characters. Good cortex implants are extremely rare even among the Mechanicus, and their creation is an almost lost art (therefore they cost ten times the usual cost for a rare item). They grant the trait Unnatural Intelligence (×2) (see page 332) and in addition perform all the functions of a cogitator system. However, characters with this implant gain 1d10 Insanity Points.
 
 _Source: DH1 Core Rulebook, p. 156_
 
@@ -973,7 +1109,9 @@ _Source: RT Core Rulebook, p. 150_
 
 #### Black Crusade
 
-Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury. [Common Craftsmanship](../qualities/craftsmanship.md) armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head
+Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury.
+
+[Common Craftsmanship](../qualities/craftsmanship.md) armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head
 
 _Source: BC Core Rulebook, p. 191_
 
@@ -1003,31 +1141,57 @@ _Source: DH2 Core Rulebook, p. 183_
 
 #### Dark Heresy (1st ed.)
 
-Sight, hearing and even touch and taste may be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are troublesome and poor imitations of the real thing (hearing may be troubled by static, vision glitches or rendered in low-resolution monochrome, and so on). A character with this system takes a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself (deafening noises, blinding flashes and so on). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 142 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 329). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of cost.
+Sight, hearing and even touch and taste may be duplicated artificially, and more esoteric senses may be added.
+
+Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are troublesome and poor imitations of the real thing (hearing may be troubled by static, vision glitches or rendered in low-resolution monochrome, and so on). A character with this system takes a –20 penalty to Tests made involving the cybernetic sense.
+
+Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself (deafening noises, blinding flashes and so on). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 142 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 329). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of cost.
 
 _Source: DH1 Core Rulebook, p. 156_
 
 #### Rogue Trader
 
-Sight, hearing, touch, and taste can be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are problem-ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself—such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (counting as a telescopic sight, see page 134 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 364). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
+Sight, hearing, touch, and taste can be duplicated artificially, and more esoteric senses may be added.
+
+Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects.
+
+Poor cybernetic senses are problem-ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense.
+
+Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself—such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (counting as a telescopic sight, see page 134 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 364). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
 
 _Source: RT Core Rulebook, p. 150_
 
 #### Deathwatch
 
-Sight, hearing, touch, and taste may all need to be duplicated artificially when nerves or organs are damaged. Followers of the Machine God sometimes add more esoteric senses. Common systems, while usually very obviously artificial, duplicate the approximate range of normal senses adequately and have no further game effects. Exceptional cybernetic senses grant the Heightened Senses Talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (duplicating the effect of a telescopic sight for any ranged weapon used, a full photo-visor, and/or a system duplicating the Dark Sight Trait. Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
+Sight, hearing, touch, and taste may all need to be duplicated artificially when nerves or organs are damaged. Followers of the Machine God sometimes add more esoteric senses.
+
+Common systems, while usually very obviously artificial, duplicate the approximate range of normal senses adequately and have no further game effects.
+
+Exceptional cybernetic senses grant the Heightened Senses Talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (duplicating the effect of a telescopic sight for any ranged weapon used, a full photo-visor, and/or a system duplicating the Dark Sight Trait. Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
 
 _Source: DW Core Rulebook, p. 179_
 
 #### Black Crusade
 
-Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation. Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects. Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense. [Good Craftsmanship](../qualities/craftsmanship.md) implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.
+Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation.
+
+Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects.
+
+Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense.
+
+[Good Craftsmanship](../qualities/craftsmanship.md) implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.
 
 _Source: BC Core Rulebook, p. 191_
 
 #### Only War
 
-Sight, hearing, smell, touch, and taste can be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are problem-ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses Talent for that particular sense and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises and blinding flashes. Basic and advanced cybernetic eyes can also incorporate magnifying lenses, a full photo-visor, and/or a system granting the Dark-Sight Trait (see page 155). Basic or advanced cybernetic hearing can also include an internal micro-bead system.
+Sight, hearing, smell, touch, and taste can be duplicated artificially, and more esoteric senses may be added.
+
+Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects.
+
+Poor cybernetic senses are problem-ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense.
+
+Good cybernetic senses grant the Heightened Senses Talent for that particular sense and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises and blinding flashes. Basic and advanced cybernetic eyes can also incorporate magnifying lenses, a full photo-visor, and/or a system granting the Dark-Sight Trait (see page 155). Basic or advanced cybernetic hearing can also include an internal micro-bead system.
 
 _Source: OW Core Rulebook, p. 207_
 
@@ -1073,7 +1237,9 @@ _Source: BC Tome of Decay, p. 46_
 
 #### Black Crusade
 
-Expanding the realms of the senses is a common desire and this implant allows a Heretic a glimpse at what rewards true devotion might bring. Concentrating (a Half Action) allows the user to duplicate the effects of special sensory system. Common implants function as a standard Auspex (see page 184). Poor models offer only a single detection ability (either heat, harmful radiation, or electromagnetic fields) with only a 20m range. Good systems act as a full Auspex but also allow a re-roll on Perception based tests when it is in use.
+Expanding the realms of the senses is a common desire and this implant allows a Heretic a glimpse at what rewards true devotion might bring. Concentrating (a Half Action) allows the user to duplicate the effects of special sensory system.
+
+Common implants function as a standard Auspex (see page 184). Poor models offer only a single detection ability (either heat, harmful radiation, or electromagnetic fields) with only a 20m range. Good systems act as a full Auspex but also allow a re-roll on Perception based tests when it is in use.
 
 _Source: BC Core Rulebook, p. 192_
 
@@ -1092,9 +1258,13 @@ Designed as a more heavy-duty replacement for standard internal power units, the
 
 - Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the [Shocking](../qualities/shocking-quality.md) Quality.
 - Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the [Shocking](../qualities/shocking-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities.
-- Luminen Shield/Luminen Barrier: Can be activated as a Reaction.
+- Luminen Shield/Luminen Barrier:
+
+  Can be activated as a Reaction.
 - Luminen Charge: Tests are 2 steps easier (i.e. Hard (–20) Test becomes a Challenging (+0) Test).
-- Maglev Grace/Maglev Transcendence: Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours.
+- Maglev Grace/Maglev Transcendence:
+
+  Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours.
 - Electrical Succour: Takes half a minute to conduct and becomes an Easy (+30) Toughness Test.
 - Ferric Lure/Ferric Summons: Become Free Actions.
 - Integrated Weapon: The weapon gains the [Reliable](../qualities/reliable-quality.md) Weapon Quality.
@@ -1171,7 +1341,11 @@ _Source: RT Into the Storm, p. 142_
 
 #### Dark Heresy (1st ed.)
 
-As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
+As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent.
+
+Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait.
+
+Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infusion”)_
 
@@ -1185,7 +1359,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infu
 
 #### Dark Heresy (1st ed.)
 
-As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
+As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent.
+
+Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait.
+
+Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
 
 _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infusion”)_
 
@@ -1259,7 +1437,9 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 183.
 
 #### Rogue Trader
 
-These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades.
+These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics.
+
+Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades.
 
 _Source: RT Hostile Acquisitions, p. 70_
 
@@ -1344,7 +1524,13 @@ _Source: DH2 Errata and FAQ v1.2, p. 3_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-On the high gravity world of Karrik, the Arbitrators must augment their armour and equipment with powerful servomotors to operate outside of the orbiting Precinct Fortress. The tithe of Ogryns to the Imperial Guard regiments is constantly under threat by slavers who see the worlds location on the outskirts of the sector as a sign of easy prey. While the enhanced power armour of the Arbitrators and Judges who serve there has suited them well over the last century, the Lock-Arm has become a right of passage for local Adeptus Arbites personnel. Those Ogryn who have fallen under the sway of slavers make excellent body guards, and while easily tricked, they are violent and potent melee combatants. When they turn their formidable mass to an Arbitrator, armour can sometimes prove useless. The Ogryn will often attempt to tear off the arm of a subject, mangling it within the power armour in the process. It is in this way that many Karrikian Arbitrators come to possess a Lock-Arm, a powerful servo-nhanced augmetic that is powerful even by the standards of an Ogryn. In addition to the enhanced strength, the arm contains dozens of magnetic field generators, and reactive grapple stakes. Such a powerful cybernetic would otherwise be torn from the body of the user, or they would be lifted from the ground. When required, the arm fires the stakes or magnetic grapples to nearby supports at multipe angles, bracing against a more sturdy frame, allowing a unnaturally strong suspect to be restrained without harming the user. A character with a Karrikian Lock-Arm is treated as having Unnatural Strength (x3) for the purposes of grappling or restraining a target. In addition, the user gains a +20 bonus to Strength when making melee attacks using the arm.
+On the high gravity world of Karrik, the Arbitrators must augment their armour and equipment with powerful servomotors to operate outside of the orbiting Precinct Fortress. The tithe of Ogryns to the Imperial Guard regiments is constantly under threat by slavers who see the worlds location on the outskirts of the sector as a sign of easy prey. While the enhanced power armour of the Arbitrators and Judges who serve there has suited them well over the last century, the Lock-Arm has become a right of passage for local Adeptus Arbites personnel.
+
+Those Ogryn who have fallen under the sway of slavers make excellent body guards, and while easily tricked, they are violent and potent melee combatants. When they turn their formidable mass to an Arbitrator, armour can sometimes prove useless. The Ogryn will often attempt to tear off the arm of a subject, mangling it within the power armour in the process.
+
+It is in this way that many Karrikian Arbitrators come to possess a Lock-Arm, a powerful servo-nhanced augmetic that is powerful even by the standards of an Ogryn. In addition to the enhanced strength, the arm contains dozens of magnetic field generators, and reactive grapple stakes. Such a powerful cybernetic would otherwise be torn from the body of the user, or they would be lifted from the ground. When required, the arm fires the stakes or magnetic grapples to nearby supports at multipe angles, bracing against a more sturdy frame, allowing a unnaturally strong suspect to be restrained without harming the user.
+
+A character with a Karrikian Lock-Arm is treated as having Unnatural Strength (x3) for the purposes of grappling or restraining a target. In addition, the user gains a +20 bonus to Strength when making melee attacks using the arm.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 95 (fan)_
 
@@ -1360,7 +1546,13 @@ _Source: RT Legends of the Expanse (2-9-18), p. 95 (fan)_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-The Cyber-Mastiff ’s of Hive Subrique are well known for their augmented gene-spoor and scent tracking abilities. Several attempts have been made to create portable versions of the device, but none have met with any success among the Calixian Adeptus Mechanicus. Refusing to believe that such a thing was impossible, Tech-Wright Ontuo began a lifelong quest to uncover the secrets of the chemicals in the oceans of Landsunder, and to unlock their detection secrets. The end result was the Landrian Revealer. Rather than processing the data through a cogitator, the Landrian Revealer fills the users eyes with phero-conductive chemicals, literally allowing him to see scents and other biological markers. This augmetic is typically installed on a single eye, so that the user may still choose to see the world normally most of the time. A character equipped with a Landrian Revealer gains the Heightened Sense (Smell) and Talented (Tracking) talents. In addition, when blinded he may locate targets by their smell and only suffers a -10 penalty to Ballistic or Weapon Skill tests. It is a half-action to flood the eye with chemicals, activating the device. Good Quality versions of the Landrian Revealer impose no penalty to Ballistic Skill and Weapon Skill Tests when blinded. Those of Best Quality also include powerful Photovisors or Infra-Red goggle augmentations.
+The Cyber-Mastiff ’s of Hive Subrique are well known for their augmented gene-spoor and scent tracking abilities. Several attempts have been made to create portable versions of the device, but none have met with any success among the Calixian Adeptus Mechanicus. Refusing to believe that such a thing was impossible, Tech-Wright Ontuo began a lifelong quest to uncover the secrets of the chemicals in the oceans of Landsunder, and to unlock their detection secrets. The end result was the Landrian Revealer.
+
+Rather than processing the data through a cogitator, the Landrian Revealer fills the users eyes with phero-conductive chemicals, literally allowing him to see scents and other biological markers. This augmetic is typically installed on a single eye, so that the user may still choose to see the world normally most of the time.
+
+A character equipped with a Landrian Revealer gains the Heightened Sense (Smell) and Talented (Tracking) talents. In addition, when blinded he may locate targets by their smell and only suffers a -10 penalty to Ballistic or Weapon Skill tests. It is a half-action to flood the eye with chemicals, activating the device.
+
+Good Quality versions of the Landrian Revealer impose no penalty to Ballistic Skill and Weapon Skill Tests when blinded. Those of Best Quality also include powerful Photovisors or Infra-Red goggle augmentations.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
@@ -1374,7 +1566,9 @@ _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
 #### Dark Heresy (1st ed.)
 
-The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds. Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to [Climb](../skills/climb-skill.md) Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
+The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds.
+
+Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to [Climb](../skills/climb-skill.md) Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
 
 _Source: DH1 The Lathe Worlds, p. 67_
 
@@ -1428,13 +1622,17 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 #### Black Crusade, Only War
 
-The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system.
+The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks.
+
+With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system.
 
 - Ordinary (+10): Simple Power Cell, Illuminator
 - Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal
 - Difficult (–10): Shuttle electronics, Servo-Skull
 - Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith
-- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device call also be used offensively, however it requires Talents to use properly (see page 127). Only a Heretic with Mechanicus Implants may use this device. [Poor Craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness Tests made to use them (in effect, the Toughness Tests become one Degree more difficult). Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them (in effect, making the Tests one Degree easier).
+- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device call also be used offensively, however it requires Talents to use properly (see page 127). Only a Heretic with Mechanicus Implants may use this device.
+
+  [Poor Craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness Tests made to use them (in effect, the Toughness Tests become one Degree more difficult). Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them (in effect, making the Tests one Degree easier).
 
 _Source: BC Core Rulebook, p. 192_
 
@@ -1448,7 +1646,9 @@ This implanted energy source charges internal capacitors, allowing the character
 - Challenging (+0): Lasgun charge pack, dataslate
 - Difficult (–10): Shuttle launch systems, servo-skull
 - Hard (–20): Lascannon charge pack, servitor
-- Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device. [Poor craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
+- Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device.
+
+  [Poor craftsmanship](../qualities/craftsmanship.md) variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
 
 _Source: DH2 Core Rulebook, p. 184_
 
@@ -1502,7 +1702,13 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 184.
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-Imposters from around the Calixis Sector routinely make a pilgrimage to Malfi to see one of the few surgeons capable of performing a unique, painful, and dangerous operation. Hundreds of electro-flexible plates are inserted beneath the subject’s skin, and linked into a series of micro-servo’s. Using a data-slate, the subject is able to manipulate the plates so that his facial structure is reshaped. The process is extremely painful; many users of the Malfian Dermaguise become addicted to drugs to help compensate for the pain. The movement of the plates can tear through the skin or stretch flesh in odd ways. After using the Dermaguise it often takes days for the skin to heal around the new form properly, although minor alterations can heal much quicker. Over-use of the device can damage muscles and facial tissue, even rendering a subject unable to make normal facial expressions without using the device. It requires 5 rounds and a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to change the user’s visage, which grants a +20 bonus to any [Disguise](../skills/disguise-skill.md) Tests made to impersonate another person and causes 1 level of Fatigue. This bonus increases to +30 after the Fatigue has been removed (as the stretched skin heals). If the Tech-Use Test is failed, the user suffers 1 point of Tearing Damage (not reduced by Toughness) per Degree of Failure as his muscles are strained and his face is torn open by metal. If the test is failed by more than 3 Degrees of Failure, the user must succeed on a Hard (-20) Toughness Test or lose 1d5 Fellowship as his face is permanently damaged. The process of facial reconfiguration may be shortened from 5 rounds to as little as 1 round, but every round reduced imposes a cumulative -10 penalty to the Tech-Use Test. Good Quality versions of this augmetic include small pigment scrubbers strategically placed all over the body, allowing the user to darken or lighten his skin tone as well. There are no Best Quality versions of this augmetic.
+Imposters from around the Calixis Sector routinely make a pilgrimage to Malfi to see one of the few surgeons capable of performing a unique, painful, and dangerous operation. Hundreds of electro-flexible plates are inserted beneath the subject’s skin, and linked into a series of micro-servo’s. Using a data-slate, the subject is able to manipulate the plates so that his facial structure is reshaped.
+
+The process is extremely painful; many users of the Malfian Dermaguise become addicted to drugs to help compensate for the pain. The movement of the plates can tear through the skin or stretch flesh in odd ways. After using the Dermaguise it often takes days for the skin to heal around the new form properly, although minor alterations can heal much quicker. Over-use of the device can damage muscles and facial tissue, even rendering a subject unable to make normal facial expressions without using the device.
+
+It requires 5 rounds and a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test to change the user’s visage, which grants a +20 bonus to any [Disguise](../skills/disguise-skill.md) Tests made to impersonate another person and causes 1 level of Fatigue. This bonus increases to +30 after the Fatigue has been removed (as the stretched skin heals). If the Tech-Use Test is failed, the user suffers 1 point of Tearing Damage (not reduced by Toughness) per Degree of Failure as his muscles are strained and his face is torn open by metal. If the test is failed by more than 3 Degrees of Failure, the user must succeed on a Hard (-20) Toughness Test or lose 1d5 Fellowship as his face is permanently damaged. The process of facial reconfiguration may be shortened from 5 rounds to as little as 1 round, but every round reduced imposes a cumulative -10 penalty to the Tech-Use Test.
+
+Good Quality versions of this augmetic include small pigment scrubbers strategically placed all over the body, allowing the user to darken or lighten his skin tone as well. There are no Best Quality versions of this augmetic.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
@@ -1519,7 +1725,9 @@ _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-This powerful shoulder-mounted mechadendrite is designed for heavy lifting and manipulation of industrial gear. Built of fire-hardened ceramite and steel, this limb may extend to a length of 1.5m. When using the arm, the character gains a +20 bonus to Strength Tests. This limb is tipped with two sets of gripping and crushing pincers. These may be locked around a suitable anchor point as a Free Action to safely tether the Tech-Priest to lifting gear, high gantries and so on. Finally, a character may use the manipulator as a club. It counts as a Primitive weapon that deals 1d5+2 Impact Damage. The manipulator may not be used for any task requiring fine manipulation (typing on a key pad, handling delicate objects, doing up a zip and so on). You must have the appropriate Mechadendrite Use talent to operate this implant.
+This powerful shoulder-mounted mechadendrite is designed for heavy lifting and manipulation of industrial gear. Built of fire-hardened ceramite and steel, this limb may extend to a length of 1.5m. When using the arm, the character gains a +20 bonus to Strength Tests. This limb is tipped with two sets of gripping and crushing pincers. These may be locked around a suitable anchor point as a Free Action to safely tether the Tech-Priest to lifting gear, high gantries and so on. Finally, a character may use the manipulator as a club. It counts as a Primitive weapon that deals 1d5+2 Impact Damage.
+
+The manipulator may not be used for any task requiring fine manipulation (typing on a key pad, handling delicate objects, doing up a zip and so on). You must have the appropriate Mechadendrite Use talent to operate this implant.
 
 _Source: DH1 Core Rulebook, p. 156_
 
@@ -1527,13 +1735,17 @@ Same text in: RT Core Rulebook p. 151.
 
 #### Black Crusade
 
-Possibly the most common form of mechadendrite, this artificial limb is a great aid to those working in industrial or technical areas and allows a Heretic to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength Tests; the viscous gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers may be used in combat to make melee attacks. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). The Manipulator Mechadendrite deals 1d10+2 I Damage. While powerful, the manipulator is not subtle and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like will only end with ruined equipment or failed summoning. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+Possibly the most common form of mechadendrite, this artificial limb is a great aid to those working in industrial or technical areas and allows a Heretic to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength Tests; the viscous gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers may be used in combat to make melee attacks. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). The Manipulator Mechadendrite deals 1d10+2 I Damage.
+
+While powerful, the manipulator is not subtle and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like will only end with ruined equipment or failed summoning. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
 
 _Source: BC Core Rulebook, p. 193_
 
 #### Only War
 
-Possibly the most common form of mechadendrite, this artificial limb is a great aid to Enginseers working to repair vehicles in the heat of battle, allowing them to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength-based Tests; the vicious gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers can be used in combat to make melee attacks. The character can strike with it as his Reaction for the Round or use it to make a Standard Attack (so long as it is only used once per Round). The manipulator mechadendrite deals 1d10+2 I Damage. While powerful, the manipulator is not subtle, and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like only ends with equipment being dropped, smashed, or otherwise ruined. A character must have the appropriate Mechadendrite Use Talent to operate this implant.
+Possibly the most common form of mechadendrite, this artificial limb is a great aid to Enginseers working to repair vehicles in the heat of battle, allowing them to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength-based Tests; the vicious gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers can be used in combat to make melee attacks. The character can strike with it as his Reaction for the Round or use it to make a Standard Attack (so long as it is only used once per Round). The manipulator mechadendrite deals 1d10+2 I Damage.
+
+While powerful, the manipulator is not subtle, and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like only ends with equipment being dropped, smashed, or otherwise ruined. A character must have the appropriate Mechadendrite Use Talent to operate this implant.
 
 _Source: OW Core Rulebook, p. 208_
 
@@ -1611,7 +1823,9 @@ _Source: DH2 Errata and FAQ v1.2, p. 12_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds. Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to [Climb](../skills/climb-skill.md) Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
+The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds.
+
+Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to [Climb](../skills/climb-skill.md) Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
@@ -1625,7 +1839,9 @@ _Source: RT Legends of the Expanse (2-9-18), p. 96 (fan)_
 
 #### Black Crusade
 
-This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no [Poor Craftsmanship](../qualities/craftsmanship.md) versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
+This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times.
+
+There are no [Poor Craftsmanship](../qualities/craftsmanship.md) versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
 
 _Source: BC Core Rulebook, p. 190_
 
@@ -1752,25 +1968,45 @@ _Source: DH2 Core Rulebook, p. 185_
 
 #### Dark Heresy (1st ed.)
 
-These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device, and see very widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic or crude MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the spinal plug. Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking. Poor MIU systems require a successful Willpower Test to use and impose a –10 penalty to interact with machine spirits. Good models grant a +10 bonus to communicate with machine spirits, and with Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
+These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device, and see very widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic or crude MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the spinal plug.
+
+Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking.
+
+Poor MIU systems require a successful Willpower Test to use and impose a –10 penalty to interact with machine spirits.
+
+Good models grant a +10 bonus to communicate with machine spirits, and with Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
 
 _Source: DH1 Core Rulebook, p. 157_
 
 #### Rogue Trader
 
-These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md), or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking. Poor MIU systems require a successful Willpower Test to use and impose a –10 penalty to interact with machine spirits. Good models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems. In addition, an MIU gives the user the ability to experience the senses of any familiars he controls (such as a servo-skull or grapplehawk, see page 375) as if he were present.
+These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug.
+
+Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md), or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking.
+
+Poor MIU systems require a successful Willpower Test to use and impose a –10 penalty to interact with machine spirits.
+
+Good models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems. In addition, an MIU gives the user the ability to experience the senses of any familiars he controls (such as a servo-skull or grapplehawk, see page 375) as if he were present.
 
 _Source: RT Core Rulebook, p. 151_
 
 #### Only War
 
-These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) or [Operate](../skills/operate-skill.md) Tests used in conjunction with devices capable of MIU linking. Poor MIU systems require a Willpower Test to use and impose a –10 penalty when attempting to interface with a device. Good models grant a +10 bonus to communicate with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill Tests made as part of interfacing with the MIU systems.
+These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug.
+
+Common models impose no modifiers to machine spirit communication and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) or [Operate](../skills/operate-skill.md) Tests used in conjunction with devices capable of MIU linking.
+
+Poor MIU systems require a Willpower Test to use and impose a –10 penalty when attempting to interface with a device.
+
+Good models grant a +10 bonus to communicate with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill Tests made as part of interfacing with the MIU systems.
 
 _Source: OW Core Rulebook, p. 209_
 
 #### Dark Heresy (2nd ed.)
 
-These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus, who regard them as objects of divine communion. A basic model involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication, and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) or [Operate](../skills/operate-skill.md) tests used in conjunction with devices capable of MIU linking.
+These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus, who regard them as objects of divine communion. A basic model involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug.
+
+Common models impose no modifiers to machine spirit communication, and add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md) or [Operate](../skills/operate-skill.md) tests used in conjunction with devices capable of MIU linking.
 
 - Poor MIU systems require a Challenging (+0) Willpower test to use and impose a –10 penalty when attempting to interface with a device.
 - Good models grant a +10 bonus to commune with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill tests made as part of interfacing with the MIU systems.
@@ -1809,7 +2045,13 @@ _Source: RT Living Errata v1.4, p. 12_
 
 #### Black Crusade
 
-Also known as sense-links, these arcane implants allow direct interface with a machine or technological device. A basic MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the flesh plug. Common models add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking. Poor systems are not properly tuned to the user’s brainwaves and require a successful Willpower Test to use. They impose a –10 penalty when attempting to interface with the device. Good models, however, are perfectly tuned and the user feels the interfaced devices as if they were parts of their own body, even to specially modified weapons. They grant a +10 bonus to Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
+Also known as sense-links, these arcane implants allow direct interface with a machine or technological device. A basic MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the flesh plug.
+
+Common models add a +10 bonus to [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md) or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU linking.
+
+Poor systems are not properly tuned to the user’s brainwaves and require a successful Willpower Test to use. They impose a –10 penalty when attempting to interface with the device.
+
+Good models, however, are perfectly tuned and the user feels the interfaced devices as if they were parts of their own body, even to specially modified weapons. They grant a +10 bonus to Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
 
 _Source: BC Core Rulebook, p. 194_
 
@@ -1855,7 +2097,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 140_
 
 #### Deathwatch
 
-These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among Techmarines. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models give no modifiers to machine spirit communication and add a +10 bonus to the [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md), or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU link. Exceptional models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems.
+These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among Techmarines. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug.
+
+Common models give no modifiers to machine spirit communication and add a +10 bonus to the [Tech-Use](../skills/tech-use-skill.md), [Pilot](../skills/pilot-skill.md), or [Drive](../skills/drive-skill.md) Tests used in conjunction with devices capable of MIU link. Exceptional models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems.
 
 _Source: DW Core Rulebook, p. 179 (described under “Mind Impulse Unit (Miu)”)_
 
@@ -1871,19 +2115,25 @@ _Source: DW Core Rulebook, p. 179 (described under “Mind Impulse Unit (Miu)”
 
 #### Rogue Trader
 
-Unlike the more advanced version normally only granted to priests of the Adeptus Mechanicus, this version is more simplified, allowing the user to remotely operate a single weapon which is normally attached to the shoulder. While not as elaborate, it is easier to use and a favourite of many militant professions. This system allows user to fire an additional ranged weapon as a Free Action—using his full Ballistic Skill—no matter what other actions he may be taking at the time. This additional weapon must be connected to the user via the MIU weapon interface, and are often equipped as a shoulder-mount.
+Unlike the more advanced version normally only granted to priests of the Adeptus Mechanicus, this version is more simplified, allowing the user to remotely operate a single weapon which is normally attached to the shoulder. While not as elaborate, it is easier to use and a favourite of many militant professions.
+
+This system allows user to fire an additional ranged weapon as a Free Action—using his full Ballistic Skill—no matter what other actions he may be taking at the time. This additional weapon must be connected to the user via the MIU weapon interface, and are often equipped as a shoulder-mount.
 
 _Source: RT Core Rulebook, p. 152_
 
 #### Only War
 
-Unlike the more advanced version normally only granted to priests of the Adeptus Mechanicus, this version is more simplified, allowing the user to remotely operate a single weapon which is normally attached to the shoulder. While not as elaborate, it is easier to use and a favourite of many militant professions. This system allows the user to fire the linked ranged weapon as a Free Action during his Turn. Note that he can still only take a single Action with the Attack Subtype during his Turn. This additional weapon must be connected to the user via the MIU wepaon interface, and is often equipped as a shoulder mount.
+Unlike the more advanced version normally only granted to priests of the Adeptus Mechanicus, this version is more simplified, allowing the user to remotely operate a single weapon which is normally attached to the shoulder. While not as elaborate, it is easier to use and a favourite of many militant professions.
+
+This system allows the user to fire the linked ranged weapon as a Free Action during his Turn. Note that he can still only take a single Action with the Attack Subtype during his Turn. This additional weapon must be connected to the user via the MIU wepaon interface, and is often equipped as a shoulder mount.
 
 _Source: OW Core Rulebook, p. 209_
 
 #### Dark Heresy (2nd ed.)
 
-Unlike the more advanced MIU version normally only granted to priests of the Adeptus Mechanicus, this model is more simplified, allowing the user to remotely operate a single weapon which is attached user’s body. While not as elaborate, it is easier to use and a favourite of many militant professions. This system allows the user to fire the linked ranged weapon as a Free Action during his turn. Note that he can still only take a single Action with the Attack subtype during his turn. This additional weapon must be connected to the user via the MIU weapon interface, and is usually equipped as a shoulder mount.
+Unlike the more advanced MIU version normally only granted to priests of the Adeptus Mechanicus, this model is more simplified, allowing the user to remotely operate a single weapon which is attached user’s body. While not as elaborate, it is easier to use and a favourite of many militant professions.
+
+This system allows the user to fire the linked ranged weapon as a Free Action during his turn. Note that he can still only take a single Action with the Attack subtype during his turn. This additional weapon must be connected to the user via the MIU weapon interface, and is usually equipped as a shoulder mount.
 
 _Source: DH2 Core Rulebook, p. 185_
 
@@ -1975,7 +2225,11 @@ _Source: RT Into the Storm, p. 142_
 
 #### Dark Heresy (1st ed.)
 
-As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus-Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus-Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo-Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.
+As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus-Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity.
+
+At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity.
+
+A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus-Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo-Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.
 
 _Source: DH1 The Lathe Worlds, p. 67_
 
@@ -2095,7 +2349,15 @@ _Source: DH2 Errata and FAQ v1.2, p. 12_
 
 #### Black Crusade
 
-Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements. A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action. Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10. [Exceptional Craftsmanship](../qualities/craftsmanship.md) from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements.
+
+A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action.
+
+Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10.
+
+[Exceptional Craftsmanship](../qualities/craftsmanship.md) from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests.
+
+A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
 
 _Source: BC Core Rulebook, p. 194_
 
@@ -2117,7 +2379,9 @@ _Source: OW Hammer of the Emperor, p. 127_
 
 #### Dark Heresy (1st ed.)
 
-A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the [Tearing](../qualities/tearing-quality.md) Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
+A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters.
+
+A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the [Tearing](../qualities/tearing-quality.md) Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
 
 _Source: DH1 The Lathe Worlds, p. 68_
 
@@ -2141,7 +2405,9 @@ _Source: OW Shield of Humanity, p. 132_
 
 #### Rogue Trader
 
-Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the [Tearing](../qualities/tearing-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) Qualities.
+Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights.
+
+A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the [Tearing](../qualities/tearing-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) Qualities.
 
 _Source: RT Hostile Acquisitions, p. 69_
 
@@ -2245,7 +2511,11 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 #### Dark Heresy (1st ed.)
 
-Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king. Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged. Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.
+Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king.
+
+Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged.
+
+Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.
 
 _Source: DH1 The Inquisitor's Handbook, p. 141_
 
@@ -2283,7 +2553,9 @@ _No description in source._
 
 #### Rogue Trader
 
-A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all [Disguise](../skills/disguise-skill.md) Tests. [Poor craftsmanship](../qualities/craftsmanship.md) versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
+A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability.
+
+A character with a twitch-mask gains a +10 bonus on all [Disguise](../skills/disguise-skill.md) Tests. [Poor craftsmanship](../qualities/craftsmanship.md) versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
 
 _Source: RT Hostile Acquisitions, p. 70_
 
@@ -2338,7 +2610,9 @@ _Source: OW Living Errata v1.0, p. 3_
 
 #### Dark Heresy (1st ed.)
 
-Interface circuitry is one of the greatest treasures preserved from the golden past by the Adeptus Mechanicus. Glimmering neuron-interface circuitry implanted into the tissues of the hands allows an intuitive interface between a pilot and his craft. The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System. Common: Interface implants grant a +10 bonus on [Pilot](../skills/pilot-skill.md) Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.
+Interface circuitry is one of the greatest treasures preserved from the golden past by the Adeptus Mechanicus. Glimmering neuron-interface circuitry implanted into the tissues of the hands allows an intuitive interface between a pilot and his craft. The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System.
+
+Common: Interface implants grant a +10 bonus on [Pilot](../skills/pilot-skill.md) Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.
 
 _Source: DH1 The Inquisitor's Handbook, p. 141 (described under “Vehicle Interface Circuitry”)_
 
@@ -2443,7 +2717,9 @@ _Source: RT Core Rulebook, p. 153_
 
 #### Rogue Trader
 
-An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.
+An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure.
+
+A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.
 
 _Source: RT Hostile Acquisitions, p. 69_
 

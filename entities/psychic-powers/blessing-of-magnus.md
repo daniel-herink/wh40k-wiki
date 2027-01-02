@@ -3,7 +3,7 @@ title: "Blessing of Magnus"
 slug: blessing-of-magnus
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, tzeentch-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
 
 ### Black Crusade
 
-The Thousand Sons have survived many a difficult trial in the past ten thousand years they have plied the galaxy. The Blessing of Magnus testifies to this as it bolsters their will in the face of great perils. The Thousand Sons Sorcerer gains the following benefits while using this power:
+The Thousand Sons have survived many a difficult trial in the past ten thousand years they have plied the galaxy. The Blessing of Magnus testifies to this as it bolsters their will in the face of great perils.
+
+The Thousand Sons Sorcerer gains the following benefits while using this power:
 
 - He gains a bonus to all Willpower Tests equal to five times his Psy Rating.
 - He may spend a Free Action once per turn to gain the benefits of Aiming (as though he had spent a Half Action). This ability only affects attacks made with force weapons.

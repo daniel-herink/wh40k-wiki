@@ -3,7 +3,7 @@ title: "Convincing Rhetoric"
 slug: convincing-rhetoric
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -22,6 +22,8 @@ sources:
 
 ### Rogue Trader
 
-This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike. This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Blather](../skills/blather-skill.md), [Performer](../skills/performer-skill.md) (Storyteller) Tests.
+This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike.
+
+This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for [Charm](../skills/charm-skill.md), [Command](../skills/command-skill.md), [Blather](../skills/blather-skill.md), [Performer](../skills/performer-skill.md) (Storyteller) Tests.
 
 _Source: RT Faith and Coin, p. 80_

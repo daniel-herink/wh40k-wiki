@@ -3,7 +3,7 @@ title: "Ready-Made Endeavours"
 slug: ready-made-endeavours
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -335,7 +335,13 @@ _Source: RT Into the Storm, p. 215–221_
 
 ## Criminal Endeavours
 
-The world of a Rogue Trader is filled with people and cultures that could only be described as morally reprehensible. There are those who have come to power by acts of betrayal, abuse of power, and murderous streaks that approach the scale of genocide. All of these actions can be within the scope of a Rogue Trader campaign focused on the criminal aspects of the setting. However, they need not be. The motivations behind a character’s actions are every bit as important as the actions themselves. The ends can justify the means. A Rogue Trader might only see his Warrant as a path to power and opportunity, regardless of the cost. Another might place his duties to the Imperium higher and commit comparable acts for the glory of the God-Emperor. This change in motive can make the latter character far more likeable than the former. A character driven solely by vices runs the risk of becoming a two-dimensional caricature. One who instead pursues a grand Endeavour, but performs heinous acts, may be portrayed as a sympathetic villain or even a roguish hero. Balancing on this tightrope can make the difference between a campaign that feels morally disturbing and one that challenges the players to evaluate hard moral choices. When fleshing out an Endeavour, it may be helpful to keep these choices in mind. Reacting to a moral quandary can bring whole new depth to game play. The following examples are merely suggested hooks that a Game Master might use to design criminal Endeavours. Refer to the Rogue Trader Core Rulebook page 277 for more information on designing Endeavours.
+The world of a Rogue Trader is filled with people and cultures that could only be described as morally reprehensible. There are those who have come to power by acts of betrayal, abuse of power, and murderous streaks that approach the scale of genocide. All of these actions can be within the scope of a Rogue Trader campaign focused on the criminal aspects of the setting. However, they need not be.
+
+The motivations behind a character’s actions are every bit as important as the actions themselves. The ends can justify the means. A Rogue Trader might only see his Warrant as a path to power and opportunity, regardless of the cost. Another might place his duties to the Imperium higher and commit comparable acts for the glory of the God-Emperor. This change in motive can make the latter character far more likeable than the former.
+
+A character driven solely by vices runs the risk of becoming a two-dimensional caricature. One who instead pursues a grand Endeavour, but performs heinous acts, may be portrayed as a sympathetic villain or even a roguish hero. Balancing on this tightrope can make the difference between a campaign that feels morally disturbing and one that challenges the players to evaluate hard moral choices. When fleshing out an Endeavour, it may be helpful to keep these choices in mind. Reacting to a moral quandary can bring whole new depth to game play.
+
+The following examples are merely suggested hooks that a Game Master might use to design criminal Endeavours. Refer to the Rogue Trader Core Rulebook page 277 for more information on designing Endeavours.
 
 ### Lesser Endeavours
 
@@ -451,7 +457,9 @@ The Explorers win a xenos star chart in a game of chance. The former owner stake
 
 **Themes:** Exploration
 
-The Explorers realise that the star chart leads deep into the Unbeholden Reaches. The journey through the warp should push their skills to the limits, as they encounter a chaotic pattern of instabilities en route. Their augur arrays soon reveal extensive life signs on the second planet from the star. Closer scans reveal extensive deposits of valuable minerals in the upper layers of the planet’s crust. The planet has a breathable atmosphere and acceptable gravity. The xenos identify themselves as the Cahlfey. They stand 150 centimetres in height and are trisymmetric. The Cahlfey are a peaceful, but primitive race of hunter-gatherers. The Explorers may easily exploit both of these aspects of the culture; either enslaving them or compelling them to grant tribute.
+The Explorers realise that the star chart leads deep into the Unbeholden Reaches. The journey through the warp should push their skills to the limits, as they encounter a chaotic pattern of instabilities en route. Their augur arrays soon reveal extensive life signs on the second planet from the star. Closer scans reveal extensive deposits of valuable minerals in the upper layers of the planet’s crust. The planet has a breathable atmosphere and acceptable gravity.
+
+The xenos identify themselves as the Cahlfey. They stand 150 centimetres in height and are trisymmetric. The Cahlfey are a peaceful, but primitive race of hunter-gatherers. The Explorers may easily exploit both of these aspects of the culture; either enslaving them or compelling them to grant tribute.
 
 **Objective 2: Tainted Goods**
 
@@ -487,7 +495,9 @@ Once defeated, the Stryxis captain again attempts to bargain with the Explorers.
 
 **Themes:** Criminal
 
-Stryxis vessels travel in caravans of poorly defended transports and light cruiser-sized Xebecs. Following the charts, the Explorers may choose to risk additional travel, targeting isolated transports or working with an allied fleet to target those accompanying Xebecs. In either case, the values of the cargo vary substantially from ship to ship. How Stryxis choose to value objects may not make sense to the Explorers, and the cargoes should include xenos artefacts that require time and expertise to decipher and sell. If the Explorers continue these attacks, the Stryxis move to counter the attacks surprisingly quickly. After a few attempts on isolated vessels, the xenos cease following the travel schedule and place Xebecs in unexpected locations. Keep in mind that the Stryxis always attempt to bargain for a trade-focused settlement before any weapons are fired.
+Stryxis vessels travel in caravans of poorly defended transports and light cruiser-sized Xebecs. Following the charts, the Explorers may choose to risk additional travel, targeting isolated transports or working with an allied fleet to target those accompanying Xebecs. In either case, the values of the cargo vary substantially from ship to ship. How Stryxis choose to value objects may not make sense to the Explorers, and the cargoes should include xenos artefacts that require time and expertise to decipher and sell.
+
+If the Explorers continue these attacks, the Stryxis move to counter the attacks surprisingly quickly. After a few attempts on isolated vessels, the xenos cease following the travel schedule and place Xebecs in unexpected locations. Keep in mind that the Stryxis always attempt to bargain for a trade-focused settlement before any weapons are fired.
 
 #### Blood Money
 
@@ -551,19 +561,25 @@ Selling goods to addicts is easy. Selling goods to addicts when one has a monopo
 
 **Themes:** Exploration
 
-While exploring a system in the Koronus Expanse, the Explorers discover a lost human colony. The colonials seem at peace with the world, and strangely oblivious to threats. The verdant planet contains few predators and abundant plant life. The native religion is focused on nature worship, particularly imbibing the sap of several species of tree. If the Explorers sample it, they immediately discover that the sap invokes a sense of complacency along with a steady stream of pleasing visions. The experience is instantly addictive—both physically and mentally. This may create complications for those who test it. Fortunately, the substance is easily harvested from the vast forests. Identifying a method to refine it into a more stable and portable compound is time consuming but eminently feasible. The only challenge is that saplings do not grow under any controlled conditions or off world.
+While exploring a system in the Koronus Expanse, the Explorers discover a lost human colony. The colonials seem at peace with the world, and strangely oblivious to threats. The verdant planet contains few predators and abundant plant life. The native religion is focused on nature worship, particularly imbibing the sap of several species of tree.
+
+If the Explorers sample it, they immediately discover that the sap invokes a sense of complacency along with a steady stream of pleasing visions. The experience is instantly addictive—both physically and mentally. This may create complications for those who test it. Fortunately, the substance is easily harvested from the vast forests. Identifying a method to refine it into a more stable and portable compound is time consuming but eminently feasible. The only challenge is that saplings do not grow under any controlled conditions or off world.
 
 **Objective 2: A Sampling**
 
 **Themes:** Criminal
 
-Initially, returning to Imperial worlds with the drugs is easy. They are sufficiently different from any existing pharmaceuticals that they do not set off alarms with existing cargo scans. Those who sample the goods immediately want more. This swiftly creates a distribution problem, as their supplies dwindle rapidly and procuring more requires an extended journey back through the Expanse. Sales of the drugs quickly begin to spiral, which soon brings Imperial attention with it. By the time a second shipment has returned, agents of the local planetary authorities, possibly in conjunction with the Adeptus Arbites, are looking for the drugs. The Ordos Xenos might even be involved in the hunt if members of the Administratum were exposed to the substance. At the same time, underworld syndicates are actively competing for contracts to distribute the drugs. Some of them are even willing to take extreme action to identify its ultimate source. The Explorers are offered generous sums to simply turn over the location of the drug’s origin along with the refining process.
+Initially, returning to Imperial worlds with the drugs is easy. They are sufficiently different from any existing pharmaceuticals that they do not set off alarms with existing cargo scans. Those who sample the goods immediately want more. This swiftly creates a distribution problem, as their supplies dwindle rapidly and procuring more requires an extended journey back through the Expanse. Sales of the drugs quickly begin to spiral, which soon brings Imperial attention with it. By the time a second shipment has returned, agents of the local planetary authorities, possibly in conjunction with the Adeptus Arbites, are looking for the drugs. The Ordos Xenos might even be involved in the hunt if members of the Administratum were exposed to the substance.
+
+At the same time, underworld syndicates are actively competing for contracts to distribute the drugs. Some of them are even willing to take extreme action to identify its ultimate source. The Explorers are offered generous sums to simply turn over the location of the drug’s origin along with the refining process.
 
 **Objective 3: The Crackdown**
 
 **Themes:** Military
 
-As the drug’s popularity skyrockets, it begins to have greater societal effects. Administrators are failing to perform their jobs, riots take place, and security forces are either drugged out of their minds or overwhelmed by crazed addicts. The Administratum judges that the planetary government is inadequate to control the situation and requisitions Imperial Guard forces to stabilise the planet. With their entrance, the Inquisition’s attention is also drawn to the matter, which leads to an official investigation. The additional oversight makes smuggling far more challenging and may lead back to the Explorers. As this occurs, supply problems begin to appear. The massive demand for the drug has begun to deplete the planet’s forests. When the trees start to die off, it creates a domino effect. Each tree that dies causes dozens of others to go with it. Natives who are suddenly deprived of their fix become frantic, violent addicts. Not only has the demand increased, but the available supply has begun to dwindle.
+As the drug’s popularity skyrockets, it begins to have greater societal effects. Administrators are failing to perform their jobs, riots take place, and security forces are either drugged out of their minds or overwhelmed by crazed addicts. The Administratum judges that the planetary government is inadequate to control the situation and requisitions Imperial Guard forces to stabilise the planet. With their entrance, the Inquisition’s attention is also drawn to the matter, which leads to an official investigation. The additional oversight makes smuggling far more challenging and may lead back to the Explorers.
+
+As this occurs, supply problems begin to appear. The massive demand for the drug has begun to deplete the planet’s forests. When the trees start to die off, it creates a domino effect. Each tree that dies causes dozens of others to go with it. Natives who are suddenly deprived of their fix become frantic, violent addicts. Not only has the demand increased, but the available supply has begun to dwindle.
 
 #### Snuff Out a Rival
 
@@ -575,19 +591,27 @@ A rival Rogue Trader has finally pushed the Explorers past their limits. Over ti
 
 **Themes:** Trade
 
-Their opponent is far too well secured for a simple assassination to resolve the matter. Even if that were adequate revenge, it would still leave his dynasty in a position to compete with the Explorers. Instead, they are faced with the challenge of beginning the Endeavour by reducing his working resources. The rival will be engaged in many of the same trades as the Explorers. Their best solution will be to find his trading partners and underbid them. This requires careful negotiations and cutthroat tactics. In the short term, it may even require them to sacrifice their own Profit Factor in order to more drastically reduce his.
+Their opponent is far too well secured for a simple assassination to resolve the matter. Even if that were adequate revenge, it would still leave his dynasty in a position to compete with the Explorers. Instead, they are faced with the challenge of beginning the Endeavour by reducing his working resources.
+
+The rival will be engaged in many of the same trades as the Explorers. Their best solution will be to find his trading partners and underbid them. This requires careful negotiations and cutthroat tactics. In the short term, it may even require them to sacrifice their own Profit Factor in order to more drastically reduce his.
 
 **Objective 2: Domination**
 
 **Themes:** Criminal
 
-As their opponent’s resources lessen, his defences decrease as well. Over time, he may be unable to repair his vessels or to rearm their munitions. Crew quality may slip as lost voidfarers are replaced by untrained pressgangs. The Explorers might even accelerate this process by recruiting his workforce away. This becomes a prime opportunity for acts of piracy. In many cases, they may simply destroy their rival’s resources rather than attempt to secure them. After all, anything they take may become evidence against them. At the same time, it might be unthinkable for a Rogue Trader to destroy such valuable assets rather than making them his own.
+As their opponent’s resources lessen, his defences decrease as well. Over time, he may be unable to repair his vessels or to rearm their munitions. Crew quality may slip as lost voidfarers are replaced by untrained pressgangs. The Explorers might even accelerate this process by recruiting his workforce away.
+
+This becomes a prime opportunity for acts of piracy. In many cases, they may simply destroy their rival’s resources rather than attempt to secure them. After all, anything they take may become evidence against them. At the same time, it might be unthinkable for a Rogue Trader to destroy such valuable assets rather than making them his own.
 
 **Objective 3: Elimination**
 
 **Themes:** Military
 
-As their rival’s resources dwindle, he becomes increasingly desperate. There is no doubt that he will know the Explorers are the ones responsible for his failing business. The question soon becomes a matter of which side will take direct action against the other first. This, invariably, leads to a military conflict, which may become one of substantial scale. The fleets of both Warrant holders may soon be arrayed against one another in a battle of epic proportions. Acts of sabotage might cripple the munitions of either fleet. Alternatively, a sophisticated confidence ploy might persuade some vessels to turn Traitor, reversing their loyalties at an opportune moment. Unless other Imperial resources are threatened, it’s likely that the Imperium will maintain a neutral stance regarding the matter. Some might see this as an opportunity for incrimination. If the Imperial Navy can be convinced that one side is in the wrong, the comparatively small Rogue Trader fleets become little more than a distraction.
+As their rival’s resources dwindle, he becomes increasingly desperate. There is no doubt that he will know the Explorers are the ones responsible for his failing business. The question soon becomes a matter of which side will take direct action against the other first. This, invariably, leads to a military conflict, which may become one of substantial scale.
+
+The fleets of both Warrant holders may soon be arrayed against one another in a battle of epic proportions. Acts of sabotage might cripple the munitions of either fleet. Alternatively, a sophisticated confidence ploy might persuade some vessels to turn Traitor, reversing their loyalties at an opportune moment.
+
+Unless other Imperial resources are threatened, it’s likely that the Imperium will maintain a neutral stance regarding the matter. Some might see this as an opportunity for incrimination. If the Imperial Navy can be convinced that one side is in the wrong, the comparatively small Rogue Trader fleets become little more than a distraction.
 
 #### Acquire a Titan
 
@@ -599,13 +623,17 @@ There are some conflicts where the only solution is to obtain a bigger gun. In m
 
 **Themes:** Exploration
 
-While searching through the Accursed Demesne, the Explorers come across an advanced xenos planet-bound civilisation. Through the course of negotiations, they discover that the xenos are, in fact, human mutants using technology developed from lost STC patterns. When this comes to light, things turn predictably hostile. The Explorers soon encounter a far greater military presence than they can overcome, though none of the forces have the technology required for reaching orbit. At the same time, the planet’s intact STC systems are a resource far too valuable to pass up. In addition, the planet has substantial mineral resources that are irresistible. The challenge becomes a question of how to defeat the military might, without damaging the STC.
+While searching through the Accursed Demesne, the Explorers come across an advanced xenos planet-bound civilisation. Through the course of negotiations, they discover that the xenos are, in fact, human mutants using technology developed from lost STC patterns. When this comes to light, things turn predictably hostile.
+
+The Explorers soon encounter a far greater military presence than they can overcome, though none of the forces have the technology required for reaching orbit. At the same time, the planet’s intact STC systems are a resource far too valuable to pass up. In addition, the planet has substantial mineral resources that are irresistible. The challenge becomes a question of how to defeat the military might, without damaging the STC.
 
 **Objective 2: Titan’s Capture**
 
 **Themes:** Criminal
 
-When the Explorers return to Imperial worlds for repairs and resupply, they discover that another ship docked for repairs is, in fact, a Mechanicus ship with a Warlord Titan. The ship’s captain has orders to deliver the Titan to the battlefront immediately. As much as he lusts after the STC, he cannot risk diverting the forces on his own authority. The Explorers lack the official authority to compel him to act otherwise. This leaves only the options of a less legal approach. They need to secure the Titan along with its crew and support staff. They may be able to devise a method to procure its services without having an evidence chain that points directly back to them. For the mission to succeed, the Titan’s crew must willingly cooperate with their efforts.
+When the Explorers return to Imperial worlds for repairs and resupply, they discover that another ship docked for repairs is, in fact, a Mechanicus ship with a Warlord Titan. The ship’s captain has orders to deliver the Titan to the battlefront immediately. As much as he lusts after the STC, he cannot risk diverting the forces on his own authority. The Explorers lack the official authority to compel him to act otherwise.
+
+This leaves only the options of a less legal approach. They need to secure the Titan along with its crew and support staff. They may be able to devise a method to procure its services without having an evidence chain that points directly back to them. For the mission to succeed, the Titan’s crew must willingly cooperate with their efforts.
 
 **Objective 3: Civilisation’s End**
 
@@ -621,13 +649,17 @@ _Source: RT Hostile Acquisitions, p. 103–109_
 
 **Lesser Endeavour:** +2 Profit Factor
 
-Situated along the warp route between Footfall and Lucin’s Breath, the Rephenid Cluster is an isolated collection of rogue planets, gas and dust clouds and asteroid fields clinging together under the influence of their collective gravity. No life exists here naturally, but its placement makes it an ideal stopping point on journeys towards Winterscale’s Realm, where a ship and crew can take momentary respite from the difficulties of traversing the Immaterium. Unfortunately, as is often the case, such places quickly become havens for pirates, hiding amongst the rocks and dust ambushing passing ships. In the case of the Rephenid Cluster, a sizeable band of Ork Freebooterz have found themselves a home, prowling and skirmishing among the asteroids and cold, dead worlds while they await the passage of a victim to assail. The Cluster has been cleared twice already, yet each time Orks return, new generations of Greenskins finding the remains of their predecessors as they search for a base of operations.
+Situated along the warp route between Footfall and Lucin’s Breath, the Rephenid Cluster is an isolated collection of rogue planets, gas and dust clouds and asteroid fields clinging together under the influence of their collective gravity. No life exists here naturally, but its placement makes it an ideal stopping point on journeys towards Winterscale’s Realm, where a ship and crew can take momentary respite from the difficulties of traversing the Immaterium.
+
+Unfortunately, as is often the case, such places quickly become havens for pirates, hiding amongst the rocks and dust ambushing passing ships. In the case of the Rephenid Cluster, a sizeable band of Ork Freebooterz have found themselves a home, prowling and skirmishing among the asteroids and cold, dead worlds while they await the passage of a victim to assail. The Cluster has been cleared twice already, yet each time Orks return, new generations of Greenskins finding the remains of their predecessors as they search for a base of operations.
 
 **Objective 1: Locate the Freebooter Base Within the Rephenid Cluster**
 
 **Keywords:** Exploration
 
-The worlds of the Rephenid Cluster orbit one another randomly and uncertainly, while clouds of dust and gas cause void shields to flicker sporadically and interfere with augurs, making navigation into the heart of the cluster perilous at the best of times. However, such is the reckless nature of the Ork that this place appeals to them, and like many pirates, take pride in their ability and willingness to venture into wild and dangerous places where their enemies and their victims cannot pursue them. It takes a great deal of painstaking searching and careful manoeuvring to navigate the Rephenid Cluster and locate the Ork base. Those lacking the skill, luck, and daring to see it through may find their venture ends before it can truly begin.
+The worlds of the Rephenid Cluster orbit one another randomly and uncertainly, while clouds of dust and gas cause void shields to flicker sporadically and interfere with augurs, making navigation into the heart of the cluster perilous at the best of times. However, such is the reckless nature of the Ork that this place appeals to them, and like many pirates, take pride in their ability and willingness to venture into wild and dangerous places where their enemies and their victims cannot pursue them.
+
+It takes a great deal of painstaking searching and careful manoeuvring to navigate the Rephenid Cluster and locate the Ork base. Those lacking the skill, luck, and daring to see it through may find their venture ends before it can truly begin.
 
 **Objective 2: Assault the Base**
 
@@ -661,13 +693,17 @@ For all their grim reputation, the Children of Thorns appear oddly amenable to w
 
 **Keywords:** Criminal, Exploration
 
-As with all Eldar, the Children of Thorns are elusive, but unlike most of their kind, they can be contacted if one knows the right people. Carefully placed agents—referred to in rumour as “Thorn-Brokers”—exist on Footfall and a handful of other human-settled worlds in the Expanse, and these men and women know how to contact the Children. Their loyalty is kept through abject terror of their alien masters, who are swift to punish indiscretion. That the Children of Thorns seem to know so much about the activities of their terrified servants suggests an information network that is both extremely widespread and incredibly pervasive. Locating these agents is never easy; they do not advertise their role, instead using unwitting intermediaries to watch for and investigate potential “clients.” Establishing contact is more a matter of following rumour and hearsay until one of the Thorn-Brokers spots a worthwhile client and decides to act.
+As with all Eldar, the Children of Thorns are elusive, but unlike most of their kind, they can be contacted if one knows the right people. Carefully placed agents—referred to in rumour as “Thorn-Brokers”—exist on Footfall and a handful of other human-settled worlds in the Expanse, and these men and women know how to contact the Children. Their loyalty is kept through abject terror of their alien masters, who are swift to punish indiscretion. That the Children of Thorns seem to know so much about the activities of their terrified servants suggests an information network that is both extremely widespread and incredibly pervasive.
+
+Locating these agents is never easy; they do not advertise their role, instead using unwitting intermediaries to watch for and investigate potential “clients.” Establishing contact is more a matter of following rumour and hearsay until one of the Thorn-Brokers spots a worthwhile client and decides to act.
 
 **Objective 2: Negotiate with the Children of Thorns**
 
 **Keywords:** Trade
 
-Merely finding a contact is not enough; the Children of Thorns do not work on behalf of anyone without discussing the matter extensively. Soon after locating a Thorn-Broker, a prospective client of the Children is contacted, often using some form of message device (usually a holographic projector of Eldar design) which appears suddenly and without any obvious signs of how it arrived. These devices direct the client to a pre-selected meeting location—starships, derelict space stations, the surfaces of dead worlds, and similar isolated places—where the negotiations can begin. The intricacies of target and time and place, and of cost, are debated at length, with the Eldar always careful to give away only the most essential of information—like the Imperium, the Eldar know the power of secrets. However, some of these negotiations do not run as smoothly as the Rogue Traders desire. Every so often, those who seek out the Children of Thorns suddenly vanish after doing so. It is likely some aspect of the negotiations failed, and the Children of Thorns took their erstwhile partners as compensation for the failed arrangement.
+Merely finding a contact is not enough; the Children of Thorns do not work on behalf of anyone without discussing the matter extensively. Soon after locating a Thorn-Broker, a prospective client of the Children is contacted, often using some form of message device (usually a holographic projector of Eldar design) which appears suddenly and without any obvious signs of how it arrived.
+
+These devices direct the client to a pre-selected meeting location—starships, derelict space stations, the surfaces of dead worlds, and similar isolated places—where the negotiations can begin. The intricacies of target and time and place, and of cost, are debated at length, with the Eldar always careful to give away only the most essential of information—like the Imperium, the Eldar know the power of secrets. However, some of these negotiations do not run as smoothly as the Rogue Traders desire. Every so often, those who seek out the Children of Thorns suddenly vanish after doing so. It is likely some aspect of the negotiations failed, and the Children of Thorns took their erstwhile partners as compensation for the failed arrangement.
 
 **Objective 3: Secure Payment**
 
@@ -677,53 +713,75 @@ With a price determined, the Children of Thorns allow their clients the opportun
 
 #### Misfortune: The Crow Spirits’ Wrath
 
-**Grim Misfortune:** As if from nowhere, the Eldar appear, heralded only by flickering, spectral augur reports. Typically numbering half a dozen pale frigates and destroyers, they attack swiftly and ruthlessly, and then vanish as suddenly as they appeared. For all their terrible fury, their vessels move as if participating in some grand and lethal dance, striking and withdrawing in perfect coordination. Only the most learned can even guess at how the Crow Spirits manage to strike so quickly, without warning and in any place they desire. This Misfortune, if not stopped, causes the Explorers to lose 2 points of Profit Factor
+**Grim Misfortune:** As if from nowhere, the Eldar appear, heralded only by flickering, spectral augur reports. Typically numbering half a dozen pale frigates and destroyers, they attack swiftly and ruthlessly, and then vanish as suddenly as they appeared. For all their terrible fury, their vessels move as if participating in some grand and lethal dance, striking and withdrawing in perfect coordination.
+
+Only the most learned can even guess at how the Crow Spirits manage to strike so quickly, without warning and in any place they desire. This Misfortune, if not stopped, causes the Explorers to lose 2 points of Profit Factor
 
 #### Misfortune: Whisper of Anaris
 
-**Calamitous Misfortune:** None can predict when or why this infamous ghost-ship will appear, or its intentions upon arrival, but even if its acts are benevolent— driving away pirates or raiders, or changing the course of a costly battle, for example—it is an ill-omen that this deathless vessel appears at all. Misfortune seems to follow in its wake even when it lends its aid to others; woe betide those who must defend themselves against it. This Misfortune, if not stopped, causes the Explorers to lose 1d5 points of Profit Factor. Stopping the Whisper of Anaris may be impossible (as it is likely to vanish long before the Explorers arrive), so the Explorers must find a way to correct the results, instead.
+**Calamitous Misfortune:** None can predict when or why this infamous ghost-ship will appear, or its intentions upon arrival, but even if its acts are benevolent— driving away pirates or raiders, or changing the course of a costly battle, for example—it is an ill-omen that this deathless vessel appears at all. Misfortune seems to follow in its wake even when it lends its aid to others; woe betide those who must defend themselves against it.
+
+This Misfortune, if not stopped, causes the Explorers to lose 1d5 points of Profit Factor. Stopping the Whisper of Anaris may be impossible (as it is likely to vanish long before the Explorers arrive), so the Explorers must find a way to correct the results, instead.
 
 _Source: RT Edge of the Abyss, p. 58–59, 66–67_
 
 ## Endeavour Components
 
-In this section are a number of sections listed as Endeavour Components. These are additional elements and plot hooks that can be added to other Endeavours, allowing the Explorers to gain additional Achievement Points or some other benefit for performing particular actions. Some of these may come with a cost or drawback, however, which provide the GM with a few additional plot hooks to influence later Endeavours. Some Endeavour Components have requirements— some particular objects, abilities or resources that are generally necessary to make use of the Endeavour Component. These can be ignored or altered at the GM’s discretion, though lacking a particular ability or resource may make benefiting from the Endeavour Component more difficult, again at the GM’s discretion.
+In this section are a number of sections listed as Endeavour Components. These are additional elements and plot hooks that can be added to other Endeavours, allowing the Explorers to gain additional Achievement Points or some other benefit for performing particular actions. Some of these may come with a cost or drawback, however, which provide the GM with a few additional plot hooks to influence later Endeavours.
+
+Some Endeavour Components have requirements— some particular objects, abilities or resources that are generally necessary to make use of the Endeavour Component. These can be ignored or altered at the GM’s discretion, though lacking a particular ability or resource may make benefiting from the Endeavour Component more difficult, again at the GM’s discretion.
 
 ### Endeavour Component: Backing from House Krin
 
 **Requirement:** The Explorers must have a Profit Factor of 45, or a Profit Factor of 35 and the Peer (Nobility) Talent to use this Endeavour Component.
 
-Every year, dozens of Rogue Traders deal with House Krin for loans, using the finances obtained to fund a planned expedition. Successfully negotiating for backing of this sort is a tricky matter, for House Krin’s brokers are skilled, cunning and cautious, unwilling to part with their employer’s money on a venture deemed too risky or insufficiently profitable. Successful negotiations result in an immediate 200 Achievement Points towards the Explorers’ current Endeavour. This may be increased further at GM’s discretion, but greater gains should be more difficult to negotiate. However, the Explorers’ are then in debt, and this will come back to plague them in future. This should be resolved as one or more Misfortunes, as debt collectors begin to reclaim House Krin’s money.
+Every year, dozens of Rogue Traders deal with House Krin for loans, using the finances obtained to fund a planned expedition. Successfully negotiating for backing of this sort is a tricky matter, for House Krin’s brokers are skilled, cunning and cautious, unwilling to part with their employer’s money on a venture deemed too risky or insufficiently profitable.
+
+Successful negotiations result in an immediate 200 Achievement Points towards the Explorers’ current Endeavour. This may be increased further at GM’s discretion, but greater gains should be more difficult to negotiate. However, the Explorers’ are then in debt, and this will come back to plague them in future. This should be resolved as one or more Misfortunes, as debt collectors begin to reclaim House Krin’s money.
 
 ### Endeavour Component: Contacts in the Kasballica
 
 **Requirement:** Must either have the Peer (Underworld) Talent, or have dealt with the Kasballica Mission before.
 
-The Kasballica Mission is always attempting to deal more closely and more effectively with Rogue Traders, and a few of the more unscrupulous Rogue Traders have seen the advantages this sort of arrangement could have. With greater access to the web of contacts, influence and favours the Kasballica have amassed, a Rogue Trader can more effectively engage in criminal pursuits. The Kasballica, however, always demand their cut of the profits when their resources are utilised. Arranging a deal with the Kasballica Mission is not too difficult, although some may find negotiating with such criminal types unpalatable. Once an appropriate deal is struck, the Explorers can use their contacts in the Kasballica—so long as they have some way of contacting Footfall at the time – to earn an additional 100 Achievement Points when working towards a Criminal objective. However, the Kasballica demand their share of the profits: halve the number of excess Achievement Points gained during any Endeavour in which Kasballican contacts were used, to represent the significant cost of their services. Failure to do this should typically result in some form of unpleasant confrontation—and maybe a Misfortune—the next time the Explorers stop at Footfall...
+The Kasballica Mission is always attempting to deal more closely and more effectively with Rogue Traders, and a few of the more unscrupulous Rogue Traders have seen the advantages this sort of arrangement could have. With greater access to the web of contacts, influence and favours the Kasballica have amassed, a Rogue Trader can more effectively engage in criminal pursuits. The Kasballica, however, always demand their cut of the profits when their resources are utilised.
+
+Arranging a deal with the Kasballica Mission is not too difficult, although some may find negotiating with such criminal types unpalatable. Once an appropriate deal is struck, the Explorers can use their contacts in the Kasballica—so long as they have some way of contacting Footfall at the time – to earn an additional 100 Achievement Points when working towards a Criminal objective. However, the Kasballica demand their share of the profits: halve the number of excess Achievement Points gained during any Endeavour in which Kasballican contacts were used, to represent the significant cost of their services. Failure to do this should typically result in some form of unpleasant confrontation—and maybe a Misfortune—the next time the Explorers stop at Footfall...
 
 ### Endeavour Component: Ascelinite Pilgrims
 
 **Requirement:** None.
 
-So eager are the Apostles of Saint Asceline to voyage to new worlds, that they can normally be relied upon to gather in large numbers, eager to aid those that would convey them across the void. Carrying a pilgrimage of Ascelinites can be of benefit to a Rogue Trader, helping to convert native populations to the worship of the Emperor, or becoming colonists, eager settle newly-discovered worlds. A cunning Rogue Trader can turn an Ascelinite Pilgrimage to his advantage in a number of situations. Taking aboard Ascelinite Pilgrims reduces Crew Morale by 1, as supplies are stretched a little bit more thinly by the additional passengers, but while they remain on board, they grant an additional 50 Achievement Points towards completing any Creed objective.
+So eager are the Apostles of Saint Asceline to voyage to new worlds, that they can normally be relied upon to gather in large numbers, eager to aid those that would convey them across the void. Carrying a pilgrimage of Ascelinites can be of benefit to a Rogue Trader, helping to convert native populations to the worship of the Emperor, or becoming colonists, eager settle newly-discovered worlds. A cunning Rogue Trader can turn an Ascelinite Pilgrimage to his advantage in a number of situations.
+
+Taking aboard Ascelinite Pilgrims reduces Crew Morale by 1, as supplies are stretched a little bit more thinly by the additional passengers, but while they remain on board, they grant an additional 50 Achievement Points towards completing any Creed objective.
 
 ### Endeavour Component: Inquisitorial Attentions
 
 **Requirements:** None.
 
-The Inquisition or its agents have contacted a Rogue Trader, demanding his cooperation and aid in a secret matter. This may range from simply transporting a team of Throne Agents to a far-flung location to aiding in a full-scale military campaign. Often, the Rogue Trader may not even know the point of what he has been contracted to do, simply the requirements he must complete. This Endeavour Component is unique in that the Rogue Trader does not seek it out. The Inquisition chooses the Rogue Trader, based on their own unknowable criteria. They will request some sort of service. If the service is performed satisfactorily, the Rogue Trader receives 100 Achievement Points towards any objective he is working towards. If the task is performed especially well, he and his crew also receive the Peer (Inquisition) Talent. However, the consequences of failing the Inquisition are always dire.
+The Inquisition or its agents have contacted a Rogue Trader, demanding his cooperation and aid in a secret matter. This may range from simply transporting a team of Throne Agents to a far-flung location to aiding in a full-scale military campaign. Often, the Rogue Trader may not even know the point of what he has been contracted to do, simply the requirements he must complete.
+
+This Endeavour Component is unique in that the Rogue Trader does not seek it out. The Inquisition chooses the Rogue Trader, based on their own unknowable criteria. They will request some sort of service. If the service is performed satisfactorily, the Rogue Trader receives 100 Achievement Points towards any objective he is working towards. If the task is performed especially well, he and his crew also receive the Peer (Inquisition) Talent. However, the consequences of failing the Inquisition are always dire.
 
 ### Endeavour Component: Commissioned by the Imperial Navy
 
 **Requirement:** Must either have the Peer (Imperial Navy) Talent, or some other relationship with the Imperial Navy (perhaps on one Explorer’s Origin Path).
 
-The Confederacy preys on the weak, but reserve their most heated ire for anyone they come across with close ties to the Imperium. Often, this means Rogue Traders feel the brunt of their wrath. In response, however, the Imperial Navy squadrons of Passage Watch 27 Est have been ordered to eliminate this insult to the Imperium. In fact, it is rumoured they are charged with this task by shadowy forces high up in the Imperial hierarchy, those with a deeper interest in the Contessas. However, space is large, and Battlefleet Koronus has paid handsomely for those willing to destroy their foes in the Imperium’s name. This Component can be included in an Endeavour the Contessas have become involved in. Perhaps they attack the Explorers in the midst of an unrelated task, or the Explorers find a valuable system under the Contessas’ control. In any case, they can make their elimination profitable by dealing with the Imperial Navy. Should an arrangement be settled, the Explorers can earn 50 Achievement Points for every vessel of frigate size or smaller captured or destroyed and 75 for anything larger. They can also keep the ships they capture, provided they can assure the Navy they won’t end up in the Confederacy’s hands.
+The Confederacy preys on the weak, but reserve their most heated ire for anyone they come across with close ties to the Imperium. Often, this means Rogue Traders feel the brunt of their wrath. In response, however, the Imperial Navy squadrons of Passage Watch 27 Est have been ordered to eliminate this insult to the Imperium. In fact, it is rumoured they are charged with this task by shadowy forces high up in the Imperial hierarchy, those with a deeper interest in the Contessas. However, space is large, and Battlefleet Koronus has paid handsomely for those willing to destroy their foes in the Imperium’s name.
+
+This Component can be included in an Endeavour the Contessas have become involved in. Perhaps they attack the Explorers in the midst of an unrelated task, or the Explorers find a valuable system under the Contessas’ control. In any case, they can make their elimination profitable by dealing with the Imperial Navy. Should an arrangement be settled, the Explorers can earn 50 Achievement Points for every vessel of frigate size or smaller captured or destroyed and 75 for anything larger. They can also keep the ships they capture, provided they can assure the Navy they won’t end up in the Confederacy’s hands.
 
 ### Endeavour Component: Hunt or Help the Salvatorum Laborus Cadre
 
 **Requirement:** Must either have the Peer (Ecclesiarchy) Talent, Peer (Rogue Traders) Talent, or the Peer (Workers) Talent, depending. Must be embarked on an Endeavour that the Salvatorum Laborus has taken an interest in.
 
-This Component can be included in any Endeavour that the Salvatorum Laborus has taken an interest in and decided to become involved in. Due to their interests, this is most likely to be a Creed Endeavour, but it is not limited to Creed Endeavours. The Salvatorum Laborus might want to accompany a military expedition to help convert recently pacified forces, or an exploration mission in case it discovers a heathen world. In any case, this Endeavour Component can be added once the Explorers realize that members of the Salvatorum Laborus have become involved with their Endeavour. At this point, they can decide how to deal with them. Some Rogue Traders might decide on a simple but direct approach, eliminating the Salvatorum agents and capturing their leaders. It is likely puritan-minded members of the Ecclesiarchy or Ordo Hereticus, or vindictive Rogue Traders such as Lord-Admiral Bastille the Seventh would reward the Explorers handsomely to receive the leaders of a Salvatorum cell alive. However, this is not an easy task, as the agents of Salvatorum Laborus will fight hard and possibly even rally members of the Rogue Trader’s own crew to their cause. On the other hand, the Explorers could choose to support the actions of the Laborus agents, reasoning that it is better to direct their actions and position ones self to benefit from them. How they do this depends on the Salvatorum Laborus’s goals, and the goals of the Explorer’s Endeavour. They could adjust the Endeavour to benefit from Laborus’s efforts, or even redirect the Salvatorum Laborus’s attentions onto the Endeavour of a rival. Either way, should the Explorers be able to benefit from the Salvatorum Laborus, they gain an additional 50 Achievement Points towards completing any objective they are working on.
+This Component can be included in any Endeavour that the Salvatorum Laborus has taken an interest in and decided to become involved in. Due to their interests, this is most likely to be a Creed Endeavour, but it is not limited to Creed Endeavours. The Salvatorum Laborus might want to accompany a military expedition to help convert recently pacified forces, or an exploration mission in case it discovers a heathen world.
+
+In any case, this Endeavour Component can be added once the Explorers realize that members of the Salvatorum Laborus have become involved with their Endeavour. At this point, they can decide how to deal with them. Some Rogue Traders might decide on a simple but direct approach, eliminating the Salvatorum agents and capturing their leaders. It is likely puritan-minded members of the Ecclesiarchy or Ordo Hereticus, or vindictive Rogue Traders such as Lord-Admiral Bastille the Seventh would reward the Explorers handsomely to receive the leaders of a Salvatorum cell alive. However, this is not an easy task, as the agents of Salvatorum Laborus will fight hard and possibly even rally members of the Rogue Trader’s own crew to their cause.
+
+On the other hand, the Explorers could choose to support the actions of the Laborus agents, reasoning that it is better to direct their actions and position ones self to benefit from them. How they do this depends on the Salvatorum Laborus’s goals, and the goals of the Explorer’s Endeavour. They could adjust the Endeavour to benefit from Laborus’s efforts, or even redirect the Salvatorum Laborus’s attentions onto the Endeavour of a rival.
+
+Either way, should the Explorers be able to benefit from the Salvatorum Laborus, they gain an additional 50 Achievement Points towards completing any objective they are working on.
 
 _Source: RT Edge of the Abyss, p. 92–96, 98–99_
 

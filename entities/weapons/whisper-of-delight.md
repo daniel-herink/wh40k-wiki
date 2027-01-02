@@ -3,7 +3,7 @@ title: "Whisper of Delight"
 slug: whisper-of-delight
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,7 +29,11 @@ _Source: DH1 The Radical's Handbook, p. 181 (described under “The Whispers of 
 
 ## Special rules
 
-Each dagger contains a Bound Daemon (WP 36), with the Sharp as Sin and Whispers of Delight (see below) attributes. Whispers of Delight: When the edge of one of these daggers is blooded (by even a drop of blood from a small cut) it immediately begins whispering dark secrets and suggestions to its wielder, making his insights and words strangely persuasive. Anyone who hears and understands the wielder’s speech must pass an opposed Willpower Test against the daemon weapon’s Willpower (roll once and apply the result to all Tests). Those who fail the Test become vulnerable to the wielder’s suggestions, granting the wielder a +20 bonus to any [Charm](../skills/charm-skill.md), [Intimidate](../skills/intimidate-skill.md), or [Deceive](../skills/deceive-skill.md) Tests against them. Note: This is not a true form of direct mind control, but can be used to overcome good sense, sow discord, alleviate suspicion, and stoke the fires of hatred.
+Each dagger contains a Bound Daemon (WP 36), with the Sharp as Sin and Whispers of Delight (see below) attributes.
+
+Whispers of Delight: When the edge of one of these daggers is blooded (by even a drop of blood from a small cut) it immediately begins whispering dark secrets and suggestions to its wielder, making his insights and words strangely persuasive. Anyone who hears and understands the wielder’s speech must pass an opposed Willpower Test against the daemon weapon’s Willpower (roll once and apply the result to all Tests). Those who fail the Test become vulnerable to the wielder’s suggestions, granting the wielder a +20 bonus to any [Charm](../skills/charm-skill.md), [Intimidate](../skills/intimidate-skill.md), or [Deceive](../skills/deceive-skill.md) Tests against them.
+
+Note: This is not a true form of direct mind control, but can be used to overcome good sense, sow discord, alleviate suspicion, and stoke the fires of hatred.
 
 _Source: DH1 The Radical's Handbook, p. 181–182_
 

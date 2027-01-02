@@ -3,7 +3,7 @@ title: "Life Sustainers"
 slug: life-sustainers
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -80,6 +80,12 @@ _Source: RT Battlefleet Koronus, p. 33_
 | RT Hostile Acquisitions | 71 | Transports, Raiders, Frigates | 4 | 2 | +1 |
 | RT Hostile Acquisitions | 71 | Light Cruisers, Cruisers | 5 | 3 | +1 |
 
-The Euphoric is designed to keep the crew content and the ship functional in even the direst of circumstances. By adding a steady stream of intoxicating chemicals into the vessel’s air and water, the ship’s officers can avoid the threat of mutiny and might even resist boarding efforts. The biggest risk may be that the crew is so tranquil that tasks might not be accomplished properly. These intoxicating chemicals may be activated or deactivated at will. Soothing Balm: While the euphoric functions are activated, increase Morale by 10, but the ship’s Crew Rating drops by one level (e.g. 30 to 20). Withdrawal: If the euphoric functions are deactivated, the crew requires a day to sober up. Until this time has passed, decrease Morale by 10. Lay Down and Rest: If a vessel running the euphoric functions is the victim of a [Hit and Run action](../starship-rules/starship-combat.md#hit-and-run), the attacker suffers a –10 penalty to his [Command](../skills/command-skill.md) Test, unless the boarders are equipped with air filtration systems.
+The Euphoric is designed to keep the crew content and the ship functional in even the direst of circumstances. By adding a steady stream of intoxicating chemicals into the vessel’s air and water, the ship’s officers can avoid the threat of mutiny and might even resist boarding efforts. The biggest risk may be that the crew is so tranquil that tasks might not be accomplished properly. These intoxicating chemicals may be activated or deactivated at will.
+
+Soothing Balm: While the euphoric functions are activated, increase Morale by 10, but the ship’s Crew Rating drops by one level (e.g. 30 to 20).
+
+Withdrawal: If the euphoric functions are deactivated, the crew requires a day to sober up. Until this time has passed, decrease Morale by 10.
+
+Lay Down and Rest: If a vessel running the euphoric functions is the victim of a [Hit and Run action](../starship-rules/starship-combat.md#hit-and-run), the attacker suffers a –10 penalty to his [Command](../skills/command-skill.md) Test, unless the boarders are equipped with air filtration systems.
 
 _Source: RT Hostile Acquisitions, p. 71–72_

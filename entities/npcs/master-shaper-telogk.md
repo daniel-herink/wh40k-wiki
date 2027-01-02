@@ -3,7 +3,7 @@ title: "Master Shaper Te\u2019Logk"
 slug: master-shaper-telogk
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, tau-empire, line-rt]
 sources:
@@ -53,7 +53,9 @@ _Source: RT Stars of Inequity, p. 140_
 
 ## Description
 
-Te’logk, current Shaper of the Forsaken Kindred, is a forlorn and stoic individual, weighed down by the heavy burden he carries due to the failings of a predecessor. Te’logk outwardly preaches a message of resolve and perseverance, but with each passing year, the mutations grow more rampant, and the Kindred’s hopes falter, in spite of his best efforts. In contrast to most of the Kindred, Te’logk is relatively calm and composed, even in battle, seeking to set an example of resolve for his Kindred. Te’logk is, nonetheless, a dangerous opponent, bringing the strength and agility of the avian Kroot and decades of mercenary combat experience. Te’logk, along with certain other notable members of the Kindred, carries one of the sophisticated “pulse” plasma weapons that are sometimes seen amongst the Kroot. Though not unknown in the Expanse, these weapons are extremely rare. Some believe that all examples of such weaponry in the Expanse were, in fact, brought there by the Kroot. The question of how the Kroot acquired them in the first place, is another matter. Te’logk is a wise leader, and a gifted Shaper. Had he the fortune to lead any other Kindred, it would surely prosper and bring great honour to the Kroot. As it is, Te’logk’s leadership may be the only thing keeping the Forsaken from devolving into mindless savages.
+Te’logk, current Shaper of the Forsaken Kindred, is a forlorn and stoic individual, weighed down by the heavy burden he carries due to the failings of a predecessor. Te’logk outwardly preaches a message of resolve and perseverance, but with each passing year, the mutations grow more rampant, and the Kindred’s hopes falter, in spite of his best efforts. In contrast to most of the Kindred, Te’logk is relatively calm and composed, even in battle, seeking to set an example of resolve for his Kindred. Te’logk is, nonetheless, a dangerous opponent, bringing the strength and agility of the avian Kroot and decades of mercenary combat experience. Te’logk, along with certain other notable members of the Kindred, carries one of the sophisticated “pulse” plasma weapons that are sometimes seen amongst the Kroot. Though not unknown in the Expanse, these weapons are extremely rare. Some believe that all examples of such weaponry in the Expanse were, in fact, brought there by the Kroot. The question of how the Kroot acquired them in the first place, is another matter.
+
+Te’logk is a wise leader, and a gifted Shaper. Had he the fortune to lead any other Kindred, it would surely prosper and bring great honour to the Kroot. As it is, Te’logk’s leadership may be the only thing keeping the Forsaken from devolving into mindless savages.
 
 ### Kroot Talents
 

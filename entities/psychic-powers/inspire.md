@@ -3,7 +3,7 @@ title: "Inspire"
 slug: inspire
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -56,7 +56,9 @@ _Source: DW Core Rulebook, p. 191_
 
 ### Black Crusade
 
-The psyker can bolster the resolve of his comrades with waves of emotion that drive away fears and heighten righteous spite. Eldar Warlocks and Imperial Savants alike employ powers of this sort to strengthen the wills of their allies against impossible odds and terrifying adversaries. A number of allies within range equal to the psyker’s Psy Rating, plus the psyker himself, may immediately overcome the effects of pinning, and gain a +10 bonus to all Willpower Tests to resist the effects of Fear while this power remains in effect. Allies affected by this power lose its benefits as soon as they move out of range.
+The psyker can bolster the resolve of his comrades with waves of emotion that drive away fears and heighten righteous spite. Eldar Warlocks and Imperial Savants alike employ powers of this sort to strengthen the wills of their allies against impossible odds and terrifying adversaries.
+
+A number of allies within range equal to the psyker’s Psy Rating, plus the psyker himself, may immediately overcome the effects of pinning, and gain a +10 bonus to all Willpower Tests to resist the effects of Fear while this power remains in effect. Allies affected by this power lose its benefits as soon as they move out of range.
 
 Also known as: Embolden, Defy Fear.
 

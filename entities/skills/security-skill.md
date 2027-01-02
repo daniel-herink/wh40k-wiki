@@ -3,7 +3,7 @@ title: "Security"
 slug: security-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -61,13 +61,17 @@ _Source: DH1 The Inquisitor's Handbook, p. 237_
 
 ### Strategic Entry (DH1)
 
-Although the Security skill generally focuses on the tactical aspects of defeating a system, it also has its uses in finding weak points in the defensive system involved. Careful study of a building might reveal that one of the locks is of substandard quality or that sensors fail to cover the weed-choked culvert behind the facility. The skill can help determine where to strike instead of just how. This can also be used to find the weak spot in one’s own defences. Security Tests made in this manner should test against Awareness rather than Agility, and requires 1d5 hours. The GM can adjust the time necessary upward in increments of 1d5 additional hours for particularly large or complex systems.
+Although the Security skill generally focuses on the tactical aspects of defeating a system, it also has its uses in finding weak points in the defensive system involved. Careful study of a building might reveal that one of the locks is of substandard quality or that sensors fail to cover the weed-choked culvert behind the facility. The skill can help determine where to strike instead of just how. This can also be used to find the weak spot in one’s own defences.
+
+Security Tests made in this manner should test against Awareness rather than Agility, and requires 1d5 hours. The GM can adjust the time necessary upward in increments of 1d5 additional hours for particularly large or complex systems.
 
 _Source: DH1 The Radical's Handbook, p. 146_
 
 ### Safeguard (DH1)
 
-You have studied the techniques and procedures necessary to keep your charge safe and secure. This can include electronic and physical security systems, as well as guards, and focuses on the overall picture rather than any individual safeguard. Make your Security Test against Intelligence instead of Agility, and use the results of the roll for Opposed Tests against Strategic Entry attempts or general probes against your safeguards. This should not be used against any specific intrusion attempt, such as picking the lock on a door that happens to be part of your system.
+You have studied the techniques and procedures necessary to keep your charge safe and secure. This can include electronic and physical security systems, as well as guards, and focuses on the overall picture rather than any individual safeguard.
+
+Make your Security Test against Intelligence instead of Agility, and use the results of the roll for Opposed Tests against Strategic Entry attempts or general probes against your safeguards. This should not be used against any specific intrusion attempt, such as picking the lock on a door that happens to be part of your system.
 
 _Source: DH1 The Radical's Handbook, p. 146_
 
@@ -83,7 +87,9 @@ The Security Skill is used to bypass mechanical locks and other physical securit
 
 ### Strategic Entry (DW)
 
-Although the Security Skill generally focuses on the tactical aspects of defeating a system, it also has its uses in finding weak points in the defensive system involved. Careful study of a building might reveal that one of the locks is of substandard quality or that sensors fail to cover the weed-choked culvert behind the facility. The skill can help determine where to strike instead of just how. This can also be used to find the weak spot in one’s own defences. Security Tests made in this manner should test against Awareness rather than Agility, and requires 1d5 hours. The GM can adjust the time necessary upward in increments of 1d5 additional hours for particularly large or complex systems.
+Although the Security Skill generally focuses on the tactical aspects of defeating a system, it also has its uses in finding weak points in the defensive system involved. Careful study of a building might reveal that one of the locks is of substandard quality or that sensors fail to cover the weed-choked culvert behind the facility. The skill can help determine where to strike instead of just how. This can also be used to find the weak spot in one’s own defences.
+
+Security Tests made in this manner should test against Awareness rather than Agility, and requires 1d5 hours. The GM can adjust the time necessary upward in increments of 1d5 additional hours for particularly large or complex systems.
 
 _Source: DW Core Rulebook, p. 105_
 

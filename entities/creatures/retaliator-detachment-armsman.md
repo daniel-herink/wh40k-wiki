@@ -3,7 +3,7 @@ title: "Retaliator Detachment Armsman"
 slug: retaliator-detachment-armsman
 type: creature
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, people-of-the-imperium, line-rt]
 sources:
@@ -44,6 +44,8 @@ _Source: RT Hostile Acquisitions, p. 93_
 
 ## Description
 
-To maintain discipline, and to defend the ship in battle, Imperial Navy vessels employ thousands of armsmen. Clad in armoured voidsuits and equipped with heavy shotguns, Armsman detachments are capable ship-to-ship combatants, and one of the most common foes a pirate is likely to face in single combat. Armsman detachments maintain strong traditions, in a manner not dissimilar to those formed amongst Imperial Guard regiments. Vessels will have several detachments, each consisting of as many as fifty men, and each of which having a distinct identity, with a strong professional rivalry between each detachment. The finest of armsman detachments aboard a ship will often be led by the senior-most warrant officers, creating a de facto hierarchy between detachments, with more honoured detachments being granted the right to board an enemy vessel or derelict ship first, led by (and protecting) eager young officers as they lead the assault.
+To maintain discipline, and to defend the ship in battle, Imperial Navy vessels employ thousands of armsmen. Clad in armoured voidsuits and equipped with heavy shotguns, Armsman detachments are capable ship-to-ship combatants, and one of the most common foes a pirate is likely to face in single combat.
+
+Armsman detachments maintain strong traditions, in a manner not dissimilar to those formed amongst Imperial Guard regiments. Vessels will have several detachments, each consisting of as many as fifty men, and each of which having a distinct identity, with a strong professional rivalry between each detachment. The finest of armsman detachments aboard a ship will often be led by the senior-most warrant officers, creating a de facto hierarchy between detachments, with more honoured detachments being granted the right to board an enemy vessel or derelict ship first, led by (and protecting) eager young officers as they lead the assault.
 
 _Source: RT Hostile Acquisitions, p. 92–93_

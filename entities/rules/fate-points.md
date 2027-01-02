@@ -3,7 +3,7 @@ title: "Fate Points"
 slug: fate-points
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -78,7 +78,9 @@ Explorers are unusual people, individuals with abilities, backgrounds, and exper
 
 ### Using Fate Points (RT)
 
-Fate Points allow an explorer to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. An explorer has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next gaming session, or possibly under special circumstances in the middle of a game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own turn or in reaction to the action of another character. Spending a Fate Point is a Free Action. Spending one Fate Point allows for one of the following:
+Fate Points allow an explorer to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. An explorer has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next gaming session, or possibly under special circumstances in the middle of a game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own turn or in reaction to the action of another character. Spending a Fate Point is a Free Action.
+
+Spending one Fate Point allows for one of the following:
 
 - Re-roll a failed test once. The results of the re-roll are final.
 - Gain a +10 bonus to a test. This must be chosen before dice are rolled.
@@ -89,7 +91,9 @@ Fate Points allow an explorer to manipulate situations by mitigating bad results
 
 ### Burning Fate (RT)
 
-Sometimes a re-roll or an extra degree of success is not going to be enough to save an explorer’s life. In these instances, the explorer may choose to burn a Fate Point and permanently reduce his Fate Points by one. The result is that the character survives whatever it was that would have killed him, but only just. For example, if the explorer was shot with a lascannon and suffered a Critical Hit that would have killed him, instead he is only hideously burnt and rendered unconscious with zero Wounds. In more extreme circumstances, such as being trapped on a space ship during a warp drive implosion, it is up to the player and the GM to work out just how the explorer makes his escape. A Fate Point may be burnt even if it has already been used for that gaming session.
+Sometimes a re-roll or an extra degree of success is not going to be enough to save an explorer’s life. In these instances, the explorer may choose to burn a Fate Point and permanently reduce his Fate Points by one. The result is that the character survives whatever it was that would have killed him, but only just. For example, if the explorer was shot with a lascannon and suffered a Critical Hit that would have killed him, instead he is only hideously burnt and rendered unconscious with zero Wounds. In more extreme circumstances, such as being trapped on a space ship during a warp drive implosion, it is up to the player and the GM to work out just how the explorer makes his escape.
+
+A Fate Point may be burnt even if it has already been used for that gaming session.
 
 #### Starships and Burning Fate (RT)
 
@@ -109,7 +113,9 @@ Space Marines are unusual people, individuals with abilities, backgrounds, and e
 
 ### Using Fate Points (DW)
 
-Fate Points allow a Battle-Brother to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. A Battle-Brother has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next gaming session, or possibly under special circumstances in the middle of a game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own Turn or in reaction to the action of another character. Spending a Fate Point is a Free Action. Spending one Fate Point allows a Space Marine to do one of the following:
+Fate Points allow a Battle-Brother to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. A Battle-Brother has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next gaming session, or possibly under special circumstances in the middle of a game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own Turn or in reaction to the action of another character. Spending a Fate Point is a Free Action.
+
+Spending one Fate Point allows a Space Marine to do one of the following:
 
 - Re-roll a failed test once. The results of the re-roll are final.
 - Gain a +10 bonus to a test. This must be chosen before dice are rolled.
@@ -171,7 +177,9 @@ All Player Characters begin play with at least one Fate Point. The number of Fat
 
 ### Using Fate Points (OW)
 
-Fate Points allow Player Characters to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. A character has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored back up to the character’s maximum at the beginning of the next gaming session, or possibly, under special circumstances, in the middle of the game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own Turn or in reaction to the action of another character, Spending a Fate point is a Free Action. Spending one Fate Point allows a Player Character to do one of the following:
+Fate Points allow Player Characters to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. A character has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored back up to the character’s maximum at the beginning of the next gaming session, or possibly, under special circumstances, in the middle of the game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own Turn or in reaction to the action of another character, Spending a Fate point is a Free Action.
+
+Spending one Fate Point allows a Player Character to do one of the following:
 
 - Re-roll a failed Test once. The results of the re-roll are final.
 - Gain a +10 bonus to a Test. This must be chosen before the dice are rolled.
@@ -239,10 +247,16 @@ _Source: DH2 Errata and FAQ v1.2, p. 7_
 
 #### Burning Fate (DH2)
 
-When an Acolyte faces certain death, he can choose to burn Fate in order to survive. This is most often a result of suffering a critical wound in combat, but could also be to survive a fall from a great height, the effects of disease or poison, or even the destruction of a void-ship which the Acolyte is aboard. Burning Fate permanently reduces the Acolyte’s Fate threshold by 1, and he immediately loses any Fate points in excess of his new threshold. The Acolyte survives whatever it was that would have killed him, but only just. Generally, the Acolyte should be left incapacitated and out of the fight, precluding him from taking any further part in the fight, but also ensuring that his enemies overlook him, perhaps believing him to be dead. In cases where Critical damage was the cause, the Acolyte should likely suffer all of the effects from that result except for the actual inflicting of death. It is up to the GM and the player to work out exactly how the character survives the incident. In the case of an injury sustained in combat, perhaps a holy icon worn on the Acolyte’s breast deflects a blow, or a bullet passes cleanly through his chest, miraculously missing organs. Other situations, such as a Warp drive implosion, or being on the surface of a world during Exterminatus, require a greater degree of creativity to explain, and should seldom be without some consequence. A player can burn Fate threshold regardless of the number of Fate points his Acolyte currently possesses. Even a player who has spent all of his Acolyte’s Fate points during that session can burn Fate threshold; the Acolyte begins the next session with one less Fate point.
+When an Acolyte faces certain death, he can choose to burn Fate in order to survive. This is most often a result of suffering a critical wound in combat, but could also be to survive a fall from a great height, the effects of disease or poison, or even the destruction of a void-ship which the Acolyte is aboard. Burning Fate permanently reduces the Acolyte’s Fate threshold by 1, and he immediately loses any Fate points in excess of his new threshold. The Acolyte survives whatever it was that would have killed him, but only just. Generally, the Acolyte should be left incapacitated and out of the fight, precluding him from taking any further part in the fight, but also ensuring that his enemies overlook him, perhaps believing him to be dead. In cases where Critical damage was the cause, the Acolyte should likely suffer all of the effects from that result except for the actual inflicting of death.
+
+It is up to the GM and the player to work out exactly how the character survives the incident. In the case of an injury sustained in combat, perhaps a holy icon worn on the Acolyte’s breast deflects a blow, or a bullet passes cleanly through his chest, miraculously missing organs. Other situations, such as a Warp drive implosion, or being on the surface of a world during Exterminatus, require a greater degree of creativity to explain, and should seldom be without some consequence.
+
+A player can burn Fate threshold regardless of the number of Fate points his Acolyte currently possesses. Even a player who has spent all of his Acolyte’s Fate points during that session can burn Fate threshold; the Acolyte begins the next session with one less Fate point.
 
 #### Gaining Fate Points (DH2)
 
-There are two primary ways by which an Acolyte can regain spent Fate points. First, at the beginning of each game session, all characters restore Fate points up to their Fate threshold; in other words, Acolytes begin each session with a number of Fate points equal to their Fate threshold. Second, the GM can grant Fate points during game sessions as rewards for excellent roleplaying or achieving a major goal in the adventure. Examples include entertaining in-character dialogue, taking actions appropriate for the Acolyte that are not necessarily in the player’s “best” interests, drawing successful conclusions based on the facts of a case, or an Acolyte risking his life for the sake of the mission or his companions. Such “bonus” Fate points are never guaranteed, and are always solely at the discretion of the GM. An Acolyte cannot gain Fate points in excess of his Fate threshold.
+There are two primary ways by which an Acolyte can regain spent Fate points. First, at the beginning of each game session, all characters restore Fate points up to their Fate threshold; in other words, Acolytes begin each session with a number of Fate points equal to their Fate threshold.
+
+Second, the GM can grant Fate points during game sessions as rewards for excellent roleplaying or achieving a major goal in the adventure. Examples include entertaining in-character dialogue, taking actions appropriate for the Acolyte that are not necessarily in the player’s “best” interests, drawing successful conclusions based on the facts of a case, or an Acolyte risking his life for the sake of the mission or his companions. Such “bonus” Fate points are never guaranteed, and are always solely at the discretion of the GM. An Acolyte cannot gain Fate points in excess of his Fate threshold.
 
 _Source: DH2 Core Rulebook, p. 294_

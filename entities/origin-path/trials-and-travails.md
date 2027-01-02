@@ -3,7 +3,7 @@ title: "Trials and Travails"
 slug: trials-and-travails
 type: index
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [rt]
 tags: [origin-path, index, line-rt]
 sources:
@@ -36,7 +36,11 @@ _Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 
 ## About this stage
 
-Rogue TRadeR characters are a cut above the rest of humanity. Whether by dint of sheer talent, raw energy, dark fortune, or plain will to survive, they have prospered where others have fallen and have been raised up to the status they currently hold. Such individuals are not simply the product of their background and training, but also of those experiences they have endured, experiences that have forged them into what they are where others around them were broken and destroyed. The following brief descriptions offer a series of Trials and Travails an Explorer might have endured after launching into his career, and details the effects of those experiences on him for both good and ill. The precise details, such as places and names, are left deliberately absent for each player to fill in the blanks and create his own unique background and story. The player may either make up his own detailed history alone, or decide in concert with the GM. Intersections on the Trials and Travails line of the Origin Path are an excellent way for disparate Player Characters within the same Rogue Trader crew to have come into contact with each other and become allies in the past. When making a selection from these Trials and Travails, it is important to note that all the traits below are received.
+Rogue TRadeR characters are a cut above the rest of humanity. Whether by dint of sheer talent, raw energy, dark fortune, or plain will to survive, they have prospered where others have fallen and have been raised up to the status they currently hold. Such individuals are not simply the product of their background and training, but also of those experiences they have endured, experiences that have forged them into what they are where others around them were broken and destroyed. The following brief descriptions offer a series of Trials and Travails an Explorer might have endured after launching into his career, and details the effects of those experiences on him for both good and ill.
+
+The precise details, such as places and names, are left deliberately absent for each player to fill in the blanks and create his own unique background and story. The player may either make up his own detailed history alone, or decide in concert with the GM. Intersections on the Trials and Travails line of the Origin Path are an excellent way for disparate Player Characters within the same Rogue Trader crew to have come into contact with each other and become allies in the past.
+
+When making a selection from these Trials and Travails, it is important to note that all the traits below are received.
 
 _Source: RT Core Rulebook, p. 28_
 

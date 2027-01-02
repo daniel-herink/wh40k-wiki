@@ -2,8 +2,8 @@
 title: "XV8–02 “Iridium” Crisis Battlesuit"
 slug: xv8-02-iridium-crisis-battlesuit
 type: armour
-created: 2026-12-29
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

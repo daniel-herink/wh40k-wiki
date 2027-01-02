@@ -3,7 +3,7 @@ title: "Telekinetic Weapon"
 slug: telekinetic-weapon
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [psychic-power, telekinesis, line-rt, line-bc]
 sources:
@@ -39,7 +39,9 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Rogue Trader: Core Rulebook
 
-Shaping the force of the psyker’s mind into a blade of destructive force, the Telekinetic Weapon is a powerful manifestation of the psyker’s discipline and control. The Telekinetic Weapon counts as a sword in the hand of the psyker, but there is no penalty for lacking the required Weapon Training Talent. To strike with the Psychic Weapon, the psyker makes a Weapon Skill Test—the Telekinetic weapon may be parried, but is not destroyed by weapons with the [Power Field](../qualities/power-field-quality.md) quality (see page 116). If the weapon hits, it does 1d10 Rending Damage with a bonus of +1 Damage per Psy Rating. Additionally, the weapon has a Penetration value equal to the psyker’s Psy Rating.
+Shaping the force of the psyker’s mind into a blade of destructive force, the Telekinetic Weapon is a powerful manifestation of the psyker’s discipline and control. The Telekinetic Weapon counts as a sword in the hand of the psyker, but there is no penalty for lacking the required Weapon Training Talent.
+
+To strike with the Psychic Weapon, the psyker makes a Weapon Skill Test—the Telekinetic weapon may be parried, but is not destroyed by weapons with the [Power Field](../qualities/power-field-quality.md) quality (see page 116). If the weapon hits, it does 1d10 Rending Damage with a bonus of +1 Damage per Psy Rating. Additionally, the weapon has a Penetration value equal to the psyker’s Psy Rating.
 
 _Source: RT Core Rulebook, p. 172_
 

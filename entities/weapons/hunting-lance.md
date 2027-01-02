@@ -3,7 +3,7 @@ title: "Hunting Lance"
 slug: hunting-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [weapon, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ _Source: OW Core Rulebook, p. 188_
 
 ### Dark Heresy (2nd ed.)
 
-A mainstay weapon amongst the Rough Riders of the Imperial Guard, hunting lances mount a small but powerful explosive charge at the end of a metal spear. On impact, the charge detonates with enough force to rip apart armour and barricades alike, allowing the mounted riders to continue their assault. After a successful attack is made with this weapon, its tip is destroyed and it is treated as a staff.
+A mainstay weapon amongst the Rough Riders of the Imperial Guard, hunting lances mount a small but powerful explosive charge at the end of a metal spear. On impact, the charge detonates with enough force to rip apart armour and barricades alike, allowing the mounted riders to continue their assault.
+
+After a successful attack is made with this weapon, its tip is destroyed and it is treated as a staff.
 
 _Source: DH2 Core Rulebook, p. 161_
 

@@ -3,7 +3,7 @@ title: "Additional Facilities"
 slug: additional-facilities
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -266,7 +266,9 @@ _Source: RT Battlefleet Koronus, p. 40_
 
 This Component may not be selected more than once per vessel.
 
-For the Rogue Trader who desires only the finest in shipboard accoutrements, a Melodium is ideal. Most are fashioned as grandiose chambers covered with all manner of gilded pipes, horns, and other instruments which can produce an endless variety of musical tunes. The room itself alters shape via clever brass sidings and panels as it plays, the better to accompany the melodies and vox-repeaters throughout the ship carry selected tunes into its farthest depths. A Melodium provides uplifting tones designed to instil feelings of duty and loyalty throughout the vessel, from the lowly ratings and voidmen to the officers. That sometimes this is due to subliminal infra-harmonics lacing the melodies is kept a guarded secret. The hall itself can be configured in a variety of ways to produce the desired internal music and background effects, greatly aiding in many a difficult negotiation. Songs in the Void: Increase Morale permanently by +1 and gain +10 to all social Skill Tests.
+For the Rogue Trader who desires only the finest in shipboard accoutrements, a Melodium is ideal. Most are fashioned as grandiose chambers covered with all manner of gilded pipes, horns, and other instruments which can produce an endless variety of musical tunes. The room itself alters shape via clever brass sidings and panels as it plays, the better to accompany the melodies and vox-repeaters throughout the ship carry selected tunes into its farthest depths.
+
+A Melodium provides uplifting tones designed to instil feelings of duty and loyalty throughout the vessel, from the lowly ratings and voidmen to the officers. That sometimes this is due to subliminal infra-harmonics lacing the melodies is kept a guarded secret. The hall itself can be configured in a variety of ways to produce the desired internal music and background effects, greatly aiding in many a difficult negotiation. Songs in the Void: Increase Morale permanently by +1 and gain +10 to all social Skill Tests.
 
 _Source: RT Battlefleet Koronus, p. 40_
 
@@ -351,7 +353,11 @@ _Source: RT Battlefleet Koronus, p. 41_
 
 This Component may not be selected more than once per vessel.
 
-The Auto Temple is a fully staffed temple of the Imperial Creed mounted within the vessel. In addition to tending to the needs of the crew, the Auto Temple may be dropped to a planet’s surface from orbit. This enables the staunch missionaries to directly tend to the needs of the unwashed heathens with the full resources of an Imperial Church. When a vessel needs to leave orbit, the Auto Temple may be disassembled and returned to the craft by a work crew and lifters. This process takes two to three days. Tend the Flock: The constant support of the Temple’s Priests increases Morale by 2. Convert the Heretic: When working towards a Creed objective, the players earn an additional 150 Achievement Points towards completing that objective.
+The Auto Temple is a fully staffed temple of the Imperial Creed mounted within the vessel. In addition to tending to the needs of the crew, the Auto Temple may be dropped to a planet’s surface from orbit. This enables the staunch missionaries to directly tend to the needs of the unwashed heathens with the full resources of an Imperial Church. When a vessel needs to leave orbit, the Auto Temple may be disassembled and returned to the craft by a work crew and lifters. This process takes two to three days.
+
+Tend the Flock: The constant support of the Temple’s Priests increases Morale by 2.
+
+Convert the Heretic: When working towards a Creed objective, the players earn an additional 150 Achievement Points towards completing that objective.
 
 _Source: RT Hostile Acquisitions, p. 73_
 
@@ -375,7 +381,11 @@ _Source: RT Hostile Acquisitions, p. 73_
 
 This Component may not be selected more than once per vessel.
 
-If provided with raw organic materials, this Component can synthesize any drug for which it has a known pattern. Drugs manufactured in this plant may be intended for medicinal or recreational purposes. The Component is capable of synthesizing enough of any substance to provide an adequate dosage for the vessel’s crew each day. Pattern Replication: The Explorers may use this Component to synthesise drugs (what drugs they may synthesize is at the GM’s discretion), requiring a [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) Test with a difficulty equal to the compound’s Availability. Drug Supply: This Component provides an additional 50 Achievement Points for Criminal or Trade Endeavours where providing medical support or recreational pharmaceuticals could assist in negotiations.
+If provided with raw organic materials, this Component can synthesize any drug for which it has a known pattern. Drugs manufactured in this plant may be intended for medicinal or recreational purposes. The Component is capable of synthesizing enough of any substance to provide an adequate dosage for the vessel’s crew each day.
+
+Pattern Replication: The Explorers may use this Component to synthesise drugs (what drugs they may synthesize is at the GM’s discretion), requiring a [Scholastic Lore](../skills/scholastic-lore-skill.md) (Chymistry) Test with a difficulty equal to the compound’s Availability.
+
+Drug Supply: This Component provides an additional 50 Achievement Points for Criminal or Trade Endeavours where providing medical support or recreational pharmaceuticals could assist in negotiations.
 
 _Source: RT Hostile Acquisitions, p. 73_
 
@@ -387,7 +397,9 @@ _Source: RT Hostile Acquisitions, p. 73_
 
 This Component may not be selected more than once per vessel.
 
-A Sensorium provides a pleasant refuge for any crew members that can partake of its services. Within its chambers, the voidfarers may select from a broad array of pleasures or a combination to satisfy their wildest desires. The presence of this Component on a vessel is often viewed by official Imperial Bureaucracies as a sign of moral failing, which may lead to legal difficulties. Appease the Masses: Increase Morale permanently by 2. Extremely Persuasive: The Explorers receive +10 to all [Charm](../skills/charm-skill.md) and [Commerce](../skills/commerce-skill.md) tests conducted on the vessel if the subjects use the Sensorium.
+A Sensorium provides a pleasant refuge for any crew members that can partake of its services. Within its chambers, the voidfarers may select from a broad array of pleasures or a combination to satisfy their wildest desires. The presence of this Component on a vessel is often viewed by official Imperial Bureaucracies as a sign of moral failing, which may lead to legal difficulties.
+
+Appease the Masses: Increase Morale permanently by 2. Extremely Persuasive: The Explorers receive +10 to all [Charm](../skills/charm-skill.md) and [Commerce](../skills/commerce-skill.md) tests conducted on the vessel if the subjects use the Sensorium.
 
 _Source: RT Hostile Acquisitions, p. 73_
 
@@ -397,7 +409,11 @@ _Source: RT Hostile Acquisitions, p. 73_
 |---|---|---|---|---|---|
 | RT Faith and Coin | 106 | – | 1 | 3 | N/A, Unique |
 
-Few individuals were nearly so well travelled or so well informed about the planets, cultures, and motivations of Winterscale’s Realm as Jollus Marquette. His enormous library of writings on this subject, later called his “Grand Compendium,” is the sum of everything he learned in his travels—or at least, everything he would openly admit to knowing. The topics range from the general to the extremely specific, and cover an enormous number of different subjects. Additionally, legend has it that the Compendium includes the single greatest collection of information regarding Saint Cognatius that has ever existed in the Imperium. Supposedly Marquette left its location hidden throughout other works placing it under careful encryption as a final test to any who would seek to follow in his footsteps. While locating and compiling all of this hidden information would be a project of incredible magnitude, nigh-impossible challenge notwithstanding, the Grand Compendium itself is a priceless treasure trove of information that any Rogue Trader would do well to seek out. Unfortunately, only fragmented pieces of the compendium have been found thus far.. Much too large to be carried by even hundreds of people, the full Grand Compendium acts as a Ship’s Component that augments an Explorer’s Lore Skills. Once per game session, a character with access to the Compendium for an hour or longer may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt). If he does so, he counts all [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills as Basic Skills until the end of the game session. At the Game Master’s discretion, the Explorers can also use the Compendium as one means by which they might justify acquire Common Lore and Scholastic Lore Skills not normally available to their Careers as Elite Advances.
+Few individuals were nearly so well travelled or so well informed about the planets, cultures, and motivations of Winterscale’s Realm as Jollus Marquette. His enormous library of writings on this subject, later called his “Grand Compendium,” is the sum of everything he learned in his travels—or at least, everything he would openly admit to knowing. The topics range from the general to the extremely specific, and cover an enormous number of different subjects. Additionally, legend has it that the Compendium includes the single greatest collection of information regarding Saint Cognatius that has ever existed in the Imperium. Supposedly Marquette left its location hidden throughout other works placing it under careful encryption as a final test to any who would seek to follow in his footsteps. While locating and compiling all of this hidden information would be a project of incredible magnitude, nigh-impossible challenge notwithstanding, the Grand Compendium itself is a priceless treasure trove of information that any Rogue Trader would do well to seek out. Unfortunately, only fragmented pieces of the compendium have been found thus far..
+
+Much too large to be carried by even hundreds of people, the full Grand Compendium acts as a Ship’s Component that augments an Explorer’s Lore Skills. Once per game session, a character with access to the Compendium for an hour or longer may spend a [Fate Point](../rules/fate-points.md#using-fate-points-rt). If he does so, he counts all [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills as Basic Skills until the end of the game session.
+
+At the Game Master’s discretion, the Explorers can also use the Compendium as one means by which they might justify acquire [Common Lore](../skills/common-lore-skill.md) and [Scholastic Lore](../skills/scholastic-lore-skill.md) Skills not normally available to their Careers as Elite Advances.
 
 _Source: RT Faith and Coin, p. 108_
 

@@ -3,7 +3,7 @@ title: "Misfortune"
 slug: misfortune
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Only War
 
-Staring down his unfortunate victim, the psyker simply snaps his fingers, twisting the strands of his target’s fate. Suddenly, everything around the psyker’s opponent begins to fail. His vision blurs, his weapons jam, and every bullet flying his way easily finds its way into the weakest points of his armour. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower Test. If the target fails to resist the power, misfortune follows it wherever it goes. For the duration of this power, the target’s Armour points are reduced in all locations by half the psyker’s Psy Rating, rounded up. Additionally, the target’s weapons jam on any Attack in which they fail to hit their target.
+Staring down his unfortunate victim, the psyker simply snaps his fingers, twisting the strands of his target’s fate. Suddenly, everything around the psyker’s opponent begins to fail. His vision blurs, his weapons jam, and every bullet flying his way easily finds its way into the weakest points of his armour.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Willpower Test. If the target fails to resist the power, misfortune follows it wherever it goes. For the duration of this power, the target’s Armour points are reduced in all locations by half the psyker’s Psy Rating, rounded up. Additionally, the target’s weapons jam on any Attack in which they fail to hit their target.
 
 _Source: OW Core Rulebook, p. 233_
 

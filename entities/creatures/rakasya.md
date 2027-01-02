@@ -3,7 +3,7 @@ title: "Rakasya"
 slug: rakasya
 type: creature
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
@@ -58,6 +58,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 130_
 
 ## Description
 
-Known also as a hunting horror, warp-wyrm, or sky ripper, a Rakasya is a ravening daemonic predator whose sole aim in our reality is to tirelessly hunt and devour living flesh. It takes the form of an enormous writhing serpent-like creature shrouded with halfseen membranous wings. Its rippling, inconstant flesh is studded with burning three-lobed eyes, its head is little more than a vast slavering maw of serrated teeth, while its tail ends in a whipping cluster of barbed tentacles. The horrific sight of a Rakasya alone is enough to drive the weak-minded mad with fear, and once unleashed, it will kill and consume until it is destroyed. Notorious among malefic sorcerers for being difficult to control and direct, a Rakasya daemon is still a favoured weapon of many False Prophets. They delight in the terror and slaughter it sows and are strong enough of will to master these daemonic beasts to set them against the required targets…most of the time.
+Known also as a hunting horror, warp-wyrm, or sky ripper, a Rakasya is a ravening daemonic predator whose sole aim in our reality is to tirelessly hunt and devour living flesh. It takes the form of an enormous writhing serpent-like creature shrouded with halfseen membranous wings. Its rippling, inconstant flesh is studded with burning three-lobed eyes, its head is little more than a vast slavering maw of serrated teeth, while its tail ends in a whipping cluster of barbed tentacles. The horrific sight of a Rakasya alone is enough to drive the weak-minded mad with fear, and once unleashed, it will kill and consume until it is destroyed.
+
+Notorious among malefic sorcerers for being difficult to control and direct, a Rakasya daemon is still a favoured weapon of many False Prophets. They delight in the terror and slaughter it sows and are strong enough of will to master these daemonic beasts to set them against the required targets…most of the time.
 
 _Source: DH1 Disciples of the Dark Gods, p. 129–130_

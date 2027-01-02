@@ -3,7 +3,7 @@ title: "Flamer"
 slug: flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -24,7 +24,9 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 **Flame Weapons** (DH1 Core Rulebook, p. 135): Flame weapons all operate in much the same manner by firing gouts of flame at the target. They use a fuel generically referred to as promethium, though it can also consist of home-made concoctions or other chemical brews depending on the local technology level. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even on water. Once set ablaze, enemies are hard-pressed to put out the fire. To use the various classes of flame weapons you must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
 
-**Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space. Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
+**Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space.
+
+Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
 
 **Flame Weapons** (BC Core Rulebook, p. 159): Flame weapons project fire upon their foes and use a fuel generically referred to as promethium, though it can also be a home-made concoction or other chemical brew depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire.
 
@@ -54,13 +56,17 @@ _Source: DH1 Core Rulebook, p. 136_
 
 #### Black Crusade
 
-The flamer or flame gun comes in a wide variety of designs and patterns, but all are ideal for flushing out enemies in cover and putting groups of foes to the torch. The two most common variants of flamers either have a detachable fuel canister under the barrel or a hose connecting to a backpack canister. A flamer can have a backpack fuel canister instead of a detachable clip. The backpack canister must be worn on the user’s back, doubles the flamer’s clip size, and adds 10 kg to the weight. The Availability remains unchanged.
+The flamer or flame gun comes in a wide variety of designs and patterns, but all are ideal for flushing out enemies in cover and putting groups of foes to the torch. The two most common variants of flamers either have a detachable fuel canister under the barrel or a hose connecting to a backpack canister.
+
+A flamer can have a backpack fuel canister instead of a detachable clip. The backpack canister must be worn on the user’s back, doubles the flamer’s clip size, and adds 10 kg to the weight. The Availability remains unchanged.
 
 _Source: BC Core Rulebook, p. 159_
 
 #### Only War
 
-The flamer, or flame gun, comes in a wide variety of designs and patterns, but all are ideal for flushing out enemies in cover and putting groups of foes to the torch. The two most common variants of flamers either have a detachable fuel canister under the barrel or a hose connecting to a backpack canister. A flamer can have a backpack fuel canister instead of a detachable clip. The backpack canister must be worn on the user’s back, doubles the flamer’s Clip Size, and adds 10 kg to the weight. The Availability remains unchanged.
+The flamer, or flame gun, comes in a wide variety of designs and patterns, but all are ideal for flushing out enemies in cover and putting groups of foes to the torch. The two most common variants of flamers either have a detachable fuel canister under the barrel or a hose connecting to a backpack canister.
+
+A flamer can have a backpack fuel canister instead of a detachable clip. The backpack canister must be worn on the user’s back, doubles the flamer’s Clip Size, and adds 10 kg to the weight. The Availability remains unchanged.
 
 _Source: OW Core Rulebook, p. 182_
 

@@ -3,7 +3,7 @@ title: "Mark of the Phaenonite (DH1)"
 slug: mark-of-the-phaenonite-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -18,7 +18,11 @@ sources:
 
 –Phaenonite Magos Barabbas to his students
 
-The Phaenonites are one of the darkest and most malignant radical factions of the Inquisition, obsessed with harnessing the powers of the warp and mastering the daemon though the use of twisted and long forbidden technology. Declared Excommunicate Traitoris for its many crimes and from turning from the worship of the God-Emperor in favour of its own megalomaniacal quest for power, the faction was brutally suppressed and purged, but not destroyed. Operating now entirely under a shadowed veil of secrecy like a slowly spreading cancer within the Inquisition, the Phaenonites, though few in number, are growing again in power and influence within the Calixis Sector. Thanks in part to their outlaw status and the extreme paranoia of the secret Phaenonite Inquisitors, it has become the faction’s practice to mark their most trusted inner circle of Acolytes as their own. This mark takes the shape of a painful series of electoos burned onto the subject’s flesh that—once implanted—are invisible until triggered by the conscious will of the recipient. The occult geometry, warding sigils, and malefic warp runes that make up the electoos pattern are unique to each marked Acolyte and serve both as a secure means of identification so that the Phaenonites may know each other and as a covert means of enforcing an Inquisitor’s control over his followers. The mark’s presence also indicates one who has been inducted into the heart of this excommunicate and sinister faction and begun to learn its secrets, and who has likely done and seen many terrible and fearful things in order to earn it.
+The Phaenonites are one of the darkest and most malignant radical factions of the Inquisition, obsessed with harnessing the powers of the warp and mastering the daemon though the use of twisted and long forbidden technology. Declared Excommunicate Traitoris for its many crimes and from turning from the worship of the God-Emperor in favour of its own megalomaniacal quest for power, the faction was brutally suppressed and purged, but not destroyed. Operating now entirely under a shadowed veil of secrecy like a slowly spreading cancer within the Inquisition, the Phaenonites, though few in number, are growing again in power and influence within the Calixis Sector.
+
+Thanks in part to their outlaw status and the extreme paranoia of the secret Phaenonite Inquisitors, it has become the faction’s practice to mark their most trusted inner circle of Acolytes as their own. This mark takes the shape of a painful series of electoos burned onto the subject’s flesh that—once implanted—are invisible until triggered by the conscious will of the recipient. The occult geometry, warding sigils, and malefic warp runes that make up the electoos pattern are unique to each marked Acolyte and serve both as a secure means of identification so that the Phaenonites may know each other and as a covert means of enforcing an Inquisitor’s control over his followers.
+
+The mark’s presence also indicates one who has been inducted into the heart of this excommunicate and sinister faction and begun to learn its secrets, and who has likely done and seen many terrible and fearful things in order to earn it.
 
 ## Requirements
 

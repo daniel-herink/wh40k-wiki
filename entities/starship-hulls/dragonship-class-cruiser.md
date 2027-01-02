@@ -3,7 +3,7 @@ title: "Dragonship-class Cruiser"
 slug: dragonship-class-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, cruiser, eldar, fan-made, line-rt]
 sources:
@@ -31,7 +31,9 @@ _Fan-made material._
 
 ### Description
 
-The name “dragonship” doesn’t refer to a specific Eldar vessel per se, but instead to a wide variety of similar ships designed along the same basic layout. These ships are usually identifiable by their size— they’re among the largest in the Eldar fleet, and by the use of the name “dragon” as part of the ship’s class. In fact, the Eldar often give them unique names based on their weapon configurations and roles in battle. For example, the Ghost Dragon is so named because they have virtually no crew and are instead piloted solely by the ship’s Infinity Circuit, where Void Dragons are equipped for extended operations away from the craftworld. Craftworld Kaelor utilises the Night Dragons —designed to be hard to detect and possess highlyadvanced auger arrays, Nova Dragons—armed almost exclusively with starcannon cluster batteries to serve as close-in support during fleet actions, and Star Dragons— which use massed pulsar lances to engage enemy vessels. There may be other Dragons as well, with different weaponry and uses.
+The name “dragonship” doesn’t refer to a specific Eldar vessel per se, but instead to a wide variety of similar ships designed along the same basic layout. These ships are usually identifiable by their size— they’re among the largest in the Eldar fleet, and by the use of the name “dragon” as part of the ship’s class. In fact, the Eldar often give them unique names based on their weapon configurations and roles in battle.
+
+For example, the Ghost Dragon is so named because they have virtually no crew and are instead piloted solely by the ship’s Infinity Circuit, where Void Dragons are equipped for extended operations away from the craftworld. Craftworld Kaelor utilises the Night Dragons —designed to be hard to detect and possess highlyadvanced auger arrays, Nova Dragons—armed almost exclusively with starcannon cluster batteries to serve as close-in support during fleet actions, and Star Dragons— which use massed pulsar lances to engage enemy vessels. There may be other Dragons as well, with different weaponry and uses.
 
 _Source: RT Eldar Character Guide, p. 78_
 

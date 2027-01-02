@@ -3,7 +3,7 @@ title: "Missile Launcher"
 slug: missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -25,9 +25,15 @@ aliases: ["Astartes Missile Launcher (Soundstrike)", "Missile Launcher (Locke)",
 
 ## Description
 
-**Launchers** (RT Core Rulebook, p. 126): Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 80).
+**Launchers** (RT Core Rulebook, p. 126): Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist.
 
-**Launchers** (DW Core Rulebook, p. 153): With their super-human strength, Space Marines are capable of throwing projectiles further than some Imperial weapons can shoot. This relegates grenade launchers to a secondary weapon, usually affixed to a bolter or similar convenient location. Missile launchers are the more frequent choice when a Mission calls for long-range firepower. Requisitioning a missile launcher includes the requisition of frag and/or krak missiles sufficient to keep the weapon loaded with whatever configuration of the two missile types is desired. Alternative missile types must be Requisitioned as normal. To use the various classes of launchers, a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) Talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, pages 97-98).
+The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy.
+
+To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, page 80).
+
+**Launchers** (DW Core Rulebook, p. 153): With their super-human strength, Space Marines are capable of throwing projectiles further than some Imperial weapons can shoot. This relegates grenade launchers to a secondary weapon, usually affixed to a bolter or similar convenient location. Missile launchers are the more frequent choice when a Mission calls for long-range firepower. Requisitioning a missile launcher includes the requisition of frag and/or krak missiles sufficient to keep the weapon loaded with whatever configuration of the two missile types is desired. Alternative missile types must be Requisitioned as normal.
+
+To use the various classes of launchers, a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) Talents. Setting explosives requires the [Demolition](../skills/demolition-skill.md) skill (see Chapter III: Skills, pages 97-98).
 
 **Launchers** (BC Core Rulebook, p. 160): True weapons of war, Launchers send missiles spiralling into enemies or hurl grenades much farther than a man could throw. Launchers differ from most weapons in that their effectiveness is wholly determined by the ammunition they use.
 
@@ -73,7 +79,9 @@ _Source: OW Core Rulebook, p. 183_
 
 #### Dark Heresy (2nd ed.)
 
-Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.
+Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most.
+
+Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.
 
 _Source: DH2 Core Rulebook, p. 155_
 
@@ -132,7 +140,9 @@ Same text as [Missile Launcher (Locke)](#missile-launcher-locke).
 
 Applies to: Astartes weapons (Deathwatch, and the Grey Knight weapons in DH1 Daemon Hunter) used by anyone who is not a Space Marine.
 
-Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
+Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons.
+
+Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
 
 _Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 

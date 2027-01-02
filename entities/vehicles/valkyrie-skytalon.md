@@ -3,7 +3,7 @@ title: "Valkyrie Skytalon"
 slug: valkyrie-skytalon
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [vehicle, aircraft-and-attack-craft, line-rt]
 sources:
@@ -48,6 +48,8 @@ sources:
 
 ## Description
 
-The Valkyrie Sky Talon is a variant of the Valkyrie airborne assault carrier commonly used by the Imperial Navy. The Sky Talon is a support aircraft that is used for heavy lifting in combat situations, and has become favoured amongst many Rogue Traders who need a rugged, dependable vehicle that can carry a heavy load under fire. The Sky Talon uses magnetic lifting clamps to secure its cargo, assisted by dual grav/pressure clamp rigs and lifting cables when necessary. It is armed for self-defence with a nose turret-mounted heavy bolter for anti-personnel fire and two Hellstrike missiles under the wings for anti-armour. Despite these weapons, the Sky Talon’s role is firmly that of support, not as a combat gunship.
+The Valkyrie Sky Talon is a variant of the Valkyrie airborne assault carrier commonly used by the Imperial Navy. The Sky Talon is a support aircraft that is used for heavy lifting in combat situations, and has become favoured amongst many Rogue Traders who need a rugged, dependable vehicle that can carry a heavy load under fire.
+
+The Sky Talon uses magnetic lifting clamps to secure its cargo, assisted by dual grav/pressure clamp rigs and lifting cables when necessary. It is armed for self-defence with a nose turret-mounted heavy bolter for anti-personnel fire and two Hellstrike missiles under the wings for anti-armour. Despite these weapons, the Sky Talon’s role is firmly that of support, not as a combat gunship.
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 67_

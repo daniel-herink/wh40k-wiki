@@ -3,7 +3,7 @@ title: "Nameless Saint"
 slug: nameless-saint
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Fairly new additions to Retaliator group, the Nameless Saint, Just Persecution and Reaver’s Dismay were constructed and commissioned to replenish Vanguard squadron, a trio of Sword-class frigates that had formed part of the group since its creation. Having served in the Angevin Crusade, the original Vanguard squadron was destroyed by Ork ram ships during the Battle for Port Wander. Its replacements consisted of Firestorm-class frigates, a comparatively recent development, made in the centuries before the Gothic War, and which didn’t exist during the founding of the Calixis Sector. The Firestorms of the replenished Vanguard squadron were the first ships of their kind to be introduced to Battlefleet Calixis, and their successful use heralded the widespread introduction of this class to the sector fleet. Their effectiveness against raiders and frigates makes them ideal for patrols and raids.
+Fairly new additions to Retaliator group, the Nameless Saint, Just Persecution and Reaver’s Dismay were constructed and commissioned to replenish Vanguard squadron, a trio of Sword-class frigates that had formed part of the group since its creation. Having served in the Angevin Crusade, the original Vanguard squadron was destroyed by Ork ram ships during the Battle for Port Wander. Its replacements consisted of Firestorm-class frigates, a comparatively recent development, made in the centuries before the Gothic War, and which didn’t exist during the founding of the Calixis Sector.
+
+The Firestorms of the replenished Vanguard squadron were the first ships of their kind to be introduced to Battlefleet Calixis, and their successful use heralded the widespread introduction of this class to the sector fleet. Their effectiveness against raiders and frigates makes them ideal for patrols and raids.
 
 ## Essential Components
 

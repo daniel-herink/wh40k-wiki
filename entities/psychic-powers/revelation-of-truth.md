@@ -3,7 +3,7 @@ title: "Revelation of Truth"
 slug: revelation-of-truth
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-power, minor-arcana, line-dh1]
 sources:
@@ -28,7 +28,9 @@ Discipline: [Minor Arcana](../psychic-disciplines/minor-arcana-discipline.md)
 
 ### Dark Heresy (1st ed.)
 
-The sorcerer bends reality around himself, warping time and filling the air with a tumult of daemonic whispers and phantasmal images. Those nearby must contend with a barrage of insults and promises, terrible secrets, and mindbending vistas. It is quite literally enough to drive a man insane. Characters caught in this area must pass a Hard (–10) Willpower Test or suffer Warp Shock as per failing a Fear Test imposed by a daemonic creature. Characters with the Fearless Talent or the From Beyond Trait are immune to this power’s effects.
+The sorcerer bends reality around himself, warping time and filling the air with a tumult of daemonic whispers and phantasmal images. Those nearby must contend with a barrage of insults and promises, terrible secrets, and mindbending vistas. It is quite literally enough to drive a man insane.
+
+Characters caught in this area must pass a Hard (–10) Willpower Test or suffer Warp Shock as per failing a Fear Test imposed by a daemonic creature. Characters with the Fearless Talent or the From Beyond Trait are immune to this power’s effects.
 
 Overbleed: For every 5 points by which the Threshold is beaten, the radius of the power extends by 5 metres.
 

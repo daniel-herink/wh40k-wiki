@@ -3,7 +3,7 @@ title: "Biomancy"
 slug: biomancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -109,13 +109,17 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 10_
 
 ### BC Tome of Fate
 
-Of the many psychic disciplines to evolve within the galaxy, none have so intimate a connection with the psyker’s body as biomancy. Of course, every psychic power requires that its user make some sacrifice or draw inward and thus has a personal component. However, few specifically devote themselves to drastically changing the body or drawing on the forces of one’s life as the discipline of biomancy. Many of the more primitive worlds of the Screaming Vortex seem to mould biomancers from the flesh of their inhabitants. On the Writhing World, encrusted as it is with a life of its own, the biomancer takes two forms from among its inhabitants: sorcerer-kings that manipulate huge living constructs to transport them across the planets surface and to the moons without, and tribal shamans, gifted with powers of survival on an otherwise inhospitable world. Those seduced by Malignia’s lush and vital eco-system often perish when its true nature manifests in tooth and claw. However, the rare specimen trapped on the world’s surface may learn to harness its vast reserves of biomantic energy and become as fierce as any native beast. Similarly, in Furia’s dark oceans lurk men, no longer altogether human, who alter the nature of their flesh, allowing them to breath underwater and survive vast amounts of pressure. Though many practitioners of biomancy hail from less technologically advanced societies, sorcerers of all backgrounds have dabbled in its use.
+Of the many psychic disciplines to evolve within the galaxy, none have so intimate a connection with the psyker’s body as biomancy. Of course, every psychic power requires that its user make some sacrifice or draw inward and thus has a personal component. However, few specifically devote themselves to drastically changing the body or drawing on the forces of one’s life as the discipline of biomancy.
+
+Many of the more primitive worlds of the Screaming Vortex seem to mould biomancers from the flesh of their inhabitants. On the Writhing World, encrusted as it is with a life of its own, the biomancer takes two forms from among its inhabitants: sorcerer-kings that manipulate huge living constructs to transport them across the planets surface and to the moons without, and tribal shamans, gifted with powers of survival on an otherwise inhospitable world. Those seduced by Malignia’s lush and vital eco-system often perish when its true nature manifests in tooth and claw. However, the rare specimen trapped on the world’s surface may learn to harness its vast reserves of biomantic energy and become as fierce as any native beast. Similarly, in Furia’s dark oceans lurk men, no longer altogether human, who alter the nature of their flesh, allowing them to breath underwater and survive vast amounts of pressure. Though many practitioners of biomancy hail from less technologically advanced societies, sorcerers of all backgrounds have dabbled in its use.
 
 _Source: BC Tome of Fate, p. 57_
 
 ### OW Core Rulebook
 
-Those psykers who specialise in Biomancy have learned to influence the biological energies of living beings. They have learned to manipulate not just their own flesh, but that of their allies and enemies. Example Minor Manifestations: Slightly alter the psyker’s physical appearance for a short time. Sense the pulse rate of another character nearby.
+Those psykers who specialise in Biomancy have learned to influence the biological energies of living beings. They have learned to manipulate not just their own flesh, but that of their allies and enemies.
+
+Example Minor Manifestations: Slightly alter the psyker’s physical appearance for a short time. Sense the pulse rate of another character nearby.
 
 _Source: OW Core Rulebook, p. 231_
 

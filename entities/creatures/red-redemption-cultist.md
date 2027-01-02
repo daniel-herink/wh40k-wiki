@@ -3,7 +3,7 @@ title: "Red Redemption Cultist"
 slug: red-redemption-cultist
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -41,6 +41,8 @@ _Source: DH1 Blood of Martyrs, p. 126_
 
 ## Description
 
-When the time comes to literally burn-out heresy and corruption, Acolytes may consider recruiting the Red Redemptionists to help them. Utterly driven and fanatical to the extreme, they’ll gladly slaughter heretics, mutants, and psykers with equal abandon. The only drawback to using Redemptionists is their utter lack of restraint—Acolytes may find the cultists have destroyed valuable documents or killed needed prisoners before they have a chance to stop them. Please note this profile represents a low-level member of the Red Redemption cult (such as can easily be recruited in underhives and the like). More experienced Red Redemptionists may be considerably more skilled.
+When the time comes to literally burn-out heresy and corruption, Acolytes may consider recruiting the Red Redemptionists to help them. Utterly driven and fanatical to the extreme, they’ll gladly slaughter heretics, mutants, and psykers with equal abandon. The only drawback to using Redemptionists is their utter lack of restraint—Acolytes may find the cultists have destroyed valuable documents or killed needed prisoners before they have a chance to stop them.
+
+Please note this profile represents a low-level member of the Red Redemption cult (such as can easily be recruited in underhives and the like). More experienced Red Redemptionists may be considerably more skilled.
 
 _Source: DH1 Blood of Martyrs, p. 126_

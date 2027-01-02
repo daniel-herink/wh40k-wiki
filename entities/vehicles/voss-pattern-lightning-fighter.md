@@ -3,7 +3,7 @@ title: "Voss Pattern Lightning Fighter"
 slug: voss-pattern-lightning-fighter
 type: vehicle
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow]
 tags: [vehicle, aircraft-and-attack-craft, fan-made, line-ow]
 sources:

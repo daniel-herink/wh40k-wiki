@@ -3,7 +3,7 @@ title: "Warp Spider Exarch"
 slug: warp-spider-exarch
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, eldar, line-dw]
 sources:
@@ -65,13 +65,17 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Withdraw:** Warp Spider Exarchs view the flow and weave of battle with a clarity that mortal warriors cannot comprehend, let alone emulate, and can spot the very moment at which an assault should end. Upon his signal, the Exarch’s squad vanishes without a trace. On any turn, the Exarch may decide to disengage from the battle entirely as a Full Action. Upon doing this, the Exarch and every [Warp Spider](../creatures/warp-spider.md) in his squad (as well as any incapacitated, injured, or dead members—their armour follows the Exarch’s signal so that they can be recovered safely) immediately leave combat and reappear 50m away, out of sight of their enemies—for all intents and purposes, the battle is over, though the Warp Spiders live to fight again.
 
-**Warp Jump Generator:** Every [Warp Spider](../creatures/warp-spider.md) carries a compact Warp drive, allowing them to make brief controlled journeys through the Warp. Though lasting only for fractions of a second, these jumps permit a Warp Spider to cross dozens of metres at a time with little trace of their passage but the subtle rush of displaced air. However useful these jumps are, though, they are not without peril; for an Eldar to linger within the Immaterium for more than the briefest of moments is to invite catastrophe. The Warp Spider may move at double his normal movement rate using the Warp Jump Generator, ignoring all intervening terrain and obstacles in the process. He may optionally try to linger in the Warp for fractions of a second longer to travel 2d10 metres further, but should the Warp Spider roll a double 1 for this additional distance, he must pass a Hard (–20) [Pilot](../skills/pilot-skill.md) (Warp Jump Generator) Test or fail to return to reality. Should he pass the Test, he may only take a Half Action on his next turn as he staggers back into the material universe.
+**Warp Jump Generator:** Every [Warp Spider](../creatures/warp-spider.md) carries a compact Warp drive, allowing them to make brief controlled journeys through the Warp. Though lasting only for fractions of a second, these jumps permit a Warp Spider to cross dozens of metres at a time with little trace of their passage but the subtle rush of displaced air. However useful these jumps are, though, they are not without peril; for an Eldar to linger within the Immaterium for more than the briefest of moments is to invite catastrophe.
+
+The Warp Spider may move at double his normal movement rate using the Warp Jump Generator, ignoring all intervening terrain and obstacles in the process. He may optionally try to linger in the Warp for fractions of a second longer to travel 2d10 metres further, but should the Warp Spider roll a double 1 for this additional distance, he must pass a Hard (–20) [Pilot](../skills/pilot-skill.md) (Warp Jump Generator) Test or fail to return to reality. Should he pass the Test, he may only take a Half Action on his next turn as he staggers back into the material universe.
 
 _Source: DW Ark of Lost Souls, p. 128_
 
 ### Description
 
-Each Aspect Warrior squad hails from a single Temple within his home Craftworld, and every Temple is home to a single Exarch, who serves as its guardian, attendant priest, and tutor to those who would study the arts of war there. But Exarchs are far more than teachers and priests. Each has walked far upon the Warrior Path and found himself unable to turn away, instead devoting his existence entirely to the pursuit of warfare. Each is a superlative warrior, with skill, speed, and insight far greater than all but the mightiest of combatants. Exarchs live and breathe warfare, and can only view the world around them through a warrior’s eyes. The Exarchs of the Warp Spiders exemplify the traits and nature of the Warp Spider Aspect to a degree impossible for any other being, and are commonly found accompanying their students on perilous missions in the defence of their Craftworld. Their armament and prowess are greater than even that of the warriors they lead, and there are few foes they cannot best.
+Each Aspect Warrior squad hails from a single Temple within his home Craftworld, and every Temple is home to a single Exarch, who serves as its guardian, attendant priest, and tutor to those who would study the arts of war there. But Exarchs are far more than teachers and priests. Each has walked far upon the Warrior Path and found himself unable to turn away, instead devoting his existence entirely to the pursuit of warfare. Each is a superlative warrior, with skill, speed, and insight far greater than all but the mightiest of combatants. Exarchs live and breathe warfare, and can only view the world around them through a warrior’s eyes.
+
+The Exarchs of the Warp Spiders exemplify the traits and nature of the Warp Spider Aspect to a degree impossible for any other being, and are commonly found accompanying their students on perilous missions in the defence of their Craftworld. Their armament and prowess are greater than even that of the warriors they lead, and there are few foes they cannot best.
 
 _Source: DW Ark of Lost Souls, p. 128–129_
 

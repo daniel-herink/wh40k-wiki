@@ -3,7 +3,7 @@ title: "Mandrake"
 slug: mandrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc, ow, dh2]
 tags: [creature, dark-eldar, line-bc, line-ow, line-dh2]
 sources:
@@ -63,7 +63,9 @@ _Source: BC Core Rulebook, p. 375_
 
 ### Description
 
-Few beings inspire fear among a race so cruel and perverse as the Dark Eldar, but there is a creature whose black soul frightens even the most jaded Archon, and it is one with which the fallen Eldar are intimately familiar. The Mandrake is a creature of pure hatred and shadow, come from another dimension to slake their avarice for souls and the intangible manifestations of pain and suffering. Beings of inky blackness, their vaguely humanoid forms are mantled with swirls of cold light, which seem to burn brighter as they gorge on misery and pain. While Mandrakes appear mostly humanoid, their movements belie their unnatural nature and those who see them find them unsettling in the extreme. When viewed up close, the face of a Mandrake is a smooth slate, which only occasionally manifests a pair of eyes or a mouth, each burning with cold light from within. Wreathed in a rime of frost, the otherworldly creatures are able to channel this cold fire to wrack their foes with icy blasts. In battle, these beings of darkness wield hellish cleavers, serrated blades, and sickles, the rusty armaments of a daemonic butcher. These beings of ineffable darkness work alongside the Dark Eldar under pacts of loyalty and service sworn between themselves and the Kabal’s Archon, in exchange for payments of slaves or other, more esoteric costs. A Mandrake may ask for a shadow, a heartbeat, or a true name as payment. While they are notorious liars and betrayers, few Archons fail to honour their pacts with the Mandrakes, as it is believed that the tattered skins the Mandrakes wear about their legs are the flayed flesh of those who have broken faith with them. The Dark Eldar tell tales of Mandrakes clawing their way through the shadows of the living to enter reality and drag their victims back to their dark hell.
+Few beings inspire fear among a race so cruel and perverse as the Dark Eldar, but there is a creature whose black soul frightens even the most jaded Archon, and it is one with which the fallen Eldar are intimately familiar. The Mandrake is a creature of pure hatred and shadow, come from another dimension to slake their avarice for souls and the intangible manifestations of pain and suffering. Beings of inky blackness, their vaguely humanoid forms are mantled with swirls of cold light, which seem to burn brighter as they gorge on misery and pain. While Mandrakes appear mostly humanoid, their movements belie their unnatural nature and those who see them find them unsettling in the extreme. When viewed up close, the face of a Mandrake is a smooth slate, which only occasionally manifests a pair of eyes or a mouth, each burning with cold light from within. Wreathed in a rime of frost, the otherworldly creatures are able to channel this cold fire to wrack their foes with icy blasts. In battle, these beings of darkness wield hellish cleavers, serrated blades, and sickles, the rusty armaments of a daemonic butcher.
+
+These beings of ineffable darkness work alongside the Dark Eldar under pacts of loyalty and service sworn between themselves and the Kabal’s Archon, in exchange for payments of slaves or other, more esoteric costs. A Mandrake may ask for a shadow, a heartbeat, or a true name as payment. While they are notorious liars and betrayers, few Archons fail to honour their pacts with the Mandrakes, as it is believed that the tattered skins the Mandrakes wear about their legs are the flayed flesh of those who have broken faith with them. The Dark Eldar tell tales of Mandrakes clawing their way through the shadows of the living to enter reality and drag their victims back to their dark hell.
 
 _Source: BC Core Rulebook, p. 374–375_
 

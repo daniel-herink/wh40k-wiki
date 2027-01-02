@@ -3,7 +3,7 @@ title: "Chapter Serf"
 slug: chapter-serf
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, people-of-the-imperium, line-dw]
 sources:
@@ -90,10 +90,14 @@ As a Chapter Serf, the follower possesses training that makes him more dangerous
 
 #### Using Followers
 
-Followers differ from NPCs in that they are not controlled by the GM. Instead they are controlled by the player in the same way as his own character. In effect, a Follower represents an additional weaker character run by the player, augmenting his abilities in the game and presenting him with different ways to overcome challenges. Followers are not completely subservient to their character’s will (even the most fanatical of followers are not completely infallible), and in certain situations may not do what the character wants (or they might just get it wrong). The GM makes a Loyalty Test for the Follower whenever a player wants one of his character’s Followers to either:
+Followers differ from NPCs in that they are not controlled by the GM. Instead they are controlled by the player in the same way as his own character. In effect, a Follower represents an additional weaker character run by the player, augmenting his abilities in the game and presenting him with different ways to overcome challenges. Followers are not completely subservient to their character’s will (even the most fanatical of followers are not completely infallible), and in certain situations may not do what the character wants (or they might just get it wrong).
+
+The GM makes a Loyalty Test for the Follower whenever a player wants one of his character’s Followers to either:
 
 - Risk their life (combat does not count provided the character is fighting alongside them).
 - Perform a task out of character (i.e. not attacking a hated foe or not looting the dead).
-- Follow orders in their absence (i.e. left on guard duty or sent off to kill someone). The GM rolls 1d100 against the Followers Loyalty. If the roll is equal or less than its Loyalty then the Follower performs as the player wishes. If the roll is greater than its Loyalty then its nerve has failed or something has gone wrong and the GM takes control of the Follower for the remainder of the encounter.
+- Follow orders in their absence (i.e. left on guard duty or sent off to kill someone).
+
+  The GM rolls 1d100 against the Followers Loyalty. If the roll is equal or less than its Loyalty then the Follower performs as the player wishes. If the roll is greater than its Loyalty then its nerve has failed or something has gone wrong and the GM takes control of the Follower for the remainder of the encounter.
 
 _Source: DW First Founding, p. 112_

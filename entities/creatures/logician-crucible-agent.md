@@ -3,7 +3,7 @@ title: "Logician Crucible Agent"
 slug: logician-crucible-agent
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -40,7 +40,9 @@ sources:
 
 **Cover Identity:** The vessel agents will also have several additional Skills programmed into their minds to help them maintain their cover identities.
 
-**Here are two examples:** Adept: Literacy (Int), Scholastic Lore (Bureaucracy) (Int), Trade (Copyist) (Int).
+**Here are two examples:**
+
+Adept: Literacy (Int), Scholastic Lore (Bureaucracy) (Int), Trade (Copyist) (Int).
 
 **PDF Officer:** Command (Fel), Common Lore (Military) (Int).
 
@@ -52,6 +54,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 51_
 
 ## Description
 
-For their most secret intrigues and most dangerous covert infiltrations, the Logicians employ covert agents who have been specifically psycho-conditioned, chemically enhanced, and mind wiped of everything but their loyalty, their mission, and what their masters wish them to know. The Logicians maintain a few of these specialists for their more delicate infiltration procedures. They refer to these as “crucible agents,” referencing the burning away of their old personalities and identities to create the mentally empty state needed so they can be filled with the cult’s purpose. Of all the Logician forces, it is these agents that fill some Inquisitorial factions with the direst suspicion, as aside from the Holy Ordos itself and the higher powers of the militant Adepta, few within the Imperium have the skill or resources to create such exquisitely empty-minded living tools.
+For their most secret intrigues and most dangerous covert infiltrations, the Logicians employ covert agents who have been specifically psycho-conditioned, chemically enhanced, and mind wiped of everything but their loyalty, their mission, and what their masters wish them to know. The Logicians maintain a few of these specialists for their more delicate infiltration procedures. They refer to these as “crucible agents,” referencing the burning away of their old personalities and identities to create the mentally empty state needed so they can be filled with the cult’s purpose.
+
+Of all the Logician forces, it is these agents that fill some Inquisitorial factions with the direst suspicion, as aside from the Holy Ordos itself and the higher powers of the militant Adepta, few within the Imperium have the skill or resources to create such exquisitely empty-minded living tools.
 
 _Source: DH1 Disciples of the Dark Gods, p. 51_

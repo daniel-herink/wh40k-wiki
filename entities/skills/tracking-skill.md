@@ -3,7 +3,7 @@ title: "Tracking"
 slug: tracking-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -53,12 +53,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 239_
 
 ## Rogue Trader
 
-With the Tracking Skill the Explorer can follow the signs left by his quarry. Following obvious tracks does not require a Skill Test and is considered part of an Explorer’s movement. In instances where the time or elements have eroded the signs or where the very environment makes seeing them difficult, such as darkness or fog, Tracking Tests are required. The Difficulty depends on the condition of the traces and the tracker’s surroundings. When following any tracks where the Difficulty of the Test is more than Challenging (+0), the tracker’s Movement rate drops to half. Cunning or devious quarry may attempt to conceal or erase their tracks. In any case where an opponent has attempted to do this, make an Opposed Test made against the prey’s Concealment. The Explorer can use this Skill with the Investigation and Exploration rules on page 263 to determine information about the quarry, including time since they passed, numbers and their race.
+With the Tracking Skill the Explorer can follow the signs left by his quarry. Following obvious tracks does not require a Skill Test and is considered part of an Explorer’s movement. In instances where the time or elements have eroded the signs or where the very environment makes seeing them difficult, such as darkness or fog, Tracking Tests are required. The Difficulty depends on the condition of the traces and the tracker’s surroundings. When following any tracks where the Difficulty of the Test is more than Challenging (+0), the tracker’s Movement rate drops to half.
+
+Cunning or devious quarry may attempt to conceal or erase their tracks. In any case where an opponent has attempted to do this, make an Opposed Test made against the prey’s Concealment.
+
+The Explorer can use this Skill with the Investigation and Exploration rules on page 263 to determine information about the quarry, including time since they passed, numbers and their race.
 
 _Source: RT Core Rulebook, p. 89_
 
 ## Deathwatch
 
-With the Tracking Skill, the character can follow the signs left by his quarry, allowing him to hunt them down. Following obvious tracks does not require a Skill Test, and is considered part of a character’s movement. In instances where the time or elements have eroded the signs or where the very environment makes seeing them difficult, such as darkness or fog, Tracking Tests are required. The difficulty depends on the condition of the traces and the tracker’s surroundings. When following any tracks where the difficulty of the test is more than Challenging (+0), the tracker’s Movement rate drops to half. Cunning or devious quarry may attempt to conceal or erase their tracks. In any case where an opponent has attempted to do this, make an Opposed Test made against the prey’s Concealment.
+With the Tracking Skill, the character can follow the signs left by his quarry, allowing him to hunt them down. Following obvious tracks does not require a Skill Test, and is considered part of a character’s movement. In instances where the time or elements have eroded the signs or where the very environment makes seeing them difficult, such as darkness or fog, Tracking Tests are required. The difficulty depends on the condition of the traces and the tracker’s surroundings. When following any tracks where the difficulty of the test is more than Challenging (+0), the tracker’s Movement rate drops to half.
+
+Cunning or devious quarry may attempt to conceal or erase their tracks. In any case where an opponent has attempted to do this, make an Opposed Test made against the prey’s Concealment.
 
 _Source: DW Core Rulebook, p. 107_

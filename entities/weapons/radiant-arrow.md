@@ -3,7 +3,7 @@ title: "Radiant Arrow"
 slug: radiant-arrow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -23,7 +23,9 @@ class: ["Basic"]
 
 ### Deathwatch
 
-Though this venerable plasma gun is plain and unadorned, it is impossible for a trained eye not to notice its superlative craftsmanship and quality. The perfect proportions and design of the weapon speak to a wondrous artifice now lost to the Imperium. The Consecrators proudly hold that the weapon has never once performed less than perfectly, despite the volatile nature of plasma weaponry. Radiant Arrow is an Astartes plasma gun which cannot Jam, Overheat, or otherwise fail (short of running out of ammunition). Psychic Powers such as Machine Curse and technological effects such as weapons with the [Haywire](../qualities/haywire-quality.md) Quality simply have no affect.
+Though this venerable plasma gun is plain and unadorned, it is impossible for a trained eye not to notice its superlative craftsmanship and quality. The perfect proportions and design of the weapon speak to a wondrous artifice now lost to the Imperium. The Consecrators proudly hold that the weapon has never once performed less than perfectly, despite the volatile nature of plasma weaponry.
+
+Radiant Arrow is an Astartes plasma gun which cannot Jam, Overheat, or otherwise fail (short of running out of ammunition). Psychic Powers such as Machine Curse and technological effects such as weapons with the [Haywire](../qualities/haywire-quality.md) Quality simply have no affect.
 
 _Source: DW Honour the Chapter, p. 132 (described under “Radiant Arrow (Consecrators)”)_
 

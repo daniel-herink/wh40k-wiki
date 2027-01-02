@@ -3,7 +3,7 @@ title: "Sceptre of a Thousand Moons"
 slug: sceptre-of-a-thousand-moons
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,6 +29,8 @@ _Source: DH1 The Radical's Handbook, p. 183 (described under “The Sceptre of T
 
 ## Special rules
 
-The Sceptre of a Thousand Moons contains a Bound Daemon (WP 54) with the Null and Incandescent Blast attributes (see below). It also functions as a Psy-focus (see page 151 of the Dark Heresy Rulebook) Incandescent Blast: The sceptre can unleash bolts of multi hued warp energy at a target within 18m. To activate this ability, make a test using the daemons Willpower to hit the target (rather than the Ballistic Skill normally used for a ranged attack). Range does not modify this test, but other modifiers (such as cover, range, and so forth) apply as normal. If the attack hits, it deals 1d10+2 E Damage. This Damage gains [Warp Weapon](../qualities/warp-weapon-quality.md) quality, and thus bypasses armour.
+The Sceptre of a Thousand Moons contains a Bound Daemon (WP 54) with the Null and Incandescent Blast attributes (see below). It also functions as a Psy-focus (see page 151 of the Dark Heresy Rulebook)
+
+Incandescent Blast: The sceptre can unleash bolts of multi hued warp energy at a target within 18m. To activate this ability, make a test using the daemons Willpower to hit the target (rather than the Ballistic Skill normally used for a ranged attack). Range does not modify this test, but other modifiers (such as cover, range, and so forth) apply as normal. If the attack hits, it deals 1d10+2 E Damage. This Damage gains [Warp Weapon](../qualities/warp-weapon-quality.md) quality, and thus bypasses armour.
 
 _Source: DH1 The Radical's Handbook, p. 184_

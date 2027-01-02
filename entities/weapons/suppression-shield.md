@@ -3,7 +3,7 @@ title: "Suppression Shield"
 slug: suppression-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -27,7 +27,11 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.)
 
-Suppression shields are common equipment for the Adeptus Arbites, although upon seeing their effectiveness, many other organisations and individuals have moved to obtain them. The suppression shield is both a bulwark and a weapon, a heavy slab of ceramite large enough for the wielder to take cover behind. Each has a builtin arc-lumin at the top, and a powerful shock-plate in the shield’s centre. If the wielder strikes with the shield, he can discharge the shock-plate on impact, delivering a powerful electrical blow. Suppression shields have the [Recharge](../qualities/recharge-quality.md) quality, since the shock-plate takes time to build to dangerous levels. It can still be used as a weapon during rounds where it is recharging, however, in those cases it loses the [Shocking](../qualities/shocking-quality.md) quality and gains the [Primitive](../qualities/primitive-quality.md) quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. These APs do not become Primitive when the shield is Recharging. Arbites suppression shields are also designed with lockgrips on the upper corners. These allow a character to fire one basic class weapon with one hand without penalty. Crusader suppression shields are designed for combating the malefic and warp-spawned powers, and are inscribed with hexagrammic wards. These grant the wielder a +20 bonus on Tests made to resist any psychic power that directly affects him. Additionally, a crusader shield grants double Armour Points against damage-dealing psychic powers, and keeps its AP value against attacks with the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
+Suppression shields are common equipment for the Adeptus Arbites, although upon seeing their effectiveness, many other organisations and individuals have moved to obtain them. The suppression shield is both a bulwark and a weapon, a heavy slab of ceramite large enough for the wielder to take cover behind. Each has a builtin arc-lumin at the top, and a powerful shock-plate in the shield’s centre. If the wielder strikes with the shield, he can discharge the shock-plate on impact, delivering a powerful electrical blow.
+
+Suppression shields have the [Recharge](../qualities/recharge-quality.md) quality, since the shock-plate takes time to build to dangerous levels. It can still be used as a weapon during rounds where it is recharging, however, in those cases it loses the [Shocking](../qualities/shocking-quality.md) quality and gains the [Primitive](../qualities/primitive-quality.md) quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. These APs do not become Primitive when the shield is Recharging.
+
+Arbites suppression shields are also designed with lockgrips on the upper corners. These allow a character to fire one basic class weapon with one hand without penalty. Crusader suppression shields are designed for combating the malefic and warp-spawned powers, and are inscribed with hexagrammic wards. These grant the wielder a +20 bonus on Tests made to resist any psychic power that directly affects him. Additionally, a crusader shield grants double Armour Points against damage-dealing psychic powers, and keeps its AP value against attacks with the [Warp Weapon](../qualities/warp-weapon-quality.md) quality.
 
 _Source: DH1 Ascension, p. 143 (described under “Hydraphur-pattern Suppression Shield”)_
 

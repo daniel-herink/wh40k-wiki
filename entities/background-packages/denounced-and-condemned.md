@@ -3,7 +3,7 @@ title: "Denounced and Condemned"
 slug: denounced-and-condemned
 type: background-package
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -33,6 +33,10 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-Amongst the Sisters of Battle, there are a rare few who have been blessed, or cursed, with a strange gift: the ability to see into people’s hearts and divine the tides that flow in their soul. Such individuals protest they are no heretic, that their faith in the God-Emperor is pure and strong. However, they are denounced by your sisters as a heretic and a witch. The Adepta Sororitas is not forgiving or understanding, and the slightest hint of psyker witchery must be purged, even at the expense of one of their own. Those unlucky enough to have their secret known (or foolish enough to confess their ‘blessing’ to their sisters) are branded witches and accused of consorting with the unclean. They are subjected to endless days of questioning and torment in dank cells until their entire existence is consumed by madness and pain. Most die in darkness. A very few, however, are noticed by powers beyond the authority of their former order, such as a member of the Inquisition. An Inquisitior may see the divine truth in the ability of this fallen sister, and raise her to do holy service, but she can never again count herself among the sisters of the Adepta Sororitas.
+Amongst the Sisters of Battle, there are a rare few who have been blessed, or cursed, with a strange gift: the ability to see into people’s hearts and divine the tides that flow in their soul. Such individuals protest they are no heretic, that their faith in the God-Emperor is pure and strong. However, they are denounced by your sisters as a heretic and a witch. The Adepta Sororitas is not forgiving or understanding, and the slightest hint of psyker witchery must be purged, even at the expense of one of their own.
+
+Those unlucky enough to have their secret known (or foolish enough to confess their ‘blessing’ to their sisters) are branded witches and accused of consorting with the unclean. They are subjected to endless days of questioning and torment in dank cells until their entire existence is consumed by madness and pain.
+
+Most die in darkness. A very few, however, are noticed by powers beyond the authority of their former order, such as a member of the Inquisition. An Inquisitior may see the divine truth in the ability of this fallen sister, and raise her to do holy service, but she can never again count herself among the sisters of the Adepta Sororitas.
 
 _Source: DH1 The Radical's Handbook, p. 37_

@@ -2,8 +2,8 @@
 title: "Hunter-class Destroyer"
 slug: hunter-class-destroyer
 type: starship-hull
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw]
 tags: [starship-hull, raider, space-marine, fan-made, line-dw]
 authority: fan

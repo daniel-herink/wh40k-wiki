@@ -3,7 +3,7 @@ title: "Tetra Scout Speeder"
 slug: tetra-scout-speeder
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, tau-empire, line-dw]
 sources:
@@ -45,6 +45,8 @@ sources:
 
 ## Description
 
-The Tetra is a lightweight, fast scout speeder operated by Tau Pathfinders and used for long-range infiltration and reconnaissance missions. The Tetra is not a true combat vehicle; it lacks armour and is only lightly armed. However, the vehicle does incorporate a markerlight and a disruption pod, which distorts the Tetra’s image in both the visual and magenetic spectra, making it much more difficult to spot or target the vehicle at long range.
+The Tetra is a lightweight, fast scout speeder operated by Tau Pathfinders and used for long-range infiltration and reconnaissance missions.
+
+The Tetra is not a true combat vehicle; it lacks armour and is only lightly armed. However, the vehicle does incorporate a markerlight and a disruption pod, which distorts the Tetra’s image in both the visual and magenetic spectra, making it much more difficult to spot or target the vehicle at long range.
 
 _Source: DW Rites of Battle, p. 197_

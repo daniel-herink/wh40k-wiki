@@ -3,7 +3,7 @@ title: "Interrogator Deric Oktavian"
 slug: interrogator-deric-oktavian
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, inquisition, line-rt]
 sources:
@@ -48,6 +48,10 @@ _Source: RT Hostile Acquisitions, p. 96_
 
 –Interrogator Deric Oktavian
 
-The most senior Interrogator of Inquisitor Bahamet Xerces, Oktavian has operated at his master’s behest on and near Port Wander for the better part of twenty years, starting initially as an Acolyte working undercover on Footfall. Over the years, his network of contacts and resources around the Maw has expanded, and with it, his influence within the Inquisition. On the verge of full Inquisitorial status himself, Oktavian already wields much of his master’s power by proxy, so trusted is he to act correctly. In the last year, Oktavian has successfully managed to insert operatives within Footfall’s Kasballica Mission, a feat that many have tried and none have accomplished until now, granting him an extraordinary amount of leverage and influence within the Koronus Cabal, and the means to more closely track one of the major sources of xenos artefacts into the Calixis Sector. Oktavian is ruthless and extremely political, a growing hidden power within the Calixis Sector, who has demonstrated considerable proficiency in commanding covert operations and manipulating unwitting resources. Few who he seeks to bring low ever see his face until they are dragged before him in chains and condemned for their crimes.
+The most senior Interrogator of Inquisitor Bahamet Xerces, Oktavian has operated at his master’s behest on and near Port Wander for the better part of twenty years, starting initially as an Acolyte working undercover on Footfall. Over the years, his network of contacts and resources around the Maw has expanded, and with it, his influence within the Inquisition. On the verge of full Inquisitorial status himself, Oktavian already wields much of his master’s power by proxy, so trusted is he to act correctly.
+
+In the last year, Oktavian has successfully managed to insert operatives within Footfall’s Kasballica Mission, a feat that many have tried and none have accomplished until now, granting him an extraordinary amount of leverage and influence within the Koronus Cabal, and the means to more closely track one of the major sources of xenos artefacts into the Calixis Sector.
+
+Oktavian is ruthless and extremely political, a growing hidden power within the Calixis Sector, who has demonstrated considerable proficiency in commanding covert operations and manipulating unwitting resources. Few who he seeks to bring low ever see his face until they are dragged before him in chains and condemned for their crimes.
 
 _Source: RT Hostile Acquisitions, p. 95–96_

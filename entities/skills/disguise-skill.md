@@ -3,7 +3,7 @@ title: "Disguise"
 slug: disguise-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [skill, line-dh1, line-rt]
 sources:
@@ -67,12 +67,18 @@ _Source: DH1 The Radical's Handbook, p. 144_
 
 ### Long-Term Imitation (DH1)
 
-There may be times when an Acolyte must maintain a deception for day, weeks, or even months. While astonishingly difficult, it can yield amazing rewards for the bold or foolhardy. The GM assigns Disguise Tests at difficulties and intervals appropriate to the situation. Use the Studied Deception chart as a guide for difficulty, with tests varying between once a day for a recluse or once an hour for a very public persona. The individuals encountered may still have their individual reactions to the test, but the GM should keep track of the accumulated total of degrees of success and degrees of failure. Should the total degrees of failure ever exceed the degrees of success by more than five, the Acolyte’s cover has been blown. Until that time, individuals bested by individual Disguise Tests will treat the Acolyte as if they were the individual being mimicked.
+There may be times when an Acolyte must maintain a deception for day, weeks, or even months. While astonishingly difficult, it can yield amazing rewards for the bold or foolhardy.
+
+The GM assigns Disguise Tests at difficulties and intervals appropriate to the situation. Use the Studied Deception chart as a guide for difficulty, with tests varying between once a day for a recluse or once an hour for a very public persona. The individuals encountered may still have their individual reactions to the test, but the GM should keep track of the accumulated total of degrees of success and degrees of failure. Should the total degrees of failure ever exceed the degrees of success by more than five, the Acolyte’s cover has been blown.
+
+Until that time, individuals bested by individual Disguise Tests will treat the Acolyte as if they were the individual being mimicked.
 
 _Source: DH1 The Radical's Handbook, p. 144_
 
 ## Rogue Trader
 
-The Disguise skill allows the Explorer to mask his features and even assume another’s appearance. The difficulty of the test depends upon the materials available, the differences between the character and the desired appearance, and any other elements that would affect the deception. Disguise is an Opposed Skill Test against a foe’s Scrutiny. The application of the most elementary of disguises takes one minute. The more elaborate the deception, the more time required, up to weeks or months in the case of impersonations involving prosthetics, surgery, or xeno mannerisms. The GM will assign an appropriate difficulty and set the time required for the desired effect.
+The Disguise skill allows the Explorer to mask his features and even assume another’s appearance. The difficulty of the test depends upon the materials available, the differences between the character and the desired appearance, and any other elements that would affect the deception. Disguise is an Opposed Skill Test against a foe’s Scrutiny.
+
+The application of the most elementary of disguises takes one minute. The more elaborate the deception, the more time required, up to weeks or months in the case of impersonations involving prosthetics, surgery, or xeno mannerisms. The GM will assign an appropriate difficulty and set the time required for the desired effect.
 
 _Source: RT Core Rulebook, p. 82_

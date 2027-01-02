@@ -3,7 +3,7 @@ title: "Mob Rule"
 slug: mob-rule
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -44,7 +44,9 @@ _Source: RT The Koronus Bestiary, p. 71_
 
 ### Rogue Trader – Warpstorm 1: The Frozen Reaches
 
-Greenskins grow in confidence and brutality in the presence of their own kind. For every additional Ork within 10m, the Ork’s Willpower increases by +10 to resist the effects of Fear and Pinning. Note that Gretchen benefiting from this Trait gain the bonus for Orks and Gretchen within 10m, while Orks only gain the bonus from other Orks (only a Gretchen would gain confidence from another Gretchen!)
+Greenskins grow in confidence and brutality in the presence of their own kind. For every additional Ork within 10m, the Ork’s Willpower increases by +10 to resist the effects of Fear and Pinning.
+
+Note that Gretchen benefiting from this Trait gain the bonus for Orks and Gretchen within 10m, while Orks only gain the bonus from other Orks (only a Gretchen would gain confidence from another Gretchen!)
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 62_
 

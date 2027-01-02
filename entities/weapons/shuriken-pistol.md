@@ -3,7 +3,7 @@ title: "Shuriken Pistol"
 slug: shuriken-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -31,7 +31,9 @@ class: ["Pistol"]
 
 ### Dark Heresy (1st ed.)
 
-The ancient Eldar race has little to do with the Calixis Sector, and they are believed to consider it accursed. Save for the occasional privations of their corsairs and a handful of wandering outcasts, they and their potent technology remain little more than a myth for most. Eldar artefacts, as a consequence, are rare and hugely valuable when traded on the sector’s black market. Eldar weapons are particularly prized, fetching huge sums from private collectors. Shuriken weaponry is one such type—these guns are graceful dealers of death that use sophisticated gravity accelerators to hurl volleys of miniature razor disks to literally slice their victims apart in seconds. Shuriken weapons use solid core ammunition which Imperial technology cannot replicate; as a result their ammunition is classed as Very Rare with a base price of 500 Thrones a clip.
+The ancient Eldar race has little to do with the Calixis Sector, and they are believed to consider it accursed. Save for the occasional privations of their corsairs and a handful of wandering outcasts, they and their potent technology remain little more than a myth for most. Eldar artefacts, as a consequence, are rare and hugely valuable when traded on the sector’s black market. Eldar weapons are particularly prized, fetching huge sums from private collectors. Shuriken weaponry is one such type—these guns are graceful dealers of death that use sophisticated gravity accelerators to hurl volleys of miniature razor disks to literally slice their victims apart in seconds.
+
+Shuriken weapons use solid core ammunition which Imperial technology cannot replicate; as a result their ammunition is classed as Very Rare with a base price of 500 Thrones a clip.
 
 _Source: DH1 Creatures Anathema, p. 86 (described under “Eldar Shuriken Weapons”)_
 

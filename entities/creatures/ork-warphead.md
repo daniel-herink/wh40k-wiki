@@ -3,7 +3,7 @@ title: "Ork Warphead"
 slug: ork-warphead
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -53,7 +53,9 @@ _Source: RT The Navis Primer, p. 132_
 
 –Warphead Grogni to the headless corpse of his pupil Torok
 
-Orks are reckless creatures by nature, and Weirdboyz are “gifted” with the capacity to detonate themselves in many new and interesting ways unavailable to their more mundane brethren. As such, few Weirdboyz would survive long enough to gain any real control over their powers, even if this was something that they desired. However, Orks are not constrained by any perverse wish to “control” their power. “Restraint” is a form of subtlety reserved for “sneaky gitz, like grotz, ‘umies, and ‘dem prancin’ gitz wif ’ da’ big fancy hatz.” As such, if a Weirdboy does happen to survive the development of his powers, he is unlikely to gain any wisdom or sense of responsibility to accompany it. Instead, it is much more likely that he will go on to push himself to impressive (and undeniably insane) heights of psychic prowess, becoming more and more puissant and unhinged over time. They learn and invent increasingly bizarre and terrifying powers, mastering techniques that allow them to rend holes in the Warp through which they can travel or pulp enemies through cover with waves of Waaagh! energy. Weirdboyz who have attained these peaks of power and managed to avoid a messy death thus far are called Warpheads. Though Warpheads are obviously rare given their “profession” and proclivities, a single Warphead can make for a terrifying and unpredictable foe.
+Orks are reckless creatures by nature, and Weirdboyz are “gifted” with the capacity to detonate themselves in many new and interesting ways unavailable to their more mundane brethren. As such, few Weirdboyz would survive long enough to gain any real control over their powers, even if this was something that they desired. However, Orks are not constrained by any perverse wish to “control” their power. “Restraint” is a form of subtlety reserved for “sneaky gitz, like grotz, ‘umies, and ‘dem prancin’ gitz wif ’ da’ big fancy hatz.”
+
+As such, if a Weirdboy does happen to survive the development of his powers, he is unlikely to gain any wisdom or sense of responsibility to accompany it. Instead, it is much more likely that he will go on to push himself to impressive (and undeniably insane) heights of psychic prowess, becoming more and more puissant and unhinged over time. They learn and invent increasingly bizarre and terrifying powers, mastering techniques that allow them to rend holes in the Warp through which they can travel or pulp enemies through cover with waves of Waaagh! energy. Weirdboyz who have attained these peaks of power and managed to avoid a messy death thus far are called Warpheads. Though Warpheads are obviously rare given their “profession” and proclivities, a single Warphead can make for a terrifying and unpredictable foe.
 
 - Tanksmasha: Frazzle, Dis Iz Takin’ Too Long, Zzap
 - Orksecushuna: Frazzle, Smash Da Gitz, Deff Wave

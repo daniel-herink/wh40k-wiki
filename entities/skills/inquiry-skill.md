@@ -3,7 +3,7 @@ title: "Inquiry"
 slug: inquiry-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -61,7 +61,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 232–233_
 
 ## Rogue Trader
 
-The Explorer can use Inquiry to gain information by asking questions, through conversation or simple eavesdropping. Inquiry allows him to pick up general information about an area: its news, recent events, and more. Additional Degrees of Success reveal more detailed or more secretive tidings. Inquiry can also be used as an Investigation Skill, allowing the Explorer to hunt after a particular item of information from either individuals or resources, such as the ship’s librarium. This use is virtually always an Extended Test, with Difficulty and Duration set by the GM. Additional information on Investigation can be found on page 264 of Chapter IX: Playing the Game.
+The Explorer can use Inquiry to gain information by asking questions, through conversation or simple eavesdropping. Inquiry allows him to pick up general information about an area: its news, recent events, and more. Additional Degrees of Success reveal more detailed or more secretive tidings.
+
+Inquiry can also be used as an Investigation Skill, allowing the Explorer to hunt after a particular item of information from either individuals or resources, such as the ship’s librarium. This use is virtually always an Extended Test, with Difficulty and Duration set by the GM. Additional information on Investigation can be found on page 264 of Chapter IX: Playing the Game.
 
 ### Hunt For Sedition (RT)
 
@@ -71,7 +73,9 @@ _Source: RT Core Rulebook, p. 83_
 
 ## Deathwatch
 
-The character can use the Inquiry Skill to gain information by asking questions, making conversation, or simple eavesdropping. Inquiry allows the character to pick up general information about an area: its news, recent events, and more. Additional Degrees of Success reveal more detailed or more secretive tidings. Inquiry can also be used as an Investigation Skill, allowing the character to hunt after a particular item of information from either individuals or resources, such as the Chapter’s librarium. This use is virtually always an Extended Test, with difficulty and duration set by the GM.
+The character can use the Inquiry Skill to gain information by asking questions, making conversation, or simple eavesdropping. Inquiry allows the character to pick up general information about an area: its news, recent events, and more. Additional Degrees of Success reveal more detailed or more secretive tidings.
+
+Inquiry can also be used as an Investigation Skill, allowing the character to hunt after a particular item of information from either individuals or resources, such as the Chapter’s librarium. This use is virtually always an Extended Test, with difficulty and duration set by the GM.
 
 _Source: DW Core Rulebook, p. 100_
 

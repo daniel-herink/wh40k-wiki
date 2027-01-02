@@ -3,7 +3,7 @@ title: "Psyber-raven"
 slug: psyber-raven
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, cyber-and-psyber-animals, line-dw]
 sources:
@@ -39,6 +39,8 @@ _Source: DW Rites of Battle, p. 148_
 
 ## Description
 
-A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions. The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.
+A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions.
+
+The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.
 
 _Source: DW Rites of Battle, p. 147–148_

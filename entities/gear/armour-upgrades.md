@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -129,7 +129,11 @@ _Source: DH2 Errata and FAQ v1.2, p. 6_
 
 #### Rogue Trader
 
-Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours. However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical. Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
+Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours.
+
+However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical.
+
+Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -263,7 +267,11 @@ _Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
 #### Rogue Trader
 
-Hidden within vambraces, pauldrons or other easily-accessible locations, a small back-up weapon is valuable for all manner of criminals, giving them a last-ditch tool to use against their enemies when all else has failed. Pirates, assassins, and bounty hunters in particular are renowned for their tendency to be festooned with weapons, overt and concealed alike, to serve them in almost any situation. Some examples of this upgrade are simply well concealed compartments hiding an otherwise normal weapon. Others are more ingenious still, working the mechanism into the structure of the armour, as retractable blades or cunningly hidden pistols linked to inconspicuous triggers. Effect: Select a single compact pistol, any micro-weapon, or a melee weapon the size of a knife. The weapon is hidden within the construction of the armour, either secreted away within a compartment or built completely into the armour. Enemies attempting to locate the weapon suffer a –30 penalty on all tests to do so. The availability of this upgrade is onestep more difficult than the availability of the weapon being concealed, or Rare, whichever is worse. Upgrades: Any suit of armour that covers all locations, any Carapace Armour, any Power Armour.
+Hidden within vambraces, pauldrons or other easily-accessible locations, a small back-up weapon is valuable for all manner of criminals, giving them a last-ditch tool to use against their enemies when all else has failed. Pirates, assassins, and bounty hunters in particular are renowned for their tendency to be festooned with weapons, overt and concealed alike, to serve them in almost any situation. Some examples of this upgrade are simply well concealed compartments hiding an otherwise normal weapon. Others are more ingenious still, working the mechanism into the structure of the armour, as retractable blades or cunningly hidden pistols linked to inconspicuous triggers.
+
+Effect: Select a single compact pistol, any micro-weapon, or a melee weapon the size of a knife. The weapon is hidden within the construction of the armour, either secreted away within a compartment or built completely into the armour. Enemies attempting to locate the weapon suffer a –30 penalty on all tests to do so. The availability of this upgrade is onestep more difficult than the availability of the weapon being concealed, or Rare, whichever is worse.
+
+Upgrades: Any suit of armour that covers all locations, any Carapace Armour, any Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -329,13 +337,17 @@ _Source: DH2 Enemies Within, p. 50_
 
 #### Rogue Trader – Legends of the Expanse (2-9-18) (fan)
 
-Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage (such as the Psychic Blade or Fire Bolt powers), and keeps its value against attacks made with the Warp Weapon effect. Upgrades: Any fully encompassing suit of armour.
+Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul.
+
+Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage (such as the Psychic Blade or Fire Bolt powers), and keeps its value against attacks made with the Warp Weapon effect. Upgrades: Any fully encompassing suit of armour.
 
 _Source: RT Legends of the Expanse (2-9-18), p. 94 (fan)_
 
 #### Deathwatch – The Emperor's Angels (8-10-2018) (fan)
 
-Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage and keeps its value against attacks made with the Warp Weapon effect. Requisition: 30 Renown: Respected
+Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul.
+
+Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warp energy that directly deal Damage and keeps its value against attacks made with the Warp Weapon effect. Requisition: 30 Renown: Respected
 
 _Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
@@ -349,7 +361,11 @@ _Source: DW The Emperor's Angels (8-10-2018), p. 28 (fan)_
 
 #### Rogue Trader
 
-Durable cells of impact-dispersing gel are concealed within the structure of the armour, spreading the shock of impact more evenly, reducing its influence upon the armour’s wearer. The cells are tough enough to remain intact amidst the pressures they are subjected to, preventing the gel from leaking out or being exposed to the atmosphere. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Impact damage type. Upgrades: Any non-primitive armour.
+Durable cells of impact-dispersing gel are concealed within the structure of the armour, spreading the shock of impact more evenly, reducing its influence upon the armour’s wearer. The cells are tough enough to remain intact amidst the pressures they are subjected to, preventing the gel from leaking out or being exposed to the atmosphere.
+
+Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Impact damage type.
+
+Upgrades: Any non-primitive armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -409,7 +425,11 @@ _Source: DH1 Power Armour, p. 7 (fan)_
 
 #### Rogue Trader
 
-The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of [Best Craftsmanship](../qualities/craftsmanship.md). In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to [Silent Move](../skills/silent-move-skill.md) and [Concealment](../skills/concealment-skill.md) Tests. Upgrades: Any Carapace or Power Armour.
+The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer.
+
+Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of [Best Craftsmanship](../qualities/craftsmanship.md). In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to [Silent Move](../skills/silent-move-skill.md) and [Concealment](../skills/concealment-skill.md) Tests.
+
+Upgrades: Any Carapace or Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -423,7 +443,11 @@ _Source: RT Hostile Acquisitions, p. 64_
 
 #### Rogue Trader
 
-The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to [Intimidate](../skills/intimidate-skill.md) and [Command](../skills/command-skill.md) Tests, but also imposes a –30 penalty on [Concealment](../skills/concealment-skill.md) Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
+The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery.
+
+Effect: The imagery on the armour grants the wearer a +10 bonus to [Intimidate](../skills/intimidate-skill.md) and [Command](../skills/command-skill.md) Tests, but also imposes a –30 penalty on [Concealment](../skills/concealment-skill.md) Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback).
+
+Upgrades: Any armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -469,7 +493,11 @@ _Source: RT Legends of the Expanse (2-9-18), p. 94 (fan) (described under “Pow
 
 #### Rogue Trader
 
-Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released. Effect: Armour with this upgrade grants the user a +30 bonus to [Concealment](../skills/concealment-skill.md) Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion. Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.
+Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released.
+
+Effect: Armour with this upgrade grants the user a +30 bonus to [Concealment](../skills/concealment-skill.md) Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion.
+
+Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 64_
 
@@ -513,7 +541,11 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 #### Rogue Trader
 
-The armour’s weight is carried by a complex array of supports and servos, which boost the wearer’s strength and allow him to carry weightier loads. Similar to power armour to an extent, this upgrade is significantly less advanced, and normally added to a suit of armour for some utilitarian purpose, such as heightening the strength of labourers wearing engine-plate. Effect: Armour with this upgrade adds +10 to the wearer’s Strength characteristic, and the weight of the armour does not count for calculating the wearer’s normal carrying limit. However, the armour requires a power supply, normally carried in a backpack. A standard civilian power supply lasts for 1d5 hours before it needs to be replaced or recharged. Upgrades: Any non-primitive suit of armour that covers all locations, with the exception of Power Armour.
+The armour’s weight is carried by a complex array of supports and servos, which boost the wearer’s strength and allow him to carry weightier loads. Similar to power armour to an extent, this upgrade is significantly less advanced, and normally added to a suit of armour for some utilitarian purpose, such as heightening the strength of labourers wearing engine-plate.
+
+Effect: Armour with this upgrade adds +10 to the wearer’s Strength characteristic, and the weight of the armour does not count for calculating the wearer’s normal carrying limit. However, the armour requires a power supply, normally carried in a backpack. A standard civilian power supply lasts for 1d5 hours before it needs to be replaced or recharged.
+
+Upgrades: Any non-primitive suit of armour that covers all locations, with the exception of Power Armour.
 
 _Source: RT Hostile Acquisitions, p. 65_
 
@@ -527,7 +559,11 @@ _Source: RT Hostile Acquisitions, p. 65_
 
 #### Rogue Trader
 
-Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry. Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons. Upgrades: Any armour.
+Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry.
+
+Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons.
+
+Upgrades: Any armour.
 
 _Source: RT Hostile Acquisitions, p. 65_
 
@@ -585,7 +621,13 @@ _Source: BC Tome of Excess, p. 40_
 
 #### Rogue Trader
 
-Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties. Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands. Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour. Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
+Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties.
+
+Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands.
+
+Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour.
+
+Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
 
 _Source: RT Hostile Acquisitions, p. 65_
 
@@ -657,7 +699,11 @@ _Source: BC Core Rulebook, p. 179_
 
 #### Rogue Trader
 
-Many voidmen and pirates make use of an array of tools, and to save space and give easier access, many of those tools end up mounted on voidsuits, engine-plate and other suits of armour. For convenience, the tools are normally mounted on retractable frames, allowing them to be locked forward when in use and pulled back when not needed. Effect: A tool mount allows any small tool, or any compact or micro ranged weapon, to be fitted onto the outside of the armour. The tool or weapon must be acquired separately. Upgrades: Any armour.
+Many voidmen and pirates make use of an array of tools, and to save space and give easier access, many of those tools end up mounted on voidsuits, engine-plate and other suits of armour. For convenience, the tools are normally mounted on retractable frames, allowing them to be locked forward when in use and pulled back when not needed.
+
+Effect: A tool mount allows any small tool, or any compact or micro ranged weapon, to be fitted onto the outside of the armour. The tool or weapon must be acquired separately.
+
+Upgrades: Any armour.
 
 _Source: RT Hostile Acquisitions, p. 65_
 

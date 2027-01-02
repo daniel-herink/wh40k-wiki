@@ -3,7 +3,7 @@ title: "Matchless Grace"
 slug: matchless-grace
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 ### Rogue Trader – The Soul Reaver
 
-All Eldar are inhumanly quick, capable of astounding feats of agility; there are few things that are as swift of body and mind as an Eldar. All Dark Eldar characters begin with the Catfall and Sprint Talents and the Unnatural Agility (x2) Trait.
+All Eldar are inhumanly quick, capable of astounding feats of agility; there are few things that are as swift of body and mind as an Eldar.
+
+All Dark Eldar characters begin with the Catfall and Sprint Talents and the Unnatural Agility (x2) Trait.
 
 _Source: RT The Soul Reaver, p. 98_
 

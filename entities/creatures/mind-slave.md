@@ -3,7 +3,7 @@ title: "Mind Slave"
 slug: mind-slave
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -49,6 +49,8 @@ _Source: DW Ark of Lost Souls, p. 138_
 
 ## Description
 
-The Enslavers’ greatest asset is their ability to dominate the minds of those around them. Few can resist the psychic onslaught of an Enslaver’s powers, and fewer still can stand firm as their friends and brothers turn against them. In some rare cases, an Enslaver may be forced to linger in the material universe, waiting for the ideal opportunity to open a gate and bring their kin from the Warp. In such situations, the Enslaver is likely to retain an entourage of Mind Slaves, driven by its will to persist even beyond the normal limitations of life and flesh.
+The Enslavers’ greatest asset is their ability to dominate the minds of those around them. Few can resist the psychic onslaught of an Enslaver’s powers, and fewer still can stand firm as their friends and brothers turn against them.
+
+In some rare cases, an Enslaver may be forced to linger in the material universe, waiting for the ideal opportunity to open a gate and bring their kin from the Warp. In such situations, the Enslaver is likely to retain an entourage of Mind Slaves, driven by its will to persist even beyond the normal limitations of life and flesh.
 
 _Source: DW Ark of Lost Souls, p. 138_

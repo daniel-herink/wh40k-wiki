@@ -3,7 +3,7 @@ title: "Onir"
 slug: onir
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -47,6 +47,10 @@ _Source: BC Tome of Blood, p. 110_
 
 ## Description
 
-The Xur are an aggressive culture, and fear few things. In spite of this, their darkest stories and legends are dominated by the constant threats of dragons, known as Onir in Xur-tongue. These massive mechanical terrors often strike from deep beneath the planet’s surface with little warning. When one of these horrors assaults an unprepared tribal encampment, it frequently devastates the tribe’s warriors, leaving the rest of the tribe too horrified to either defend themselves or flee before its might. In this way, a relatively small group of Svartlings may be able to swiftly round up the survivors, adding them to their slave pens. Physically, Onir may vary substantially in appearance. Each is the product of the twisted Svartling minds, engineers working in concert with a sorcerer-priest to craft each unique metal beast. Each has a heavily armoured shell, with a carapace that constantly belches smoke and steam, Onir have dozens of limbs, most designed to effectively burrow through the planet’s crust and create new tunnels to better assault unwary prey. Other limbs are equipped with a variety of different blades, used to quickly overpower those who dare to oppose them. Their gaping “mouths” typically incorporate a flame-based weapon, which is likely the reason that the Xur associate them with the dragons of ancient legend. Through their dark arts, Svartling sorcerer-priests are able to utilise mortal souls to grant the machines a limited degree of sentience for a few hours at a time. Without a steady supply of souls, an Onir is little more than a machine that a Svartling engineer may manually control. With them, they are a devastatingly potent combat engine, fully capable of overcoming foes who are far better equipped than the typical Xur.
+The Xur are an aggressive culture, and fear few things. In spite of this, their darkest stories and legends are dominated by the constant threats of dragons, known as Onir in Xur-tongue. These massive mechanical terrors often strike from deep beneath the planet’s surface with little warning. When one of these horrors assaults an unprepared tribal encampment, it frequently devastates the tribe’s warriors, leaving the rest of the tribe too horrified to either defend themselves or flee before its might. In this way, a relatively small group of Svartlings may be able to swiftly round up the survivors, adding them to their slave pens.
+
+Physically, Onir may vary substantially in appearance. Each is the product of the twisted Svartling minds, engineers working in concert with a sorcerer-priest to craft each unique metal beast. Each has a heavily armoured shell, with a carapace that constantly belches smoke and steam, Onir have dozens of limbs, most designed to effectively burrow through the planet’s crust and create new tunnels to better assault unwary prey. Other limbs are equipped with a variety of different blades, used to quickly overpower those who dare to oppose them. Their gaping “mouths” typically incorporate a flame-based weapon, which is likely the reason that the Xur associate them with the dragons of ancient legend.
+
+Through their dark arts, Svartling sorcerer-priests are able to utilise mortal souls to grant the machines a limited degree of sentience for a few hours at a time. Without a steady supply of souls, an Onir is little more than a machine that a Svartling engineer may manually control. With them, they are a devastatingly potent combat engine, fully capable of overcoming foes who are far better equipped than the typical Xur.
 
 _Source: BC Tome of Blood, p. 110_

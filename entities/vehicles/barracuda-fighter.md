@@ -3,7 +3,7 @@ title: "Barracuda Fighter"
 slug: barracuda-fighter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -45,6 +45,8 @@ sources:
 
 ## Description
 
-Extremely common amongst the Tau forces in the Canis Salient, the Barracuda air superiority fighter is a durable and manoeuvrable starfighter. It is heavily armed, featuring a nose-mounted ion cannon and twin drone-controlled burst cannons in addition to one twin-linked missile pod. Barracudas are piloted by the Tau Air Caste, and the alien’s physiology is well-suited to aerial combat. These advantages make Barracudas a dangerous enemy to face for Imperial pilots, and the Tau field large numbers of Barracudas to try and achieve air superiority against the Crusade forces.
+Extremely common amongst the Tau forces in the Canis Salient, the Barracuda air superiority fighter is a durable and manoeuvrable starfighter. It is heavily armed, featuring a nose-mounted ion cannon and twin drone-controlled burst cannons in addition to one twin-linked missile pod.
+
+Barracudas are piloted by the Tau Air Caste, and the alien’s physiology is well-suited to aerial combat. These advantages make Barracudas a dangerous enemy to face for Imperial pilots, and the Tau field large numbers of Barracudas to try and achieve air superiority against the Crusade forces.
 
 _Source: DW Rites of Battle, p. 193–194_

@@ -3,7 +3,7 @@ title: "Telekinesis"
 slug: telekinesis
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -116,7 +116,9 @@ _Source: BC Core Rulebook, p. 226_
 
 ### OW Core Rulebook
 
-Those psykers who focus on telekinesis use mental energy to directly influence the material world around them. These Telekines are capable using the sheer force of their mind to shield themselves from attacks, strike out at their foes with invisible energy, and even shred the thick armour of enemy vehicles. Example Minor Manifestations: Cause a small object to float or move across a room. Tap a squad-mate on the shoulder from across the room.
+Those psykers who focus on telekinesis use mental energy to directly influence the material world around them. These Telekines are capable using the sheer force of their mind to shield themselves from attacks, strike out at their foes with invisible energy, and even shred the thick armour of enemy vehicles.
+
+Example Minor Manifestations: Cause a small object to float or move across a room. Tap a squad-mate on the shoulder from across the room.
 
 _Source: OW Core Rulebook, p. 235_
 

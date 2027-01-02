@@ -3,7 +3,7 @@ title: "Goreclaw the Render"
 slug: goreclaw-the-render
 type: npc
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [npc, daemons-of-khorne, line-bc]
 sources:
@@ -55,6 +55,8 @@ _Source: BC Tome of Blood, p. 89_
 
 ## Description
 
-Crucible represents a fertile battleground for those Daemons who seek to attain greater blessings in the eyes of the Lord of Rage. Goreclaw the Render is one who has already ascended to the immortal status of Daemon Prince within that unstable locale, a success that has only made him hunger for greater opportunities to spill blood and take skulls in the name of his patron god. Legend has it that this Daemon Prince was once a Chaos Space Marine who tracked down and slew more than a hundred loyalist Space Marines in hand to hand combat, the latest in a long path to glory that had left thousands of headless Adeptus Astartes across the galaxy. After offering up the last skull to Khorne, the Blood God transformed him into a Daemon Prince, granting him a new form in recognition of his ability to hunt down his prey. Goreclaw now resembles a humanoid Flesh Hound, and leads a pack of those Daemons in an unending hunt to find and slay Space Marines—both loyalists and servants of the Ruinous Powers, for Khorne cares not where the skulls come from so long as are they were taken in violence and bloodshed.
+Crucible represents a fertile battleground for those Daemons who seek to attain greater blessings in the eyes of the Lord of Rage. Goreclaw the Render is one who has already ascended to the immortal status of Daemon Prince within that unstable locale, a success that has only made him hunger for greater opportunities to spill blood and take skulls in the name of his patron god.
+
+Legend has it that this Daemon Prince was once a Chaos Space Marine who tracked down and slew more than a hundred loyalist Space Marines in hand to hand combat, the latest in a long path to glory that had left thousands of headless Adeptus Astartes across the galaxy. After offering up the last skull to Khorne, the Blood God transformed him into a Daemon Prince, granting him a new form in recognition of his ability to hunt down his prey. Goreclaw now resembles a humanoid Flesh Hound, and leads a pack of those Daemons in an unending hunt to find and slay Space Marines—both loyalists and servants of the Ruinous Powers, for Khorne cares not where the skulls come from so long as are they were taken in violence and bloodshed.
 
 _Source: BC Tome of Blood, p. 89_

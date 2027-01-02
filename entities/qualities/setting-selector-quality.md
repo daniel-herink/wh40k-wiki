@@ -3,7 +3,7 @@ title: "Setting Selector"
 slug: setting-selector-quality
 type: quality
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [quality, weapon-quality, line-dh1, fan-made]
 authority: fan

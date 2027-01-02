@@ -3,7 +3,7 @@ title: "Flicker"
 slug: flicker
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, tzeentch-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
 
 ### Black Crusade
 
-The Sorcerer creates a shimmering field of unreality around him, his image becoming transparent and intermittent as he flickers between reality and the warp. In this manner, he may step through solid objects as if they were air, and the blows of the enemy pass through him as if he were nothing more than a holographic image. For as long as this power remains in effect, the Sorcerer gains the Incorporeal Trait (see Chapter IV: Talents and Traits), and counts his Agility Bonus as equal to the Sorcerer’s Psy Rating for the purposes of determining how far he may move, and he may move as easily vertically as horizontally. While in this state, the Sorcerer cannot cross psychically charged barriers, holy wards or energy wards designed to bend reality or manipulate the warp, such as a Gellar Field or Void Shield.
+The Sorcerer creates a shimmering field of unreality around him, his image becoming transparent and intermittent as he flickers between reality and the warp. In this manner, he may step through solid objects as if they were air, and the blows of the enemy pass through him as if he were nothing more than a holographic image.
+
+For as long as this power remains in effect, the Sorcerer gains the Incorporeal Trait (see Chapter IV: Talents and Traits), and counts his Agility Bonus as equal to the Sorcerer’s Psy Rating for the purposes of determining how far he may move, and he may move as easily vertically as horizontally. While in this state, the Sorcerer cannot cross psychically charged barriers, holy wards or energy wards designed to bend reality or manipulate the warp, such as a Gellar Field or Void Shield.
 
 Also known as: Warpstep, Ephemeral Passage, Violet Fire of Transition.
 

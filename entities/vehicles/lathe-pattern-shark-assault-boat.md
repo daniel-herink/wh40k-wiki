@@ -3,7 +3,7 @@ title: "Lathe-Pattern Shark Assault Boat"
 slug: lathe-pattern-shark-assault-boat
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [vehicle, aircraft-and-attack-craft, line-rt]
 sources:
@@ -49,6 +49,8 @@ sources:
 
 ## Description
 
-Typically about fifty-five meters in length, these Shark-class assault boats are dedicated to delivering troops through a spaceship’s defences directly into combat. Much like a torpedo, their cargo is their weapon. Consequently, virtually all patterns of the Shark carry only defensive weapons, with every cubic meter of space dedicated to engines, armour, or troop-carrying. Tactically, assault boats are often accompanied by fighters to aid these craft in overcoming a vessel’s defences. To better enable this tactic, assault boats will usually have engines that are nearly capable of matching a starfighter’s acceleration. However, they seldom handle as well. In the Calixis Sector they are typically organised into squadrons of eight craft.
+Typically about fifty-five meters in length, these Shark-class assault boats are dedicated to delivering troops through a spaceship’s defences directly into combat. Much like a torpedo, their cargo is their weapon. Consequently, virtually all patterns of the Shark carry only defensive weapons, with every cubic meter of space dedicated to engines, armour, or troop-carrying.
+
+Tactically, assault boats are often accompanied by fighters to aid these craft in overcoming a vessel’s defences. To better enable this tactic, assault boats will usually have engines that are nearly capable of matching a starfighter’s acceleration. However, they seldom handle as well. In the Calixis Sector they are typically organised into squadrons of eight craft.
 
 _Source: RT Battlefleet Koronus, p. 141_

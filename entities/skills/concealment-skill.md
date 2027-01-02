@@ -3,7 +3,7 @@ title: "Concealment"
 slug: concealment-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -57,7 +57,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 229_
 
 ### Concealing Objects (DH1)
 
-In addition to concealing others, as outlined on page 228 of The Inquisitor’s Handbook, you can also use Concealment to hide objects, such as caches, dead drops or secret messages. You can also use it in conjunction with Booby-Traps (see page 229 in The Inquisitor’s Handbook) to enhance their camouflage. When hiding objects, signs, and messages in association with the [Ciphers](../skills/ciphers-skill.md) and [Secret Tongue](../skills/secret-tongue-skill.md) skills, you use the results of the Concealment Test to oppose any [Awareness](../skills/awareness-skill.md) or [Scrutiny](../skills/scrutiny-skill.md) tests made to see or find the material. The truly paranoid often leave a series of hidden, ciphered directions that eventually lead to a dead drop. If used to hide booby-traps or other snares, use the Concealment Test in place of the [Demolitions](../skills/demolition-skill.md) Test results. Note that if the result is worse, it still replaces the previous roll!
+In addition to concealing others, as outlined on page 228 of The Inquisitor’s Handbook, you can also use Concealment to hide objects, such as caches, dead drops or secret messages. You can also use it in conjunction with Booby-Traps (see page 229 in The Inquisitor’s Handbook) to enhance their camouflage.
+
+When hiding objects, signs, and messages in association with the [Ciphers](../skills/ciphers-skill.md) and [Secret Tongue](../skills/secret-tongue-skill.md) skills, you use the results of the Concealment Test to oppose any [Awareness](../skills/awareness-skill.md) or [Scrutiny](../skills/scrutiny-skill.md) tests made to see or find the material. The truly paranoid often leave a series of hidden, ciphered directions that eventually lead to a dead drop.
+
+If used to hide booby-traps or other snares, use the Concealment Test in place of the [Demolitions](../skills/demolition-skill.md) Test results. Note that if the result is worse, it still replaces the previous roll!
 
 _Source: DH1 The Radical's Handbook, p. 144_
 
@@ -75,7 +79,9 @@ _Source: DH1 Errata v3.0, p. 9_
 
 ## Rogue Trader
 
-The Concealment Skill is used to hide things, from small objects to vehicles to starships, or objects on the character’s person. Use of the Skill requires an appropriate environment to mask the item in question: buildings and trees for a small shuttle or an asteroid field and space anomaly for a starship. Concealment is always an Opposed Test, pitting the Explorer’s Concealment against his opponent’s Awareness or Scrutiny. Conceal represents active efforts to foil another character’s search attempts. If the character or the object being hidden remains perfectly still, he gains a +10 bonus to the Skill Test.
+The Concealment Skill is used to hide things, from small objects to vehicles to starships, or objects on the character’s person. Use of the Skill requires an appropriate environment to mask the item in question: buildings and trees for a small shuttle or an asteroid field and space anomaly for a starship. Concealment is always an Opposed Test, pitting the Explorer’s Concealment against his opponent’s Awareness or Scrutiny. Conceal represents active efforts to foil another character’s search attempts.
+
+If the character or the object being hidden remains perfectly still, he gains a +10 bonus to the Skill Test.
 
 _Source: RT Core Rulebook, p. 81_
 

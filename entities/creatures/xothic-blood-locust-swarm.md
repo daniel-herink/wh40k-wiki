@@ -3,7 +3,7 @@ title: "Xothic Blood Locust Swarm"
 slug: xothic-blood-locust-swarm
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -55,7 +55,13 @@ _Source: DH1 Creatures Anathema, p. 73_
 
 ## Description
 
-For the most part, the indigenous alien vermin of most worlds are just that…vermin. Though dangerous to individuals and small parties, they seldom pose a threat to the overall population of a planet, and therefore are ignored by the authorities. The Xothic Blood Locust is a notable exception to this, so much so that it is the subject of horror stories on agri–worlds throughout the Calixis Sector. First discovered by the reckless and foolish Rogue Trader Severthon Xoth in the 39th millennium on a planet just to spinward of the Calixis Sector, the swarms slew most of the shore party. The survivors fled back to Xoth’s ship, unknowingly carrying several caches of eggs aboard their shuttle. By the time Xoth realised his error and the Ordo Xenos quarantined the planet, the creatures had spread to several Calixis worlds. Xoth was executed for his mistake, but his name has lived on with his discovery, a morbid joke on the part of the Ordo Xenos. The creatures are called blood locusts (due to a preference for that liquid), but they are not particular. These insatiable swarms drain the fluids from any plant or animal they come across. On agri–worlds, large swarms have been known to decimate crops and cause massive famines. On planets with larger human populations, whole communities can be wiped out in a matter of hours. Worse, the creatures are known to lay eggs in grain and produce shipments, ready to hatch when they reach the next planet. The Administratum has found standard pest control methods insufficient. Standard procedure calls for the requisition of Imperial Guard or PDF forces armed with flamers and Hellhound tanks to incinerate fields, forests, and even entire towns. In the case of truly massive swarms, some officials have turned to the awesome firepower of orbiting warships for localised bombardments. Thoroughness is essential, for it just takes one egg cluster for a swarm to grow anew.
+For the most part, the indigenous alien vermin of most worlds are just that…vermin. Though dangerous to individuals and small parties, they seldom pose a threat to the overall population of a planet, and therefore are ignored by the authorities.
+
+The Xothic Blood Locust is a notable exception to this, so much so that it is the subject of horror stories on agri–worlds throughout the Calixis Sector. First discovered by the reckless and foolish Rogue Trader Severthon Xoth in the 39th millennium on a planet just to spinward of the Calixis Sector, the swarms slew most of the shore party. The survivors fled back to Xoth’s ship, unknowingly carrying several caches of eggs aboard their shuttle. By the time Xoth realised his error and the Ordo Xenos quarantined the planet, the creatures had spread to several Calixis worlds.
+
+Xoth was executed for his mistake, but his name has lived on with his discovery, a morbid joke on the part of the Ordo Xenos. The creatures are called blood locusts (due to a preference for that liquid), but they are not particular. These insatiable swarms drain the fluids from any plant or animal they come across. On agri–worlds, large swarms have been known to decimate crops and cause massive famines. On planets with larger human populations, whole communities can be wiped out in a matter of hours. Worse, the creatures are known to lay eggs in grain and produce shipments, ready to hatch when they reach the next planet.
+
+The Administratum has found standard pest control methods insufficient. Standard procedure calls for the requisition of Imperial Guard or PDF forces armed with flamers and Hellhound tanks to incinerate fields, forests, and even entire towns. In the case of truly massive swarms, some officials have turned to the awesome firepower of orbiting warships for localised bombardments. Thoroughness is essential, for it just takes one egg cluster for a swarm to grow anew.
 
 ### From the journals of Inquisitor Felroth Gelt 760.M41
 

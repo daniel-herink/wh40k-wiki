@@ -3,7 +3,7 @@ title: "Fihad Constantine"
 slug: fihad-constantine
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -93,6 +93,8 @@ Once an ally of the Acolytes and a stalwart upholder of Imperial law as an Arbit
 
 #### Shadow Shrouded (New Trait)
 
-The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties. The character gains +10 to all [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests and regenerates 1 lost Wound per combat round while still alive.
+The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties.
+
+The character gains +10 to all [Concealment](../skills/concealment-skill.md) and [Silent Move](../skills/silent-move-skill.md) Tests and regenerates 1 lost Wound per combat round while still alive.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 65_

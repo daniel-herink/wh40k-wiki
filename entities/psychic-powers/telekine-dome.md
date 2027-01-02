@@ -3,7 +3,7 @@ title: "Telekine Dome"
 slug: telekine-dome
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, telekinesis, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Only War
 
-Extending his power over his allies, the psyker creates a shimmering dome of energy around them that deflects enemy fire as effectively as any bunker. Despite its sturdy protection, the dome feels no different than thin air, and allies and enemies alike can pass through it unheeded. The psyker chooses a point in range and line of sight, and creates a dome of invisible energy centred on that point with a radius equal to half the psyker’s Psy Rating, rounded up. All allies standing inside the dome gain a number of Armour Points equal to the psyker’s Psy Rating to all Locations against any attack that originated outside of the dome’s radius. However, enemies may still physically pass through the dome at no penalty.
+Extending his power over his allies, the psyker creates a shimmering dome of energy around them that deflects enemy fire as effectively as any bunker. Despite its sturdy protection, the dome feels no different than thin air, and allies and enemies alike can pass through it unheeded.
+
+The psyker chooses a point in range and line of sight, and creates a dome of invisible energy centred on that point with a radius equal to half the psyker’s Psy Rating, rounded up. All allies standing inside the dome gain a number of Armour Points equal to the psyker’s Psy Rating to all Locations against any attack that originated outside of the dome’s radius. However, enemies may still physically pass through the dome at no penalty.
 
 _Source: OW Core Rulebook, p. 236_
 

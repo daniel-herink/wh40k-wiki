@@ -3,7 +3,7 @@ title: "Fire Bolt"
 slug: fire-bolt
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
@@ -51,7 +51,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 8_
 
 ### Black Crusade
 
-A simple trick, the psyker flicks a bolt of fire he has manifested or finds conveniently nearby at a foe. Many deluded lackeys of the Imperium consider this a gift from their Corpse-God sent to scour heretics from the earth, though Heretics know it will just as easily burn the “faithful.” Some sorcerers use this ability to frighten their foes, shaping the flames into searing white lights, green-black spheres, or even obscenity-mouthing faces. Fire Bolt is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) that requires a source of flame to manifest, as per the open flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the psyker scores five or more Degrees of Success and hits his target, the target is set on fire.
+A simple trick, the psyker flicks a bolt of fire he has manifested or finds conveniently nearby at a foe. Many deluded lackeys of the Imperium consider this a gift from their Corpse-God sent to scour heretics from the earth, though Heretics know it will just as easily burn the “faithful.” Some sorcerers use this ability to frighten their foes, shaping the flames into searing white lights, green-black spheres, or even obscenity-mouthing faces.
+
+Fire Bolt is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) that requires a source of flame to manifest, as per the open flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the psyker scores five or more Degrees of Success and hits his target, the target is set on fire.
 
 Also known as: Flamer’s Bile, Scouring Blast, The First Canticle of Loringor.
 

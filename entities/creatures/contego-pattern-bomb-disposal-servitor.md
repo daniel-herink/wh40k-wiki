@@ -3,7 +3,7 @@ title: "Contego-Pattern Bomb Disposal Servitor"
 slug: contego-pattern-bomb-disposal-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, servitors-and-servo-skulls, line-dh1]
 sources:
@@ -47,6 +47,8 @@ _Source: DH1 Book of Judgement, p. 76_
 
 ## Description
 
-The Contego-Pattern servitor is optimised for the analysis and defusing of suspect explosive devices. The underhive of Gunmetal city is notoriously unstable, and explosive devices can cripple production for months or years. The Adeptus Mechanicus within the manufactorums originally crafted this servitor to dispose of volatile substances (which are common in firearms manufacturing). These designs are regarded as relatively disposable, and are usually based around the lobotomised bodies of former arsonists and bomb makers. An up-armoured general purpose servitor chassis is fitted with a small limb-mounted shotgun pistol (for destroying explosive devices at close range), a combi-tool, and a pict-recorder. The local Precinct Fortresses have re-purposed the servitor for explosive disposal. When fitted for this purpose the servitor is issued a demolition charge for controlled explosions. While used in the notorious ‘Falls Incident’ which halted laspack production on Synford for nearly a year, the servitor has not fallen out of favour with Calixian Adeptus Arbites. The Contego servitor is slaved to a specialised data-slate with a 200-metre range, which enables the servitor’s controller to use his or her own [Tech-Use](../skills/tech-use-skill.md) or [Demolition](../skills/demolition-skill.md) Skills at a distance when attempting to disable explosive devices. There is, however, a -10 penalty to the Skill Test to represent the slightly awkward nature of the controls.
+The Contego-Pattern servitor is optimised for the analysis and defusing of suspect explosive devices. The underhive of Gunmetal city is notoriously unstable, and explosive devices can cripple production for months or years. The Adeptus Mechanicus within the manufactorums originally crafted this servitor to dispose of volatile substances (which are common in firearms manufacturing). These designs are regarded as relatively disposable, and are usually based around the lobotomised bodies of former arsonists and bomb makers. An up-armoured general purpose servitor chassis is fitted with a small limb-mounted shotgun pistol (for destroying explosive devices at close range), a combi-tool, and a pict-recorder. The local Precinct Fortresses have re-purposed the servitor for explosive disposal. When fitted for this purpose the servitor is issued a demolition charge for controlled explosions. While used in the notorious ‘Falls Incident’ which halted laspack production on Synford for nearly a year, the servitor has not fallen out of favour with Calixian Adeptus Arbites.
+
+The Contego servitor is slaved to a specialised data-slate with a 200-metre range, which enables the servitor’s controller to use his or her own [Tech-Use](../skills/tech-use-skill.md) or [Demolition](../skills/demolition-skill.md) Skills at a distance when attempting to disable explosive devices. There is, however, a -10 penalty to the Skill Test to represent the slightly awkward nature of the controls.
 
 _Source: DH1 Book of Judgement, p. 76_

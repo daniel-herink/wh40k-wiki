@@ -3,7 +3,7 @@ title: "Molten Man"
 slug: molten-man
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
@@ -61,13 +61,17 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 8_
 
 ### Black Crusade
 
-To have transcended the physical form and become an avatar of pure energy is no simple feat, and thus only the wisest and most learned have mastered such a trick. In this form, the psyker does not merely destroy, but consumes all matter in fire. Committing one’s self to the form of the Molten Man results in the following consequences:
+To have transcended the physical form and become an avatar of pure energy is no simple feat, and thus only the wisest and most learned have mastered such a trick. In this form, the psyker does not merely destroy, but consumes all matter in fire.
+
+Committing one’s self to the form of the Molten Man results in the following consequences:
 
 - All equipment and weaponry carried by the psyker immediately bursts into flames and disintegrates at his feet. Even metal fails to resist the heat being so close in proximity to the psyker in this state. This causes no damage to the psyker himself.
 - Before accounting for Toughness and Armour, the psyker reduces all Damage from heat and fire and half of the Damage caused by plasma, las, and melta weapons.
 - **The psyker gains the following qualities:** Stuff of Nightmares and Unnatural Toughness (3).
 - The heat he radiates is so intense that all creatures and objects within five metres of the psyker suffer 1d5 Energy Damage at the beginning of each of the psyker’s turns.
-- The psyker also gains the Deadly Natural Weapons Trait and can deal 1d10 + Psy Rating + Strength Bonus Energy Damage with his touch. Molten Man lasts for a number of rounds equal to the psyker’s Psy Rating, at which time he reverts to his normal form and suffers 1d5 levels of Fatigue due to the shock of the escaping heat and the resultant cold.
+- The psyker also gains the Deadly Natural Weapons Trait and can deal 1d10 + Psy Rating + Strength Bonus Energy Damage with his touch.
+
+  Molten Man lasts for a number of rounds equal to the psyker’s Psy Rating, at which time he reverts to his normal form and suffers 1d5 levels of Fatigue due to the shock of the escaping heat and the resultant cold.
 
 Also known as: The Ninth Incantation of Rholian.
 

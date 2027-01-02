@@ -3,7 +3,7 @@ title: "Hunter-Killer Missile"
 slug: hunter-killer-missile
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -25,7 +25,9 @@ class: ["Heavy", "Vehicle"]
 
 ### Rogue Trader
 
-This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A Hunter-Killer Missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missiles may not be loaded with unusual ammo.
+This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only.
+
+A Hunter-Killer Missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missiles may not be loaded with unusual ammo.
 
 _Source: RT Into the Storm, p. 116_
 

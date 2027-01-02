@@ -3,7 +3,7 @@ title: "Lathe-Pattern Murder Servitor"
 slug: lathe-pattern-murder-servitor
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, servitors-and-servo-skulls, line-rt]
 sources:
@@ -46,6 +46,8 @@ _Source: RT Hostile Acquisitions, p. 88_
 
 ## Description
 
-Commonly used aboard starships to supplement boarding parties and raiding forces, murder servitors are ghoulish, skull-masked killing machines. The Lathe-pattern, developed on and favoured by the augment-artisans of the Lathes, is a hunched, predatory monster, driven by sadistic and aggressive machine spirits. Mono-talons and viscerator-limbs allow them to tear apart most living foes, while melta-cutters allow them to burn through bulkheads and destroy equipment. Designed to intimidate as much as to kill, murder servitors are consummate hunters, stalking their prey and moving with inhuman speed. If not ordered otherwise, they spend hours hunting any living creature not programmed into their spoortargeters, undeterred by any obstruction and unhindered by fear or humanity. Their nature is intended to inspire dread, from their chrome skull-masks, to long, razor-sharp talons and steel weapon-limbs, to the electronic howls and moans of their vox-boosted throats.
+Commonly used aboard starships to supplement boarding parties and raiding forces, murder servitors are ghoulish, skull-masked killing machines. The Lathe-pattern, developed on and favoured by the augment-artisans of the Lathes, is a hunched, predatory monster, driven by sadistic and aggressive machine spirits. Mono-talons and viscerator-limbs allow them to tear apart most living foes, while melta-cutters allow them to burn through bulkheads and destroy equipment.
+
+Designed to intimidate as much as to kill, murder servitors are consummate hunters, stalking their prey and moving with inhuman speed. If not ordered otherwise, they spend hours hunting any living creature not programmed into their spoortargeters, undeterred by any obstruction and unhindered by fear or humanity. Their nature is intended to inspire dread, from their chrome skull-masks, to long, razor-sharp talons and steel weapon-limbs, to the electronic howls and moans of their vox-boosted throats.
 
 _Source: RT Hostile Acquisitions, p. 88_

@@ -3,7 +3,7 @@ title: "Vibe Spear"
 slug: vibe-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -28,7 +28,9 @@ class: ["Thrown"]
 
 **Class:** Thrown (Primitive)
 
-This nasty weapon, haling from Endrite, appears to be a simple spear of fresh-cut wood to the untrained eye. However, any scrutiny of the spearhead reveals tiny backwards-curving barbed thorns protruding from the fibrous point. Once the wielder sinks this weapon into the target, the barbs bite deep and the thorned head may break off in the wound, and any subsequent movement sees the barbs dig deeper into the flesh. The Endrites use vibe spears to bleed and wear down prey animals. Removing the barbed point from human flesh, without further harm, is a delicate business. Any living creature injured by a vibe spear must pass a Challenging (+0) Toughness Test or also suffer 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1). Successfully removing the spear requires a Challenging (+0) [Medicae](../skills/medicae-skill.md) Test, with failure inflicting a further 1d5 Damage which does not get reduced by Toughness or Armour.
+This nasty weapon, haling from Endrite, appears to be a simple spear of fresh-cut wood to the untrained eye. However, any scrutiny of the spearhead reveals tiny backwards-curving barbed thorns protruding from the fibrous point. Once the wielder sinks this weapon into the target, the barbs bite deep and the thorned head may break off in the wound, and any subsequent movement sees the barbs dig deeper into the flesh. The Endrites use vibe spears to bleed and wear down prey animals. Removing the barbed point from human flesh, without further harm, is a delicate business.
+
+Any living creature injured by a vibe spear must pass a Challenging (+0) Toughness Test or also suffer 1 level of [Fatigue](../rules/injury-and-healing.md#fatigue-dh1). Successfully removing the spear requires a Challenging (+0) [Medicae](../skills/medicae-skill.md) Test, with failure inflicting a further 1d5 Damage which does not get reduced by Toughness or Armour.
 
 _Source: DH1 The Inquisitor's Handbook, p. 95_
 

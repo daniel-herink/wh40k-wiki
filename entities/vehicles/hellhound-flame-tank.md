@@ -3,7 +3,7 @@ title: "Hellhound Flame Tank"
 slug: hellhound-flame-tank
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [vehicle, imperial-guard, line-ow, line-rt, fan-made]
 sources:
@@ -61,7 +61,11 @@ The vast quantity of promethium fuel carried by a Hellhound gives it a considera
 
 ## Description
 
-One of the more specialist variants of the Chimera chassis, the Hellhound Flame Tank is a dedicated anti-infantry tank designed to clear out masses of troops with its fearsome inferno cannon. Watching a Hellhound in action is a frightening prospect, as great gouts of fiery promethium spray outwards in a large arc. The effect is short lived, but the roar of its scorching payload is soon replaced by the tortured screams of those unfortunate enough to be caught in the wave of fire. Hellhounds are suited to the more reckless and cavalier of vehicle crews, as while they may have increased armour across their flanks, they do carry vast amounts of highly explosive promethium fuel. Every hit could spell potential disaster for a Hellhound and its crew, and exposed infantry tend to give the tank a wide berth in case a well-aimed shot from an enemy turns the tank into a raging fireball of titanic proportions. Despite these obvious drawbacks, the Hellhound itself has a good reputation as a quick strike vehicle, moving ahead of the main line to torch dug-in enemy positions and burn away obstructions for the slower and heavier vehicles that follow behind it. The enemies of Mankind know to fear the Hellhound and their crews exploit this well-deserved dread at every opportunity.
+One of the more specialist variants of the Chimera chassis, the Hellhound Flame Tank is a dedicated anti-infantry tank designed to clear out masses of troops with its fearsome inferno cannon. Watching a Hellhound in action is a frightening prospect, as great gouts of fiery promethium spray outwards in a large arc. The effect is short lived, but the roar of its scorching payload is soon replaced by the tortured screams of those unfortunate enough to be caught in the wave of fire.
+
+Hellhounds are suited to the more reckless and cavalier of vehicle crews, as while they may have increased armour across their flanks, they do carry vast amounts of highly explosive promethium fuel. Every hit could spell potential disaster for a Hellhound and its crew, and exposed infantry tend to give the tank a wide berth in case a well-aimed shot from an enemy turns the tank into a raging fireball of titanic proportions.
+
+Despite these obvious drawbacks, the Hellhound itself has a good reputation as a quick strike vehicle, moving ahead of the main line to torch dug-in enemy positions and burn away obstructions for the slower and heavier vehicles that follow behind it. The enemies of Mankind know to fear the Hellhound and their crews exploit this well-deserved dread at every opportunity.
 
 _Source: OW Core Rulebook, p. 219–220_
 

@@ -3,7 +3,7 @@ title: "Stranded Ork"
 slug: stranded-ork
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -56,6 +56,8 @@ _Source: RT Stars of Inequity, p. 77_
 
 ## Description
 
-Born in the wild, without other Orks to teach them proper “Ork Kultur”, and with no access to advanced technology, these Orks naturally band together into primitive warbands (which essentially resemble more “advanced” Ork warbands, albeit without their bizarrely functional technology). As ferocious and violent as their “kultured” cousins, these Orks constantly seek battle, and live for a good fight. Often accompanied by packs of Gretchin and Huntin’ Squigs, Explorers would be well advised not to underestimate these primitive brutes. Stranded Orks frequently launch ambush attacks on interlopers (such as Explorers). Despite their technological disadvantage, they can be quite dangerous, backed by their brute strength and the element of surprise.
+Born in the wild, without other Orks to teach them proper “Ork Kultur”, and with no access to advanced technology, these Orks naturally band together into primitive warbands (which essentially resemble more “advanced” Ork warbands, albeit without their bizarrely functional technology). As ferocious and violent as their “kultured” cousins, these Orks constantly seek battle, and live for a good fight. Often accompanied by packs of Gretchin and Huntin’ Squigs, Explorers would be well advised not to underestimate these primitive brutes.
+
+Stranded Orks frequently launch ambush attacks on interlopers (such as Explorers). Despite their technological disadvantage, they can be quite dangerous, backed by their brute strength and the element of surprise.
 
 _Source: RT Stars of Inequity, p. 77_

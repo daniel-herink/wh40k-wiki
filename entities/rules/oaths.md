@@ -3,7 +3,7 @@ title: "Oaths"
 slug: oaths
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -58,7 +58,9 @@ When facing the threats of Chaos, Space Marines frequently choose to swear Oaths
 
 #### Oath of Purity (DW)
 
-Chaos represents a threat that once overcame some of the most devout Space Marines in the history of the Imperium. Those who allow its subtle influences to affect them will likely be damned to just as catastrophic a fall from grace. Even the subtle sin of pride or the cleansing fire of pure wrath against the Imperium’s foes could represent the first step if these emotions are allowed to take control. Every emotion and motive must be carefully examined so that a warrior can be certain they are in keeping with the ways of the Codex Astartes. The forces of Chaos are a constant reminder that mankind must remain always vigilant against the Ruinous Powers. The ways of the unholy are always manipulative and their cunning is boundless. With this Oath, the Battle-Brothers renew their dedication to fulfil their sacred duties without succumbing to the forces of darkness.
+Chaos represents a threat that once overcame some of the most devout Space Marines in the history of the Imperium. Those who allow its subtle influences to affect them will likely be damned to just as catastrophic a fall from grace. Even the subtle sin of pride or the cleansing fire of pure wrath against the Imperium’s foes could represent the first step if these emotions are allowed to take control. Every emotion and motive must be carefully examined so that a warrior can be certain they are in keeping with the ways of the Codex Astartes.
+
+The forces of Chaos are a constant reminder that mankind must remain always vigilant against the Ruinous Powers. The ways of the unholy are always manipulative and their cunning is boundless. With this Oath, the Battle-Brothers renew their dedication to fulfil their sacred duties without succumbing to the forces of darkness.
 
 **Cost:** 250 XP
 
@@ -94,7 +96,9 @@ The Hadex Anomaly within the Acheros Salient is a blight upon the galaxy. It rep
 
 #### Oath of Zeal (DW)
 
-When the Jericho Reach was divided from the Imperium, many of its worlds lost all understanding of the Imperial Cult. With time, new heresies emerged upon these worlds. As their technological base collapsed, the slide away from the purity of Imperial teaching accelerated. Since the arrival of the Achilus Crusade, agents of the Ecclesiarchy and the Inquisition have discovered that this fall was often far more severe than initially suspected. The discovery of the Hadex Anomaly offered proof-positive that many of these cultists were more than misdirected heretics; they were actually adherents of the ways of Chaos. Identification of the Stigmartus initially spurred Crusade forces to new levels of zeal against the foe. However, as the battles intensified and Imperial resources were exhausted, the battles ground to a standstill. With every passing day, the Ecclesiarchy struggles to reaffirm that zeal in the Imperial warriors so that they gladly make whatever sacrifices are required to overcome the devotees of the Dark Gods.
+When the Jericho Reach was divided from the Imperium, many of its worlds lost all understanding of the Imperial Cult. With time, new heresies emerged upon these worlds. As their technological base collapsed, the slide away from the purity of Imperial teaching accelerated. Since the arrival of the Achilus Crusade, agents of the Ecclesiarchy and the Inquisition have discovered that this fall was often far more severe than initially suspected. The discovery of the Hadex Anomaly offered proof-positive that many of these cultists were more than misdirected heretics; they were actually adherents of the ways of Chaos.
+
+Identification of the Stigmartus initially spurred Crusade forces to new levels of zeal against the foe. However, as the battles intensified and Imperial resources were exhausted, the battles ground to a standstill. With every passing day, the Ecclesiarchy struggles to reaffirm that zeal in the Imperial warriors so that they gladly make whatever sacrifices are required to overcome the devotees of the Dark Gods.
 
 **Cost:** 250 XP
 
@@ -163,13 +167,17 @@ Within the Canis Salient, the various worlds under Tau influence maintain a broa
 
 **Effect:** Kill-teams that swear this Oath begin their preparation with a thorough review of xenos atrocities. Images of systems wiped out by the xenos taint, individual acts of barbarism, and humans forced into servitude are ingrained in their memories through hypno-conditioning. Often, emotional content focussed on hatred and anger is implanted at the same time.
 
-This combination unleashes each Battle-Brother’s fury, so that it overpowers all other emotions. With this oath in place, the Space Marines are prepared to annihilate their foe, attacking with such fervour it leaves their opponent reeling. As the Battle-Brothers focus their anger into their weapons, each shot becomes even more deadly. For the duration of the mission, all of their bolt weapons gain the [Felling](../qualities/felling-quality.md) (1) weapon quality.
+This combination unleashes each Battle-Brother’s fury, so that it overpowers all other emotions. With this oath in place, the Space Marines are prepared to annihilate their foe, attacking with such fervour it leaves their opponent reeling.
+
+As the Battle-Brothers focus their anger into their weapons, each shot becomes even more deadly. For the duration of the mission, all of their bolt weapons gain the [Felling](../qualities/felling-quality.md) (1) weapon quality.
 
 **Squad Mode Abilities:** Close the Gap, Brace for Charge, Bolter Assault.
 
 ### Orpheus Oaths (DW)
 
-Hive Fleet Dagon’s advance into the worlds of the Orpheus Salient is implacable. With each new world overcome, the Tyranid Swarm gains in potency and the Crusade forces lose resources necessary for their desperate defence. The Deathwatch has become an essential asset to the Imperial forces, as their focussed abilities provide the Crusade with necessary reprieve from the most hazardous of duties. The Deathwatch are often used when all other options have been exhausted, forcing the Space Marines to solve situations that have become truly dire. In several cases, Battle-Brothers have been martyred trying to preserve the lives of others. To cope with these extreme conditions, the Kill-teams within the Salient have learnt to refocus their abilities so that other units might survive to fight another day. At the same time, these Space Marines have developed means of coordination to improve their own chances of survival.
+Hive Fleet Dagon’s advance into the worlds of the Orpheus Salient is implacable. With each new world overcome, the Tyranid Swarm gains in potency and the Crusade forces lose resources necessary for their desperate defence. The Deathwatch has become an essential asset to the Imperial forces, as their focussed abilities provide the Crusade with necessary reprieve from the most hazardous of duties.
+
+The Deathwatch are often used when all other options have been exhausted, forcing the Space Marines to solve situations that have become truly dire. In several cases, Battle-Brothers have been martyred trying to preserve the lives of others. To cope with these extreme conditions, the Kill-teams within the Salient have learnt to refocus their abilities so that other units might survive to fight another day. At the same time, these Space Marines have developed means of coordination to improve their own chances of survival.
 
 **Table 3–1: Orpheus Oaths**
 
@@ -236,7 +244,9 @@ _Source: DW The Jericho Reach, p. 30–31, 88–89, 150–151_
 
 ### Oaths and Demeanours (DW)
 
-Those who serve with the Dead Cabal are forever changed by the experience, the veil lifted from their eyes and the true horrors facing the crusade brought into focus. Dead Station Vigilants are inducted into the Dark Pattern and the terrible secrets that accompany it, learning things only a few within the Reach are ever privy to and discovering that an ancient enemy slumbers beneath the unsuspecting watch of Imperial forces. While Tau, Tyranids, and the servants of the Dark Gods vie for the attention of the Deathwatch and the Imperium the Battle-Brothers of the Dead Cabal know that these threats are but fleeting enemies, foes of flesh and blood whose time in this galaxy has been measured only in the barest breath by far older, far darker creations. The true enemy in the Jericho Reach is yet to be faced, still waking from a sleep that has lasted for millions of years and is only now coming to an end. These are the enemies which will bring about the end of the Imperium if left to reach their full strength: these are the Necrons. A Battle-Brother that serves under the Dead Cabal or takes up the mantle of the Dead Station Vigilant makes pledges and oaths to face these ancient enemies and the other forgotten foes of the Jericho Reach. They know that theirs is a sacred duty to fight in the shadows against an enemy that many of their peers will never even know of, for glory which can only be shared among the members of the Dead Cabal. This changes their outlook and the nature of their duty to the Emperor and the Deathwatch, as they feel the weight of the task placed squarely upon their shoulders. The Oaths listed below are intended to reflect this terrible knowledge and may be taken by a Squad Leader with the Dead Station Vigilant Advanced Speciality. The Demeanour that follows can be used by Battle-Brothers serving on the Dead Stations Vigil in place of those normally provided by their Chapter or their Speciality.
+Those who serve with the Dead Cabal are forever changed by the experience, the veil lifted from their eyes and the true horrors facing the crusade brought into focus. Dead Station Vigilants are inducted into the Dark Pattern and the terrible secrets that accompany it, learning things only a few within the Reach are ever privy to and discovering that an ancient enemy slumbers beneath the unsuspecting watch of Imperial forces. While Tau, Tyranids, and the servants of the Dark Gods vie for the attention of the Deathwatch and the Imperium the Battle-Brothers of the Dead Cabal know that these threats are but fleeting enemies, foes of flesh and blood whose time in this galaxy has been measured only in the barest breath by far older, far darker creations. The true enemy in the Jericho Reach is yet to be faced, still waking from a sleep that has lasted for millions of years and is only now coming to an end. These are the enemies which will bring about the end of the Imperium if left to reach their full strength: these are the Necrons.
+
+A Battle-Brother that serves under the Dead Cabal or takes up the mantle of the Dead Station Vigilant makes pledges and oaths to face these ancient enemies and the other forgotten foes of the Jericho Reach. They know that theirs is a sacred duty to fight in the shadows against an enemy that many of their peers will never even know of, for glory which can only be shared among the members of the Dead Cabal. This changes their outlook and the nature of their duty to the Emperor and the Deathwatch, as they feel the weight of the task placed squarely upon their shoulders. The Oaths listed below are intended to reflect this terrible knowledge and may be taken by a Squad Leader with the Dead Station Vigilant Advanced Speciality. The Demeanour that follows can be used by Battle-Brothers serving on the Dead Stations Vigil in place of those normally provided by their Chapter or their Speciality.
 
 #### Oath of Ignorance (DW)
 

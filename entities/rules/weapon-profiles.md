@@ -3,7 +3,7 @@ title: "Weapon Classes and Profiles"
 slug: weapon-profiles
 type: rules
 created: 2026-12-28
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -78,7 +78,9 @@ _Source: DH1 Core Rulebook, p. 128–129_
 
 ### Weapons (RT)
 
-Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
+Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost.
+
+All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
 
 **Name:** What the weapon is called.
 
@@ -92,7 +94,9 @@ Weapons are divided into several groups covering a plethora of ranged weapons, d
 
 **Range:** This number is used to determine how far the weapon can be accurately fired in metres. A weapon’s Short Range is half this number, while its Long Range is double this number (for ranged bonuses and penalties see Chapter IX: Playing the Game, page 247). Weapons cannot be fired at targets more than four times their range distance away.
 
-**RoF (Rate of Fire):** This tells you if the weapon can be fired either on Semi-Auto or Full Auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the number of shots fired when the weapon is fired in this manner. Finally, the third entry describes if the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “—”. Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire will be listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack.
+**RoF (Rate of Fire):** This tells you if the weapon can be fired either on Semi-Auto or Full Auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the number of shots fired when the weapon is fired in this manner. Finally, the third entry describes if the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “—”.
+
+Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire will be listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack.
 
 **Dam (Damage):** The Damage the weapon does and the type of damage it inflicts for the purpose of Criticals (as shown in brackets): (E) Energy, (X) Explosive, (R) Rending, (I) Impact.
 
@@ -130,7 +134,9 @@ _Source: RT Core Rulebook, p. 115_
 
 ### Weapons (DW)
 
-The Deathwatch has access to a dizzying spectrum of armaments. Weapons are divided into several groups containing a plethora of ranged and melee weapons, covering everything from mundane clubs to Astartes plasma cannons. All weapons come with the appropriate holster when Requisitioned. Weapon profiles use the following statistics, providing players and GMs with all the relevant information needed to use them:
+The Deathwatch has access to a dizzying spectrum of armaments. Weapons are divided into several groups containing a plethora of ranged and melee weapons, covering everything from mundane clubs to Astartes plasma cannons. All weapons come with the appropriate holster when Requisitioned.
+
+Weapon profiles use the following statistics, providing players and GMs with all the relevant information needed to use them:
 
 **Name:** What the weapon is called.
 
@@ -145,7 +151,9 @@ The Deathwatch has access to a dizzying spectrum of armaments. Weapons are divid
 
 **Range:** This number determines how far the weapon can fire accurately in metres. The weapon’s Short Range is half this number, while its Long Range is double this number (for range bonuses and penalties see Chapter VIII: Combat, page 247–249). Weapons cannot be fired at targets more than four times their Range distance away.
 
-**RoF (Rate of Fire):** This tells you if the weapon fires on either semi-auto or full auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries indicating the modes it can fire in. The first entry indicates whether the weapon can fire singly (with an S). The second entry indicates whether or not it can fire semi-automatically, and the number listed describes the number of shots fired by this mode. Finally, the third entry describes if the weapon can fire on full automatic and how many shots are fired when this happens. Any mode in which the weapon cannot fire is indicated with a “-”. Some weapons can fire in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode to fire their weapon in before making their attack.
+**RoF (Rate of Fire):** This tells you if the weapon fires on either semi-auto or full auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries indicating the modes it can fire in. The first entry indicates whether the weapon can fire singly (with an S). The second entry indicates whether or not it can fire semi-automatically, and the number listed describes the number of shots fired by this mode. Finally, the third entry describes if the weapon can fire on full automatic and how many shots are fired when this happens. Any mode in which the weapon cannot fire is indicated with a “-”.
+
+Some weapons can fire in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode to fire their weapon in before making their attack.
 
 **Dam (Damage):** The Damage the weapon does and the type of damage it inflicts for the purpose of Criticals (as shown in brackets): (E): Energy, (X) Explosive, (R) Rending, (I) Impact.
 
@@ -177,7 +185,9 @@ _Source: DW Core Rulebook, p. 141–142_
 
 ### Weapons (BC)
 
-Weapons are divided into several groups covering a wide variety of armaments, including everything from crossbows and plasma cannons to all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
+Weapons are divided into several groups covering a wide variety of armaments, including everything from crossbows and plasma cannons to all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost.
+
+All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
 
 **Name:** The weapon’s title.
 
@@ -213,7 +223,9 @@ _Source: BC Core Rulebook, p. 148–149_
 
 ### Weapons (OW)
 
-Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
+Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor Craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost.
+
+All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
 
 **Name:** What the weapon is called.
 
@@ -228,7 +240,9 @@ Weapons are divided into several groups covering a plethora of ranged weapons, d
 
 **Range:** This number is used to determine how far the weapon can be accurately fired in metres. A weapon’s Short Range is half this number, while its Long Range is double this number (for ranged bonuses and penalties see Chapter VIII: Combat, page 253). Weapons cannot be fired at targets more than four times their range distance away.
 
-**RoF (Rate of Fire):** This tells you if the weapon can be fired either on Semi-Auto or Full Auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes if the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–.” Some weapons can be fired in more than one mode. If this is the case, each of its different Rates of Fire are listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack.
+**RoF (Rate of Fire):** This tells you if the weapon can be fired either on Semi-Auto or Full Auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes if the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–.”
+
+Some weapons can be fired in more than one mode. If this is the case, each of its different Rates of Fire are listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack.
 
 **Dam (Damage):** The Damage the weapon does and the type of Damage it inflicts for the purpose of Criticals (as shown in brackets): (E) Energy, (X) Explosive, (R) Rending, (I) Impact.
 
@@ -250,7 +264,11 @@ _Source: OW Core Rulebook, p. 169–170_
 
 ### Weapons (DH2)
 
-There is no peace in the nightmare galaxy of the 41st Millennium, and on every world, in every sector, there is the constant sound of lasgun cracks, grenade explosions, and countless wounded crying for relief. Weapons are everywhere, ranging from wondrous archaeotech devices from the Dark Age of Technology, to crude bows made from ancestral bone and sinew. Even on highly civilised worlds, few would be without a hidden pistol or sheathed blade. For Imperial citizens, weapons are as much an essential part of normal life as breathing or faith in the immortal Emperor. Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
+There is no peace in the nightmare galaxy of the 41st Millennium, and on every world, in every sector, there is the constant sound of lasgun cracks, grenade explosions, and countless wounded crying for relief. Weapons are everywhere, ranging from wondrous archaeotech devices from the Dark Age of Technology, to crude bows made from ancestral bone and sinew. Even on highly civilised worlds, few would be without a hidden pistol or sheathed blade. For Imperial citizens, weapons are as much an essential part of normal life as breathing or faith in the immortal Emperor.
+
+Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of [Poor craftsmanship](../qualities/craftsmanship.md), all weapons come with the appropriate holster or carrying strap as part of their cost.
+
+All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
 
 **Name:** What the weapon is called.
 
@@ -265,7 +283,9 @@ There is no peace in the nightmare galaxy of the 41st Millennium, and on every w
 
 **Range:** This number is used to determine how far the weapon can be accurately fired in metres. Weapons can also be fired at Short, Long, and Extreme ranges, as described in Combat Circumstances on page 229. Weapons cannot be fired at targets more than four times their range distance away.
 
-**RoF (Rate of Fire):** This indicates whether the weapon can be fired either on Semi-Auto or Full Auto, and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the weapon’s firing modes. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether a weapon can be fired semi-automatically; the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes whether the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–” mark. Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode they are firing their weapon in before making an attack.
+**RoF (Rate of Fire):** This indicates whether the weapon can be fired either on Semi-Auto or Full Auto, and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the weapon’s firing modes. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether a weapon can be fired semi-automatically; the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes whether the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–” mark.
+
+Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode they are firing their weapon in before making an attack.
 
 **Dam (Damage):** The damage that a hit from the weapon deals, and the type of damage it inflicts for the purpose of Critical damage:
 

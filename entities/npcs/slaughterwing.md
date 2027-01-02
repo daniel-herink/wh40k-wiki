@@ -3,7 +3,7 @@ title: "Slaughterwing"
 slug: slaughterwing
 type: npc
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [npc, daemons-of-khorne, line-bc]
 sources:
@@ -53,6 +53,10 @@ _Source: BC Tome of Blood, p. 90_
 
 ## Description
 
-The lesser Daemons of Crucible constantly scurry from shadow to shadow, staying clear of the skies. Tales of madmen pass on the legend of a Daemon Prince that had come to master the skies. This prince—Slaughterwing—became renowned for his ability to mercilessly devastate any and all who were bound to the ground. Swooping in at tremendous speeds, he would strike his foes as he flew past, returning only to gather their skulls so that they might be offered up to the Lord of Blood. Ancient tales suggest that Slaughterwing might have once been a mortal human who was obsessed with the notion of flight. He had idolised the predators of the sky, dwelling upon their ability to prey upon those bound to a planet’s surface. Throughout his mortal life, this maniacal warrior mastered the art of mechanised flight, always killing his opponents in Khorne’s name. Only after he had traumatised an entire civilisation so that such was their fear of his ravages that none would ever dare to venture beneath the open sky, did the Lord of Skulls grant his blessing upon the champion. In some circles, this creature is believed to be little more than a legend. However, when a body is found or a soul goes missing, Slaughterwing is often blamed. According to the tales, his wingspan stretches farther than a tank squadron and he wields a truly massive battle axe. Beyond that, he is seldom described as anything more than a red blur that leaves only death in his wake.
+The lesser Daemons of Crucible constantly scurry from shadow to shadow, staying clear of the skies. Tales of madmen pass on the legend of a Daemon Prince that had come to master the skies. This prince—Slaughterwing—became renowned for his ability to mercilessly devastate any and all who were bound to the ground. Swooping in at tremendous speeds, he would strike his foes as he flew past, returning only to gather their skulls so that they might be offered up to the Lord of Blood.
+
+Ancient tales suggest that Slaughterwing might have once been a mortal human who was obsessed with the notion of flight. He had idolised the predators of the sky, dwelling upon their ability to prey upon those bound to a planet’s surface. Throughout his mortal life, this maniacal warrior mastered the art of mechanised flight, always killing his opponents in Khorne’s name. Only after he had traumatised an entire civilisation so that such was their fear of his ravages that none would ever dare to venture beneath the open sky, did the Lord of Skulls grant his blessing upon the champion.
+
+In some circles, this creature is believed to be little more than a legend. However, when a body is found or a soul goes missing, Slaughterwing is often blamed. According to the tales, his wingspan stretches farther than a tank squadron and he wields a truly massive battle axe. Beyond that, he is seldom described as anything more than a red blur that leaves only death in his wake.
 
 _Source: BC Tome of Blood, p. 90_

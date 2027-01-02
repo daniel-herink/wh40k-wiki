@@ -3,7 +3,7 @@ title: "Cryptek"
 slug: cryptek
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [creature, necrons, line-rt, line-dw]
 sources:
@@ -88,7 +88,11 @@ _Source: DW The Outer Reach, p. 123_
 
 ### Description
 
-Crypteks are the undisputed masters of Necron technology, technology that is completely unknown and incomprehensible to the younger races. While all Crypteks share a broad base of knowledge in order to ensure proper functioning of the Necrons’ war machines and weaponry, each specialises in a particular branch of techno-arcana. This secret knowledge includes an array of miraculous weaponry jealously guarded by the Crypteks, kept even from the hands of the mightiest Phaerons. Crypteks share the same skeletal appearance as all Necrons, but are marked out by several distinct features. A single eye gazes out from a Cryptek’s emotionless face, while its spine extends past its legs as a kind of tail. Crypteks are typically adorned with headdresses or tabards of segmented metal marking out their status. Almost all Crypteks specialise in a particular branch of technosorcery. Since Canoptek Spyders and Scarabs are more than capable of repairing or even producing nearly any of the basic technology utilised by the Necrons, Crypteks have their entire, unending lives to pursue their particular obsessions. For reasons of tradition and practicality, all but the most demented of Crypteks hold to a single speciality, devoting their life to perfection of their chosen art. A Cryptek who dabbles in multiple disciplines is seen as dangerous by his peers and untrustworthy by the Necron nobility he serves.
+Crypteks are the undisputed masters of Necron technology, technology that is completely unknown and incomprehensible to the younger races. While all Crypteks share a broad base of knowledge in order to ensure proper functioning of the Necrons’ war machines and weaponry, each specialises in a particular branch of techno-arcana. This secret knowledge includes an array of miraculous weaponry jealously guarded by the Crypteks, kept even from the hands of the mightiest Phaerons.
+
+Crypteks share the same skeletal appearance as all Necrons, but are marked out by several distinct features. A single eye gazes out from a Cryptek’s emotionless face, while its spine extends past its legs as a kind of tail. Crypteks are typically adorned with headdresses or tabards of segmented metal marking out their status.
+
+Almost all Crypteks specialise in a particular branch of technosorcery. Since Canoptek Spyders and Scarabs are more than capable of repairing or even producing nearly any of the basic technology utilised by the Necrons, Crypteks have their entire, unending lives to pursue their particular obsessions. For reasons of tradition and practicality, all but the most demented of Crypteks hold to a single speciality, devoting their life to perfection of their chosen art. A Cryptek who dabbles in multiple disciplines is seen as dangerous by his peers and untrustworthy by the Necron nobility he serves.
 
 #### Cryptek Disciplines
 

@@ -2,8 +2,8 @@
 title: Using Talents
 slug: using-talents
 type: rules
-created: 2026-12-29
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -48,7 +48,11 @@ _Source: DH1 Core Rulebook, p. 111_
 
 ## Rogue Trader
 
-Whereas Skills represent abilities gained by learning or training, Talents are proficiencies gained through intrinsic characteristics and experience over time. An Explorator might gain additional graces from the Machine God, a Navigator might further hone his genetic abilities, and an Arch-militant would become more adept with his blades after surviving many combats. From the exploration of uncharted planets to wiping the xenos creatures from their surface to negotiating trade agreements with the survivors, Explorers will need every ounce of their abilities to emerge victorious and do honour to the family name. Talents differ from Skills in that a player need not use an Action or Test to use the ability. They are always in effect, and many Talents give bonuses to tests or allow Actions not available to the common man. Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries.
+Whereas Skills represent abilities gained by learning or training, Talents are proficiencies gained through intrinsic characteristics and experience over time. An Explorator might gain additional graces from the Machine God, a Navigator might further hone his genetic abilities, and an Arch-militant would become more adept with his blades after surviving many combats. From the exploration of uncharted planets to wiping the xenos creatures from their surface to negotiating trade agreements with the survivors, Explorers will need every ounce of their abilities to emerge victorious and do honour to the family name.
+
+Talents differ from Skills in that a player need not use an Action or Test to use the ability. They are always in effect, and many Talents give bonuses to tests or allow Actions not available to the common man.
+
+Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries.
 
 ### Gaining Talents (RT)
 
@@ -56,7 +60,9 @@ Players receive or choose between a number of Talents during the creation of the
 
 ### Talent Groups (RT)
 
-Several Talents represent a general ability that can be applied to a specific category within that group. As some of these groups have many sub-categories, they have been collected into related groups. When selecting one of these Talents, the player chooses one of the entries from the group. Thus, when selecting the Peer Talent, the Explorer would also choose a specific group or organisation from the Talent group, such as Peer (Astropaths). Each time the Explorer gains the Talent, he may choose a different specialisation, so the next time he selects it, he might opt for Peer (Adeptus Mechanicus). In many cases group listings are representative as opposed to all-inclusive. Consequently, even though “Yeshar Clan” isn’t specifically listed in the Peer Talent group, it can still be chosen with GM approval. Some Weapon Training Talents possess a group called “Universal.” Universal groups apply to several different types of weapons, allowing a character with this Talent to use many varieties of weaponry without penalty. The Universal group represents the far-reaching and unusual backgrounds of most individuals that make up a Rogue Trader’s dynasty—those who travel the stars have many more opportunities to use a broad assortment of gear!
+Several Talents represent a general ability that can be applied to a specific category within that group. As some of these groups have many sub-categories, they have been collected into related groups. When selecting one of these Talents, the player chooses one of the entries from the group. Thus, when selecting the Peer Talent, the Explorer would also choose a specific group or organisation from the Talent group, such as Peer (Astropaths). Each time the Explorer gains the Talent, he may choose a different specialisation, so the next time he selects it, he might opt for Peer (Adeptus Mechanicus). In many cases group listings are representative as opposed to all-inclusive. Consequently, even though “Yeshar Clan” isn’t specifically listed in the Peer Talent group, it can still be chosen with GM approval.
+
+Some Weapon Training Talents possess a group called “Universal.” Universal groups apply to several different types of weapons, allowing a character with this Talent to use many varieties of weaponry without penalty. The Universal group represents the far-reaching and unusual backgrounds of most individuals that make up a Rogue Trader’s dynasty—those who travel the stars have many more opportunities to use a broad assortment of gear!
 
 ### Talent Prerequisites (RT)
 
@@ -66,7 +72,11 @@ _Source: RT Core Rulebook, p. 91_
 
 ## Deathwatch
 
-Talents are special abilities and proficiencies that a character possesses either through his intrinsic nature or through the application of well-practised experience. This is in contrast to Skills, which represent abilities gained by learning or training. A Talent is an ability that a character is either capable of or is not, whereas a Skill is something that he can be better at by degrees. When a Battle-Brother smites an enemy with a devastating blow with his thunder hammer heedless of the danger to himself, smashes aside dozens of lesser foes, and calls for vengeance for his fallen brother, he is using Talents. The battlefields of the 41st Millennium are unforgiving. From breaking a horde of Tyranids to sabotaging a Tau shield generator; a Battle-Brother will need every edge that his Talents provide him with. Talents differ from Skills in that a player need not use an Action or Test to utilise the ability. They are always in effect, and many Talents give bonuses to Tests or allow Actions not available to the common man. Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries.
+Talents are special abilities and proficiencies that a character possesses either through his intrinsic nature or through the application of well-practised experience. This is in contrast to Skills, which represent abilities gained by learning or training. A Talent is an ability that a character is either capable of or is not, whereas a Skill is something that he can be better at by degrees. When a Battle-Brother smites an enemy with a devastating blow with his thunder hammer heedless of the danger to himself, smashes aside dozens of lesser foes, and calls for vengeance for his fallen brother, he is using Talents. The battlefields of the 41st Millennium are unforgiving. From breaking a horde of Tyranids to sabotaging a Tau shield generator; a Battle-Brother will need every edge that his Talents provide him with.
+
+Talents differ from Skills in that a player need not use an Action or Test to utilise the ability. They are always in effect, and many Talents give bonuses to Tests or allow Actions not available to the common man.
+
+Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries.
 
 ### Gaining Talents (DW)
 
@@ -94,7 +104,9 @@ Talents represent a myriad of special abilities for characters reflecting their 
 
 ### Talent Tiers and Categories (BC)
 
-Not all Talents are created equal and some are unashamedly better than others. For this reason all Talents are divided into three levels, or Tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price Talents, as higher-Tier Talents have a greater cost. In addition, higher-Tier Talents are more likely to have Prerequisites than lower-Tier Talents. When selecting Talents a character can choose any talent from any Tier. However, he should be mindful that some Talents have Prerequisites. A character must meet the prerequisites before he takes the Talent.
+Not all Talents are created equal and some are unashamedly better than others. For this reason all Talents are divided into three levels, or Tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price Talents, as higher-Tier Talents have a greater cost. In addition, higher-Tier Talents are more likely to have Prerequisites than lower-Tier Talents.
+
+When selecting Talents a character can choose any talent from any Tier. However, he should be mindful that some Talents have Prerequisites. A character must meet the prerequisites before he takes the Talent.
 
 ### Talent Prerequisites (BC)
 
@@ -114,7 +126,9 @@ Talents represent a myriad of special abilities for characters, reflecting their
 
 #### Talent Tiers and Categories (OW)
 
-Not all Talents are created equal, and some are unashamedly better than others. For this reason all Talents are divided into three levels, or tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price Talents, as higher tier Talents have a greater cost. In addition, higher tier Talents are more likely to have prerequisites than lower tier Talents. When selecting Talents, a character can choose any Talent from any tier. However, he should be mindful that some Talents have prerequisites. A character must meet the prerequisites before he takes the Talent.
+Not all Talents are created equal, and some are unashamedly better than others. For this reason all Talents are divided into three levels, or tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price Talents, as higher tier Talents have a greater cost. In addition, higher tier Talents are more likely to have prerequisites than lower tier Talents.
+
+When selecting Talents, a character can choose any Talent from any tier. However, he should be mindful that some Talents have prerequisites. A character must meet the prerequisites before he takes the Talent.
 
 ### Specialist Talents (OW)
 
@@ -142,7 +156,9 @@ _Source: OW Enemies of the Imperium, p. 136_
 
 ## Dark Heresy (2nd ed.)
 
-A Dark Heresy character’s talents are a representation of natural aptitudes and inherent knacks. In many cases, these are abilities that a character has learnt through experience or training. In others, they are characteristic of near superhuman abilities. Examples include the mysterious abilities associated with a psyker or Tech-Priest, but also more mundane (but still impressive) abilities that go with particular fighting disciplines or practiced data excavation techniques. Characters begin play with a set of talents identified during character creation. They can garner additional ones as they develop further through the expenditure of experience.
+A Dark Heresy character’s talents are a representation of natural aptitudes and inherent knacks. In many cases, these are abilities that a character has learnt through experience or training. In others, they are characteristic of near superhuman abilities. Examples include the mysterious abilities associated with a psyker or Tech-Priest, but also more mundane (but still impressive) abilities that go with particular fighting disciplines or practiced data excavation techniques.
+
+Characters begin play with a set of talents identified during character creation. They can garner additional ones as they develop further through the expenditure of experience.
 
 Each talent imparts a unique ability to characters possessing it. Once an Acolyte possesses a talent, it is always in effect. In most cases, the ability confers a bonus to certain tasks, or allows him to perform special actions not available to other characters. Talents differ from skills in that a player usually does not need to use an action or test to utilise the ability. In essence, once a character has a talent, his actions always benefit from that talent, unless noted otherwise. Specific details for the new abilities that a talent grants are described under the respective talent’s entry, and unless otherwise stated in the talent description, a character can only possess and benefit from each talent once.
 
@@ -152,7 +168,9 @@ Talents represent a plethora of special abilities for characters, reflecting the
 
 ### Talent Tiers and Categories (DH2)
 
-Not all talents are created equal, and some are unashamedly better than others. For this reason all talents are divided into three levels, or tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price talents, as higher tier talents have a greater cost. In addition, higher tier talents are more likely to have prerequisites than lower tier talents. When selecting talents, a character can choose any talent from any tier. However, he should be mindful that some talents have prerequisites, and that a character must meet the prerequisites before he takes the talent.
+Not all talents are created equal, and some are unashamedly better than others. For this reason all talents are divided into three levels, or tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price talents, as higher tier talents have a greater cost. In addition, higher tier talents are more likely to have prerequisites than lower tier talents.
+
+When selecting talents, a character can choose any talent from any tier. However, he should be mindful that some talents have prerequisites, and that a character must meet the prerequisites before he takes the talent.
 
 ### Specialist Talents (DH2)
 

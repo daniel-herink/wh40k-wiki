@@ -3,7 +3,7 @@ title: "Power Maul"
 slug: power-maul
 type: weapon
 created: 2026-12-21
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -69,7 +69,9 @@ _Source: DH2 Core Rulebook, p. 162_
 
 #### Dark Heresy (1st ed.)
 
-A relatively small and inexpensively manufactured model of power maul, this weapon is weighted towards the hilt, and as such is regarded by some power weapon connoisseurs as somewhat graceless. It is common in “second line” precincts (as they are locally known) where trouble is not particularly expected, or among vehicle crews who value its handy proportions. Like all true power mauls, it has energy settings which can be adjusted to the circumstances. The user may switch settings on their power maul between low and high power once per turn as a Free Action.
+A relatively small and inexpensively manufactured model of power maul, this weapon is weighted towards the hilt, and as such is regarded by some power weapon connoisseurs as somewhat graceless. It is common in “second line” precincts (as they are locally known) where trouble is not particularly expected, or among vehicle crews who value its handy proportions. Like all true power mauls, it has energy settings which can be adjusted to the circumstances.
+
+The user may switch settings on their power maul between low and high power once per turn as a Free Action.
 
 _Source: DH1 Book of Judgement, p. 62 (described under “Agni-pattern Power Maul”)_
 
@@ -86,7 +88,9 @@ Same text in: RT Legends of the Expanse (2-9-18) p. 76 (fan).
 
 #### Dark Heresy (1st ed.)
 
-A huge and intimidating two-handed weapon unique to the Calixis Sector, this power maul contains a monstrously overcharged disruption field which actively shatters the bonds between the molecules contained within items it strikes. Resembling a feudal mace, this maul has only one power setting: maximal. Potent enough to crush groundcars or send shattered opponents flying dozens of feet with a single stroke, this weapon is reserved for the most intense riots. It is designed to awe and terrorise the enemies of the Arbites, to send entire mobs cowering before the user. An Arbitrator who hits a target with a Cyclopea-pattern Power Maul gains the Fear (1) Trait against that targets allies for the remainder of the encounter.
+A huge and intimidating two-handed weapon unique to the Calixis Sector, this power maul contains a monstrously overcharged disruption field which actively shatters the bonds between the molecules contained within items it strikes. Resembling a feudal mace, this maul has only one power setting: maximal. Potent enough to crush groundcars or send shattered opponents flying dozens of feet with a single stroke, this weapon is reserved for the most intense riots. It is designed to awe and terrorise the enemies of the Arbites, to send entire mobs cowering before the user.
+
+An Arbitrator who hits a target with a Cyclopea-pattern Power Maul gains the Fear (1) Trait against that targets allies for the remainder of the encounter.
 
 _Source: DH1 Book of Judgement, p. 62_
 
@@ -105,7 +109,9 @@ Same text in: RT Legends of the Expanse (2-9-18) p. 77 (fan).
 
 #### Dark Heresy (1st ed.)
 
-A light, slender, and elegant model of power maul, this unusual weapon (crafted only on demand in the Calixis Sector) has a spiked handguard and a long, straight, un-weighted haft. It must be handled more like a sword than a club, which some users find frustrating, and critics have labelled the weapon fussy and difficult to master. However, the Arbitrators manning the Precinct Fortresses of the Lathe Worlds find that the slender profile is highly effective in the dense manufactorum corridors. Those who take the time to familiarise themselves with the pattern’s idiosyncrasies declare it one of the finest examples of a power maul. The apparent fragility of the design is misleading, and the versatile power field is more than capable of inflicting the same damage against opponents as models with a more brutal heft. The user may switch settings once per turn as a Free Action. This weapon is so well made and finely balanced that it adds +5 to the user’s Weapon Skill when attempting to Parry.
+A light, slender, and elegant model of power maul, this unusual weapon (crafted only on demand in the Calixis Sector) has a spiked handguard and a long, straight, un-weighted haft. It must be handled more like a sword than a club, which some users find frustrating, and critics have labelled the weapon fussy and difficult to master. However, the Arbitrators manning the Precinct Fortresses of the Lathe Worlds find that the slender profile is highly effective in the dense manufactorum corridors. Those who take the time to familiarise themselves with the pattern’s idiosyncrasies declare it one of the finest examples of a power maul. The apparent fragility of the design is misleading, and the versatile power field is more than capable of inflicting the same damage against opponents as models with a more brutal heft.
+
+The user may switch settings once per turn as a Free Action. This weapon is so well made and finely balanced that it adds +5 to the user’s Weapon Skill when attempting to Parry.
 
 _Source: DH1 Book of Judgement, p. 62 (described under “Lathe-pattern Power Maul”)_
 

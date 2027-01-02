@@ -3,7 +3,7 @@ title: "Red Scorpions Solo and Squad Mode Abilities (DW)"
 slug: red-scorpions-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -27,7 +27,9 @@ See also: [Red Scorpions Chapter Advances](../alternate-ranks/red-scorpions-chap
 
 ### Taint Sense
 
-Red Scorpions are fanatical about the purity of their Chapter and their loyalty and devotion to the Emperor. This constant vigilance and unceasing suspicion of those less pure than themselves gives them the ability to gain a sense of corruption or disloyalty in their allies and enemies, hints that even the keenest eyed of Battle-Brothers might miss if they had not spent a lifetime seeking such signs. The Battle-Brother may make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test when he meets an NPC for the first time to detect whether the NPC has more than 20 Corruption Points. The GM should secretly roll for the Battle-Brother so he does not know if the NPC does indeed hold taint or if he has simply failed to detect it. At the GM’s discretion he may grant the Battle-Brother a bonus of +10 to his Awareness Test if the NPC has more than 30 Corruption Points as the taint is easier to detect. In addition to detecting taint, the Battle-Brother is always vigilant for signs of betrayal and is rarely surprised when allies become enemies. If an ally (or NPC considered nonhostile) makes a surprise attack against the Battle-Brother, he can make a Challenging (+0) Awareness Test to not be surprised and act normally in the first round of combat.
+Red Scorpions are fanatical about the purity of their Chapter and their loyalty and devotion to the Emperor. This constant vigilance and unceasing suspicion of those less pure than themselves gives them the ability to gain a sense of corruption or disloyalty in their allies and enemies, hints that even the keenest eyed of Battle-Brothers might miss if they had not spent a lifetime seeking such signs. The Battle-Brother may make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test when he meets an NPC for the first time to detect whether the NPC has more than 20 Corruption Points. The GM should secretly roll for the Battle-Brother so he does not know if the NPC does indeed hold taint or if he has simply failed to detect it. At the GM’s discretion he may grant the Battle-Brother a bonus of +10 to his Awareness Test if the NPC has more than 30 Corruption Points as the taint is easier to detect.
+
+In addition to detecting taint, the Battle-Brother is always vigilant for signs of betrayal and is rarely surprised when allies become enemies. If an ally (or NPC considered nonhostile) makes a surprise attack against the Battle-Brother, he can make a Challenging (+0) [Awareness](../skills/awareness-skill.md) Test to not be surprised and act normally in the first round of combat.
 
 **Improvement:** At Rank 4 the Battle-Brother becomes even more adept at detecting flaws in others and can detect corruption in NPCs with 10 or more Corruption Points. At Rank 7 the Battle-Brother can pre-empt the betrayal of an ally turning the tables on them; if he passes his [Awareness](../skills/awareness-skill.md) Test he not only is not surprised but gains a surprise round against the ally.
 

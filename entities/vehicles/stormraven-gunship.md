@@ -3,7 +3,7 @@ title: "Stormraven Gunship"
 slug: stormraven-gunship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -53,6 +53,10 @@ sources:
 
 ## Description
 
-The Stormraven gunship is a versatile and extremely potent strike craft, a smaller brother to the ubiquitous Thunderhawk. Primarily used by the Blood Angels Space Marines, the STC files for the Stormraven were discovered on Mars only a thousand years ago. After a thorough vetting process by the Adeptus Mechanicus, the gunship was given to select Space Marine Chapters for use. However, rumours abound that the Stormraven has served Humanity far longer than the “official” records suggest, particularly in the armouries of the secretive Grey Knights of Titan. There may be some truth to these rumours, because soon after the templates were unearthed, Stormravens became available to Watch Commanders in the Reach. The Stormraven is smaller than the Thunderhawk, but correspondingly more agile. It can serve either as a firesupport gunship or as a rapid-insertion strike vehicle equally well, with numerous egress-hatches. It is even designed to allow the aerial deployment of assault troops armed with jump packs.
+The Stormraven gunship is a versatile and extremely potent strike craft, a smaller brother to the ubiquitous Thunderhawk. Primarily used by the Blood Angels Space Marines, the STC files for the Stormraven were discovered on Mars only a thousand years ago. After a thorough vetting process by the Adeptus Mechanicus, the gunship was given to select Space Marine Chapters for use.
+
+However, rumours abound that the Stormraven has served Humanity far longer than the “official” records suggest, particularly in the armouries of the secretive Grey Knights of Titan. There may be some truth to these rumours, because soon after the templates were unearthed, Stormravens became available to Watch Commanders in the Reach.
+
+The Stormraven is smaller than the Thunderhawk, but correspondingly more agile. It can serve either as a firesupport gunship or as a rapid-insertion strike vehicle equally well, with numerous egress-hatches. It is even designed to allow the aerial deployment of assault troops armed with jump packs.
 
 _Source: DW Rites of Battle, p. 184–185_

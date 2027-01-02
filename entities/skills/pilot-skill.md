@@ -3,7 +3,7 @@ title: "Pilot"
 slug: pilot-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -39,7 +39,9 @@ _Source: DH1 Core Rulebook, p. 106_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Civilian Craft, Military Craft and Spacecraft. Whether snaking a lander through a hail of lasfire, or expertly piloting a guncutter in pursuit of a renegade ship, a skilled pilot is a vital component of nearly every Inquisitor’s retinue.
+Skill Group: Civilian Craft, Military Craft and Spacecraft.
+
+Whether snaking a lander through a hail of lasfire, or expertly piloting a guncutter in pursuit of a renegade ship, a skilled pilot is a vital component of nearly every Inquisitor’s retinue.
 
 #### Shake Down
 
@@ -55,7 +57,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 236_
 
 **Skill groups:** Personal, Flyers, Space Craft
 
-Explorers use the Pilot Skill to fly anything from personal jump packs to small atmospheric craft—such as landers or gun-cutters—to void-faring fighters, bombers, and capital vessels. Under normal conditions, piloting does not require a Test, but unusual or difficult conditions such as storms, obstacles, or dangerous manoeuvres do require a Skill Test. When chasing another vehicle or ship or contesting for position, the Explorer make an Opposed Pilot Test against his opponent. Complete rules for starships can be found in Chapter VIII: Starships.
+Explorers use the Pilot Skill to fly anything from personal jump packs to small atmospheric craft—such as landers or gun-cutters—to void-faring fighters, bombers, and capital vessels. Under normal conditions, piloting does not require a Test, but unusual or difficult conditions such as storms, obstacles, or dangerous manoeuvres do require a Skill Test.
+
+When chasing another vehicle or ship or contesting for position, the Explorer make an Opposed Pilot Test against his opponent.
+
+Complete rules for starships can be found in Chapter VIII: Starships.
 
 _Source: RT Core Rulebook, p. 85_
 
@@ -63,6 +69,8 @@ _Source: RT Core Rulebook, p. 85_
 
 **Skill groups:** Personal, Flyers, Space Craft
 
-Characters utilise the Pilot Skill to fly anything from personal jump packs, to small atmospheric craft such as landers or guncutters, to void-capable fighters, bombers, and capital vessels. Under normal conditions, piloting does not require a test, but unusual or difficult conditions such as storms, obstacles or dangerous manoeuvres do require a Skill Test. When chasing another vehicle or ship or contesting for position, the character makes an opposed Pilot Test against his opponent.
+Characters utilise the Pilot Skill to fly anything from personal jump packs, to small atmospheric craft such as landers or guncutters, to void-capable fighters, bombers, and capital vessels. Under normal conditions, piloting does not require a test, but unusual or difficult conditions such as storms, obstacles or dangerous manoeuvres do require a Skill Test.
+
+When chasing another vehicle or ship or contesting for position, the character makes an opposed Pilot Test against his opponent.
 
 _Source: DW Core Rulebook, p. 104_

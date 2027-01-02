@@ -3,7 +3,7 @@ title: "Swashbuckler (RT)"
 slug: swashbuckler-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -19,7 +19,9 @@ sources:
 
 –Pollox de Navarro, Master at Arms, The Black Hawke
 
-It is in many ways easy to be a pirate; it is after all simply a matter of taking goods and not paying for them, without any official backing or authorisation. To be successful at it is a more difficult proposition by far, for it takes careful planning, reliable information networks, a trustworthy crew, and fences willing to deal with stolen goods. To do all this with élan, however, is the mark of the true master, the pirate’s pirate—the Swashbuckler. It is perhaps an elaborate performance to behave with such abandon and panache in the face of the horrors of the Expanse and the dangers of this profession. It could also be a mild form of insanity, designed to allow an Explorer to cope with the assorted nightmares of the 41st Millennium. Either way, such a display is as effective as the base brutality of most pirates; often more so depending on the status of those targeted. Charm and style may win the day where cruelty and roughness cannot, and a victory with less bloodshed is all the sweeter. This is not to say the Swashbuckler cannot fight, for this pirate must have steel ready underneath the velvet of his wit. Reputation is all and he must be ready to back up words with deeds, at least when there are witnesses. But a Swashbuckler will rarely kill except when needs drive, and would consider his behaviour as genteel as a nobleman’s unless provoked. To meet every challenge with confidence and a cocksure smile, to best each foe with wit as sharp as the blade, raid the riches of the Expanse with a personal code of honour greater than most he faces, to do all these and more is to bring to the Koronus Expanse, if not a sense of civilisation, perhaps a sense of style. And what could be more glorious than that?
+It is in many ways easy to be a pirate; it is after all simply a matter of taking goods and not paying for them, without any official backing or authorisation. To be successful at it is a more difficult proposition by far, for it takes careful planning, reliable information networks, a trustworthy crew, and fences willing to deal with stolen goods. To do all this with élan, however, is the mark of the true master, the pirate’s pirate—the Swashbuckler.
+
+It is perhaps an elaborate performance to behave with such abandon and panache in the face of the horrors of the Expanse and the dangers of this profession. It could also be a mild form of insanity, designed to allow an Explorer to cope with the assorted nightmares of the 41st Millennium. Either way, such a display is as effective as the base brutality of most pirates; often more so depending on the status of those targeted. Charm and style may win the day where cruelty and roughness cannot, and a victory with less bloodshed is all the sweeter. This is not to say the Swashbuckler cannot fight, for this pirate must have steel ready underneath the velvet of his wit. Reputation is all and he must be ready to back up words with deeds, at least when there are witnesses. But a Swashbuckler will rarely kill except when needs drive, and would consider his behaviour as genteel as a nobleman’s unless provoked. To meet every challenge with confidence and a cocksure smile, to best each foe with wit as sharp as the blade, raid the riches of the Expanse with a personal code of honour greater than most he faces, to do all these and more is to bring to the Koronus Expanse, if not a sense of civilisation, perhaps a sense of style. And what could be more glorious than that?
 
 ## Requirements
 

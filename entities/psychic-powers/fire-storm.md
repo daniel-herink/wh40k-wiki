@@ -3,7 +3,7 @@ title: "Fire Storm"
 slug: fire-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
@@ -49,7 +49,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 9_
 
 ### Black Crusade
 
-The psyker summons an intense conflagration from a single source and hurls it through the air at his target. The air itself often ignites, burning the poor foes to cinders. Fire Storm is a [Psychic Storm](../psychic-rules/psychic-attacks.md#psychic-storm-bc) that requires a source of flame to manifest, as per the Open Flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the psyker scores three or more Degrees of Success, any targets hit are also set on fire.
+The psyker summons an intense conflagration from a single source and hurls it through the air at his target. The air itself often ignites, burning the poor foes to cinders.
+
+Fire Storm is a [Psychic Storm](../psychic-rules/psychic-attacks.md#psychic-storm-bc) that requires a source of flame to manifest, as per the Open Flame rule. It is treated as originating from the source of flame. It deals 1d10+Psy Rating Energy Damage; if the psyker scores three or more Degrees of Success, any targets hit are also set on fire.
 
 Also known as: Flamer’s Fury, The Third and Last Canticle of Loringor.
 

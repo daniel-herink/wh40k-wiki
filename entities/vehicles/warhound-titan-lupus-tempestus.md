@@ -3,7 +3,7 @@ title: "Warhound Titan Lupus Tempestus"
 slug: warhound-titan-lupus-tempestus
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, titans-and-imperial-knights, line-dw]
 sources:
@@ -73,7 +73,9 @@ These are two additional weapons the Warhound is often equipped with:
 
 **Inferno Gun—Titanic Flame Weapon:** When firing the Inferno Gun the Titan may pick any point with the weapon’s range as the point of origin for the spray. The spray extends for 40 metres past that point, following normal Flame rules.
 
-**Void Shields:** Titan generators can produce enough power to run massive void shields, protecting the vehicle in an invisible nimbus of energy. However, void shields can be overloaded by sustained fire. Void shields count as a barrier with 25 AP that surrounds a Titan in all directions at a 5 metre distance. To disable a void shield, attacks must deal 20 damage past the 25 AP. This damage is cumulative (to represent the void shield) slowly overloading, but a weapon’s Penetration has no effect on a void shield. Attacks from within the 5 metre projection distance ignore the void shields and directly affect the Titan. The Warhound has two void shields, each of which must be brought down before any ranged attacks outside the void shield radius can affect the Titan. Once a shield is brought down, the Tech-priest can attempt to restore them by making a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. Success means one shield is restored in 1d5+5 Rounds. This time is reduced by one Round for every degree of success, to a minimum of one Round. have no rating, as they are near-unique relics guarded zealously by the Adeptus Mechanicus and deployed only with their approval and scrutiny. One can only enlist a Titan’s aid at the GM’s discretion.
+**Void Shields:** Titan generators can produce enough power to run massive void shields, protecting the vehicle in an invisible nimbus of energy. However, void shields can be overloaded by sustained fire. Void shields count as a barrier with 25 AP that surrounds a Titan in all directions at a 5 metre distance. To disable a void shield, attacks must deal 20 damage past the 25 AP. This damage is cumulative (to represent the void shield) slowly overloading, but a weapon’s Penetration has no effect on a void shield. Attacks from within the 5 metre projection distance ignore the void shields and directly affect the Titan.
+
+The Warhound has two void shields, each of which must be brought down before any ranged attacks outside the void shield radius can affect the Titan. Once a shield is brought down, the Tech-priest can attempt to restore them by making a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. Success means one shield is restored in 1d5+5 Rounds. This time is reduced by one Round for every degree of success, to a minimum of one Round. have no rating, as they are near-unique relics guarded zealously by the Adeptus Mechanicus and deployed only with their approval and scrutiny. One can only enlist a Titan’s aid at the GM’s discretion.
 
 ## Description
 

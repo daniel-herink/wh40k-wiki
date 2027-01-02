@@ -3,7 +3,7 @@ title: "Smite"
 slug: smite
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, ow, dh2]
 tags: [psychic-power, codex-powers, biomancy, line-dw, line-ow, line-dh2]
 sources:
@@ -40,7 +40,9 @@ _Source: DW Core Rulebook, p. 196_
 
 ### Only War
 
-Called by many names, Smite is a common destructive power used throughout the galaxy by many different psykers. The psyker conjures up bio-energy from deep within himself, summoning lethal bolts of lightning which leap from his fingertips to burn and blast his enemies to ash. Smite is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow) that deals 1d10 + Psy Rating Energy Damage with a Pen of 4.
+Called by many names, Smite is a common destructive power used throughout the galaxy by many different psykers. The psyker conjures up bio-energy from deep within himself, summoning lethal bolts of lightning which leap from his fingertips to burn and blast his enemies to ash.
+
+Smite is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow) that deals 1d10 + Psy Rating Energy Damage with a Pen of 4.
 
 _Source: OW Core Rulebook, p. 231_
 

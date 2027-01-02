@@ -3,7 +3,7 @@ title: "Diviso Perditus Princips"
 slug: diviso-perditus-princips
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, people-of-the-imperium, line-dh1]
 sources:
@@ -48,7 +48,9 @@ _Source: DH1 The Lathe Worlds, p. 113_
 
 ## Description
 
-A Diviso Perditus Princeps embodies the Legio Venator’s penchant for ensuring that every trace of the enemy has been annihilated by fire and death, regardless of the cost. Veterans of many conflicts, these individuals elect to remove the parts of their brain that house their slowly crumbling mental state, and replace them with implants that maintain and enhance their cognitive processes. This procedure obliterates the Princeps’s own fracturing personality, instead allowing him to direct his Engine’s spirit with cold and calculating logic. However, with time, the continued melding with their Engine’s predatory temperament gradually alters this emotional void, creating individuals who believe that methodical and overwhelming application of force is the only logical way to fight an enemy. Occasionally, the machine-spirit’s nature also intrudes upon the Princeps’s mental consciousness, and influence the Princeps to continue fighting even when logic would dictate withdrawing from a conflict. They are supremely confident opponents, undaunted in the face of danger after decades of wielding the power of a walking god.
+A Diviso Perditus Princeps embodies the Legio Venator’s penchant for ensuring that every trace of the enemy has been annihilated by fire and death, regardless of the cost. Veterans of many conflicts, these individuals elect to remove the parts of their brain that house their slowly crumbling mental state, and replace them with implants that maintain and enhance their cognitive processes. This procedure obliterates the Princeps’s own fracturing personality, instead allowing him to direct his Engine’s spirit with cold and calculating logic.
+
+However, with time, the continued melding with their Engine’s predatory temperament gradually alters this emotional void, creating individuals who believe that methodical and overwhelming application of force is the only logical way to fight an enemy. Occasionally, the machine-spirit’s nature also intrudes upon the Princeps’s mental consciousness, and influence the Princeps to continue fighting even when logic would dictate withdrawing from a conflict. They are supremely confident opponents, undaunted in the face of danger after decades of wielding the power of a walking god.
 
 During his turn, a Princeps may make a Challenging (+0) Willpower Test to ignore the non-fatal effects of any critical injuries until the end of his next turn. This trait can be used multiple times, with each subsequent application increasing the difficulty of the Willpower Test by one step.
 

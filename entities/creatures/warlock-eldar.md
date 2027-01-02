@@ -3,7 +3,7 @@ title: "Warlock (Eldar)"
 slug: warlock-eldar
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, dh2]
 tags: [creature, eldar, line-rt, line-dh2]
 sources:
@@ -118,7 +118,9 @@ _Source: RT The Navis Primer, p. 121_
 
 –Spiritseer Baluithe of Craftworld Kaelor
 
-The Eldar of the Craftworlds live their lives in rigid cycles of intense devotion to a particular field of study. Only with these strict controls in place can these xenos hope to maintain a society that would not bow before the power of the Chaos God Slaanesh. Each of these disciplines is referred to as a path. Arguably the most challenging of these is the Path of the Seer, which calls upon its followers to develop their psychic abilities. Key to these abilities for all Eldar is the nature of runic symbolism and their alien forms of divination. As their psychic powers continue to develop, they are often haunted by visions of the future and the horrible doom of their race. Even within this path, there is further stratification. Some Eldar may master one aspect of the Path of the Seer, only to embark upon a different path at a later point in their lives. Others might never travel this path, choosing to focus their talents in a more mundane fashion. There are numerous specialisations within the Path of the Seer, but all of those who walk it endanger their very souls for the good of their people, pitting their wills against the hungering doom that awaits all Eldar in the Sea of Souls.
+The Eldar of the Craftworlds live their lives in rigid cycles of intense devotion to a particular field of study. Only with these strict controls in place can these xenos hope to maintain a society that would not bow before the power of the Chaos God Slaanesh. Each of these disciplines is referred to as a path. Arguably the most challenging of these is the Path of the Seer, which calls upon its followers to develop their psychic abilities. Key to these abilities for all Eldar is the nature of runic symbolism and their alien forms of divination. As their psychic powers continue to develop, they are often haunted by visions of the future and the horrible doom of their race.
+
+Even within this path, there is further stratification. Some Eldar may master one aspect of the Path of the Seer, only to embark upon a different path at a later point in their lives. Others might never travel this path, choosing to focus their talents in a more mundane fashion. There are numerous specialisations within the Path of the Seer, but all of those who walk it endanger their very souls for the good of their people, pitting their wills against the hungering doom that awaits all Eldar in the Sea of Souls.
 
 #### Eldar Warlock
 

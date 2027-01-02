@@ -3,7 +3,7 @@ title: "Forgefiend"
 slug: forgefiend
 type: creature
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, daemons-unaligned, line-rt]
 sources:

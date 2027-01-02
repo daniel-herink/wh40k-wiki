@@ -3,7 +3,7 @@ title: "Scout of the Reach"
 slug: scout-of-the-reach-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -25,6 +25,8 @@ A Battle-Brother with this Talent has served as a Scout within the Jericho Reach
 
 ## Background
 
-The vast majority of Space Marine Chapters have their Battle-Brothers serve time in the Chapter’s 10th Scout Company before becoming a fully fledged member of the Adeptus Astartes. For many, especially those which have gone on to serve the Deathwatch, this will be a dim and distant memory, their time as a Space Marine Scout having taken place far from the Jericho Reach. Some Battle-Brothers however might have only recently become a full member of their Chapter and spent their time in the 10th Company within the Reach itself, learning skills and secrets about the sector that only those sent on scouting missions would know, as well as a familiarity with the recon and stealth elements of the Crusade. Note: This deed is most appropriate for Codex Chapters of Space Marines that contain traditional 10th Companies of Scouts. Chapters that diverge greatly from the Codex Astartes (such as the Space Wolves and Black Templars) are unlikely to have gained this Deed. At the GM’s discretion, this Deed may be limited to Codex Chapters only (such as the Ultramarines, Blood Angels, Dark Angels, Imperial Fists, and Storm Wardens).
+The vast majority of Space Marine Chapters have their Battle-Brothers serve time in the Chapter’s 10th Scout Company before becoming a fully fledged member of the Adeptus Astartes. For many, especially those which have gone on to serve the Deathwatch, this will be a dim and distant memory, their time as a Space Marine Scout having taken place far from the Jericho Reach. Some Battle-Brothers however might have only recently become a full member of their Chapter and spent their time in the 10th Company within the Reach itself, learning skills and secrets about the sector that only those sent on scouting missions would know, as well as a familiarity with the recon and stealth elements of the Crusade.
+
+Note: This deed is most appropriate for Codex Chapters of Space Marines that contain traditional 10th Companies of Scouts. Chapters that diverge greatly from the Codex Astartes (such as the Space Wolves and Black Templars) are unlikely to have gained this Deed. At the GM’s discretion, this Deed may be limited to Codex Chapters only (such as the Ultramarines, Blood Angels, Dark Angels, Imperial Fists, and Storm Wardens).
 
 _Source: DW The Achilus Assault, p. 35_

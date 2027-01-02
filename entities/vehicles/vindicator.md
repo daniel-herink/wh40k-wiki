@@ -3,7 +3,7 @@ title: "Vindicator"
 slug: vindicator
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -46,6 +46,8 @@ sources:
 
 ## Description
 
-A very old and highly prized variant on the Rhino chassis, the Vindicator is a siege tank for Space Marine assaults. The Vindicator mounts a massive demolisher cannon for breaching enemy walls and fortifications. The Vindicator is usually deployed to support Space Marines involved in fighting in dense terrain, such as jungles or street fighting in the depths of a ruined city. The design of the Vindicator has been upgraded numerous times over the millennia since the Horus Heresy, and the Vindicator has earned an honoured place at the forefront of any Space Marine assault. The Deathwatch occasionally fields Vindicators when Kill-teams require the support of the tank’s heavy armour, siege shield, or demolisher cannon to break open an enemy fortification.
+A very old and highly prized variant on the Rhino chassis, the Vindicator is a siege tank for Space Marine assaults. The Vindicator mounts a massive demolisher cannon for breaching enemy walls and fortifications. The Vindicator is usually deployed to support Space Marines involved in fighting in dense terrain, such as jungles or street fighting in the depths of a ruined city.
+
+The design of the Vindicator has been upgraded numerous times over the millennia since the Horus Heresy, and the Vindicator has earned an honoured place at the forefront of any Space Marine assault. The Deathwatch occasionally fields Vindicators when Kill-teams require the support of the tank’s heavy armour, siege shield, or demolisher cannon to break open an enemy fortification.
 
 _Source: DW Rites of Battle, p. 185_

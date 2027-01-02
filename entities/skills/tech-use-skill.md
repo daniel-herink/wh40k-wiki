@@ -3,7 +3,7 @@ title: "Tech-Use"
 slug: tech-use-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -64,7 +64,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 239_
 
 ## Rogue Trader
 
-Tech-Use allows the Explorer to use or repair complex mechanical items or fathom the workings of unknown technical artefacts. Using a basic piece of equipment under typical circumstances requires no Test, such as using a voxcaster or opening a shuttle hatch. Tech-Use Tests are necessary for unusual or unfamiliar gear, malfunctioning or broken items, and any situation where conditions are less than ideal, such as attempting to use the same vox-caster near a plasma core or coaxing the machine spirit of a strange vessel’s warp drive to reignite its fires. The Explorer can also use Tech-Use to repair damaged or defective items, using an Extended Test of Duration and Difficulty set by the GM depending on the item’s complexity and the extent of the damage. Tech-Use does not include building an item from scratch, which requires the relevant [Trade](../skills/trade-skill.md) Skill. A Tech-Use Test to determine the function of a complex system takes one minute, but the GM may adjust this depending on the complexity. Tests made to repair items are Extended Tests, the Duration of which will depend upon the size and complexity. Tech-Use can be used to direct the actions of Servitors; when used this way, Tech-Use functions identically to Command.
+Tech-Use allows the Explorer to use or repair complex mechanical items or fathom the workings of unknown technical artefacts. Using a basic piece of equipment under typical circumstances requires no Test, such as using a voxcaster or opening a shuttle hatch. Tech-Use Tests are necessary for unusual or unfamiliar gear, malfunctioning or broken items, and any situation where conditions are less than ideal, such as attempting to use the same vox-caster near a plasma core or coaxing the machine spirit of a strange vessel’s warp drive to reignite its fires.
+
+The Explorer can also use Tech-Use to repair damaged or defective items, using an Extended Test of Duration and Difficulty set by the GM depending on the item’s complexity and the extent of the damage. Tech-Use does not include building an item from scratch, which requires the relevant [Trade](../skills/trade-skill.md) Skill.
+
+A Tech-Use Test to determine the function of a complex system takes one minute, but the GM may adjust this depending on the complexity. Tests made to repair items are Extended Tests, the Duration of which will depend upon the size and complexity. Tech-Use can be used to direct the actions of Servitors; when used this way, Tech-Use functions identically to Command.
 
 ### Security Systems (RT)
 
@@ -120,7 +124,13 @@ Tech-Use can be used to make all kinds of technical devices from simple clockwor
 
 ### Demolitions (OW)
 
-Tech-Use can be used to determine the effectiveness of explosive devices, which is greatly dependent upon the Skill with which they are placed. Success on a Tech-Use Skill Test indicates a character has successfully planted an explosive charge, set with the trigger of his choice. Possible triggers are only limited by a character’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives will fail to go off when triggered, though the character does not know this until the time of activation. Four or more Degrees of Failure indicate the character has set the device off prematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended Test. The GM will set difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total Degrees of Success and the die roll, as it might be used in an Opposed Test if someone attempts to defuse a character’s hard work. Defusing charges also falls under the Tech-Use Skill. Make an Opposed Test against the Tech-Use Skill Test of the individual who set the explosives. Winning the test indicates that the bomb has been diffused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicate the character has set off the device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms might require an Extended Test, as determined by the GM.
+Tech-Use can be used to determine the effectiveness of explosive devices, which is greatly dependent upon the Skill with which they are placed. Success on a Tech-Use Skill Test indicates a character has successfully planted an explosive charge, set with the trigger of his choice. Possible triggers are only limited by a character’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives will fail to go off when triggered, though the character does not know this until the time of activation. Four or more Degrees of Failure indicate the character has set the device off prematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended Test. The GM will set difficulty and duration depending on the extent of the undertaking.
+
+When placing explosives, make sure to note the total Degrees of Success and the die roll, as it might be used in an Opposed Test if someone attempts to defuse a character’s hard work.
+
+Defusing charges also falls under the Tech-Use Skill. Make an Opposed Test against the Tech-Use Skill Test of the individual who set the explosives. Winning the test indicates that the bomb has been diffused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicate the character has set off the device, suffering the consequences of the explosion.
+
+Defusing multiple charges or complex trigger mechanisms might require an Extended Test, as determined by the GM.
 
 ### Example modifiers (OW)
 
@@ -138,7 +148,11 @@ _Source: OW Core Rulebook, p. 134_
 
 ## Dark Heresy (2nd ed.)
 
-Tech-Use is a measure of an Acolyte’s ability to use and interact with all manner of technological devices, from proper implementation of the Rites of Striking to the temperatures of holy lubricants a machine spirit finds most soothing. It can also be used to build basic or complex technical devices with the right amount of time and materials. Tech-Use is more an understanding of the Blessings of the Omnissiah and the rites of the Machine Cult than it is an actual knowledge of the science behind technology—in the 41st Millennium, however, this amounts to the same thing. The difficulty for this skill use is related to the complexity of the device and its design nature. A simple tool of Eldar origin, for example, might be every bit as dangerous as a venting plasma gun to the uninitiated. Conversely, no amount of familiarity with the blessed design principles of a Warp engine can make it an easily understood device. The GM can call on a player to use the Tech-Use skill when:
+Tech-Use is a measure of an Acolyte’s ability to use and interact with all manner of technological devices, from proper implementation of the Rites of Striking to the temperatures of holy lubricants a machine spirit finds most soothing. It can also be used to build basic or complex technical devices with the right amount of time and materials. Tech-Use is more an understanding of the Blessings of the Omnissiah and the rites of the Machine Cult than it is an actual knowledge of the science behind technology—in the 41st Millennium, however, this amounts to the same thing.
+
+The difficulty for this skill use is related to the complexity of the device and its design nature. A simple tool of Eldar origin, for example, might be every bit as dangerous as a venting plasma gun to the uninitiated. Conversely, no amount of familiarity with the blessed design principles of a Warp engine can make it an easily understood device.
+
+The GM can call on a player to use the Tech-Use skill when:
 
 - He wants to repair a broken weapon or vehicle.
 - He wishes to push a piece of technology beyond its normal capabilities or operating parameters.
@@ -150,7 +164,13 @@ Tech-Use can be used to make all kinds of technical devices, from simple clockwo
 
 ### Demolitions (DH2)
 
-Tech-Use can be used to determine the effectiveness of explosive devices, which is greatly dependent upon the skill with which they are placed. Success on a Tech-Use skill test indicates a character has successfully planted an explosive charge, and set it with the trigger of his choice. Possible triggers are only limited by a character’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives fail to go off when triggered, though the character does not know this until the time of activation. In some situations, the GM might desire withhold this information or even give false results based on the degrees of failure. Four or more degrees of failure indicate the character has set the device off prematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended test. The GM should set the difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total degrees of success and the die roll, as it might be used in an Opposed test if someone attempts to defuse a character’s hard work. Defusing charges also falls under the Tech-Use skill, with an Opposed test against the Tech-Use skill test of the individual who set the explosives. Winning the test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more degrees of failure indicate the character has set off the device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms might require an Extended test, as determined by the GM.
+Tech-Use can be used to determine the effectiveness of explosive devices, which is greatly dependent upon the skill with which they are placed. Success on a Tech-Use skill test indicates a character has successfully planted an explosive charge, and set it with the trigger of his choice. Possible triggers are only limited by a character’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives fail to go off when triggered, though the character does not know this until the time of activation. In some situations, the GM might desire withhold this information or even give false results based on the degrees of failure. Four or more degrees of failure indicate the character has set the device off prematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended test. The GM should set the difficulty and duration depending on the extent of the undertaking.
+
+When placing explosives, make sure to note the total degrees of success and the die roll, as it might be used in an Opposed test if someone attempts to defuse a character’s hard work.
+
+Defusing charges also falls under the Tech-Use skill, with an Opposed test against the Tech-Use skill test of the individual who set the explosives. Winning the test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more degrees of failure indicate the character has set off the device, suffering the consequences of the explosion.
+
+Defusing multiple charges or complex trigger mechanisms might require an Extended test, as determined by the GM.
 
 ### Example modifiers (DH2)
 

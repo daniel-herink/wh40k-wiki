@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:

@@ -3,7 +3,7 @@ title: "54 Tranter"
 slug: 54-tranter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -23,6 +23,10 @@ class: ["Pistol"]
 
 ### Dark Heresy (1st ed.)
 
-Hand Cannon Class: Pistol (SP) These massive gas-operated stub automatics, sometimes mockingly referred to as a “poor man’s bolter”, are undoubtedly powerful but often plagued with mechanical problems and notoriously prone to jamming. This does little to alter their appeal, though, with those who like their weapons hugely menacing and capable of taking a man’s head clean off in one shot. Underhive and heretek workshops, from the bowels of Infernis to the rookeries of Solomon, produce Tranter knock-offs for eager buyers, while the Belasco Deathworks production models are actually little better in terms of reliability. Owing to their sheer ungainly size and recoil, as well as being classed as a hand cannon, unless the firer has a Strength Bonus of 4 or more, the Tranter counts as a Basic weapon and must be used with two hands. The weapon Jams on a roll of 94–00.
+Hand Cannon Class: Pistol (SP)
+
+These massive gas-operated stub automatics, sometimes mockingly referred to as a “poor man’s bolter”, are undoubtedly powerful but often plagued with mechanical problems and notoriously prone to jamming. This does little to alter their appeal, though, with those who like their weapons hugely menacing and capable of taking a man’s head clean off in one shot. Underhive and heretek workshops, from the bowels of Infernis to the rookeries of Solomon, produce Tranter knock-offs for eager buyers, while the Belasco Deathworks production models are actually little better in terms of reliability.
+
+Owing to their sheer ungainly size and recoil, as well as being classed as a hand cannon, unless the firer has a Strength Bonus of 4 or more, the Tranter counts as a Basic weapon and must be used with two hands. The weapon Jams on a roll of 94–00.
 
 _Source: DH1 The Inquisitor's Handbook, p. 115_

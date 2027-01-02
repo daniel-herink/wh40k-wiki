@@ -3,7 +3,7 @@ title: "Dark Eldar Starships"
 slug: dark-eldar-starships
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, line-rt]
 sources:
@@ -17,7 +17,11 @@ sources:
 
 ## Rogue Trader
 
-In addition to the realspace raids that venture directly from the webway to the surface of worlds, the Dark Eldar employ fleets of swift and vicious raiding craft, similar to the vessels of their Craftworlder and Corsair cousins in some ways, but distinct in many others. Dismissive of the graceful aesthetics of Craftworlder starship design, Dark Eldar starships are exercises in excess, with every vessel a canvas upon which shipwright, Archon, and Haemonculus alike have unleashed the vilest fruits of their imagination. For a ship to bear deck after deck of torture chambers is common, to better sustain the unnatural hunger of the crew on their voyages, but many vessels also include far more imaginative spectacles of brutality. As such, the vessels of the Dark Eldar, while bearing many superficial similarities to one another, are all unique creations, outfitted to the particular desires of their creators and commanders. Classifying such ships is difficult, and though many long and dusty treatises exist to exhaustively classify these differing configurations in Imperial Navy archives, each new contact with the Dark Eldar invariably renders some of these theories invalid. Whilst such pedantry may be entirely fitting within the comfortable confines of Naval bases and Administratum facilities, the needs of front-line commanders are different, and Imperial Navy captains and Rogue Traders alike have come to refer to these wildly differing vessels by two broad designations: the Torture-class cruiser, and the Corsair-class raider.
+In addition to the realspace raids that venture directly from the webway to the surface of worlds, the Dark Eldar employ fleets of swift and vicious raiding craft, similar to the vessels of their Craftworlder and Corsair cousins in some ways, but distinct in many others. Dismissive of the graceful aesthetics of Craftworlder starship design, Dark Eldar starships are exercises in excess, with every vessel a canvas upon which shipwright, Archon, and Haemonculus alike have unleashed the vilest fruits of their imagination. For a ship to bear deck after deck of torture chambers is common, to better sustain the unnatural hunger of the crew on their voyages, but many vessels also include far more imaginative spectacles of brutality.
+
+As such, the vessels of the Dark Eldar, while bearing many superficial similarities to one another, are all unique creations, outfitted to the particular desires of their creators and commanders. Classifying such ships is difficult, and though many long and dusty treatises exist to exhaustively classify these differing configurations in Imperial Navy archives, each new contact with the Dark Eldar invariably renders some of these theories invalid.
+
+Whilst such pedantry may be entirely fitting within the comfortable confines of Naval bases and Administratum facilities, the needs of front-line commanders are different, and Imperial Navy captains and Rogue Traders alike have come to refer to these wildly differing vessels by two broad designations: the Torture-class cruiser, and the Corsair-class raider.
 
 #### Dark Eldar Special Rules
 

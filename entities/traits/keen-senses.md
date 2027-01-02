@@ -3,7 +3,7 @@ title: "Keen Senses"
 slug: keen-senses
 type: trait
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 ### Rogue Trader – The Soul Reaver
 
-The Eldar perceive and experience existence with an intensity and clarity beyond that of other creatures, and they can discern the tiniest details with little difficulty. Dark Eldar are accustomed to the perpetual gloom and hidden perils of the Dark City. All Dark Eldar characters begin with the Heightened Senses (Sight, Hearing) and Paranoia Talents and the Dark Sight Trait.
+The Eldar perceive and experience existence with an intensity and clarity beyond that of other creatures, and they can discern the tiniest details with little difficulty. Dark Eldar are accustomed to the perpetual gloom and hidden perils of the Dark City.
+
+All Dark Eldar characters begin with the Heightened Senses (Sight, Hearing) and Paranoia Talents and the Dark Sight Trait.
 
 _Source: RT The Soul Reaver, p. 98_
 

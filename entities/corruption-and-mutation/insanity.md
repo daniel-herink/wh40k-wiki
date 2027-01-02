@@ -3,7 +3,7 @@ title: "Insanity"
 slug: insanity
 type: rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -154,7 +154,9 @@ _Source: DH1 Core Rulebook, p. 235–238_
 
 ## RT
 
-Characters in Rogue TRadeR face things in their travels that the vast masses of humanity will forever remain unaware of: spending prolonged periods in the warp, visiting ancient and terrible worlds, and dealing with treacherous aliens are just a few of these. Such are the stresses and horrors of these tasks that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st millennium, and a Rogue Trader and his crew are no exception. In Rogue TRadeR, these dangers are represented by Insanity Points. Insanity Points represent the strain put on a character’s mind by his experiences; the more Insanity Points a character has, the more fragile his mind. The cumulative effects of gaining Insanity Points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that sign-post a character’s slide into total madness.
+Characters in Rogue TRadeR face things in their travels that the vast masses of humanity will forever remain unaware of: spending prolonged periods in the warp, visiting ancient and terrible worlds, and dealing with treacherous aliens are just a few of these. Such are the stresses and horrors of these tasks that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st millennium, and a Rogue Trader and his crew are no exception.
+
+In Rogue TRadeR, these dangers are represented by Insanity Points. Insanity Points represent the strain put on a character’s mind by his experiences; the more Insanity Points a character has, the more fragile his mind. The cumulative effects of gaining Insanity Points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that sign-post a character’s slide into total madness.
 
 ### Degrees of Madness
 
@@ -179,7 +181,9 @@ Mental Trauma represents the relatively short-term damage to a character’s sta
 
 ### Gaining Mental Disorders
 
-Mental disorders reflect the permanent, long-term effects on a character’s mind of exposure to things horrific and unnatural. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity Points. A character gains one Minor Disorder when he gains 40 Insanity Points, one Severe Disorder when he gains 60 Insanity Points, and one Acute Disorder when he gains 80 Insanity Points. (This corresponds to becoming “Disturbed,” “Unhinged,” and “Deranged” according to Table 10–5: The Insanity Track.) Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, (so for a disorder to have become “Severe” the character must have the “Minor” version of the disorder first, with the exception of “The Flesh is Weak” that has no Minor version).
+Mental disorders reflect the permanent, long-term effects on a character’s mind of exposure to things horrific and unnatural. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity Points. A character gains one Minor Disorder when he gains 40 Insanity Points, one Severe Disorder when he gains 60 Insanity Points, and one Acute Disorder when he gains 80 Insanity Points. (This corresponds to becoming “Disturbed,” “Unhinged,” and “Deranged” according to Table 10–5: The Insanity Track.)
+
+Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, (so for a disorder to have become “Severe” the character must have the “Minor” version of the disorder first, with the exception of “The Flesh is Weak” that has no Minor version).
 
 ### Mental Traumas (RT)
 
@@ -273,7 +277,9 @@ Even the hardened mind of a Space Marine is not immune to the worst horrors of t
 
 ### Insanity Points
 
-While Battle-Brothers are not at risk of gaining Insanity Points as a result of failed Fear Tests, many sources of Insanity still affect them. This could include encounters with warp spawn or places where reality is tainted by the touch of the warp (both of which usually also inflict Corruption Points). It could also include acts of betrayal by fellow Battle-Brothers or trusted allies, or exposure to dangerous alien devices or schools of thought. Certain Psychic Powers or unusual attacks may also deal Insanity Points to the characters. Ultimately, however, it falls to the GM to decide when an event or encounter is worthy of inflicting Insanity Points. As a rule, only the most terrible of sights or outcomes warrant more than a few points. How many Insanity Points a character has determines when he is required to make tests to avoid or gain Battle Traumas and when he suffers from his Primarch’s Curse.
+While Battle-Brothers are not at risk of gaining Insanity Points as a result of failed Fear Tests, many sources of Insanity still affect them. This could include encounters with warp spawn or places where reality is tainted by the touch of the warp (both of which usually also inflict Corruption Points). It could also include acts of betrayal by fellow Battle-Brothers or trusted allies, or exposure to dangerous alien devices or schools of thought. Certain Psychic Powers or unusual attacks may also deal Insanity Points to the characters. Ultimately, however, it falls to the GM to decide when an event or encounter is worthy of inflicting Insanity Points. As a rule, only the most terrible of sights or outcomes warrant more than a few points.
+
+How many Insanity Points a character has determines when he is required to make tests to avoid or gain Battle Traumas and when he suffers from his Primarch’s Curse.
 
 ### The Insanity Track (DW)
 
@@ -303,21 +309,33 @@ _Printed as Table 9–9._
 | 7–8 | Righteous Contempt |
 | 9–0 | Endless Redemption |
 
-**Battle Rage:** The Battle-Brother singles out particular enemies for the Emperor’s fury and becomes fixated on killing them. This most often occurs when facing powerful foes such as enemy commanders or war machines. The Battle-Brother is driven to destroy them without regard for lesser foes or anything less than vital Mission Objectives. Whenever the Battle-Brother scores [Righteous Fury](../rules/attacks.md) (see page 245) on a foe, he becomes fixated on its destruction and must kill it. The Space Marine must then direct his attacks against this target to the exclusion of all else until it is slain. When Battle Rage is triggered, the Battle-Brother may make a Challenging (+0) Willpower Test to avoid its effects. The GM may also allow a similar Willpower Test if the Battle-Brother or his Kill-team are clearly in danger from a more powerful source.
+**Battle Rage:** The Battle-Brother singles out particular enemies for the Emperor’s fury and becomes fixated on killing them. This most often occurs when facing powerful foes such as enemy commanders or war machines. The Battle-Brother is driven to destroy them without regard for lesser foes or anything less than vital Mission Objectives.
 
-**Ear of the Emperor:** All Battle-Brothers pray to the Emperor to guide their hand in battle and help them to do their righteous duty. Some, however, hear his voice and even converse with him through their dreams and mediations. For the most part this has no effect on the Battle-Brother’s daily existence, and even his fellow brothers will see little unusual in his constant prayer and religious muttering. Sometimes the Emperor can demand unusual service from the Battle-Brother, which may be at odds with the goals of his Kill-team. At the start of a Mission, the GM rolls a dice. If the result is odd, then the Emperor has chosen the PC for a special Objective which the GM tells him about in secret. This should be a Tertiary Objective (see page 230) and can be literally anything, even something that is completely at odds with the Mission’s primary goal.
+Whenever the Battle-Brother scores [Righteous Fury](../rules/attacks.md) (see page 245) on a foe, he becomes fixated on its destruction and must kill it. The Space Marine must then direct his attacks against this target to the exclusion of all else until it is slain. When Battle Rage is triggered, the Battle-Brother may make a Challenging (+0) Willpower Test to avoid its effects. The GM may also allow a similar Willpower Test if the Battle-Brother or his Kill-team are clearly in danger from a more powerful source.
+
+**Ear of the Emperor:** All Battle-Brothers pray to the Emperor to guide their hand in battle and help them to do their righteous duty. Some, however, hear his voice and even converse with him through their dreams and mediations. For the most part this has no effect on the Battle-Brother’s daily existence, and even his fellow brothers will see little unusual in his constant prayer and religious muttering. Sometimes the Emperor can demand unusual service from the Battle-Brother, which may be at odds with the goals of his Kill-team.
+
+At the start of a Mission, the GM rolls a dice. If the result is odd, then the Emperor has chosen the PC for a special Objective which the GM tells him about in secret. This should be a Tertiary Objective (see page 230) and can be literally anything, even something that is completely at odds with the Mission’s primary goal.
 
 **Ancestral Spirits:** All Space Marine revere their ancestors, tracing the line of heroes and commanders back to their primarch and the founding of their Chapter. Some experience this connection far more vividly than others and can even find themselves having memories of things they didn’t do or places they have not visited. This is known as ancestral spirits, the mind of a longdead Battle-Brother passed down through the blood—a mind that in times of stress can even push its way to the surface.
 
-The GM secretly chooses a trigger for the Battle-Brother based on an event or encounter related to his ancestral spirit. This could be meeting a member of a specific Chapter, facing a remembered foe in battle, or visiting a certain kind of world. When the trigger event occurs, the Battle-Brother makes a Challenging (+0) Willpower Test or his ancestor surfaces for 1d5 hours. During this time he still has control of himself (this is not, after all, possession) but his personality may change, he will choose actions that might be out of character, and he may muse wistfully about his role in battles centuries past. The GM should have the player develop his ancestor’s personality independently and encourage him to roleplay it when affected by this Trauma.
+The GM secretly chooses a trigger for the Battle-Brother based on an event or encounter related to his ancestral spirit. This could be meeting a member of a specific Chapter, facing a remembered foe in battle, or visiting a certain kind of world. When the trigger event occurs, the Battle-Brother makes a Challenging (+0) Willpower Test or his ancestor surfaces for 1d5 hours. During this time he still has control of himself (this is not, after all, possession) but his personality may change, he will choose actions that might be out of character, and he may muse wistfully about his role in battles centuries past.
 
-**Righteous Contempt:** While Space Marines begin their life as men, the implantation of their Chapter’s gene-seed shapes their flesh and mind into something far greater and in the end no longer entirely human. All Battle-Brothers accept this superiority as part of reaching their pinnacle as a warrior and serving the Emperor, but for some it can make them scornful or dismissive of “lesser” beings. The Battle-Brother has no time for those not of the Adeptus Astartes and has, to a degree, lost touch with his humanity. When dealing with humans (i.e. those not of the Adeptus Astartes) the character’s Fellowship is lowered by –20. In addition, he never willingly seeks the help of humans, who he views as weak and untrustworthy.
+The GM should have the player develop his ancestor’s personality independently and encourage him to roleplay it when affected by this Trauma.
 
-**Endless Redemption:** Some Battle-Brothers feel the weight of the Imperium on their shoulders and consider themselves solely responsible for the preservation and protection of the Emperor’s domain. This is where the lines of duty and fanaticism can become blurred, and the reality of battle becomes mired in the individual’s personal zeal. This is known as the endless redemption, a sin of duty carried by the Battle-Brother that can never be repaid regardless of the amount of glory or blood laid at its feet. The Battle-Brother is driven by duty and must not fail at all costs. When undertaking a Mission, he must attempt to complete (or push his Kill-team to complete) all Objectives regardless of cost and danger. In extreme circumstances the GM may allow the character a Challenging (+0) Willpower Test to resist this duty and retreat if attempting an Objective would mean almost certain death.
+**Righteous Contempt:** While Space Marines begin their life as men, the implantation of their Chapter’s gene-seed shapes their flesh and mind into something far greater and in the end no longer entirely human. All Battle-Brothers accept this superiority as part of reaching their pinnacle as a warrior and serving the Emperor, but for some it can make them scornful or dismissive of “lesser” beings.
+
+The Battle-Brother has no time for those not of the Adeptus Astartes and has, to a degree, lost touch with his humanity. When dealing with humans (i.e. those not of the Adeptus Astartes) the character’s Fellowship is lowered by –20. In addition, he never willingly seeks the help of humans, who he views as weak and untrustworthy.
+
+**Endless Redemption:** Some Battle-Brothers feel the weight of the Imperium on their shoulders and consider themselves solely responsible for the preservation and protection of the Emperor’s domain. This is where the lines of duty and fanaticism can become blurred, and the reality of battle becomes mired in the individual’s personal zeal. This is known as the endless redemption, a sin of duty carried by the Battle-Brother that can never be repaid regardless of the amount of glory or blood laid at its feet.
+
+The Battle-Brother is driven by duty and must not fail at all costs. When undertaking a Mission, he must attempt to complete (or push his Kill-team to complete) all Objectives regardless of cost and danger. In extreme circumstances the GM may allow the character a Challenging (+0) Willpower Test to resist this duty and retreat if attempting an Objective would mean almost certain death.
 
 ### Primarch’s Curse
 
-All Battle-Brothers carry in their gene-seed both the strengths and weaknesses of their primarch. Whether it is a flaw of the body or the mind, these weaknesses carried so long ago by the father of their Chapter run deep in their blood and can manifest over time through the bloody carnage of constant war. Nearly all Space Marines who live long enough begin to show these hallmarks of their primarch. To many they are considered a badge of honour and mark of the greatness of their heritage. The true test of a Battle-Brother is not whether or not these traits emerge but how he handles them when they do. As a Battle-Brother progresses along the Insanity Track, he picks up increasing levels of his Primarch’s Curse, influencing his decisions and affecting his behaviour. No tests can be made to avoid the effects of the Primarch’s Curse—as soon as the Battle-Brother reaches the Insanity Point threshold (as detailed on Table 9–8: The Insanity Track) apply the effects of the Curse. All levels of a Primarch’s Curse are cumulative and stack as they are received.
+All Battle-Brothers carry in their gene-seed both the strengths and weaknesses of their primarch. Whether it is a flaw of the body or the mind, these weaknesses carried so long ago by the father of their Chapter run deep in their blood and can manifest over time through the bloody carnage of constant war. Nearly all Space Marines who live long enough begin to show these hallmarks of their primarch. To many they are considered a badge of honour and mark of the greatness of their heritage. The true test of a Battle-Brother is not whether or not these traits emerge but how he handles them when they do.
+
+As a Battle-Brother progresses along the Insanity Track, he picks up increasing levels of his Primarch’s Curse, influencing his decisions and affecting his behaviour. No tests can be made to avoid the effects of the Primarch’s Curse—as soon as the Battle-Brother reaches the Insanity Point threshold (as detailed on Table 9–8: The Insanity Track) apply the effects of the Curse. All levels of a Primarch’s Curse are cumulative and stack as they are received.
 
 The Curse of each Chapter is on its page:
 
@@ -367,7 +385,9 @@ _Source: DW Core Rulebook, p. 279–283_
 
 ## BC
 
-The mere fact of his survival means that the mind of even the least experienced Heretic has been scourged by sights and knowledge so blasphemous and so horrific that they would have flayed bare the mind of a lesser man. Heretics in a BLACK CRUSADE game are considered to already have 100 Insanity Points, to have lost their minds, and to have come through the other side of madness a functional but fundamentally changed person. While Heretics do not accrue Insanity Points as characters do in other Warhammer 40,000 games, over time they do tend to acquire small mental tics known as Disorders. Typically, disorders manifest in the aftermath of something horrific or emotionally traumatic for the character. If a Heretic fails a Fear Test by more than four Degrees of Failure, they must make a Challenging (+0) Willpower Test once the Encounter is over. If the character fails the Willpower Test, he acquires a Disorder related to the Chaos God to which he is dedicated by rolling on the appropriate table. If the character is not dedicated to a particular Chaos God, the Game Master chooses a table for the character. This could indicate that while the character has no affinity for a specific Chaos God, perhaps one of the Lords of Chaos has taken an interest in him. Game Masters may also, at their discretion, call for a Willpower Test to avoid manifesting a disorder, perhaps after a particularly challenging and arduous span of physical or mental exertion. This serves to further represent the fickle nature of Chaos.
+The mere fact of his survival means that the mind of even the least experienced Heretic has been scourged by sights and knowledge so blasphemous and so horrific that they would have flayed bare the mind of a lesser man. Heretics in a BLACK CRUSADE game are considered to already have 100 Insanity Points, to have lost their minds, and to have come through the other side of madness a functional but fundamentally changed person. While Heretics do not accrue Insanity Points as characters do in other Warhammer 40,000 games, over time they do tend to acquire small mental tics known as Disorders.
+
+Typically, disorders manifest in the aftermath of something horrific or emotionally traumatic for the character. If a Heretic fails a Fear Test by more than four Degrees of Failure, they must make a Challenging (+0) Willpower Test once the Encounter is over. If the character fails the Willpower Test, he acquires a Disorder related to the Chaos God to which he is dedicated by rolling on the appropriate table. If the character is not dedicated to a particular Chaos God, the Game Master chooses a table for the character. This could indicate that while the character has no affinity for a specific Chaos God, perhaps one of the Lords of Chaos has taken an interest in him. Game Masters may also, at their discretion, call for a Willpower Test to avoid manifesting a disorder, perhaps after a particularly challenging and arduous span of physical or mental exertion. This serves to further represent the fickle nature of Chaos.
 
 ### Disorders: Followers of Khorne
 
@@ -421,7 +441,9 @@ _Source: BC Core Rulebook, p. 279–280_
 
 ## OW
 
-Life on the battlefield is harsh, and a soldier of the Imperial Guard can expect to be amidst constant death and horror as he acquits himself of his duty to the Imperium. For even the most stalwart of the Imperium’s heroes, a slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of a life of constant warfare, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Guardsmen are no exception. In ONLY WAR these dangers are represented by Insanity Points. Insanity Points represent the strain put on a character’s mind by his experiences; the more Insanity Points a character has, the more fragile his mind has become. The cumulative effects of gaining Insanity Points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that mark a character’s slide into total madness.
+Life on the battlefield is harsh, and a soldier of the Imperial Guard can expect to be amidst constant death and horror as he acquits himself of his duty to the Imperium. For even the most stalwart of the Imperium’s heroes, a slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of a life of constant warfare, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Guardsmen are no exception.
+
+In ONLY WAR these dangers are represented by Insanity Points. Insanity Points represent the strain put on a character’s mind by his experiences; the more Insanity Points a character has, the more fragile his mind has become. The cumulative effects of gaining Insanity Points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that mark a character’s slide into total madness.
 
 ### Degrees of Madness
 
@@ -446,7 +468,9 @@ Mental Trauma represents the relatively short-term damage to a character’s sta
 
 ### Gaining Mental Disorders
 
-Mental disorders reflect the permanent, long-term effects on a character’s mind of the horrors of the battlefield. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity Points. A character gains one Minor Disorder when he gains 40 Insanity Points, one Severe Disorder when he gains 60 Insanity Points, and one Acute Disorder when he gains 80 Insanity Points (this corresponds to becoming “Disturbed,” “Unhinged,” and “Deranged” on Table 9–7: The Insanity Track). Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, so for a disorder to become “Severe” the character must have the “Minor” version of the disorder first.
+Mental disorders reflect the permanent, long-term effects on a character’s mind of the horrors of the battlefield. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity Points. A character gains one Minor Disorder when he gains 40 Insanity Points, one Severe Disorder when he gains 60 Insanity Points, and one Acute Disorder when he gains 80 Insanity Points (this corresponds to becoming “Disturbed,” “Unhinged,” and “Deranged” on Table 9–7: The Insanity Track).
+
+Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, so for a disorder to become “Severe” the character must have the “Minor” version of the disorder first.
 
 ### Mental Traumas (OW)
 
@@ -468,7 +492,9 @@ The book has no row for 121–130.
 
 ### The Severity of Disorders
 
-The effect a mental disorder has on a character is left largely up to the GM, though the descriptions presented below provide some guidelines. If a character finds himself in a situation or encounter where his disorder will be immediately or dangerously detrimental, he may make a Willpower Test. Success means that he is able to ignore the effects of the disorder for the remainder of the encounter. All disorders are rated as Minor, Severe, or Acute, in ascending order of effect.
+The effect a mental disorder has on a character is left largely up to the GM, though the descriptions presented below provide some guidelines. If a character finds himself in a situation or encounter where his disorder will be immediately or dangerously detrimental, he may make a Willpower Test. Success means that he is able to ignore the effects of the disorder for the remainder of the encounter.
+
+All disorders are rated as Minor, Severe, or Acute, in ascending order of effect.
 
 - Minor Disorder: The effects of the disorder manifest rarely or exhibit a fairly weak compulsion. Any Test to overcome the effects of the disorder gains a +10 bonus.
 - Severe Disorder: The effects of the disorder are stronger and may manifest regularly. There is no modifier to Tests made to overcome the effects of the disorder.
@@ -492,7 +518,9 @@ The character has a compulsion to perform a particular action or is obsessed wit
 
 **Kleptomania:** A character compulsively steals small objects if he has the opportunity. Often the character attaches no value to the items, he just feels the need to steal them. This one can be particularly dangerous for a Guardsman, as stealing from the unit in war time is often a capital offence.
 
-**Self-Mortification:** The character feels the need to scourge and whip his flesh on a regular basis (though this may be tied to a particular event, such as killing or thinking impure thoughts), in order to purge away the sin of his actions through pain. The Flesh is Weak: The character blames the limitations of his own body for his failures and problems. He becomes increasingly obsessed with surgical modification and bionic replacement.
+**Self-Mortification:** The character feels the need to scourge and whip his flesh on a regular basis (though this may be tied to a particular event, such as killing or thinking impure thoughts), in order to purge away the sin of his actions through pain.
+
+The Flesh is Weak: The character blames the limitations of his own body for his failures and problems. He becomes increasingly obsessed with surgical modification and bionic replacement.
 
 #### Visions and Voices
 
@@ -526,7 +554,9 @@ _Source: OW Core Rulebook, p. 306–308_
 
 ## DH2
 
-Characters in DARK HERESY are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths, and engaging in desperate struggles where countless lives and souls hang in the balance. Such are the stresses and terrors involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Acolytes are no exception. In DARK HERESY these dangers are represented by Insanity points. These represent the strain put on a character’s mind by his experiences; the more Insanity points, the more fragile his mind has become. The cumulative effects of Insanity points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that mark a character’s slide into total madness.
+Characters in DARK HERESY are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths, and engaging in desperate struggles where countless lives and souls hang in the balance. Such are the stresses and terrors involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Acolytes are no exception.
+
+In DARK HERESY these dangers are represented by Insanity points. These represent the strain put on a character’s mind by his experiences; the more Insanity points, the more fragile his mind has become. The cumulative effects of Insanity points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that mark a character’s slide into total madness.
 
 ### Degrees of Madness
 
@@ -551,7 +581,9 @@ Mental Trauma represents the relatively short-term damage to a character’s sta
 
 ### Gaining Mental Disorders
 
-Mental disorders reflect the permanent, long-term effects on a character’s mind of the horrors of the battlefield. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity points. A character gains one Minor Disorder when he reaches 40 Insanity points, one Severe Disorder when he reaches 60 Insanity points, and one Acute Disorder when he reaches 80 Insanity points (these correspond to the character becoming “Disturbed,” “Unhinged,” and “Deranged” on Table 8–12: The Insanity Track, page 288). Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, so for a disorder to become “Severe” the character must have the “Minor” version of the disorder first.
+Mental disorders reflect the permanent, long-term effects on a character’s mind of the horrors of the battlefield. A character automatically gains a new disorder (or a more severe version of an existing disorder) each time he acquires a certain number of Insanity points. A character gains one Minor Disorder when he reaches 40 Insanity points, one Severe Disorder when he reaches 60 Insanity points, and one Acute Disorder when he reaches 80 Insanity points (these correspond to the character becoming “Disturbed,” “Unhinged,” and “Deranged” on Table 8–12: The Insanity Track, page 288).
+
+Disorders can be selected by the GM, or the GM can allow the player to select one if he prefers. A character must have the preceding severity of a disorder for it to get worse, so for a disorder to become “Severe” the character must have the “Minor” version of the disorder first.
 
 ### Mental Traumas (DH2)
 
@@ -572,7 +604,9 @@ _Printed as Table 8–13._ Roll 1d100 and add 10 for every degree of failure aft
 
 ### The Severity of Disorders
 
-The effect a mental disorder has on a character is left largely up to the GM, though the descriptions presented below provide some guidelines. If a character finds himself in a situation or encounter where his disorder will be immediately or dangerously detrimental, he can make a Willpower test. Success means that he is able to ignore the effects of the disorder for the remainder of the encounter. All disorders are rated as Minor, Severe, or Acute, in ascending order of effect.
+The effect a mental disorder has on a character is left largely up to the GM, though the descriptions presented below provide some guidelines. If a character finds himself in a situation or encounter where his disorder will be immediately or dangerously detrimental, he can make a Willpower test. Success means that he is able to ignore the effects of the disorder for the remainder of the encounter.
+
+All disorders are rated as Minor, Severe, or Acute, in ascending order of effect.
 
 - Minor Disorder: The effects of the disorder manifest rarely or exhibit a fairly weak compulsion. Any test to overcome the effects of the disorder gains a +10 bonus.
 - Severe Disorder: The effects of the disorder are stronger and may manifest regularly. There is no modifier to tests made to overcome the effects of the disorder.

@@ -3,7 +3,7 @@ title: "Sanctuary"
 slug: sanctuary
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dh2]
 tags: [psychic-power, grey-knight-powers, ascended-powers, exorcism, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -50,7 +50,9 @@ _Source: DH1 Daemon Hunter, p. 130_
 
 ### Dark Heresy (1st ed.): Ascension
 
-The glory of the God-emperor is channelled through the psyker, causing all who would strike him and those who stand with him to quail against the terrible radiance. While this power is active, anyone who wants to target the psyker with a ranged attack or approach within 3 metres of him must make a Challenging (+0) Willpower Test or forego their turn. In addition, any attacks with the Warp Weapon Trait that hit the psyker do not ignore armour and deal half damage. If the psyker makes any ranged attacks, the power ends immediately.
+The glory of the God-emperor is channelled through the psyker, causing all who would strike him and those who stand with him to quail against the terrible radiance. While this power is active, anyone who wants to target the psyker with a ranged attack or approach within 3 metres of him must make a Challenging (+0) Willpower Test or forego their turn. In addition, any attacks with the Warp Weapon Trait that hit the psyker do not ignore armour and deal half damage.
+
+If the psyker makes any ranged attacks, the power ends immediately.
 
 Overbleed: For every 4 points by which the psyker exceeds the threshold, he can extend the benefits of Sanctuary to one ally within 3 metres of him. If the ally makes a ranged attack or move more than 3 metres from the psyker, he loses the benefits of Sanctuary and cannot regain it unless the power is re-manifested.
 

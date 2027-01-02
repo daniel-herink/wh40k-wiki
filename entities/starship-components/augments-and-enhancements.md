@@ -3,7 +3,7 @@ title: "Augments and Enhancements"
 slug: augments-and-enhancements
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -271,7 +271,13 @@ _Source: RT Battlefleet Koronus, p. 39_
 
 The book has no table line for this Component.
 
-A minefield reacts to a vessel inside its boundaries by making a [Scrutiny](../skills/scrutiny-skill.md) Test with a Skill of 40 with +10 modifier for every full 20 Space the vessel has (the larger the ship, the more mines it activates). The mines suffer a –40 to the Test if the vessel is on Silent Running. If the mines detect a vessel, they strike it with 1d5+2 explosive hits, with this test being done each round the vessel is in the field. Each hit deals 1d10+2 damage, and the hits are combined as though from a macrobattery salvo. Armour and void shields protects against mines as normal. Mines are too small to be located via normal Detection; an Active Augury Extended Action reveals any minefields in within 10 VUs but immediately causes 1d5 detonations if the vessel is already within a field. Ships can attempt to navigate a minefield in the same manner as for an asteroid field, with a Hard (–10) Pilot (Space Craft)+Manoeuvrability Test instead of a Routine Test and each impact dealing 1d10+2 damage. Mines can also be detonated remotely with a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test if the activating ship is no more than 10 VUs distant. This instantly causes all mines to explode, causing 1d10 hits to any vessel within 1 VU of the minefield and emptying the field, but revealing the activating vessel even if the test fails. If the Minelayer Bay contains unused mines and is Damaged, there is a 50% chance the bay is Destroyed. The vessel takes one Critical Hit; roll 1d10 to determine the result.
+A minefield reacts to a vessel inside its boundaries by making a [Scrutiny](../skills/scrutiny-skill.md) Test with a Skill of 40 with +10 modifier for every full 20 Space the vessel has (the larger the ship, the more mines it activates). The mines suffer a –40 to the Test if the vessel is on Silent Running. If the mines detect a vessel, they strike it with 1d5+2 explosive hits, with this test being done each round the vessel is in the field. Each hit deals 1d10+2 damage, and the hits are combined as though from a macrobattery salvo. Armour and void shields protects against mines as normal.
+
+Mines are too small to be located via normal Detection; an Active Augury Extended Action reveals any minefields in within 10 VUs but immediately causes 1d5 detonations if the vessel is already within a field.
+
+Ships can attempt to navigate a minefield in the same manner as for an asteroid field, with a Hard (–10) Pilot (Space Craft)+Manoeuvrability Test instead of a Routine Test and each impact dealing 1d10+2 damage.
+
+Mines can also be detonated remotely with a Challenging (+0) [Tech-Use](../skills/tech-use-skill.md) Test if the activating ship is no more than 10 VUs distant. This instantly causes all mines to explode, causing 1d10 hits to any vessel within 1 VU of the minefield and emptying the field, but revealing the activating vessel even if the test fails. If the Minelayer Bay contains unused mines and is Damaged, there is a 50% chance the bay is Destroyed. The vessel takes one Critical Hit; roll 1d10 to determine the result.
 
 External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. Power Field: This Component allows a starship to do an additional 1d10 damage when ramming.
 
@@ -285,7 +291,9 @@ _Source: RT Battlefleet Koronus, p. 40_
 
 This Component may not be selected more than once per vessel.
 
-Imperial ships are often partly identified by the figurehead mounted on their bows. In an effort to obfuscate a vessel’s identity, this Component is capable of reconfiguration to assume a different form. When installed, the Variable Figurehead has up to five different design patterns, which are commonly all variations on an Imperial Eagle. Modifying these patterns or creating additional ones requires an extensive refitting, as the process of reconfiguring its form is purely mechanical. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
+Imperial ships are often partly identified by the figurehead mounted on their bows. In an effort to obfuscate a vessel’s identity, this Component is capable of reconfiguration to assume a different form. When installed, the Variable Figurehead has up to five different design patterns, which are commonly all variations on an Imperial Eagle. Modifying these patterns or creating additional ones requires an extensive refitting, as the process of reconfiguring its form is purely mechanical.
+
+External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit.
 
 _Source: RT Hostile Acquisitions, p. 72–73_
 

@@ -3,7 +3,7 @@ title: "Character Creation and Advancement"
 slug: character-creation
 type: index
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, character-creation, index, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:

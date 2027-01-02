@@ -3,7 +3,7 @@ title: "Crew Quarters"
 slug: crew-quarters
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -114,6 +114,8 @@ _Source: RT Battlefleet Koronus, p. 34_
 | RT Hostile Acquisitions | 71 | Transports, Raiders, Frigates | 1 | 1 | – |
 | RT Hostile Acquisitions | 71 | Light Cruisers, Cruisers | 1 | 2 | – |
 
-For some vessels, there are far more valuable resources than the crew. For some officers, it is more important their quarters be extravagant than that the crew’s be liveable. For either philosophy, these squalid and treacherous facilities provide almost enough space for the crew to sleep when they are not on duty. Dangerously Cramped: A vessel using these quarters decreases Morale permanently by 5.
+For some vessels, there are far more valuable resources than the crew. For some officers, it is more important their quarters be extravagant than that the crew’s be liveable. For either philosophy, these squalid and treacherous facilities provide almost enough space for the crew to sleep when they are not on duty.
+
+Dangerously Cramped: A vessel using these quarters decreases Morale permanently by 5.
 
 _Source: RT Hostile Acquisitions, p. 72_

@@ -3,7 +3,7 @@ title: "Da Wurldbreaka"
 slug: da-wurldbreaka
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, ork, line-rt]
 sources:
@@ -72,6 +72,8 @@ Starboard Gunz Battery (Macrobattery; Strength 1d5+4; Damage 1d10+2; Crit Rating
 
 ## Using Morgaash and Da Wurldbreaka
 
-Morgaash and Da Wurldbreaka are meant to be extremely dangerous opponents, and many Explorers may find them nigh-impossible to defeat. This is intentional—neither is a foe to be treated lightly! The GM should only pit his players against these opponents once they are of a suitably high level and have amassed considerable resources and a very powerful ship. It may be more appropriate for a suitably climatic moment in a campaign (such as the culmination of a long war against the greenskins, when the Explorers can count on powerful allies of their own). Of course, a GM could also use Morgaash and Da Wulrdbreaka to remind his players that not everything in the Expanse is defeatable, and sometimes flight really is the best option for survival. Needless to say, the GM should not do this lightly or often, but used in this way both can become powerful plot points in a larger campaign.
+Morgaash and Da Wurldbreaka are meant to be extremely dangerous opponents, and many Explorers may find them nigh-impossible to defeat. This is intentional—neither is a foe to be treated lightly! The GM should only pit his players against these opponents once they are of a suitably high level and have amassed considerable resources and a very powerful ship. It may be more appropriate for a suitably climatic moment in a campaign (such as the culmination of a long war against the greenskins, when the Explorers can count on powerful allies of their own).
+
+Of course, a GM could also use Morgaash and Da Wulrdbreaka to remind his players that not everything in the Expanse is defeatable, and sometimes flight really is the best option for survival. Needless to say, the GM should not do this lightly or often, but used in this way both can become powerful plot points in a larger campaign.
 
 _Source: RT Edge of the Abyss, p. 57–58_

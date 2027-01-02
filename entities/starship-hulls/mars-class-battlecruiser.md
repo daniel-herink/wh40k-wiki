@@ -3,7 +3,7 @@ title: "Mars-class Battlecruiser"
 slug: mars-class-battlecruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, battlecruiser, line-rt]
 sources:
@@ -38,7 +38,9 @@ sources:
 
 ## Description
 
-The Mars class was originally envisioned as an “all rounder” battlecruiser, capable of dealing with virtually any combat scenario. Equipped with powerful weapons batteries, launch bays, dorsal lances, and a Nova Cannon, the Mars had a diverse weapon load. However, it fell foul of changing military philosophies within the Imperial Navy. The Martian shipyards discontinued production of the warships more than two millennia ago, and since then few shipyards continue to build this battlecruiser in limited numbers. However, the Mars remains popular amongst many in the Imperium, particularly in the Calixis Sector. The warship is an extremely versatile combatant, able to handle a wide variety of combat situations. In addition, many captains appreciate the combination of Nova Cannon and attack craft squadrons, as it allows them to pound their foes at range without closing within an opponent’s guns. Several frontier battlefleets make extensive use of the Mars as a squadron command vessel. Despite their scarcity, these ships are in many ways the perfect Rogue Trader vessel, offering withering firepower and extensive launch bays for any operation. Their only drawback is that the design of the Mars precludes many refits—the hanger bays and Nova Cannon mounts are almost impossible to remove without scrapping the entire vessel.
+The Mars class was originally envisioned as an “all rounder” battlecruiser, capable of dealing with virtually any combat scenario. Equipped with powerful weapons batteries, launch bays, dorsal lances, and a Nova Cannon, the Mars had a diverse weapon load. However, it fell foul of changing military philosophies within the Imperial Navy. The Martian shipyards discontinued production of the warships more than two millennia ago, and since then few shipyards continue to build this battlecruiser in limited numbers.
+
+However, the Mars remains popular amongst many in the Imperium, particularly in the Calixis Sector. The warship is an extremely versatile combatant, able to handle a wide variety of combat situations. In addition, many captains appreciate the combination of Nova Cannon and attack craft squadrons, as it allows them to pound their foes at range without closing within an opponent’s guns. Several frontier battlefleets make extensive use of the Mars as a squadron command vessel. Despite their scarcity, these ships are in many ways the perfect Rogue Trader vessel, offering withering firepower and extensive launch bays for any operation. Their only drawback is that the design of the Mars precludes many refits—the hanger bays and Nova Cannon mounts are almost impossible to remove without scrapping the entire vessel.
 
 _Source: RT Battlefleet Koronus, p. 23_
 

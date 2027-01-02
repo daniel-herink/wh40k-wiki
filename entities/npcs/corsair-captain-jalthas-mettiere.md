@@ -3,7 +3,7 @@ title: "Corsair-Captain Jalthas Mettiere"
 slug: corsair-captain-jalthas-mettiere
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
@@ -49,6 +49,8 @@ _Source: RT Stars of Inequity, p. 132_
 
 ## Description
 
-Corsair-Captain Jalthas Mettiere is charming, intelligent, and extremely dangerous. Evoking the adoration of his crew and the fear of his enemies in equal measure, Captain Mettiere makes a dangerous opponent—or powerful ally— for any Rogue Trader. Compared to many of the pirates and scoundrels to be found in the Expanse, Jalthas Mettiere can be quite reasonable, and even prefers to solve matters without violence. Of course, for Mettiere, solving matters tends to mean getting what he wants, but a savvy opponent may be able to work out an agreeable compromise. However, Mettiere has a flair for the dramatic, and any perceived slight on his honour is met with a challenge to duel. Mettiere is a consummate swordsman, and an excellent shot—he has yet to be bested in honourable single combat. Captain Mettiere’s dress is extravagant and colourful, bedecked with decorative patterns and rare jewellery. Mettiere’s right eye is a sophisticated bionic, while his left is usually covered by a patch, embroidered with a sinister skull motif. Presumably the bionic sufficiently fulfils Mettiere’s optical needs, and most think it rude to inquire about such things. Should Mettiere notice anyone paying particular attention to it, however, it pleases him greatly to tell the elaborate story of how he lost both eyes. For his officers and confidantes, such a tale might grow stale, did it not change wildly with each telling. Mettiere has varyingly claimed that he lost his eyes duelling an Ork Kaptin, fighting off a Daemonic incursion during a Gellar Field failure, and that he lost the use of his eyes upon glimpsing an alien princess bathing in a stream, too beautiful for man to witness.
+Corsair-Captain Jalthas Mettiere is charming, intelligent, and extremely dangerous. Evoking the adoration of his crew and the fear of his enemies in equal measure, Captain Mettiere makes a dangerous opponent—or powerful ally— for any Rogue Trader. Compared to many of the pirates and scoundrels to be found in the Expanse, Jalthas Mettiere can be quite reasonable, and even prefers to solve matters without violence. Of course, for Mettiere, solving matters tends to mean getting what he wants, but a savvy opponent may be able to work out an agreeable compromise. However, Mettiere has a flair for the dramatic, and any perceived slight on his honour is met with a challenge to duel. Mettiere is a consummate swordsman, and an excellent shot—he has yet to be bested in honourable single combat.
+
+Captain Mettiere’s dress is extravagant and colourful, bedecked with decorative patterns and rare jewellery. Mettiere’s right eye is a sophisticated bionic, while his left is usually covered by a patch, embroidered with a sinister skull motif. Presumably the bionic sufficiently fulfils Mettiere’s optical needs, and most think it rude to inquire about such things. Should Mettiere notice anyone paying particular attention to it, however, it pleases him greatly to tell the elaborate story of how he lost both eyes. For his officers and confidantes, such a tale might grow stale, did it not change wildly with each telling. Mettiere has varyingly claimed that he lost his eyes duelling an Ork Kaptin, fighting off a Daemonic incursion during a Gellar Field failure, and that he lost the use of his eyes upon glimpsing an alien princess bathing in a stream, too beautiful for man to witness.
 
 _Source: RT Stars of Inequity, p. 132_

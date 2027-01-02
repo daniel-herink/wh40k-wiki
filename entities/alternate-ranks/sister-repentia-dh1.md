@@ -3,7 +3,7 @@ title: "Sister Repentia (DH1)"
 slug: sister-repentia-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -20,7 +20,9 @@ sources:
 
 –Rule CCCLIX, the Rule of the Sororitas, Volume VI
 
-The Adepta Sororitas are known to be some of the most ardent followers of the Imperial Creed. Their faith in the God-Emperor and their willingness to smite the foes of the Imperium is legendary. Over time, however, the vile foes of An oath of penance sets the Sororitas on a journey that is revered by the Sisterhood even though the Repentia are set apart. As a penitent, only a few Sororitas ever interact with a Repentia outside of battle once she has taken an oath. While separated from their sisters, the Repentia hold a special place of honour. Repentia face their inner daemons alone rather than risk others of the Order. Those that fulfil the oath are often some of the most formidable warriors in the Adepta Sororitas and are treated with the utmost posthumous respect. The oath is fulfilled only when the Sister dies, often in glorious battle. The oath varies according to whatever sin the sister must atone. This penance could be killing known heretics, service to a Witch-Finder, or defending a relic of the Ministorum from alien raiders. Whether the sister dies quickly or after years of service is irrelevant, only that the oath is fulfilled.
+The Adepta Sororitas are known to be some of the most ardent followers of the Imperial Creed. Their faith in the God-Emperor and their willingness to smite the foes of the Imperium is legendary. Over time, however, the vile foes of An oath of penance sets the Sororitas on a journey that is revered by the Sisterhood even though the Repentia are set apart. As a penitent, only a few Sororitas ever interact with a Repentia outside of battle once she has taken an oath. While separated from their sisters, the Repentia hold a special place of honour. Repentia face their inner daemons alone rather than risk others of the Order. Those that fulfil the oath are often some of the most formidable warriors in the Adepta Sororitas and are treated with the utmost posthumous respect.
+
+The oath is fulfilled only when the Sister dies, often in glorious battle. The oath varies according to whatever sin the sister must atone. This penance could be killing known heretics, service to a Witch-Finder, or defending a relic of the Ministorum from alien raiders. Whether the sister dies quickly or after years of service is irrelevant, only that the oath is fulfilled.
 
 Sisters Repentia are fanatical warrior women who show no fear in battle and no remorse to those who blaspheme against the Golden Throne. Their single-minded devotion to the God-Emperor gives them protection against the heretics they have been sent to destroy. Only when a Sororitas sister feels she has something to atone for will she take an oath of penance. A martially minded Inquisitor may find the unbreakable faith of these sisters a welcome addition to his retinue.
 

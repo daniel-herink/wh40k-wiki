@@ -3,7 +3,7 @@ title: "Commodore Teodor Naremmus"
 slug: commodore-teodor-naremmus
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -47,7 +47,9 @@ _Source: RT Hostile Acquisitions, p. 92_
 
 –Vice Admiral Jarrion Kast, Battlegroup Commander
 
-A fine figure of an officer, Naremmus is a powerfullybuilt man in his late sixties, appearing to be in his midthirties due to extensive rejuvenat treatments. A decorated officer, Naremmus spent much of his career serving in the Margin Crusade—a period of which he refuses to speak— before being reassigned to Battlefleet Calixis shortly after his promotion to Lieutenant-Commander. His accumulated honours gave him his choice of posting upon his return to the Calixis Sector, and he soon found himself serving as executive officer to then-Commodore Kast, who was at the time the commander of Patrol Group 686. His career since that time has been no less successful, resulting in promotions to Commander, Captain, and then Commodore within the patrol group, eventually ending up in command of the group after Commodore Kast was promoted to the Admiralty.
+A fine figure of an officer, Naremmus is a powerfullybuilt man in his late sixties, appearing to be in his midthirties due to extensive rejuvenat treatments. A decorated officer, Naremmus spent much of his career serving in the Margin Crusade—a period of which he refuses to speak— before being reassigned to Battlefleet Calixis shortly after his promotion to Lieutenant-Commander.
+
+His accumulated honours gave him his choice of posting upon his return to the Calixis Sector, and he soon found himself serving as executive officer to then-Commodore Kast, who was at the time the commander of Patrol Group 686. His career since that time has been no less successful, resulting in promotions to Commander, Captain, and then Commodore within the patrol group, eventually ending up in command of the group after Commodore Kast was promoted to the Admiralty.
 
 Naremmus’s career is regarded by many of his superiors to be extremely promising, and the man is favourably compared to many of the sector’s finest military heroes. However, many regard him as a threat and as ruthless as high society politics are, Naremmus’s career may be cut short before it reaches its peak.
 

@@ -3,7 +3,7 @@ title: "Endurance"
 slug: endurance-motivation
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [rt]
 tags: [origin-path, motivation, line-rt]
 sources:
@@ -20,7 +20,9 @@ Origin Path stage: [Motivation](motivation.md)
 
 ## Background
 
-You seek to endure and, in enduring, grow stronger. You welcome opposition, risk, setbacks, injury, and pain as old friends—for these trials are but a stairway by which you will climb to greater heights. Endure, and you shall be made mighty in the God-Emperor’s eyes, and a power of the Imperium. The virtuous welcome the storm, the Imperial Creed teaches, for its fury guides humanity upon the path to strength in body and soul. Just as a mighty tree sheds its weakest limbs before the tearing winds, and stands the greater for it, so too is humanity made sturdy by struggle and want. Others would put it more simply: the weak die and only the strong remain, and you choose to be the latter.
+You seek to endure and, in enduring, grow stronger. You welcome opposition, risk, setbacks, injury, and pain as old friends—for these trials are but a stairway by which you will climb to greater heights. Endure, and you shall be made mighty in the God-Emperor’s eyes, and a power of the Imperium.
+
+The virtuous welcome the storm, the Imperial Creed teaches, for its fury guides humanity upon the path to strength in body and soul. Just as a mighty tree sheds its weakest limbs before the tearing winds, and stands the greater for it, so too is humanity made sturdy by struggle and want. Others would put it more simply: the weak die and only the strong remain, and you choose to be the latter.
 
 _Source: RT Core Rulebook, p. 30_
 

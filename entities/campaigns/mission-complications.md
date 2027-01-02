@@ -3,7 +3,7 @@ title: "Mission Complications"
 slug: mission-complications
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, campaigns, gm, line-dw]
 sources:
@@ -28,7 +28,9 @@ sources:
 
 ## Hadex Complications
 
-The Deathwatch presence at Watch Fortress Erioch has faced and bested many foes, from Ork Warbosses and warbands of Chaos Space Marines, to the worst monstrosities vomited forth from the Tyranid Hive Fleets. Yet the malign will of the Hadex Anomaly cannot be brought to battle, much less slain. Like a festering sore on the galaxy itself, the Anomaly’s red glow blights the orderly workings of space and time with unnatural foulness. The orders of the Watch-Commander say that the conditions imposed by the Hadex Anomaly are a hazard to be circumvented, like the native conditions of a Death World, but this belies the number of Deathwatch operations gone awry under its baleful gaze. In 659.M40, a scant handful of years after the Anomaly’s opening, an Enslaver Plague swept unopposed through the hives of Gemre, because the Kill-team sent to purge the initial outbreak arrived in the wrong system, their Navigator driven mad by the crimson glare he saw even in the warp. The punitive measures resorted to in the aftermath of the infestation mean that Gemre is no longer present in the charts or records of the Imperium, but the Deathwatch has not forgotten this first failure. It was not to be the last.
+The Deathwatch presence at Watch Fortress Erioch has faced and bested many foes, from Ork Warbosses and warbands of Chaos Space Marines, to the worst monstrosities vomited forth from the Tyranid Hive Fleets. Yet the malign will of the Hadex Anomaly cannot be brought to battle, much less slain. Like a festering sore on the galaxy itself, the Anomaly’s red glow blights the orderly workings of space and time with unnatural foulness. The orders of the Watch-Commander say that the conditions imposed by the Hadex Anomaly are a hazard to be circumvented, like the native conditions of a Death World, but this belies the number of Deathwatch operations gone awry under its baleful gaze.
+
+In 659.M40, a scant handful of years after the Anomaly’s opening, an Enslaver Plague swept unopposed through the hives of Gemre, because the Kill-team sent to purge the initial outbreak arrived in the wrong system, their Navigator driven mad by the crimson glare he saw even in the warp. The punitive measures resorted to in the aftermath of the infestation mean that Gemre is no longer present in the charts or records of the Imperium, but the Deathwatch has not forgotten this first failure. It was not to be the last.
 
 ### Using Hadex Complications
 
@@ -112,7 +114,9 @@ _Source: DW The Jericho Reach, p. 54–55_
 
 ## Canis Salient Complications
 
-Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war and the general maxim that no plan survives contact with the enemy, and they also force the PCs to think on their feet as the nature of their mission changes around them and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch rulebook. Presented here are a selection of complications specific to the Canis Salient, which might befall the player characters when operating within the region and opposing the Tau and their alien allies. GMs should feel free to use them as he sees fit, either adding them to his own missions, any of the missions in this chapter or simply taking elements from them to further develop his adventures.
+Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war and the general maxim that no plan survives contact with the enemy, and they also force the PCs to think on their feet as the nature of their mission changes around them and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch rulebook.
+
+Presented here are a selection of complications specific to the Canis Salient, which might befall the player characters when operating within the region and opposing the Tau and their alien allies. GMs should feel free to use them as he sees fit, either adding them to his own missions, any of the missions in this chapter or simply taking elements from them to further develop his adventures.
 
 **Table 2–3: Canis Salient Complications**
 
@@ -173,7 +177,9 @@ _Source: DW The Jericho Reach, p. 108–109_
 
 ## Orpheus Salient Complications
 
-Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war and the general maxim that no plan survives contact with the enemy. They also force the PCs to think on their feet as the nature of their mission changes around them, and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch rulebook. Presented here are a selection of complications specific to the Orpheus Salient, focussed on the massive impact the presence of Hive Fleet Dagon has upon the forces and operations of the Imperium within the region. GMs should feel free to use this as he sees fit, either adding them to his own missions, any of the missions in this chapter or simply taking elements from them to further develop his adventures.
+Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war and the general maxim that no plan survives contact with the enemy. They also force the PCs to think on their feet as the nature of their mission changes around them, and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch rulebook.
+
+Presented here are a selection of complications specific to the Orpheus Salient, focussed on the massive impact the presence of Hive Fleet Dagon has upon the forces and operations of the Imperium within the region. GMs should feel free to use this as he sees fit, either adding them to his own missions, any of the missions in this chapter or simply taking elements from them to further develop his adventures.
 
 **Table 3–2: Orpheus Salient Complications**
 
@@ -236,7 +242,9 @@ _Source: DW The Jericho Reach, p. 166–168_
 
 ## Outer Reach Complications
 
-Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war, and to observe the general maxim that no plan survives contact with the enemy. They also force the PCs to think on their feet as the nature of their mission changes around them and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch Core Rulebook. Presented here are a selection of Outer Reach-specific complications, focused on the Necron threat and the presence of the Dark Pattern. These are the major perils of the Outer Reach, but there are also other dangers, such as ancient alien civilisations, celestial phenomena, and xenos pirates, all of which can be equally deadly for Kill-teams trekking across its dark solar wilderness. A GM should feel free to use [Table 1–4](#outer-reach-complications): Outer Reach Complications as he sees fit, either adding its results to his own missions, adding them to any of the missions in this chapter, or simply taking elements from them to further develop his adventures.
+Complications are a way for the GM to alter the nature of a mission, potentially change its objectives and add further challenges for the PCs. They offer a chance for the GM to represent the fog of war, and to observe the general maxim that no plan survives contact with the enemy. They also force the PCs to think on their feet as the nature of their mission changes around them and they must adapt and survive if they are to be successful. More details on Complications and their uses can be found on page 231 of the Deathwatch Core Rulebook.
+
+Presented here are a selection of Outer Reach-specific complications, focused on the Necron threat and the presence of the Dark Pattern. These are the major perils of the Outer Reach, but there are also other dangers, such as ancient alien civilisations, celestial phenomena, and xenos pirates, all of which can be equally deadly for Kill-teams trekking across its dark solar wilderness. A GM should feel free to use [Table 1–4](#outer-reach-complications): Outer Reach Complications as he sees fit, either adding its results to his own missions, adding them to any of the missions in this chapter, or simply taking elements from them to further develop his adventures.
 
 **Table 1–4: Outer Reach Complications**
 

@@ -3,7 +3,7 @@ title: "Awareness"
 slug: awareness-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -56,7 +56,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 226_
 
 ## Rogue Trader
 
-Awareness encompasses the Explorer’s subconscious ability to react to things his conscious mind may not perceive. He can use this Skill to notice threats—such as ambushes, traps, or cleverly hidden objects—or slight changes in the environment—such as a faint vibration in the deck plating or the smell of the air recyclers. When using Awareness against an opponent, the test is always Opposed. This use includes noticing ambushes, spotting traps, and other things involving another’s actions. However, noticing environmental factors is a Standard Test. This use includes perceiving trace scents, motion, or similar things.
+Awareness encompasses the Explorer’s subconscious ability to react to things his conscious mind may not perceive. He can use this Skill to notice threats—such as ambushes, traps, or cleverly hidden objects—or slight changes in the environment—such as a faint vibration in the deck plating or the smell of the air recyclers.
+
+When using Awareness against an opponent, the test is always Opposed. This use includes noticing ambushes, spotting traps, and other things involving another’s actions. However, noticing environmental factors is a Standard Test. This use includes perceiving trace scents, motion, or similar things.
 
 _Source: RT Core Rulebook, p. 78_
 
@@ -70,7 +72,11 @@ _Source: DW Core Rulebook, p. 96_
 
 Awareness is a character’s ability to understand and be aware of his surroundings and is vital to all characters who wish to see danger coming. A character skilled in Awareness is able to notice small details, sounds or smells before others and interpret what they might be and where they might be coming from. Awareness is most often used when trying to spot hidden foes or ambushes, though it can also be used to find hidden objects.
 
-In general, Awareness is used when trying to spot items or individuals that are either hidden or difficult to notice. Scrutiny is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden utilises Awareness, telling when someone lies requires Scrutiny (page 108). When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed Test (see page 91). Awareness opposes and is opposed by Stealth. The GM may call players to use the Awareness Skill when:
+In general, Awareness is used when trying to spot items or individuals that are either hidden or difficult to notice. Scrutiny is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden utilises Awareness, telling when someone lies requires Scrutiny (page 108).
+
+When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed Test (see page 91). Awareness opposes and is opposed by Stealth.
+
+The GM may call players to use the Awareness Skill when:
 
 - They are walking into an ambush or being spied upon by a hidden foe.
 - They want to search an area for clues or find a hidden item.
@@ -95,7 +101,13 @@ _Source: BC Core Rulebook, p. 96–97_
 
 ## Only War
 
-Awareness is a character’s ability to understand and be aware of his surroundings, and is vital to all characters who wish to see danger coming. A character Skilled in Awareness is able to notice small details, sounds, or smells before others and interpret what they might be and where they might be coming from. Awareness is most often used when trying to spot hidden foes or ambushes, though it can also be used to find hidden objects. In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, telling when someone is lying would be Scrutiny (see page 132). When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed Test (see page 31). Awareness opposes and is opposed by Stealth. The GM can call a player to use the Awareness Skill when:
+Awareness is a character’s ability to understand and be aware of his surroundings, and is vital to all characters who wish to see danger coming. A character Skilled in Awareness is able to notice small details, sounds, or smells before others and interpret what they might be and where they might be coming from. Awareness is most often used when trying to spot hidden foes or ambushes, though it can also be used to find hidden objects.
+
+In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, telling when someone is lying would be Scrutiny (see page 132).
+
+When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed Test (see page 31). Awareness opposes and is opposed by Stealth.
+
+The GM can call a player to use the Awareness Skill when:
 
 - He is walking into an ambush or being spied upon by a hidden foe.
 - He wants to search an area for clues or find a hidden item.
@@ -121,7 +133,13 @@ _Source: OW Core Rulebook, p. 119_
 
 ## Dark Heresy (2nd ed.)
 
-Awareness represents the character’s general awareness of his surroundings and the ability to notice inconsistencies that others might dismiss. It encompasses a basic alertness to any changes that might be detected by the senses, including visual cues, sounds, odours, and even air pressure. A highly-trained observer is just as capable of noticing and identifying the presence of a new factor as they are the absence of a common one. Threats to the Mankind can lurk in the shadows of any location, and often the subtlest of cues can reveal far deeper meanings. In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny (see page 114) is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, determining whether someone is lying or being deceitful would be Scrutiny. When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed test (see page 24). Awareness opposes and is opposed by Stealth. The GM can call on a player to use the Awareness skill when:
+Awareness represents the character’s general awareness of his surroundings and the ability to notice inconsistencies that others might dismiss. It encompasses a basic alertness to any changes that might be detected by the senses, including visual cues, sounds, odours, and even air pressure. A highly-trained observer is just as capable of noticing and identifying the presence of a new factor as they are the absence of a common one. Threats to the Mankind can lurk in the shadows of any location, and often the subtlest of cues can reveal far deeper meanings.
+
+In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny (see page 114) is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, determining whether someone is lying or being deceitful would be Scrutiny.
+
+When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed test (see page 24). Awareness opposes and is opposed by Stealth.
+
+The GM can call on a player to use the Awareness skill when:
 
 - He is walking into an ambush or being spied upon by a hidden foe.
 - He wants to search an area for clues or find a hidden item.

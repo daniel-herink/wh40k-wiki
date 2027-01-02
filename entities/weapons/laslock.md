@@ -3,7 +3,7 @@ title: "Laslock"
 slug: laslock
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -57,6 +57,10 @@ _Source: RT The Fringe is Yours, p. 127 (fan)_
 
 ## Category notes
 
-**Las Weapons** (OW Core Rulebook, p. 176): Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
+**Las Weapons** (OW Core Rulebook, p. 176): Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent.
 
-**Las Weapons** (DH2 Core Rulebook, p. 154): Las weapons are perhaps as common across the Imperium as humanity itself. They are reliable, cheap to manufacture, and easy to maintain. Forges and factories across the galaxy generate untold billions each year to supply the massive armies of the Imperial Guard, with millions of the weapons making their way to criminal cartels, hive cults, and other sordid organisations as well. Each shot emits short, sharp pulses of laser energy from high-storage, fast-discharge capacitors, with a flash of light and a distinctive snap like the cracking of a whip. Las Weapon Variable Setting: The standard las weapon has a variable setting option, allowing it to fire higher-powered bursts. It may be set to overcharge mode, dealing +1 damage, but using two shots worth of ammunition per shot fired. Further, the weapon may be set to overload mode, dealing +2 damage and gaining +2 penetration. In this case, it uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.
+In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
+
+**Las Weapons** (DH2 Core Rulebook, p. 154): Las weapons are perhaps as common across the Imperium as humanity itself. They are reliable, cheap to manufacture, and easy to maintain. Forges and factories across the galaxy generate untold billions each year to supply the massive armies of the Imperial Guard, with millions of the weapons making their way to criminal cartels, hive cults, and other sordid organisations as well. Each shot emits short, sharp pulses of laser energy from high-storage, fast-discharge capacitors, with a flash of light and a distinctive snap like the cracking of a whip.
+
+Las Weapon Variable Setting: The standard las weapon has a variable setting option, allowing it to fire higher-powered bursts. It may be set to overcharge mode, dealing +1 damage, but using two shots worth of ammunition per shot fired. Further, the weapon may be set to overload mode, dealing +2 damage and gaining +2 penetration. In this case, it uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.

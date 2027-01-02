@@ -3,7 +3,7 @@ title: "Ork Meganob"
 slug: ork-meganob
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, ow]
 tags: [creature, orks, line-dw, line-ow]
 sources:
@@ -59,7 +59,9 @@ _Source: DW Mark of the Xenos, p. 63_
 
 ### Description
 
-Ork culture is a seething morass of violence where the strong constantly assert their position over upstart, ambitious young orks. Only the largest, toughest, and most aggressive Orks rise to leadership amongst the greenskins. This makeshift “nobility” results in a class of ork known as “Nobz” in their guttural language. Nobz lead by example, fighting where the fighting is thickest and “encouraging” any recalcitrant Orks or Grots with cuffs and blows to get them into the battle. In many warbands, Nobz gain a favoured status for collecting loot or special wargear from the Meks, such as mega-armour. Such mega-armoured Nobz (known as Meganobz) often form an elite bodyguard for an Ork Warboss and accompany him into the heart of any fight with savage enthusiasm.
+Ork culture is a seething morass of violence where the strong constantly assert their position over upstart, ambitious young orks. Only the largest, toughest, and most aggressive Orks rise to leadership amongst the greenskins. This makeshift “nobility” results in a class of ork known as “Nobz” in their guttural language. Nobz lead by example, fighting where the fighting is thickest and “encouraging” any recalcitrant Orks or Grots with cuffs and blows to get them into the battle.
+
+In many warbands, Nobz gain a favoured status for collecting loot or special wargear from the Meks, such as mega-armour. Such mega-armoured Nobz (known as Meganobz) often form an elite bodyguard for an Ork Warboss and accompany him into the heart of any fight with savage enthusiasm.
 
 _Source: DW Mark of the Xenos, p. 63_
 
@@ -104,7 +106,9 @@ _Source: OW Final Testament, p. 142_
 
 ### Description
 
-In Ork kultur, might makes right, and the strong take what they want. However, the Greenskins do employ a limited economy, in which the only accepted currencies are “teef ” and brute violence. These are the actual teeth of Orks, and since Orks continue to grow teeth for their entire lives, losing a few here and there is, at most, a painful inconvenience. Of course, the best way to acquire more teef is by knocking them out of another Ork’s skull. In the end, this means that the biggest and strongest Orks often end up with the most teef anyway, leaving the whole system as little more than another reason for Orks to pick fights. The result of this system is that the best equipment and prized loot ends up in the hands of the huge Nobz who lord over the Boyz, as they are the biggest and strongest Orks aside from the warband’s leader. One such prize is mega-armour, which, aside from Bosses and the Mekaniaks who construct it, is only available to the toughest, most skilled Nobz. Meganobz represent the best of the best, and are often selected to accompany the Boss into battle. Mega-armour represents the pinnacle of Mekaniak expertise. Massive suits of thick armour plating that provide defence to rival even the power armour of the Adeptus Astartes, mega-armour is so heavy that even the biggest, toughest Orks cannot bear the load unaided. Crude servo-actuators and pistons propel megaarmour, fed by an unstable power plant that belches smoke. This contraption not only allows the wearer to move, but enhances an Ork’s already impressive strength to truly gratuitous levels.
+In Ork kultur, might makes right, and the strong take what they want. However, the Greenskins do employ a limited economy, in which the only accepted currencies are “teef ” and brute violence. These are the actual teeth of Orks, and since Orks continue to grow teeth for their entire lives, losing a few here and there is, at most, a painful inconvenience. Of course, the best way to acquire more teef is by knocking them out of another Ork’s skull. In the end, this means that the biggest and strongest Orks often end up with the most teef anyway, leaving the whole system as little more than another reason for Orks to pick fights. The result of this system is that the best equipment and prized loot ends up in the hands of the huge Nobz who lord over the Boyz, as they are the biggest and strongest Orks aside from the warband’s leader. One such prize is mega-armour, which, aside from Bosses and the Mekaniaks who construct it, is only available to the toughest, most skilled Nobz. Meganobz represent the best of the best, and are often selected to accompany the Boss into battle.
+
+Mega-armour represents the pinnacle of Mekaniak expertise. Massive suits of thick armour plating that provide defence to rival even the power armour of the Adeptus Astartes, mega-armour is so heavy that even the biggest, toughest Orks cannot bear the load unaided. Crude servo-actuators and pistons propel megaarmour, fed by an unstable power plant that belches smoke. This contraption not only allows the wearer to move, but enhances an Ork’s already impressive strength to truly gratuitous levels.
 
 _Source: OW Final Testament, p. 142_
 

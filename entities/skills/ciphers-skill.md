@@ -3,7 +3,7 @@ title: "Ciphers"
 slug: ciphers-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -44,7 +44,9 @@ _Source: DH1 Core Rulebook, p. 100_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Acolyte, Occult, Secret Society, Underworld and War Cant. Ciphers is the ability to communicate in a specific code, a language developed by a group to conceal the contents of their conversations. Many Inquisitors develop their own Ciphers to communicate their instructions to their Acolytes, while also giving a vital tool for use between their servants while on missions. Whilst the Skill Groups for this Skill are quite broad, you can make them more specific, effectively creating sub-groups for each sub-skill. When using the Ciphers skill to discern or translate the meaning of the code of which you do not actually know, but is within a Skill Group for which you are trained, you may Test Ciphers normally, but at a –20 penalty.
+Skill Group: Acolyte, Occult, Secret Society, Underworld and War Cant.
+
+Ciphers is the ability to communicate in a specific code, a language developed by a group to conceal the contents of their conversations. Many Inquisitors develop their own Ciphers to communicate their instructions to their Acolytes, while also giving a vital tool for use between their servants while on missions. Whilst the Skill Groups for this Skill are quite broad, you can make them more specific, effectively creating sub-groups for each sub-skill. When using the Ciphers skill to discern or translate the meaning of the code of which you do not actually know, but is within a Skill Group for which you are trained, you may Test Ciphers normally, but at a –20 penalty.
 
 #### Countermeasures
 
@@ -58,7 +60,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 228_
 
 ### Ciphers (Throne Agent) (DH1)
 
-Used to communicate a private and pre-arranged code between given agents of the Inquisition. Note that these codes are unique to specific Ordos within the Inquisition. Note: This Skill Group simply replaces and updates Ciphers (Acolyte).
+Used to communicate a private and pre-arranged code between given agents of the Inquisition. Note that these codes are unique to specific Ordos within the Inquisition.
+
+Note: This Skill Group simply replaces and updates Ciphers (Acolyte).
 
 _Source: DH1 Ascension, p. 104_
 

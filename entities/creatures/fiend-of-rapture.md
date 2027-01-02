@@ -3,7 +3,7 @@ title: "Fiend of Rapture"
 slug: fiend-of-rapture
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, daemons-of-slaanesh, line-dh1]
 sources:
@@ -46,7 +46,9 @@ _Includes Strength Bonus._
 
 **Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests and constantly hear a crooning purr and smell scents of cloying putrefaction overlaid with a deep and heady musk.
 
-**Soporific Musk:** Fiends of Rapture are surrounded by a shifting, many-hued cloud of scent. The cloud imposes a –10 to ranged attacks against the fiend. Additionally, any living creatures without sealed breathing apparatus within 10 meters of the fiend must pass a Challenging (+0) Willpower Test each Round, which, if failed, limits them to only a Half Action that Round. If the roll is failed by four or more degrees, they may do nothing but stumble toward the beast, smiling inanely. The effects of Soporific Musk are ignored by those who are immune to mind altering effects or who have no fleshy body to tempt.
+**Soporific Musk:** Fiends of Rapture are surrounded by a shifting, many-hued cloud of scent. The cloud imposes a –10 to ranged attacks against the fiend. Additionally, any living creatures without sealed breathing apparatus within 10 meters of the fiend must pass a Challenging (+0) Willpower Test each Round, which, if failed, limits them to only a Half Action that Round. If the roll is failed by four or more degrees, they may do nothing but stumble toward the beast, smiling inanely.
+
+The effects of Soporific Musk are ignored by those who are immune to mind altering effects or who have no fleshy body to tempt.
 
 _Source: DH1 Disciples of the Dark Gods, p. 137_
 

@@ -3,7 +3,7 @@ title: "Dodge"
 slug: dodge-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -69,7 +69,9 @@ _Source: DW Core Rulebook, p. 99_
 
 ## Black Crusade
 
-Dodge is the ability to avoid blows in melee, duck incoming fire or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge Skill to dodge either melee attacks or ranged attacks. Dodging attacks is a made in response to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each Degree of Success a character achieves on his Dodge Test discounts one hit from the attack. Any excess hits not discounted by dodging are then applied to the character as normal. The GM may call on a player to use the Dodge Skill when:
+Dodge is the ability to avoid blows in melee, duck incoming fire or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger.
+
+A character can use his Dodge Skill to dodge either melee attacks or ranged attacks. Dodging attacks is a made in response to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each Degree of Success a character achieves on his Dodge Test discounts one hit from the attack. Any excess hits not discounted by dodging are then applied to the character as normal. The GM may call on a player to use the Dodge Skill when:
 
 - They are attacked in melee.
 - They are attacked with a ranged weapon.
@@ -91,7 +93,9 @@ _Source: BC Core Rulebook, p. 100–101_
 
 ## Only War
 
-Dodge is the ability to avoid blows in melee, dodge away from incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge Skill to dodge either melee attacks or ranged attacks. Dodging attacks is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each Degree of Success a character achieves on his Dodge Test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.. The GM can call a player to use the Dodge Skill when:
+Dodge is the ability to avoid blows in melee, dodge away from incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger.
+
+A character can use his Dodge Skill to dodge either melee attacks or ranged attacks. Dodging attacks is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each Degree of Success a character achieves on his Dodge Test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.. The GM can call a player to use the Dodge Skill when:
 
 - He is attacked in melee.
 - He is attacked with a ranged weapon.
@@ -113,7 +117,9 @@ _Source: OW Core Rulebook, p. 122_
 
 ## Dark Heresy (2nd ed.)
 
-Dodge is the ability to avoid blows in melee, elude incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge skill to evade either melee attacks or ranged attacks. Dodging an attack is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each degree of success a character achieves on his Dodge test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.
+Dodge is the ability to avoid blows in melee, elude incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger.
+
+A character can use his Dodge skill to evade either melee attacks or ranged attacks. Dodging an attack is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each degree of success a character achieves on his Dodge test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.
 
 The GM can call on a player to use the Dodge skill when:
 

@@ -3,7 +3,7 @@ title: "Elysian Drop Trooper"
 slug: elysian-drop-trooper
 type: background-package
 created: 2026-12-24
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, fan-made, line-dh1]
 sources:
@@ -38,7 +38,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 –Colonel Johanna van Meer, Elysian 13th “Helldivers” Drop Troops
 
-Elysia is a civilised world in the wilderness, existing at the edge of a colonised spur of territory within the Segmentum Solar. Surrounded by untamed worlds, barren moons, and a variety of gas clouds and asteroid fields, the region is a haven for pirates and renegades, who must constantly be kept in check to prevent lawlessness from overrunning the system. Much of the Elysian planetary defence force is thus required to serve the dual role of defending their home world and suppressing pirate activity in the surrounding area. Due to this necessity, Elysian soldiers are well-versed in ship-to-ship boarding actions and similar strategies, rapid strikes in concert with orbital and aerial support being the only effective way of combating elusive enemies, such as those the Elysians routinely face. As a result of this, Imperial Guard regiments raised from Elysia are regarded as somewhat unorthodox. Conventional infantry, armour, and artillery formations are rare, with the bulk of Elysians becoming the famed Drop Troops. Rare within the Imperial Guard as a whole, Drop Infantry regiments are a potent strategic asset which many Generals are eager to obtain, and Elysia produces a considerable quantity of such regiments, whose skills are employed across the galaxy.
+Elysia is a civilised world in the wilderness, existing at the edge of a colonised spur of territory within the Segmentum Solar. Surrounded by untamed worlds, barren moons, and a variety of gas clouds and asteroid fields, the region is a haven for pirates and renegades, who must constantly be kept in check to prevent lawlessness from overrunning the system. Much of the Elysian planetary defence force is thus required to serve the dual role of defending their home world and suppressing pirate activity in the surrounding area. Due to this necessity, Elysian soldiers are well-versed in ship-to-ship boarding actions and similar strategies, rapid strikes in concert with orbital and aerial support being the only effective way of combating elusive enemies, such as those the Elysians routinely face.
+
+As a result of this, Imperial Guard regiments raised from Elysia are regarded as somewhat unorthodox. Conventional infantry, armour, and artillery formations are rare, with the bulk of Elysians becoming the famed Drop Troops. Rare within the Imperial Guard as a whole, Drop Infantry regiments are a potent strategic asset which many Generals are eager to obtain, and Elysia produces a considerable quantity of such regiments, whose skills are employed across the galaxy.
 
 Each Elysian must spend a single tour of duty within the forces guarding Elysia itself before they will be considered for service within the Imperial Guard. After this time, with each soldier becoming veterans of a dozen or more battles, potential recruits are drilled for months in the art of airborne assault by grav-chute and aircraft, working to perfect those skills before being deployed to a warzone on a distant world. Little compares to the aweinspiring sight of an entire regiment of Elysian Drop Troops, thousands of soldiers strong, dropping by grav-chute and rappelling from Valkyrie Assault Carriers, supported by similarly air-mobile Sentinel walkers and Tauros scout vehicles.
 

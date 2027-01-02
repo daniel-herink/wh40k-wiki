@@ -3,7 +3,7 @@ title: "Airbursting Fragmentation Projector (Tau Battlesuit)"
 slug: airbursting-fragmentation-projector-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:

@@ -3,7 +3,7 @@ title: "Rival"
 slug: rival
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -41,7 +41,9 @@ sources:
 
 ### Dark Heresy (1st ed.), Rogue Trader – Core Rulebook, Deathwatch
 
-Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
+Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question.
+
+The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
 
 _Source: DH1 Ascension, p. 114_
 

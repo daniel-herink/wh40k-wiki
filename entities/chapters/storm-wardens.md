@@ -3,7 +3,7 @@ title: "Storm Wardens"
 slug: storm-wardens
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -20,17 +20,33 @@ sources:
 
 ## Characters of the Chapter
 
-Storm Wardens value strength at arms and have battled for centuries against some of the most dangerous denizens beyond the Imperium’s borders. A Storm Wardens Space Marine gains the following benefits: +5 Strength, +2 Wounds, and the Thunder’s Call Solo Mode Ability (see page 218).
+Storm Wardens value strength at arms and have battled for centuries against some of the most dangerous denizens beyond the Imperium’s borders.
+
+A Storm Wardens Space Marine gains the following benefits: +5 Strength, +2 Wounds, and the Thunder’s Call Solo Mode Ability (see page 218).
 
 **Starting Gear:** A Storm Wardens Space Marine may replace his combat knife with a Sacris claymore (see page 170).
 
 ## Demeanour: Aspire to Glory
 
-Aspire to Glory is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) that is part of the beliefs and traditions of the Storm Wardens Chapter. While fierce upon the field of battle, Storm Wardens are no less committed to the tenets of personal honour and obligation. Generally considered clannish and aloof even by other Space Marines, Storm Wardens prefer to remain distant from the Imperium at large. A Storm Warden is slow to make friends, but esteems and protects those who persevere to become companions. Amongst the Storm Wardens, one’s word is his bond, and honour is paramount. The night before battle is often spent in meticulous planning of tactics and strategy, sharing quiet camaraderie amongst their fellow warriors. Many of the most senior Battle-Brothers engage in ritualised duals, the victors gaining a coveted place in the vanguard. Most Storm Wardens enjoy debate and crafting points to support their arguments, although some outsiders see these tendencies as quarrelsome or insubordinate. However, once a course of action has been agreed upon, a Storm Warden will set aside any dispute and carry it out. Perhaps because of their fondness for debate or their own turbulent history, Storm Wardens have an interest in mysteries and engimas. This curiosity has led more than a few Battle-Brothers to volunteer for the Deathwatch. When battle begins, Storm Wardens fight with keen fervour, often seeking out an enemy champion or commander to test his skills against.
+Aspire to Glory is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) that is part of the beliefs and traditions of the Storm Wardens Chapter.
+
+While fierce upon the field of battle, Storm Wardens are no less committed to the tenets of personal honour and obligation. Generally considered clannish and aloof even by other Space Marines, Storm Wardens prefer to remain distant from the Imperium at large. A Storm Warden is slow to make friends, but esteems and protects those who persevere to become companions.
+
+Amongst the Storm Wardens, one’s word is his bond, and honour is paramount. The night before battle is often spent in meticulous planning of tactics and strategy, sharing quiet camaraderie amongst their fellow warriors. Many of the most senior Battle-Brothers engage in ritualised duals, the victors gaining a coveted place in the vanguard.
+
+Most Storm Wardens enjoy debate and crafting points to support their arguments, although some outsiders see these tendencies as quarrelsome or insubordinate. However, once a course of action has been agreed upon, a Storm Warden will set aside any dispute and carry it out. Perhaps because of their fondness for debate or their own turbulent history, Storm Wardens have an interest in mysteries and engimas. This curiosity has led more than a few Battle-Brothers to volunteer for the Deathwatch.
+
+When battle begins, Storm Wardens fight with keen fervour, often seeking out an enemy champion or commander to test his skills against.
 
 ## Combat Doctrine
 
-The traditions of the Chapter mirror those of the tribes of Sacris, with a strong emphasis on close combat, testing themselves against the strongest of foes upon the field of battle. Like most Codex Chapters, the Storm Wardens perform well at all forms of combat, but there is one strategy they have refined with devastating effect. Using heavy armour, their assaults feature numerous Predator tanks and Land Raiders. The enemy is subjected to a savage but brief bombardment, either from a Strike Cruiser in close orbit or a Thunderhawk gunship strafe. This pins the enemy in place for an armoured assault by the Chapter’s Predators and Land Raiders, supported by Rhinos and Razorbacks carrying Tactical and Sternguard squads into the thick of battle. It is this armoured assault which has its roots in the Chapter’s recruiting world of Sacris. Many Storm Wardens use their armoured vehicles as a steed to carry them into the thick of the battle, where they may launch savage assaults against the enemy and fight by the tenets of the Way of Honour. Their preference for fighting in tandem with the heavy firepower and mobility of their armoured units has led to many stunning tactical feats, and also evens the balance so they may fight their enemy face-to-face on even and honourable terms. It is no surprise, therefore, that the Chapter currently counts a high number of Techmarines amongst its number, and there has been some speculation that the Storm Wardens have a closer relationship with the Adeptus Mechanicus than other Space Marine Chapters.
+The traditions of the Chapter mirror those of the tribes of Sacris, with a strong emphasis on close combat, testing themselves against the strongest of foes upon the field of battle.
+
+Like most Codex Chapters, the Storm Wardens perform well at all forms of combat, but there is one strategy they have refined with devastating effect. Using heavy armour, their assaults feature numerous Predator tanks and Land Raiders. The enemy is subjected to a savage but brief bombardment, either from a Strike Cruiser in close orbit or a Thunderhawk gunship strafe. This pins the enemy in place for an armoured assault by the Chapter’s Predators and Land Raiders, supported by Rhinos and Razorbacks carrying Tactical and Sternguard squads into the thick of battle.
+
+It is this armoured assault which has its roots in the Chapter’s recruiting world of Sacris. Many Storm Wardens use their armoured vehicles as a steed to carry them into the thick of the battle, where they may launch savage assaults against the enemy and fight by the tenets of the Way of Honour. Their preference for fighting in tandem with the heavy firepower and mobility of their armoured units has led to many stunning tactical feats, and also evens the balance so they may fight their enemy face-to-face on even and honourable terms.
+
+It is no surprise, therefore, that the Chapter currently counts a high number of Techmarines amongst its number, and there has been some speculation that the Storm Wardens have a closer relationship with the Adeptus Mechanicus than other Space Marine Chapters.
 
 ## Pasts
 
@@ -74,7 +90,9 @@ _Source: DW Honour the Chapter, p. 26_
 
 How Oaths work is described under [Oath-Taking](../rules/missions.md#oath-taking-dw).
 
-This Oath may be selected by a Kill-team which has selected a Battle-Brother of the Storm Warden Chapter to be their leader. Oath-taking is described on page 228 of the DEATHWATCH Core Rulebook. Sworn upon a rough-hewn altar of vitrified sand taken from the shores of one of Sacris’ storm-wracked seas, the Storm Wardens regard this oath as an acceptance of the end that they may face in honourable combat, and with that acceptance, free themselves of the burdens of doubt or self-preservation.
+This Oath may be selected by a Kill-team which has selected a Battle-Brother of the Storm Warden Chapter to be their leader. Oath-taking is described on page 228 of the DEATHWATCH Core Rulebook.
+
+Sworn upon a rough-hewn altar of vitrified sand taken from the shores of one of Sacris’ storm-wracked seas, the Storm Wardens regard this oath as an acceptance of the end that they may face in honourable combat, and with that acceptance, free themselves of the burdens of doubt or self-preservation.
 
 **Prerequisite:** Any Battle-Brother of the Storm Wardens Chapter
 

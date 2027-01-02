@@ -3,7 +3,7 @@ title: "Shadowed Stalker"
 slug: shadowed-stalker
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -44,7 +44,9 @@ _Source: RT Stars of Inequity, p. 38_
 
 ## Description
 
-The most dangerous xenos beasts are not always the largest or most physically imposing. Many Rogue Traders have found that clever or stealthy predators can ruin their operations in ways that no frenzied rampage by mightier creatures could manage. Some worlds seem to have an entire secondary ecosystem hidden in the shadows of the first, where secret predators and lurking scavengers can make entire herds of prey animals simply vanish. Travellers throughout the Expanse have learned (at great cost) not only to heed every shadow and every rustle in the foliage, but also to expect surprise and ambush, despite their vigilance. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
+The most dangerous xenos beasts are not always the largest or most physically imposing. Many Rogue Traders have found that clever or stealthy predators can ruin their operations in ways that no frenzied rampage by mightier creatures could manage. Some worlds seem to have an entire secondary ecosystem hidden in the shadows of the first, where secret predators and lurking scavengers can make entire herds of prey animals simply vanish. Travellers throughout the Expanse have learned (at great cost) not only to heed every shadow and every rustle in the foliage, but also to expect surprise and ambush, despite their vigilance.
+
+The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 - Adapted: The creature hunts along a variety of different strategies, and can overcome almost any kind of prey that draws its attention. Choose one or more additional Talents or Traits from among the options presented in the Profile.
 - Chameleonic: A highly-evolved camouflage technique hides the creature, even in full view. The creature never receives environmental penalties to [Concealment](../skills/concealment-skill.md) Tests, even if it would not be normally possible to hide in its current surroundings. In extreme cases, a species might have the capability to attempt a Concealment Test while actively observed, with only a Half Action, or under other unusual circumstances.

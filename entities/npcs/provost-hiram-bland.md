@@ -3,7 +3,7 @@ title: "Provost Hiram Bland"
 slug: provost-hiram-bland
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -43,6 +43,10 @@ _Source: DH1 Disciples of the Dark Gods, p. 225_
 
 ### Hiram Bland, the Provost
 
-Bland is the Administratum provost assigned to the House of Dust and Ash to manage the auction and see the legal requirements are carried out. His command, such as it is, consists of 12 advocates, 40 scribes and clerks, a 25 strong platoon of PDF troopers, and the same number again of indentured Munitorium labourers, few of which desire anything more than to be assigned away from this grim and sinister posting when their tour of duty is complete. He is a harassed, fearful man, frightened enough to spend every hour guarded by a PDF trooper. Several of his staff have gone missing in recent days, and, as events unfold, he will try his best to carry on with the formalities, no matter how bad things become. He has no liking or trust for the Sorrowful Guild and is one of the few NPCs that would welcome the Inquisition’s involvement, should the Acolytes reveal who they are. Hiram Bland’s profile can be found on page 224.
+Bland is the Administratum provost assigned to the House of Dust and Ash to manage the auction and see the legal requirements are carried out. His command, such as it is, consists of 12 advocates, 40 scribes and clerks, a 25 strong platoon of PDF troopers, and the same number again of indentured Munitorium labourers, few of which desire anything more than to be assigned away from this grim and sinister posting when their tour of duty is complete.
+
+He is a harassed, fearful man, frightened enough to spend every hour guarded by a PDF trooper. Several of his staff have gone missing in recent days, and, as events unfold, he will try his best to carry on with the formalities, no matter how bad things become. He has no liking or trust for the Sorrowful Guild and is one of the few NPCs that would welcome the Inquisition’s involvement, should the Acolytes reveal who they are.
+
+Hiram Bland’s profile can be found on page 224.
 
 _Source: DH1 Disciples of the Dark Gods, p. 225, 218_

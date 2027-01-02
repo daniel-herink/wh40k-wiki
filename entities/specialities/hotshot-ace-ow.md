@@ -2,8 +2,8 @@
 title: "Hotshot Ace (OW)"
 slug: hotshot-ace-ow
 type: ow-speciality
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, fan-made, line-ow]
 authority: fan

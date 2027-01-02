@@ -3,7 +3,7 @@ title: "Preternatural Awareness"
 slug: preternatural-awareness
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, divination, line-dh1, line-rt, line-bc]
 sources:
@@ -49,7 +49,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_
 
 ### Black Crusade
 
-The psyker’s perceptions are focussed on his immediate surroundings, searching for even the slightest disturbance or most minor change. While this power remains in effect, the psyker gains the Unnatural Perception Trait, at a rating equal to his Psy Rating. In addition, he gains a bonus to his Initiative equal to the Degrees of Success on his [Focus Power Test](../psychic-rules/using-psychic-powers.md).
+The psyker’s perceptions are focussed on his immediate surroundings, searching for even the slightest disturbance or most minor change.
+
+While this power remains in effect, the psyker gains the Unnatural Perception Trait, at a rating equal to his Psy Rating. In addition, he gains a bonus to his Initiative equal to the Degrees of Success on his [Focus Power Test](../psychic-rules/using-psychic-powers.md).
 
 Also known as: Unavoidable Sight.
 

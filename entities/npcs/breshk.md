@@ -3,7 +3,7 @@ title: "Breshk"
 slug: breshk
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -44,6 +44,8 @@ If the Acolytes take Breshk with them, trouble follows him. On the hills of smou
 
 Voices along the road side begin to shout back and forth from cover in what appears to be a series of references and coded phrases. A moment later a large man with dirty soot-stained skins stands from behind an outcropping of debris. His clothing is covered in pieces of scavenged metal plating. Through his crooked teeth he shouts, “You don’t have to give us the Cadaver you got there, but you don’t have to leave neither.”
 
-Acolytes can give them Breshk, in which case the Skarit’s Dragons lead him off into the underhive wastes, presumably to kill him. If the Acolytes refuse, the Skarit’s Dragons open fire on the Acolytes and Breshk. The gangers have taken positions about 25 metres from the road behind cover that obscures their lower half and provides an additional 10 armour to their legs if standing, and their legs and chest if kneeling. Once two of the four have been killed or taken out, the other two attempt to flee. If the Acolytes pursue they can catch up with the Skarit’s Dragons with a Challenging (+0) Agility Test, and if caught the remaining Skarit’s Dragons fight to the death. The Skarit's Dragons can be found on page 47. If the Acolytes do not bring Breshk with them, they reach Blinding Gulch without further incident.
+Acolytes can give them Breshk, in which case the Skarit’s Dragons lead him off into the underhive wastes, presumably to kill him. If the Acolytes refuse, the Skarit’s Dragons open fire on the Acolytes and Breshk. The gangers have taken positions about 25 metres from the road behind cover that obscures their lower half and provides an additional 10 armour to their legs if standing, and their legs and chest if kneeling. Once two of the four have been killed or taken out, the other two attempt to flee. If the Acolytes pursue they can catch up with the Skarit’s Dragons with a Challenging (+0) Agility Test, and if caught the remaining Skarit’s Dragons fight to the death. The Skarit's Dragons can be found on page 47.
+
+If the Acolytes do not bring Breshk with them, they reach Blinding Gulch without further incident.
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 32_

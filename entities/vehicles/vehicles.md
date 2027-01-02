@@ -3,7 +3,7 @@ title: "Vehicles"
 slug: vehicles
 type: index
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt, dw, bc, ow, dh2]
 tags: [vehicle, index, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:

@@ -3,7 +3,7 @@ title: "Objuration Mechanicum"
 slug: objuration-mechanicum
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, telekinesis, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Only War
 
-The psyker releases the havoc of the Warp into the orderly inner workings of nearby machines. The maligned energy twists and deforms the machines spirits, causing weapons to jam and engines to seize up. The psyker chooses a point anywhere within range and line of sight. This power creates a Haywire Field (see page 170) centred at this point with a radius in metres equal to the psyker’s Psy Rating.
+The psyker releases the havoc of the Warp into the orderly inner workings of nearby machines. The maligned energy twists and deforms the machines spirits, causing weapons to jam and engines to seize up.
+
+The psyker chooses a point anywhere within range and line of sight. This power creates a Haywire Field (see page 170) centred at this point with a radius in metres equal to the psyker’s Psy Rating.
 
 _Source: OW Core Rulebook, p. 236_
 

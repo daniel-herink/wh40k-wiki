@@ -3,7 +3,7 @@ title: "Slaanesh Powers"
 slug: slaanesh-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-discipline, line-bc]
 sources:
@@ -51,7 +51,9 @@ _Source: BC Core Rulebook, p. 218_
 
 #### Aligned Powers
 
-Certain powers, Nurgle, Slaanesh, and Tzeentch Powers, are Aligned with that god. This has several effects. First, taking one of these powers counts as an Advancement that furthers a Heretic’s alignment with that God. Someone Aligned to Nurgle taking Nurgle’s Rot increases his Alignment to Nurgle by 1. Secondly, Aligned Powers may only be used if the psyker in question is Aligned to that specific God. For example, if a Nurgle sorcerer with Nurgle’s Rot later becomes unaligned, he may no longer use that Psychic Power. Note that the psyker does not “lose” the power, he just cannot use it. If he later returns to be Aligned to Nurgle, he can again use Nurgle’s Rot. He does not have to purchase the power a second time. In a similar fashion, Exalted Powers can only be used by psykers who are unaligned.
+Certain powers, Nurgle, Slaanesh, and Tzeentch Powers, are Aligned with that god. This has several effects.
+
+First, taking one of these powers counts as an Advancement that furthers a Heretic’s alignment with that God. Someone Aligned to Nurgle taking Nurgle’s Rot increases his Alignment to Nurgle by 1. Secondly, Aligned Powers may only be used if the psyker in question is Aligned to that specific God. For example, if a Nurgle sorcerer with Nurgle’s Rot later becomes unaligned, he may no longer use that Psychic Power. Note that the psyker does not “lose” the power, he just cannot use it. If he later returns to be Aligned to Nurgle, he can again use Nurgle’s Rot. He does not have to purchase the power a second time. In a similar fashion, Exalted Powers can only be used by psykers who are unaligned.
 
 _Source: BC Core Rulebook, p. 213_
 

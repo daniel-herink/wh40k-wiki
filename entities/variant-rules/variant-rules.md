@@ -3,7 +3,7 @@ title: "Variant Rules"
 slug: variant-rules
 type: index
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, ow, dw]
 tags: [rules, variant-rules, fan-made, line-dh1, line-ow, line-dw]
 authority: fan

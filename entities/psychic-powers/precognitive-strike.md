@@ -3,7 +3,7 @@ title: "Precognitive Strike"
 slug: precognitive-strike
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [psychic-power, divination, line-dh1, line-bc]
 sources:
@@ -38,7 +38,9 @@ _Source: DH1 Core Rulebook, p. 173_
 
 ### Black Crusade
 
-To discern one’s own future is sometimes deemed easier than discerning the futures of others—to look for the echoes of one’s own soul, rather than those of unfamiliar foes. However, the psyker has learned to do just that, seeing the way his foes fight and discerning moments of weakness, discerning opportunities to strike. Eldar Warlocks often turn this technique to their advantage, striking with uncanny accuracy. The psyker gains a bonus on the first Weapon Skill or Ballistic Skill Test during this turn, equal to +5 x his Psy Rating.
+To discern one’s own future is sometimes deemed easier than discerning the futures of others—to look for the echoes of one’s own soul, rather than those of unfamiliar foes. However, the psyker has learned to do just that, seeing the way his foes fight and discerning moments of weakness, discerning opportunities to strike. Eldar Warlocks often turn this technique to their advantage, striking with uncanny accuracy.
+
+The psyker gains a bonus on the first Weapon Skill or Ballistic Skill Test during this turn, equal to +5 x his Psy Rating.
 
 Also known as: Khaine’s Ruthless Blade, Templar’s Foresight.
 

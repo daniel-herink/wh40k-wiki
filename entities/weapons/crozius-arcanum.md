@@ -3,7 +3,7 @@ title: "Crozius Arcanum"
 slug: crozius-arcanum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -26,7 +26,9 @@ class: ["Melee"]
 
 ### Deathwatch
 
-The Crozius Arcanum is a Space Marine Chaplain’s ornate rod of office. It is often adorned with the Imperial Aquila or symbols that reinforce the Chaplain’s role, such as winged skeletons or skulls. Some Crozius Arcanum’s are shaped by the Chapter’s iconography, such as a smith’s hammer or a dragon’s head for the Salamanders. Within the Crozius Arcanum is a generator that produces a powerful energy field capable of disrupting matter in the same manner as a power weapon. Chaplains are powerful warriors, and the blows struck with a Crozius Arcanum can overwhelm nearly any defense. This wargear is only ever issued to Space Marine Chaplains. Effect: If a Chaplain armed with a Crozius Arcanum has the Hatred Talent against a foe he is engaged with in melee, that foe may not take the Defensive Stance action against him.
+The Crozius Arcanum is a Space Marine Chaplain’s ornate rod of office. It is often adorned with the Imperial Aquila or symbols that reinforce the Chaplain’s role, such as winged skeletons or skulls. Some Crozius Arcanum’s are shaped by the Chapter’s iconography, such as a smith’s hammer or a dragon’s head for the Salamanders. Within the Crozius Arcanum is a generator that produces a powerful energy field capable of disrupting matter in the same manner as a power weapon. Chaplains are powerful warriors, and the blows struck with a Crozius Arcanum can overwhelm nearly any defense. This wargear is only ever issued to Space Marine Chaplains.
+
+Effect: If a Chaplain armed with a Crozius Arcanum has the Hatred Talent against a foe he is engaged with in melee, that foe may not take the Defensive Stance action against him.
 
 _Source: DW Rites of Battle, p. 141_
 

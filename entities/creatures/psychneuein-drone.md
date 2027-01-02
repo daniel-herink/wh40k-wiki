@@ -3,7 +3,7 @@ title: "Psychneuein Drone"
 slug: psychneuein-drone
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -48,6 +48,8 @@ _Source: DW Ark of Lost Souls, p. 137_
 
 ## Description
 
-Making up the overwhelming majority of adult Psychneuein, drones resemble giant wasps, each two metres long from their mandibles to the end of their thorax. Capable of swift movement and extremely strong and resilient, Psychneuein are also innately psychic and venomous. Their stingers can pierce any armour wrought by man or Daemon, and in significant numbers they can overwhelm even the mightiest of warriors. Within the confines of a Space Hulk, swarms of Psychneuein drones cluster in vast caverns and abandoned vaults, emerging to hunt periodically. The sound of their droning flight has been known to infect the minds of men and drive them to madness, and it is this sound that most often heralds their hunting swarms.
+Making up the overwhelming majority of adult Psychneuein, drones resemble giant wasps, each two metres long from their mandibles to the end of their thorax. Capable of swift movement and extremely strong and resilient, Psychneuein are also innately psychic and venomous. Their stingers can pierce any armour wrought by man or Daemon, and in significant numbers they can overwhelm even the mightiest of warriors.
+
+Within the confines of a Space Hulk, swarms of Psychneuein drones cluster in vast caverns and abandoned vaults, emerging to hunt periodically. The sound of their droning flight has been known to infect the minds of men and drive them to madness, and it is this sound that most often heralds their hunting swarms.
 
 _Source: DW Ark of Lost Souls, p. 137_

@@ -3,7 +3,7 @@ title: "Survival"
 slug: survival-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -55,13 +55,23 @@ You may use the Survival skill in place of Tracking when hunting for animals in 
 
 #### Snares
 
-You can use the Survival skill to construct simple snares and traps to catch animals and other prey. To set the trap, you must succeed on Survival Test. The base Difficulty is Ordinary (+0), but you may increase the Difficulty in order to make it harder to disable or escape the snare. A typical snare triggers by location, meaning that the target steps into the area and is affected by the trap. Snares affect just one target at a time and can be made large enough to ensnare a mansized creature. Once sprung, the trap must be manually reset to work again. An intelligent creature may notice the trap before springing it by succeeding on an [Awareness](../skills/awareness-skill.md) or [Search](../skills/search-skill.md) Test. The Difficulty of this Test is Routine (+20), but if you also succeed on a [Concealment](../skills/concealment-skill.md) Test, you can increase the Difficulty by one-step plus one-step for each degree of success. You may not retry the Concealment Test when constructing the snare. If the target locates the snare, it can either go around it or attempt to neutralise it. In the case of the latter, the target must succeed on a Survival Test against the same Difficulty made to set the snare. On a success, the snare is dismantled. Should the target spring the trap, it may make an Agility Test against the same Difficulty you faced to set the trap. On a success, the creature avoids the snare. On a failure, it is firmly caught and held until released. A caught creature can attempt a [Contortionist](../skills/contortionist-skill.md) Test once each hour to escape. Again, the Difficulty is the same as the one you beat to set the snare in the first place.
+You can use the Survival skill to construct simple snares and traps to catch animals and other prey. To set the trap, you must succeed on Survival Test. The base Difficulty is Ordinary (+0), but you may increase the Difficulty in order to make it harder to disable or escape the snare.
+
+A typical snare triggers by location, meaning that the target steps into the area and is affected by the trap. Snares affect just one target at a time and can be made large enough to ensnare a mansized creature. Once sprung, the trap must be manually reset to work again.
+
+An intelligent creature may notice the trap before springing it by succeeding on an [Awareness](../skills/awareness-skill.md) or [Search](../skills/search-skill.md) Test. The Difficulty of this Test is Routine (+20), but if you also succeed on a [Concealment](../skills/concealment-skill.md) Test, you can increase the Difficulty by one-step plus one-step for each degree of success. You may not retry the Concealment Test when constructing the snare.
+
+If the target locates the snare, it can either go around it or attempt to neutralise it. In the case of the latter, the target must succeed on a Survival Test against the same Difficulty made to set the snare. On a success, the snare is dismantled.
+
+Should the target spring the trap, it may make an Agility Test against the same Difficulty you faced to set the trap. On a success, the creature avoids the snare. On a failure, it is firmly caught and held until released. A caught creature can attempt a [Contortionist](../skills/contortionist-skill.md) Test once each hour to escape. Again, the Difficulty is the same as the one you beat to set the snare in the first place.
 
 _Source: DH1 The Inquisitor's Handbook, p. 239_
 
 ## Rogue Trader
 
-Survival allows the Explorer to endure for prolonged periods in unusual or alien environments. A skilled outdoorsman, the character can find edible plants, hunt for game, and determine if food is safe for consumption. He can also construct viable shelters from native materials or improvised substances and ensure they’re located away from flood-chutes or the territory of predators. The Difficulty of these Tests depends on the location—barren deserts provide much greater challenge than verdant tropical forests. This Skill can also apply to man-made environments, such as artificial worlds, the depths of the Underhive, or the belly of massive starships. In this case, it can provide safe resting areas away from plasma vents and knowledge about which sacred unguents also provide minimal nutrition.
+Survival allows the Explorer to endure for prolonged periods in unusual or alien environments. A skilled outdoorsman, the character can find edible plants, hunt for game, and determine if food is safe for consumption. He can also construct viable shelters from native materials or improvised substances and ensure they’re located away from flood-chutes or the territory of predators. The Difficulty of these Tests depends on the location—barren deserts provide much greater challenge than verdant tropical forests.
+
+This Skill can also apply to man-made environments, such as artificial worlds, the depths of the Underhive, or the belly of massive starships. In this case, it can provide safe resting areas away from plasma vents and knowledge about which sacred unguents also provide minimal nutrition.
 
 _Source: RT Core Rulebook, p. 88_
 
@@ -89,7 +99,13 @@ A character can use the Survival Skill to follow the signs left by his quarry, a
 
 ### Wrangling (BC)
 
-Characters can tame, train, and potentially ride animals they encounter in their travels, from Spine-Hounds to the noble warhorse breeds. Both taming and training beasts are Extended Tests, the duration of which is determined by the nature and temper of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership for particularly strongwilled beasts—directing it or issuing commands is a Half Action. Wild animals, or those trained for hostility and aggression, can have their Disposition changed by one level for every two Degrees of Success, up to a maximum of three levels by a Full Action use of this Skill. GMs may impose penalties for animals that have been well trained or those with uncommon Willpower and Intelligence. Wrangling is of no use against cyber or psy-bonded animals, or against any xenos with true sentience.
+Characters can tame, train, and potentially ride animals they encounter in their travels, from Spine-Hounds to the noble warhorse breeds. Both taming and training beasts are Extended Tests, the duration of which is determined by the nature and temper of the creature involved.
+
+Once an animal has been broken to its master’s will—or at least formed a partnership for particularly strongwilled beasts—directing it or issuing commands is a Half Action.
+
+Wild animals, or those trained for hostility and aggression, can have their Disposition changed by one level for every two Degrees of Success, up to a maximum of three levels by a Full Action use of this Skill. GMs may impose penalties for animals that have been well trained or those with uncommon Willpower and Intelligence.
+
+Wrangling is of no use against cyber or psy-bonded animals, or against any xenos with true sentience.
 
 ### Example modifiers (BC)
 
@@ -125,7 +141,13 @@ A character can use the Survival Skill to follow the signs left by his quarry, a
 
 ### Wrangling (OW)
 
-Characters can tame, train, and potentially ride animals they encounter in their travels, from Spine-Hounds to the noble warhorse breeds. Both taming and training beasts are Extended Tests, the duration of which is determined by the nature and temper of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership for particularly strong-willed beasts—directing it or issuing commands is a Half Action. Wild animals, or those trained for hostility and aggression, can have their Disposition changed by one level for every two Degrees of Success, up to a maximum of three levels by a Full Action use of this Skill. GMs may impose penalties for animals that have been particularly well trained or those with uncommon Willpower and Intelligence. Wrangling is of no use against cyber or psy-bonded animals, nor against any xenos with true sentience.
+Characters can tame, train, and potentially ride animals they encounter in their travels, from Spine-Hounds to the noble warhorse breeds. Both taming and training beasts are Extended Tests, the duration of which is determined by the nature and temper of the creature involved.
+
+Once an animal has been broken to its master’s will—or at least formed a partnership for particularly strong-willed beasts—directing it or issuing commands is a Half Action.
+
+Wild animals, or those trained for hostility and aggression, can have their Disposition changed by one level for every two Degrees of Success, up to a maximum of three levels by a Full Action use of this Skill. GMs may impose penalties for animals that have been particularly well trained or those with uncommon Willpower and Intelligence.
+
+Wrangling is of no use against cyber or psy-bonded animals, nor against any xenos with true sentience.
 
 ### Example modifiers (OW)
 
@@ -143,7 +165,9 @@ _Source: OW Core Rulebook, p. 133–134_
 
 ## Dark Heresy (2nd ed.)
 
-The Survival skill is a measure of a character’s ability to subsist without the support of civilisation. It is absolutely vital for those who dwell in the untamed wilds, far from the protection of fortified encampments or cities. Those who live within the urban jungles of underhives or city ruins must also achieve some mastery of this field, as they cannot depend upon reliable sources of food and water. The knacks associated with this field often have applications even within structured society, especially for those with a more independent nature. A character with the Survival skill can live off the land, ride beasts, and predict weather with only a minimum of equipment and without the need for resupply or support. It can be used to create primitive items such as bows or blades, as well as basic clothing. Survival is also used to track prey (human or otherwise) across all kinds of terrain by following the tell-tale signs they leave on the environment around them.
+The Survival skill is a measure of a character’s ability to subsist without the support of civilisation. It is absolutely vital for those who dwell in the untamed wilds, far from the protection of fortified encampments or cities. Those who live within the urban jungles of underhives or city ruins must also achieve some mastery of this field, as they cannot depend upon reliable sources of food and water. The knacks associated with this field often have applications even within structured society, especially for those with a more independent nature.
+
+A character with the Survival skill can live off the land, ride beasts, and predict weather with only a minimum of equipment and without the need for resupply or support. It can be used to create primitive items such as bows or blades, as well as basic clothing. Survival is also used to track prey (human or otherwise) across all kinds of terrain by following the tell-tale signs they leave on the environment around them.
 
 The difficulty for a Survival test is associated with the environmental constraints where it is made. If a planet’s atmosphere, fauna, and water are laced with deadly toxins, then finding the materials necessary for life could be nearly impossible. Use of the skill does not only indicate a knack for finding life’s essentials; it can also indicate an aptitude for avoiding the deadliest of threats. The GM can call on a player to use the Survival skill when:
 
@@ -161,7 +185,11 @@ A character can use the Survival skill to follow the signs left by his quarry, a
 
 ### Wrangling (DH2)
 
-Characters can tame, train, and potentially ride animals they encounter in their travels, from wild grox to noble warhorse breeds. Both taming and training beasts are Extended tests, the duration of which is determined by the nature and temperament of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership, for particularly strong-willed beasts—directing it or issuing commands is a Half Action. Wild animals, or those trained for hostility and aggression, can have their Disposition improved by 10 for every two degrees of success (up to a maximum of three levels) by a Full Action use of this skill. GMs should impose modifiers for animals that have been particularly well-trained or those with strong Willpower and Intelligence. Wrangling is of no use against cyber or psy-bonded animals, nor against any creatures with true sentience. See page 250 for additional rules concerning riding living beasts.
+Characters can tame, train, and potentially ride animals they encounter in their travels, from wild grox to noble warhorse breeds. Both taming and training beasts are Extended tests, the duration of which is determined by the nature and temperament of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership, for particularly strong-willed beasts—directing it or issuing commands is a Half Action.
+
+Wild animals, or those trained for hostility and aggression, can have their Disposition improved by 10 for every two degrees of success (up to a maximum of three levels) by a Full Action use of this skill. GMs should impose modifiers for animals that have been particularly well-trained or those with strong Willpower and Intelligence.
+
+Wrangling is of no use against cyber or psy-bonded animals, nor against any creatures with true sentience. See page 250 for additional rules concerning riding living beasts.
 
 ### Example modifiers (DH2)
 

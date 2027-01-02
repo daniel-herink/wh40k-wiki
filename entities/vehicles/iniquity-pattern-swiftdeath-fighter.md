@@ -3,7 +3,7 @@ title: "Iniquity-Pattern Swiftdeath Fighter"
 slug: iniquity-pattern-swiftdeath-fighter
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [vehicle, aircraft-and-attack-craft, line-rt]
 sources:
@@ -50,6 +50,8 @@ The co-pilot may fire two of these missiles per turn, at two separate targets.
 
 ## Description
 
-These voidcraft are of an ancient design, still favoured by the Dark Powers for their flexibility in combat. Fast, agile, and deadly, Swiftdeaths are the eternal nemesis of the Imperial Fury interceptor. However, even as their manoeuvrability gives them an edge against their foe, their comparatively fragile design and smaller armament just as often proves their downfall. There are many variants of Swiftdeaths in the galaxy, but the one most commonly found in the Koronus Expanse is referred to the “Iniquity-pattern”—although there is no evidence to suggest it originated on that cursed moon. These Swiftdeaths are equipped to operate competently in atmospheres as well as space, though their performance still degrades.
+These voidcraft are of an ancient design, still favoured by the Dark Powers for their flexibility in combat. Fast, agile, and deadly, Swiftdeaths are the eternal nemesis of the Imperial Fury interceptor. However, even as their manoeuvrability gives them an edge against their foe, their comparatively fragile design and smaller armament just as often proves their downfall.
+
+There are many variants of Swiftdeaths in the galaxy, but the one most commonly found in the Koronus Expanse is referred to the “Iniquity-pattern”—although there is no evidence to suggest it originated on that cursed moon. These Swiftdeaths are equipped to operate competently in atmospheres as well as space, though their performance still degrades.
 
 _Source: RT Battlefleet Koronus, p. 142–143_

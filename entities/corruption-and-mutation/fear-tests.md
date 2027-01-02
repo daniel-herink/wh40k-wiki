@@ -3,7 +3,7 @@ title: "Fear Tests"
 slug: fear-tests
 type: rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, corruption, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -112,7 +112,11 @@ _Printed as Table 10–3._
 
 ### Failing the Fear Test
 
-If a character fails a Fear Test in a combat situation, he must immediately roll on [Table 10–4: The Shock Table](#the-shock-table-rt), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character. If the character fails the Fear Test in a non-combat situation, the character becomes unnerved and suffers a –10 penalty to any Skill or Test that requires concentration on his part. This penalty lasts while the character remains in the vicinity of the object of his Fear (simply leaving and coming back again doesn’t stop this!). In addition, if a non-combat Fear Test is failed by 30 or more, the character also gains +1d5 Insanity Points.
+If a character fails a Fear Test in a combat situation, he must immediately roll on [Table 10–4: The Shock Table](#the-shock-table-rt), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character.
+
+If the character fails the Fear Test in a non-combat situation, the character becomes unnerved and suffers a –10 penalty to any Skill or Test that requires concentration on his part. This penalty lasts while the character remains in the vicinity of the object of his Fear (simply leaving and coming back again doesn’t stop this!).
+
+In addition, if a non-combat Fear Test is failed by 30 or more, the character also gains +1d5 Insanity Points.
 
 ### Shock and Snapping out of It
 
@@ -174,7 +178,9 @@ _Printed as Table 9–6._
 
 ### Failing the Fear Test
 
-If in a combat situation a character fails a Fear Test, he must immediately roll on [Table 9–7: The Shock Table](#the-shock-table-dw), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character. If in a non-combat situation the character fails a Fear Test, he becomes unnerved and suffers a –10 penalty to any Skill or test that requires concentration. This penalty lasts while the character remains in the vicinity of the object of its Fear (simply leaving and coming back again doesn’t stop this). In addition, if a noncombat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.
+If in a combat situation a character fails a Fear Test, he must immediately roll on [Table 9–7: The Shock Table](#the-shock-table-dw), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character. If in a non-combat situation the character fails a Fear Test, he becomes unnerved and suffers a –10 penalty to any Skill or test that requires concentration. This penalty lasts while the character remains in the vicinity of the object of its Fear (simply leaving and coming back again doesn’t stop this).
+
+In addition, if a noncombat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.
 
 ### Shock and Snapping out of It
 
@@ -200,13 +206,23 @@ _Printed as Table 9–7._ Roll 1d100 and add 10 for every Degree of Failure.
 
 ### Very Bad Things
 
-Fear Tests in non-combat situations are very much the GM’s call as to when and where they occur and should not be considered to be automatic. They can be best used to bring home the horrific nature of a location or artefact and even at important junctures to weaken the players’ allies—such as having Inquisitorial agents refuse to accompany the Battle-Brothers into a building or chamber out of terror. The following are some guidelines for setting Degrees of Fear outside of combat: Fear 1-Disturbing (0): Viewing the scene of a gruesome murder, minor unknown supernatural or psychic phenomena—strange lights, spectral voices, weeping statues, etc. Fear 2-Frightening (–10): Meeting someone you know to be dead, being buried alive, major supernatural or psychic phenomena—the skies raining blood, a painting forming shrieking mouths, etc. Fear 3-Horrifying (–20): Sudden, shocking, and inexplicable death (the man next to you on the shuttle suddenly dies, vomiting maggots), hideous moments of revelation (finding yourself covered in blood, surrounded by bodies with a meat cleaver in your hand and no memory of how you got there), the dead rising across a whole planet, etc. Fear 4-Terrifying (–30): Experiencing a fullscale daemonic incursion, discovering your failure is responsible for the deaths of millions, staring unprotected into the warp.
+Fear Tests in non-combat situations are very much the GM’s call as to when and where they occur and should not be considered to be automatic. They can be best used to bring home the horrific nature of a location or artefact and even at important junctures to weaken the players’ allies—such as having Inquisitorial agents refuse to accompany the Battle-Brothers into a building or chamber out of terror. The following are some guidelines for setting Degrees of Fear outside of combat:
+
+Fear 1-Disturbing (0): Viewing the scene of a gruesome murder, minor unknown supernatural or psychic phenomena—strange lights, spectral voices, weeping statues, etc.
+
+Fear 2-Frightening (–10): Meeting someone you know to be dead, being buried alive, major supernatural or psychic phenomena—the skies raining blood, a painting forming shrieking mouths, etc.
+
+Fear 3-Horrifying (–20): Sudden, shocking, and inexplicable death (the man next to you on the shuttle suddenly dies, vomiting maggots), hideous moments of revelation (finding yourself covered in blood, surrounded by bodies with a meat cleaver in your hand and no memory of how you got there), the dead rising across a whole planet, etc.
+
+Fear 4-Terrifying (–30): Experiencing a fullscale daemonic incursion, discovering your failure is responsible for the deaths of millions, staring unprotected into the warp.
 
 _Source: DW Core Rulebook, p. 278–279_
 
 ## BC
 
-Fear comes into effect when a person or creature faces unnatural horrors and mind-bending foes, or when he is called upon to battle terrifying xenos, insane perversions of science, and the nightmarish entities of the warp. When a PC is confronted by such a terrifying event or adversary, he must make a Fear Test. A Fear Test is a Willpower Test modified by how frightening the event or creature is. If the PC succeeds on the Fear Test he may continue to act as normal. If he fails, he succumbs to Fear. [Table 8–3: Fear Test Difficulties](#fear-test-difficulties-bc) shows the penalties to Fear Tests based on the level of the source of Fear (some things are more terrifying than others, after all!).
+Fear comes into effect when a person or creature faces unnatural horrors and mind-bending foes, or when he is called upon to battle terrifying xenos, insane perversions of science, and the nightmarish entities of the warp. When a PC is confronted by such a terrifying event or adversary, he must make a Fear Test. A Fear Test is a Willpower Test modified by how frightening the event or creature is. If the PC succeeds on the Fear Test he may continue to act as normal. If he fails, he succumbs to Fear.
+
+[Table 8–3: Fear Test Difficulties](#fear-test-difficulties-bc) shows the penalties to Fear Tests based on the level of the source of Fear (some things are more terrifying than others, after all!).
 
 ### Fear Test Difficulties (BC)
 
@@ -221,7 +237,9 @@ _Printed as Table 8–3._
 
 ### Harbingers of Doom
 
-Heretics in BLACK CRUSADE do not process fear the way normal men do. As individuals who trucks with daemon princes and gibbering fiends from the warp on a day to day basis, mundane horrors have little to no effect on the PCs. Only something truly mind-breaking can shake a Heretic’s hardened will and send him screaming. Therefore, Heretics gain a number of bonuses against Fear. Note, that there are two Columns of Test Modifiers. The first is for “normal” individuals. The second is for Heretic player characters only, unless specifically noted. The different modifiers represent a Heretic being inured against fear to a greater degree than his foes. When facing numerous Fear-causing foes, the Heretic only counts the highest source of Fear each round. In other words, they must only make one Fear Test each Round. In addition, Heretics may modify any rolls on the Shock Table by their Infamy Characteristic, to a minimum of 1. The more infamous a Heretic is, the less he is effected by sources of fear.
+Heretics in BLACK CRUSADE do not process fear the way normal men do. As individuals who trucks with daemon princes and gibbering fiends from the warp on a day to day basis, mundane horrors have little to no effect on the PCs. Only something truly mind-breaking can shake a Heretic’s hardened will and send him screaming. Therefore, Heretics gain a number of bonuses against Fear. Note, that there are two Columns of Test Modifiers. The first is for “normal” individuals. The second is for Heretic player characters only, unless specifically noted. The different modifiers represent a Heretic being inured against fear to a greater degree than his foes.
+
+When facing numerous Fear-causing foes, the Heretic only counts the highest source of Fear each round. In other words, they must only make one Fear Test each Round. In addition, Heretics may modify any rolls on the Shock Table by their Infamy Characteristic, to a minimum of 1. The more infamous a Heretic is, the less he is effected by sources of fear.
 
 ### Failing the Fear Test
 
@@ -281,7 +299,9 @@ _Printed as Table 9-6._
 
 ### Failing the Fear Test
 
-If, in a combat situation, a character fails a Fear Test, he must immediately roll on [Table 9-5: Shock](#the-shock-table-ow), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character. If the character fails a Fear Test in a non-combat situation, he becomes unnerved and suffers a –10 penalty to any Skill or Test that requires concentration. This penalty lasts while the character remains in the vicinity of the source of his Fear (simply leaving and coming back again doesn’t stop this). In addition, if a non-combat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.
+If, in a combat situation, a character fails a Fear Test, he must immediately roll on [Table 9-5: Shock](#the-shock-table-ow), adding +10 to the result for each Degree of Failure. The effects listed are applied immediately to the character. If the character fails a Fear Test in a non-combat situation, he becomes unnerved and suffers a –10 penalty to any Skill or Test that requires concentration. This penalty lasts while the character remains in the vicinity of the source of his Fear (simply leaving and coming back again doesn’t stop this).
+
+In addition, if a non-combat Fear Test is failed by 3 or more Degrees of Failure, the character also gains +1d5 Insanity Points.
 
 ### Shock and Snapping out of It
 
@@ -318,7 +338,9 @@ _Source: OW Core Rulebook, p. 305–306_
 
 ## DH2
 
-The nightmarish galaxy of DARK HERESY is inimical to humanity, and Acolytes must battle against terrifying aliens, perversions of science, unholy entities from beyond the veil, and innumerable other horrors in the course of their duties. The mere knowledge that such things exist is deathly terrifying to the average citizen of the Imperium. In the course of their investigations, Acolytes come face-to-face with horrific creatures and experience terrifying events, from bloody mass sacrifices in the name of dark gods to impossible xenos monstrosities from the darkest void. Overcoming their fear in order to fight on against such terrors can be amongst the greatest challenges Acolytes must face. When a PC is confronted by such a frightening event or adversary, he must make a Fear test; this is a Willpower test, which is modified by how frightening the horror he faces is. If the PC passes this test, then he continues to act as normal. If he fails, however, he succumbs to Fear.
+The nightmarish galaxy of DARK HERESY is inimical to humanity, and Acolytes must battle against terrifying aliens, perversions of science, unholy entities from beyond the veil, and innumerable other horrors in the course of their duties. The mere knowledge that such things exist is deathly terrifying to the average citizen of the Imperium. In the course of their investigations, Acolytes come face-to-face with horrific creatures and experience terrifying events, from bloody mass sacrifices in the name of dark gods to impossible xenos monstrosities from the darkest void. Overcoming their fear in order to fight on against such terrors can be amongst the greatest challenges Acolytes must face.
+
+When a PC is confronted by such a frightening event or adversary, he must make a Fear test; this is a Willpower test, which is modified by how frightening the horror he faces is. If the PC passes this test, then he continues to act as normal. If he fails, however, he succumbs to Fear.
 
 ### Degrees of Fear
 
@@ -337,7 +359,9 @@ _Printed as Table 8–10._
 
 ### Failing the Fear Test
 
-If a character fails a Fear test in a combat situation, he must immediately roll on [Table 8–11: Shock](#the-shock-table-dh2) on page 287, adding +10 to the result for each degree of failure after the first. The effects listed are applied immediately to the character. At the GM’s discretion, depending on the situation and the cause of the Fear, he may also assign Insanity points to characters who fail a Fear test. If the character fails a Fear test in a non-combat situation, he becomes unnerved and suffers a –10 penalty to any skill or test that requires concentration. This penalty lasts while the character remains in the vicinity of the source of his Fear (simply leaving and coming back again doesn’t stop this). Whenever a character fails a Fear test by 3 or more degrees of failure, he also gains 1d5 Insanity points. In special situations or settings, the Game Master should feel free to also apply alternate or other effects, such as levels of [Fatigue](../rules/injury-and-healing.md).
+If a character fails a Fear test in a combat situation, he must immediately roll on [Table 8–11: Shock](#the-shock-table-dh2) on page 287, adding +10 to the result for each degree of failure after the first. The effects listed are applied immediately to the character. At the GM’s discretion, depending on the situation and the cause of the Fear, he may also assign Insanity points to characters who fail a Fear test.
+
+If the character fails a Fear test in a non-combat situation, he becomes unnerved and suffers a –10 penalty to any skill or test that requires concentration. This penalty lasts while the character remains in the vicinity of the source of his Fear (simply leaving and coming back again doesn’t stop this). Whenever a character fails a Fear test by 3 or more degrees of failure, he also gains 1d5 Insanity points. In special situations or settings, the Game Master should feel free to also apply alternate or other effects, such as levels of [Fatigue](../rules/injury-and-healing.md).
 
 ### Shock and Snapping out of It
 

@@ -3,7 +3,7 @@ title: "Vanguard Commander"
 slug: vanguard-commander
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -52,6 +52,8 @@ _Source: DW Ark of Lost Souls, p. 125_
 
 ## Description
 
-A more heavily built and heavily equipped variant of the XV-46 Vanguard Battlesuit, the XV–46–4 is designed to be used by experienced commanders of Shas’el rank or higher. The suits employ many of the same basic technologies as the original XV– 46, but allied with many advanced and experimental systems, following the tradition of issuing cutting-edge technology to command personnel for field testing. Fitted with extensive command and communication systems, and crewed by a high-ranking Fire Caste officer with years of experience in commanding Tau forces using advanced communications systems, these suits are valuable assets in the field, with normally only a single one assigned to any given expeditionary force.
+A more heavily built and heavily equipped variant of the XV-46 Vanguard Battlesuit, the XV–46–4 is designed to be used by experienced commanders of Shas’el rank or higher. The suits employ many of the same basic technologies as the original XV– 46, but allied with many advanced and experimental systems, following the tradition of issuing cutting-edge technology to command personnel for field testing.
+
+Fitted with extensive command and communication systems, and crewed by a high-ranking Fire Caste officer with years of experience in commanding Tau forces using advanced communications systems, these suits are valuable assets in the field, with normally only a single one assigned to any given expeditionary force.
 
 _Source: DW Ark of Lost Souls, p. 125_

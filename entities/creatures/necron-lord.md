@@ -3,7 +3,7 @@ title: "Necron Lord"
 slug: necron-lord
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -104,7 +104,11 @@ _Source: BC Tome of Fate, p. 115_
 
 ### Description
 
-While the bulk of the Necron soldiery exhibit a distinct lack of personality and independent thought, this is far from the case with the Necron Lords that rule over Tomb Worlds, or the Nemesors that lead the Necron armies. The Necron royalty retained their personalities and minds through the process of biotransference, although due to errors in that original process or damage caused by faulty stasis systems, many Necron Lords exhibit strange eccentricities and what could perhaps be considered the Necron equivalent of madness. Each Necron Lord is a wilful individual with its own personality and goals. Many Lords desire to elevate their status within the Necron hierarchy, perhaps to one day rise to the position of Phaeron and rule over an entire dynasty. Others desire to expand the boundaries of their dynasty’s domain through conquest. While some such Lords and Nemesors may exterminate the inhabitants of the worlds they conquer, others are perfectly willing to accept oaths of allegiance and servitude from the lesser races. Still others desire to undo the curse of biotransference, or perhaps to eliminate their ageold enemies, the Eldar. Some Lords are consumed by strange obsessions, such as collecting objects of historical significance or cataloguing every life form in the galaxy. In battle, Necron Lords are deadly adversaries. Their living metal frames are extraordinarily durable, and feature highly sophisticated self-repair protocols. This raw power is fortified by prodigious skill and unyielding determination. While Necron Lords possess unfettered access to the Tomb World armouries, they almost invariably prefer to wield weapons that highlight their noble status, most commonly the Staff of Light or Warscythe.
+While the bulk of the Necron soldiery exhibit a distinct lack of personality and independent thought, this is far from the case with the Necron Lords that rule over Tomb Worlds, or the Nemesors that lead the Necron armies. The Necron royalty retained their personalities and minds through the process of biotransference, although due to errors in that original process or damage caused by faulty stasis systems, many Necron Lords exhibit strange eccentricities and what could perhaps be considered the Necron equivalent of madness.
+
+Each Necron Lord is a wilful individual with its own personality and goals. Many Lords desire to elevate their status within the Necron hierarchy, perhaps to one day rise to the position of Phaeron and rule over an entire dynasty. Others desire to expand the boundaries of their dynasty’s domain through conquest. While some such Lords and Nemesors may exterminate the inhabitants of the worlds they conquer, others are perfectly willing to accept oaths of allegiance and servitude from the lesser races. Still others desire to undo the curse of biotransference, or perhaps to eliminate their ageold enemies, the Eldar. Some Lords are consumed by strange obsessions, such as collecting objects of historical significance or cataloguing every life form in the galaxy.
+
+In battle, Necron Lords are deadly adversaries. Their living metal frames are extraordinarily durable, and feature highly sophisticated self-repair protocols. This raw power is fortified by prodigious skill and unyielding determination. While Necron Lords possess unfettered access to the Tomb World armouries, they almost invariably prefer to wield weapons that highlight their noble status, most commonly the Staff of Light or Warscythe.
 
 Necron Lords are easily marked out through the elaborate decorations with which they are adorned. In some cases these take the form of ancient, mouldering robes, possibly dating from before biotransference. Others are clad in tabards and cloaks of shining, segmented metal. Perhaps this choice of attire gives some insight into the minds of these immortal rulers, differentiating those who long for a return to flesh from those who embrace their undying form.
 

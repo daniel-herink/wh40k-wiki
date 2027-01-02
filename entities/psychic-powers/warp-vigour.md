@@ -3,7 +3,7 @@ title: "Warp Vigour"
 slug: warp-vigour
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -28,6 +28,8 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 ### Dark Heresy (1st ed.)
 
-With a mix of blood and ash, the sorcerer marks a burning rune on the target’s head. Through the rune, the target can draw on unnatural reserves of fortitude. A character marked in this way may re-roll any Strength or Toughness Opposed Tests he is required to make and gains an additional 5 Wounds whilst this power is active. Any Damage that is inflicted upon the subject of this power affects these bonus Wounds first before affecting the rest. The rune will continue to protect the character for 1 hour. Special: Any character whose body is defiled by this unholy symbol gains 1d10 Corruption Points.
+With a mix of blood and ash, the sorcerer marks a burning rune on the target’s head. Through the rune, the target can draw on unnatural reserves of fortitude. A character marked in this way may re-roll any Strength or Toughness Opposed Tests he is required to make and gains an additional 5 Wounds whilst this power is active. Any Damage that is inflicted upon the subject of this power affects these bonus Wounds first before affecting the rest. The rune will continue to protect the character for 1 hour.
+
+Special: Any character whose body is defiled by this unholy symbol gains 1d10 Corruption Points.
 
 _Source: DH1 The Radical's Handbook, p. 174_

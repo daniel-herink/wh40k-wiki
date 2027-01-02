@@ -3,7 +3,7 @@ title: "Xur Warrior"
 slug: xur-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -50,6 +50,10 @@ _Source: BC Tome of Blood, p. 108_
 
 ## Description
 
-Warriors make up the majority of every Xur tribe. From early childhood, these savages engage in an endless series of competitions. Some of these are for simple matters of pride and honour, but not all. Even among relatively young children, battles to the death can occur. Such conflicts may be undertaken with little provocation and almost no warning. This is because their society is completely dominated by the notion of permitting only the strongest members to survive. The Xur believe that showing weakness is a failing in the eyes of Baphtar. A gravely wounded Xur often downplays the severity of any injury, lest anyone challenge his bravery. Many Xur may decide to continue a conflict well after the point has been resolved, particularly when in conflict with beings from other cultural backgrounds. In a losing battle, an entire tribe may be annihilated when all of the members stubbornly refuse to accept the fact that the conflict has already been lost. Aside from arena battles, Xur warriors prefer to engage in combat while mounted upon the back of a Xurunsh. Their lance-goads are used to guide their mounts and to finish off any opponents who somehow manage to avoid the massive creature’s enormous maw. The tips of these spear-like weapons are made of a rare natural glass that absorbs emotional energy from the anger of their wielder. When they strike, they also emit a blast of rage, enough to stun their victims or further goad the Xurush. Battles fought between tribes using these mounts are renowned, but it is the battles fought against the Onir that can truly create a warrior’s legend. Those enormous mechanical terrors dwarf even a mounted Xur warrior, and their defences are such that neither a lance goad nor a Xur is particularly effective against them. In spite of this, the savage warriors engage those beasts without hesitation for the rich resource of metals the creatures offer.
+Warriors make up the majority of every Xur tribe. From early childhood, these savages engage in an endless series of competitions. Some of these are for simple matters of pride and honour, but not all. Even among relatively young children, battles to the death can occur. Such conflicts may be undertaken with little provocation and almost no warning. This is because their society is completely dominated by the notion of permitting only the strongest members to survive.
+
+The Xur believe that showing weakness is a failing in the eyes of Baphtar. A gravely wounded Xur often downplays the severity of any injury, lest anyone challenge his bravery. Many Xur may decide to continue a conflict well after the point has been resolved, particularly when in conflict with beings from other cultural backgrounds. In a losing battle, an entire tribe may be annihilated when all of the members stubbornly refuse to accept the fact that the conflict has already been lost.
+
+Aside from arena battles, Xur warriors prefer to engage in combat while mounted upon the back of a Xurunsh. Their lance-goads are used to guide their mounts and to finish off any opponents who somehow manage to avoid the massive creature’s enormous maw. The tips of these spear-like weapons are made of a rare natural glass that absorbs emotional energy from the anger of their wielder. When they strike, they also emit a blast of rage, enough to stun their victims or further goad the Xurush. Battles fought between tribes using these mounts are renowned, but it is the battles fought against the Onir that can truly create a warrior’s legend. Those enormous mechanical terrors dwarf even a mounted Xur warrior, and their defences are such that neither a lance goad nor a Xur is particularly effective against them. In spite of this, the savage warriors engage those beasts without hesitation for the rich resource of metals the creatures offer.
 
 _Source: BC Tome of Blood, p. 107–108_

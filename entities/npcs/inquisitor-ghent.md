@@ -3,7 +3,7 @@ title: "Inquisitor Ghent"
 slug: inquisitor-ghent
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, inquisition, line-dw]
 sources:
@@ -51,6 +51,10 @@ Memories of Herisor have continued to haunt Inquisitor Ghent ever since his depa
 
 ### Inquisitor Ghent
 
-Since earning the title of Inquisitor, Ghent has spent much of the past thirty years working closely with members of the Deathwatch in the Jericho Reach. During this time, he has developed a deep appreciation for the Chapter’s methodology and abilities, as well as some understanding of their limitations. Though he readily defers to their expertise in matters of tactics and strategy, Ghent has been known to attempt to manipulate their strategies to suit his own beliefs and desires. He most often attempts to perform such manipulations by focusing on particular beliefs during his discussions and briefing with Battle-Brothers. While he is not always successful in these strategies, he continues to employ these techniques in the hopes that it may lead to a more thorough eradication of any xenos threats. From a philosophical standpoint, Ghent is near fanatical in his devotion to the Imperial cause and the utter annihilation of all xenos. His faith in the Imperium is unshakeable, and he often pushes his compatriots to take extreme actions as signs of their devotion. The Inquisitor often ignores the theoretical limitations of his equipment and his compatriots, depending upon raw faith and determination to overcome any opponent. Inquisitor Ghent’s deepest failing is that tasks that remain incomplete haunt him terribly. He attacks all challenges obsessively, and attempts to follow any investigation to its final resolution, leaving no clues or leads left behind. On several occasions he has taken more than a decade to complete a task. To this day, he deeply regrets the fact that he was unable to leave Herisor without completing a more thorough cleansing of the planet’s environment. Because of this, he desperately desires that the Battle-Brothers complete the task that he has left unfinished, so that he might ease his conscience.
+Since earning the title of Inquisitor, Ghent has spent much of the past thirty years working closely with members of the Deathwatch in the Jericho Reach. During this time, he has developed a deep appreciation for the Chapter’s methodology and abilities, as well as some understanding of their limitations. Though he readily defers to their expertise in matters of tactics and strategy, Ghent has been known to attempt to manipulate their strategies to suit his own beliefs and desires. He most often attempts to perform such manipulations by focusing on particular beliefs during his discussions and briefing with Battle-Brothers. While he is not always successful in these strategies, he continues to employ these techniques in the hopes that it may lead to a more thorough eradication of any xenos threats.
+
+From a philosophical standpoint, Ghent is near fanatical in his devotion to the Imperial cause and the utter annihilation of all xenos. His faith in the Imperium is unshakeable, and he often pushes his compatriots to take extreme actions as signs of their devotion. The Inquisitor often ignores the theoretical limitations of his equipment and his compatriots, depending upon raw faith and determination to overcome any opponent.
+
+Inquisitor Ghent’s deepest failing is that tasks that remain incomplete haunt him terribly. He attacks all challenges obsessively, and attempts to follow any investigation to its final resolution, leaving no clues or leads left behind. On several occasions he has taken more than a decade to complete a task. To this day, he deeply regrets the fact that he was unable to leave Herisor without completing a more thorough cleansing of the planet’s environment. Because of this, he desperately desires that the Battle-Brothers complete the task that he has left unfinished, so that he might ease his conscience.
 
 _Source: DW The Emperor's Chosen, p. 139, 115_

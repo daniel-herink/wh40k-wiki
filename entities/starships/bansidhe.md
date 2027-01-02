@@ -3,7 +3,7 @@ title: "Bansidhe"
 slug: bansidhe
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -29,7 +29,13 @@ sources:
 
 ## Description
 
-The Bansidhe is an ancient vessel, a Lunar-class cruiser that has served the Imperium long before the Armengardes received their Warrant. It is said the ship’s hull was originally constructed in the vast Jovian shipyards that share a sun with Holy Terra. Appropriately, the name Bansidhe is also said to originate on Terra, taken from the oldest legends of that sacred world. Not even the Armengardes know for certain how their dynasty obtained the ship, though they say it was awarded to them with their Warrant. Certainly, when the Armengardes fought in the ranks of the Angevin Crusade, they did so from the Bansidhe’s bridge. The Bansidhe’s armaments are largely unchanged from her original design. Her port and starboard sides both sport a powerful macrocannon broadside and hulking lance turrets, the standard weapon loadout for the Lunar class. However, her torpedo tubes have long since been removed for additional space, as has a great deal of the redundant armour plating of her prow. Even so, it maintains the distinctive profile of an Imperial warship, the prow topped with a 50-metre-tall statue of Saint Celestine containing the Bansidhe’s Gellar Field generator. Most starships are expected to remain at void for months or years, but the Bansidhe is singularly well-equipped in that regard. Vast supply vaults mean the ship is largely self-sufficient, and over the years the sizeable crew has evolved to become a true community. In fact, visitors often observe that the Bansidhe feels more like a small city than it does a starship, a point Aoife does not dispute. Various decks have evolved into markets and chambers into homes and businesses, including taverns, artisan-shops, galleys, and unsanctioned chirurgeons. One could live in relative comfort for years amongst the Bansidhe’s decks. In fact, it is said that there are many members of the crew who have never set foot on a planet’s surface, living and dying amongst the adamantium bulkheads. However, those who derisively assume the ship’s “city-like” aspect weakens it in a fight find themselves sadly mistaken. From the forward barrack-holds filled with mercenaries, to the grim charnel-halls of the ship’s reclamation facility, the Bansidhe is more than prepared for combat.
+The Bansidhe is an ancient vessel, a Lunar-class cruiser that has served the Imperium long before the Armengardes received their Warrant. It is said the ship’s hull was originally constructed in the vast Jovian shipyards that share a sun with Holy Terra. Appropriately, the name Bansidhe is also said to originate on Terra, taken from the oldest legends of that sacred world. Not even the Armengardes know for certain how their dynasty obtained the ship, though they say it was awarded to them with their Warrant. Certainly, when the Armengardes fought in the ranks of the Angevin Crusade, they did so from the Bansidhe’s bridge.
+
+The Bansidhe’s armaments are largely unchanged from her original design. Her port and starboard sides both sport a powerful macrocannon broadside and hulking lance turrets, the standard weapon loadout for the Lunar class. However, her torpedo tubes have long since been removed for additional space, as has a great deal of the redundant armour plating of her prow. Even so, it maintains the distinctive profile of an Imperial warship, the prow topped with a 50-metre-tall statue of Saint Celestine containing the Bansidhe’s Gellar Field generator.
+
+Most starships are expected to remain at void for months or years, but the Bansidhe is singularly well-equipped in that regard. Vast supply vaults mean the ship is largely self-sufficient, and over the years the sizeable crew has evolved to become a true community. In fact, visitors often observe that the Bansidhe feels more like a small city than it does a starship, a point Aoife does not dispute. Various decks have evolved into markets and chambers into homes and businesses, including taverns, artisan-shops, galleys, and unsanctioned chirurgeons. One could live in relative comfort for years amongst the Bansidhe’s decks. In fact, it is said that there are many members of the crew who have never set foot on a planet’s surface, living and dying amongst the adamantium bulkheads.
+
+However, those who derisively assume the ship’s “city-like” aspect weakens it in a fight find themselves sadly mistaken. From the forward barrack-holds filled with mercenaries, to the grim charnel-halls of the ship’s reclamation facility, the Bansidhe is more than prepared for combat.
 
 ## Essential Components
 
@@ -47,7 +53,9 @@ Port and Starboard [Mars Pattern Macrocannon Broadsides](../starship-components/
 
 Adventurous, Temperamental Warp Engine
 
-- Aoife devotes a great deal of resources into keeping her crew well-provisioned and content, and they repay her with loyalty. All instances of Morale loss are reduced by 1, to a minimum of 1 (included in the total below).
+- Aoife devotes a great deal of resources into keeping her crew well-provisioned and content, and they repay her with loyalty.
+
+  All instances of Morale loss are reduced by 1, to a minimum of 1 (included in the total below).
 - All [Command](../skills/command-skill.md) Tests made to defend against boarding and hit-and-run actions gain +5. All hit-and-run attacks against opponents gain +20.
 - All sources of Morale loss are reduced by 1 to a minimum of 1.
 - All sources of [Crew Population](../starship-rules/crew-population-and-morale.md) loss are reduced by 3, to a minimum of 1.

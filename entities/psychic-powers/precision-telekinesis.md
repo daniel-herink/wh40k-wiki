@@ -3,7 +3,7 @@ title: "Precision Telekinesis"
 slug: precision-telekinesis
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -59,7 +59,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 ### Black Crusade
 
-The true Telekine does not just manipulate large objects with clumsy force. Precision and care are essential for the more complex applications of telekinetic force. Adeptus Astra Telepathica Savants speak of the subtle will as a state of calm determination, while Eldar legend tells of the seeress Edriané, whose gifts produced a psychic touch of peerless dexterity. This power allows the psyker to perform any task he could accomplish with his bare hands, such as operating complex controls, picking a pocket, wielding a weapon or grabbing an adversary. In any situation where the task in question would require a Characteristic Test, the psyker substitutes his Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus while using this power.
+The true Telekine does not just manipulate large objects with clumsy force. Precision and care are essential for the more complex applications of telekinetic force. Adeptus Astra Telepathica Savants speak of the subtle will as a state of calm determination, while Eldar legend tells of the seeress Edriané, whose gifts produced a psychic touch of peerless dexterity.
+
+This power allows the psyker to perform any task he could accomplish with his bare hands, such as operating complex controls, picking a pocket, wielding a weapon or grabbing an adversary. In any situation where the task in question would require a Characteristic Test, the psyker substitutes his Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus while using this power.
 
 Also known as: Subtle Will, Geisthand, Iridescent Grasp of Edriané,.
 

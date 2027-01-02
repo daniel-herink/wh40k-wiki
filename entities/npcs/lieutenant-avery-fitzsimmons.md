@@ -3,7 +3,7 @@ title: "Lieutenant Avery Fitzsimmons"
 slug: lieutenant-avery-fitzsimmons
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -51,6 +51,8 @@ _Source: OW Final Testament, p. 136_
 
 ## Description
 
-An ambitious young officer, Lieutenant Fitzsimmons views the secession of the Severan Dominate as an opportunity to further his military career. He hopes that by proving his abilities in a series of daring missions, Severan Dominate central command will take note and promote him to a position that sees him leaving Hervara for greater things. He fully believes that he is destined to command armies and travel across the stars. Lieutenant Fitzsimmons does not have any real commitment to the Severan Dominate, or to any ideals outside of his own ambition, for which he sees the fledgling separatist movement as the most efficient avenue. Lieutenant Fitzsimmons’ egotism extends to his fighting style, forgoing standard-issue las weapons in favour of a matched pair of customised stub revolvers. Fitzsimmons often brags of his marksmanship, showing off in front of new recruits or officers whenever he gets the chance.
+An ambitious young officer, Lieutenant Fitzsimmons views the secession of the Severan Dominate as an opportunity to further his military career. He hopes that by proving his abilities in a series of daring missions, Severan Dominate central command will take note and promote him to a position that sees him leaving Hervara for greater things. He fully believes that he is destined to command armies and travel across the stars. Lieutenant Fitzsimmons does not have any real commitment to the Severan Dominate, or to any ideals outside of his own ambition, for which he sees the fledgling separatist movement as the most efficient avenue.
+
+Lieutenant Fitzsimmons’ egotism extends to his fighting style, forgoing standard-issue las weapons in favour of a matched pair of customised stub revolvers. Fitzsimmons often brags of his marksmanship, showing off in front of new recruits or officers whenever he gets the chance.
 
 _Source: OW Final Testament, p. 136_

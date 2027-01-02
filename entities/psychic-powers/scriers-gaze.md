@@ -3,7 +3,7 @@ title: "Scrier's Gaze"
 slug: scriers-gaze
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -34,7 +34,9 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Only War
 
-The psyker’s gaze is cast upon the infinite tides of the Warp, seeing the entire battlefield clearly in his mind’s eye. This rush of information is too much for weaker psyker’s to handle, often casting them into madness. But those who can focus are able to divine information regarding them battle with astounding precision, capturing every movement of troops and war machines under their omniscient gaze. To begin the ritual, the psyker must spend at least thirty minutes using assorted psychic foci to concentrate his vision— drawing Tarot cards, casting runes, gazing deep into fire, the methods to this are as varied as the stars of the Imperium. At the end of this thirty minutes, the psyker makes his [Focus Power Test](../psychic-rules/using-psychic-powers.md) to project his vision over the battlefield. Each Degree of Success reveals more information, as explained on Table 7–4: Scrier’s Gaze Results.
+The psyker’s gaze is cast upon the infinite tides of the Warp, seeing the entire battlefield clearly in his mind’s eye. This rush of information is too much for weaker psyker’s to handle, often casting them into madness. But those who can focus are able to divine information regarding them battle with astounding precision, capturing every movement of troops and war machines under their omniscient gaze.
+
+To begin the ritual, the psyker must spend at least thirty minutes using assorted psychic foci to concentrate his vision— drawing Tarot cards, casting runes, gazing deep into fire, the methods to this are as varied as the stars of the Imperium. At the end of this thirty minutes, the psyker makes his [Focus Power Test](../psychic-rules/using-psychic-powers.md) to project his vision over the battlefield. Each Degree of Success reveals more information, as explained on Table 7–4: Scrier’s Gaze Results.
 
 **Table 7–4: Scrier’s Gaze Results**
 

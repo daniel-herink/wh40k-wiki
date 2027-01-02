@@ -3,7 +3,7 @@ title: "Logic"
 slug: logic-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -68,13 +68,17 @@ _Source: DH1 The Inquisitor's Handbook, p. 234_
 
 ## Rogue Trader
 
-The Explorer uses Logic to solve problems, decipher puzzles, and deal with other situations involving demonstration and inference. A Logic Test might infer the missing symbol in a series or to solve a particularly troublesome mathematical equation. He can also use the Skill to prepare a reasoned argument for debate or philosophical exchange. The preparations of complex reasoning or complicated problems are Extended Tests.
+The Explorer uses Logic to solve problems, decipher puzzles, and deal with other situations involving demonstration and inference. A Logic Test might infer the missing symbol in a series or to solve a particularly troublesome mathematical equation. He can also use the Skill to prepare a reasoned argument for debate or philosophical exchange.
+
+The preparations of complex reasoning or complicated problems are Extended Tests.
 
 _Source: RT Core Rulebook, p. 84_
 
 ## Deathwatch
 
-The character uses Logic to solve problems, decipher puzzles, and deal with other situations involving demonstration and inference. A Logic Test might infer the missing symbol in a series or solve a particularly troublesome mathematical equation. The character can also use the Skill to prepare a reasoned argument for debate or philosophical exchange. The preparations of complex reasoning or complicated problems are Extended Tests.
+The character uses Logic to solve problems, decipher puzzles, and deal with other situations involving demonstration and inference. A Logic Test might infer the missing symbol in a series or solve a particularly troublesome mathematical equation. The character can also use the Skill to prepare a reasoned argument for debate or philosophical exchange.
+
+The preparations of complex reasoning or complicated problems are Extended Tests.
 
 _Source: DW Core Rulebook, p. 101_
 
@@ -88,7 +92,9 @@ Logic is the ability to think logically, solve puzzles and dissect information r
 
 ### Gambling (BC)
 
-A character can use Logic when participating in games of chance rather than simply relying on blind luck. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Logic Skill. The character with the most Degrees of Success or fewest Degrees of Failure wins the pot. However, this only covers Gambling if the character is attempting to win by playing the game correctly— analysing the odds and playing intelligently. Gamblers often can use bluffing, deception, and outright cheating in order to win. In this case, Deceive may be used to bluff or trick an opponent, while Sleight of Hand may be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
+A character can use Logic when participating in games of chance rather than simply relying on blind luck. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Logic Skill. The character with the most Degrees of Success or fewest Degrees of Failure wins the pot.
+
+However, this only covers Gambling if the character is attempting to win by playing the game correctly— analysing the odds and playing intelligently. Gamblers often can use bluffing, deception, and outright cheating in order to win. In this case, Deceive may be used to bluff or trick an opponent, while Sleight of Hand may be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
 
 ### Ciphers and Decoding (BC)
 
@@ -118,7 +124,9 @@ Logic is the ability to think logically, solve puzzles, and dissect information 
 
 ### Gambling (OW)
 
-A character can use Logic when participating in games of chance rather than simply relying on blind luck. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Logic Skill. The character with the most Degrees of Success or fewest Degrees of Failure wins the pot. However, this only covers Gambling if the character is attempting to win by playing the game correctly—analysing the odds and playing intelligently. Gamblers often use bluffing, deception, and outright cheating in order to win. In this case, Deceive may be used to bluff or trick an opponent, while Sleight of Hand may be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
+A character can use Logic when participating in games of chance rather than simply relying on blind luck. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Logic Skill. The character with the most Degrees of Success or fewest Degrees of Failure wins the pot.
+
+However, this only covers Gambling if the character is attempting to win by playing the game correctly—analysing the odds and playing intelligently. Gamblers often use bluffing, deception, and outright cheating in order to win. In this case, Deceive may be used to bluff or trick an opponent, while Sleight of Hand may be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
 
 ### Ciphers and Decoding (OW)
 
@@ -152,7 +160,9 @@ The GM can call on a player to use the Logic skill when:
 
 ### Gambling (DH2)
 
-A character can use Logic when participating in games of chance rather than simply relying on blind luck. In a typical game, each participant wagers an amount, though these are typically the same, and makes an Opposed test with the Logic skill. The character with the most degrees of success or fewest degrees of failure wins the pot. However, this only covers gambling if the character is attempting to win by playing the game at its basic level— analysing the odds and playing intelligently. Gamblers often use bluffing, deception, and outright cheating in order to win. In this case, Deceive might be used to bluff or trick an opponent, while Sleight of Hand could be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
+A character can use Logic when participating in games of chance rather than simply relying on blind luck. In a typical game, each participant wagers an amount, though these are typically the same, and makes an Opposed test with the Logic skill. The character with the most degrees of success or fewest degrees of failure wins the pot.
+
+However, this only covers gambling if the character is attempting to win by playing the game at its basic level— analysing the odds and playing intelligently. Gamblers often use bluffing, deception, and outright cheating in order to win. In this case, Deceive might be used to bluff or trick an opponent, while Sleight of Hand could be used to palm cards or alter results. These would be opposed by Scrutiny and Awareness, respectively.
 
 ### Ciphers and Decoding (DH2)
 

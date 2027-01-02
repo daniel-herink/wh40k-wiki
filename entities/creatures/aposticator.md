@@ -3,7 +3,7 @@ title: "Aposticator"
 slug: aposticator
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -61,6 +61,8 @@ _Source: BC Tome of Fate, p. 93_
 
 The Exospectre does not tolerate failure. Although many Hereteks seek him out to learn his secrets and labour in his forge as a path to greatness, many more scheme against him to serve their own ambition. Those Hereteks who anger the Exospectre are taken away by masked Excrucimancers into the deepest chambers of Forge Castir to be transformed into hideous conglomerate beasts known as Aposticators.
 
-An Aposticator is a writhing mass of mechadendrites many times longer than a man’s height. At the creature’s apex is a spheroid conglomeration of bionics formed from the heads of those Hereteks unfortunate enough to earn the Exospectre’s wrath. These heads are welded together and wired into one singular—and quite insane—consciousness. Conditioned using stolen xenos torture devices into absolute and unquestioning loyalty, Aposticators serve the Exospectre as guardians, patrollers, and shock troops in the low-gravity conditions of the Stem, where they stride or hover across the ruined setting. From time to time, the Exospectre despatches Aposticators to serve as interim commanders for Forge Castir before a more permanent leader is sent. Even veteran maniples are uneasy at serving under Aposticators, the eerie, harmonically-distorted gestalt voice of the sundered Hereteks making up its body hardly inspiring confidence under the best of conditions.
+An Aposticator is a writhing mass of mechadendrites many times longer than a man’s height. At the creature’s apex is a spheroid conglomeration of bionics formed from the heads of those Hereteks unfortunate enough to earn the Exospectre’s wrath. These heads are welded together and wired into one singular—and quite insane—consciousness. Conditioned using stolen xenos torture devices into absolute and unquestioning loyalty, Aposticators serve the Exospectre as guardians, patrollers, and shock troops in the low-gravity conditions of the Stem, where they stride or hover across the ruined setting.
+
+From time to time, the Exospectre despatches Aposticators to serve as interim commanders for Forge Castir before a more permanent leader is sent. Even veteran maniples are uneasy at serving under Aposticators, the eerie, harmonically-distorted gestalt voice of the sundered Hereteks making up its body hardly inspiring confidence under the best of conditions.
 
 _Source: BC Tome of Fate, p. 93_

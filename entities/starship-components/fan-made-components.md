@@ -2,8 +2,8 @@
 title: "Fan-Made Starship Components"
 slug: fan-made-components
 type: starship-components
-created: 2026-12-31
-updated: 2026-12-31
+created: 2027-01-01
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, fan-made, line-rt]
 sources:
@@ -558,7 +558,9 @@ _Source: RT The Fringe is Yours, p. 155–157_
 
 ## Eldar Character Guide
 
-**Essential Ship Components:** As mentioned at the beginning of the chapter, Eldar have a number of different Essential Components to their ships. Functionally they work in much the same way, Solar Sails provide power to their components instead of the clunky Imperial Plasma Drives, however Holo Fields, replacing Void Shields, instead apply a penalty to any attempting to attack the ship. Included in the table to the right are the power and space statistics of the new essential components, where needed. Descriptions of the various items can be found earlier in the chapter.
+**Essential Ship Components:** As mentioned at the beginning of the chapter, Eldar have a number of different Essential Components to their ships. Functionally they work in much the same way, Solar Sails provide power to their components instead of the clunky Imperial Plasma Drives, however Holo Fields, replacing Void Shields, instead apply a penalty to any attempting to attack the ship. Included in the table to the right are the power and space statistics of the new essential components, where needed.
+
+Descriptions of the various items can be found earlier in the chapter.
 
 **Supplemental Components:** As mentioned earlier in the chapter, Eldar may purchase any Imperial Supplemental Component, pending GM approval. There are certain Supplemental Components, however, that need clarification, namely Eldar weaponry.
 
@@ -601,25 +603,41 @@ _Fan-made material._
 
 Necron Starships are constructed in much the same way as Imperial Starships, with some differences to the rules. Begin by selecting a hull from the Necron Hull Types. After this is done, proceed with selecting Essential Components, checking below to make sure what parts and effects are available.
 
-**Essential Components:** Essential Components are required for a starship to function. A ship must have one (no more) Component from each of the following categories, lest the ship lose some vital function. Without a life sustainer, for instance, the vessel is nothing more than a cold and empty tomb, while a ship would be blind and deaf without an auger array.
+**Essential Components:**
 
-**Reactionless Drive Generator:** An incredibly efficient power supply and means of propulsion, this component provides an incredible amount of power for it's relative size. Utilize Imperial Plasma Drive Statistics located in the Rogue Trader Core Rulebook and other supplements with the same statistics, benefits, and restrictions, but produce an additional 10 points of power. (Statistics: [Plasma Drives](plasma-drives.md).)
+Essential Components are required for a starship to function. A ship must have one (no more) Component from each of the following categories, lest the ship lose some vital function. Without a life sustainer, for instance, the vessel is nothing more than a cold and empty tomb, while a ship would be blind and deaf without an auger array.
 
-**Dolmen Gate Generator:** This myterious component allows Necron Vessels to traverse the immaterium. Utilize Imperial Warp Drive Statistics located in the Rogue Trader Core Rulebook and other supplements with the same statistics, benefits, and restictions, but note that any bonuses that apply to Navigation (Warp) also apply to Navigation (Webway) (Statistics: [Warp Engines](warp-engines.md).)
+**Reactionless Drive Generator:**
+
+An incredibly efficient power supply and means of propulsion, this component provides an incredible amount of power for it's relative size. Utilize Imperial Plasma Drive Statistics located in the Rogue Trader Core Rulebook and other supplements with the same statistics, benefits, and restrictions, but produce an additional 10 points of power. (Statistics: [Plasma Drives](plasma-drives.md).)
+
+**Dolmen Gate Generator:**
+
+This myterious component allows Necron Vessels to traverse the immaterium. Utilize Imperial Warp Drive Statistics located in the Rogue Trader Core Rulebook and other supplements with the same statistics, benefits, and restictions, but note that any bonuses that apply to Navigation (Warp) also apply to Navigation (Webway) (Statistics: [Warp Engines](warp-engines.md).)
 
 **Gauss Deflection Field:** Sheathing Necron Vessels in a protective covering of Gauss energy to prevent anything from breaching their Necrodermis, this component provides protection to Necron ships as they traverse the Immaterium. Utilize Imperial Gellar Field Statistics in the Rogue Trader Core Rulebook with the same statistics, benefits and restrictions. This protection extends to the Webway. (Statistics: [Gellar Fields](gellar-fields.md).)
 
 **Reactive Metal Hull:** Reactive Metal Hulls are able to adapt to incoming munitions and harden to prevent breaching. Utilize Imperial Void Shield statistics located in the Rogue Trader Core Rulebook and other supplements with the same statistics, benefits, and restrictions. (Statistics: [Void Shields](void-shields.md).)
 
-**Necron Bridge:** Necron bridges function much the same as Imperial ones, and and as such provide the same bonuses. Utilize Imperial Bridge Components with the same statistics, benefits, and restrictions presented in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Ship’s Bridges](ships-bridges.md).)
+**Necron Bridge:**
 
-**Necron Recharge Stations:** Necron Recharge Stations provide places throughout the ships for the Soulless Host to recharge themselves or various important technologies. Necron Recharge Stations function with the same statistics, benefits and restrictions as Life Sustainers in the Rogue Trader Core Rulebook and other supplements. These may also include traditional Life Support Systems, such as in Scythe Class Harvest Ships. (Statistics: [Life Sustainers](life-sustainers.md).)
+Necron bridges function much the same as Imperial ones, and and as such provide the same bonuses. Utilize Imperial Bridge Components with the same statistics, benefits, and restrictions presented in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Ship’s Bridges](ships-bridges.md).)
 
-**Necron Stasis Chambers:** Requiring places to store their less intelligent kin, Necron ships utilize Necron Stasis chambers for this task. Necron Stasis Chambers have the same statistics, benefits, and restrictions in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Crew Quarters](crew-quarters.md).)
+**Necron Recharge Stations:**
 
-**Necron Sensor Array:** The starship’s eyes, allowing it to ‘see’ space far beyond the range of normal eyesight. Necron Sensor Arrays function with the same benefits, statistics, and restrictions as Auger Arrays in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Auger Arrays](auger-arrays.md).)
+Necron Recharge Stations provide places throughout the ships for the Soulless Host to recharge themselves or various important technologies. Necron Recharge Stations function with the same statistics, benefits and restrictions as Life Sustainers in the Rogue Trader Core Rulebook and other supplements. These may also include traditional Life Support Systems, such as in Scythe Class Harvest Ships. (Statistics: [Life Sustainers](life-sustainers.md).)
 
-**Essential Component Notes:** While mechanically the same, the appearence of these various ship components is wildly divergent from those of the Imperium of Man. Components may not be given to Imperial vessels unless already the rules already exist in a Xenotech ship section. Those not proficient with Living Metal suffer a -20 to all tests when attempting to work with the technology. (Necrons are considered to be proficient)
+**Necron Stasis Chambers:**
+
+Requiring places to store their less intelligent kin, Necron ships utilize Necron Stasis chambers for this task. Necron Stasis Chambers have the same statistics, benefits, and restrictions in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Crew Quarters](crew-quarters.md).)
+
+**Necron Sensor Array:**
+
+The starship’s eyes, allowing it to ‘see’ space far beyond the range of normal eyesight. Necron Sensor Arrays function with the same benefits, statistics, and restrictions as Auger Arrays in the Rogue Trader Core Rulebook and other supplements. (Statistics: [Auger Arrays](auger-arrays.md).)
+
+**Essential Component Notes:**
+
+While mechanically the same, the appearence of these various ship components is wildly divergent from those of the Imperium of Man. Components may not be given to Imperial vessels unless already the rules already exist in a Xenotech ship section. Those not proficient with Living Metal suffer a -20 to all tests when attempting to work with the technology. (Necrons are considered to be proficient)
 
 **Supplemental Components:** There exist several supplemental components that can be added to Necron ships during their construction, primarily weapons. Rules regarding how to represent Necron Starship weapons are detailed below.
 

@@ -3,7 +3,7 @@ title: "Hervara Sergeant"
 slug: hervara-sergeant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [creature, people-of-the-imperium, line-ow]
 sources:
@@ -52,6 +52,8 @@ _Source: OW Final Testament, p. 126_
 
 ## Description
 
-Most Hervara Excavatory Warrior Sergeants possess battlefield experience only against the Orks that plague their home world. For many, fighting against fellow humans is an unsavoury experience, at best. In addition to any moral misgivings, fighting the armies of the Emperor requires very different tactics and strategies than defending against the primitive Greenskins. While most Hervara Excavatory Warriors Sergeants followed orders when the secession began, others defied their superiors out of loyalty to the Emperor. Some of these loyalists were respected enough that their squads, and perhaps even others, followed their lead, as difficult as the choice was. Many Hervara Excavatory Warriors Sergeants mimic the popular Imperial Guard choice of fighting with a pistol and chainsword, a combination that is particularly suited to the close-quarters combat occurring within the tunnels and chambers beneath Hervara’s surface.
+Most Hervara Excavatory Warrior Sergeants possess battlefield experience only against the Orks that plague their home world. For many, fighting against fellow humans is an unsavoury experience, at best. In addition to any moral misgivings, fighting the armies of the Emperor requires very different tactics and strategies than defending against the primitive Greenskins. While most Hervara Excavatory Warriors Sergeants followed orders when the secession began, others defied their superiors out of loyalty to the Emperor. Some of these loyalists were respected enough that their squads, and perhaps even others, followed their lead, as difficult as the choice was.
+
+Many Hervara Excavatory Warriors Sergeants mimic the popular Imperial Guard choice of fighting with a pistol and chainsword, a combination that is particularly suited to the close-quarters combat occurring within the tunnels and chambers beneath Hervara’s surface.
 
 _Source: OW Final Testament, p. 126_

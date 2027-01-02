@@ -3,7 +3,7 @@ title: "Intervention"
 slug: intervention
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Pried from the grasp of a space hulk, this ship is a relic of an earlier time. No other examples of her class have ever been found in Calixian records, though she is obviously Imperial in manufacture. Dubbed a “Castigator” patrol cruiser, the Intervention is as much a void-faring precinct as a combat vessel. Containing thousands of Arbitrators, Judges, Chasteners, Detectives and Verispex Agents, the vessel serves as a mobile base of operations to hunt down void-based malefactors—of which a Rogue Trader can be the most dangerous example. A significant portion of its internal space is given over to an extensive library containing centuries’ worth of law and precedent from across the Imperium, and to an array of interrogation vaults, courtrooms and incarcery chambers, giving the arbitrators on board all the tools they require to enforce the Lex Imperialis. The rest of the space is given over to macrocannons and a bombardment cannon, allowing the Intervention to combat illegal shipping and bring the Emperor’s Wrath down upon worlds that shy from His dominion.
+Pried from the grasp of a space hulk, this ship is a relic of an earlier time. No other examples of her class have ever been found in Calixian records, though she is obviously Imperial in manufacture. Dubbed a “Castigator” patrol cruiser, the Intervention is as much a void-faring precinct as a combat vessel. Containing thousands of Arbitrators, Judges, Chasteners, Detectives and Verispex Agents, the vessel serves as a mobile base of operations to hunt down void-based malefactors—of which a Rogue Trader can be the most dangerous example.
+
+A significant portion of its internal space is given over to an extensive library containing centuries’ worth of law and precedent from across the Imperium, and to an array of interrogation vaults, courtrooms and incarcery chambers, giving the arbitrators on board all the tools they require to enforce the Lex Imperialis. The rest of the space is given over to macrocannons and a bombardment cannon, allowing the Intervention to combat illegal shipping and bring the Emperor’s Wrath down upon worlds that shy from His dominion.
 
 ## Essential Components
 

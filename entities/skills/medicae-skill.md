@@ -3,7 +3,7 @@ title: "Medicae"
 slug: medicae-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -98,7 +98,11 @@ Limits on First Aid: If you’re not using the optional rules described here, a 
 
 #### Other Uses
 
-A person trained in Medicae can also attend to other injuries beyond Damage. [Blood Loss](../rules/injury-and-healing.md): A Difficult (–10) Medicae Test halts Blood Loss. If the subject is still fighting or has moved while suffering from Blood Loss, the Test is Very Hard (–30) instead. Broken Limbs: A Difficult (–10) Medicae Test is required to safely remove a necrotised limb (which results from a failed Toughness Test made to resist limb loss from a broken limb). A failed Test deals 1d10 points of Damage to the limb location, ignoring Armour. Note that a failed Test also results in Blood Loss.
+A person trained in Medicae can also attend to other injuries beyond Damage.
+
+[Blood Loss](../rules/injury-and-healing.md): A Difficult (–10) Medicae Test halts Blood Loss. If the subject is still fighting or has moved while suffering from Blood Loss, the Test is Very Hard (–30) instead.
+
+Broken Limbs: A Difficult (–10) Medicae Test is required to safely remove a necrotised limb (which results from a failed Toughness Test made to resist limb loss from a broken limb). A failed Test deals 1d10 points of Damage to the limb location, ignoring Armour. Note that a failed Test also results in Blood Loss.
 
 #### Install Implants and Bionic Components
 
@@ -168,13 +172,17 @@ _Source: DH1 The Inquisitor's Handbook, p. 234–236_
 
 ### Prosthetic Deception (DH1)
 
-With your advanced knowledge of anatomy and physiology, you have the ability to make uncannily lifelike prosthetics to assist in disguises. While truly advanced deceptions, such as additional limbs or motive tentacles would require the appropriate use of the Crafting rules from pages 245–248 of The Inquisitor’s Handbook, you can help craft a convincing disguise. Of course it always helps if you possess the correct (often proscribed) knowledge to make the deception truly authentic. A successful Medicae test, along with 1d5 hours of labour, will create appropriate prosthetics—such as dental caps, dermal adhesions, and the like—to give the subject a +10 bonus to their [Disguise](../skills/disguise-skill.md) tests. If the subject of the disguise is a mutant or Xeno, the GM may require that the medicae has the associated [Forbidden Lore](../skills/forbidden-lore-skill.md) skill.
+With your advanced knowledge of anatomy and physiology, you have the ability to make uncannily lifelike prosthetics to assist in disguises. While truly advanced deceptions, such as additional limbs or motive tentacles would require the appropriate use of the Crafting rules from pages 245–248 of The Inquisitor’s Handbook, you can help craft a convincing disguise. Of course it always helps if you possess the correct (often proscribed) knowledge to make the deception truly authentic.
+
+A successful Medicae test, along with 1d5 hours of labour, will create appropriate prosthetics—such as dental caps, dermal adhesions, and the like—to give the subject a +10 bonus to their [Disguise](../skills/disguise-skill.md) tests. If the subject of the disguise is a mutant or Xeno, the GM may require that the medicae has the associated [Forbidden Lore](../skills/forbidden-lore-skill.md) skill.
 
 _Source: DH1 The Radical's Handbook, p. 145_
 
 ### Torment (DH1)
 
-Medicae also have advanced knowledge of pressure points, nerve clusters, and other techniques that can greatly aid in interrogations. These techniques need not involve pain or harm to the victim; waking to find yourself completely paralyzed or unable to feel any sensation can be infinitely more disturbing than more “traditional” methods, and skilled physicians can induce these states and much more. Of course, using their skills in such a manner violates the oaths of the Officio Medicae and potentially their conscience. As with Prosthetic Deception, advanced knowledge may be required for particularly strange or alien specimens, but success in a Medicae roll will grant a +10 bonus to an [Interrogation](../skills/interrogation-skill.md) Test. This task requires 1d5 hours, causes a level of [Fatigue](../rules/injury-and-healing.md) in the target, and carries the same consequences of failure as interrogation in terms of damage and WP test bonuses against future attempts.
+Medicae also have advanced knowledge of pressure points, nerve clusters, and other techniques that can greatly aid in interrogations. These techniques need not involve pain or harm to the victim; waking to find yourself completely paralyzed or unable to feel any sensation can be infinitely more disturbing than more “traditional” methods, and skilled physicians can induce these states and much more. Of course, using their skills in such a manner violates the oaths of the Officio Medicae and potentially their conscience.
+
+As with Prosthetic Deception, advanced knowledge may be required for particularly strange or alien specimens, but success in a Medicae roll will grant a +10 bonus to an [Interrogation](../skills/interrogation-skill.md) Test. This task requires 1d5 hours, causes a level of [Fatigue](../rules/injury-and-healing.md) in the target, and carries the same consequences of failure as interrogation in terms of damage and WP test bonuses against future attempts.
 
 _Source: DH1 The Radical's Handbook, p. 145–146_
 
@@ -192,7 +200,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 107_
 
 ## Rogue Trader
 
-The Medicae Skill helps diagnose and treat injuries by suturing wounds, applying counterseptic, and use of medical devices such as the Narthecium. On individual patients Medicae provides First Aid and Extended Care for short- and long-term treatment. On larger groups of wounded, Medicae can help save the lives of those that can be saved and apply the Emperor’s grace to those who cannot, resulting in fewer overall deaths. It can also help diagnose widespread medical problems and apply the ounce of prevention before the pound of cure becomes necessary.
+The Medicae Skill helps diagnose and treat injuries by suturing wounds, applying counterseptic, and use of medical devices such as the Narthecium. On individual patients Medicae provides First Aid and Extended Care for short- and long-term treatment.
+
+On larger groups of wounded, Medicae can help save the lives of those that can be saved and apply the Emperor’s grace to those who cannot, resulting in fewer overall deaths. It can also help diagnose widespread medical problems and apply the ounce of prevention before the pound of cure becomes necessary.
 
 ### First Aid (RT)
 
@@ -200,7 +210,9 @@ The Medicae Skill performs first aid for the injured, removing a small amount of
 
 ### Extended Care (RT)
 
-Using the Medicae Skill for extended care speeds the healing process. The Explorer can properly treat a number of patients equal to his Intelligence Bonus. Each additional patient imposes a cumulative –10 penalty to the Medicae Tests to provide extended care. For lightly damaged patients, make one Test at the end of each day. For heavily or critically damaged patients, Test once at the end of each week. Success allows the patient to remove twice the normal Damage—removing Critical Damage first—plus 1 point for each Degree of Success. Failure does not adversely affect the patients, who heal at the normal rate. Two or three Degrees of Failure indicate that all lightly and heavily damaged patients take 1 Damage each, using Sudden Death to resolve any Critical Damage (see page 250). Four or more Degrees of Failure indicate all patients take 1d10 Damage, using Sudden Death to resolve Critical Damage. For additional information on Healing, see Chapter IX: Playing the Game.
+Using the Medicae Skill for extended care speeds the healing process. The Explorer can properly treat a number of patients equal to his Intelligence Bonus. Each additional patient imposes a cumulative –10 penalty to the Medicae Tests to provide extended care. For lightly damaged patients, make one Test at the end of each day. For heavily or critically damaged patients, Test once at the end of each week. Success allows the patient to remove twice the normal Damage—removing Critical Damage first—plus 1 point for each Degree of Success. Failure does not adversely affect the patients, who heal at the normal rate. Two or three Degrees of Failure indicate that all lightly and heavily damaged patients take 1 Damage each, using Sudden Death to resolve any Critical Damage (see page 250). Four or more Degrees of Failure indicate all patients take 1d10 Damage, using Sudden Death to resolve Critical Damage.
+
+For additional information on Healing, see Chapter IX: Playing the Game.
 
 ### Diagnose (RT)
 
@@ -216,7 +228,9 @@ _Source: RT Living Errata v1.4, p. 3_
 
 ## Deathwatch
 
-The Medicae Skill helps diagnose and treat injuries by suturing wounds, applying counterseptic, and use of medical devices such as the narthecium. On individual patients, Medicae provides first aid and extended care, for short and long-term treatment. On larger groups of wounded, Medicae can help save the lives of those that can be saved and apply the Emperor’s grace to those who cannot, resulting in fewer overall deaths. It can also help diagnose widespread medical problems and apply the ounce of prevention before the pound of cure becomes necessary.
+The Medicae Skill helps diagnose and treat injuries by suturing wounds, applying counterseptic, and use of medical devices such as the narthecium. On individual patients, Medicae provides first aid and extended care, for short and long-term treatment.
+
+On larger groups of wounded, Medicae can help save the lives of those that can be saved and apply the Emperor’s grace to those who cannot, resulting in fewer overall deaths. It can also help diagnose widespread medical problems and apply the ounce of prevention before the pound of cure becomes necessary.
 
 ### First Aid (DW)
 
@@ -224,7 +238,9 @@ The Medicae Skill performs first aid for the injured, removing a small amount of
 
 ### Extended Care (DW)
 
-Using the Medicae Skill for extended care speeds the healing process. The character can properly treat a number of patients equal to his Intelligence Bonus. Each additional patient imposes a cumulative –10 penalty to Medicae Tests to provide extended care. For lightly damaged patients, make one test at the end of each day. For heavily or critically damaged patients, test once at the end of each week. Success allows each patient to remove twice the normal Damage— removing Critical Damage first—plus 1 additional Damage for each Degree of Success. Failure does not adversely affect the character’s patients, who heal at the normal rate. Two or three Degrees of Failure indicates that all lightly and heavily damaged patients take 1 Damage each, using sudden death to resolve any Critical Damage (see page 250). Four or more Degrees of Failure indicates all patients take 1d10 Damage, using sudden death to resolve Critical Damage. For additional information on Healing, see Chapter VIII: Combat.
+Using the Medicae Skill for extended care speeds the healing process. The character can properly treat a number of patients equal to his Intelligence Bonus. Each additional patient imposes a cumulative –10 penalty to Medicae Tests to provide extended care. For lightly damaged patients, make one test at the end of each day. For heavily or critically damaged patients, test once at the end of each week. Success allows each patient to remove twice the normal Damage— removing Critical Damage first—plus 1 additional Damage for each Degree of Success. Failure does not adversely affect the character’s patients, who heal at the normal rate. Two or three Degrees of Failure indicates that all lightly and heavily damaged patients take 1 Damage each, using sudden death to resolve any Critical Damage (see page 250). Four or more Degrees of Failure indicates all patients take 1d10 Damage, using sudden death to resolve Critical Damage.
+
+For additional information on Healing, see Chapter VIII: Combat.
 
 ### Diagnose (DW)
 
@@ -258,7 +274,9 @@ Heretics can use the Medicae Skill to perform first aid for the injured, removin
 
 ### Extended Care (BC)
 
-Using the Medicae Skill for extended care speeds the healing process. A character can properly treat a number of patients equal to their Intelligence Bonus. For every assistant the character has add an additional one to this number or the character’s Intelligence Bonus again if the assistant also have the Medicae Skill (regardless of their ability). Each additional patient imposes a cumulative –10 penalty to the character’s Medicae Tests to provide extended care. For Lightly Damaged patients, make one test at the end of each day. For heavily or Critically Damaged patients, test once at the end of each week. Success allows a patient to remove twice the normal Damage—removing Critical Damage first—plus one point for each Degree of Success. Failure does not adversely affect patients, who heal at the normal rate. Two or three Degrees of Failure indicates that all Lightly and Heavily Damaged patients take one Damage each, using sudden death to resolve any Critical Damage (see page 247). Four or more Degrees of Failure indicates all patients take 1d10 Damage, using sudden death to resolve Critical Damage. For additional information on Healing, see Chapter VII: Combat.
+Using the Medicae Skill for extended care speeds the healing process. A character can properly treat a number of patients equal to their Intelligence Bonus. For every assistant the character has add an additional one to this number or the character’s Intelligence Bonus again if the assistant also have the Medicae Skill (regardless of their ability). Each additional patient imposes a cumulative –10 penalty to the character’s Medicae Tests to provide extended care. For Lightly Damaged patients, make one test at the end of each day. For heavily or Critically Damaged patients, test once at the end of each week. Success allows a patient to remove twice the normal Damage—removing Critical Damage first—plus one point for each Degree of Success. Failure does not adversely affect patients, who heal at the normal rate. Two or three Degrees of Failure indicates that all Lightly and Heavily Damaged patients take one Damage each, using sudden death to resolve any Critical Damage (see page 247). Four or more Degrees of Failure indicates all patients take 1d10 Damage, using sudden death to resolve Critical Damage.
+
+For additional information on Healing, see Chapter VII: Combat.
 
 ### Diagnose (BC)
 
@@ -266,7 +284,13 @@ The Medicae Skill can also be used to diagnose disease and other ailments, both 
 
 ### Chem-Use (BC)
 
-The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can both create and identify such compounds as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals may require a Medicae Test to administer or apply to a weapon. This Test is usually Challenging, and failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse affects of the chemical or poison. Crafting: Medicae can be used to make all kinds of drugs and poisons from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items is greatly dependant on their complexity, the kind of lab the character has and their access to recipes or assistance. See the Crafting sidebar on page 94 for the kinds of things which can be created using Medicae. Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right material to hand. To create an antidote the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medkit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be four for weak poisons, seven for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these tests depending on the materials available (granting bonuses for labs and assistants).
+The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can both create and identify such compounds as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them.
+
+Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals may require a Medicae Test to administer or apply to a weapon. This Test is usually Challenging, and failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse affects of the chemical or poison.
+
+Crafting: Medicae can be used to make all kinds of drugs and poisons from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items is greatly dependant on their complexity, the kind of lab the character has and their access to recipes or assistance. See the Crafting sidebar on page 94 for the kinds of things which can be created using Medicae.
+
+Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right material to hand. To create an antidote the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medkit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be four for weak poisons, seven for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these tests depending on the materials available (granting bonuses for labs and assistants).
 
 ### Example modifiers (BC)
 
@@ -296,11 +320,21 @@ Medicae is an understanding of the biologis sciences and how to set broken bones
 
 ### First Aid (OW)
 
-A character trained in Medicae can use this Skill to perform first aid, treating minor injuries suffered in the field of operations by suturing lacerations, bandaging abrasions, and plugging punctures. To perform first aid, a character must make a Challenging (+0) Medicae Test, with a –10 penalty if his patient is Heavily Damaged or a –10 penalty for every point of Critical Damage that his patient is currently suffering from if he is Critically Damaged. If he succeeds, he removes an amount of Damage from his patient equal to his Intelligence Bonus plus one additional point of Damage per Degree of Success the healer scores on the Test (removing Critical Damage before normal Damage). A given individual can only be treated with first aid once every 24 hours, and only so long as he is not also undergoing extended care.
+A character trained in Medicae can use this Skill to perform first aid, treating minor injuries suffered in the field of operations by suturing lacerations, bandaging abrasions, and plugging punctures.
+
+To perform first aid, a character must make a Challenging (+0) Medicae Test, with a –10 penalty if his patient is Heavily Damaged or a –10 penalty for every point of Critical Damage that his patient is currently suffering from if he is Critically Damaged. If he succeeds, he removes an amount of Damage from his patient equal to his Intelligence Bonus plus one additional point of Damage per Degree of Success the healer scores on the Test (removing Critical Damage before normal Damage).
+
+A given individual can only be treated with first aid once every 24 hours, and only so long as he is not also undergoing extended care.
 
 ### Extended Care (OW)
 
-A character trained in the Medicae Skill can also perform extended care, treating a number of patients equal to his Intelligence Bonus, plus one patient per assistant (trained or untrained) he has on hand. For each patient beyond this number, he suffers a –10 penalty on his Medicae Tests for extended care. For each assistant trained in the Medicae Skill assisting in the process, he gains a +10 bonus on these Tests. At the end of each 24-hour period of extended care, the primary healer must perform an Ordinary (+10) Medicae Test. If he succeeds, his patients remove twice the normal amount of Damage normally recovered by their natural rates of healing (removing Critical Damage first). On top of this, each patient removes one point of Damage per Degree of Success the healer scores on his Test, and one additional point of Damage per consecutive day of extended care they have received beyond the first. If he fails, none of his patients improve beyond their natural rate of healing. Further, he must choose a number of patients under his care equal to his Degrees of Failure, starting with the most gravely injured (first from among those who are Critically Damaged, then those who are Heavily Damaged, and then finally those who are only Lightly Damaged). Each of these patients must make a Challenging (+0) Toughness Test or suffer one point of Damage per Degree of Failure, not reduced my Armour or Toughness. If this results in any Critical Damage, the patient dies. For additional information on Healing, see Chapter VIII: Combat.
+A character trained in the Medicae Skill can also perform extended care, treating a number of patients equal to his Intelligence Bonus, plus one patient per assistant (trained or untrained) he has on hand. For each patient beyond this number, he suffers a –10 penalty on his Medicae Tests for extended care. For each assistant trained in the Medicae Skill assisting in the process, he gains a +10 bonus on these Tests.
+
+At the end of each 24-hour period of extended care, the primary healer must perform an Ordinary (+10) Medicae Test. If he succeeds, his patients remove twice the normal amount of Damage normally recovered by their natural rates of healing (removing Critical Damage first). On top of this, each patient removes one point of Damage per Degree of Success the healer scores on his Test, and one additional point of Damage per consecutive day of extended care they have received beyond the first.
+
+If he fails, none of his patients improve beyond their natural rate of healing. Further, he must choose a number of patients under his care equal to his Degrees of Failure, starting with the most gravely injured (first from among those who are Critically Damaged, then those who are Heavily Damaged, and then finally those who are only Lightly Damaged). Each of these patients must make a Challenging (+0) Toughness Test or suffer one point of Damage per Degree of Failure, not reduced my Armour or Toughness. If this results in any Critical Damage, the patient dies.
+
+For additional information on Healing, see Chapter VIII: Combat.
 
 ### Diagnose (OW)
 
@@ -308,7 +342,13 @@ The Medicae Skill can also be used to diagnose disease and other ailments, both 
 
 ### Chem-Use (OW)
 
-The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A Skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae Test to administer or apply to a weapon. This test is usually challenging, and failure by four or more Degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse effects of the chemical or poison. Crafting: Medicae can be used to make all kinds of drugs and poisons, from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of lab the character has, and their access to recipes or assistance. See the Crafting sidebar on page 115 for the kinds of things that can be created using Medicae. Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medikit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these Tests depending on the materials available (granting bonuses for labs and assistants).
+The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A Skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them.
+
+Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae Test to administer or apply to a weapon. This test is usually challenging, and failure by four or more Degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse effects of the chemical or poison.
+
+Crafting: Medicae can be used to make all kinds of drugs and poisons, from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of lab the character has, and their access to recipes or assistance. See the Crafting sidebar on page 115 for the kinds of things that can be created using Medicae.
+
+Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medikit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these Tests depending on the materials available (granting bonuses for labs and assistants).
 
 ### Example modifiers (OW)
 
@@ -326,7 +366,11 @@ _Source: OW Core Rulebook, p. 126–127_
 
 ## Dark Heresy (2nd ed.)
 
-Medicae represents the ability to set broken bones, heal wounds, or even perform complicated surgeries such as attaching cybernetics. The techniques involved in treatment may vary substantially based upon the character’s background. A character that learned basic survival skills on a death world might know substantially different treatment methods than one who dwelt within a forge world. Varied backgrounds often lead to changes in the expected outcomes for medical conditions and treatments. A terrible disease that is considered untreatable on a hive world might have a routinely available herbal remedy on a feral world, for example. All characters who face frequent physical trauma achieve some degree of competence in Medicae. This may simply be enough to bind their own wounds in order to avoid an easily-followed trail of blood. Those who specialise in this field may be viewed as saviours by their patients. Alternatively, some may see the healers as blasphemers who have dabbled in treatments that might only be the province of the Emperor or the Omnissiah. The Medicae skill often relies on certain tools (see Chapter V: Armoury) for more complex procedures; even a simple medi-kit can make a significant difference to the effects of this skill. The GM can call on a player to use the Medicae skill when:
+Medicae represents the ability to set broken bones, heal wounds, or even perform complicated surgeries such as attaching cybernetics. The techniques involved in treatment may vary substantially based upon the character’s background. A character that learned basic survival skills on a death world might know substantially different treatment methods than one who dwelt within a forge world. Varied backgrounds often lead to changes in the expected outcomes for medical conditions and treatments. A terrible disease that is considered untreatable on a hive world might have a routinely available herbal remedy on a feral world, for example.
+
+All characters who face frequent physical trauma achieve some degree of competence in Medicae. This may simply be enough to bind their own wounds in order to avoid an easily-followed trail of blood. Those who specialise in this field may be viewed as saviours by their patients. Alternatively, some may see the healers as blasphemers who have dabbled in treatments that might only be the province of the Emperor or the Omnissiah.
+
+The Medicae skill often relies on certain tools (see Chapter V: Armoury) for more complex procedures; even a simple medi-kit can make a significant difference to the effects of this skill. The GM can call on a player to use the Medicae skill when:
 
 - He wants to apply first aid to a wounded ally.
 - He wishes to diagnose an affliction and work out a suitable treatment to treat a fellow member of his warband.
@@ -334,11 +378,21 @@ Medicae represents the ability to set broken bones, heal wounds, or even perform
 
 ### First Aid (DH2)
 
-A character trained in Medicae can use this skill to perform first aid, treating minor injuries suffered in the field of operations by suturing lacerations, bandaging abrasions, and staunching punctured flesh. To perform first aid, a character must make a Challenging (+0) Medicae test, with a –10 penalty if his patient is Heavily Damaged or a –10 penalty for every point of Critical damage if his patient is Critically Damaged. If he succeeds, he removes an amount of damage from his patient equal to his Intelligence bonus, plus one additional point of damage per degree of success he scores on the test (removing Critical damage before normal damage). A given individual can only be treated with first aid once every 24 hours, and only so long as he is not also undergoing extended care.
+A character trained in Medicae can use this skill to perform first aid, treating minor injuries suffered in the field of operations by suturing lacerations, bandaging abrasions, and staunching punctured flesh.
+
+To perform first aid, a character must make a Challenging (+0) Medicae test, with a –10 penalty if his patient is Heavily Damaged or a –10 penalty for every point of Critical damage if his patient is Critically Damaged. If he succeeds, he removes an amount of damage from his patient equal to his Intelligence bonus, plus one additional point of damage per degree of success he scores on the test (removing Critical damage before normal damage).
+
+A given individual can only be treated with first aid once every 24 hours, and only so long as he is not also undergoing extended care.
 
 ### Extended Care (DH2)
 
-The Medicae skill can be used to perform extended care, treating a number of patients equal to an Acolyte’s Intelligence bonus, plus one patient per assistant (trained or untrained) the Acolyte has on hand. For each patient beyond this number, he suffers a –10 penalty on his Medicae tests for extended care. For each assistant trained in the Medicae skill assisting in the process, he gains a +10 bonus on these tests. At the end of each 24-hour period of extended care, the primary healer must perform an Ordinary (+10) Medicae test. If he succeeds, his patients remove twice the normal amount of damage normally recovered by their natural rates of healing (removing Critical damage first). On top of this, each patient removes one point of damage per degree of success the healer scores on his test, and one additional point of damage per consecutive day of extended care they have received beyond the first 24-hour period. If he fails, none of his patients improve beyond their natural rate of healing. Further, he must choose a number of patients under his care equal to his degrees of failure, starting with the most gravely injured (first from among those who are Critically Damaged, then those who are Heavily Damaged, and then finally those who are only Lightly Damaged). Each of these patients must make a Challenging (+0) Toughness test or suffer one point of damage per degree of failure, not reduced by Armour or Toughness. If this results in any Critical damage, the patient dies. For additional information on Healing, see page 244 in Chapter VII: Combat.
+The Medicae skill can be used to perform extended care, treating a number of patients equal to an Acolyte’s Intelligence bonus, plus one patient per assistant (trained or untrained) the Acolyte has on hand. For each patient beyond this number, he suffers a –10 penalty on his Medicae tests for extended care. For each assistant trained in the Medicae skill assisting in the process, he gains a +10 bonus on these tests.
+
+At the end of each 24-hour period of extended care, the primary healer must perform an Ordinary (+10) Medicae test. If he succeeds, his patients remove twice the normal amount of damage normally recovered by their natural rates of healing (removing Critical damage first). On top of this, each patient removes one point of damage per degree of success the healer scores on his test, and one additional point of damage per consecutive day of extended care they have received beyond the first 24-hour period.
+
+If he fails, none of his patients improve beyond their natural rate of healing. Further, he must choose a number of patients under his care equal to his degrees of failure, starting with the most gravely injured (first from among those who are Critically Damaged, then those who are Heavily Damaged, and then finally those who are only Lightly Damaged). Each of these patients must make a Challenging (+0) Toughness test or suffer one point of damage per degree of failure, not reduced by Armour or Toughness. If this results in any Critical damage, the patient dies.
+
+For additional information on Healing, see page 244 in Chapter VII: Combat.
 
 ### Diagnose (DH2)
 
@@ -346,7 +400,13 @@ An Acolyte can also use the Medicae skill to diagnose disease and other ailments
 
 ### Chem-Use (DH2)
 
-The Medicae skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons, or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae test to administer them to a patient or apply them to a weapon. This test is usually Challenging (+0); failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application, and the applicant suffers the adverse effects of the chemical or poison. Crafting: Medicae can be used to make all manner of drugs and poisons, from animal venom and healing unguents to complex drugs such as stimm or spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of facility and equipment available, and access to formulae or assistance. See the Crafting sidebar on page 97 for the kinds of items that can be created using Medicae. Antidotes: A chymist may manufacture an antidote if he can identify the poison or toxin and has the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medi-kit. He then makes an Extended test requiring a number of degrees of success set by the GM, depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons, and 10 for strong poisons. Creating an antidote takes 1d10 hours, and success nets 2d10 doses for that specific poison. The Game Master can modify these tests depending on the materials available (granting bonuses for facilities, equipment, and assistants).
+The Medicae skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons, or finding antidotes to treat them.
+
+Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae test to administer them to a patient or apply them to a weapon. This test is usually Challenging (+0); failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application, and the applicant suffers the adverse effects of the chemical or poison.
+
+Crafting: Medicae can be used to make all manner of drugs and poisons, from animal venom and healing unguents to complex drugs such as stimm or spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of facility and equipment available, and access to formulae or assistance. See the Crafting sidebar on page 97 for the kinds of items that can be created using Medicae.
+
+Antidotes: A chymist may manufacture an antidote if he can identify the poison or toxin and has the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medi-kit. He then makes an Extended test requiring a number of degrees of success set by the GM, depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons, and 10 for strong poisons. Creating an antidote takes 1d10 hours, and success nets 2d10 doses for that specific poison. The Game Master can modify these tests depending on the materials available (granting bonuses for facilities, equipment, and assistants).
 
 ### Example modifiers (DH2)
 

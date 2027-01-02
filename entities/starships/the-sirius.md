@@ -3,7 +3,7 @@ title: "The Sirius"
 slug: the-sirius
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -60,6 +60,8 @@ These modifiers apply to the Sirius, taking Components into account:
 
 ## Using the Sirius
 
-The Sirius is a dangerous and powerful opponent that can operate alone or as part of a larger task force. Although it has fearsome firepower, the truly dangerous part about the ship is its extremely well-trained crew, making it even more formidable than it first appears. If a GM likes, he can use this profile to represent a different Lunar-class cruiser—though if he does so, he should remove the Fearless Crew Rule and decrease the Crew Rating to Crack (40). The Sirius’s tactics are straightforward—it closes with torpedoes, striking the target with a salvo or forcing it to break to one side or another, where the ship can target it with a broadside. Macrobatteries bring down the shields, and lances finish the job. Depending on the situation, it attempts to disengage if reduced to 10 Hull Integrity or less.
+The Sirius is a dangerous and powerful opponent that can operate alone or as part of a larger task force. Although it has fearsome firepower, the truly dangerous part about the ship is its extremely well-trained crew, making it even more formidable than it first appears.
+
+If a GM likes, he can use this profile to represent a different Lunar-class cruiser—though if he does so, he should remove the Fearless Crew Rule and decrease the Crew Rating to Crack (40). The Sirius’s tactics are straightforward—it closes with torpedoes, striking the target with a salvo or forcing it to break to one side or another, where the ship can target it with a broadside. Macrobatteries bring down the shields, and lances finish the job. Depending on the situation, it attempts to disengage if reduced to 10 Hull Integrity or less.
 
 _Source: RT Battlefleet Koronus, p. 65_

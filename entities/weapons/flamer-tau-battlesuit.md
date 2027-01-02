@@ -3,7 +3,7 @@ title: "Flamer (Tau Battlesuit)"
 slug: flamer-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

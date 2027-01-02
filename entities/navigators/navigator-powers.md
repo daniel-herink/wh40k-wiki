@@ -3,7 +3,7 @@ title: "Navigator Powers"
 slug: navigator-powers
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -216,7 +216,9 @@ This is a vile power that is generally only seen by those from either the Shroud
 
 #### Chaos and the Common Citizen, Revisited
 
-Non-player Characters gain Corruption and Insanity in a slightly different manner than the Explorers, who are men and women of importance. While some NPCs may be just as important and powerful as the Explorers, and gain Corruption and Insanity normally, most are beneath the notice of the Dark Gods and warrant only a cursory damnation should they stray from the Emperor’s light. In general, only particularly important NPCs (such as those with the Touched by the Fates Trait) should gain Corruption, Insanity, Malignancies, Mutations, and Disorders as a player character would. All NPCs who are relatively unimportant are instantly killed or warped into a vile (but harmless) Chaos Spawn when they gain 10 Corruption Points or a Malignancy or Mutation. If they suffer 10 Insanity Points or a Disorder, they go catatonic, die due to mental trauma, or become completely insane.
+Non-player Characters gain Corruption and Insanity in a slightly different manner than the Explorers, who are men and women of importance. While some NPCs may be just as important and powerful as the Explorers, and gain Corruption and Insanity normally, most are beneath the notice of the Dark Gods and warrant only a cursory damnation should they stray from the Emperor’s light.
+
+In general, only particularly important NPCs (such as those with the Touched by the Fates Trait) should gain Corruption, Insanity, Malignancies, Mutations, and Disorders as a player character would. All NPCs who are relatively unimportant are instantly killed or warped into a vile (but harmless) Chaos Spawn when they gain 10 Corruption Points or a Malignancy or Mutation. If they suffer 10 Insanity Points or a Disorder, they go catatonic, die due to mental trauma, or become completely insane.
 
 _Source: RT Into the Storm, p. 190–191_
 

@@ -3,7 +3,7 @@ title: "Daemon Generator"
 slug: daemon-generator
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, generators, gm, line-dh1]
 sources:
@@ -53,7 +53,13 @@ Creating a Lesser Daemon has six stages as detailed below:
 
 ## Stage One: Daemon Type
 
-The first stage in creating a new Daemonic entity for Acolytes to face is to determine the type of Daemon. This stage should not be randomly determined but should be chosen to fit the specific needs of the campaign. There are three main kinds of Daemons, each with different levels of power. Lesser Daemons are the foot soldiers of the Dark Gods. They are deadly combatants and even a single Lesser Daemon can doom an entire planet. Cults in service of Warp powers may have Lesser Daemons enslaved to them or may treat them as brothers in arms. A beginning group of Acolytes might be challenged by a single Lesser Daemon. Herald Daemons are powerful entities that can be found at the head of any major incursion. They are direct servants of the Dark Gods, so there are no unaligned Heralds. Daemonic cults often receive their orders from Heralds who also grant power to the leaders of the cult. A single Herald is a challenge for an experienced group of Acolytes. A world with a Herald upon it can only hope for Inquisitorial intervention. Greater Daemons are among the most powerful servants of the Dark Gods. Daemonic cults have been known to sacrifice tens of thousands of innocents in the hopes of calling a single Daemon of such power into the material world. Battling a single Greater Daemon is a challenge for even the mightiest Inquisitors and often entire armies must be sent against it. Should a greater Daemon manifest on a world it is surely doomed, save intervention by the Holy Ordo’s chamber militant—the Grey Knights.
+The first stage in creating a new Daemonic entity for Acolytes to face is to determine the type of Daemon. This stage should not be randomly determined but should be chosen to fit the specific needs of the campaign. There are three main kinds of Daemons, each with different levels of power.
+
+Lesser Daemons are the foot soldiers of the Dark Gods. They are deadly combatants and even a single Lesser Daemon can doom an entire planet. Cults in service of Warp powers may have Lesser Daemons enslaved to them or may treat them as brothers in arms. A beginning group of Acolytes might be challenged by a single Lesser Daemon.
+
+Herald Daemons are powerful entities that can be found at the head of any major incursion. They are direct servants of the Dark Gods, so there are no unaligned Heralds. Daemonic cults often receive their orders from Heralds who also grant power to the leaders of the cult. A single Herald is a challenge for an experienced group of Acolytes. A world with a Herald upon it can only hope for Inquisitorial intervention.
+
+Greater Daemons are among the most powerful servants of the Dark Gods. Daemonic cults have been known to sacrifice tens of thousands of innocents in the hopes of calling a single Daemon of such power into the material world. Battling a single Greater Daemon is a challenge for even the mightiest Inquisitors and often entire armies must be sent against it. Should a greater Daemon manifest on a world it is surely doomed, save intervention by the Holy Ordo’s chamber militant—the Grey Knights.
 
 **Table 4–1: Daemon Types**
 
@@ -155,7 +161,9 @@ All Daemons gain the Daemonic Presence trait as appropriate to its power level. 
 
 ## Stage Five: Manifestations
 
-Each Daemon presents itself differently when transitioning from the formless, howling chaos of the Empyrean to realspace. These traits are referred to as Manifestations. The Manifestation examples provided in the tables below are a starting point. This is an opportunity to create some truly memorable and unique daemons. A daemon’s Manifestation is usually heavily tied to its Allegiance. An experienced Daemon Hunter should be able to guess the Ruinous Power a given Daemon serves by sight alone. Further examples of Manifestation based on Allegiance are discussed in the Gifts of the Ruinous Powers section (starting on page 89).
+Each Daemon presents itself differently when transitioning from the formless, howling chaos of the Empyrean to realspace. These traits are referred to as Manifestations. The Manifestation examples provided in the tables below are a starting point. This is an opportunity to create some truly memorable and unique daemons.
+
+A daemon’s Manifestation is usually heavily tied to its Allegiance. An experienced Daemon Hunter should be able to guess the Ruinous Power a given Daemon serves by sight alone. Further examples of Manifestation based on Allegiance are discussed in the Gifts of the Ruinous Powers section (starting on page 89).
 
 Each distinct Daemon has its own unique and terrifying form. These can either be rolled or chosen to the GM's taste.
 
@@ -201,7 +209,9 @@ Some of the more powerful or bizarre Manifestations can become a signature of th
 
 ## Stage Six: Patron Gifts
 
-[Daemonic Gifts](../corruption-and-mutation/daemonic-gifts.md) are powers given to the Daemon by its Chaos God. Unaligned Daemons do not have access to Daemonic Gifts. Each Daemon gains a number of Gifts, Talents, Traits or Characteristic bonuses based on the patron deity they serve. Daemons may exchange their lesser and greater gifts for those of their patron deity. In addition, each daemon gains additional Gifts based on their type (see Gifts of the Ruinous Powers on page 89).
+[Daemonic Gifts](../corruption-and-mutation/daemonic-gifts.md) are powers given to the Daemon by its Chaos God. Unaligned Daemons do not have access to Daemonic Gifts. Each Daemon gains a number of Gifts, Talents, Traits or Characteristic bonuses based on the patron deity they serve.
+
+Daemons may exchange their lesser and greater gifts for those of their patron deity. In addition, each daemon gains additional Gifts based on their type (see Gifts of the Ruinous Powers on page 89).
 
 ## Stage Seven: Weakness
 
@@ -222,15 +232,29 @@ You have the option of applying a weakness to the Daemon being created. Weakness
 
 ## Stage Eight: Finishing Touches
 
-Now name your Daemon and add some finishing touches. It is advisable to write up a description for the beast, so that the GM is prepared to describe such a horrific creature vividly when it appears in-game. Unaligned daemons usually rely on their natural weaponry, but other daemons may use weapons to defeat their foes. These weapons are discussed on page 102. Daemons may also manifest with primitive weapons such as swords or clubs. These weapons do not have the [Primitive](../qualities/primitive-quality.md) Quality as they are formed from the very stuff of Chaos. Not every Daemon will have two weapons, although they all have the Two-Weapon Wielder (Melee) trait. Lesser Daemons usually have a Threat Rating ranging from Malleus Minoris to Malleus Majoris (though most unaligned Daemons are Malleus Minoris). Heralds range from Malleus Majoris to Malleus Extremis. Greater Daemons are almost all rated at the high end of Malleus Extremis (though some truly powerful threats are rated Malleus Terminus).
+Now name your Daemon and add some finishing touches. It is advisable to write up a description for the beast, so that the GM is prepared to describe such a horrific creature vividly when it appears in-game.
+
+Unaligned daemons usually rely on their natural weaponry, but other daemons may use weapons to defeat their foes. These weapons are discussed on page 102. Daemons may also manifest with primitive weapons such as swords or clubs. These weapons do not have the [Primitive](../qualities/primitive-quality.md) Quality as they are formed from the very stuff of Chaos. Not every Daemon will have two weapons, although they all have the Two-Weapon Wielder (Melee) trait.
+
+Lesser Daemons usually have a Threat Rating ranging from Malleus Minoris to Malleus Majoris (though most unaligned Daemons are Malleus Minoris). Heralds range from Malleus Majoris to Malleus Extremis. Greater Daemons are almost all rated at the high end of Malleus Extremis (though some truly powerful threats are rated Malleus Terminus).
 
 ## The Ruinous Powers
 
-The majority of daemons, even lesser daemons, serve one of the Ruinous Powers. Several common Daemonic Manifestations for followers of each power have been documented. While many may debate the motivations or powers of these daemons, none can argue that they repeatedly appear in the same form. Even those daemons that vary slightly in appearance still possess marked similarities to their brethren. For example, all Bloodletters have horns and carry the Hellblade typical of their master. When creating a new Daemonic threat to challenge the Acolytes, the GM can use these traits to tie it to one of the Dark Gods. While unaligned Daemons exist (notably Furies), they are never as powerful as their aligned counterparts. The Gifts bestowed by the Ruinous Powers elevate a Daemon above the masses of formless beings in the Warp.
+The majority of daemons, even lesser daemons, serve one of the Ruinous Powers. Several common Daemonic Manifestations for followers of each power have been documented. While many may debate the motivations or powers of these daemons, none can argue that they repeatedly appear in the same form.
+
+Even those daemons that vary slightly in appearance still possess marked similarities to their brethren. For example, all Bloodletters have horns and carry the Hellblade typical of their master. When creating a new Daemonic threat to challenge the Acolytes, the GM can use these traits to tie it to one of the Dark Gods.
+
+While unaligned Daemons exist (notably Furies), they are never as powerful as their aligned counterparts. The Gifts bestowed by the Ruinous Powers elevate a Daemon above the masses of formless beings in the Warp.
 
 ### Gifts of the Ruinous Powers
 
-There are four Ruinous Powers. Khorne the Skull Lord is the master of bloodshed. Slaanesh the Dark Prince rules over those who seek pleasure and pain. Nurgle the Grandfather of Plague is the god of pestilence. Lastly, Tzeentch the Changer of Ways is the lord of magic and will. Daemons who are aligned with one of the Ruinous Powers receive further Skills, Talents, Traits, and Powers based on their patron Chaos God. Daemons gain a number of Gifts from their patron god based on their type, as shown on [Table 4–7](#gifts-of-the-ruinous-powers): Patron Gifts. Additional Gifts may be selected to make the Daemon appear more like its patron deity, but these additional Gifts do not have any effect other than to alter the look of the Daemon. A daemon may also exchange his Manifestations for equivelant Gifts of his patron Ruinous Power.
+There are four Ruinous Powers. Khorne the Skull Lord is the master of bloodshed. Slaanesh the Dark Prince rules over those who seek pleasure and pain. Nurgle the Grandfather of Plague is the god of pestilence. Lastly, Tzeentch the Changer of Ways is the lord of magic and will.
+
+Daemons who are aligned with one of the Ruinous Powers receive further Skills, Talents, Traits, and Powers based on their patron Chaos God.
+
+Daemons gain a number of Gifts from their patron god based on their type, as shown on [Table 4–7](#gifts-of-the-ruinous-powers): Patron Gifts.
+
+Additional Gifts may be selected to make the Daemon appear more like its patron deity, but these additional Gifts do not have any effect other than to alter the look of the Daemon. A daemon may also exchange his Manifestations for equivelant Gifts of his patron Ruinous Power.
 
 **Table 4–7: Patron Gifts**
 
@@ -242,7 +266,15 @@ There are four Ruinous Powers. Khorne the Skull Lord is the master of bloodshed.
 
 ### Slaanesh
 
-The Prince of Pleasure is the youngest of the Chaos Gods. Slaanesh is divinely beautiful, but his beauty is so bizarre that it cannot be comprehended by mortal minds. He is the great tempter, impossible to look upon without losing one’s soul. Pleasure cults and nobles often turn to daemons of Slaanesh to help them in their quest for increasingly vile depravities. They operate in secret, undermining the fabric of the Imperium's society. The Gifts of Slaanesh can make a loyal servant supernaturally inspiring to his followers and popular even among his rivals. A Daemonette whispers dark thoughts into the minds of those desperately seeking pleasure or pain. Dark rituals involving unspeakable acts can then lead to possession or a Warp incursion. As a worshipper becomes more devoted to Slaanesh, he inevitably finds that mundane pleasures grow stale. He seeks out ever greater sources of pleasure, pain, or intensity in increasingly debased acts of self-fulfilment and greater hedonistic pursuits. In time, the worshipper will seek out acts he cannot hide from the Inquisition, but by then it may already be too late to stop an incursion. On Scintilla the entirety of the noble House of Thrungg was reduced to only three surviving members in M41.622 when the line was purged by Inquisitor Estroz. Only those members living off world were spared the wrath of the Ordo Malleus after the House’s actions led to the summoning of Merthen the Skindancer. The timely intervention of an Acolyte cell saw to the eventual banishment of the Daemon, but not before Sebellus Hive’s manufacturing potential was crippled for months. Descendants of the House Thrungg survivors are found on Scintilla occasionally, trying to corrupt the powerful noble families in retribution for the House’s fall.
+The Prince of Pleasure is the youngest of the Chaos Gods. Slaanesh is divinely beautiful, but his beauty is so bizarre that it cannot be comprehended by mortal minds. He is the great tempter, impossible to look upon without losing one’s soul.
+
+Pleasure cults and nobles often turn to daemons of Slaanesh to help them in their quest for increasingly vile depravities. They operate in secret, undermining the fabric of the Imperium's society. The Gifts of Slaanesh can make a loyal servant supernaturally inspiring to his followers and popular even among his rivals.
+
+A Daemonette whispers dark thoughts into the minds of those desperately seeking pleasure or pain. Dark rituals involving unspeakable acts can then lead to possession or a Warp incursion.
+
+As a worshipper becomes more devoted to Slaanesh, he inevitably finds that mundane pleasures grow stale. He seeks out ever greater sources of pleasure, pain, or intensity in increasingly debased acts of self-fulfilment and greater hedonistic pursuits. In time, the worshipper will seek out acts he cannot hide from the Inquisition, but by then it may already be too late to stop an incursion.
+
+On Scintilla the entirety of the noble House of Thrungg was reduced to only three surviving members in M41.622 when the line was purged by Inquisitor Estroz. Only those members living off world were spared the wrath of the Ordo Malleus after the House’s actions led to the summoning of Merthen the Skindancer. The timely intervention of an Acolyte cell saw to the eventual banishment of the Daemon, but not before Sebellus Hive’s manufacturing potential was crippled for months. Descendants of the House Thrungg survivors are found on Scintilla occasionally, trying to corrupt the powerful noble families in retribution for the House’s fall.
 
 #### Gifts of Slaanesh
 
@@ -293,7 +325,13 @@ Daemons of Slaanesh gain the following when created:
 
 ### Nurgle
 
-The Great Lord of Entropy, Nurgle is a lord of death in his own fashion. Disease, putrification, decay, and physical corruption are his domain. His body is bloated and sickly, with leaking pus and, rivulets of necrotic green fluid. His leathery skin is cracked with sores, and his intestines are exposed and constantly spilling forth Nurglings. Infestation cults and the sickly often call upon Nurgle for aid in spreading their plagues. The lives of the Imperium's citizens are threatened by contagion spread throughout a hive or planet, a foe most weapons of war are unprepared to battle. The Gifts of Nurgle can make a servant feel welcome and protected. Warm and caring, he protects his children from death by disease, but not its symptoms, in which they learn to revel. His Daemons, the Plaguebearers, bring new and horrific contagions to cultists to spread among humanity so they can perfect each disease and claim souls for their lord. Plague Zombie outbreaks or Warp incursions often occur if an Infestation cult is allowed to prosper. The Rogue Trader vessel Glorious Repose was lost in the Warp after it left Landunder en route to Ganf Magna in 810.M38. It arrived three years ago, emerging from Warp on a dangerous collision course with the planet. With the Imperial Navy weeks away, Planetary Defence Force Captain Tilanders boarded the vessel with fifty of his veteran Guardsman. The ship's course was diverted, but upon their return to Ganf Magna, Tilanders demanded that he and his men be placed in isolation, where they remain to this day. Many have died of a horrible contagion seemingly contracted without any human contact. Each victim suffers from different symptoms, and the entire company currently awaits Inquisitorial investigation and execution.
+The Great Lord of Entropy, Nurgle is a lord of death in his own fashion. Disease, putrification, decay, and physical corruption are his domain. His body is bloated and sickly, with leaking pus and, rivulets of necrotic green fluid. His leathery skin is cracked with sores, and his intestines are exposed and constantly spilling forth Nurglings.
+
+Infestation cults and the sickly often call upon Nurgle for aid in spreading their plagues. The lives of the Imperium's citizens are threatened by contagion spread throughout a hive or planet, a foe most weapons of war are unprepared to battle. The Gifts of Nurgle can make a servant feel welcome and protected. Warm and caring, he protects his children from death by disease, but not its symptoms, in which they learn to revel.
+
+His Daemons, the Plaguebearers, bring new and horrific contagions to cultists to spread among humanity so they can perfect each disease and claim souls for their lord. Plague Zombie outbreaks or Warp incursions often occur if an Infestation cult is allowed to prosper.
+
+The Rogue Trader vessel Glorious Repose was lost in the Warp after it left Landunder en route to Ganf Magna in 810.M38. It arrived three years ago, emerging from Warp on a dangerous collision course with the planet. With the Imperial Navy weeks away, Planetary Defence Force Captain Tilanders boarded the vessel with fifty of his veteran Guardsman. The ship's course was diverted, but upon their return to Ganf Magna, Tilanders demanded that he and his men be placed in isolation, where they remain to this day. Many have died of a horrible contagion seemingly contracted without any human contact. Each victim suffers from different symptoms, and the entire company currently awaits Inquisitorial investigation and execution.
 
 #### Gifts of Nurgle
 
@@ -344,7 +382,13 @@ Daemons of Nurgle gain the following when created:
 
 ### Khorne
 
-The Blood God, Khorne, is in an endless state of rage. He is often depicted sitting upon a massive brass throne atop a mountain formed from the skulls collected by himself and his worshippers. His followers are barbaric death cults filled with bloodthirsty berserkers willing and able to shed blood in the service of their Dark God. The conquest of a planet by the servants of the Blood God is, unsurprisingly, a violent affair. It is not uncommon for battles in the streets to be presaged by the bodies of enemies raised on spikes. Less common, but no less dangerous, is a population’s subtle conversion to Khorne. When gladiatorial games become too popular, vicious, and depraved, those who are vaunted for their martial prowess can become gladiator kings or elite warrior castes who turn to Khorne to gain the power they need to succeed in battle. Through public reverence for these warriors the entire population can be turned to the gory worship of Khorne. Bloodletters, the Lesser Daemons of Khorne, are embodiments of violence. Armed with a vicious sword or axe, the hunt with tactical focus fueled by their own rage. Bloodletters, however, are not without tact and guile. They may fight alongside other daemons or cultists as they gather skulls for the grim trophy racks beneath the brass throne of Khorne. The world of Kulth was torn apart by bloodlust in the aftermath of a repelled Ork invasion. Minor Ork uprisings still occasionally happened when small bands of barbaric Orks would attack the outskirts of the smaller cities only to be repelled by the well-armed Planetary Defense Force. Young nobles began to try to prove themselves worthy of officership by personally felling an Ork and burning its body in front of witnesses. As the officer corps attempted to defeat Orks in more and more spectacular ways, many began to crave the violence of combat. Small private demonstrations of skill at arms were arranged, beginning with trick shots and stunts in the early years but ending with bloody pit fighting among the highest planetary officials. This escalation of violent one-upsmanship amongst these nobles ended in 813.M41 when Inquisitor Vilane made the difficult decision to eradicate the entire Planetary Defence Force, sparking the 19 Hours War that ended with the neartotal destruction of Kulth's southern continent.
+The Blood God, Khorne, is in an endless state of rage. He is often depicted sitting upon a massive brass throne atop a mountain formed from the skulls collected by himself and his worshippers.
+
+His followers are barbaric death cults filled with bloodthirsty berserkers willing and able to shed blood in the service of their Dark God. The conquest of a planet by the servants of the Blood God is, unsurprisingly, a violent affair. It is not uncommon for battles in the streets to be presaged by the bodies of enemies raised on spikes. Less common, but no less dangerous, is a population’s subtle conversion to Khorne. When gladiatorial games become too popular, vicious, and depraved, those who are vaunted for their martial prowess can become gladiator kings or elite warrior castes who turn to Khorne to gain the power they need to succeed in battle. Through public reverence for these warriors the entire population can be turned to the gory worship of Khorne.
+
+Bloodletters, the Lesser Daemons of Khorne, are embodiments of violence. Armed with a vicious sword or axe, the hunt with tactical focus fueled by their own rage. Bloodletters, however, are not without tact and guile. They may fight alongside other daemons or cultists as they gather skulls for the grim trophy racks beneath the brass throne of Khorne.
+
+The world of Kulth was torn apart by bloodlust in the aftermath of a repelled Ork invasion. Minor Ork uprisings still occasionally happened when small bands of barbaric Orks would attack the outskirts of the smaller cities only to be repelled by the well-armed Planetary Defense Force. Young nobles began to try to prove themselves worthy of officership by personally felling an Ork and burning its body in front of witnesses. As the officer corps attempted to defeat Orks in more and more spectacular ways, many began to crave the violence of combat. Small private demonstrations of skill at arms were arranged, beginning with trick shots and stunts in the early years but ending with bloody pit fighting among the highest planetary officials. This escalation of violent one-upsmanship amongst these nobles ended in 813.M41 when Inquisitor Vilane made the difficult decision to eradicate the entire Planetary Defence Force, sparking the 19 Hours War that ended with the neartotal destruction of Kulth's southern continent.
 
 #### Gifts of Khorne
 
@@ -399,7 +443,13 @@ Daemons of Khorne gain the following when created:
 
 ### Tzeentch
 
-The Changer of Ways is the master of sorcery and fortune. His flesh is a mutable canvas of fate that flows chaotically through time. Faces appear and disappear at random on his body, jeering those who look upon him. Should Tzeentch speak, the faces echo every syllable with minor changes in inflection, conveying dozens of possible meanings at once. Machiavellian schemers often form conspiracies of likeminded plotters to achieve their goals. When they begin to crave the power to alter reality, they turn to Tzeentch. The Master of Fortune gifts them with power, but inevitably tricks them into betraying each other in an attempt to push their own personal plans forward. As the cult continues its quest for power, it becomes just another pawn in Tzeentch's infinite maze of plots. Those who attempt to understand the labyrinthine plans of the Great Conspirator tempt insanity, for his plans are beyond the understanding of the mortal mind. The Horror is the embodiment of Tzeentch’s change-based essence, ever mutating in unspeakable and impossible ways. So mutable is a Horror that it can split into two lesser beings and reform into one again. Inquisitor Osbad Teyn was ancient by Imperial standards at nearly four hundred years of service to the Ordo Hereticus. He had witnessed the destruction wrought by the power-hungry within the Calixis Sector for centuries. As he bore witness to their scheming and plans, he discerned a pattern that he could use to thwart Chaos plots. It was subtle and visible only to the longlived, but he knew that the pattern would repeat. He also knew that should he die, this understanding would die with him. In desperation, he turned to the sorcerous arts to unnaturally extend his own life so that he could continue to root out conspiracies within the Ecclesiarchy. Unfortunately, his own greed for life and power got the better of him. Now fully devoted to the worship of Tzeentch, Osbad Teyn has been declared Carta Extremis and is currently pursued by Ordo Malleus Inquisitors.
+The Changer of Ways is the master of sorcery and fortune. His flesh is a mutable canvas of fate that flows chaotically through time. Faces appear and disappear at random on his body, jeering those who look upon him. Should Tzeentch speak, the faces echo every syllable with minor changes in inflection, conveying dozens of possible meanings at once.
+
+Machiavellian schemers often form conspiracies of likeminded plotters to achieve their goals. When they begin to crave the power to alter reality, they turn to Tzeentch. The Master of Fortune gifts them with power, but inevitably tricks them into betraying each other in an attempt to push their own personal plans forward. As the cult continues its quest for power, it becomes just another pawn in Tzeentch's infinite maze of plots. Those who attempt to understand the labyrinthine plans of the Great Conspirator tempt insanity, for his plans are beyond the understanding of the mortal mind.
+
+The Horror is the embodiment of Tzeentch’s change-based essence, ever mutating in unspeakable and impossible ways. So mutable is a Horror that it can split into two lesser beings and reform into one again.
+
+Inquisitor Osbad Teyn was ancient by Imperial standards at nearly four hundred years of service to the Ordo Hereticus. He had witnessed the destruction wrought by the power-hungry within the Calixis Sector for centuries. As he bore witness to their scheming and plans, he discerned a pattern that he could use to thwart Chaos plots. It was subtle and visible only to the longlived, but he knew that the pattern would repeat. He also knew that should he die, this understanding would die with him. In desperation, he turned to the sorcerous arts to unnaturally extend his own life so that he could continue to root out conspiracies within the Ecclesiarchy. Unfortunately, his own greed for life and power got the better of him. Now fully devoted to the worship of Tzeentch, Osbad Teyn has been declared Carta Extremis and is currently pursued by Ordo Malleus Inquisitors.
 
 #### Gifts of Tzeentch
 

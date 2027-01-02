@@ -3,7 +3,7 @@ title: "Enemy"
 slug: enemy
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -53,7 +53,9 @@ sources:
 
 ### Dark Heresy (1st ed.), Rogue Trader – Core Rulebook
 
-The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance, and the approval of the GM, if the Acolyte has redeemed himself with the group in question.
+The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty.
+
+The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance, and the approval of the GM, if the Acolyte has redeemed himself with the group in question.
 
 _Source: DH1 Ascension, p. 113_
 
@@ -75,7 +77,11 @@ _Source: DW Core Rulebook, p. 117_
 
 ### Black Crusade, Only War
 
-The opposite of Peer; the character is particularly despised and possibly hunted by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group and the GM may use them to complicate his life from time to time. Unlike other talents this talent does not cost any experience points to purchase and cannot be taken as an advance. Instead the GM and player may agree to award this talent when appropriate to the adventure or campaign. This talent can be removed with an Elite Advance, and the approval of the GM, if the character has redeemed himself with the group in question. This Talent may be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly hate the Heretic, and want to see him dead. In game terms, the penalty to Fellowship Tests increases to –10 times X, with X being the number of times the Talent has been awarded.
+The opposite of Peer; the character is particularly despised and possibly hunted by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group and the GM may use them to complicate his life from time to time.
+
+Unlike other talents this talent does not cost any experience points to purchase and cannot be taken as an advance. Instead the GM and player may agree to award this talent when appropriate to the adventure or campaign. This talent can be removed with an Elite Advance, and the approval of the GM, if the character has redeemed himself with the group in question.
+
+This Talent may be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly hate the Heretic, and want to see him dead. In game terms, the penalty to Fellowship Tests increases to –10 times X, with X being the number of times the Talent has been awarded.
 
 _Source: BC Core Rulebook, p. 124_
 
@@ -83,7 +89,11 @@ Same text in: OW Core Rulebook, p. 144.
 
 ### Dark Heresy (2nd ed.)
 
-The opposite of Peer (see page 130); the Acolyte is particularly despised and possibly hunted by a specific social group or organisation, heretical cult, or xenos race. He suffers an additional –10 penalty to Fellowship and Influence tests when dealing with this group, and the GM can use them to complicate his life from time to time. Unlike other talents, Enemy does not cost any xp to purchase and cannot be taken as an advance. Instead the GM and player can agree to award it when appropriate to the adventure or campaign. It can be removed with the approval of the GM, if the character has redeemed himself with the group in question. The Enemy talent can be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly hate the Acolyte and want to see him dead. In game terms, the penalty to Fellowship tests increases to –10 times X.
+The opposite of Peer (see page 130); the Acolyte is particularly despised and possibly hunted by a specific social group or organisation, heretical cult, or xenos race. He suffers an additional –10 penalty to Fellowship and Influence tests when dealing with this group, and the GM can use them to complicate his life from time to time.
+
+Unlike other talents, Enemy does not cost any xp to purchase and cannot be taken as an advance. Instead the GM and player can agree to award it when appropriate to the adventure or campaign. It can be removed with the approval of the GM, if the character has redeemed himself with the group in question.
+
+The Enemy talent can be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly hate the Acolyte and want to see him dead. In game terms, the penalty to Fellowship tests increases to –10 times X.
 
 _Source: DH2 Core Rulebook, p. 127_
 

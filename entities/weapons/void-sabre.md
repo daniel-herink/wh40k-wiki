@@ -3,7 +3,7 @@ title: "Void Sabre"
 slug: void-sabre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -27,7 +27,9 @@ class: ["Melee"]
 
 ### Rogue Trader – The Navis Primer
 
-Supposedly cursed blades that many high-ranking Eldar void pirates carry, these wraithbone swords are embedded with shards of strange crystal formations found on certain worlds in the dark fringes of space. Many Craftworlders look upon the blades with a mixture of disdain and fear, but many amongst the ranks of the Eldar Corsairs carry them as badges of honour. If a character wielding a void sabre scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt) when rolling for Damage caused by this weapon, he adds +8 to the weapon’s Penetration for that attack.
+Supposedly cursed blades that many high-ranking Eldar void pirates carry, these wraithbone swords are embedded with shards of strange crystal formations found on certain worlds in the dark fringes of space. Many Craftworlders look upon the blades with a mixture of disdain and fear, but many amongst the ranks of the Eldar Corsairs carry them as badges of honour.
+
+If a character wielding a void sabre scores [Righteous Fury](../rules/attacks.md#righteous-fury-rt) when rolling for Damage caused by this weapon, he adds +8 to the weapon’s Penetration for that attack.
 
 _Source: RT The Navis Primer, p. 124_
 

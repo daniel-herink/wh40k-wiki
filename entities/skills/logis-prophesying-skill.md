@@ -3,7 +3,7 @@ title: "Logis Prophesying"
 slug: logis-prophesying-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [skill, line-dh1]
 sources:
@@ -21,7 +21,11 @@ sources:
 
 ## Dark Heresy (1st ed.)
 
-This skill encompasses the ability to analyse all of the past and present information available for a given situation, in order to be able to find the most probable future outcome. This method of techno-divination has many forms, from data stack analysis, to neural pathway insight, and even systematic binary omens. The use of this skill allows one to focus so perfectly on the past and current events centring on a specific person, place, or thing, that the user can then predict the next logical step or event that object will experience. While the user is able to extract the most probable future outcome, that is by no means the outcome that will happen. The roles of outside influences, no matter how minute, can lead to outcomes that the user of this skill can not even hypothesise. To use this Skill, the GM assigns a Test Difficulty depending on the outcome the character is trying to discern; Table 2–5: Logis Prophesying Examples gives guidance on the Difficulty to be assigned on the Test. The more information the character has about the object or person, the easier the Skill Test becomes. As a rough guide, a Success with this Skill allows the user to know the most probable outcome or location, with each additional Degree of Success either offering the next step in the chain of events for the object or the next most probable location. This skill costs 300 xp and is available to Tech-Priests at Rank 4 and above. The Logis Prophesysing +10 for this Skill is available to Tech-Priests at Rank 7.
+This skill encompasses the ability to analyse all of the past and present information available for a given situation, in order to be able to find the most probable future outcome. This method of techno-divination has many forms, from data stack analysis, to neural pathway insight, and even systematic binary omens. The use of this skill allows one to focus so perfectly on the past and current events centring on a specific person, place, or thing, that the user can then predict the next logical step or event that object will experience. While the user is able to extract the most probable future outcome, that is by no means the outcome that will happen. The roles of outside influences, no matter how minute, can lead to outcomes that the user of this skill can not even hypothesise.
+
+To use this Skill, the GM assigns a Test Difficulty depending on the outcome the character is trying to discern; Table 2–5: Logis Prophesying Examples gives guidance on the Difficulty to be assigned on the Test. The more information the character has about the object or person, the easier the Skill Test becomes. As a rough guide, a Success with this Skill allows the user to know the most probable outcome or location, with each additional Degree of Success either offering the next step in the chain of events for the object or the next most probable location.
+
+This skill costs 300 xp and is available to Tech-Priests at Rank 4 and above. The Logis Prophesysing +10 for this Skill is available to Tech-Priests at Rank 7.
 
 | Test Difficulty | Example |
 |---|---|

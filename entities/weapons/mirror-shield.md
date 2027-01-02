@@ -3,7 +3,7 @@ title: "Mirror Shield"
 slug: mirror-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,6 +25,8 @@ class: ["Melee"]
 
 **Class:** Melee (Primitive)
 
-Made famous by the Royal Scourges of Sepheris Secundus, the mirror shield is an ornate rectangular device capable of covering about two-thirds of its wielder’s body. Constructed from layers of metal and stained crystal—silicate glass, baring the colourful crests and armorials of the nobility, the refractive glass gives the shield a mirrored effect known to repel las weapon shots of low strength. As such, it is considered an exemplar of ennobled warfare and “affairs of honour” on a world were such advanced weapons are restricted to the elite retainers of the ruling barons. If used as cover against ranged attacks, the shield is large enough to protect the arm it is carried in and one other location (usually the body) providing AP 8 (Primitive). Thanks to its special construction sepherin mirror shield retains its full AP value against las weapons.
+Made famous by the Royal Scourges of Sepheris Secundus, the mirror shield is an ornate rectangular device capable of covering about two-thirds of its wielder’s body. Constructed from layers of metal and stained crystal—silicate glass, baring the colourful crests and armorials of the nobility, the refractive glass gives the shield a mirrored effect known to repel las weapon shots of low strength. As such, it is considered an exemplar of ennobled warfare and “affairs of honour” on a world were such advanced weapons are restricted to the elite retainers of the ruling barons.
+
+If used as cover against ranged attacks, the shield is large enough to protect the arm it is carried in and one other location (usually the body) providing AP 8 (Primitive). Thanks to its special construction sepherin mirror shield retains its full AP value against las weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 98 (described under “Sepherin Mirror Shield”)_

@@ -3,7 +3,7 @@ title: "Blather"
 slug: blather-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [skill, line-dh1, line-rt]
 sources:
@@ -51,6 +51,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 226_
 
 ## Rogue Trader
 
-Blather allows the Explorer to stall for time with a confusing or distracting stream of conversation. Blather Tests are always Opposed by the target’s Willpower, or Scrutiny if the target actively suspects the tactic. Winning the Opposed Test results in the opponent’s bemused inaction for his entire round. For every degree of success, the Explorer has dumbfounded the target for an additional round. Loosing the Opposed Test means that everyone involved may act normally. Some Talents allow the Explorer to use Blather against many opponents. However, even without these Talents, he can affect a number of targets equal to his Fellowship Bonus if he is able to win the Opposed Test. If the group shares similar Characteristics, the GM may roll a single Willpower Test for the group to save time. While the Explorer’s opponents may be confused by his banter, they will not remain inactive in the face of obvious danger or preparations to harm them. The character and his target must share a common language or the Test fails automatically.
+Blather allows the Explorer to stall for time with a confusing or distracting stream of conversation. Blather Tests are always Opposed by the target’s Willpower, or Scrutiny if the target actively suspects the tactic. Winning the Opposed Test results in the opponent’s bemused inaction for his entire round. For every degree of success, the Explorer has dumbfounded the target for an additional round. Loosing the Opposed Test means that everyone involved may act normally.
+
+Some Talents allow the Explorer to use Blather against many opponents. However, even without these Talents, he can affect a number of targets equal to his Fellowship Bonus if he is able to win the Opposed Test. If the group shares similar Characteristics, the GM may roll a single Willpower Test for the group to save time.
+
+While the Explorer’s opponents may be confused by his banter, they will not remain inactive in the face of obvious danger or preparations to harm them. The character and his target must share a common language or the Test fails automatically.
 
 _Source: RT Core Rulebook, p. 78_

@@ -3,7 +3,7 @@ title: "Gore"
 slug: gore
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, outlaws-and-renegades, line-dh1]
 sources:
@@ -38,6 +38,8 @@ _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 48_
 
 ## Description
 
-Gore, the leader of the Cadavers, is no less dangerous than Lord Sunderbone in his own right. An insidious and cunning psyker, his devoted gangers will give their lives to defend him and he is more than willing to let them do so as he uses his powers from a safe distance. What he lacks compared to Sunderbone in raw combat prowess, he makes up for in intelligence and the versatility of his psychic powers. If Gore is accompanied by the Shock-Troopers (one per Acolyte) created from Blasphemy Zero's offspring, the battle against him is deadlier still. The Shock-Troopers obey him without question and pin the Acolytes down in melee while Gore's psychic assaults finish off those who do not succumb to their mutated claws.
+Gore, the leader of the Cadavers, is no less dangerous than Lord Sunderbone in his own right. An insidious and cunning psyker, his devoted gangers will give their lives to defend him and he is more than willing to let them do so as he uses his powers from a safe distance. What he lacks compared to Sunderbone in raw combat prowess, he makes up for in intelligence and the versatility of his psychic powers.
+
+If Gore is accompanied by the Shock-Troopers (one per Acolyte) created from Blasphemy Zero's offspring, the battle against him is deadlier still. The Shock-Troopers obey him without question and pin the Acolytes down in melee while Gore's psychic assaults finish off those who do not succumb to their mutated claws.
 
 _Source: DH1 Apostasy Gambit 2: Church of the Damned, p. 48_

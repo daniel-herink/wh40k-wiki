@@ -3,7 +3,7 @@ title: "Evaluate"
 slug: evaluate-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -45,7 +45,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 232_
 
 ## Rogue Trader
 
-The Explorer can use Evaluate to determine the approximate value of an object or group of items. Thus, the Skill can be used on a single power sword or a cargo hold full of lasrifles. Success on the Evaluate Test reveals the item’s Availability Modifier (see page 272). Additional Degrees of Success will give additional information about the objects. A failure results in the miscalculation of an item’s true value, with the degree of error increasing with each Degree of Failure. The GM should roll Evaluate Tests and only reveal what the Explorer believes to be true. The difficulty of the Test should be adjusted for the Explorer’s access to the item and the time allowed by the seller. Using Evaluate on large cargoes requires an Extended Test, though the Explorer can appraise single items in about a minute. Additionally, Evaluate can be used at the GM’s discretion to assist with determining the requirements for Endeavours (see page 277).
+The Explorer can use Evaluate to determine the approximate value of an object or group of items. Thus, the Skill can be used on a single power sword or a cargo hold full of lasrifles. Success on the Evaluate Test reveals the item’s Availability Modifier (see page 272). Additional Degrees of Success will give additional information about the objects. A failure results in the miscalculation of an item’s true value, with the degree of error increasing with each Degree of Failure. The GM should roll Evaluate Tests and only reveal what the Explorer believes to be true.
+
+The difficulty of the Test should be adjusted for the Explorer’s access to the item and the time allowed by the seller. Using Evaluate on large cargoes requires an Extended Test, though the Explorer can appraise single items in about a minute. Additionally, Evaluate can be used at the GM’s discretion to assist with determining the requirements for Endeavours (see page 277).
 
 _Source: RT Core Rulebook, p. 82_
 

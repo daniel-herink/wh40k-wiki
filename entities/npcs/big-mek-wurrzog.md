@@ -3,7 +3,7 @@ title: "Big Mek Wurrzog"
 slug: big-mek-wurrzog
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, orks, line-dw]
 sources:
@@ -46,7 +46,11 @@ _Source: DW Mark of the Xenos, p. 65_
 
 ## Description
 
-Some Orks possess a natural gift for engineering and tinkering with technology. These Orks are known as Meks or Mekaniaks, and it is they who build, modify, and maintain the machines and weapons of the greenskin race. Meks are often obsessed with creating ever more elaborate and powerful machines of war to unleash upon the enemy. Some particularly visionary Meks gather a number of acolytes, followers, and other Meks under their authority. These Orks become known as Big Meks, and they are true masters of Orky technology. Big Mek Wurrzog is one such Ork, and he has gathered a small warband around him and his workshop, located somewhere in the Slinnar Drift region of the Jericho Reach. Wurrzog has a fascination with the technology of the Tau Empire, and his band of Orks has made a number of raids against the Velk’han Sept. The Big Mek has, in fact, crafted a special “kustom” force field by looting one of the Tau Shield Drones and modifying it (often by applying various whacks with his wrench). He keeps the drone on a chained tether to keep its protection for himself. Wurrzog has somehow discovered the presence of a number of Deathwatch Watch Stations, and he is currently planning a particularly “kunning” raid to try and capture some of the Deathwatch’s esoteric wargear for his own purposes.
+Some Orks possess a natural gift for engineering and tinkering with technology. These Orks are known as Meks or Mekaniaks, and it is they who build, modify, and maintain the machines and weapons of the greenskin race. Meks are often obsessed with creating ever more elaborate and powerful machines of war to unleash upon the enemy.
+
+Some particularly visionary Meks gather a number of acolytes, followers, and other Meks under their authority. These Orks become known as Big Meks, and they are true masters of Orky technology. Big Mek Wurrzog is one such Ork, and he has gathered a small warband around him and his workshop, located somewhere in the Slinnar Drift region of the Jericho Reach.
+
+Wurrzog has a fascination with the technology of the Tau Empire, and his band of Orks has made a number of raids against the Velk’han Sept. The Big Mek has, in fact, crafted a special “kustom” force field by looting one of the Tau Shield Drones and modifying it (often by applying various whacks with his wrench). He keeps the drone on a chained tether to keep its protection for himself. Wurrzog has somehow discovered the presence of a number of Deathwatch Watch Stations, and he is currently planning a particularly “kunning” raid to try and capture some of the Deathwatch’s esoteric wargear for his own purposes.
 
 ### Adventure Seed
 

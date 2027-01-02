@@ -3,7 +3,7 @@ title: "Performer"
 slug: performer-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -39,7 +39,9 @@ _Source: DH1 Core Rulebook, p. 106_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: Dancer, Musician, Singer and Storyteller. Others may be available with the GMs discretion. As useful as the Performer skill is to entertaining fellow Acolytes on lengthy space voyages, it is perhaps more useful in distracting opponents or providing a useful cover story when undercover.
+Skill Group: Dancer, Musician, Singer and Storyteller. Others may be available with the GMs discretion.
+
+As useful as the Performer skill is to entertaining fellow Acolytes on lengthy space voyages, it is perhaps more useful in distracting opponents or providing a useful cover story when undercover.
 
 #### Innuendo
 

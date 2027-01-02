@@ -3,7 +3,7 @@ title: "Advancement (RT)"
 slug: advancement-rt
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, character-creation, line-rt]
 sources:
@@ -19,11 +19,19 @@ sources:
 
 ## Career Paths
 
-To become a Rogue Trader or join one’s trusted retinue is to become one of a very select few in the Imperium—those with the power to leave it behind. Rogue Traders have the power to step beyond the oppressive laws and controls of the Imperium of Mankind, to pass beyond its boundaries into the darkness that surrounds the flickering fires of civilisation. To do this requires a unique breed of self-confidence (some would say arrogance). The countless trillions that live amongst the Imperium’s innumerable worlds have traded their freedom for security, an all too precious commodity in a galaxy full of danger and lurking horror. As a Rogue Trader and his trusted companions, however, you have regained your independence—at the cost of safety and security. When you walk amongst the alien and forsaken worlds beyond the Emperor’s light, you do so with none to rely on save yourself. The consequences you will endure should you fail are too terrible to consider…but the rewards should you succeed are equally limitless. Those able to accept the risks and grasp the prize offered in return are a disparate and varied bunch. Arch-militants see the obstacles to their fortunes as something to be overcome with a keen eye and trusty boltgun, while the Seneschals know that knowledge and information are the true routes to prominence. A Navigator charts paths to glory through the treacherous currents of the Immaterium while a Missionary inspires his fellows to ever greater deeds in the God-Emperor’s name. They are all united by the iron will of the Rogue Trader, by whose authority their efforts are directed to a greater whole. Your Career Path represents your character’s abilities and potential, your role amongst a Rogue Trader’s crew. It will define who you were before you signed on, as well as who you become once you venture beyond the Imperium’s boundaries. Your career defines how you are viewed by those you meet, the skills and abilities you can learn, and by what means you will become wealthy, powerful, and revered (or feared) as a legend in the 41st Millennium.
+To become a Rogue Trader or join one’s trusted retinue is to become one of a very select few in the Imperium—those with the power to leave it behind. Rogue Traders have the power to step beyond the oppressive laws and controls of the Imperium of Mankind, to pass beyond its boundaries into the darkness that surrounds the flickering fires of civilisation.
+
+To do this requires a unique breed of self-confidence (some would say arrogance). The countless trillions that live amongst the Imperium’s innumerable worlds have traded their freedom for security, an all too precious commodity in a galaxy full of danger and lurking horror. As a Rogue Trader and his trusted companions, however, you have regained your independence—at the cost of safety and security. When you walk amongst the alien and forsaken worlds beyond the Emperor’s light, you do so with none to rely on save yourself. The consequences you will endure should you fail are too terrible to consider…but the rewards should you succeed are equally limitless.
+
+Those able to accept the risks and grasp the prize offered in return are a disparate and varied bunch. Arch-militants see the obstacles to their fortunes as something to be overcome with a keen eye and trusty boltgun, while the Seneschals know that knowledge and information are the true routes to prominence. A Navigator charts paths to glory through the treacherous currents of the Immaterium while a Missionary inspires his fellows to ever greater deeds in the God-Emperor’s name. They are all united by the iron will of the Rogue Trader, by whose authority their efforts are directed to a greater whole.
+
+Your Career Path represents your character’s abilities and potential, your role amongst a Rogue Trader’s crew. It will define who you were before you signed on, as well as who you become once you venture beyond the Imperium’s boundaries. Your career defines how you are viewed by those you meet, the skills and abilities you can learn, and by what means you will become wealthy, powerful, and revered (or feared) as a legend in the 41st Millennium.
 
 ### Getting Started
 
-Your character’s Career Path is decided during the character creation process. Beginning with your Home World, you will make selections on the Origin Path that will determine your Career (see page 15). Each Career Path has its own dedicated section within this chapter. Once you know what path your character is following, take the time to have a good read through the appropriate section. This will tell you all the important things you need to know about playing your character, and how you can expect your character to develop over time.
+Your character’s Career Path is decided during the character creation process. Beginning with your Home World, you will make selections on the Origin Path that will determine your Career (see page 15).
+
+Each Career Path has its own dedicated section within this chapter. Once you know what path your character is following, take the time to have a good read through the appropriate section. This will tell you all the important things you need to know about playing your character, and how you can expect your character to develop over time.
 
 **Table 2–1: Careers**
 
@@ -54,7 +62,9 @@ _Source: RT Core Rulebook, p. 37–38_
 
 ## Character Advancements
 
-As you adventure through the 41st Millennium, your character will have plenty of opportunity to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make him unique. There are three types of improvements you can select for your character:
+As you adventure through the 41st Millennium, your character will have plenty of opportunity to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make him unique.
+
+There are three types of improvements you can select for your character:
 
 - Characteristic Advance—Increases your raw abilities
 - Rank Increase—Opens new training opportunities
@@ -64,30 +74,48 @@ In addition to the Advances listed for the Ranks within your Career Path, someti
 
 ### Characteristic Advances
 
-A Characteristic Advance is an increase to your character’s raw abilities. When you buy a Characteristic Advance, you add +5 to the Characteristic on your character sheet. Characteristic Advancements are divided into four progression levels. These are as follows:
+A Characteristic Advance is an increase to your character’s raw abilities. When you buy a Characteristic Advance, you add +5 to the Characteristic on your character sheet.
+
+Characteristic Advancements are divided into four progression levels. These are as follows:
 
 - **Simple:** A small fulfillment of your potential.
 - **Intermediate:** A significant improvement to your capabilities.
 - **Trained:** Active, focused effort upon improving your prowess.
 - **Expert:** The limit of your natural capabilities.
 
-As you set about increasing a Characteristic, you must progress through each of the progression levels in turn, starting at Simple and ending with Expert. The costs for these increases for each Career are listed in the relevant Career section in a table, which looks like this:
+As you set about increasing a Characteristic, you must progress through each of the progression levels in turn, starting at Simple and ending with Expert.
+
+The costs for these increases for each Career are listed in the relevant Career section in a table, which looks like this:
 
 | Characteristic | Simple | Intermediate | Trained | Expert |
 |---|---|---|---|---|
 | Willpower | 250 xp | 500 xp | 750 xp | 1,000 xp |
 
-As you can see, the first +5 increase to a Rogue Trader’s Willpower costs 250 xp; the next +5 (the Intermediate progression level) costs 500 xp; a further +5 improvement (the Trained progression level) costs 750 xp; while the final possible improvement (Expert progression level) costs 1,000 xp. The costs for Characteristic Advances are cumulative. So you couldn’t just pay 500 xp for a +10 increase. Instead, you’d pay 250 xp for the Simple Advance, and then pay 500 xp for the Intermediate Advance.
+As you can see, the first +5 increase to a Rogue Trader’s Willpower costs 250 xp; the next +5 (the Intermediate progression level) costs 500 xp; a further +5 improvement (the Trained progression level) costs 750 xp; while the final possible improvement (Expert progression level) costs 1,000 xp.
+
+The costs for Characteristic Advances are cumulative. So you couldn’t just pay 500 xp for a +10 increase. Instead, you’d pay 250 xp for the Simple Advance, and then pay 500 xp for the Intermediate Advance.
 
 **Example:** Jonas wants to increase the Willpower of his Rogue Trader character. His starting Willpower is 34, and it will cost Jonas 250 xp to buy the Simple Willpower Advance. He spends 250 xp, increasing his character’s Willpower to 39. Jonas wants to raise his character’s Willpower even higher, so he spends another 500 xp (the cost of the Intermediate Advance) to increase his Rogue Trader’s Willpower by another +5. In the end, Jonas’s Rogue Trader has increased his Willpower to 44 (34+5+5=44), and has spent 750 xp to do so (250+500=750).
 
 ### Ranks
 
-Your Rank is a general measure of your experience and capabilities. It represents the progression of your character’s abilities as he grows in wealth, power, and status. Your Rank is determined by the total amount of Experience Points your character has spent. The Advancement Scheme for each Rank has a combination of Skills and Talents, which you may purchase with xp. You may buy Advances from any Rank Advancement Scheme that you currently hold or have previously held. As your Rank rises, you have access to more and more Advancement Schemes, and therefore have more options on how to customise your character. As with Characteristic Advances, it is easy to gain Ranks to start with, but it becomes progressively harder throughout the life of your character. Each Career Path has unique Ranks. As your character progresses in power, you may sometimes find yourself eligible for two or more Ranks. When this occurs, you must make a choice between the Ranks available to you. Some of the greater Ranks have prerequisites attached to them. These are things like Skills, Characteristic levels, or previous Ranks that you must possess before you can choose a particular Rank.
+Your Rank is a general measure of your experience and capabilities. It represents the progression of your character’s abilities as he grows in wealth, power, and status. Your Rank is determined by the total amount of Experience Points your character has spent. The Advancement Scheme for each Rank has a combination of Skills and Talents, which you may purchase with xp.
+
+You may buy Advances from any Rank Advancement Scheme that you currently hold or have previously held.
+
+As your Rank rises, you have access to more and more Advancement Schemes, and therefore have more options on how to customise your character.
+
+As with Characteristic Advances, it is easy to gain Ranks to start with, but it becomes progressively harder throughout the life of your character.
+
+Each Career Path has unique Ranks. As your character progresses in power, you may sometimes find yourself eligible for two or more Ranks. When this occurs, you must make a choice between the Ranks available to you.
+
+Some of the greater Ranks have prerequisites attached to them. These are things like Skills, Characteristic levels, or previous Ranks that you must possess before you can choose a particular Rank.
 
 ### Gaining Ranks
 
-Characters automatically gain Ranks by spending xp. Once a character’s total spent xp reaches the necessary amount, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken. All Careers in Rogue Trader require the same amount of xp in order to increase in Rank. The xp needed to advance in Rank is listed on the table below.
+Characters automatically gain Ranks by spending xp. Once a character’s total spent xp reaches the necessary amount, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken.
+
+All Careers in Rogue Trader require the same amount of xp in order to increase in Rank. The xp needed to advance in Rank is listed on the table below.
 
 **Table 2–2: Ranks**
 
@@ -106,7 +134,9 @@ Characters automatically gain Ranks by spending xp. Once a character’s total s
 
 ### Skill and Talent Advances
 
-A Skill Advance teaches you a new Skill or improves an existing Skill to make it more effective. A Talent Advance gives you a knack or aptitude for something. Depending on your Career choice, some Skills and Talents are easier to learn than others. A scholarly Seneschal, for example, would have to spend far fewer Experience Points to learn Logic than an Arch-militant would. The wide range of Skills and Talents allows you to customise your character as you wish.
+A Skill Advance teaches you a new Skill or improves an existing Skill to make it more effective. A Talent Advance gives you a knack or aptitude for something.
+
+Depending on your Career choice, some Skills and Talents are easier to learn than others. A scholarly Seneschal, for example, would have to spend far fewer Experience Points to learn Logic than an Arch-militant would. The wide range of Skills and Talents allows you to customise your character as you wish.
 
 <!-- errata -->
 
@@ -136,6 +166,8 @@ Buying an Advance is simple. Once you have had a good look at your Advancement S
 - Apply any changes to Characteristics, Skills, Talents, or Traits that the Advance brings.
 - Finally, add the newly spent xp to your total spent xp.
 
-As you undertake adventures, you will earn more Experience Points as a reward for good roleplaying, completing missions, and for coming up with clever ideas. These rewards allow you to buy further Advances for your character. Certain Advances have a multiplier listed after their name (x2, x3, etc.) Advances with a multiplier may be purchased multiple times at that Rank, up to a maximum number of times equal to the multiplier.
+As you undertake adventures, you will earn more Experience Points as a reward for good roleplaying, completing missions, and for coming up with clever ideas. These rewards allow you to buy further Advances for your character.
+
+Certain Advances have a multiplier listed after their name (x2, x3, etc.) Advances with a multiplier may be purchased multiple times at that Rank, up to a maximum number of times equal to the multiplier.
 
 _Source: RT Core Rulebook, p. 38–39_

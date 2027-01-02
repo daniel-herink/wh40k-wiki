@@ -3,7 +3,7 @@ title: "Touch of Madness"
 slug: touch-of-madness
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
@@ -42,7 +42,9 @@ _Source: DH1 Core Rulebook, p. 169_
 
 ### Rogue Trader
 
-You reach into the mind of a target within Range and force the target to experience images of utter insanity. The target is entitled to an Opposed Willpower Test to resist this Technique. If he fails, he must roll 1d100 on the Mental Trauma table, adding 10 to his roll for every degree of failure. If he fails by three or more degrees, he is [Stunned](../rules/injury-and-healing.md) for a number of Rounds equal to this Technique’s effective Psy Rating, and gains an equal number of Insanity Points. Overbleed 10: Increase this Technique’s effective Psy Rating by 1 OR the user gains a +10 bonus on his Opposed Willpower Test OR you may select an additional target within Range to be affected.
+You reach into the mind of a target within Range and force the target to experience images of utter insanity. The target is entitled to an Opposed Willpower Test to resist this Technique.
+
+If he fails, he must roll 1d100 on the Mental Trauma table, adding 10 to his roll for every degree of failure. If he fails by three or more degrees, he is [Stunned](../rules/injury-and-healing.md) for a number of Rounds equal to this Technique’s effective Psy Rating, and gains an equal number of Insanity Points. Overbleed 10: Increase this Technique’s effective Psy Rating by 1 OR the user gains a +10 bonus on his Opposed Willpower Test OR you may select an additional target within Range to be affected.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 3_
 

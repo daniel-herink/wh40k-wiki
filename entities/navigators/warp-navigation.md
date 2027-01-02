@@ -3,7 +3,7 @@ title: "Warp Navigation (Core Rulebook)"
 slug: warp-navigation
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, navigators, line-rt]
 sources:
@@ -20,7 +20,9 @@ sources:
 
 ## Navigating the Warp
 
-The primary role of all Navigators is guiding ships into, through, and out of the warp. Whilst the rest of the ship’s crew and the ship’s captain maintain the systems of the ship, keeping the vessel’s plasma and warp drives functioning and its Gellar Field strong, the Navigator carefully studies the currents and fluctuations of the warp as well as the distance and strength of the Astronomican. Using this information, he tells the captain to make course corrections and when it is wise to leave or enter the warp. The actual Translation—as entering and exiting the warp is known—from real space to warp space or vice versa is relatively simple and does not require the skill of a Navigator, though his input can be invaluable lest the vessel find itself immediately assailed by an empyreal storm, warp rift, or worse. Once the vessel is in the warp, however, not having a Navigator would leave a captain with no idea as to the vessel’s position relative to real space, the distance they have travelled, or where they will end up when the ship exits the warp except crude guesswork based on existing warp charts.
+The primary role of all Navigators is guiding ships into, through, and out of the warp. Whilst the rest of the ship’s crew and the ship’s captain maintain the systems of the ship, keeping the vessel’s plasma and warp drives functioning and its Gellar Field strong, the Navigator carefully studies the currents and fluctuations of the warp as well as the distance and strength of the Astronomican. Using this information, he tells the captain to make course corrections and when it is wise to leave or enter the warp.
+
+The actual Translation—as entering and exiting the warp is known—from real space to warp space or vice versa is relatively simple and does not require the skill of a Navigator, though his input can be invaluable lest the vessel find itself immediately assailed by an empyreal storm, warp rift, or worse. Once the vessel is in the warp, however, not having a Navigator would leave a captain with no idea as to the vessel’s position relative to real space, the distance they have travelled, or where they will end up when the ship exits the warp except crude guesswork based on existing warp charts.
 
 **Note:** The Navis Primer has a second, more detailed system: [Plying the Warp](plying-the-warp.md).
 
@@ -38,7 +40,11 @@ Each of these stages and the tests requires are detailed below.
 
 ### Stage One: Determining Duration of Passage
 
-The duration of a voyage is measured in subjective time; time as experienced by the Navigator and the crew of the vessel in days and hours of “untroubled passage.” This calculation assumes that the vessel is following a favourable warp current and operating under good conditions. If all goes well the voyage will pass in this time. The base time of a voyage through the warp is determined by the Game Master and then modified by how well the Navigator steers the course of his craft (see [Table 7-2](#stage-one-determining-duration-of-passage): Example Durations of Passage). The figure is selected by the Games Master and kept secret from the Navigator and other players, though a Navigator may attempt to estimate the duration of passage based on what he knows of the course he must steer (see below); he might be right or he may be wildly incorrect based upon actual conditions in the warp when the passage is attempted. The duration of passage set by the GM is used as the base value for all of the subsequent stages of travel.
+The duration of a voyage is measured in subjective time; time as experienced by the Navigator and the crew of the vessel in days and hours of “untroubled passage.” This calculation assumes that the vessel is following a favourable warp current and operating under good conditions. If all goes well the voyage will pass in this time. The base time of a voyage through the warp is determined by the Game Master and then modified by how well the Navigator steers the course of his craft (see [Table 7-2](#stage-one-determining-duration-of-passage): Example Durations of Passage).
+
+The figure is selected by the Games Master and kept secret from the Navigator and other players, though a Navigator may attempt to estimate the duration of passage based on what he knows of the course he must steer (see below); he might be right or he may be wildly incorrect based upon actual conditions in the warp when the passage is attempted.
+
+The duration of passage set by the GM is used as the base value for all of the subsequent stages of travel.
 
 **Table 7–2: Example Durations of Passage**
 
@@ -52,7 +58,11 @@ The duration of a voyage is measured in subjective time; time as experienced by 
 
 #### The Navigator’s Estimate
 
-A Navigator preparing a passage he is familiar with, or for which he has good navigational information, (such as a chart or navigational cipher), will have a good sense of how long it should take to arrive at his destination. In order to determine this, the Navigator can make a [Navigation](../skills/navigation-skill.md) (Warp) Test (although what modifiers for difficulty apply and whether this is passed or failed should be kept secret by the GM). If he passes, the GM should give him a roughly accurate estimate of how long the voyage should take under the expected conditions. If he fails, then his estimate will be inaccurate, although just how much it is off by is up to the GM to determine, based on how badly the test was failed.
+A Navigator preparing a passage he is familiar with, or for which he has good navigational information, (such as a chart or navigational cipher), will have a good sense of how long it should take to arrive at his destination. In order to determine this, the Navigator can make a [Navigation](../skills/navigation-skill.md) (Warp) Test (although what modifiers for difficulty apply and whether this is passed or failed should be kept secret by the GM).
+
+If he passes, the GM should give him a roughly accurate estimate of how long the voyage should take under the expected conditions.
+
+If he fails, then his estimate will be inaccurate, although just how much it is off by is up to the GM to determine, based on how badly the test was failed.
 
 #### Going Into the Unknown
 
@@ -64,7 +74,9 @@ The subjective time experienced by those travelling through the warp is differen
 
 ### Stage Two: Location of the Astronomican
 
-When a vessel Translates into the warp, a Navigator must gauge the strength of the Astronomican, to judge just how far and in what direction he is from Terra so that he may then plot a course. To do this, he makes an Ordinary (+10) [Awareness](../skills/awareness-skill.md) Test. For every degree of success achieved, add +10 to any [Navigation](../skills/navigation-skill.md) (Warp) skill tests for this voyage, whilst for every degree of failure a –10 modifier is imposed instead. If the test is failed by three or more degrees of failure, the Astronomican cannot be located—the Halo Stars are notorious for difficulties in finding the beacon’s signal. In some rare cases, the Astronomican cannot be found— especially turbulent warp storms and other unnatural phenomena may obscure its signal, or the Navigator’s vessel may simply have travelled beyond the Astronomican’s reach. If the Navigator cannot locate the beacon of the Astronomican, he must pass a Hellish (–60) Navigation (Warp) Test in order to chart a successful course. Without the Astronomican, the Navigator must rely upon his own experience, skill, and ancient charts of real- and warpspace (some especially accurate charts may, at the GM’s discretion, grant a bonus to this Test). If he fails the Test, the Navigator may not try again unless at the GM’s discretion, or if a transient event (such as a warpstorm) ends.
+When a vessel Translates into the warp, a Navigator must gauge the strength of the Astronomican, to judge just how far and in what direction he is from Terra so that he may then plot a course. To do this, he makes an Ordinary (+10) [Awareness](../skills/awareness-skill.md) Test. For every degree of success achieved, add +10 to any [Navigation](../skills/navigation-skill.md) (Warp) skill tests for this voyage, whilst for every degree of failure a –10 modifier is imposed instead. If the test is failed by three or more degrees of failure, the Astronomican cannot be located—the Halo Stars are notorious for difficulties in finding the beacon’s signal.
+
+In some rare cases, the Astronomican cannot be found— especially turbulent warp storms and other unnatural phenomena may obscure its signal, or the Navigator’s vessel may simply have travelled beyond the Astronomican’s reach. If the Navigator cannot locate the beacon of the Astronomican, he must pass a Hellish (–60) [Navigation](../skills/navigation-skill.md) (Warp) Test in order to chart a successful course. Without the Astronomican, the Navigator must rely upon his own experience, skill, and ancient charts of real- and warpspace (some especially accurate charts may, at the GM’s discretion, grant a bonus to this Test). If he fails the Test, the Navigator may not try again unless at the GM’s discretion, or if a transient event (such as a warpstorm) ends.
 
 #### The Astronomican
 
@@ -104,7 +116,13 @@ With the Astronomican located and the local state of the warp gauged, the Naviga
 
 #### For the GM: Difficulty of Passage
 
-The Game Master should choose a duration of passage based on how difficult the voyage is and how far away the intended destination. Travel through “open warp’”where no unusual phenomena or turbulence occur should be a Routine (+20) [Navigation](../skills/navigation-skill.md) test. If the Navigator is using an established warp route or corridor, or has detailed information such as the secret charts found in a Navis Prima (see page 146), the test should be considered Easy (+30). Where passages are attempted into the unknown, or where general conditions in the warp are known to adverse (prone to storms, etc.), tests should be Difficult (–10) or worse. Alternatively, if the route is very well established and the Navigator has previously travelled it many times, the GM may decide that the Navigator need not make a roll at all nor test for Warp Travel Encounters (see Encounters in the Warp on page 186 in this section).
+The Game Master should choose a duration of passage based on how difficult the voyage is and how far away the intended destination. Travel through “open warp’”where no unusual phenomena or turbulence occur should be a Routine (+20) [Navigation](../skills/navigation-skill.md) test.
+
+If the Navigator is using an established warp route or corridor, or has detailed information such as the secret charts found in a Navis Prima (see page 146), the test should be considered Easy (+30).
+
+Where passages are attempted into the unknown, or where general conditions in the warp are known to adverse (prone to storms, etc.), tests should be Difficult (–10) or worse.
+
+Alternatively, if the route is very well established and the Navigator has previously travelled it many times, the GM may decide that the Navigator need not make a roll at all nor test for Warp Travel Encounters (see Encounters in the Warp on page 186 in this section).
 
 #### Off Course
 
@@ -164,6 +182,8 @@ If a Geller Field’s failure is permanent, however, it is very likely that the 
 
 ### Gellar Field Failures in Game
 
-How to represent a Geller Field failure is left up to the GM’s imagination, but it should an utterly horrifying experience for players. They must quickly restore the Geller Field if they hope to survive, and even if they accomplish this, they will still be faced with a ship full of monstrous entities. The GM should feel free to pit them against all manner of daemonic adversaries, in any monstrous and terrible forms he chooses. Even if the players triumph, damage to their ship’s Morale should be severe, and depending on the severity of the failure, there could be severe damage to [Crew Population](../starship-rules/crew-population-and-morale.md) as well (see page 224). If the battles were particularly ferocious, certain ship Components could be damaged, depressurized, or even in flames. For the players, killing the daemons may be just the beginning…
+How to represent a Geller Field failure is left up to the GM’s imagination, but it should an utterly horrifying experience for players. They must quickly restore the Geller Field if they hope to survive, and even if they accomplish this, they will still be faced with a ship full of monstrous entities. The GM should feel free to pit them against all manner of daemonic adversaries, in any monstrous and terrible forms he chooses.
+
+Even if the players triumph, damage to their ship’s Morale should be severe, and depending on the severity of the failure, there could be severe damage to [Crew Population](../starship-rules/crew-population-and-morale.md) as well (see page 224). If the battles were particularly ferocious, certain ship Components could be damaged, depressurized, or even in flames. For the players, killing the daemons may be just the beginning…
 
 _Source: RT Core Rulebook, p. 184–187_

@@ -3,7 +3,7 @@ title: "Ogryn Beast Keeper"
 slug: ogryn-beast-keeper
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
@@ -51,6 +51,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 90_
 
 ## Description
 
-Ogryns are abhumans, slow-witted, stoic, and often loyal creatures, whose gigantic frames and ultra-dense muscle tissue and bone structure make them perfectly suited for life in harsh environments on high-gravity worlds. Moreover, Ogryns are genetically stable, and there is some debate as to whether they are mutations at all, or rather the result of bioengineering in ages past. Ogryns, while far from common, are perhaps the most widely accepted and least suspect abhuman species in the Imperium. They are well-regarded for their loyalty, unbelievably vast strength, and fortitude, with many serving faithfully in the Imperial Guard. The Ogryns who serve the Beast House, however, are brutal and merciless examples of their kind. Captured young, drug augmented, cowed by brutality and torture, and encouraged to display callous savagery, these cruel and dumbly loyal creatures are ideal for use in controlling the beast pits. Encased in thick hides, crude armour, and vulcanised gear, and caked in muck and blood, the keepers spend their lives lumbering between the cages to feed, slaughter, or subdue the specimens within.
+Ogryns are abhumans, slow-witted, stoic, and often loyal creatures, whose gigantic frames and ultra-dense muscle tissue and bone structure make them perfectly suited for life in harsh environments on high-gravity worlds. Moreover, Ogryns are genetically stable, and there is some debate as to whether they are mutations at all, or rather the result of bioengineering in ages past. Ogryns, while far from common, are perhaps the most widely accepted and least suspect abhuman species in the Imperium. They are well-regarded for their loyalty, unbelievably vast strength, and fortitude, with many serving faithfully in the Imperial Guard.
+
+The Ogryns who serve the Beast House, however, are brutal and merciless examples of their kind. Captured young, drug augmented, cowed by brutality and torture, and encouraged to display callous savagery, these cruel and dumbly loyal creatures are ideal for use in controlling the beast pits. Encased in thick hides, crude armour, and vulcanised gear, and caked in muck and blood, the keepers spend their lives lumbering between the cages to feed, slaughter, or subdue the specimens within.
 
 _Source: DH1 Disciples of the Dark Gods, p. 90_

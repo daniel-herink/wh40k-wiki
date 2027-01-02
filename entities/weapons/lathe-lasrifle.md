@@ -3,7 +3,7 @@ title: "Lathe-Lasrifle"
 slug: lathe-lasrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:

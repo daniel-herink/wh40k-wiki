@@ -3,7 +3,7 @@ title: "Hellish Blast"
 slug: hellish-blast
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [psychic-power, major-arcana, exalted-powers, line-dh1, line-bc]
 sources:
@@ -40,7 +40,9 @@ _Source: DH1 Disciples of the Dark Gods, p. 120_
 
 ### Black Crusade
 
-The Sorcerer reaches into the warp for pure destructive force, gathering up raw hatred and the most concentrated spite. The sorcerer Ygethmor, who has long been an advisor to Warmaster Abaddon, calls down anger and fury and coalesced wrath in a skull-like conjuration made of black flame and crimson lightning. This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc) with a radius of the Sorcerer’s Psy Rating in metres, which deals 3d10 + Psy Rating Energy Damage with a Pen of 10 and the [Flame](../qualities/flame-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities.
+The Sorcerer reaches into the warp for pure destructive force, gathering up raw hatred and the most concentrated spite. The sorcerer Ygethmor, who has long been an advisor to Warmaster Abaddon, calls down anger and fury and coalesced wrath in a skull-like conjuration made of black flame and crimson lightning.
+
+This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc) with a radius of the Sorcerer’s Psy Rating in metres, which deals 3d10 + Psy Rating Energy Damage with a Pen of 10 and the [Flame](../qualities/flame-quality.md) and [Tearing](../qualities/tearing-quality.md) Qualities.
 
 Also known as: Savage Conjuration, Ygethmor’s Wrath.
 

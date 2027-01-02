@@ -3,7 +3,7 @@ title: "Big Mek Noshdakka"
 slug: big-mek-noshdakka
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -51,6 +51,10 @@ _Source: OW Final Testament, p. 144_
 
 ## Description
 
-As a long-time adherent of the Kult of Speed, Big Mek Noshdakka has spent his life inventing ever-faster vehicles, much to the delight of the Speed Freeks who congregate around the Mek. The Ordinatus, then, is something of a paradigm shift for Noshdakka. Despite the Big Mek’s “improvements”, the Ordinatus is a slow vehicle, yet its pure grandeur and the obvious “killiness” of the sonic cannon have driven Noshdakka to obsession. Noshdakka is as devoted to the Ordinatus as an Ork could possibly be, and is prepared to fight to the last to prevent anyone—Ork or human— from taking it away from him. Noshdakka’s title is apt, for he towers over the Mekaniaks and Boyz that attend his work, rivalling the fearsome Nobz in size. Noshdakka has extensive experience constructing outlandish weapons for the Lootas in the warband, and his own kustom mega-blasta represents the pinnacle of his weaponsmithing expertise. Though extremely temperamental, when it works, the weapon is undeniably devastating. While Noshdakka is intelligent by Ork standards, his talents are more instinctive than learned, as with most Mekaniaks. Nevertheless, Noshdakka is cunning, and has access to the deadliest equipment in the Orks’ arsenal. Combined with his loyal cadres of Lootas, Speed Freeks, and highly expendable swarms of Gretchin, Noshdakka is a deadly and unpredictable opponent to even the best-prepared squads.
+As a long-time adherent of the Kult of Speed, Big Mek Noshdakka has spent his life inventing ever-faster vehicles, much to the delight of the Speed Freeks who congregate around the Mek. The Ordinatus, then, is something of a paradigm shift for Noshdakka. Despite the Big Mek’s “improvements”, the Ordinatus is a slow vehicle, yet its pure grandeur and the obvious “killiness” of the sonic cannon have driven Noshdakka to obsession. Noshdakka is as devoted to the Ordinatus as an Ork could possibly be, and is prepared to fight to the last to prevent anyone—Ork or human— from taking it away from him.
+
+Noshdakka’s title is apt, for he towers over the Mekaniaks and Boyz that attend his work, rivalling the fearsome Nobz in size. Noshdakka has extensive experience constructing outlandish weapons for the Lootas in the warband, and his own kustom mega-blasta represents the pinnacle of his weaponsmithing expertise. Though extremely temperamental, when it works, the weapon is undeniably devastating.
+
+While Noshdakka is intelligent by Ork standards, his talents are more instinctive than learned, as with most Mekaniaks. Nevertheless, Noshdakka is cunning, and has access to the deadliest equipment in the Orks’ arsenal. Combined with his loyal cadres of Lootas, Speed Freeks, and highly expendable swarms of Gretchin, Noshdakka is a deadly and unpredictable opponent to even the best-prepared squads.
 
 _Source: OW Final Testament, p. 144_

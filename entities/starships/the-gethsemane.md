@@ -3,7 +3,7 @@ title: "The Gethsemane"
 slug: the-gethsemane
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -55,6 +55,8 @@ These modifiers apply to the Gethsemane, taking Components into account:
 
 ## Using the Gethsemane
 
-The Gethsemane in many ways is a polar opposite of the Sirius. While it’s still a dangerous opponent, the GM should keep in mind that its relatively green crew gives it a few weaknesses that clever Explorers can exploit, such as targeting its Morale or staying out of its reach. If a GM likes, he can use this profile to represent a different Gothic-class cruiser—in this case remove the Green Crew rule and increase the Crew Rating to Crack (40). The Gethsemane’s tactics are similar to the Sirius—close with torpedoes, striking the target with a salvo or forcing it to break to one side or another, where the ship can target it with a broadside of lances. If squadroned with a second ship, it waits until the shields are down, then pours lances into the undefended vessel. Depending on the situation, it attempts to disengage if reduced to 20 Hull Integrity or less.
+The Gethsemane in many ways is a polar opposite of the Sirius. While it’s still a dangerous opponent, the GM should keep in mind that its relatively green crew gives it a few weaknesses that clever Explorers can exploit, such as targeting its Morale or staying out of its reach.
+
+If a GM likes, he can use this profile to represent a different Gothic-class cruiser—in this case remove the Green Crew rule and increase the Crew Rating to Crack (40). The Gethsemane’s tactics are similar to the Sirius—close with torpedoes, striking the target with a salvo or forcing it to break to one side or another, where the ship can target it with a broadside of lances. If squadroned with a second ship, it waits until the shields are down, then pours lances into the undefended vessel. Depending on the situation, it attempts to disengage if reduced to 20 Hull Integrity or less.
 
 _Source: RT Battlefleet Koronus, p. 65–66_

@@ -3,7 +3,7 @@ title: "Grey Knight (DH1)"
 slug: grey-knight-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -49,11 +49,21 @@ _Source: DH1 Daemon Hunter, p. 113_
 
 **Starting Traits:** Unnatural Strength (x2), Unnatural Toughness (x2).
 
-Grey Knights then determine their additional characteristics in much the same way as Acolytes, though their superior natures mean that they will have considerably more [Fate Points](../rules/fate-points.md#using-fate-points-dh1) and Wounds than an ordinary human. Grey Knights are blessed by the Emperor and so begin play with 1d5+2 Fate Points with a maximum of 5 Fate Points. Grey Knights are also extraordinary robust and hard to kill and so start with 1d5+19 Wounds. Grey Knight movement is calculated as normal. A Grey Knight in Power or Terminator Armour is considered Hulking, which grants a +1 bonus to Agility Bonus for the purpose of determining the character's movement rate (see page 133 for more information on Grey Knight Armour).
+Grey Knights then determine their additional characteristics in much the same way as Acolytes, though their superior natures mean that they will have considerably more [Fate Points](../rules/fate-points.md#using-fate-points-dh1) and Wounds than an ordinary human.
 
-Grey Knights begin play with a total of 12,000 xp already spent on their character which represents their advanced level of power; the Skills, Talents, and Traits gained as part of their Grey Knight Training, as well as their higher starting Characteristics. In addition to this foundation, Grey Knights receive an additional 1000 xp at Rank 1 which they may spend freely on Rank 1 Advances from General Grey Knight Career Advances, their Specialisation, Grey Knight Psychic Training, and Characteristic advances.
+Grey Knights are blessed by the Emperor and so begin play with 1d5+2 Fate Points with a maximum of 5 Fate Points.
 
-All of a Grey Knight's equipment is provided by his Chapter, but will include his suit of power armour, a nemesis force weapon and a storm bolter. Before each mission a Grey Knight is equipped with (or may request) specific wargear appropriate to the mission or his specialisation. All Grey Knights begin play with; a suite of power armour, an astartes storm bolter, a nemesis force sword, and a copy of the Liber Daemonica (worn in a ceramite case on his chest).
+Grey Knights are also extraordinary robust and hard to kill and so start with 1d5+19 Wounds.
+
+Grey Knight movement is calculated as normal. A Grey Knight in Power or Terminator Armour is considered Hulking, which grants a +1 bonus to Agility Bonus for the purpose of determining the character's movement rate (see page 133 for more information on Grey Knight Armour).
+
+Grey Knights begin play with a total of 12,000 xp already spent on their character which represents their advanced level of power; the Skills, Talents, and Traits gained as part of their Grey Knight Training, as well as their higher starting Characteristics.
+
+In addition to this foundation, Grey Knights receive an additional 1000 xp at Rank 1 which they may spend freely on Rank 1 Advances from General Grey Knight Career Advances, their Specialisation, Grey Knight Psychic Training, and Characteristic advances.
+
+All of a Grey Knight's equipment is provided by his Chapter, but will include his suit of power armour, a nemesis force weapon and a storm bolter. Before each mission a Grey Knight is equipped with (or may request) specific wargear appropriate to the mission or his specialisation.
+
+All Grey Knights begin play with; a suite of power armour, an astartes storm bolter, a nemesis force sword, and a copy of the Liber Daemonica (worn in a ceramite case on his chest).
 
 _Source: DH1 Daemon Hunter, p. 109, 110_
 
@@ -375,7 +385,11 @@ _Source: DH1 Daemon Hunter, p. 120–121_
 
 –Acolyte Vogen Reximus, now mind-cleansed
 
-While most Adeptus Astartes fight in wars, launch raids, and engage in other traditional military actions, the Grey Knight Chapter is specialized in responding to daemonic threats with only a moment’s notice, ready for battle, and ending the threat quickly before it can damn entire planets. The Grey Knights that form the mainstay of the Chapter, are commonly formed into Strike Squads to persue the execution of their holy duties. Daemonic threats must be met with sudden, overwhelming force, often with the use of precognition to arrive at the appropriate moment. Grey Knights are required to take up multiple roles on the battlefield. They may be equipped with Terminator armour while boarding a space hulk or acting in a traditional warfare capacity. When rapid response is required, they may be equipped with personal teleporters and assigned to an Interceptor Squad. On the rare occasions Justicar Maligante has tasked a single Grey Knight, clad in power armour, to accompany an Inquisitor or one of Watch Captain Servais’ Kill-Teams. Justicar Maligante has always chosen a Grey Knight Strike Squad Marine, and never a Purifier or a Purgation Squad Marine. Grey Knights serving as part of an Interceptor Squad are equipped with personal teleporters that allow them to translocate from one place to another without any need for a dedicated teleportarium. This device was once used by Justicar Maligante to teleport from a planet’s surface to its moon in pursuit of the Daemon Prince Hazashe, an act of psychic and technical proficiency that few others could hope to duplicate. The potential is none-the-less staggering, in the hands of a Grey Knight Space Marine to make rapid surgical attacks at enemy positions.
+While most Adeptus Astartes fight in wars, launch raids, and engage in other traditional military actions, the Grey Knight Chapter is specialized in responding to daemonic threats with only a moment’s notice, ready for battle, and ending the threat quickly before it can damn entire planets.
+
+The Grey Knights that form the mainstay of the Chapter, are commonly formed into Strike Squads to persue the execution of their holy duties. Daemonic threats must be met with sudden, overwhelming force, often with the use of precognition to arrive at the appropriate moment. Grey Knights are required to take up multiple roles on the battlefield. They may be equipped with Terminator armour while boarding a space hulk or acting in a traditional warfare capacity. When rapid response is required, they may be equipped with personal teleporters and assigned to an Interceptor Squad. On the rare occasions Justicar Maligante has tasked a single Grey Knight, clad in power armour, to accompany an Inquisitor or one of Watch Captain Servais’ Kill-Teams. Justicar Maligante has always chosen a Grey Knight Strike Squad Marine, and never a Purifier or a Purgation Squad Marine.
+
+Grey Knights serving as part of an Interceptor Squad are equipped with personal teleporters that allow them to translocate from one place to another without any need for a dedicated teleportarium. This device was once used by Justicar Maligante to teleport from a planet’s surface to its moon in pursuit of the Daemon Prince Hazashe, an act of psychic and technical proficiency that few others could hope to duplicate. The potential is none-the-less staggering, in the hands of a Grey Knight Space Marine to make rapid surgical attacks at enemy positions.
 
 ### Special traits
 
@@ -503,7 +517,9 @@ Purgation Squads know that while their weapons are priceless artefacts, they are
 
 ### Astral aim
 
-Threshold: 15 Focus Time: Half Action Sustained: Yes Range: You The Grey Knight extends his senses and possibly those of his allies to peer though the very Warp itself, picking out foes hidden from sight or behind concealing cover. Those affected by Astral Aim can shoot targets they would not normally be able to see, such as though walls, in complete darkness or through shrouding mist. It does not allow those affected to see anything else apart from their targets (whom they perceive as shifting luminescent shapes) such as inanimate objects or details of what might lie beyond a closed door. When resolving a shooting attack against such targets, ignore any penalties to hit which cover or concealment would grant the target. Cover functions as normal, however, and doors, walls, and bulkheads will still provide armour points to those on the other side (see Dark Heresy page 199). Overbleed: For each 5 points by which the Grey Knight exceeds the Threshold, one ally within 20m may also be affected by this ability.
+Threshold: 15 Focus Time: Half Action Sustained: Yes Range: You The Grey Knight extends his senses and possibly those of his allies to peer though the very Warp itself, picking out foes hidden from sight or behind concealing cover. Those affected by Astral Aim can shoot targets they would not normally be able to see, such as though walls, in complete darkness or through shrouding mist. It does not allow those affected to see anything else apart from their targets (whom they perceive as shifting luminescent shapes) such as inanimate objects or details of what might lie beyond a closed door. When resolving a shooting attack against such targets, ignore any penalties to hit which cover or concealment would grant the target. Cover functions as normal, however, and doors, walls, and bulkheads will still provide armour points to those on the other side (see Dark Heresy page 199).
+
+Overbleed: For each 5 points by which the Grey Knight exceeds the Threshold, one ally within 20m may also be affected by this ability.
 
 _Source: DH1 Daemon Hunter, p. 125_
 
@@ -595,13 +611,17 @@ _Source: DH1 Daemon Hunter, p. 126_
 
 –Astropath Von Shruk
 
-Just as the Paladins embody the epitome of the Grey Knights’ martial prowess, so the Purifiers demonstrate the best of their strength of purpose and founding principles. Purifiers are selected not for their skill at arms nor the glory of their deeds, but based on the purity of their souls and their single-minded devotion to their sacred purpose. Only the most pure of heart and clear of purpose can hope to face the most powerful foes of the Warp. The Purifiers stand apart from the Chapter, a secretive order within a secretive order. They have the sacred duty to maintain the seals and bindings on the Chapter’s daemonic prisoners and deal with the worst the Warp has to offer. In battle, Purifiers can turn their purity into a weapon, channelling it with their psychic talents to create an ethereal fire which can literally burn away the souls of their foes and reduce a fully manifested daemon to noting but a memory in a few moments of blazing light and inhuman screams.
+Just as the Paladins embody the epitome of the Grey Knights’ martial prowess, so the Purifiers demonstrate the best of their strength of purpose and founding principles. Purifiers are selected not for their skill at arms nor the glory of their deeds, but based on the purity of their souls and their single-minded devotion to their sacred purpose. Only the most pure of heart and clear of purpose can hope to face the most powerful foes of the Warp.
+
+The Purifiers stand apart from the Chapter, a secretive order within a secretive order. They have the sacred duty to maintain the seals and bindings on the Chapter’s daemonic prisoners and deal with the worst the Warp has to offer. In battle, Purifiers can turn their purity into a weapon, channelling it with their psychic talents to create an ethereal fire which can literally burn away the souls of their foes and reduce a fully manifested daemon to noting but a memory in a few moments of blazing light and inhuman screams.
 
 i
 
 ### Cleansing flame
 
-Threshold: 11 Focus Time: Half Action Sustained: No Range: You Purifiers can call on their purity, psychic gifts, and fanatical devotion to duty to create a nimbus of flame around themselves that burns all nearby enemies with white hot soul fire. When this power is manifested the Purifier bursts with white light and is momentarily surrounded by a corona of consecrated flame. This power inflicts 2d10+5 Energy damage to all enemies (per the Psykers choice) within a radius of 1m x Psy Rating. Those struck by the blast also suffer the effects of a Photon Flash grenade (see Dark Heresy page 137) as if the Purifier had dropped one at his feet. The Purifier or his allies do not suffer any ill effects from either the fire or the flash. Overbleed: For every 10 points which the Purifier exceeds the Threshold, one additional ally within 20 metres also manifests the flame. Each enemy is only struck by the flame once, regardless of how many characters manifest it, but additional enemies may be caught in the fiery explosion.
+Threshold: 11 Focus Time: Half Action Sustained: No Range: You Purifiers can call on their purity, psychic gifts, and fanatical devotion to duty to create a nimbus of flame around themselves that burns all nearby enemies with white hot soul fire. When this power is manifested the Purifier bursts with white light and is momentarily surrounded by a corona of consecrated flame. This power inflicts 2d10+5 Energy damage to all enemies (per the Psykers choice) within a radius of 1m x Psy Rating. Those struck by the blast also suffer the effects of a Photon Flash grenade (see Dark Heresy page 137) as if the Purifier had dropped one at his feet. The Purifier or his allies do not suffer any ill effects from either the fire or the flash.
+
+Overbleed: For every 10 points which the Purifier exceeds the Threshold, one additional ally within 20 metres also manifests the flame. Each enemy is only struck by the flame once, regardless of how many characters manifest it, but additional enemies may be caught in the fiery explosion.
 
 ### Special traits
 

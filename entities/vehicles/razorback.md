@@ -3,7 +3,7 @@ title: "Razorback"
 slug: razorback
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -40,7 +40,9 @@ sources:
 
 ## Description
 
-One of the standard variants of the hardy Rhino transport is the Razorback. Unlike most other Space Marine vehicles, the Razorback is relatively new to service and only dates back to M36 when its plans were discovered in an STC expedition. That it seemed to match ancient descriptions of a troop-carrying forerunner of the Predator Main Battle Tank led to its rapid reinstatement after fewer than two centuries of prayer and testing. Many Chapters still view it with some suspicion, however, not fully trusting such a new vehicle. Like the Rhino, it is primarily a troop transport, but it sacrifices some personnel capacity for a dorsal-mounted heavy weapon that can be operated remotely by the driver (or in older models fired by a transported Space Marine from a shielded upper hatch). Opinions as to the Razorback’s worthiness vary amongst the Adeptus Astartes. Some believe its lower transport capability renders it inferior to the basic Rhino, especially as the Razorback’s weapon mounting reduces access hatches. Similarly, its additional weapon is not as powerful as the Predator, making it less useful in sustained combat. Others see the Razorback as filling a unique role of its own for infantry support. It can travel with Rhinos and offload additional troops whilst providing superior firepower during an operation, or can be used in extraction missions where its suppressive fire can keep the enemy at bay until the rescue is accomplished. It can also act in conjunction with scouting forces to provide ground troops additional fire support, and is a favourite among small squads venturing deep into enemy territory. Overall, the Razorback is an ideal vehicle when tactical flexibility is needed as it can fulfil more combat roles than almost any other.
+One of the standard variants of the hardy Rhino transport is the Razorback. Unlike most other Space Marine vehicles, the Razorback is relatively new to service and only dates back to M36 when its plans were discovered in an STC expedition. That it seemed to match ancient descriptions of a troop-carrying forerunner of the Predator Main Battle Tank led to its rapid reinstatement after fewer than two centuries of prayer and testing. Many Chapters still view it with some suspicion, however, not fully trusting such a new vehicle. Like the Rhino, it is primarily a troop transport, but it sacrifices some personnel capacity for a dorsal-mounted heavy weapon that can be operated remotely by the driver (or in older models fired by a transported Space Marine from a shielded upper hatch).
+
+Opinions as to the Razorback’s worthiness vary amongst the Adeptus Astartes. Some believe its lower transport capability renders it inferior to the basic Rhino, especially as the Razorback’s weapon mounting reduces access hatches. Similarly, its additional weapon is not as powerful as the Predator, making it less useful in sustained combat. Others see the Razorback as filling a unique role of its own for infantry support. It can travel with Rhinos and offload additional troops whilst providing superior firepower during an operation, or can be used in extraction missions where its suppressive fire can keep the enemy at bay until the rescue is accomplished. It can also act in conjunction with scouting forces to provide ground troops additional fire support, and is a favourite among small squads venturing deep into enemy territory. Overall, the Razorback is an ideal vehicle when tactical flexibility is needed as it can fulfil more combat roles than almost any other.
 
 _Source: DW Rites of Battle, p. 180_
 

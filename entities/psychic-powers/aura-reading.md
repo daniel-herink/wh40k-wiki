@@ -3,7 +3,7 @@ title: "Aura Reading"
 slug: aura-reading
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -28,7 +28,11 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-Diviners can read a person’s aura, the unconscious projection of his being in to the warp. This is a very pale shadow, beneath the notice of most beings, but the diviner can study this aura to learn about the person. The psyker can attempt to read the aura of any person he can see as a Full Action. This requires a successful [Focus Power Test](../psychic-rules/using-psychic-powers.md), with every degree of success providing more information. A psyker can only maintain this power on one target. If he wishes to divine the well-being of a different person, he must activate the power again. If the psyker maintains the power on the same target, he can increase his Degrees of Success by +1 per round cumulatively, eventually getting to the full 3 Degrees of Success.
+Diviners can read a person’s aura, the unconscious projection of his being in to the warp. This is a very pale shadow, beneath the notice of most beings, but the diviner can study this aura to learn about the person.
+
+The psyker can attempt to read the aura of any person he can see as a Full Action. This requires a successful [Focus Power Test](../psychic-rules/using-psychic-powers.md), with every degree of success providing more information. A psyker can only maintain this power on one target. If he wishes to divine the well-being of a different person, he must activate the power again.
+
+If the psyker maintains the power on the same target, he can increase his Degrees of Success by +1 per round cumulatively, eventually getting to the full 3 Degrees of Success.
 
 **Power Scale:** At Psy Rating 1-3, the psyker receives images that are hazy and indistinct. At Psy Rating 4-6, the same images are clearer and sharply in focus. At Psy Rating 7+, any images will be crisp, clear, and accompanied by other sensory input—sound, taste, etc.—as appropriate.
 

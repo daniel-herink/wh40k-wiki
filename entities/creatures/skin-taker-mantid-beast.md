@@ -3,7 +3,7 @@ title: "Skin Taker (Mantid Beast)"
 slug: skin-taker-mantid-beast
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -49,7 +49,13 @@ _Source: DH1 Creatures Anathema, p. 66_
 
 ## Description
 
-How does one describe a creature no one has seen? The Skin Taker, a strange being native to the feral world of Fedrid, is known only by its distinctive habit—killing men for their skin. Long–rumoured to exist by those familiar with the beasts of Fedrid’s thick forests, the Skin Taker has announced itself with a vengeance, slaughtering several hunting parties. The flayed remains were found strung up on simple frames, a gristly warning to any who might take the dangers of the forests lightly. Few people have survived a Skin Talker’s assault, with fewer still able to describe one in action. Virtually all eyewitnesses state the same thing—an attacking Skin Taker is no more than a ripple in the air, a blur of motion with no discernible form. Some have said it appears as a “hole” in the air, a moving spot of visual distortion. These descriptions have led to several theories as to the true nature of the Skin Taker. Some feel they are a form of tree– jumper, a mantid with unparalleled powers of concealment and camouflage. Others say its invisibility smacks of alien technologies and point to the Dark Eldar. And finally, there are whispered tales stating the Skin Taker is a Warp–born daemon, a creature of Chaos come to Fedrid to engage in unopposed slaughter. Regardless of the creature’s origin, it relies on stealth and striking from ambush. Skin Takers seem to share the upper canopy with tree–jumpers, using the comparatively safer tree– tops to track a potential victim for kilometres before descending to make a kill. Usually loners or stragglers are taken first, the Skin Taker whittling down a party one–by–one until only the strongest, most skillful, or luckiest hunter is left. Normally the only thing left to find once the Skin Taker has finished are skinned corpses, often missing the head.
+How does one describe a creature no one has seen? The Skin Taker, a strange being native to the feral world of Fedrid, is known only by its distinctive habit—killing men for their skin. Long–rumoured to exist by those familiar with the beasts of Fedrid’s thick forests, the Skin Taker has announced itself with a vengeance, slaughtering several hunting parties. The flayed remains were found strung up on simple frames, a gristly warning to any who might take the dangers of the forests lightly.
+
+Few people have survived a Skin Talker’s assault, with fewer still able to describe one in action. Virtually all eyewitnesses state the same thing—an attacking Skin Taker is no more than a ripple in the air, a blur of motion with no discernible form. Some have said it appears as a “hole” in the air, a moving spot of visual distortion.
+
+These descriptions have led to several theories as to the true nature of the Skin Taker. Some feel they are a form of tree– jumper, a mantid with unparalleled powers of concealment and camouflage. Others say its invisibility smacks of alien technologies and point to the Dark Eldar. And finally, there are whispered tales stating the Skin Taker is a Warp–born daemon, a creature of Chaos come to Fedrid to engage in unopposed slaughter.
+
+Regardless of the creature’s origin, it relies on stealth and striking from ambush. Skin Takers seem to share the upper canopy with tree–jumpers, using the comparatively safer tree– tops to track a potential victim for kilometres before descending to make a kill. Usually loners or stragglers are taken first, the Skin Taker whittling down a party one–by–one until only the strongest, most skillful, or luckiest hunter is left. Normally the only thing left to find once the Skin Taker has finished are skinned corpses, often missing the head.
 
 The actions of the Skin Taker has led to the rise of several cults on Fedrid. Seeking to emulate the skill of the Skin Taker in taking trophies, these cultists prey on their fellow men, pursuing, killing, and skinning those who travel out into the wild of Fedrid on hunting expeditions.
 
@@ -63,7 +69,9 @@ Inquisitor Gelt, please excuse my boldness, but I believe you’ll find these tr
 
 ### Adventure Seed
 
-As GM, you have several choices with the Skin Takers. First, you need to decide what they are—alien, beast, or daemon? Once you know that, you can then task your Acolytes to bring one back (dead or alive) for either the Ordos Malleus or the Ordos Xenos. On top of that, you can add the cultists to the mix, forcing the Acolytes to not only pursue a creature that is very good at not being found but also deal with a heretical band of bloodthirsty killers. If you want a longer plot arc, reverse the order of events—send the Acolytes in first investigate the cultists and their deeds. Then, present the stories of the Skin Taker and let the Acolytes witness the results of one of its kills. Now they not only have to eliminate a dangerous cult, but also hunt down the god they worship. If you wish to truly complicate matters, make all of the rumours true. There really is a highly–intelligent race of tree–jumpers out there, as well as a blood–thirsty Warp Daemon. Add in a group of investigating Acolytes, and the stage is set.
+As GM, you have several choices with the Skin Takers. First, you need to decide what they are—alien, beast, or daemon? Once you know that, you can then task your Acolytes to bring one back (dead or alive) for either the Ordos Malleus or the Ordos Xenos. On top of that, you can add the cultists to the mix, forcing the Acolytes to not only pursue a creature that is very good at not being found but also deal with a heretical band of bloodthirsty killers. If you want a longer plot arc, reverse the order of events—send the Acolytes in first investigate the cultists and their deeds. Then, present the stories of the Skin Taker and let the Acolytes witness the results of one of its kills. Now they not only have to eliminate a dangerous cult, but also hunt down the god they worship.
+
+If you wish to truly complicate matters, make all of the rumours true. There really is a highly–intelligent race of tree–jumpers out there, as well as a blood–thirsty Warp Daemon. Add in a group of investigating Acolytes, and the stage is set.
 
 ### Note printed on p. 65
 

@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -107,7 +107,9 @@ _Source: OW Hammer of the Emperor, p. 125_
 
 #### Dark Heresy (1st ed.)
 
-A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to [Climb](../skills/climb-skill.md) Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the [Primitive](../qualities/primitive-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) qualities.
+A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands.
+
+The axe-rake grants a +10 bonus to [Climb](../skills/climb-skill.md) Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the [Primitive](../qualities/primitive-quality.md) and [Unbalanced](../qualities/unbalanced-quality.md) qualities.
 
 _Source: DH1 The Inquisitor's Handbook, p. 127_
 
@@ -402,7 +404,9 @@ Same text in: OW Core Rulebook p. 198; DH2 Core Rulebook p. 171.
 
 #### Rogue Trader
 
-Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the [Psyniscience](../skills/psyniscience-skill.md) Skill.
+Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret.
+
+Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the [Psyniscience](../skills/psyniscience-skill.md) Skill.
 
 _Source: RT Faith and Coin, p. 96_
 
@@ -416,7 +420,9 @@ _Source: RT Faith and Coin, p. 96_
 
 #### Rogue Trader
 
-Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless. An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.
+Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless.
+
+An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.
 
 _Source: RT Faith and Coin, p. 96_
 
@@ -444,7 +450,9 @@ _Source: OW Hammer of the Emperor, p. 125_
 
 #### Dark Heresy (2nd ed.)
 
-These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
+These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes.
+
+When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) [Tech-Use](../skills/tech-use-skill.md) test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
 
 _Source: DH2 Core Rulebook, p. 171_
 
@@ -538,7 +546,9 @@ _Source: OW Aces and Eagles, p. 39 (fan)_
 
 #### Dark Heresy (1st ed.)
 
-In the deepest regions of Volg, where light of any form rarely penetrates, the dripping, polluted waste occasionally forms strange amber-like deposits. Globular and glassy, these forms often glow with a strange luminescence that slowly changes and shifts in shade and colour. Rounded lumps, hacked from these deposits, are known as “gloom eyes” and are often carried bound into thongs around the necks of Volg gangers or mirk-stalkers as a form of charm. Though the light they shed is useful, the bearers of these curious objects believe that the eye’s glow changes to warn them of danger. Whether true or not, you need any edge you can get if you live in Volg and the belief is widely held. These items count as a superior charm (see page 146 in Dark Heresy) and they also shed light equivalent to that of a candle when uncovered. Characters from Volg that wear this charm gain a +10 bonus on Tests made to avoiding Pinning.
+In the deepest regions of Volg, where light of any form rarely penetrates, the dripping, polluted waste occasionally forms strange amber-like deposits. Globular and glassy, these forms often glow with a strange luminescence that slowly changes and shifts in shade and colour. Rounded lumps, hacked from these deposits, are known as “gloom eyes” and are often carried bound into thongs around the necks of Volg gangers or mirk-stalkers as a form of charm. Though the light they shed is useful, the bearers of these curious objects believe that the eye’s glow changes to warn them of danger. Whether true or not, you need any edge you can get if you live in Volg and the belief is widely held.
+
+These items count as a superior charm (see page 146 in Dark Heresy) and they also shed light equivalent to that of a candle when uncovered. Characters from Volg that wear this charm gain a +10 bonus on Tests made to avoiding Pinning.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Volgite Gloom Eyes”)_
 
@@ -956,7 +966,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 #### Rogue Trader
 
-Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a [Fate Point](../rules/fate-points.md) to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
+Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity.
+
+Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a [Fate Point](../rules/fate-points.md) to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
 
 _Source: RT Faith and Coin, p. 96_
 
@@ -993,19 +1005,25 @@ _Source: RT Core Rulebook, p. 142_
 
 #### Black Crusade
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue. The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue.
+
+The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: BC Core Rulebook, p. 182_
 
 #### Only War
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for medium duration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any Tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for medium duration emergencies it can help sustain life until a rescue.
+
+The suit grants a +20 bonus to any Tests against the effects of extreme environments. Good and [Best Craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and [Best craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue.
+
+The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and [Best craftsmanship](../qualities/craftsmanship.md) suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
 
 _Source: DH2 Core Rulebook, p. 173_
 
@@ -1213,7 +1231,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)
 
 #### Dark Heresy (1st ed.)
 
-Although often ritualised and little understood by most who use them, ward accessors are electronic passes that allow access to certain areas that are otherwise restricted. Such security measures are commonplace in hive cities where individual citizens and workers usually find certain places off-limits. Individual accessors vary widely in appearance, from simple cards to holo-coins, badges of office or even great seals, depending on just where the security is located and what is being guarded. The cost listed here is for a “blank” accessor (a potentially dubious but not illegal item) ready to be programmed with a code. For most hive citizens who spend their lives trudging from their hab-stacks and mid-hive tenement blocks to dreary and repetitive jobs in the manufactorum, the service-corps and work crews, life represents a somewhat bleak monotony against which they struggle to make something of their sparse conditions, raise families and hope never to suffer the attentions of the nameless horrors that they fear are lurking in the dark universe beyond. On most Imperial hive worlds (and those of Calixis are no different), what little mass media exists is rigidly controlled by the Ecclesiarchy and state for reasons of security and moral instruction. Rampant materialism, outside of the rarefied classes of the highborn and wealthy, is all but unknown. But even the most unimaginative hab-dweller needs some kind of diversion and entertainment to take their minds off their hardships and fears. While the Imperial Creed and the Ecclesiarchy provide great solace for many, the average hive-worlder likes their pleasures simple, direct and visceral—taverns, refectories, music halls and cook-shops offer the most commonplace daily escapes, while visits to holo-lantern shows, the carnivora or circus, or the greenery of a sealed arbour dome, are costly and rare excursions. There are, of course, some for whom these diversions are not enough; they plunge past the bright lights of the entertainment ’bergs into the shadows that stretch all the way down to the dangerous sinks and stews of underhive. There they find darker forms of quasi-legal and outright forbidden escapes, including the blood sport pits, wager-halls and fighting arenas, pound bars and dust dens, and all manner of other vices offered by a seething criminal underclass—watched over by enforcers often either corrupt themselves, or more interested in maintaining order than the law. Worst still for those who seek such escapes, weakness, ill-fortune or fatal curiosity lead to far more forbidden fruit, whose cost is greater than mere life.
+Although often ritualised and little understood by most who use them, ward accessors are electronic passes that allow access to certain areas that are otherwise restricted. Such security measures are commonplace in hive cities where individual citizens and workers usually find certain places off-limits. Individual accessors vary widely in appearance, from simple cards to holo-coins, badges of office or even great seals, depending on just where the security is located and what is being guarded. The cost listed here is for a “blank” accessor (a potentially dubious but not illegal item) ready to be programmed with a code. For most hive citizens who spend their lives trudging from their hab-stacks and mid-hive tenement blocks to dreary and repetitive jobs in the manufactorum, the service-corps and work crews, life represents a somewhat bleak monotony against which they struggle to make something of their sparse conditions, raise families and hope never to suffer the attentions of the nameless horrors that they fear are lurking in the dark universe beyond. On most Imperial hive worlds (and those of Calixis are no different), what little mass media exists is rigidly controlled by the Ecclesiarchy and state for reasons of security and moral instruction. Rampant materialism, outside of the rarefied classes of the highborn and wealthy, is all but unknown. But even the most unimaginative hab-dweller needs some kind of diversion and entertainment to take their minds off their hardships and fears. While the Imperial Creed and the Ecclesiarchy provide great solace for many, the average hive-worlder likes their pleasures simple, direct and visceral—taverns, refectories, music halls and cook-shops offer the most commonplace daily escapes, while visits to holo-lantern shows, the carnivora or circus, or the greenery of a sealed arbour dome, are costly and rare excursions.
+
+There are, of course, some for whom these diversions are not enough; they plunge past the bright lights of the entertainment ’bergs into the shadows that stretch all the way down to the dangerous sinks and stews of underhive. There they find darker forms of quasi-legal and outright forbidden escapes, including the blood sport pits, wager-halls and fighting arenas, pound bars and dust dens, and all manner of other vices offered by a seething criminal underclass—watched over by enforcers often either corrupt themselves, or more interested in maintaining order than the law. Worst still for those who seek such escapes, weakness, ill-fortune or fatal curiosity lead to far more forbidden fruit, whose cost is greater than mere life.
 
 _Source: DH1 The Inquisitor's Handbook, p. 129_
 
@@ -1227,6 +1247,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 #### Rogue Trader
 
-Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful [Silent Move](../skills/silent-move-skill.md) Tests.
+Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention.
+
+Whisper boots grant their wearer an additional two Degrees of Success on successful [Silent Move](../skills/silent-move-skill.md) Tests.
 
 _Source: RT Faith and Coin, p. 96_

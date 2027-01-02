@@ -3,7 +3,7 @@ title: "Primaris Psyker Cauldwelle"
 slug: primaris-psyker-cauldwelle
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -55,7 +55,9 @@ _Source: OW Final Testament, p. 138_
 
 ## Description
 
-As one touched by the Warp but devoted to the Emperor, Primaris Psyker Cauldwelle knows better than most that the galaxy is not black and white. She also realises full well that had circumstances been slightly different, she might have been found wanting in the eyes of the Adeptus Astra Telepathica and condemned to death. Because of this, Cauldwelle is often willing to give others the benefit of the doubt that most commissioned officers of the Imperial Guard or senior Adepts of the Departmento Munitorum would deny. That said, Cauldwelle hates traitors just as any good Imperial citizen does, and realises the danger posed by mercy. Primaris Psyker Cauldwelle has a perhaps unique insight into the minds of traitors, but by sifting through the deepest thoughts of such individuals, she cannot help but catch an occasional grain of truth amongst the misguided and blasphemous beliefs. As one who cannot help but understand on some level the motivations of the Severan Dominate, Cauldwelle is secretly troubled by the sanctions taken by the Imperium. Fortunately for her, there are few other psykers who would be capable of revealing her own thoughts.
+As one touched by the Warp but devoted to the Emperor, Primaris Psyker Cauldwelle knows better than most that the galaxy is not black and white. She also realises full well that had circumstances been slightly different, she might have been found wanting in the eyes of the Adeptus Astra Telepathica and condemned to death. Because of this, Cauldwelle is often willing to give others the benefit of the doubt that most commissioned officers of the Imperial Guard or senior Adepts of the Departmento Munitorum would deny. That said, Cauldwelle hates traitors just as any good Imperial citizen does, and realises the danger posed by mercy.
+
+Primaris Psyker Cauldwelle has a perhaps unique insight into the minds of traitors, but by sifting through the deepest thoughts of such individuals, she cannot help but catch an occasional grain of truth amongst the misguided and blasphemous beliefs. As one who cannot help but understand on some level the motivations of the Severan Dominate, Cauldwelle is secretly troubled by the sanctions taken by the Imperium. Fortunately for her, there are few other psykers who would be capable of revealing her own thoughts.
 
 Cauldwelle’s most important use to the Imperium is as an instrument of interrogation, and can reveal even the bestconcealed treacheries. The duty of delving into the minds and souls of madmen and heretics has been taxing on Cauldwelle, but she tries to conceal her exhaustion when dealing with others. Often in the company of Lord Commissar Salieri, the appearance of the pair is enough to cause even the most seasoned Imperial Guard commander’s heart to sink.
 

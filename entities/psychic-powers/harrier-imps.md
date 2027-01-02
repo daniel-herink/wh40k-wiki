@@ -3,7 +3,7 @@ title: "Harrier Imps"
 slug: harrier-imps
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-Harrier Imps are a swarm of minor daemons that press up against the barrier between reality and the warp that laugh at and harry the poor soul vexed by their presence. Though otherwise harmless, they prove to be quite distracting tricksters that revel in the frustration they cause. These minor daemons harry the target, preventing him from performing even the most basic of tasks unencumbered. He suffers a –10 to all Tests made while this power is in effect. The imps themselves suffer from two fatal flaws, however— stupidity and cowardice. If the target spends a Half Action and succeeds on an Ordinary (+10) [Intimidate](../skills/intimidate-skill.md) Test, the imps, unaware that the barrier between the warp and reality protects them, quickly flee, thus ending the power’s effects.
+Harrier Imps are a swarm of minor daemons that press up against the barrier between reality and the warp that laugh at and harry the poor soul vexed by their presence. Though otherwise harmless, they prove to be quite distracting tricksters that revel in the frustration they cause.
+
+These minor daemons harry the target, preventing him from performing even the most basic of tasks unencumbered. He suffers a –10 to all Tests made while this power is in effect. The imps themselves suffer from two fatal flaws, however— stupidity and cowardice. If the target spends a Half Action and succeeds on an Ordinary (+10) [Intimidate](../skills/intimidate-skill.md) Test, the imps, unaware that the barrier between the warp and reality protects them, quickly flee, thus ending the power’s effects.
 
 Also known as: Warp Flies.
 

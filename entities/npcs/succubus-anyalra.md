@@ -3,7 +3,7 @@ title: "Succubus Anyalra"
 slug: succubus-anyalra
 type: npc
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -54,6 +54,8 @@ _Source: RT The Soul Reaver, p. 122_
 
 ## Description
 
-Absolute perfection in battle is Anyalra’s goal; to achieve anything less is wasteful. The spectacle of the arena is merely so that others can testify to her beauty and skill. Anyalra’s ambitions will not permit her to sate her desires for long—she yearns to return to Commorragh, to test herself against her supposed peers within other cults. For now, however, the Withered Blade arena complex is sufficient, particularly with the many and varied prey that Drecarus and his pet Magos can provide. Anyalra is the foremost Succubus of the Cult of the Withered Blade. The other two, Haeccia and Vithorix, are little more than squabbling sisters by comparison, merely the latest in a long line of Succubi who have sought to contest her dominion over the Cult—their predecessors having been slain by a thousand perfect cuts that disfigured and crippled them even as they bled to death, delivered by Anyalra’s machinations or by her own hand. In battle, Anyalra moves calmly and with an unwavering dignity, her pace increasing with every moment as she begins to strike, a split-second flash of silver followed by a scream of agony or a welter of blood the only signs of her attacks. As her walk becomes a dance, she whirls and vaults around and over her prey. It is claimed that her greatest display was when she systematically slew two hundred and eleven human slaves without stopping for even a moment, using only her razor-edged fingernails.
+Absolute perfection in battle is Anyalra’s goal; to achieve anything less is wasteful. The spectacle of the arena is merely so that others can testify to her beauty and skill. Anyalra’s ambitions will not permit her to sate her desires for long—she yearns to return to Commorragh, to test herself against her supposed peers within other cults. For now, however, the Withered Blade arena complex is sufficient, particularly with the many and varied prey that Drecarus and his pet Magos can provide.
+
+Anyalra is the foremost Succubus of the Cult of the Withered Blade. The other two, Haeccia and Vithorix, are little more than squabbling sisters by comparison, merely the latest in a long line of Succubi who have sought to contest her dominion over the Cult—their predecessors having been slain by a thousand perfect cuts that disfigured and crippled them even as they bled to death, delivered by Anyalra’s machinations or by her own hand. In battle, Anyalra moves calmly and with an unwavering dignity, her pace increasing with every moment as she begins to strike, a split-second flash of silver followed by a scream of agony or a welter of blood the only signs of her attacks. As her walk becomes a dance, she whirls and vaults around and over her prey. It is claimed that her greatest display was when she systematically slew two hundred and eleven human slaves without stopping for even a moment, using only her razor-edged fingernails.
 
 _Source: RT The Soul Reaver, p. 122_

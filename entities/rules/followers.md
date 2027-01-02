@@ -3,7 +3,7 @@ title: "Followers"
 slug: followers
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [rules, line-dw]
 sources:
@@ -35,11 +35,15 @@ Though most Space Marine Chapters follow the Codex Astartes, at least nominally,
 
 ### Followers in Deathwatch (DW)
 
-Followers come in two broad varieties, separated into Frontline Followers (the kind of NPCs that accompany a Space Marine into battle) and Background Followers (the kind of NPCs that do not typically fight alongside Space Marines). These general categories are used here to provide guidelines for the Game Master and, of course, the GM may choose to modify these lists as he sees fit for his campaign. The GM should carefully consider before allowing a Kill-team to possess more than one Frontline Follower, and Battle-Brothers should generally be limited to one Follower at a time.
+Followers come in two broad varieties, separated into Frontline Followers (the kind of NPCs that accompany a Space Marine into battle) and Background Followers (the kind of NPCs that do not typically fight alongside Space Marines). These general categories are used here to provide guidelines for the Game Master and, of course, the GM may choose to modify these lists as he sees fit for his campaign.
+
+The GM should carefully consider before allowing a Kill-team to possess more than one Frontline Follower, and Battle-Brothers should generally be limited to one Follower at a time.
 
 #### Using Background Followers (DW)
 
-Background Followers can have many uses within the game and the GM and players are both encouraged to take advantage of the options they provide to the Battle-Brother and his Kill-team. Apart from another loyal servant to take care of matters off scene (perhaps while the Battle-Brother is himself engaged in a mission), a Background Follower can provide a human link to NPCs or NPC organisations. Without the aloofness and intimidating presence possessed by Space Marines, the Background Follower will find more acceptance among the more “human” elements of Imperial society, yet still demand a level of respect as a personal representative of a Battle-Brother. Background Followers can also be a source of social and knowledge skills, which might be restricted to the Battle-Brother. The GM can use the Background Follower in this way as a plot device to discover things which might have missed the Battle-Brothers attention. At the GM’s discretion, Background Followers can also be used in combat, adding another warrior to the Battle-Brother’s Kill-team and a loyal companion which they can trust as they would their fellow Space Marines. However, fighting in combat is not the intended purpose of a Background Follower and should be avoided in all but the most desperate circumstances.
+Background Followers can have many uses within the game and the GM and players are both encouraged to take advantage of the options they provide to the Battle-Brother and his Kill-team. Apart from another loyal servant to take care of matters off scene (perhaps while the Battle-Brother is himself engaged in a mission), a Background Follower can provide a human link to NPCs or NPC organisations. Without the aloofness and intimidating presence possessed by Space Marines, the Background Follower will find more acceptance among the more “human” elements of Imperial society, yet still demand a level of respect as a personal representative of a Battle-Brother.
+
+Background Followers can also be a source of social and knowledge skills, which might be restricted to the Battle-Brother. The GM can use the Background Follower in this way as a plot device to discover things which might have missed the Battle-Brothers attention. At the GM’s discretion, Background Followers can also be used in combat, adding another warrior to the Battle-Brother’s Kill-team and a loyal companion which they can trust as they would their fellow Space Marines. However, fighting in combat is not the intended purpose of a Background Follower and should be avoided in all but the most desperate circumstances.
 
 Background Followers do not normally possess profiles—they exist more to assist the Battle-Brother outside of combat and, thus, these Followers provide special rules without the need to create a profile for them. These kinds of special followers instead provide the Battle-Brother with a set bonus or benefit much like a Talent. When creating followers in this way, the GM should measure the experience cost of the follower against the benefits it grants, using Talents as a guide.
 
@@ -61,7 +65,9 @@ On rare occasions throughout the millennia, members of the Dark Angels have been
 
 #### Using Watchers in the Dark (DW)
 
-Watchers in the Dark are silent attendants that rarely directly participate in events. Because their nature is unknown and they seem to possess powers beyond the understanding of even the Dark Angels they can appear and disappear as required. Watchers in the Dark will never give direct aid in battle, never drawing weapons or fighting; they stay back in the shadows, lending their silent aid to the Dark Angel Battle-Brother. Unlike the other kinds of followers, players should never have complete control of the Watchers in the Dark. Instead, they should understand that the attention of the Watcher is more of a special boon or favour and it is only because the destiny of the Battle-Brother has taken their interest that they have chosen to aid him. It is highly unusual for Watchers in the Dark to accompany a Dark Angel Space Marine who is seconded to the Deathwatch. In the annals of Watch Fortress Erioch, only a handful of sightings have ever been recorded, and then only in the most vaguest of terms. A Dark Angel Space Marine who gains the services of a Watcher in the Dark whilst serving with the Deathwatch is considered fortunate indeed by his peers and possibly marked for greater things in his future by his superiors.
+Watchers in the Dark are silent attendants that rarely directly participate in events. Because their nature is unknown and they seem to possess powers beyond the understanding of even the Dark Angels they can appear and disappear as required. Watchers in the Dark will never give direct aid in battle, never drawing weapons or fighting; they stay back in the shadows, lending their silent aid to the Dark Angel Battle-Brother. Unlike the other kinds of followers, players should never have complete control of the Watchers in the Dark. Instead, they should understand that the attention of the Watcher is more of a special boon or favour and it is only because the destiny of the Battle-Brother has taken their interest that they have chosen to aid him.
+
+It is highly unusual for Watchers in the Dark to accompany a Dark Angel Space Marine who is seconded to the Deathwatch. In the annals of Watch Fortress Erioch, only a handful of sightings have ever been recorded, and then only in the most vaguest of terms. A Dark Angel Space Marine who gains the services of a Watcher in the Dark whilst serving with the Deathwatch is considered fortunate indeed by his peers and possibly marked for greater things in his future by his superiors.
 
 ### Example Frontline Followers (DW)
 
@@ -81,7 +87,9 @@ Librarians sometimes make use of Familiars, creatures which aid them in their co
 
 #### Using Familiars (DW)
 
-Familiars can be an incredibly powerful tool for Librarians. They are psychic-symbiotes, allowing the Librarian to mentally link with them, seeing through their eyes and controlling their actions. The GM can use familiars to impart information to the players they might not otherwise have access to but which he wants them to know (perhaps if it is relevant to the plot). Familiars can only communicate with their masters in most cases (whether this is part of their nature or by choice) and the bond between a Librarian and his familiar will never be fully understood by other Battle-Brothers. Despite their status as tools of the warp, familiars are generally tolerated by the Astartes (with the exception of Chapters like the Black Templars who have no patience for anything connected to the Immaterium). They are also mostly harmless and not perceived as a threat. In some cases, however, they can cause trouble, their curiosity making mischief for those around them. At the GM’s discretion, he can have familiars “complicate” things, especially if their master is incapacitated or absent.
+Familiars can be an incredibly powerful tool for Librarians. They are psychic-symbiotes, allowing the Librarian to mentally link with them, seeing through their eyes and controlling their actions. The GM can use familiars to impart information to the players they might not otherwise have access to but which he wants them to know (perhaps if it is relevant to the plot). Familiars can only communicate with their masters in most cases (whether this is part of their nature or by choice) and the bond between a Librarian and his familiar will never be fully understood by other Battle-Brothers.
+
+Despite their status as tools of the warp, familiars are generally tolerated by the Astartes (with the exception of Chapters like the Black Templars who have no patience for anything connected to the Immaterium). They are also mostly harmless and not perceived as a threat. In some cases, however, they can cause trouble, their curiosity making mischief for those around them. At the GM’s discretion, he can have familiars “complicate” things, especially if their master is incapacitated or absent.
 
 #### Fenrisian Wolf (Greater 1500 XP) (DW)
 
@@ -119,7 +127,9 @@ Followers do not simply “appear” at the Watch Station; they must be acquired
 
 ### Creating New Followers (DW)
 
-Taking a Follower is an Elite Advance (see Deathwatch page 59) that can be taken with the approval of the GM. Followers do not spontaneously appear out of nowhere and a player will need to come up with a reason why he has acquired the Follower, usually worked out with the aid of the GM. This could be as simple as it being assigned by his Chapter (in the case of Chapter Serfs) or even making it himself (in the case of Servitors), or as complex as making a lasting pact with another Chapter or Imperial Organisation and gaining the “assistance” of one of their warriors. The GM may also offer a character a Follower as part of an adventure, should an NPC become tied to the Kill-team and wish to enter their service (in this case one Battle-Brother still needs to take an Elite Advance). However it occurs, Followers should be added to a character during downtime between adventures or game sessions; after all, bonds of loyalty take time to strengthen. The cost in XP to acquire a Follower depends on its level of ability. All Followers fall into three categories of ascending power:
+Taking a Follower is an Elite Advance (see Deathwatch page 59) that can be taken with the approval of the GM. Followers do not spontaneously appear out of nowhere and a player will need to come up with a reason why he has acquired the Follower, usually worked out with the aid of the GM. This could be as simple as it being assigned by his Chapter (in the case of Chapter Serfs) or even making it himself (in the case of Servitors), or as complex as making a lasting pact with another Chapter or Imperial Organisation and gaining the “assistance” of one of their warriors. The GM may also offer a character a Follower as part of an adventure, should an NPC become tied to the Kill-team and wish to enter their service (in this case one Battle-Brother still needs to take an Elite Advance). However it occurs, Followers should be added to a character during downtime between adventures or game sessions; after all, bonds of loyalty take time to strengthen.
+
+The cost in XP to acquire a Follower depends on its level of ability. All Followers fall into three categories of ascending power:
 
 - Lesser (500xp)
 - Standard (1000xp)
@@ -171,7 +181,9 @@ A Follower’s abilities can be further enhanced by the addition of Talents, giv
 
 #### Traits (DW)
 
-More than anything else, Traits will determine the true nature of a Follower and whether it is a battle-hardened combat servitor, loyal servant or deadly hunting beast. The number and types of Traits a Follower can take is dependent on the Follower’s level of power. Some Traits also have variable levels indicated by a number in parentheses (X) denoting extra armour, multiple arms, or similar things. When taking a Trait, the number of this variable depends on the power level of Follower as noted below and, if a range of numbers is shown, the player may choose a number from within that range. Followers cannot take both Armour Plating and Natural Armour. For some Followers none of the Traits may be appropriate, particularly if the Follower is largely human or otherwise mundane. In these cases the players may “trade in” Traits instead of taking them, adding instead +10 to a Characteristic (which cannot take a Characteristic above its normal max allowance as noted above) or an extra Talent or Skill.
+More than anything else, Traits will determine the true nature of a Follower and whether it is a battle-hardened combat servitor, loyal servant or deadly hunting beast. The number and types of Traits a Follower can take is dependent on the Follower’s level of power. Some Traits also have variable levels indicated by a number in parentheses (X) denoting extra armour, multiple arms, or similar things. When taking a Trait, the number of this variable depends on the power level of Follower as noted below and, if a range of numbers is shown, the player may choose a number from within that range. Followers cannot take both Armour Plating and Natural Armour.
+
+For some Followers none of the Traits may be appropriate, particularly if the Follower is largely human or otherwise mundane. In these cases the players may “trade in” Traits instead of taking them, adding instead +10 to a Characteristic (which cannot take a Characteristic above its normal max allowance as noted above) or an extra Talent or Skill.
 
 #### Hordes of Followers (DW)
 
@@ -237,11 +249,15 @@ As a Chapter Serf, the follower possesses training that makes him more dangerous
 
 #### Using Followers (DW)
 
-Followers differ from NPCs in that they are not controlled by the GM. Instead they are controlled by the player in the same way as his own character. In effect, a Follower represents an additional weaker character run by the player, augmenting his abilities in the game and presenting him with different ways to overcome challenges. Followers are not completely subservient to their character’s will (even the most fanatical of followers are not completely infallible), and in certain situations may not do what the character wants (or they might just get it wrong). The GM makes a Loyalty Test for the Follower whenever a player wants one of his character’s Followers to either:
+Followers differ from NPCs in that they are not controlled by the GM. Instead they are controlled by the player in the same way as his own character. In effect, a Follower represents an additional weaker character run by the player, augmenting his abilities in the game and presenting him with different ways to overcome challenges. Followers are not completely subservient to their character’s will (even the most fanatical of followers are not completely infallible), and in certain situations may not do what the character wants (or they might just get it wrong).
+
+The GM makes a Loyalty Test for the Follower whenever a player wants one of his character’s Followers to either:
 
 - Risk their life (combat does not count provided the character is fighting alongside them).
 - Perform a task out of character (i.e. not attacking a hated foe or not looting the dead).
-- Follow orders in their absence (i.e. left on guard duty or sent off to kill someone). The GM rolls 1d100 against the Followers Loyalty. If the roll is equal or less than its Loyalty then the Follower performs as the player wishes. If the roll is greater than its Loyalty then its nerve has failed or something has gone wrong and the GM takes control of the Follower for the remainder of the encounter.
+- Follow orders in their absence (i.e. left on guard duty or sent off to kill someone).
+
+  The GM rolls 1d100 against the Followers Loyalty. If the roll is equal or less than its Loyalty then the Follower performs as the player wishes. If the roll is greater than its Loyalty then its nerve has failed or something has gone wrong and the GM takes control of the Follower for the remainder of the encounter.
 
 **Example:** The Chapter Serf has been sent to kill an informant in the underhive. Because the Follower is performing a task on its own, the GM makes a Loyalty Test for it. Rolling against the Serf ’s Loyalty of 32, the GM scores a 47, a failure! As a result the GM takes control of the Follower for the duration of the mission and decides the outcome— doubtless there will be some fresh bodies in the underhive tonight, though it looks like the informant is not going to be among them...
 

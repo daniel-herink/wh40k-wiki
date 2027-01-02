@@ -3,7 +3,7 @@ title: "Tech-Priest Hexon"
 slug: tech-priest-hexon
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -47,6 +47,8 @@ _Source: OW Final Testament, p. 139_
 
 ## Description
 
-As with many of those indoctrinated into the Cult Mechanicus, Tech-Priest Hexon is less than endearing to most humans who have not been so blessed by the Omnissiah. An ambitious individual, Hexon resents the circumstances that have led to his posting on the world of Hervara, but draws inspiration from the rare instances of archaeotech discoveries there. Tech-Priest Hexon is easily identified as a disciple of the Machine God. Servos and pistons hiss like mechanical serpents beneath his robes, and Hexon’s movements are unnaturally precise and measured, like those of a chrono. His face is wrought in several places with glistening cables and the grill of his respirator emits clouds of cold air at seemingly irregular intervals. The Tech-Priest retains his original eyes, which are perpetually bloodshot, unable to keep up with his cybernetically enhanced systems. In the same way, he expects the impossible of the people around him, and has little patience for those who do not match his screeching pace.
+As with many of those indoctrinated into the Cult Mechanicus, Tech-Priest Hexon is less than endearing to most humans who have not been so blessed by the Omnissiah. An ambitious individual, Hexon resents the circumstances that have led to his posting on the world of Hervara, but draws inspiration from the rare instances of archaeotech discoveries there.
+
+Tech-Priest Hexon is easily identified as a disciple of the Machine God. Servos and pistons hiss like mechanical serpents beneath his robes, and Hexon’s movements are unnaturally precise and measured, like those of a chrono. His face is wrought in several places with glistening cables and the grill of his respirator emits clouds of cold air at seemingly irregular intervals. The Tech-Priest retains his original eyes, which are perpetually bloodshot, unable to keep up with his cybernetically enhanced systems. In the same way, he expects the impossible of the people around him, and has little patience for those who do not match his screeching pace.
 
 _Source: OW Final Testament, p. 139_

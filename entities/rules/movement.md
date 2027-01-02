@@ -3,7 +3,7 @@ title: "Movement"
 slug: movement
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -139,7 +139,9 @@ The movement rates for characters described on Table 7-28: Movement (Metres/Roun
 
 ### Climbing (DH1)
 
-There are bound to be times when you want to climb over a wall, scale a cliff, or scramble up a tree to escape the claws of a vicious xenos. Any character with both hands free can climb any non-sheer surface with a Strength (or Climb) Test. On a success, you ascend or descend at a rate of one-half your Half Move speed (to a minimum of a 1/2 metre). For each degree of success, you climb an extra metre. On a failed Test, you fall from your starting climbing position. Climbing Difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0).
+There are bound to be times when you want to climb over a wall, scale a cliff, or scramble up a tree to escape the claws of a vicious xenos. Any character with both hands free can climb any non-sheer surface with a Strength (or Climb) Test. On a success, you ascend or descend at a rate of one-half your Half Move speed (to a minimum of a 1/2 metre). For each degree of success, you climb an extra metre. On a failed Test, you fall from your starting climbing position.
+
+Climbing Difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0).
 
 #### Sheer Surfaces (DH1)
 
@@ -315,7 +317,11 @@ _Source: DH1 Core Rulebook, p. 213–217_
 
 #### Movement (RT)
 
-In many game situations, it is unnecessary to worry about how fast a character can run or how long it takes him to walk from his private quarters to the ship’s armoury. On the other hand, there are also many situations that come up during a game, such as a combat, where knowing how far a character can move over a given period of time becomes very important. During a combat Round, a character may take a specific Action to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character travels per Round at these various speeds is determined by his Agility Bonus. See Table 9-30: Structured Time Movement below for details. Traits can modify some or all movement speeds. In some situations, it may be important to note how fast a character can travel in Narrative Time. Table 9-31: Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment (see following) can affect these speeds, hindering the characters as they travel.
+In many game situations, it is unnecessary to worry about how fast a character can run or how long it takes him to walk from his private quarters to the ship’s armoury. On the other hand, there are also many situations that come up during a game, such as a combat, where knowing how far a character can move over a given period of time becomes very important.
+
+During a combat Round, a character may take a specific Action to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character travels per Round at these various speeds is determined by his Agility Bonus. See Table 9-30: Structured Time Movement below for details. Traits can modify some or all movement speeds.
+
+In some situations, it may be important to note how fast a character can travel in Narrative Time. Table 9-31: Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment (see following) can affect these speeds, hindering the characters as they travel.
 
 **Table 9–30: Structured Time Movement**
 
@@ -335,11 +341,17 @@ In many game situations, it is unnecessary to worry about how fast a character c
 
 ### Narrative Movement and Terrain (RT)
 
-Terrain conditions affect how fast a character can cover ground during Narrative Time. Obviously, slogging through a waistdeep death world swamp is far more laborious than strolling through the steel corridors of an orbital space station. Halve distances when moving through tightly packed foliage, dense urban areas, or similarly difficult terrain. The Game Master will determine what, if any, modifiers apply to Narrative Time caused by the environment.
+Terrain conditions affect how fast a character can cover ground during Narrative Time. Obviously, slogging through a waistdeep death world swamp is far more laborious than strolling through the steel corridors of an orbital space station.
+
+Halve distances when moving through tightly packed foliage, dense urban areas, or similarly difficult terrain.
+
+The Game Master will determine what, if any, modifiers apply to Narrative Time caused by the environment.
 
 #### Hurrying (RT)
 
-A character can pick up the pace, moving up to double his movement in Narrative Time for a number of hours equal to his Toughness Bonus. At the end of this time, he must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition, a hurrying character is less likely to pay attention to his surroundings and thus suffers a –10 penalty to all Perception-based Tests. A character may push on, even with these penalties, but he must continue to make progressively more difficult Toughness Tests to avoid accumulating additional levels of Fatigue. He suffers a –10 penalty to his Toughness Test after the second time period, a –20 penalty after the third period, and so forth.
+A character can pick up the pace, moving up to double his movement in Narrative Time for a number of hours equal to his Toughness Bonus. At the end of this time, he must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition, a hurrying character is less likely to pay attention to his surroundings and thus suffers a –10 penalty to all Perception-based Tests.
+
+A character may push on, even with these penalties, but he must continue to make progressively more difficult Toughness Tests to avoid accumulating additional levels of Fatigue. He suffers a –10 penalty to his Toughness Test after the second time period, a –20 penalty after the third period, and so forth.
 
 #### Running and Narrative Time (RT)
 
@@ -406,11 +418,21 @@ There may be times during a character’s explorations when he wants to scramble
 
 #### Simple Climbs (RT)
 
-Simple climbs can include fences, steep hills, boulders, trees, and anything else that requires effort and concentration, but no real Skill to accomplish. Any character with both hands free can automatically accomplish a simple climb, provided he takes his time and is not being distracted (such as being shot at). If a character is trying to climb quickly, is being attacked, or is otherwise distracted, he needs to make a Strength Test or [Climb](../skills/climb-skill.md) Test to perform a simple climb. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each degree of success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position. The GM can adjust the difficulty of the test based on the nature of the climb and other conditions, but the default difficulty is Challenging (+0). Note that some acts of climbing, such as ascending a sturdy ladder, are so basic that no test should be necessary.
+Simple climbs can include fences, steep hills, boulders, trees, and anything else that requires effort and concentration, but no real Skill to accomplish. Any character with both hands free can automatically accomplish a simple climb, provided he takes his time and is not being distracted (such as being shot at).
+
+If a character is trying to climb quickly, is being attacked, or is otherwise distracted, he needs to make a Strength Test or [Climb](../skills/climb-skill.md) Test to perform a simple climb. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each degree of success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position.
+
+The GM can adjust the difficulty of the test based on the nature of the climb and other conditions, but the default difficulty is Challenging (+0).
+
+Note that some acts of climbing, such as ascending a sturdy ladder, are so basic that no test should be necessary.
 
 #### Sheer Surfaces (RT)
 
-Many surfaces are beyond the means of ordinary characters to climb. A sheer cliff with overhangs and no visible hand-holds, an icy crevasse, and the exterior walls of most buildings all require Skill to climb successfully. Such efforts always require a test. A character may attempt to climb a sheer surface by making a [Climb](../skills/climb-skill.md) Test. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each degree of success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position. Climbing difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0). Characters can receive bonuses to Climb Tests if they use special climbing gear (see Chapter V: Armoury).
+Many surfaces are beyond the means of ordinary characters to climb. A sheer cliff with overhangs and no visible hand-holds, an icy crevasse, and the exterior walls of most buildings all require Skill to climb successfully. Such efforts always require a test.
+
+A character may attempt to climb a sheer surface by making a [Climb](../skills/climb-skill.md) Test. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each degree of success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position.
+
+Climbing difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0). Characters can receive bonuses to [Climb](../skills/climb-skill.md) Tests if they use special climbing gear (see Chapter V: Armoury).
 
 #### Abseiling (RT)
 
@@ -422,7 +444,9 @@ A Jump is a controlled vertical ascent or descent where a character attempts to 
 
 #### Standing Vertical Jumps (RT)
 
-From a standing position, an average character can jump about half a metre straight up (measured from the ground to the bottom of his feet). Jumping distance depends as much on a character’s body mass as it does his Strength and Agility, so this distance tends to vary only slightly between characters. A character can jump up to reach an overhead ledge, or similar object, that is as high as his own height, plus about one metre for average arm length, plus another half a metre for an average standing jump. Usually, no test is required to make such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test. A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. If he succeeds, he lands on his feet and takes no damage. If he succeeds, but the jump is a greater distance than his Agility Bonus, he must take Falling Damage (see page 261) equal to the distance jumped in metres beyond his Agility Bonus and ends his Turn prone. If he fails the Agility Test, he suffers Falling Damage for the entire distance of the jump and ends his Turn prone.
+From a standing position, an average character can jump about half a metre straight up (measured from the ground to the bottom of his feet). Jumping distance depends as much on a character’s body mass as it does his Strength and Agility, so this distance tends to vary only slightly between characters. A character can jump up to reach an overhead ledge, or similar object, that is as high as his own height, plus about one metre for average arm length, plus another half a metre for an average standing jump. Usually, no test is required to make such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test.
+
+A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. If he succeeds, he lands on his feet and takes no damage. If he succeeds, but the jump is a greater distance than his Agility Bonus, he must take Falling Damage (see page 261) equal to the distance jumped in metres beyond his Agility Bonus and ends his Turn prone. If he fails the Agility Test, he suffers Falling Damage for the entire distance of the jump and ends his Turn prone.
 
 #### Running Vertical Jumps (RT)
 
@@ -430,23 +454,35 @@ If a character gets a running start by moving at least four metres in a straight
 
 #### Standing Horizontal Leaps (RT)
 
-To make a Standing Horizontal Leap, a character must make a Difficult (–10) Agility Test. On a success, he leaps a number of metres equal to his Strength Bonus, plus another half metre for each degree of success. On a failure, he only Leaps a number of metres equal to half his Strength Bonus (round up), and each degree of failure further reduces this distance by another half metre (to a minimum of one-half metre). The height attained while leaping is equal to one quarter the distance in metres travelled (round up).
+To make a Standing Horizontal Leap, a character must make a Difficult (–10) Agility Test. On a success, he leaps a number of metres equal to his Strength Bonus, plus another half metre for each degree of success. On a failure, he only Leaps a number of metres equal to half his Strength Bonus (round up), and each degree of failure further reduces this distance by another half metre (to a minimum of one-half metre).
+
+The height attained while leaping is equal to one quarter the distance in metres travelled (round up).
 
 #### Running Horizontal Leaps (RT)
 
-When performing a Running Horizontal Leap, a character must move at least four metres in a straight line before making the Leap. At the end of his movement, he makes a Challenging (+0) Agility Test. On a success, he Leaps number of metres equal to his Strength Bonus, plus another half metre for each degree of success. On a failure, he only Leaps a number of metres equal to half his Strength Bonus (round up), and each degree of failure further reduces this distance by another half metre (to a minimum of one-half metre). For every four additional metres beyond the first four that a character runs before making a Leap, he receives a +10 bonus to his Agility Test (maximum +30). The height attained while leaping is equal to one quarter the distance in metres travelled (round up).
+When performing a Running Horizontal Leap, a character must move at least four metres in a straight line before making the Leap. At the end of his movement, he makes a Challenging (+0) Agility Test. On a success, he Leaps number of metres equal to his Strength Bonus, plus another half metre for each degree of success. On a failure, he only Leaps a number of metres equal to half his Strength Bonus (round up), and each degree of failure further reduces this distance by another half metre (to a minimum of one-half metre). For every four additional metres beyond the first four that a character runs before making a Leap, he receives a +10 bonus to his Agility Test (maximum +30).
+
+The height attained while leaping is equal to one quarter the distance in metres travelled (round up).
 
 ### Swimming (RT)
 
-A character doesn’t need to make a [Swim](../skills/swim-skill.md) Test under ideal circumstances, but hazardous conditions such as rough waters, hands being tied, or swimming whilst fighting all require Swim Tests to move. To swim under hazardous conditions, a character must make a Challenging (+0) Swim Test as a Full Action. A success indicates that the character moves in any direction up to a number of metres equal to one-half his Strength Bonus, or simply tread water at his option. A failed Test means that he makes no progress and cannot move. A character can choose to swim underwater, but he must hold his breath do so. A character that is unable to swim for some reason (unconsciousness, paralysis, etc.) automatically goes underwater. While underwater, a character risks Suffocation due to drowning (see page 261). Heavy equipment, especially armour, makes swimming extremely difficult. If a character is wearing armour or is otherwise weighted down, all Swim Tests are Very Hard (–30) and a failed Swim Test automatically imposes one level of Fatigue.
+A character doesn’t need to make a [Swim](../skills/swim-skill.md) Test under ideal circumstances, but hazardous conditions such as rough waters, hands being tied, or swimming whilst fighting all require Swim Tests to move. To swim under hazardous conditions, a character must make a Challenging (+0) Swim Test as a Full Action. A success indicates that the character moves in any direction up to a number of metres equal to one-half his Strength Bonus, or simply tread water at his option. A failed Test means that he makes no progress and cannot move.
+
+A character can choose to swim underwater, but he must hold his breath do so. A character that is unable to swim for some reason (unconsciousness, paralysis, etc.) automatically goes underwater. While underwater, a character risks Suffocation due to drowning (see page 261).
+
+Heavy equipment, especially armour, makes swimming extremely difficult. If a character is wearing armour or is otherwise weighted down, all [Swim](../skills/swim-skill.md) Tests are Very Hard (–30) and a failed Swim Test automatically imposes one level of Fatigue.
 
 #### Swimming and Narrative Time (RT)
 
-Prolonged swimming can be exhausting. A character may swim for a number of hours equal to your Toughness Bonus. After that point, he must make a Toughness Test each hour with a cumulative –10 penalty per hour. On a failed test, he takes one level Fatigue. If a swimming character falls unconscious due to Fatigue, he goes underwater and begins to Suffocate (see page 261). To determine the distance covered for each hour of Swimming, use Table 9-31: Narrative Time Movement and swap the character’s Strength Bonus for his Agility Bonus.
+Prolonged swimming can be exhausting. A character may swim for a number of hours equal to your Toughness Bonus. After that point, he must make a Toughness Test each hour with a cumulative –10 penalty per hour. On a failed test, he takes one level Fatigue. If a swimming character falls unconscious due to Fatigue, he goes underwater and begins to Suffocate (see page 261).
+
+To determine the distance covered for each hour of Swimming, use Table 9-31: Narrative Time Movement and swap the character’s Strength Bonus for his Agility Bonus.
 
 ### Carrying, Lifting, and Pushing Objects (RT)
 
-Under normal circumstances, characters in Rogue Trader do not need to precisely calculate how much they can carry. Common sense can serve as a guide for most purposes. In general, most characters can reasonably carry one main weapon (such as a boltgun, lasgun, or flamer), plus one or two secondary weapons (such as pistols or melee weapons), plus a few clips of extra ammo and several pieces of miscellaneous equipment in a backpack, satchel, or similar container. On the other hand, it would not be at all reasonable for a character (even a very strong one) to be walking around with three different heavy weapons and several thousand rounds of ammo for each, or for a character to have a backpack with one of everything from the equipment section in Chapter 5: Armoury. However, there are likely to be instances when it is useful to know how much a character can lift or carry. The amount of weight a character can move depends on the sum of his Strength Bonus and Toughness Bonus. Compare the total to Table 9-33: Carrying, Lifting, and Pushing Weights to find out the limits of a character’s might. Note that certain Traits may increase these values.
+Under normal circumstances, characters in Rogue Trader do not need to precisely calculate how much they can carry. Common sense can serve as a guide for most purposes. In general, most characters can reasonably carry one main weapon (such as a boltgun, lasgun, or flamer), plus one or two secondary weapons (such as pistols or melee weapons), plus a few clips of extra ammo and several pieces of miscellaneous equipment in a backpack, satchel, or similar container. On the other hand, it would not be at all reasonable for a character (even a very strong one) to be walking around with three different heavy weapons and several thousand rounds of ammo for each, or for a character to have a backpack with one of everything from the equipment section in Chapter 5: Armoury. However, there are likely to be instances when it is useful to know how much a character can lift or carry.
+
+The amount of weight a character can move depends on the sum of his Strength Bonus and Toughness Bonus. Compare the total to Table 9-33: Carrying, Lifting, and Pushing Weights to find out the limits of a character’s might. Note that certain Traits may increase these values.
 
 #### Carrying Weight (RT)
 
@@ -454,7 +490,9 @@ A character’s Carrying Weight is how much he can comfortably carry without suf
 
 #### Lifting Weight (RT)
 
-A character’s Lifting Weight represents the maximum amount of weight he can pick up off the ground. A character can attempt to move whilst holding a heavy load, but if the load exceeds his Carrying Weight, he is Encumbered (see below). Lifting a heavy load is treated as a Full Round Action. A character can attempt to lift more than his usual limit by making a Challenging (+0) Strength Test. Each degree of success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
+A character’s Lifting Weight represents the maximum amount of weight he can pick up off the ground. A character can attempt to move whilst holding a heavy load, but if the load exceeds his Carrying Weight, he is Encumbered (see below). Lifting a heavy load is treated as a Full Round Action.
+
+A character can attempt to lift more than his usual limit by making a Challenging (+0) Strength Test. Each degree of success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
 
 **Table 9–33: Carrying, Lifting & Pushing**
 
@@ -484,7 +522,9 @@ A character’s Lifting Weight represents the maximum amount of weight he can pi
 
 #### Pushing Weight (RT)
 
-A character’s Pushing Weight represents the maximum amount of weight he can shove across a smooth surface, such as metal floor. Difficult Terrain can make pushing objects much more difficult. Pushing a heavy object is treated as a Full Round Action. A character can attempt to push more than his usual limit by making a Challenging (+0) Strength Test. Each degree of success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degree or more, the character suffers one level of Fatigue.
+A character’s Pushing Weight represents the maximum amount of weight he can shove across a smooth surface, such as metal floor. Difficult Terrain can make pushing objects much more difficult. Pushing a heavy object is treated as a Full Round Action.
+
+A character can attempt to push more than his usual limit by making a Challenging (+0) Strength Test. Each degree of success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degree or more, the character suffers one level of Fatigue.
 
 #### Encumbered Characters (RT)
 
@@ -492,11 +532,21 @@ If a character attempts to carry more than his normal carrying limits (but less 
 
 #### Throwing Objects (RT)
 
-Chapter V: Armoury describes several weapons designed to be thrown at targets, but a character can attempt to throw just about any object that weighs up to half the character’s normal Lifting Weight (as indicated by Table 9-33: Carrying, Lifting, and Pushing Weights). To throw an object, a character makes a Challenging (+0) Strength Test. A successful test means that the object flies a number of metres equal to his Strength Bonus. For each degree of success, this distance increases by a factor of one, so one degree means that the character throws the object a number of metres equal to twice his SB, two degrees means that the object is thrown a number of metres equal to your three times his SB, and so forth. On a failed test, the object flies a number of metres equal to half his Strength Bonus (round down; a result of 0 means it fell at his feet). If the object hits a hard surface such as a wall, it takes 1d10+SB Damage plus one for every degree of success on the test. These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons. If the object is being thrown at a specific target, it is treated as an improvised weapon and the throwing character makes a Ballistic Skill Test instead of a Strength Test. A character can attempt to throw an object that weighs more than half his Lifting Weight, but such tests are Hard (–20).
+Chapter V: Armoury describes several weapons designed to be thrown at targets, but a character can attempt to throw just about any object that weighs up to half the character’s normal Lifting Weight (as indicated by Table 9-33: Carrying, Lifting, and Pushing Weights).
+
+To throw an object, a character makes a Challenging (+0) Strength Test. A successful test means that the object flies a number of metres equal to his Strength Bonus. For each degree of success, this distance increases by a factor of one, so one degree means that the character throws the object a number of metres equal to twice his SB, two degrees means that the object is thrown a number of metres equal to your three times his SB, and so forth. On a failed test, the object flies a number of metres equal to half his Strength Bonus (round down; a result of 0 means it fell at his feet). If the object hits a hard surface such as a wall, it takes 1d10+SB Damage plus one for every degree of success on the test. These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons.
+
+If the object is being thrown at a specific target, it is treated as an improvised weapon and the throwing character makes a Ballistic Skill Test instead of a Strength Test.
+
+A character can attempt to throw an object that weighs more than half his Lifting Weight, but such tests are Hard (–20).
 
 ### Lighting (RT)
 
-Many adventures in Rogue TRadeR take place under the cover of night, in the shadowy depths of caves, or in the dank and foetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium. For simplicity, Rogue TRadeR uses three levels of light: Bright, Shadow and Darkness. Bright light is any light that allows normal vision, such as sunlight or being within the radius of a torch, glo-lantern, and so on. Shadow conditions occurs during pre-dawn and twilight hours on Earth-like planets, whenever a character or object is just beyond the range of a normal light source, or when that source is obscured by an effect such as fog. Darkness, naturally enough, is the absence of light. Aside from the obvious effects of Darkness and Shadow— being the inability to see, areas of Shadow and Darkness can interfere with a character’s movement and combat capabilities. Characters may move through areas of Shadow at no penalty, but may move at only half speed or less through Darkness. Exceeding this speed means that the character may drift in a random direction unless the character succeeds on a Hard (–20) Perception Test. For the effects of lighting on combat, see Darkness, page 247, and Fog, Mist, or Shadow, page 248.
+Many adventures in Rogue TRadeR take place under the cover of night, in the shadowy depths of caves, or in the dank and foetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium.
+
+For simplicity, Rogue TRadeR uses three levels of light: Bright, Shadow and Darkness. Bright light is any light that allows normal vision, such as sunlight or being within the radius of a torch, glo-lantern, and so on. Shadow conditions occurs during pre-dawn and twilight hours on Earth-like planets, whenever a character or object is just beyond the range of a normal light source, or when that source is obscured by an effect such as fog. Darkness, naturally enough, is the absence of light.
+
+Aside from the obvious effects of Darkness and Shadow— being the inability to see, areas of Shadow and Darkness can interfere with a character’s movement and combat capabilities. Characters may move through areas of Shadow at no penalty, but may move at only half speed or less through Darkness. Exceeding this speed means that the character may drift in a random direction unless the character succeeds on a Hard (–20) Perception Test. For the effects of lighting on combat, see Darkness, page 247, and Fog, Mist, or Shadow, page 248.
 
 ### Flying (RT)
 
@@ -508,7 +558,9 @@ On a typical Earth-like planet, there are three broad altitude levels: Hovering,
 
 #### Hovering Altitude (RT)
 
-Hovering means that a creature is skimming just above the ground, no higher than two metres. It can move over low obstacles with ease. A hovering creature can both attack and be attacked by other creatures and characters on the ground. Some creatures are capable of hovering, but incapable of flying at other altitudes. Such creatures have the Hoverer trait (see Chapter XIV: Adversaries and Aliens). A creature with the Hoverer trait always stays at the same height above ground (usually within two metres) even if it descends into low terrain, such as a pit. Such creatures will not willingly descend into an area that cannot get out of, no more so than any normal creature would willingly jump into a hole in which they could not escape.
+Hovering means that a creature is skimming just above the ground, no higher than two metres. It can move over low obstacles with ease. A hovering creature can both attack and be attacked by other creatures and characters on the ground.
+
+Some creatures are capable of hovering, but incapable of flying at other altitudes. Such creatures have the Hoverer trait (see Chapter XIV: Adversaries and Aliens). A creature with the Hoverer trait always stays at the same height above ground (usually within two metres) even if it descends into low terrain, such as a pit. Such creatures will not willingly descend into an area that cannot get out of, no more so than any normal creature would willingly jump into a hole in which they could not escape.
 
 #### Low Altitude (RT)
 
@@ -520,7 +572,11 @@ When a creature is flying at High Altitude, it is far above the ground beyond th
 
 #### Flying Movement (RT)
 
-Flying creatures and characters are broken up into two categories, each of which is a Trait: Hoverers and Flyers (see Chapter XIV: Adversaries and Aliens). Hoverers can move through the air, but are incapable of gaining more than two metres of altitude. A Flyer can ascend or descend to any altitude. Each Trait has an associated number in the creature’s description. This number describes the character or creature’s Flying Movement. This works just like regular movement, but applies only when the creature is flying. While flying or hovering, a creature must devote a Movement Action to maintaining its flight each Turn, or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If the creature at Hovering Altitude suddenly stops flying (by not devoting a Move Action or being Stunned, for example), it simply lands on the ground unharmed. If it is instead at Low Altitude, it suffers Falling Damage (see page 261) as if it fell 15 metres. If it is instead at High Altitude, it suffers Falling Damage as if it fell 25 metres, or more at the GM’s discretion.
+Flying creatures and characters are broken up into two categories, each of which is a Trait: Hoverers and Flyers (see Chapter XIV: Adversaries and Aliens). Hoverers can move through the air, but are incapable of gaining more than two metres of altitude. A Flyer can ascend or descend to any altitude.
+
+Each Trait has an associated number in the creature’s description. This number describes the character or creature’s Flying Movement. This works just like regular movement, but applies only when the creature is flying. While flying or hovering, a creature must devote a Movement Action to maintaining its flight each Turn, or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight.
+
+If the creature at Hovering Altitude suddenly stops flying (by not devoting a Move Action or being Stunned, for example), it simply lands on the ground unharmed. If it is instead at Low Altitude, it suffers Falling Damage (see page 261) as if it fell 15 metres. If it is instead at High Altitude, it suffers Falling Damage as if it fell 25 metres, or more at the GM’s discretion.
 
 #### The Effects of Gravity (RT)
 
@@ -544,17 +600,25 @@ _Source: RT Core Rulebook, p. 265–270_
 
 #### Movement (DW)
 
-In many game situations, it is unnecessary to worry about how fast a character can run or how long it takes him to walk from the Emperor’s chapel to the proving ground. On the other hand, there are also many situations that come up during a game, such as a combat, where knowing how far a character can move over a given period of time becomes very important. During a combat Round, a character may take a specific Action to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character travels per Round at these various speeds determined by his Agility Bonus, see Table 7–4: Structured Time Movement below for details. Traits can modify some or all movement speeds.
+In many game situations, it is unnecessary to worry about how fast a character can run or how long it takes him to walk from the Emperor’s chapel to the proving ground. On the other hand, there are also many situations that come up during a game, such as a combat, where knowing how far a character can move over a given period of time becomes very important.
 
-In some situations, it may be important to note how fast a character can travel in Narrative Time. Table 7–5: Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment (see following) can affect these speeds, hindering the characters as they travel.
+During a combat Round, a character may take a specific Action to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character travels per Round at these various speeds determined by his Agility Bonus, see Table 7–4: Structured Time Movement below for details. Traits can modify some or all movement speeds.
+
+In some situations, it may be important to note how fast a character can travel in Narrative Time.
+
+Table 7–5: Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment (see following) can affect these speeds, hindering the characters as they travel.
 
 #### Narrative Movement and Terrain (DW)
 
-Terrain conditions affect how fast a character can cover ground during Narrative Time. Obviously, slogging through a waistdeep death world swamp is far more laborious than strolling through the steel corridors of an orbital space station. Halve distances when moving through tightly packed foliage, dense urban areas, or similarly difficult terrain. The Game Master determines what, if any, modifiers apply to Narrative Time caused by the environment.
+Terrain conditions affect how fast a character can cover ground during Narrative Time. Obviously, slogging through a waistdeep death world swamp is far more laborious than strolling through the steel corridors of an orbital space station.
+
+Halve distances when moving through tightly packed foliage, dense urban areas, or similarly difficult terrain. The Game Master determines what, if any, modifiers apply to Narrative Time caused by the environment.
 
 #### Hurrying (DW)
 
-A character can pick up the pace, moving up to double his movement in Narrative Time for a number of hours equal to his Toughness Bonus. At the end of this time, he must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition, a hurrying character is less likely to pay attention to his surroundings and thus suffers a –10 penalty to all Perception-based Tests. A character may push on, even with these penalties, but he must continue to make progressively more difficult Toughness Tests to avoid accumulating additional levels of Fatigue. He suffers a –10 penalty to his Toughness Test after the second time period, a –20 penalty after the third period, and so forth.
+A character can pick up the pace, moving up to double his movement in Narrative Time for a number of hours equal to his Toughness Bonus. At the end of this time, he must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition, a hurrying character is less likely to pay attention to his surroundings and thus suffers a –10 penalty to all Perception-based Tests.
+
+A character may push on, even with these penalties, but he must continue to make progressively more difficult Toughness Tests to avoid accumulating additional levels of Fatigue. He suffers a –10 penalty to his Toughness Test after the second time period, a –20 penalty after the third period, and so forth.
 
 **Table 7–4: Structured Time Movement (Metres/Round)**
 
@@ -608,11 +672,21 @@ There may be times during a character’s explorations when he wants to scramble
 
 #### Simple Climbs (DW)
 
-Simple climbs can include fences, steep hills, boulders, trees, or anything else that requires effort and concentration, but no real skill to accomplish. Any character with both hands free can automatically accomplish a simple climb, provided he takes his time and is not being distracted (such as being shot at). If a character is trying to climb quickly, is being attacked, or is otherwise distracted, he needs to make a Strength Test or [Climb](../skills/climb-skill.md) Test to perform a simple climb. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each Degree of Success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position. The GM can adjust the difficulty of the test based on the nature of the climb and other conditions, but the default difficulty is Challenging (+0). Note that some acts of climbing, such as ascending a sturdy ladder, are so basic that no test should be necessary.
+Simple climbs can include fences, steep hills, boulders, trees, or anything else that requires effort and concentration, but no real skill to accomplish. Any character with both hands free can automatically accomplish a simple climb, provided he takes his time and is not being distracted (such as being shot at).
+
+If a character is trying to climb quickly, is being attacked, or is otherwise distracted, he needs to make a Strength Test or [Climb](../skills/climb-skill.md) Test to perform a simple climb. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each Degree of Success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position.
+
+The GM can adjust the difficulty of the test based on the nature of the climb and other conditions, but the default difficulty is Challenging (+0).
+
+Note that some acts of climbing, such as ascending a sturdy ladder, are so basic that no test should be necessary.
 
 #### Sheer Surfaces (DW)
 
-Many surfaces are beyond the means of ordinary characters to climb. A sheer cliff with overhangs and no visible hand-holds, an icy crevasse, and the exterior walls of most buildings all require skill to climb successfully. Such efforts always require a test. A character may attempt to climb a sheer surface by making a [Climb](../skills/climb-skill.md) Test. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each Degree of Success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position. Climbing difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0).
+Many surfaces are beyond the means of ordinary characters to climb. A sheer cliff with overhangs and no visible hand-holds, an icy crevasse, and the exterior walls of most buildings all require skill to climb successfully. Such efforts always require a test.
+
+A character may attempt to climb a sheer surface by making a [Climb](../skills/climb-skill.md) Test. On a success, the character ascends or descends at a rate of one-half his Half Move speed (round up). For each Degree of Success, the character climbs an extra metre. On a failed test, the character falls from his starting climbing position.
+
+Climbing difficulty varies with the nature of the climbing surface, though most tests should be Challenging (+0).
 
 #### Abseiling (DW)
 
@@ -639,7 +713,9 @@ A jump is a controlled vertical ascent or descent where a character attempts to 
 
 #### Standing Vertical Jumps (DW)
 
-From a standing position, an average character can jump about half a metre straight up (measured from the ground to the bottom of his feet). Jumping distance depends as much on a character’s body mass as it does his Strength and Agility, so this distance tends to vary only slightly between characters. A character can jump up to reach an overhead ledge, or similar object, that is as high as his own height, plus about one metre for average arm length, plus another half a metre for an average standing jump. Usually, no test is required to make such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test. A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. If he succeeds, he lands on his feet and takes no damage. If he succeeds, but the jump is a greater distance than his Agility Bonus, he must take Falling Damage (see page 261) equal to the distance jumped in metres beyond his Agility Bonus and ends his Turn prone. If he fails the Agility Test, he suffers Falling Damage for the entire distance of the jump and ends his Turn prone.
+From a standing position, an average character can jump about half a metre straight up (measured from the ground to the bottom of his feet). Jumping distance depends as much on a character’s body mass as it does his Strength and Agility, so this distance tends to vary only slightly between characters. A character can jump up to reach an overhead ledge, or similar object, that is as high as his own height, plus about one metre for average arm length, plus another half a metre for an average standing jump. Usually, no test is required to make such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test.
+
+A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. If he succeeds, he lands on his feet and takes no damage. If he succeeds, but the jump is a greater distance than his Agility Bonus, he must take Falling Damage (see page 261) equal to the distance jumped in metres beyond his Agility Bonus and ends his Turn prone. If he fails the Agility Test, he suffers Falling Damage for the entire distance of the jump and ends his Turn prone.
 
 #### Running Vertical Jumps (DW)
 
@@ -655,15 +731,23 @@ When performing a Running Horizontal Leap, a character must move at least four m
 
 ### Swimming (DW)
 
-A character doesn’t need to make a [Swim](../skills/swim-skill.md) Test under ideal circumstances, but hazardous conditions such as rough waters, hands being tied, or swimming whilst fighting all require Swim Tests to move. To swim under hazardous conditions, a character must make a Challenging (+0) Swim Test as a Full Action. A success indicates that the character moves in any direction up to a number of metres equal to one-half his Strength Bonus, or simply treads water at his option. A failed Test means that he makes no progress and cannot move. A character can choose to swim underwater, but he must hold his breath to do so. A character who is unable to swim for some reason (unconsciousness, paralysis, etc.) automatically goes underwater. While underwater, a character risks Suffocation due to drowning (see page 261). Heavy equipment, especially armour, makes swimming extremely difficult. If a character is wearing armour or is otherwise weighted down, all Swim Tests are Very Hard (–30) and a failed Swim Test automatically imposes one level of Fatigue.
+A character doesn’t need to make a [Swim](../skills/swim-skill.md) Test under ideal circumstances, but hazardous conditions such as rough waters, hands being tied, or swimming whilst fighting all require Swim Tests to move. To swim under hazardous conditions, a character must make a Challenging (+0) Swim Test as a Full Action. A success indicates that the character moves in any direction up to a number of metres equal to one-half his Strength Bonus, or simply treads water at his option. A failed Test means that he makes no progress and cannot move.
+
+A character can choose to swim underwater, but he must hold his breath to do so. A character who is unable to swim for some reason (unconsciousness, paralysis, etc.) automatically goes underwater. While underwater, a character risks Suffocation due to drowning (see page 261).
+
+Heavy equipment, especially armour, makes swimming extremely difficult. If a character is wearing armour or is otherwise weighted down, all [Swim](../skills/swim-skill.md) Tests are Very Hard (–30) and a failed Swim Test automatically imposes one level of Fatigue.
 
 #### Swimming and Narrative Time (DW)
 
-Prolonged swimming can be exhausting. A character may swim for a number of hours equal to his Toughness Bonus. After that point, he must make a Toughness Test each hour with a cumulative –10 penalty per hour. On a failed test, he takes one level of Fatigue. If a swimming character falls unconscious due to Fatigue, he goes underwater and begins to Suffocate (see page 261). To determine the distance covered for each hour of Swimming, use Table 7–5: Narrative Time Movement and swap the character’s Strength Bonus for his Agility Bonus.
+Prolonged swimming can be exhausting. A character may swim for a number of hours equal to his Toughness Bonus. After that point, he must make a Toughness Test each hour with a cumulative –10 penalty per hour. On a failed test, he takes one level of Fatigue. If a swimming character falls unconscious due to Fatigue, he goes underwater and begins to Suffocate (see page 261).
+
+To determine the distance covered for each hour of Swimming, use Table 7–5: Narrative Time Movement and swap the character’s Strength Bonus for his Agility Bonus.
 
 ### Carrying, Lifting, and Pushing Objects (DW)
 
-Under normal circumstances, characters in DEATHWATCH do not need to precisely calculate how much they can carry. Common sense can serve as a guide for most purposes. In general, most characters can reasonably carry one main weapon (such as a boltgun, lasgun, or flamer), plus one or two secondary weapons (such as pistols or melee weapons), plus a few clips of extra ammo and several pieces of miscellaneous equipment in a backpack, satchel, or similar container. On the other hand, it would not be at all reasonable for a character (even a very strong one) to be walking around with three different heavy weapons and several thousand rounds of ammo for each, or for a character to have a backpack with one of everything from the equipment section in Chapter V: Armoury. However, there are likely to be instances when it is useful to know how much a character can lift or carry. The amount of weight a character can move depends on the sum of his Strength Bonus and Toughness Bonus. Compare the total to Table 7–7: Carrying, Lifting, and Pushing Weights to find out the limits of a character’s might. Note that certain Traits may increase these values.
+Under normal circumstances, characters in DEATHWATCH do not need to precisely calculate how much they can carry. Common sense can serve as a guide for most purposes. In general, most characters can reasonably carry one main weapon (such as a boltgun, lasgun, or flamer), plus one or two secondary weapons (such as pistols or melee weapons), plus a few clips of extra ammo and several pieces of miscellaneous equipment in a backpack, satchel, or similar container. On the other hand, it would not be at all reasonable for a character (even a very strong one) to be walking around with three different heavy weapons and several thousand rounds of ammo for each, or for a character to have a backpack with one of everything from the equipment section in Chapter V: Armoury. However, there are likely to be instances when it is useful to know how much a character can lift or carry.
+
+The amount of weight a character can move depends on the sum of his Strength Bonus and Toughness Bonus. Compare the total to Table 7–7: Carrying, Lifting, and Pushing Weights to find out the limits of a character’s might. Note that certain Traits may increase these values.
 
 #### Carrying Weight (DW)
 
@@ -671,11 +755,15 @@ A character’s Carrying Weight is how much he can comfortably carry without suf
 
 #### Lifting Weight (DW)
 
-A character’s Lifting Weight represents the maximum amount of weight he can pick up off the ground. A character can attempt to move whilst holding a heavy load, but if the load exceeds his Carrying Weight, he is Encumbered (see below). Lifting a heavy load is treated as a Full Round Action. A character can attempt to lift more than his usual limit by making a Challenging (+0) Strength Test. Each Degree of Success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
+A character’s Lifting Weight represents the maximum amount of weight he can pick up off the ground. A character can attempt to move whilst holding a heavy load, but if the load exceeds his Carrying Weight, he is Encumbered (see below). Lifting a heavy load is treated as a Full Round Action.
+
+A character can attempt to lift more than his usual limit by making a Challenging (+0) Strength Test. Each Degree of Success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
 
 #### Pushing Weight (DW)
 
-A character’s Pushing Weight represents the maximum amount of weight he can shove across a smooth surface, such as a metal floor. Difficult Terrain can make pushing objects much more difficult. Pushing a heavy object is treated as a Full Round Action. A character can attempt to push more than his usual limit by making a Challenging (+0) Strength Test. Each Degree of Success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
+A character’s Pushing Weight represents the maximum amount of weight he can shove across a smooth surface, such as a metal floor. Difficult Terrain can make pushing objects much more difficult. Pushing a heavy object is treated as a Full Round Action.
+
+A character can attempt to push more than his usual limit by making a Challenging (+0) Strength Test. Each Degree of Success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
 
 **Table 7–7: Carrying, Lifting & Pushing Weights**
 
@@ -709,11 +797,19 @@ If a character attempts to carry more than his normal carrying limits (but less 
 
 #### Throwing Objects (DW)
 
-Chapter V: Armoury describes several weapons designed to be thrown at targets, but a character can attempt to throw just about any object that weighs up to half the character’s normal Lifting Weight (as indicated by Table 7–7: Carrying, Lifting, and Pushing Weights). To throw an object, a character makes a Challenging (+0) Strength Test. A successful test means that the object flies a number of metres equal to his Strength Bonus. For each Degree of Success, this distance increases by a factor of one, so one degree means that the character throws the object a number of metres equal to twice his Strength Bonus, two degrees means that the object is thrown a number of metres equal to three times his Strength Bonus, and so forth. On a failed test, the object flies a number of metres equal to half his Strength Bonus (round down; a result of 0 means it fell at his feet). If the object hits a hard surface such as a wall, it takes 1d10+SB Damage plus one for every Degree of Success on the test. These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons. If the object is being thrown at a specific target, it is treated as an improvised weapon and the throwing character makes a Ballistic Skill Test instead of a Strength Test. A character can attempt to throw an object that weighs more than half his Lifting Weight, but such tests are Hard (–20).
+Chapter V: Armoury describes several weapons designed to be thrown at targets, but a character can attempt to throw just about any object that weighs up to half the character’s normal Lifting Weight (as indicated by Table 7–7: Carrying, Lifting, and Pushing Weights).
+
+To throw an object, a character makes a Challenging (+0) Strength Test. A successful test means that the object flies a number of metres equal to his Strength Bonus. For each Degree of Success, this distance increases by a factor of one, so one degree means that the character throws the object a number of metres equal to twice his Strength Bonus, two degrees means that the object is thrown a number of metres equal to three times his Strength Bonus, and so forth. On a failed test, the object flies a number of metres equal to half his Strength Bonus (round down; a result of 0 means it fell at his feet). If the object hits a hard surface such as a wall, it takes 1d10+SB Damage plus one for every Degree of Success on the test. These rules do not apply to aerodynamic throwing weapons and grenades. Such weapons have a range given on the weapons tables and have range brackets like other weapons.
+
+If the object is being thrown at a specific target, it is treated as an improvised weapon and the throwing character makes a Ballistic Skill Test instead of a Strength Test.
+
+A character can attempt to throw an object that weighs more than half his Lifting Weight, but such tests are Hard (–20).
 
 ### Lighting (DW)
 
-Many adventures in DEATHWATCH take place under the cover of night, in the shadowy depths of a space hulk, or in the dank and fetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium. For simplicity, DEATHWATCH uses three levels of light: Bright, Shadow and Darkness. Bright light is any light that allows normal vision, such as sunlight or being within the radius of a torch, glolantern, and so on. Shadow conditions occurs during pre-dawn and twilight hours on Earth-like planets, whenever a character or object is just beyond the range of a normal light source, or when that source is obscured by an effect such as fog. Darkness, naturally enough, is the absence of light. Aside from the obvious effects of Darkness and Shadow, areas of Shadow and Darkness can interfere with a character’s movement and combat capabilities. Characters may move through areas of Shadow at no penalty, but may move at only half speed or less through Darkness. Exceeding this speed means that the character may drift in a random direction unless the character succeeds on a Hard (–20) Perception Test. For the effects of lighting on combat, see page 247.
+Many adventures in DEATHWATCH take place under the cover of night, in the shadowy depths of a space hulk, or in the dank and fetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium. For simplicity, DEATHWATCH uses three levels of light: Bright, Shadow and Darkness. Bright light is any light that allows normal vision, such as sunlight or being within the radius of a torch, glolantern, and so on. Shadow conditions occurs during pre-dawn and twilight hours on Earth-like planets, whenever a character or object is just beyond the range of a normal light source, or when that source is obscured by an effect such as fog. Darkness, naturally enough, is the absence of light.
+
+Aside from the obvious effects of Darkness and Shadow, areas of Shadow and Darkness can interfere with a character’s movement and combat capabilities. Characters may move through areas of Shadow at no penalty, but may move at only half speed or less through Darkness. Exceeding this speed means that the character may drift in a random direction unless the character succeeds on a Hard (–20) Perception Test. For the effects of lighting on combat, see page 247.
 
 ### Flying (DW)
 
@@ -725,7 +821,9 @@ On a typical Earth-like planet, there are three broad altitude levels: Hovering,
 
 #### Hovering Altitude (DW)
 
-Hovering means that a creature is skimming just above the ground, no higher than two metres. It can move over low obstacles with ease. A hovering creature can both attack and be attacked by other creatures and characters on the ground. Some creatures are capable of hovering, but incapable of flying at other altitudes. Such creatures have the Hoverer Trait (see page 132). A creature with the Hoverer Trait always stays at the same height above ground (usually within two metres) even if it descends into low terrain, such as a pit. Such creatures will not willingly descend into an area they cannot get out of, no more so than any normal creature would willingly jump into a hole in which it could not escape.
+Hovering means that a creature is skimming just above the ground, no higher than two metres. It can move over low obstacles with ease. A hovering creature can both attack and be attacked by other creatures and characters on the ground.
+
+Some creatures are capable of hovering, but incapable of flying at other altitudes. Such creatures have the Hoverer Trait (see page 132). A creature with the Hoverer Trait always stays at the same height above ground (usually within two metres) even if it descends into low terrain, such as a pit. Such creatures will not willingly descend into an area they cannot get out of, no more so than any normal creature would willingly jump into a hole in which it could not escape.
 
 #### Low Altitude (DW)
 
@@ -737,7 +835,11 @@ When a creature is flying at High Altitude, it is far above the ground beyond th
 
 #### Flying Movement (DW)
 
-Flying creatures and characters are broken up into two categories, each of which is a Trait (see Chapter IV: Talents & Traits). They are Hoverers and Flyers. Hoverers can move through the air, but are incapable of gaining more than two metres of altitude. A Flyer can ascend or descend to any altitude. Each Trait has an associated number in the creature’s description. This number describes the character or creature’s Flying Movement. This works just like regular movement, but applies only when the creature is flying. While flying or hovering, a creature must devote a Movement Action to maintaining its flight each Turn, or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If the creature at Hovering Altitude suddenly stops flying (by not devoting a Move Action or being Stunned, for example), it simply lands on the ground unharmed. If it is instead at Low Altitude, it suffers Falling Damage (see page 261) as if it fell 15 metres. If it is instead at High Altitude, it suffers Falling Damage as if it fell 25 metres, or more at the GM’s discretion.
+Flying creatures and characters are broken up into two categories, each of which is a Trait (see Chapter IV: Talents & Traits). They are Hoverers and Flyers. Hoverers can move through the air, but are incapable of gaining more than two metres of altitude. A Flyer can ascend or descend to any altitude.
+
+Each Trait has an associated number in the creature’s description. This number describes the character or creature’s Flying Movement. This works just like regular movement, but applies only when the creature is flying. While flying or hovering, a creature must devote a Movement Action to maintaining its flight each Turn, or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight.
+
+If the creature at Hovering Altitude suddenly stops flying (by not devoting a Move Action or being Stunned, for example), it simply lands on the ground unharmed. If it is instead at Low Altitude, it suffers Falling Damage (see page 261) as if it fell 15 metres. If it is instead at High Altitude, it suffers Falling Damage as if it fell 25 metres, or more at the GM’s discretion.
 
 ### The Effects of Gravity (DW)
 
@@ -781,7 +883,9 @@ In most BLACK CRUSADE games, it is largely unnecessary to worry about how fast a
 
 ### Structured and Narrative Time (BC)
 
-During Structured Time, which typically involves combat, a character may take a specific action during a round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility Bonus, and can be further modified through some Talents or Traits. Table 1–4: Structured Time Movement, located below, gives more details on the various speeds. Often during Narrative Time, when a character isn’t actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is, while perhaps not critical, still important to the story. Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment and terrain, discussed further below, and affect these speeds, helping or hindering the characters as they travel. Table 1–5: Narrative Time Movement, located below, gives more details on the various speeds.
+During Structured Time, which typically involves combat, a character may take a specific action during a round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility Bonus, and can be further modified through some Talents or Traits. Table 1–4: Structured Time Movement, located below, gives more details on the various speeds.
+
+Often during Narrative Time, when a character isn’t actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is, while perhaps not critical, still important to the story. Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment and terrain, discussed further below, and affect these speeds, helping or hindering the characters as they travel. Table 1–5: Narrative Time Movement, located below, gives more details on the various speeds.
 
 #### Narrative Movement and Terrain (BC)
 
@@ -827,7 +931,9 @@ There are many times in a character’s experience when the best way to reach a 
 
 #### Simple Climbs (BC)
 
-Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and isn’t being distracted (while taking fire for example). If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test to perform a simple climb. With one Degree of Success, the character completes his climb at a rate of one-half his Half Move speed. For each further Degree of Success, the character climbs an additional metre. If the Test is failed, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no test should be necessary.
+Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and isn’t being distracted (while taking fire for example).
+
+If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test to perform a simple climb. With one Degree of Success, the character completes his climb at a rate of one-half his Half Move speed. For each further Degree of Success, the character climbs an additional metre. If the Test is failed, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no test should be necessary.
 
 #### Sheer Surfaces (BC)
 
@@ -858,7 +964,9 @@ A jump is a controlled vertical ascent or descent wherein a character attempts t
 
 #### Standing Vertical Jumps (BC)
 
-An average character can jump, from a standing position, roughly one half-metre straight up as measured from the ground to the bottom of his feet. Jumping distance depends as much on a characters body mass as it does on his Agility or Strength, so this distance tends to vary only slightly among characters. A character can jump up to reach an overhead item like a ledge or other handhold that is as high as his own height plus about one metre for average arm length and an additional half-metre for the average standing jump. A test is not usually required for such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test. A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) [Acrobatics](../skills/acrobatics-skill.md) Test. With one Degree of Success, he lands on his feet and takes no Damage. If he gets a Degree of Success but the drop is longer than his Agility Bonus, he takes falling Damage (page 257) equal to the distance jumped in metres beyond his Agility Bonus and he ends the Turn prone. If he gets a Degree of Failure on the test he takes falling Damage for the entire distance of the fall and ends the turn prone. However, if he gets additional Degrees of Success equal to the additional metres beyond his Agility Bonus, he takes no falling Damage and does not fall prone.
+An average character can jump, from a standing position, roughly one half-metre straight up as measured from the ground to the bottom of his feet. Jumping distance depends as much on a characters body mass as it does on his Agility or Strength, so this distance tends to vary only slightly among characters. A character can jump up to reach an overhead item like a ledge or other handhold that is as high as his own height plus about one metre for average arm length and an additional half-metre for the average standing jump. A test is not usually required for such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test.
+
+A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) [Acrobatics](../skills/acrobatics-skill.md) Test. With one Degree of Success, he lands on his feet and takes no Damage. If he gets a Degree of Success but the drop is longer than his Agility Bonus, he takes falling Damage (page 257) equal to the distance jumped in metres beyond his Agility Bonus and he ends the Turn prone. If he gets a Degree of Failure on the test he takes falling Damage for the entire distance of the fall and ends the turn prone. However, if he gets additional Degrees of Success equal to the additional metres beyond his Agility Bonus, he takes no falling Damage and does not fall prone.
 
 #### Running Vertical Jumps (BC)
 
@@ -874,7 +982,9 @@ As with Running Vertical Jumps, to make a Running Horizontal Leap a character mu
 
 ### Swimming (BC)
 
-Under ideal circumstances a character doesn’t need to make a [Swim](../skills/swim-skill.md) Test, but ideal circumstances are rare in BLACK CRUSADE. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming and the like are all considered hazardous conditions and require a character to make a Swim Test to move. To swim under hazardous conditions, a character must make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test as a full action. With one Degree of Success, the character moves a number of metres equal to one-half his Strength Bonus in any direction. He may also, at his discretion, simply tread water. A Degree of Failure on the Swim Test indicates that the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While under water, a character risks Suffocation by drowning. See page 257 for more information regarding Suffocation. Heavy equipment, especially armour, make swimming incredibly difficult. If a character is wearing armour, or is otherwise heavily encumbered, all Swim Tests are Very Hard (-30) and a Degree of Failure on a Swim Test automatically imposes a level of Fatigue.
+Under ideal circumstances a character doesn’t need to make a [Swim](../skills/swim-skill.md) Test, but ideal circumstances are rare in BLACK CRUSADE. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming and the like are all considered hazardous conditions and require a character to make a Swim Test to move. To swim under hazardous conditions, a character must make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test as a full action. With one Degree of Success, the character moves a number of metres equal to one-half his Strength Bonus in any direction. He may also, at his discretion, simply tread water. A Degree of Failure on the Swim Test indicates that the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While under water, a character risks Suffocation by drowning. See page 257 for more information regarding Suffocation.
+
+Heavy equipment, especially armour, make swimming incredibly difficult. If a character is wearing armour, or is otherwise heavily encumbered, all [Swim](../skills/swim-skill.md) Tests are Very Hard (-30) and a Degree of Failure on a Swim Test automatically imposes a level of Fatigue.
 
 #### Swimming and Narrative Time (BC)
 
@@ -928,7 +1038,13 @@ A character who attempts to carry more than his normal carrying limits, but less
 
 #### Throwing Objects (BC)
 
-There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly object that weighs up to half of his normal Lifting Weight as indicated by Table 1–7: Carrying, Lifting, and Pushing Weights. To throw an object, a character makes a Challenging (+0) Strength Test. A Degree of Success indicates that the object flies a number of metres equal to his Strength Bonus. For each additional Degree of Success this distance is increased by a factor one, so two Degrees of Success means that the character throws the object a distance equal to twice his Strength Bonus, three Degrees of Success means it travels three times his Strength Bonus, and so on. With a Degree of Failure, the object falls short, flying a number of metres equal to half his Strength Bonus rounded down. A result of 100 means that the character simply dropped the object and it fell at his feet. If the thrown object hits a hard surface such as a wall or vehicle, it takes 1d10+SB Damage plus one for every additional Degree of Success past the first. These rules do not apply to aerodynamic throwing weapons or grenades. These weapons have a given range on the weapons table and have range brackets like other weapons. If the object is thrown at a specific target, it is treated as an improvised weapon and the character makes a Ballistic Skill Test instead of a Strength Test. A character can attempt to throw an object that weighs more than half his Lifting Weight, but requires a Hard (–20) Strength Test to do so.
+There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly object that weighs up to half of his normal Lifting Weight as indicated by Table 1–7: Carrying, Lifting, and Pushing Weights.
+
+To throw an object, a character makes a Challenging (+0) Strength Test. A Degree of Success indicates that the object flies a number of metres equal to his Strength Bonus. For each additional Degree of Success this distance is increased by a factor one, so two Degrees of Success means that the character throws the object a distance equal to twice his Strength Bonus, three Degrees of Success means it travels three times his Strength Bonus, and so on.
+
+With a Degree of Failure, the object falls short, flying a number of metres equal to half his Strength Bonus rounded down. A result of 100 means that the character simply dropped the object and it fell at his feet. If the thrown object hits a hard surface such as a wall or vehicle, it takes 1d10+SB Damage plus one for every additional Degree of Success past the first. These rules do not apply to aerodynamic throwing weapons or grenades. These weapons have a given range on the weapons table and have range brackets like other weapons. If the object is thrown at a specific target, it is treated as an improvised weapon and the character makes a Ballistic Skill Test instead of a Strength Test.
+
+A character can attempt to throw an object that weighs more than half his Lifting Weight, but requires a Hard (–20) Strength Test to do so.
 
 ### Lighting (BC)
 
@@ -958,7 +1074,13 @@ A character or creature flying at High Altitude is well beyond the reach of any 
 
 #### Flying Movement (BC)
 
-Flying characters and creatures are broken into two general categories defined by Traits: Hoverers and Flyers (see Chapter 4: Talents and Traits for information on these traits). Hoverers move through the air, but are limited to an altitude of roughly two metres. A Flyer isn’t limited to ground level, and can ascend or descend to any altitude. Each trait has an associated number in the creature’s description that describes that creature’s Flying Movement. Flying Movement works just like regular Movement, but only when the creature is airborn. While flying, a creature must devote a Movement Action to maintaining its flight each Turn or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If a hovering creature suddenly stops flying, due to being stunned or not devoting a Move Action for example, it simply comes to a safe landing on the ground. If it is at Low Altitude instead, it falls to the ground and suffers Falling Damage (see page 257) as if it fell 15 metres. A creature that falls from High Altitude suffers Falling Damage as if it fell 25 or more metres, based on the GM’s discretion.
+Flying characters and creatures are broken into two general categories defined by Traits: Hoverers and Flyers (see Chapter 4: Talents and Traits for information on these traits). Hoverers move through the air, but are limited to an altitude of roughly two metres. A Flyer isn’t limited to ground level, and can ascend or descend to any altitude.
+
+Each trait has an associated number in the creature’s description that describes that creature’s Flying Movement.
+
+Flying Movement works just like regular Movement, but only when the creature is airborn.
+
+While flying, a creature must devote a Movement Action to maintaining its flight each Turn or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If a hovering creature suddenly stops flying, due to being stunned or not devoting a Move Action for example, it simply comes to a safe landing on the ground. If it is at Low Altitude instead, it falls to the ground and suffers Falling Damage (see page 257) as if it fell 15 metres. A creature that falls from High Altitude suffers Falling Damage as if it fell 25 or more metres, based on the GM’s discretion.
 
 ### The Effects of Gravity (BC)
 
@@ -974,7 +1096,13 @@ On worlds with High Gravity, all characters see their Agility Bonus decreased by
 
 #### Zero Gravity (BC)
 
-Characters in BLACK CRUSADE are most likely to encounter Zero Gravity in space when there has been a significant technological failure. Zero Gravity is considered Difficult Terrain for determining movement, and making a Charge or Run action requires a Hard (–20) Agility Test to avoid drifting off in a random direction. Characters who fail the Agility Test are considered prone. Additionally, a character starting a Move Action in zero gravity must be adjacent to a floor, wall, ceiling, deck, or other secure object so that he has something to push off from. Glory, Goals, and Epic Destinies The Heretics in BLACK CRUSADE are, ultimately, running a race against both the corrupting nature of Chaos and time itself. They steadily and constantly accrue Infamy and Corruption. Most fall—either to the blades and bolters of their enemies or twisted and mutated by the Corruption that fills their bodies and souls. However, a few may transcend this fate, accumulating enough Infamy that their reputation spreads across the Screaming Vortex and the Dark Gods reward them for their accomplishments by raising them to become Daemon Princes. A very few may become so renowned, so feared, and so respected that warbands and warriors across the Vortex fight to serve under their banner, hungry for the plunder and glory that follows such an individual. These select few, chosen champions of the Ruinous Powers can control the Screaming Vortex and forge it into a mighty horde of destruction. With that, they can grasp the ultimate accomplishment—leading their armies on a BLACK CRUSADE against the very Imperium they warred against. There are, generally speaking, two final destinies for BLACK CRUSADE characters. Apotheosis, becoming an all-powerful Daemon Prince, is the more positive of the two outcomes, and is tied to the accumulation of Infamy. As an alternative to becoming a Daemon Prince, some Heretics have their own personal Epic Destinies that they prefer to work toward. These, too, are reached through the accumulation of Infamy and are some variant of the ascension to daemonhood. The second—and most horrible—destiny is that the player is consumed by Corruption, mutating into a barely sentient creature known as Chaos Spawn. The Chaos Spawn serve Chaos until their (hopefully quick) death as nothing more than a monster. However, there is a third possibility. Some individuals may acquire so much Infamy through their glorious exploits that before the tide of Corruption overcomes them, they are able to rally the support and allies necessary to lead a Black Crusade. Though these individuals will likely eventually reach Apotheosis as well (when they obtain the prerequisite amount of Corruption), they have also obtained a truly impressive amount of Infamy beforehand, and risen to the ranks of the most prominent Champions of Chaos. More information on Infamy, Corruption, how they relate to one another and what they mean to the Player Characters is discussed further in Chapter 9: Corruption and Infamy.
+Characters in BLACK CRUSADE are most likely to encounter Zero Gravity in space when there has been a significant technological failure. Zero Gravity is considered Difficult Terrain for determining movement, and making a Charge or Run action requires a Hard (–20) Agility Test to avoid drifting off in a random direction. Characters who fail the Agility Test are considered prone. Additionally, a character starting a Move Action in zero gravity must be adjacent to a floor, wall, ceiling, deck, or other secure object so that he has something to push off from. Glory, Goals, and Epic Destinies The Heretics in BLACK CRUSADE are, ultimately, running a race against both the corrupting nature of Chaos and time itself. They steadily and constantly accrue Infamy and Corruption. Most fall—either to the blades and bolters of their enemies or twisted and mutated by the Corruption that fills their bodies and souls. However, a few may transcend this fate, accumulating enough Infamy that their reputation spreads across the Screaming Vortex and the Dark Gods reward them for their accomplishments by raising them to become Daemon Princes. A very few may become so renowned, so feared, and so respected that warbands and warriors across the Vortex fight to serve under their banner, hungry for the plunder and glory that follows such an individual. These select few, chosen champions of the Ruinous Powers can control the Screaming Vortex and forge it into a mighty horde of destruction. With that, they can grasp the ultimate accomplishment—leading their armies on a BLACK CRUSADE against the very Imperium they warred against.
+
+There are, generally speaking, two final destinies for BLACK CRUSADE characters. Apotheosis, becoming an all-powerful Daemon Prince, is the more positive of the two outcomes, and is tied to the accumulation of Infamy. As an alternative to becoming a Daemon Prince, some Heretics have their own personal Epic Destinies that they prefer to work toward. These, too, are reached through the accumulation of Infamy and are some variant of the ascension to daemonhood. The second—and most horrible—destiny is that the player is consumed by Corruption, mutating into a barely sentient creature known as Chaos Spawn. The Chaos Spawn serve Chaos until their (hopefully quick) death as nothing more than a monster.
+
+However, there is a third possibility. Some individuals may acquire so much Infamy through their glorious exploits that before the tide of Corruption overcomes them, they are able to rally the support and allies necessary to lead a Black Crusade. Though these individuals will likely eventually reach Apotheosis as well (when they obtain the prerequisite amount of Corruption), they have also obtained a truly impressive amount of Infamy beforehand, and risen to the ranks of the most prominent Champions of Chaos.
+
+More information on Infamy, Corruption, how they relate to one another and what they mean to the Player Characters is discussed further in Chapter 9: Corruption and Infamy.
 
 _Source: BC Core Rulebook, p. 39–45_
 
@@ -1002,7 +1130,9 @@ In most ONLY WAR games, it is largely unnecessary to worry about how fast a char
 
 ### Structured and Narrative Time (OW)
 
-During Structured Time, which typically involves combat, a character may take a specific action during a Round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility Bonus, and can be further modified through some Talents or Traits. Table 1–4: Structured Time Movement gives more details on the various speeds. Often during Narrative Time, when a character is not actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is, while perhaps not critical, still important to the story. Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment and terrain, discussed further below, can affect these speeds, helping or hindering the characters as they travel. Table 1–5: Narrative Time Movement gives more details on the various speeds.
+During Structured Time, which typically involves combat, a character may take a specific action during a Round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility Bonus, and can be further modified through some Talents or Traits. Table 1–4: Structured Time Movement gives more details on the various speeds.
+
+Often during Narrative Time, when a character is not actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is, while perhaps not critical, still important to the story. Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment and terrain, discussed further below, can affect these speeds, helping or hindering the characters as they travel. Table 1–5: Narrative Time Movement gives more details on the various speeds.
 
 #### Narrative Movement and Terrain (OW)
 
@@ -1010,7 +1140,9 @@ Terrain conditions affect how quickly a character can cover ground during Narrat
 
 #### Hurrying (OW)
 
-A character can, when called for, pick up the pace by moving up to double his Narrative Time Movement for a number of hours equal to his Toughness Bonus. At the end of his exertion, the character must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition to the Fatigue, a hurrying character is distracted and prone to miss tiny details in his surroundings. Thanks to this, he suffers a –10 penalty to all Perception-based Tests. In truly dire circumstances, the character may push himself to the limit and continue on despite his increasing Fatigue and penalties. In this case, the character must continue to make progressively more difficult Toughness Tests to avoid accruing more levels of Fatigue. For example, the character suffers a –10 penalty to his Toughness Test after the second time period, a –20 after the third, and so forth.
+A character can, when called for, pick up the pace by moving up to double his Narrative Time Movement for a number of hours equal to his Toughness Bonus. At the end of his exertion, the character must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition to the Fatigue, a hurrying character is distracted and prone to miss tiny details in his surroundings. Thanks to this, he suffers a –10 penalty to all Perception-based Tests.
+
+In truly dire circumstances, the character may push himself to the limit and continue on despite his increasing Fatigue and penalties. In this case, the character must continue to make progressively more difficult Toughness Tests to avoid accruing more levels of Fatigue. For example, the character suffers a –10 penalty to his Toughness Test after the second time period, a –20 after the third, and so forth.
 
 #### Running and Narrative Time (OW)
 
@@ -1046,7 +1178,9 @@ There are many times in a character’s experience when the best way to reach a 
 
 #### Simple Climbs (OW)
 
-Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and is not being distracted (while taking fire for example). If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) Strength or [Athletics](../skills/athletics-skill.md) Test to perform a simple climb. With one Degree of Success, the character completes his climb at a rate of one-half his Half Move speed. For each further Degree of Success, the character climbs an additional metre. If the Test is failed, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no Test should be necessary.
+Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and is not being distracted (while taking fire for example).
+
+If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) Strength or [Athletics](../skills/athletics-skill.md) Test to perform a simple climb. With one Degree of Success, the character completes his climb at a rate of one-half his Half Move speed. For each further Degree of Success, the character climbs an additional metre. If the Test is failed, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no Test should be necessary.
 
 **Table 1–6: Treacherous Environment**
 
@@ -1077,7 +1211,9 @@ A jump is termed as a controlled vertical ascent or descent wherein a character 
 
 #### Standing Vertical Jumps (OW)
 
-An average character can jump, from a standing position, roughly one half-metre straight up as measured from the ground to the bottom of his feet. Jumping distance depends as much on a character’s body mass as it does on his Agility or Strength, so this distance tends to vary only slightly among characters. A character can jump up to reach an overhead item like a ledge or other handhold that is as high as his own height plus about one metre for average arm length and an additional half-metre for the average standing jump. A Test is not usually required for such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test. A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. With one Degree of Success, he lands on his feet and takes no Damage. If he gets a Degree of Success but the drop is longer than his Agility Bonus, he takes falling Damage (see page 267) equal to the distance jumped in metres beyond his Agility Bonus and he ends the Turn prone. If he gets a Degree of Failure on the Test he takes falling Damage for the entire distance of the fall and ends the Turn prone. However, if he gets additional Degrees of Success equal to the additional metres beyond his Agility Bonus, he takes no falling Damage and does not fall prone.
+An average character can jump, from a standing position, roughly one half-metre straight up as measured from the ground to the bottom of his feet. Jumping distance depends as much on a character’s body mass as it does on his Agility or Strength, so this distance tends to vary only slightly among characters. A character can jump up to reach an overhead item like a ledge or other handhold that is as high as his own height plus about one metre for average arm length and an additional half-metre for the average standing jump. A Test is not usually required for such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test.
+
+A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. With one Degree of Success, he lands on his feet and takes no Damage. If he gets a Degree of Success but the drop is longer than his Agility Bonus, he takes falling Damage (see page 267) equal to the distance jumped in metres beyond his Agility Bonus and he ends the Turn prone. If he gets a Degree of Failure on the Test he takes falling Damage for the entire distance of the fall and ends the Turn prone. However, if he gets additional Degrees of Success equal to the additional metres beyond his Agility Bonus, he takes no falling Damage and does not fall prone.
 
 #### Running Vertical Jumps (OW)
 
@@ -1093,7 +1229,9 @@ As with Running Vertical Jumps, to make a Running Horizontal Leap a character mu
 
 ### Swimming (OW)
 
-Under ideal circumstances a character, does not need to make a Tests to swim, but ideal circumstances are rare in ONLY WAR. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming and the like are all considered hazardous conditions and require a character to make a [Swim](../skills/swim-skill.md) Test to move. To swim under hazardous conditions, a character must make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test as a Full Action. With one Degree of Success, the character moves a number of metres equal to one-half his Strength Bonus in any direction. He may also, at his discretion, simply tread water. A Degree of Failure on the Swim Test indicates that the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While underwater, a character risks Suffocation by drowning. See page 267 for more information regarding Suffocation. Heavy equipment, especially armour, makes swimming incredibly difficult. If a character is wearing armour, or is otherwise heavily encumbered, all Athletics Tests are Very Hard (–30) and a Degree of Failure on a Athletics Test to swim automatically imposes a level of Fatigue.
+Under ideal circumstances a character, does not need to make a Tests to swim, but ideal circumstances are rare in ONLY WAR. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming and the like are all considered hazardous conditions and require a character to make a [Swim](../skills/swim-skill.md) Test to move. To swim under hazardous conditions, a character must make a Challenging (+0) [Athletics](../skills/athletics-skill.md) Test as a Full Action. With one Degree of Success, the character moves a number of metres equal to one-half his Strength Bonus in any direction. He may also, at his discretion, simply tread water. A Degree of Failure on the Swim Test indicates that the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While underwater, a character risks Suffocation by drowning. See page 267 for more information regarding Suffocation.
+
+Heavy equipment, especially armour, makes swimming incredibly difficult. If a character is wearing armour, or is otherwise heavily encumbered, all [Athletics](../skills/athletics-skill.md) Tests are Very Hard (–30) and a Degree of Failure on a Athletics Test to swim automatically imposes a level of Fatigue.
 
 #### Swimming and Narrative Time (OW)
 
@@ -1147,7 +1285,11 @@ A character who attempts to carry more than his normal carrying limits, but less
 
 #### Throwing Objects (OW)
 
-There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly any object that weighs up to half of his normal Lifting Weight as indicated by Table 1–7: Carrying, Lifting, and Pushing. To throw an object, a character makes a Challenging (+0) Strength Test. A Degree of Success indicates that the object flies a number of metres equal to his Strength Bonus. For each additional Degree of Success this distance is increased by a factor one, so two Degrees of Success means that the character throws the object a distance equal to twice his Strength Bonus, three Degrees of Success means it travels three times his Strength Bonus, and so on. With a Degree of Failure, the object falls short, flying a number of metres equal to half his Strength Bonus rounded down. A result of 0 means that the character simply dropped the object and it fell at his feet. If the thrown object hits a hard surface such as a wall or vehicle, it takes 1d10+SB Damage plus one for every additional Degree of Success past the first. These rules do not apply to aerodynamic throwing weapons or grenades. These weapons have a given range on the weapons table and have range brackets like other weapons. If the object is thrown at a specific target, it is treated as an improvised weapon and the character makes a Ballistic Skill Test instead of a Strength Test. A character can attempt to throw an object that weighs more than half his Lifting Weight, but requires a Hard (–10) Strength Test to do so.
+There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly any object that weighs up to half of his normal Lifting Weight as indicated by Table 1–7: Carrying, Lifting, and Pushing. To throw an object, a character makes a Challenging (+0) Strength Test. A Degree of Success indicates that the object flies a number of metres equal to his Strength Bonus. For each additional Degree of Success this distance is increased by a factor one, so two Degrees of Success means that the character throws the object a distance equal to twice his Strength Bonus, three Degrees of Success means it travels three times his Strength Bonus, and so on.
+
+With a Degree of Failure, the object falls short, flying a number of metres equal to half his Strength Bonus rounded down. A result of 0 means that the character simply dropped the object and it fell at his feet. If the thrown object hits a hard surface such as a wall or vehicle, it takes 1d10+SB Damage plus one for every additional Degree of Success past the first. These rules do not apply to aerodynamic throwing weapons or grenades. These weapons have a given range on the weapons table and have range brackets like other weapons. If the object is thrown at a specific target, it is treated as an improvised weapon and the character makes a Ballistic Skill Test instead of a Strength Test.
+
+A character can attempt to throw an object that weighs more than half his Lifting Weight, but requires a Hard (–10) Strength Test to do so.
 
 ### Lighting (OW)
 
@@ -1175,7 +1317,11 @@ A character or creature flying at High Altitude is well beyond the reach of any 
 
 #### Flying Movement (OW)
 
-Flying characters and creatures are broken into two general categories defined by Traits: Hoverers and Flyers (see Chapter V: Talents and Traits for information on these traits). Hoverers move through the air, but are limited to an altitude of roughly two metres. A Flyer is not limited to ground level, and can ascend or descend to any altitude. Each Trait has an associated number in the creature’s description that describes that creature’s Flying Movement. Flying Movement works just like regular Movement, but only when the creature is airborne. While flying, a creature must devote a Movement Action to maintaining its flight each Turn or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If a hovering creature suddenly stops flying, due to being Stunned or not devoting a Move Action, for example, it simply comes to a safe landing on the ground. If it is at Low Altitude instead, it falls to the ground and suffers Falling Damage (see page 267) as if it fell 15 metres. A creature that falls from High Altitude suffers Falling Damage as if it fell 25 or more metres, based on the GM’s discretion.
+Flying characters and creatures are broken into two general categories defined by Traits: Hoverers and Flyers (see Chapter V: Talents and Traits for information on these traits). Hoverers move through the air, but are limited to an altitude of roughly two metres. A Flyer is not limited to ground level, and can ascend or descend to any altitude.
+
+Each Trait has an associated number in the creature’s description that describes that creature’s Flying Movement.
+
+Flying Movement works just like regular Movement, but only when the creature is airborne. While flying, a creature must devote a Movement Action to maintaining its flight each Turn or it falls. Half Move, Full Move, Charge, and Run are all valid Actions for maintaining flight. If a hovering creature suddenly stops flying, due to being Stunned or not devoting a Move Action, for example, it simply comes to a safe landing on the ground. If it is at Low Altitude instead, it falls to the ground and suffers Falling Damage (see page 267) as if it fell 15 metres. A creature that falls from High Altitude suffers Falling Damage as if it fell 25 or more metres, based on the GM’s discretion.
 
 ### The Effects of Gravity (OW)
 
@@ -1203,7 +1349,9 @@ Movement is an important factor in DARK HERESY games, as Acolytes are likely to 
 
 #### Structured and Narrative Time (DH2)
 
-During structured time, which typically involves combat, a character may take a specific action during a round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility bonus, and can be further modified through some talents or traits. Table 7–23: Structured Time Movement gives more details on the various speeds. During narrative time, when a character is not actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is often still important to the story. Narrative time movement describes the standard speeds a character can move at a normal pace under ideal circumstances. Environment and terrain, discussed below, can affect these speeds, helping or hindering a character as he travels. Table 7–24: Narrative Time Movement gives more details on the various speeds.
+During structured time, which typically involves combat, a character may take a specific action during a round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility bonus, and can be further modified through some talents or traits. Table 7–23: Structured Time Movement gives more details on the various speeds.
+
+During narrative time, when a character is not actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is often still important to the story. Narrative time movement describes the standard speeds a character can move at a normal pace under ideal circumstances. Environment and terrain, discussed below, can affect these speeds, helping or hindering a character as he travels. Table 7–24: Narrative Time Movement gives more details on the various speeds.
 
 **Table 7–23: Structured Time Movement**
 
@@ -1227,11 +1375,15 @@ Terrain conditions affect how quickly a character can cover ground during narrat
 
 #### Hurrying in Narrative Time (DH2)
 
-During an Acolyte’s investigations, time is often of the essence, for the fate of worlds can hang in the balance. When moving in narrative time, a character can hurry to double his narrative time Movement. While hurrying, a character suffers a –10 penalty to Perception-based tests due to the distraction of his haste. A character can hurry for a number of consecutive hours equal to his Toughness bonus before he starts to feel its effects. At the end of this period, he must make a Challenging (+0) Toughness test or suffer 1 level of Fatigue. Additionally, at the end of each consecutive period of the same length for which he hurries, he must make another Toughness test with a cumulative –10 penalty or suffer 1 level of Fatigue. For example, he suffers a –10 penalty to his Toughness test at the end of the second period, a –20 after the third, and so forth.
+During an Acolyte’s investigations, time is often of the essence, for the fate of worlds can hang in the balance. When moving in narrative time, a character can hurry to double his narrative time Movement. While hurrying, a character suffers a –10 penalty to Perception-based tests due to the distraction of his haste.
+
+A character can hurry for a number of consecutive hours equal to his Toughness bonus before he starts to feel its effects. At the end of this period, he must make a Challenging (+0) Toughness test or suffer 1 level of Fatigue. Additionally, at the end of each consecutive period of the same length for which he hurries, he must make another Toughness test with a cumulative –10 penalty or suffer 1 level of Fatigue. For example, he suffers a –10 penalty to his Toughness test at the end of the second period, a –20 after the third, and so forth.
 
 #### Running in Narrative Time (DH2)
 
-When moving in narrative time, a character can run up to triple his narrative time movement. While running, a character suffers a –20 penalty to Perception-based tests. At the end of the first hour for which he runs, a character must make a Challenging (+0) Toughness or suffer 1 level of Fatigue. At the end of each subsequent hour, he must make another Toughness test with a cumulative –10 penalty or suffer 1 level of Fatigue.
+When moving in narrative time, a character can run up to triple his narrative time movement. While running, a character suffers a –20 penalty to Perception-based tests.
+
+At the end of the first hour for which he runs, a character must make a Challenging (+0) Toughness or suffer 1 level of Fatigue. At the end of each subsequent hour, he must make another Toughness test with a cumulative –10 penalty or suffer 1 level of Fatigue.
 
 **Table 7–24: Narrative Time Movement**
 
@@ -1270,7 +1422,9 @@ While the standard time for marching is ten hours in a day, nothing is stopping 
 
 #### Movement and Environment (DH2)
 
-The rates as listed in Table 7–23: Structured Time Movement assume a relatively clear and uncluttered setting. This is rarely the case, however, as few combats take place on a clear day in empty hive habways or open fields, and there can be any number of obstacles present to hinder a character’s movement. Refuse strewn corridors, deep snow, thick fog, deep, soft sand, dense underbrush—these are but a few examples of the conditions that can complicate navigation. In such conditions, a character’s structured time Movement rate is halved (rounding up). In structured time, if a character takes a Run or Charge action in a treacherous environment, he must make a Challenging (+0) Agility test. Failure means he falls Prone at a point in his movement determined by the GM and based on the degrees of failure. The difficulty of this test can be further modified at the GM’s discretion based on any number of factors. See Table 7–25: Treacherous Environment Agility Modifier above for guidance.
+The rates as listed in Table 7–23: Structured Time Movement assume a relatively clear and uncluttered setting. This is rarely the case, however, as few combats take place on a clear day in empty hive habways or open fields, and there can be any number of obstacles present to hinder a character’s movement. Refuse strewn corridors, deep snow, thick fog, deep, soft sand, dense underbrush—these are but a few examples of the conditions that can complicate navigation. In such conditions, a character’s structured time Movement rate is halved (rounding up).
+
+In structured time, if a character takes a Run or Charge action in a treacherous environment, he must make a Challenging (+0) Agility test. Failure means he falls Prone at a point in his movement determined by the GM and based on the degrees of failure. The difficulty of this test can be further modified at the GM’s discretion based on any number of factors. See Table 7–25: Treacherous Environment Agility Modifier above for guidance.
 
 ### Climbing (DH2)
 
@@ -1278,7 +1432,9 @@ There are many times in a character’s experience when the best way to reach a 
 
 #### Simple Climbs (DH2)
 
-Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and is not being distracted (while taking fire, for example). If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) Strength or [Athletics](../skills/athletics-skill.md) test to perform a simple climb. With one degree of success, the character completes his climb at a rate of one-half his Half Move speed. For each further degree of success, the character climbs an additional metre. If he fails the test, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no test should be necessary, even when distracted.
+Simple climbs include low walls, steep hills, tall piles of rubble, trees, or anything else that requires effort and concentration but no real skill to accomplish. Any character with his hands free can automatically accomplish a simple climb as long as he takes his time and is not being distracted (while taking fire, for example).
+
+If a character is hurrying, being chased, under fire, or otherwise distracted, he needs to make a Challenging (+0) Strength or [Athletics](../skills/athletics-skill.md) test to perform a simple climb. With one degree of success, the character completes his climb at a rate of one-half his Half Move speed. For each further degree of success, the character climbs an additional metre. If he fails the test, the character falls from his starting climbing position. At his discretion, the Game Master can adjust the difficulty of the climb to account for any other factors that he deems appropriate. Some types of climb, such as ascending a sturdy ladder or steep flight of stairs, are so simple that no test should be necessary, even when distracted.
 
 #### Sheer Surfaces (DH2)
 
@@ -1324,7 +1480,9 @@ As with Running Vertical Jumps, to make a Running Horizontal Leap a character mu
 
 ### Swimming (DH2)
 
-Under ideal circumstances a character, does not need to make a tests to swim, but ideal circumstances are rare in DARK HERESY. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming, and the like are all considered hazardous conditions, and require a character to make a Challenging (+0) [Athletics](../skills/athletics-skill.md) test as a Full Action to move. If the character succeeds, he moves a number of metres equal to one-half his Strength bonus (rounded up) in any direction. He can also simply tread water. If he fails, the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While underwater, a character risks Suffocation (see page 243) by drowning. Heavy equipment, especially armour, makes swimming incredibly difficult. If a character is wearing armour or is otherwise weighted down (at the GM’s discretion), all Athletics tests are made with a –30 penalty. If a character so encumbered fails an Athletics test to swim, he suffers 1 level of Fatigue.
+Under ideal circumstances a character, does not need to make a tests to swim, but ideal circumstances are rare in DARK HERESY. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming, and the like are all considered hazardous conditions, and require a character to make a Challenging (+0) [Athletics](../skills/athletics-skill.md) test as a Full Action to move. If the character succeeds, he moves a number of metres equal to one-half his Strength bonus (rounded up) in any direction. He can also simply tread water. If he fails, the character makes no progress and cannot move. A character can also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While underwater, a character risks Suffocation (see page 243) by drowning.
+
+Heavy equipment, especially armour, makes swimming incredibly difficult. If a character is wearing armour or is otherwise weighted down (at the GM’s discretion), all [Athletics](../skills/athletics-skill.md) tests are made with a –30 penalty. If a character so encumbered fails an Athletics test to swim, he suffers 1 level of Fatigue.
 
 #### Swimming in Narrative Time (DH2)
 
@@ -1374,7 +1532,9 @@ A character who attempts to carry more than his normal Carrying Weight, but less
 
 #### Throwing Objects (DH2)
 
-There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly any object that weighs up to half of his normal Lifting Weight as indicated by Table 7–26: Carrying, Lifting, and Pushing. To throw an object that is not a regular weapon (i.e., not a grenade or knife), a character makes a Challenging (+0) Strength test. If he succeeds, the object flies a number of metres equal to his Strength bonus. For each additional degree of success, this distance is multiplied by the degrees of success (one additional degree of success beyond the first doubles the distance, two additional degrees of success beyond the first triples it, and so forth). If he fails, the object falls short, flying a number of metres equal to half of his Strength bonus (rounded down). If this distance is 0 metres, it falls at his feet. If the thrown object hits a hard surface such as a wall or vehicle, the surface takes 1d10+SB Impact damage plus 1 additional damage for each degree of success past the first. If the object is thrown at a specific target, it is treated as an improvised weapon, and the character makes a Ballistic Skill test instead of a Strength test. A character can attempt to throw an object that weighs more than half his Lifting Weight, but he must make a Difficult (–10) Strength test to hurl it successfully. See Chapter V: The Armoury for more on using grenades and other Thrown weapons, plus full rules for improvised weapons.
+There are many weapons, such as grenades and knives, that are designed to be thrown, but a character can attempt to throw nearly any object that weighs up to half of his normal Lifting Weight as indicated by Table 7–26: Carrying, Lifting, and Pushing. To throw an object that is not a regular weapon (i.e., not a grenade or knife), a character makes a Challenging (+0) Strength test. If he succeeds, the object flies a number of metres equal to his Strength bonus. For each additional degree of success, this distance is multiplied by the degrees of success (one additional degree of success beyond the first doubles the distance, two additional degrees of success beyond the first triples it, and so forth). If he fails, the object falls short, flying a number of metres equal to half of his Strength bonus (rounded down). If this distance is 0 metres, it falls at his feet. If the thrown object hits a hard surface such as a wall or vehicle, the surface takes 1d10+SB Impact damage plus 1 additional damage for each degree of success past the first. If the object is thrown at a specific target, it is treated as an improvised weapon, and the character makes a Ballistic Skill test instead of a Strength test.
+
+A character can attempt to throw an object that weighs more than half his Lifting Weight, but he must make a Difficult (–10) Strength test to hurl it successfully. See Chapter V: The Armoury for more on using grenades and other Thrown weapons, plus full rules for improvised weapons.
 
 #### Lighting (DH2)
 

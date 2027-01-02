@@ -3,7 +3,7 @@ title: "Rak’gol Bloodfury Assault Craft"
 slug: rakgol-bloodfury-assault-craft
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [vehicle, aircraft-and-attack-craft, line-rt]
 sources:
@@ -47,6 +47,8 @@ sources:
 
 ## Description
 
-When assaulting an enemy vessel, Rak’Gol may use anything capable of travelling through the void. This includes ships scavenged from other races—provided the cockpits can somehow accommodate their larger physical frames. However, the ship that is most consistently seen launched from Butcher carriers has been designated as the “Bloodfury.” These assault craft often herald the arrival of a swarm of bloodthirsty, heavily-armed Rak’Gol. These craft are heavily armoured and fast, but poor too manoeuvre and favour high-speed frontal shock-attacks. The Rak’Gol seem to use them as fighters and assault craft interchangeably. Its radcannon can cut through a larger vessel’s hull in a few minutes, while wingmounted flechette cannons serve admirably against starfighters.
+When assaulting an enemy vessel, Rak’Gol may use anything capable of travelling through the void. This includes ships scavenged from other races—provided the cockpits can somehow accommodate their larger physical frames. However, the ship that is most consistently seen launched from Butcher carriers has been designated as the “Bloodfury.”
+
+These assault craft often herald the arrival of a swarm of bloodthirsty, heavily-armed Rak’Gol. These craft are heavily armoured and fast, but poor too manoeuvre and favour high-speed frontal shock-attacks. The Rak’Gol seem to use them as fighters and assault craft interchangeably. Its radcannon can cut through a larger vessel’s hull in a few minutes, while wingmounted flechette cannons serve admirably against starfighters.
 
 _Source: RT Battlefleet Koronus, p. 144_

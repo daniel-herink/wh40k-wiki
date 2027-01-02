@@ -3,7 +3,7 @@ title: "Peer"
 slug: peer
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -78,7 +78,9 @@ _Source: DH1 The Radical's Handbook, p. 147_
 
 ### Rogue Trader – Core Rulebook
 
-Government, Hivers, Inquisition, Middle Classes, Military, Nobility, the Insane, Underworld, Void Born, Workers. The Explorer is adept at dealing with a particular social group or organisation. He gains a +10 bonus to all Fellowship Tests when interacting with the chosen group.
+Government, Hivers, Inquisition, Middle Classes, Military, Nobility, the Insane, Underworld, Void Born, Workers.
+
+The Explorer is adept at dealing with a particular social group or organisation. He gains a +10 bonus to all Fellowship Tests when interacting with the chosen group.
 
 _Source: RT Core Rulebook, p. 104_
 
@@ -104,7 +106,9 @@ _Source: DW Core Rulebook, p. 125_
 
 ### Black Crusade – Core Rulebook
 
-The character knows how to deal with a particular social group or organisation. The character gains a +10 bonus to all Fellowship Tests when interacting with this chosen group and at the GM’s discretion my call upon them for favours from time to time. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the talent as normal. For some more details on groups which can be Peers see the Powers Within and Without sidebar on page 123. This Talent may be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly like the Heretic, and may even be staunch allies. In game terms, the bonus to Fellowship Tests increases to +10 times X, with X being the number of times the Talent has been awarded.
+The character knows how to deal with a particular social group or organisation. The character gains a +10 bonus to all Fellowship Tests when interacting with this chosen group and at the GM’s discretion my call upon them for favours from time to time. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the talent as normal. For some more details on groups which can be Peers see the Powers Within and Without sidebar on page 123.
+
+This Talent may be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly like the Heretic, and may even be staunch allies. In game terms, the bonus to Fellowship Tests increases to +10 times X, with X being the number of times the Talent has been awarded.
 
 _Source: BC Core Rulebook, p. 130_
 
@@ -122,7 +126,9 @@ _Source: OW Core Rulebook, p. 150_
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte knows how to deal with a particular social group or organisation, or even xenos race. He gains a +10 bonus to all Fellowship and Influence tests when interacting with this chosen group, and at the GM’s discretion can sometimes call upon them for favours. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal. This talent can be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the bonus to Fellowship tests increases to +10 times X. Additionally, when the character acquires this talent, he increases his Influence by 1.
+The Acolyte knows how to deal with a particular social group or organisation, or even xenos race. He gains a +10 bonus to all Fellowship and Influence tests when interacting with this chosen group, and at the GM’s discretion can sometimes call upon them for favours. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal.
+
+This talent can be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the bonus to Fellowship tests increases to +10 times X. Additionally, when the character acquires this talent, he increases his Influence by 1.
 
 _Source: DH2 Core Rulebook, p. 131_
 

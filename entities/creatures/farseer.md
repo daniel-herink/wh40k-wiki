@@ -3,7 +3,7 @@ title: "Farseer"
 slug: farseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, dw]
 tags: [creature, eldar, line-rt, line-dw]
 sources:
@@ -70,7 +70,11 @@ _Source: RT The Navis Primer, p. 126_
 
 –Inquisitor Czevak
 
-Most Eldar travel many of the countless paths for a relatively short portion of their long lives. However, some may become so focused upon a particular path that their souls and psyches become lost within it. Those who lose their way upon the Path of the Seer are known as Farseers. These incredibly potent psykers often assume critical leadership roles among each Craftworld, but also are compelled to act upon the visions that they discover as they study the countless strands of fate. Powerful and prescient, Farseers are Eldar who became trapped on the Path of the Seer. Responsible for leading the slowly dwindling Eldar diaspora in its twilight, Farseers typically guide their people as leaders of the massive Craftworlds that roam the trackless void. They use their not insubstantial psychic powers to peer into the future where they pluck apart the strands of time and possibility through the casting of Runestones. By reading the throw of these Wraithbone icons, the Farseers determine the best of all possible courses for their people. While the results of their divination are quite accurate in the short-term, even the most powerful Farseers have difficulty seeing into the distant future. While not as martially powerful as those Eldar who follow the Path of the Warrior, Farseers are as competent leading in wartime as they are during eras of peace. Their foresight and powers of precognition allow them to foretell an enemy’s actions and relay this information to their allies and subordinates. This, along with their prodigious psychic powers, makes them incredibly dangerous on the battlefield or the bridge of an Eldar cruiser.
+Most Eldar travel many of the countless paths for a relatively short portion of their long lives. However, some may become so focused upon a particular path that their souls and psyches become lost within it. Those who lose their way upon the Path of the Seer are known as Farseers. These incredibly potent psykers often assume critical leadership roles among each Craftworld, but also are compelled to act upon the visions that they discover as they study the countless strands of fate.
+
+Powerful and prescient, Farseers are Eldar who became trapped on the Path of the Seer. Responsible for leading the slowly dwindling Eldar diaspora in its twilight, Farseers typically guide their people as leaders of the massive Craftworlds that roam the trackless void. They use their not insubstantial psychic powers to peer into the future where they pluck apart the strands of time and possibility through the casting of Runestones. By reading the throw of these Wraithbone icons, the Farseers determine the best of all possible courses for their people. While the results of their divination are quite accurate in the short-term, even the most powerful Farseers have difficulty seeing into the distant future.
+
+While not as martially powerful as those Eldar who follow the Path of the Warrior, Farseers are as competent leading in wartime as they are during eras of peace. Their foresight and powers of precognition allow them to foretell an enemy’s actions and relay this information to their allies and subordinates. This, along with their prodigious psychic powers, makes them incredibly dangerous on the battlefield or the bridge of an Eldar cruiser.
 
 _Source: RT The Navis Primer, p. 126_
 

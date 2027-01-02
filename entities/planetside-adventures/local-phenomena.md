@@ -3,7 +3,7 @@ title: "Local Phenomena"
 slug: local-phenomena
 type: rules
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [rules, planetside-adventures, line-rt]
 sources:
@@ -15,7 +15,11 @@ sources:
 
 ## Local Phenomena
 
-Settlements, societies, and their populations are not the only dangers which Explorers must contend with when they travel down to the surface of a world. In addition to their reason for making a landing and the encounters they might have on the world, there is the planet itself, which can also complicate their mission. Local Phenomena cover natural perils like extreme weather, unusual atmospheres, or celestial forces, which can significantly change the challenges the Explorers must endure when traversing a world. On top of the Encounter Site-specific Dangers described earlier in this chapter, the GM can use the hazards detailed below to further embellish encounters and scenarios depending on the nature of the world. Each one includes guidelines for how it affects the Explorers and their abilities. The GM can either generate these randomly, by rolling on [Table 2–19](#local-phenomena): Additional Dangers, or the GM can assign perils based on the specifics of the worlds he has created using the [World Generator](../world-generator/world-generator.md) (see page 6). These dangers are divided into three categories: Gravity and Celestial Phenomena, Weather and Atmospheric Disturbances, and Cursed Earth. Any of these can be applied to an entire world or to a single Encounter Site on that Planet, as the GM sees fit.
+Settlements, societies, and their populations are not the only dangers which Explorers must contend with when they travel down to the surface of a world. In addition to their reason for making a landing and the encounters they might have on the world, there is the planet itself, which can also complicate their mission. Local Phenomena cover natural perils like extreme weather, unusual atmospheres, or celestial forces, which can significantly change the challenges the Explorers must endure when traversing a world.
+
+On top of the Encounter Site-specific Dangers described earlier in this chapter, the GM can use the hazards detailed below to further embellish encounters and scenarios depending on the nature of the world. Each one includes guidelines for how it affects the Explorers and their abilities. The GM can either generate these randomly, by rolling on [Table 2–19](#local-phenomena): Additional Dangers, or the GM can assign perils based on the specifics of the worlds he has created using the [World Generator](../world-generator/world-generator.md) (see page 6).
+
+These dangers are divided into three categories: Gravity and Celestial Phenomena, Weather and Atmospheric Disturbances, and Cursed Earth. Any of these can be applied to an entire world or to a single Encounter Site on that Planet, as the GM sees fit.
 
 **Table 2–19: Additional Dangers**
 

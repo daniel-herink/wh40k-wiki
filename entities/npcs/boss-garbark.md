@@ -3,7 +3,7 @@ title: "Boss Garbark"
 slug: boss-garbark
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, orks, line-ow]
 sources:
@@ -53,6 +53,8 @@ _Source: OW Final Testament, p. 143_
 
 ## Description
 
-Garbark is the Boss because he is nothing less than the biggest, meanest, killiest Ork in the warband. However, Garbark also displays a level of cunning exceeding that of most Orks, and an ability to plan ahead more than a scant few minutes into the future. While most of Garbark’s Boyz are simply having a good time on Hervara, seeing the fighting as an end in itself, the Boss hopes to enhance his already formidable reputation by conquering the planet. The discovery of the Ordinatus has lent even greater value to the invasion, as Garbark hopes that possessing it will grant him a decided advantage over the other Bosses in the eyes of the Warboss. This ambition is what drives Garbark, though that is not to say that he doesn’t also enjoy a good scrap for its own sake. Like any true Ork, too much thinking puts Garbark in the mood to fight (although, so does just about everything else). In his suit of Mega-Armour, kustomized by Big Mek Noshdakka, Garbark is huge, terrifying, and nearly unstoppable.
+Garbark is the Boss because he is nothing less than the biggest, meanest, killiest Ork in the warband. However, Garbark also displays a level of cunning exceeding that of most Orks, and an ability to plan ahead more than a scant few minutes into the future. While most of Garbark’s Boyz are simply having a good time on Hervara, seeing the fighting as an end in itself, the Boss hopes to enhance his already formidable reputation by conquering the planet. The discovery of the Ordinatus has lent even greater value to the invasion, as Garbark hopes that possessing it will grant him a decided advantage over the other Bosses in the eyes of the Warboss. This ambition is what drives Garbark, though that is not to say that he doesn’t also enjoy a good scrap for its own sake.
+
+Like any true Ork, too much thinking puts Garbark in the mood to fight (although, so does just about everything else). In his suit of Mega-Armour, kustomized by Big Mek Noshdakka, Garbark is huge, terrifying, and nearly unstoppable.
 
 _Source: OW Final Testament, p. 143_

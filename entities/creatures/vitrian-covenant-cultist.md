@@ -3,7 +3,7 @@ title: "Vitrian Covenant Cultist"
 slug: vitrian-covenant-cultist
 type: creature
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
@@ -40,6 +40,8 @@ _Source: DH1 Blood of Martyrs, p. 126_
 
 ## Description
 
-There is perhaps no greater heresy than that involving the xenos. Worshippers of aliens and alien cults not only betray their loyalty to the God-Emperor, but to humanity as a whole. Fortunately, there are cults such as the Vitrian Covenant dedicated to wiping out various xenos threats. Acolytes who need to face down orks could do far worse than to bring in a detachment of Covenant cultists to help them purge the green-skinned threat. Note that you can use this profile as a template for any number of similar cults dedicated to eliminating a specific alien threat or the xenos as a whole.
+There is perhaps no greater heresy than that involving the xenos. Worshippers of aliens and alien cults not only betray their loyalty to the God-Emperor, but to humanity as a whole. Fortunately, there are cults such as the Vitrian Covenant dedicated to wiping out various xenos threats. Acolytes who need to face down orks could do far worse than to bring in a detachment of Covenant cultists to help them purge the green-skinned threat.
+
+Note that you can use this profile as a template for any number of similar cults dedicated to eliminating a specific alien threat or the xenos as a whole.
 
 _Source: DH1 Blood of Martyrs, p. 126_

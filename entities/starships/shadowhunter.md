@@ -3,7 +3,7 @@ title: "Shadowhunter"
 slug: shadowhunter
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -64,6 +64,8 @@ The following modifiers apply to the Shadowhunter:
 
 ## Using Shadowhunters
 
-Shadowhunters are intended to operate in squadrons, typically at least one lancearmed ship and two or more starcannon armed vessels. Their weapons are too weak to prove a threat to anything but vessels of comparable size otherwise. Due to their limited resources, they do not range far from their craftworld unless accompanying a major Eldar fleet. In fleet actions, Shadowhunters pick off other escorts and defend larger Eldar warships against ordinance attacks, intercepting attack craft and torpedoes before they can hit the cruisers. However, Shadowhunter captains are well aware of their fragile vessels, and are willing to break off engagements rather than destroy themselves needlessly.
+Shadowhunters are intended to operate in squadrons, typically at least one lancearmed ship and two or more starcannon armed vessels. Their weapons are too weak to prove a threat to anything but vessels of comparable size otherwise. Due to their limited resources, they do not range far from their craftworld unless accompanying a major Eldar fleet.
+
+In fleet actions, Shadowhunters pick off other escorts and defend larger Eldar warships against ordinance attacks, intercepting attack craft and torpedoes before they can hit the cruisers. However, Shadowhunter captains are well aware of their fragile vessels, and are willing to break off engagements rather than destroy themselves needlessly.
 
 _Source: RT Battlefleet Koronus, p. 92–93_

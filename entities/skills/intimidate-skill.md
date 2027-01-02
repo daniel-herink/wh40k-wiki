@@ -3,7 +3,7 @@ title: "Intimidate"
 slug: intimidate-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -71,7 +71,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 233_
 
 ### Coerce (DH1)
 
-While intimidation has an immediate effect when used to cow a threat, it can also be used to force an individual to commit actions they would otherwise never do. Obviously, the more abhorrent the act, the more difficult it will be to convince them to do it. Things like leaving a door unlocked or misfiling a paper would be far easier than setting a fire or sending others into harm’s way. This sort of intimidation takes more time than the normal type, requiring 1d5 x 10 minutes of interaction to properly “convince” the subject. The GM should apply situational modifiers appropriate to the task involved and the available means of coercion, but can use the following as a guide:
+While intimidation has an immediate effect when used to cow a threat, it can also be used to force an individual to commit actions they would otherwise never do. Obviously, the more abhorrent the act, the more difficult it will be to convince them to do it. Things like leaving a door unlocked or misfiling a paper would be far easier than setting a fire or sending others into harm’s way. This sort of intimidation takes more time than the normal type, requiring 1d5 x 10 minutes of interaction to properly “convince” the subject.
+
+The GM should apply situational modifiers appropriate to the task involved and the available means of coercion, but can use the following as a guide:
 
 | Modifier | Task | Coercion |
 |---|---|---|
@@ -99,7 +101,9 @@ The character uses Intimidate Tests to pressure individuals to give in to his de
 
 ### War Cry (DW)
 
-As part of a Charge Action a character may use the Intimidate skill to make a war cry. This is a Free Action that targets the recipient or recipients of the character’s charge—i.e. those he will end up in combat with and make melee attacks against. The character then makes an Intimidate Test, based on Strength, opposed by the target’s Willpower. If the character is successful, the target suffers –10 to all [Parry](../skills/parry-skill.md) and [Dodge](../skills/dodge-skill.md) tests against the charging character. Creatures immune to the effects of Fear and other mindeffecting psychology are immune to the effects of a war cry.
+As part of a Charge Action a character may use the Intimidate skill to make a war cry. This is a Free Action that targets the recipient or recipients of the character’s charge—i.e. those he will end up in combat with and make melee attacks against. The character then makes an Intimidate Test, based on Strength, opposed by the target’s Willpower. If the character is successful, the target suffers –10 to all [Parry](../skills/parry-skill.md) and [Dodge](../skills/dodge-skill.md) tests against the charging character.
+
+Creatures immune to the effects of Fear and other mindeffecting psychology are immune to the effects of a war cry.
 
 _Source: DW Core Rulebook, p. 100_
 
@@ -111,7 +115,13 @@ _Source: DW Rites of Battle, p. 106_
 
 ## Black Crusade
 
-Intimidate is a character’s ability to frighten others into either doing what he tells them or giving up information. A character skilled in Intimidation can bully their way past guards, terrify locals into giving up their secrets, or even force foes to back down from a fight for fear of the consequences. When Intimidation is used against an opponent (such as to scare them into doing the character’s bidding or make them back down from a fight) it is an Opposed Test (see page 91). Intimidation is opposed by Willpower. Intimidate is a Skill that is particularly likely to benefit from the use of Alternate Characteristics (see page 92), as characters may use many creative means to scare their opponents. For example, a Heretic may threaten an individual with his powerful allies or dire retribution, which may allow him to use Intelligence to see how inventive the Heretic can be with his threats, or Fellowship to see how convincing he can be. The GM may call a player to use the Intimidation Skill when:
+Intimidate is a character’s ability to frighten others into either doing what he tells them or giving up information. A character skilled in Intimidation can bully their way past guards, terrify locals into giving up their secrets, or even force foes to back down from a fight for fear of the consequences.
+
+When Intimidation is used against an opponent (such as to scare them into doing the character’s bidding or make them back down from a fight) it is an Opposed Test (see page 91). Intimidation is opposed by Willpower.
+
+Intimidate is a Skill that is particularly likely to benefit from the use of Alternate Characteristics (see page 92), as characters may use many creative means to scare their opponents. For example, a Heretic may threaten an individual with his powerful allies or dire retribution, which may allow him to use Intelligence to see how inventive the Heretic can be with his threats, or Fellowship to see how convincing he can be.
+
+The GM may call a player to use the Intimidation Skill when:
 
 - They want someone to get out of their way.
 - They wish to extract information from a hostile or resisting NPC.
@@ -139,7 +149,9 @@ _Source: BC Errata, p. 2_
 
 ## Only War
 
-Intimidate is a character’s ability to frighten others into either doing what he tells them or giving up information. A character skilled in Intimidation can bully their way past guards, terrify locals into giving up their secrets, or even force foes to back down from a fight for fear of the consequences. When Intimidation is used against an opponent (such as to scare them into doing the character’s bidding or make them back down from a fight), it is an Opposed Test (see page 31). Intimidation is opposed by Willpower.
+Intimidate is a character’s ability to frighten others into either doing what he tells them or giving up information. A character skilled in Intimidation can bully their way past guards, terrify locals into giving up their secrets, or even force foes to back down from a fight for fear of the consequences.
+
+When Intimidation is used against an opponent (such as to scare them into doing the character’s bidding or make them back down from a fight), it is an Opposed Test (see page 31). Intimidation is opposed by Willpower.
 
 The GM can call a player to use the Intimidation Skill when:
 
@@ -163,7 +175,13 @@ _Source: OW Core Rulebook, p. 124_
 
 ## Dark Heresy (2nd ed.)
 
-The Imperium of Man is constantly at war. Seditious fools across its reach and xenos races from outside its boundaries all work to bring about the downfall of humanity. It is not enough to stop those who have already taken action; it is also vital to prevent others from following these fools or dabbling in matters far beyond their understanding. Fear often serves as the preferred tool for preventing insurrection and heresy. The Intimidate skill is a measure of a character’s knack for instilling fear. He may use this ability to make someone perform an action against his will, or extract information from an unwilling subject. It is distinguished from the [Command](../skills/command-skill.md) skill largely by the authority that the acting character presents. Refer to page 277 for more information on social interaction. When Intimidate is used against an opponent (such as to frighten him into doing the character’s bidding), it is an Opposed test (see page 24). Intimidate is opposed by Willpower. The GM can call on a player to use the Intimidate skill when:
+The Imperium of Man is constantly at war. Seditious fools across its reach and xenos races from outside its boundaries all work to bring about the downfall of humanity. It is not enough to stop those who have already taken action; it is also vital to prevent others from following these fools or dabbling in matters far beyond their understanding. Fear often serves as the preferred tool for preventing insurrection and heresy.
+
+The Intimidate skill is a measure of a character’s knack for instilling fear. He may use this ability to make someone perform an action against his will, or extract information from an unwilling subject. It is distinguished from the [Command](../skills/command-skill.md) skill largely by the authority that the acting character presents. Refer to page 277 for more information on social interaction.
+
+When Intimidate is used against an opponent (such as to frighten him into doing the character’s bidding), it is an Opposed test (see page 24). Intimidate is opposed by Willpower.
+
+The GM can call on a player to use the Intimidate skill when:
 
 - He wants someone to get out of his way.
 - He wants to coerce someone into acting a certain way.

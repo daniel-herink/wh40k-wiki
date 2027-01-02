@@ -3,7 +3,7 @@ title: "Thrall Wizard"
 slug: thrall-wizard
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -48,6 +48,8 @@ _Source: BC Tome of Fate, p. 43_
 
 ## Description
 
-It is not unheard of for powerful sorcerers of Tzeentch to surround themselves with small gaggles of lesser psychic beings, leeching off their essence as both a form of protection and a form of power. The lives of these pathetic creatures are often meaningless to the sorcerer, and he would end their lives as casually as he would brush a mote of dust from his robes. A Heretic dedicated to Tzeentch who also possesses the Psyker Trait may take up to 6 Thrall Wizards if possessing the Greater Minion of Chaos Talent, up to 3 with Minions of Chaos, or 1 with Lesser Minion of Chaos. The total number of Thrall Wizards may never exceed the Heretic’s Fellowship Bonus.
+It is not unheard of for powerful sorcerers of Tzeentch to surround themselves with small gaggles of lesser psychic beings, leeching off their essence as both a form of protection and a form of power. The lives of these pathetic creatures are often meaningless to the sorcerer, and he would end their lives as casually as he would brush a mote of dust from his robes.
+
+A Heretic dedicated to Tzeentch who also possesses the Psyker Trait may take up to 6 Thrall Wizards if possessing the Greater Minion of Chaos Talent, up to 3 with Minions of Chaos, or 1 with Lesser Minion of Chaos. The total number of Thrall Wizards may never exceed the Heretic’s Fellowship Bonus.
 
 _Source: BC Tome of Fate, p. 43_

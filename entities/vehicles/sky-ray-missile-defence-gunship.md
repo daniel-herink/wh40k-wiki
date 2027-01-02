@@ -3,7 +3,7 @@ title: "Sky Ray Missile Defence Gunship"
 slug: sky-ray-missile-defence-gunship
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, tau-empire, line-dw]
 sources:
@@ -44,6 +44,8 @@ sources:
 
 ## Description
 
-The Sky Ray is a specialised variant of the Hammerhead gunship. Heavily armed with seeker missiles, the Sky Ray was developed by the Tau Earth Caste after the Damocles Gulf Crusade as an answer to the Imperium’s air power. The Sky Ray possesses advanced markerlight target designators and a sensor suite to guide its seeker missiles onto an enemy target. Whilst Sky Rays are quite effective at their chosen role, they can only fire six missiles before needing re-supply, meaning that they generally only engage in combat for short periods of time and are rarely fielded in large numbers.
+The Sky Ray is a specialised variant of the Hammerhead gunship. Heavily armed with seeker missiles, the Sky Ray was developed by the Tau Earth Caste after the Damocles Gulf Crusade as an answer to the Imperium’s air power.
+
+The Sky Ray possesses advanced markerlight target designators and a sensor suite to guide its seeker missiles onto an enemy target. Whilst Sky Rays are quite effective at their chosen role, they can only fire six missiles before needing re-supply, meaning that they generally only engage in combat for short periods of time and are rarely fielded in large numbers.
 
 _Source: DW Rites of Battle, p. 197_

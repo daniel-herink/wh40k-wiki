@@ -3,7 +3,7 @@ title: "Telekinetic Shield"
 slug: telekinetic-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc]
 tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
@@ -61,7 +61,9 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 ### Black Crusade
 
-The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort. While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality.
+The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort.
+
+While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality.
 
 Also known as: Bulwark, Kineshield, Bunker of Will.
 

@@ -3,7 +3,7 @@ title: "Lord-Captain Sylvia Locke"
 slug: lord-captain-sylvia-locke
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
@@ -101,7 +101,11 @@ More information on Sylvia Locke can be found on page 21 of THE FROZEN REACHES.
 
 #### Lord-Captain Sylvia Locke
 
-Tall and forbidding with a will like iron and a glance sharp enough to cut the legs out from under even the saltiest voidman, Lord-Captain Locke was once a highly respected and much lauded officer in Battlefleet Calixis. She distinguished herself as a brilliant but iconoclastic officer with a keen tactical sense. Her rise through the officer ranks was marked by both stunning victories and demotions for insubordination. Despite a list of disciplinary actions and formal complaints, her singular genius at the helm of a warship preserved her career and earned her a cruiser command. Locke consistently disobeyed orders in small ways that allowed her to put the needs of Imperial citizens ahead of the interests of the Imperial Navy. While this gained her many admirers among civilians and free captains, her superiors were not so enthusiastic about her views on public service, and decided to wait for her to make a mistake. After a savage battle with an Eldar task force, Locke was forced to abandon her cruiser, which was subsequently destroyed. To rid themselves of Locke, her superiors gave her command of the Aegis and sent her off to the Koronus Expanse. For decades now Lord-Captain Locke has served with distinction in the Expanse.
+Tall and forbidding with a will like iron and a glance sharp enough to cut the legs out from under even the saltiest voidman, Lord-Captain Locke was once a highly respected and much lauded officer in Battlefleet Calixis. She distinguished herself as a brilliant but iconoclastic officer with a keen tactical sense. Her rise through the officer ranks was marked by both stunning victories and demotions for insubordination. Despite a list of disciplinary actions and formal complaints, her singular genius at the helm of a warship preserved her career and earned her a cruiser command.
+
+Locke consistently disobeyed orders in small ways that allowed her to put the needs of Imperial citizens ahead of the interests of the Imperial Navy. While this gained her many admirers among civilians and free captains, her superiors were not so enthusiastic about her views on public service, and decided to wait for her to make a mistake. After a savage battle with an Eldar task force, Locke was forced to abandon her cruiser, which was subsequently destroyed. To rid themselves of Locke, her superiors gave her command of the Aegis and sent her off to the Koronus Expanse.
+
+For decades now Lord-Captain Locke has served with distinction in the Expanse.
 
 Recently, she served valiantly during the invasion of Damaris by a massive Ork horde. It was her coordination efforts that provided the hastily assembled fleet the means to work together against the numerically superior opposition forces. While those efforts were technically in violation of her orders, the successes she achieved did not go unnoticed. The Aegis was reassigned to a seemingly quiet duty patrolling the Furibundus region while the Admiralty decided how to deal with her.
 

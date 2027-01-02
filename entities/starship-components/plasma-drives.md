@@ -3,7 +3,7 @@ title: "Plasma Drives"
 slug: plasma-drives
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -242,6 +242,8 @@ _Source: RT Battlefleet Koronus, p. 32_
 |---|---|---|---|---|---|
 | RT Hostile Acquisitions | 71 | Raider, Frigate | 45 generated | 16 | +2 |
 
-A blatant copy of the Mezoan theta-7 drive, created by the lawless tech-guilds of Segrazia in the Skardian Reaches near the on the outer reaches of the Calixis Sector, this design trades on the reputation of the fast Viper class scout sloop. The engine is popular with reavers who value pure speed for extended stern chases and the evasion of naval patrols. Certain Rogue Traders have also (perhaps unwisely) fitted these temperamental drives to their frigates. Oversized Engines: Increase the Ship’s speed by +2 and Manoeuvrability by +5 Fragile Engines: Any hits to the finely-balanced plasma drives are likely to incapacitate the entire ship. If an Engines Crippled result is rolled on the Critical Hits table (page 222, Rogue Trader) always treat the engines as wrecked, as if an 8-10 had subsequently been rolled.
+A blatant copy of the Mezoan theta-7 drive, created by the lawless tech-guilds of Segrazia in the Skardian Reaches near the on the outer reaches of the Calixis Sector, this design trades on the reputation of the fast Viper class scout sloop. The engine is popular with reavers who value pure speed for extended stern chases and the evasion of naval patrols. Certain Rogue Traders have also (perhaps unwisely) fitted these temperamental drives to their frigates.
+
+Oversized Engines: Increase the Ship’s speed by +2 and Manoeuvrability by +5 Fragile Engines: Any hits to the finely-balanced plasma drives are likely to incapacitate the entire ship. If an Engines Crippled result is rolled on the Critical Hits table (page 222, Rogue Trader) always treat the engines as wrecked, as if an 8-10 had subsequently been rolled.
 
 _Source: RT Hostile Acquisitions, p. 70_

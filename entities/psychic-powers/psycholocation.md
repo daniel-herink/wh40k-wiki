@@ -3,7 +3,7 @@ title: "Psycholocation"
 slug: psycholocation
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -28,7 +28,9 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-By succeeding at a [Psyniscience](../skills/psyniscience-skill.md) Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock will not work. In the same vein, the psyker must have seen the person he wants to find—either directly or through some image, painting, etc.—or have the target’s true name. Once the psyker has chosen a target, he makes a Psyniscience Test modified by the following factors:
+By succeeding at a [Psyniscience](../skills/psyniscience-skill.md) Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock will not work. In the same vein, the psyker must have seen the person he wants to find—either directly or through some image, painting, etc.—or have the target’s true name.
+
+Once the psyker has chosen a target, he makes a [Psyniscience](../skills/psyniscience-skill.md) Test modified by the following factors:
 
 - Intimately familiar with target (Knows subject well, or has an item that has been with the subject for a long time): +10
 - Has a portion of the subject (Fragment from the item, lock of hair from a person): +5

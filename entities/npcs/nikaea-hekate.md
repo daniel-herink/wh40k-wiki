@@ -3,7 +3,7 @@ title: "Nikaea Hekate"
 slug: nikaea-hekate
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -44,7 +44,9 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 38_
 
 ## Description
 
-Nikaea Hekate is the dragonish matriarch who desperately seeks to prove the nobility of the Hekate dynasty. Nikaea shares many of Gustavus’ qualities – arrogance, cruelty, and a willingness to kill. Unlike Gustavus, however, she does not actively dabble in the dark arts. The Dei-Phage chose to make her ignorant of her own corruption. Instead, Nikaea was always deeply concerned with keeping up appearances, maintaining stultifying etiquette when dealing with guests and dressing in all the most impractical of fashions. She deals with others in as decorous and proper a way as can be imagined, unless she is moved to anger or feels disrespected, in which case she is moved to a violent, murderous rage from which no one can calm her. Nikaea is a large and matronly woman, her ample frame made to look even larger by her manner of dress. She is deeply concerned with her appearance and favours voluminous many-layered ballgowns and the kind of towering wig that is at once ridiculous and intimidating. Nikaea’s warp apparition dislikes the crudeness of hand to hand fighting. She uses her ranged powers as much as possible, hurling nearby objects and demanding to be given the respect she deserves. She constantly derides her enemies for not showing the respect she is sure she is owed, cursing their ugliness and crudeness to her last breath.
+Nikaea Hekate is the dragonish matriarch who desperately seeks to prove the nobility of the Hekate dynasty. Nikaea shares many of Gustavus’ qualities – arrogance, cruelty, and a willingness to kill. Unlike Gustavus, however, she does not actively dabble in the dark arts. The Dei-Phage chose to make her ignorant of her own corruption. Instead, Nikaea was always deeply concerned with keeping up appearances, maintaining stultifying etiquette when dealing with guests and dressing in all the most impractical of fashions. She deals with others in as decorous and proper a way as can be imagined, unless she is moved to anger or feels disrespected, in which case she is moved to a violent, murderous rage from which no one can calm her. Nikaea is a large and matronly woman, her ample frame made to look even larger by her manner of dress. She is deeply concerned with her appearance and favours voluminous many-layered ballgowns and the kind of towering wig that is at once ridiculous and intimidating.
+
+Nikaea’s warp apparition dislikes the crudeness of hand to hand fighting. She uses her ranged powers as much as possible, hurling nearby objects and demanding to be given the respect she deserves. She constantly derides her enemies for not showing the respect she is sure she is owed, cursing their ugliness and crudeness to her last breath.
 
 I shan't be questioned by you. You are beneath me, as the dirt is beneath the stars. You may but look upon my kind and dream of coming closer, you may imagine what it must be to attain such heights, always outside your grasp.
 

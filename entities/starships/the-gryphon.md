@@ -3,7 +3,7 @@ title: "The Gryphon"
 slug: the-gryphon
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -63,6 +63,10 @@ The Gryphon is ancient and redoubtable ship, said to be constructed in the Jovia
 
 ## Using the Gryphon
 
-The Gryphon is a fleet flagship, and should be used as such. Although a powerful combatant in its own right, it becomes a truly dangerous foe when accompanied by other ships. The bonuses from Command Vessel mean it can turn a flotilla of individual vessels into a dangerous cohesive whole. As such, it should seldom be encountered alone, and should usually have an escort of at least two frigates in tow, and potentially be in command of a flotilla of several cruisers. GMs should be cautious about putting their Explorers up against the Gryphon. It is one of the most dangerous Imperial Navy warship in the Koronus Expanse, and should either be used as a challenge for high-level Explorers with an equivalent ship of their own, or as a foil Explorers must overcome using unorthodox and creative methods. In combat, the Gryphon attempts to remain at long range from its opponents, keeping its allied ships between itself and its targets. From that position, it batters its targets with long range Nova Cannon and lance fire, then finishes them with bomber attacks. Depending on the situation, it attempts to disengage if reduced to 10 Hull Integrity or less.
+The Gryphon is a fleet flagship, and should be used as such. Although a powerful combatant in its own right, it becomes a truly dangerous foe when accompanied by other ships. The bonuses from Command Vessel mean it can turn a flotilla of individual vessels into a dangerous cohesive whole. As such, it should seldom be encountered alone, and should usually have an escort of at least two frigates in tow, and potentially be in command of a flotilla of several cruisers.
+
+GMs should be cautious about putting their Explorers up against the Gryphon. It is one of the most dangerous Imperial Navy warship in the Koronus Expanse, and should either be used as a challenge for high-level Explorers with an equivalent ship of their own, or as a foil Explorers must overcome using unorthodox and creative methods.
+
+In combat, the Gryphon attempts to remain at long range from its opponents, keeping its allied ships between itself and its targets. From that position, it batters its targets with long range Nova Cannon and lance fire, then finishes them with bomber attacks. Depending on the situation, it attempts to disengage if reduced to 10 Hull Integrity or less.
 
 _Source: RT Battlefleet Koronus, p. 64_

@@ -3,7 +3,7 @@ title: "Storm Trooper Carapace"
 slug: storm-trooper-carapace
 type: armour
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, ow]
 tags: [armour, line-dh1, line-rt, line-ow]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 ### Rogue Trader
 
-Carapace Armour is generally a sign of status, and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. The Adeptus Arbites for example wear full body suits including a helmet, while many explorers favour a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.
+Carapace Armour is generally a sign of status, and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. The Adeptus Arbites for example wear full body suits including a helmet, while many explorers favour a simple chestplate to wear over more comfortable mesh or flakweave suits.
+
+Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.
 
 _Source: RT Core Rulebook, p. 140 (described under “Carapace Armour (Storm Trooper and Enforcer)”)_
 
@@ -34,4 +36,6 @@ _Source: RT Core Rulebook, p. 140 (described under “Carapace Armour (Storm Tro
 
 **Carapace Armour** (DH1 Core Rulebook, p. 146): Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour.
 
-**Carapace Armour** (OW Core Rulebook, p. 197): Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.
+**Carapace Armour** (OW Core Rulebook, p. 197): Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits.
+
+Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.

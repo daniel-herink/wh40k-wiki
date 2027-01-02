@@ -3,7 +3,7 @@ title: "Bloodletter"
 slug: bloodletter
 type: creature
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, dw, bc, ow, dh2]
 tags: [creature, daemons-of-khorne, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -110,7 +110,9 @@ _Source: DW Mark of the Xenos, p. 110_
 
 ### Description
 
-The Lesser Daemons of Khorne are known as Bloodletters, and it is they who form the core of Khorne’s vast battle forces. Bloodletters are amongst the deadliest warriors in the galaxy, possessing immense strength in their sinewy limbs and savage in the ferocity of their brutal charge into battle. Their skin is the colour of blood, and the coppery scent of gore surrounds them like a shroud. Bloodletters are uncommonly disciplined daemons, able to form complex formations on the battlefield and manoeuvre for the best advantage. Such formations do not last once the Bloodletters engage the foe, however, as the daemons are too focused on competing for Khorne’s glory in the brutal frenzy of combat.
+The Lesser Daemons of Khorne are known as Bloodletters, and it is they who form the core of Khorne’s vast battle forces. Bloodletters are amongst the deadliest warriors in the galaxy, possessing immense strength in their sinewy limbs and savage in the ferocity of their brutal charge into battle. Their skin is the colour of blood, and the coppery scent of gore surrounds them like a shroud.
+
+Bloodletters are uncommonly disciplined daemons, able to form complex formations on the battlefield and manoeuvre for the best advantage. Such formations do not last once the Bloodletters engage the foe, however, as the daemons are too focused on competing for Khorne’s glory in the brutal frenzy of combat.
 
 Addendum by Codicier Taelon
 
@@ -161,7 +163,11 @@ _Source: BC Core Rulebook, p. 353_
 
 ### Description
 
-Bloodletters are the lesser servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly warriors, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, the can hew apart the stroutest adversary in a shower of steaming gore. The body of a Bloodletter is a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, they are surrounded by the stench of blood. Unlike other Daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the Daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
+Bloodletters are the lesser servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly warriors, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, the can hew apart the stroutest adversary in a shower of steaming gore.
+
+The body of a Bloodletter is a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, they are surrounded by the stench of blood.
+
+Unlike other Daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the Daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
 
 _Source: BC Core Rulebook, p. 352–353_
 
@@ -203,7 +209,11 @@ _Source: OW Core Rulebook, p. 355_
 
 ### Description
 
-Bloodletters are the servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly fighters, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, they can hew apart the stroutest adversary in a shower of steaming gore. Bloodletters are stained a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, the stench of blood surrounds them. Unlike other daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
+Bloodletters are the servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly fighters, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, they can hew apart the stroutest adversary in a shower of steaming gore.
+
+Bloodletters are stained a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, the stench of blood surrounds them.
+
+Unlike other daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
 
 _Source: OW Core Rulebook, p. 355_
 

@@ -3,7 +3,7 @@ title: "Terrify"
 slug: terrify
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, ow, dh2]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -51,7 +51,9 @@ _Source: RT Core Rulebook, p. 166_
 
 ### Only War
 
-Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower Test. If the target fails to resist the power, it must roll on [Table 9–5: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-ow) on page 304, adding +10 times the psyker’s Psy Rating to the roll in place of the normally addition for Degrees of Failure, and immediately apply the effects.
+Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Willpower Test. If the target fails to resist the power, it must roll on [Table 9–5: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-ow) on page 304, adding +10 times the psyker’s Psy Rating to the roll in place of the normally addition for Degrees of Failure, and immediately apply the effects.
 
 _Source: OW Core Rulebook, p. 239_
 
@@ -59,6 +61,8 @@ _Source: OW Core Rulebook, p. 239_
 
 Turning an eldritch key, the psyker unlocks his target’s deepest and strongest fears, exposing him to the worst recesses of his own psyche. These nightmarish visions are enough to drive even the strongest helplessly mad.
 
-Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2) on page 287, adding +10 times the psyker’s psy rating to the roll in place of the normal addition for degrees of failure, and immediately apply the effects.
+Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2) on page 287, adding +10 times the psyker’s psy rating to the roll in place of the normal addition for degrees of failure, and immediately apply the effects.
 
 _Source: DH2 Core Rulebook, p. 215_

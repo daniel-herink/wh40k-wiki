@@ -3,7 +3,7 @@ title: "Chimera"
 slug: chimera
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt, ow, dh2]
 tags: [vehicle, imperial-guard, line-ow, line-dh2, line-rt, fan-made]
 sources:
@@ -77,7 +77,11 @@ There are a wide variety of Chimera configurations and it is fairly common to se
 
 ### Description
 
-More than a simple armoured personnel carrier, the Chimera is both a transport vehicle and light tank, and its dependable frame and universal design forms the backbone of the Imperial Guard’s armoured might. The Chimera is designed to transport a full squad of Guardsmen into the thick of the fighting, whilst still providing support in the form of heavy firepower. The Chimera’s heavily armoured front makes it ideal for head-on assaults where lines of Chimeras can form an exceptionally effective spearhead, backed up by the infantry within them. The Chimera’s success is also down to its versatility. More vehicles are based upon the Chimera design than any other, from command tanks like the Salamander to self-propelled artillery like the Medusa. Even the basic Chimera itself has many variants, and its modular turret and hull mounts can be adapted to a number of different weapon configurations to ensure a level of tactical flexibility not normally achievable with other Guard vehicles. The Chimera’s adaptability is such that many other organisations, such as the Inquisition and the Adeptus Arbites, also employ the vehicle, making it one of the most ubiquitous designs in the galaxy.
+More than a simple armoured personnel carrier, the Chimera is both a transport vehicle and light tank, and its dependable frame and universal design forms the backbone of the Imperial Guard’s armoured might.
+
+The Chimera is designed to transport a full squad of Guardsmen into the thick of the fighting, whilst still providing support in the form of heavy firepower. The Chimera’s heavily armoured front makes it ideal for head-on assaults where lines of Chimeras can form an exceptionally effective spearhead, backed up by the infantry within them.
+
+The Chimera’s success is also down to its versatility. More vehicles are based upon the Chimera design than any other, from command tanks like the Salamander to self-propelled artillery like the Medusa. Even the basic Chimera itself has many variants, and its modular turret and hull mounts can be adapted to a number of different weapon configurations to ensure a level of tactical flexibility not normally achievable with other Guard vehicles. The Chimera’s adaptability is such that many other organisations, such as the Inquisition and the Adeptus Arbites, also employ the vehicle, making it one of the most ubiquitous designs in the galaxy.
 
 _Source: OW Core Rulebook, p. 218–219_
 

@@ -3,7 +3,7 @@ title: "Power Blade"
 slug: power-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -39,4 +39,6 @@ _Source: BC Core Rulebook, p. 164_
 
 **Power Weapons** (DH1 Core Rulebook, p. 141): Power weapons work by projecting a disruptive energy field along the length of a blade or head of a weapon, allowing it to slice through most armour as well as limbs. Many of these weapons conceal their true nature via subtle power packs and energy projection veins, appearing as a normal weapon until activated when crackles of lightning run across the blade. Most can function as a simple weapon when powered down, a useful ability should their energy source run dry or become dangerous to use. To use power weapons you must have the Melee Weapon Training (Power) talent. If not activated, the weapon counts as a normal weapon and characters with the appropriate Melee Weapon Training (Primitive) talent can use it without penalty.
 
-**Power Weapons** (BC Core Rulebook, p. 163): Power weapons come in a variety of designs each featuring a disruptive energy field comprised of crackling discharge that runs along the weapon’s striking edge. This field impacts with terrible force, enough to slice apart most armour and rend limbs with horrific ease. This means the actual design of power weapons does not always matter—some, such as the power sword, utilise regular weapon designs, while others (such as the Crosius of the Adeptus Astartes Chaplains) appear to be harmless badges of office until the power field activates. Most can operate effectively as a regular Primary weapon when not powered (essential if their power is exhausted or disabled in the midst of combat). To use power weapons, a character must have the Weapon Training (Power) Talent. If not activated, the weapon counts as a Primary weapon of the most appropriate type.
+**Power Weapons** (BC Core Rulebook, p. 163): Power weapons come in a variety of designs each featuring a disruptive energy field comprised of crackling discharge that runs along the weapon’s striking edge. This field impacts with terrible force, enough to slice apart most armour and rend limbs with horrific ease. This means the actual design of power weapons does not always matter—some, such as the power sword, utilise regular weapon designs, while others (such as the Crosius of the Adeptus Astartes Chaplains) appear to be harmless badges of office until the power field activates. Most can operate effectively as a regular Primary weapon when not powered (essential if their power is exhausted or disabled in the midst of combat).
+
+To use power weapons, a character must have the Weapon Training (Power) Talent. If not activated, the weapon counts as a Primary weapon of the most appropriate type.

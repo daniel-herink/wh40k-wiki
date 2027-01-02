@@ -3,7 +3,7 @@ title: "Landing Bays"
 slug: landing-bays
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -14,7 +14,9 @@ sources:
 
 Huge warp-capable vessels are the focal point of nearly every space battle. However, smaller craft can often provide the assets to completely turn the face of an engagement. In order for a vessel to carry a wing of attack craft and launch them quickly enough to affect a combat, the vessel must be equipped with a landing bay. In addition to housing, launching, and landing those craft, a Landing Bay will also carry spare craft, parts, and equipment necessary for routine maintenance.
 
-When acquired, a Landing Bay comes equipped with one squadron per point of strength (these may be fighters, bombers, assault boats, Aeronautica, or shuttle craft). However, the GM may decide that the players have to Acquire the small craft separately, or, if he prefers to offer his group more versatility, he can have the landing bays come with two squadrons per point of Strength. The types of craft in these squadrons must be designated when the bay is acquired. Any replacement or additional small craft must be Acquired separately. Generally, Imperial landing bays’ structural designs require them to be included along the port or starboard flanks of a ship. Certain patterns may allow otherwise, but unless specified in the entry, a Landing Bay must be installed on a Port or Starboard Weapon Capacity Slot.
+When acquired, a Landing Bay comes equipped with one squadron per point of strength (these may be fighters, bombers, assault boats, Aeronautica, or shuttle craft). However, the GM may decide that the players have to Acquire the small craft separately, or, if he prefers to offer his group more versatility, he can have the landing bays come with two squadrons per point of Strength. The types of craft in these squadrons must be designated when the bay is acquired. Any replacement or additional small craft must be Acquired separately.
+
+Generally, Imperial landing bays’ structural designs require them to be included along the port or starboard flanks of a ship. Certain patterns may allow otherwise, but unless specified in the entry, a Landing Bay must be installed on a Port or Starboard Weapon Capacity Slot.
 
 _Source: RT Battlefleet Koronus, p. 37_
 

@@ -3,7 +3,7 @@ title: "Whirlwind"
 slug: whirlwind
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -53,6 +53,8 @@ sources:
 
 A lightly-armoured tank chassis armed with a multiple rocket launcher system capable of raining precision fire down on enemy positions, the Whirlwind is an adaptation of the Rhino STC design. The nature of the Space Marine’s role as a highly mobile strike force means that they require an artillery piece that will not slow them down. The Whirlwind was developed for one specialised mission: the vital task of suppressing and breaking the morale of enemy forces from a distance before such foes can take advantage of the Space Marines’ lack of overwhelming numbers.
 
-The Whirlwind’s multiple rocket launcher can fire two distinctly different kinds of ordnance. The first are known as Vengeance Missiles, consisting of solid fuel frag missiles launched in programmed salvoes. The second are known as Castellan Missiles, exchanging the fragmentation charge for an incendiary volatile chemical warhead. The Hyperios variant of the Whirlwind fires specialised hunter-killer missiles designed to track and destroy enemy aircraft. The chassis also includes automated tracking and targeting gear to guide the logis-engine of the anti-aircraft missile to its target.
+The Whirlwind’s multiple rocket launcher can fire two distinctly different kinds of ordnance. The first are known as Vengeance Missiles, consisting of solid fuel frag missiles launched in programmed salvoes. The second are known as Castellan Missiles, exchanging the fragmentation charge for an incendiary volatile chemical warhead.
+
+The Hyperios variant of the Whirlwind fires specialised hunter-killer missiles designed to track and destroy enemy aircraft. The chassis also includes automated tracking and targeting gear to guide the logis-engine of the anti-aircraft missile to its target.
 
 _Source: DW Rites of Battle, p. 185–186_

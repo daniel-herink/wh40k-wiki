@@ -3,7 +3,7 @@ title: "Thy Name I Keep"
 slug: thy-name-i-keep
 type: background-package
 created: 2026-12-24
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -33,6 +33,8 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-For those who covet forbidden knowledge, few prizes are greater than the true name of one of the daemons that exist in the warp. To possess a daemon’s name is to be able to command it, to bridle it and have it do one’s bidding. Few are lucky or insane enough to learn such a great secret, for daemons guard the keys to their nature well. A daring soul may, however, learn a fragment or phrase of an entity’s name through long study and research into matters malefic and corrupt. To possess even a fragment of a daemon’s name is a great prize that can be used to access a portion of the power of the daemon and have to give little in return—besides one’s mind and the slow corrosion of one’s soul. Scholars of the forbidden who have obtained a fragment of a daemonic name would expect to be purged with fire if discovered by a member of the Inquisition. For some Inquisitors who follow a Radical path, such talented individuals are to be kept and nurtured in the service of the Imperium, where their stolen powers and talents can be turned against the enemies of mankind.
+For those who covet forbidden knowledge, few prizes are greater than the true name of one of the daemons that exist in the warp. To possess a daemon’s name is to be able to command it, to bridle it and have it do one’s bidding. Few are lucky or insane enough to learn such a great secret, for daemons guard the keys to their nature well. A daring soul may, however, learn a fragment or phrase of an entity’s name through long study and research into matters malefic and corrupt. To possess even a fragment of a daemon’s name is a great prize that can be used to access a portion of the power of the daemon and have to give little in return—besides one’s mind and the slow corrosion of one’s soul.
+
+Scholars of the forbidden who have obtained a fragment of a daemonic name would expect to be purged with fire if discovered by a member of the Inquisition. For some Inquisitors who follow a Radical path, such talented individuals are to be kept and nurtured in the service of the Imperium, where their stolen powers and talents can be turned against the enemies of mankind.
 
 _Source: DH1 The Radical's Handbook, p. 38_

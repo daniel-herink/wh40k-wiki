@@ -3,7 +3,7 @@ title: "Space Wolves"
 slug: space-wolves
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -22,7 +22,9 @@ sources:
 
 ## Characters of the Chapter
 
-Space Wolves are renowned for their exceptionally sharp senses and their heroism in defence of all Imperial citizens, high or low. A Space Wolves Space Marine gains the following benefits: +5 Perception, +5 Fellowship, and the Wolf Senses Solo Mode Ability (see page 217).
+Space Wolves are renowned for their exceptionally sharp senses and their heroism in defence of all Imperial citizens, high or low.
+
+A Space Wolves Space Marine gains the following benefits: +5 Perception, +5 Fellowship, and the Wolf Senses Solo Mode Ability (see page 217).
 
 **Bonus Talent:** Space Wolves characters begin with the Heightened Senses (Smell) Talent.
 
@@ -30,11 +32,23 @@ Space Wolves are renowned for their exceptionally sharp senses and their heroism
 
 ## Demeanour: The Sons of Russ
 
-The Sons of Russ is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Space Wolves Chapter. The Battle-Brothers of the Space Wolves are ferocious and aggressive warriors. Though far from mindless berserkers, they are certainly possessed of a feral exuberance for battle. They have an overriding sense of duty and honour, and are driven ever onwards by a strong desire to right the many wrongs that have befallen the Imperium of Man since the heady days of the Great Crusade. Space Wolves exhibit a fierce sense of loyalty to their comrades in arms and this is on occasion extended to their compatriots in other branches of the Imperium’s military. Although as devoted to the Emperor as any other Space Marine Chapter, the Space Wolves express their faith not in prayer and piety, but in feats of arms. While the Battle-Brothers of other Chapters may spend the night before battle in solemn meditation, the Space Wolves are more likely to mark the eve of battle in bawdy celebration, raising overflowing jacks of Fenrisian ale to brothers they may be mourning once battle is done. A Space Wolf will drink and make merry, for tomorrow, he may die. In temperament, most Space Wolves are blunt and plain speaking, even to the point of giving offence to those not used to their ways. They abhor pretension and despise politicking. They are honest to a fault, and expect the same quality in those they fight alongside. Space Wolves embrace their lot with an uncomplicated enthusiasm, from the headstrong, newly recruited Blood Claw to the grey haired and taciturn Long Fang. Each plays the role fate lays before him, knowing that a life spent in service to the Emperor is a life well lived. In the face of an enemy attack, the warrior bounds forward like a Fenrisian wolf on the hunt, a joyous song of war on his lips.
+The Sons of Russ is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Space Wolves Chapter.
+
+The Battle-Brothers of the Space Wolves are ferocious and aggressive warriors. Though far from mindless berserkers, they are certainly possessed of a feral exuberance for battle. They have an overriding sense of duty and honour, and are driven ever onwards by a strong desire to right the many wrongs that have befallen the Imperium of Man since the heady days of the Great Crusade. Space Wolves exhibit a fierce sense of loyalty to their comrades in arms and this is on occasion extended to their compatriots in other branches of the Imperium’s military.
+
+Although as devoted to the Emperor as any other Space Marine Chapter, the Space Wolves express their faith not in prayer and piety, but in feats of arms. While the Battle-Brothers of other Chapters may spend the night before battle in solemn meditation, the Space Wolves are more likely to mark the eve of battle in bawdy celebration, raising overflowing jacks of Fenrisian ale to brothers they may be mourning once battle is done. A Space Wolf will drink and make merry, for tomorrow, he may die.
+
+In temperament, most Space Wolves are blunt and plain speaking, even to the point of giving offence to those not used to their ways. They abhor pretension and despise politicking. They are honest to a fault, and expect the same quality in those they fight alongside. Space Wolves embrace their lot with an uncomplicated enthusiasm, from the headstrong, newly recruited Blood Claw to the grey haired and taciturn Long Fang. Each plays the role fate lays before him, knowing that a life spent in service to the Emperor is a life well lived.
+
+In the face of an enemy attack, the warrior bounds forward like a Fenrisian wolf on the hunt, a joyous song of war on his lips.
 
 ## Combat Doctrine
 
-The Space Wolves have a very different approach to martial strategy from many of their brother Space Marines. There are several distinct types of squad, or pack, unique to the Chapter. Due to the Canix Helix in the Space Wolf gene-seed, Space Wolves experience their canines continuing to grow throughout their life-span. As a Space Wolf progresses through his life, he may rise through the ranks until he is old and his fangs are long. If his bravery and might are proven beyond question, he may be invited to join the Wolf Guard, or even become a mighty Wolf Lord and lead one of the Chapter’s Great Companies. Most Space Wolves begin their careers as Blood Claws, hotheaded young warriors who cannot wait to prove themselves, charging in howling packs at the front lines of the enemy in their efforts to garner personal glory. The Blood Claws are the shock troops of the Space Wolves and spearhead the majority of assaults. If they survive to become mature and capable warriors, they will be elevated to the ranks of the Grey Hunters, tempered by battle but nonetheless ready to give their lives in the name of honour. When the Space Wolves are fully mature, their hair grey and their canines pronounced, they are likely to be inducted into the Long Fangs, veteran warriors who are disciplined and steady even in the heat of battle, and hence entrusted with the company’s heavy weapons. The bravest and strongest of the Space Wolves, after proving themselves in a feat of exceptional valour or martial prowess, may become Wolf Guards. It is not by age or maturity that one attains such a coveted rank, but by deed, and so a newly raised Blood Claw has the same chance of joining the ranks of the Wolf Guard as does a veteran Long Fang. The Wolf Guard may lead less experienced packs into battle, or form a retinue for the mightiest warrior of the Great Company— the Wolf Lord himself. Few can stand before these heroic warriors, equipped as they are with the best wargear in the company’s armoury, making them virtually unstoppable in close combat.
+The Space Wolves have a very different approach to martial strategy from many of their brother Space Marines. There are several distinct types of squad, or pack, unique to the Chapter. Due to the Canix Helix in the Space Wolf gene-seed, Space Wolves experience their canines continuing to grow throughout their life-span. As a Space Wolf progresses through his life, he may rise through the ranks until he is old and his fangs are long. If his bravery and might are proven beyond question, he may be invited to join the Wolf Guard, or even become a mighty Wolf Lord and lead one of the Chapter’s Great Companies.
+
+Most Space Wolves begin their careers as Blood Claws, hotheaded young warriors who cannot wait to prove themselves, charging in howling packs at the front lines of the enemy in their efforts to garner personal glory. The Blood Claws are the shock troops of the Space Wolves and spearhead the majority of assaults. If they survive to become mature and capable warriors, they will be elevated to the ranks of the Grey Hunters, tempered by battle but nonetheless ready to give their lives in the name of honour. When the Space Wolves are fully mature, their hair grey and their canines pronounced, they are likely to be inducted into the Long Fangs, veteran warriors who are disciplined and steady even in the heat of battle, and hence entrusted with the company’s heavy weapons.
+
+The bravest and strongest of the Space Wolves, after proving themselves in a feat of exceptional valour or martial prowess, may become Wolf Guards. It is not by age or maturity that one attains such a coveted rank, but by deed, and so a newly raised Blood Claw has the same chance of joining the ranks of the Wolf Guard as does a veteran Long Fang. The Wolf Guard may lead less experienced packs into battle, or form a retinue for the mightiest warrior of the Great Company— the Wolf Lord himself. Few can stand before these heroic warriors, equipped as they are with the best wargear in the company’s armoury, making them virtually unstoppable in close combat.
 
 The Space Wolves’ combat doctrine is not as organised as that of their brother Chapters. Given that they live for the honour of battle, it is almost certain that the younger Space Wolves will abandon a standard tactical structure in favour of simply rushing headlong at the enemy, howling at the tops of their voices. This has been known to aggravate allies from other units, who must adapt their battle plans in the face of the Space Wolves’ actions. However, far from being uncontrolled berserkers, the Space Wolves simply relish the thrill of close combat above all else. Nonetheless, their battle tactics are undeniably effective; the Space Wolves have fought in such a manner on a hundred thousand battlefields since their conception, and a hundred thousand battle honours bear witness to their bravery.
 
@@ -80,7 +94,9 @@ _Source: DW First Founding, p. 66_
 
 How Oaths work is described under [Oath-Taking](../rules/missions.md#oath-taking-dw).
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Space Wolves Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Space Wolves look to the example of their father and master, Leman Russ, the Wolf-King of Fenris, in all aspects of battle. The Wolf-King’s cunning and ruthlessness are as legendary as his might and valour, and the Space Wolves seek to emulate this. Once committed to battle, the Wolves know only to see it through, and are unceasing in their pursuit of victory, heedless of peril and inured to doubt.
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Space Wolves Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook.
+
+The Space Wolves look to the example of their father and master, Leman Russ, the Wolf-King of Fenris, in all aspects of battle. The Wolf-King’s cunning and ruthlessness are as legendary as his might and valour, and the Space Wolves seek to emulate this. Once committed to battle, the Wolves know only to see it through, and are unceasing in their pursuit of victory, heedless of peril and inured to doubt.
 
 **Prerequisite:** Any Battle-Brother of the Space Wolves Chapter.
 

@@ -3,7 +3,7 @@ title: "Hotshot Pilot"
 slug: hotshot-pilot
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, bc, ow, dh2]
 tags: [talent, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -40,7 +40,9 @@ _Source: BC Core Rulebook, p. 127_
 
 ### Only War
 
-The character can pilot or drive vehicles as if they were extensions of his own body and has a natural understanding of anything that needs steering. The character counts as having all [Operate](../skills/operate-skill.md) Skills at Rank 1 (Known) (basically they can drive or fly anything). If they wish to later improve their Operate Skills, these Advances must be bought using Experience Points (from Rank 1) as normal. Such is their skill they also add one Degree of Success to any successful Operate Tests.
+The character can pilot or drive vehicles as if they were extensions of his own body and has a natural understanding of anything that needs steering. The character counts as having all [Operate](../skills/operate-skill.md) Skills at Rank 1 (Known) (basically they can drive or fly anything). If they wish to later improve their Operate Skills, these Advances must be bought using Experience Points (from Rank 1) as normal.
+
+Such is their skill they also add one Degree of Success to any successful [Operate](../skills/operate-skill.md) Tests.
 
 _Source: OW Core Rulebook, p. 147_
 

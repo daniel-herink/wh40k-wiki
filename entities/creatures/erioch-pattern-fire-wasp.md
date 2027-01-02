@@ -3,7 +3,7 @@ title: "Erioch-Pattern Fire Wasp"
 slug: erioch-pattern-fire-wasp
 type: creature
 created: 2026-12-25
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, servitors-and-servo-skulls, line-dw]
 sources:
@@ -49,7 +49,9 @@ _Source: DW The Achilus Assault, p. 67_
 
 ## Description
 
-Since the time of the Great Crusade, the Adeptus Astartes have used specialised combat drones to venture ahead of assault squads during boarding actions to help clear a path towards vital objectives. These drones, known as Fire Wasps, are sent in ahead of the main boarding force in order to trip mines and any other traps or surprises. Fire Wasps are extremely robust devices, if not especially skilled in the arts of combat. Most standard patterns of the Fire Wasp include an inbuilt flamer and searchlight luminator to aid in their mission. In the Jericho Reach, Deathwatch Kill-teams have used Fire Wasps on a number of occasions, most often when confronted with a mission that takes place on a space hulk or for penetrating the defences of Tau spacecraft in the Canis Salient.
+Since the time of the Great Crusade, the Adeptus Astartes have used specialised combat drones to venture ahead of assault squads during boarding actions to help clear a path towards vital objectives. These drones, known as Fire Wasps, are sent in ahead of the main boarding force in order to trip mines and any other traps or surprises. Fire Wasps are extremely robust devices, if not especially skilled in the arts of combat. Most standard patterns of the Fire Wasp include an inbuilt flamer and searchlight luminator to aid in their mission.
+
+In the Jericho Reach, Deathwatch Kill-teams have used Fire Wasps on a number of occasions, most often when confronted with a mission that takes place on a space hulk or for penetrating the defences of Tau spacecraft in the Canis Salient.
 
 THE STIGMARTUS
 

@@ -3,7 +3,7 @@ title: "Castigator Heavy Crossbow"
 slug: castigator-heavy-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -23,7 +23,9 @@ class: ["Heavy"]
 
 ### Dark Heresy (2nd ed.)
 
-Something of an oddity for a forge world with a reputation for advanced technology, this ostentatious device fires bolts almost a full metre in length and can put a man on the ground with even a glancing hit. Whenever a Castigator inflicts damage (after reductions for Armour and Toughness bonus) on a target that has the Size trait with a value of 5 or lower, that target is knocked Prone.
+Something of an oddity for a forge world with a reputation for advanced technology, this ostentatious device fires bolts almost a full metre in length and can put a man on the ground with even a glancing hit.
+
+Whenever a Castigator inflicts damage (after reductions for Armour and Toughness bonus) on a target that has the Size trait with a value of 5 or lower, that target is knocked Prone.
 
 _Source: DH2 Enemies Within, p. 45 (described under “Selvanus-pattern “Castigator” Heavy Crossbow”)_
 

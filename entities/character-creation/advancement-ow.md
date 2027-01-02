@@ -3,7 +3,7 @@ title: "Advancement (OW)"
 slug: advancement-ow
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow]
 tags: [rules, character-creation, line-ow]
 sources:
@@ -19,7 +19,11 @@ sources:
 
 ## Aptitudes
 
-When a regiment is founded from a planetary tithe, thousands of people are organized into companies, platoons, and squads, and are assigned specialities based on their strengths and weaknesses. Most planets are massive, and these newly recruited Guardsmen usually come from all different walks of life. One person may pick up a task with relative ease, while another struggles for weeks to figure it out. However, with enough hard work and training, almost any technique can be learned. In Only War, this wide variety of aptitudes within the Imperial Guard is reflected by Aptitudes that are gained by characters during creation. Aptitudes reflect those tasks that the characters have a particular affinity for, and can learn with relative ease. Every Characteristic, Skill, and Talent Advance in Only War has two Aptitudes listed with it. Those Advances that a character shares Aptitudes with are easier for that character to learn, and thus cost fewer Experience Points to purchase. If a character shares one Aptitude with an Advance, he gains a small discount to purchasing it, and if he shares two Aptitudes with the Advance he gains a large discount. Players may still purchase Advances that they share no Aptitudes with, but they tend to be very expensive! If, during creation, a character gains the same Aptitude from different sources, he does not gain it twice. He instead chooses an Aptitude that he does not already have and that shares a name with a Characteristic. He gains that chosen Aptitude instead.
+When a regiment is founded from a planetary tithe, thousands of people are organized into companies, platoons, and squads, and are assigned specialities based on their strengths and weaknesses. Most planets are massive, and these newly recruited Guardsmen usually come from all different walks of life. One person may pick up a task with relative ease, while another struggles for weeks to figure it out. However, with enough hard work and training, almost any technique can be learned.
+
+In Only War, this wide variety of aptitudes within the Imperial Guard is reflected by Aptitudes that are gained by characters during creation. Aptitudes reflect those tasks that the characters have a particular affinity for, and can learn with relative ease. Every Characteristic, Skill, and Talent Advance in Only War has two Aptitudes listed with it. Those Advances that a character shares Aptitudes with are easier for that character to learn, and thus cost fewer Experience Points to purchase. If a character shares one Aptitude with an Advance, he gains a small discount to purchasing it, and if he shares two Aptitudes with the Advance he gains a large discount. Players may still purchase Advances that they share no Aptitudes with, but they tend to be very expensive!
+
+If, during creation, a character gains the same Aptitude from different sources, he does not gain it twice. He instead chooses an Aptitude that he does not already have and that shares a name with a Characteristic. He gains that chosen Aptitude instead.
 
 **General:** Those Skills and Talents with the General Aptitude represent Advances that are simple to learn, regardless of the background or aptitude of the character gaining them. To represent this, all characters in Only War count as having the General Aptitude.
 
@@ -54,7 +58,11 @@ A Characteristic Advance is an increase to a character’s abilities. When playe
 - **Trained:** Active, focused effort upon improving the character’s prowess.
 - **Expert:** The limit of a character’s natural abilities.
 
-As the players set about increasing their characters’ Characteristics, they must progress through each of the progression levels in turn, starting out with Simple and ending with Expert. Prices for Characteristic Advances can be found in Table 3–14: Characteristic Advances. As shown in Table 3–14: Characteristic Advances, if the Player Character has one matching Aptitude, then the first +5 to his Characteristic costs 250 xp; the next +5 Advancement (the Intermediate progression level) costs 500 xp, a further +5 improvement (the Trained progression level) costs 750 xp, and the final improvement (the Expert progression level) costs 1,000 xp. The costs for Characteristic Advances are cumulative. For instance, a player could not simply pay 500 xp for a +10 increase for a Characteristic he has one Aptitude matched with. Instead, the player is required to buy the Simple Advance for 250 xp first, and then pay the 500 xp for the Intermediate Advance.
+As the players set about increasing their characters’ Characteristics, they must progress through each of the progression levels in turn, starting out with Simple and ending with Expert. Prices for Characteristic Advances can be found in Table 3–14: Characteristic Advances.
+
+As shown in Table 3–14: Characteristic Advances, if the Player Character has one matching Aptitude, then the first +5 to his Characteristic costs 250 xp; the next +5 Advancement (the Intermediate progression level) costs 500 xp, a further +5 improvement (the Trained progression level) costs 750 xp, and the final improvement (the Expert progression level) costs 1,000 xp.
+
+The costs for Characteristic Advances are cumulative. For instance, a player could not simply pay 500 xp for a +10 increase for a Characteristic he has one Aptitude matched with. Instead, the player is required to buy the Simple Advance for 250 xp first, and then pay the 500 xp for the Intermediate Advance.
 
 **Table 3–14: Characteristic Advances**
 
@@ -144,7 +152,13 @@ _Source: OW Core Rulebook, p. 103–104_
 
 ## Talent Advances
 
-Talents are enhancements that permit a character to use his natural abilities in new fashions. These may provide a situational bonus to the use of a Skill or Characteristic, or provide specific and unusual ways for a character to take advantage of his equipment. Please refer to Chapter V: Talents and Traits for detailed descriptions of all Talents available in Only War. Psychic Powers are also purchased using Talent Advances. Please refer to Chapter VII: Psychic Powers for more information on Psykers and their powers. Please note that the xp cost for Psychic Powers is variable, and each power’s price is outlined in its description. As with Characteristics and Skills, Talents each have two Aptitudes associated with them, and are discounted based on how many a character shares. Talents are also divided into three tiers. These tiers are simply a way of representing that some Talents are more powerful, and therefore cost more Experience Points, than others. Talents also often have prerequisites that must be met before they can be purchased, no matter what tier they belong to. For this reason, players in Only War may find themselves needing to purchase lower tier Talents before they can purchase the Talent that they want. See Table 3–18: Talent Advances for information on the experience cost of Talents.
+Talents are enhancements that permit a character to use his natural abilities in new fashions. These may provide a situational bonus to the use of a Skill or Characteristic, or provide specific and unusual ways for a character to take advantage of his equipment. Please refer to Chapter V: Talents and Traits for detailed descriptions of all Talents available in Only War.
+
+Psychic Powers are also purchased using Talent Advances. Please refer to Chapter VII: Psychic Powers for more information on Psykers and their powers. Please note that the xp cost for Psychic Powers is variable, and each power’s price is outlined in its description.
+
+As with Characteristics and Skills, Talents each have two Aptitudes associated with them, and are discounted based on how many a character shares. Talents are also divided into three tiers. These tiers are simply a way of representing that some Talents are more powerful, and therefore cost more Experience Points, than others.
+
+Talents also often have prerequisites that must be met before they can be purchased, no matter what tier they belong to. For this reason, players in Only War may find themselves needing to purchase lower tier Talents before they can purchase the Talent that they want. See Table 3–18: Talent Advances for information on the experience cost of Talents.
 
 **Table 3–18: Talent Advances**
 
@@ -160,6 +174,8 @@ Some Talents are designated Specialist Talents. These Talents may be selected mo
 
 ### Taking Talents Multiple Times
 
-Some Talents may be taken multiple times, which will be noted in the Talent’s description. There are only a few of these Talents, the most prominent being Sound Constitution, which increases a Player Character’s Wounds each time it is taken. When taking these Talents multiple times, the player simply pays the experience cost each time. It should be noted, however, that most Talents that can be taken multiple times have a hard limit—a maximum number of times they can be taken.
+Some Talents may be taken multiple times, which will be noted in the Talent’s description. There are only a few of these Talents, the most prominent being Sound Constitution, which increases a Player Character’s Wounds each time it is taken. When taking these Talents multiple times, the player simply pays the experience cost each time.
+
+It should be noted, however, that most Talents that can be taken multiple times have a hard limit—a maximum number of times they can be taken.
 
 _Source: OW Core Rulebook, p. 104_

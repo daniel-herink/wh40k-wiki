@@ -3,7 +3,7 @@ title: "Legatine Sister Vespasia"
 slug: legatine-sister-vespasia
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -47,6 +47,16 @@ _Source: DH1 Ascension, p. 248_
 
 Vespaisia is a senior Sister of Battle who has been assigned as the commander of an honour guard detachment often battle sisters from the Order of the Bloody Rose on the nearby world of Gallowglass. Her task is both to represent her perceptory at the ceremony and to protect the life of the Venerable Cal during his sojourn on Malfi; a task that she or any of her sisterhood would gladly die to perform. She is a tough, nononsense woman who has fought far afield in the service of her order. She served on the frontlines of the Margin Crusade to the dim galactic North of the Calixis sector before taking up her position a little more than a year ago on Gallowglass.
 
-She is brisk and formal in manner, has little time for political niceties or the manoeuvrings of courtly or church politics, and reveres Cal almost as a living saint. Faction (Periphery Church): Vespaisia has great respect for the Holy Ordos, but at all times defers to her personal faith and Cal’s word as her highest authority. She sees the other churchman present as her natural allies and will readily fight to defend them. However, if any are proved false or heretical in her eyes, she will not hesitate to destroy them, regardless of any political or personal consequences. The squad of battle sisters present in the Aleph obey Vespaisia without question. Motivation: Vespaisia holds herself aloof from the early intrigues at the investiture, and then serves to enact her duty and protects Cal at all costs. Allies: Vespaisia is firmly allied to Cal’s party, and is by nature well inclined to the player-characters as representatives of the Holy Ordos. Enemies: Vespaisia has no outright enemies at the start of the adventure’s events, but turns mercilessly on anyone that displays overt heresy or threat. She is, however, coldly polite to the members of the nobility and Commercia present as she has an inherent distrust of their motives.
+She is brisk and formal in manner, has little time for political niceties or the manoeuvrings of courtly or church politics, and reveres Cal almost as a living saint.
+
+Faction (Periphery Church): Vespaisia has great respect for the Holy Ordos, but at all times defers to her personal faith and Cal’s word as her highest authority. She sees the other churchman present as her natural allies and will readily fight to defend them. However, if any are proved false or heretical in her eyes, she will not hesitate to destroy them, regardless of any political or personal consequences.
+
+The squad of battle sisters present in the Aleph obey Vespaisia without question.
+
+Motivation: Vespaisia holds herself aloof from the early intrigues at the investiture, and then serves to enact her duty and protects Cal at all costs.
+
+Allies: Vespaisia is firmly allied to Cal’s party, and is by nature well inclined to the player-characters as representatives of the Holy Ordos.
+
+Enemies: Vespaisia has no outright enemies at the start of the adventure’s events, but turns mercilessly on anyone that displays overt heresy or threat. She is, however, coldly polite to the members of the nobility and Commercia present as she has an inherent distrust of their motives.
 
 _Source: DH1 Ascension, p. 248, 221_

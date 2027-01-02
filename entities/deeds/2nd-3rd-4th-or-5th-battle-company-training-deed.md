@@ -2,8 +2,8 @@
 title: "2nd, 3rd, 4th, or 5th Battle Company Training"
 slug: 2nd-3rd-4th-or-5th-battle-company-training-deed
 type: deed
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, distinction, fan-made, line-dw]
 authority: fan

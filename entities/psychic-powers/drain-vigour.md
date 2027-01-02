@@ -3,7 +3,7 @@ title: "Drain Vigour"
 slug: drain-vigour
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -37,6 +37,10 @@ _Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 
-User drains the life force from a living target within Range. The target must make a Difficult (-10) Willpower Test at the beginning of each of its Rounds while this Technique is sustained. If they fail, they suffer 1d5 Strength, Toughness and Agility Damage that Round, plus the user’s Psy Rating (roll once for all Characteristics), and must Test Willpower again at the same difficulty at the beginning of the next Round or incur the same effect. If the target succeeds, this Technique immediately terminates. Should any of the target’s Characteristics be reduced to 0 as a result of this Technique, it dies immediately. The Characteristic loss incurred by this Technique lasts for its duration plus 1d5, and the user’s Psy Rating in Rounds. Overbleed 10: Worsen the Difficulty of the Willpower Test by one step.
+User drains the life force from a living target within Range. The target must make a Difficult (-10) Willpower Test at the beginning of each of its Rounds while this Technique is sustained. If they fail, they suffer 1d5 Strength, Toughness and Agility Damage that Round, plus the user’s Psy Rating (roll once for all Characteristics), and must Test Willpower again at the same difficulty at the beginning of the next Round or incur the same effect. If the target succeeds, this Technique immediately terminates.
+
+Should any of the target’s Characteristics be reduced to 0 as a result of this Technique, it dies immediately.
+
+The Characteristic loss incurred by this Technique lasts for its duration plus 1d5, and the user’s Psy Rating in Rounds. Overbleed 10: Worsen the Difficulty of the Willpower Test by one step.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 13_

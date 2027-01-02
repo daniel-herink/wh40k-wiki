@@ -3,7 +3,7 @@ title: "Enginseer Ohara"
 slug: enginseer-ohara
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -40,6 +40,8 @@ _Source: OW Final Testament, p. 135_
 
 ## Description
 
-Once, Enginseer Ohara had a shining future before him. Sadly, he has met a fate far worse than death for an adherent of the Machine God—more wracking than the physical torture he has suffered, he has been forced to watch as the Orks desecrated far too many pieces of holy technology (including the Ordinatus) around him with their exuberant and heretical experimentation, flagrantly ignoring every ritual and protocol he exists to uphold. During his imprisonment, Ohara snapped, and revealed secrets about the workings of the most sacred device to the Greenskins. The Enginseer is in a sad state. His Mechanicus robes are in tatters, and many of his implants have been damaged or replaced with Ork technology. A crude Ork glyph depicting “teef ” has been painted over his respirator in his own machine fluid. The profile given below represents Ohara in this weakened state.
+Once, Enginseer Ohara had a shining future before him. Sadly, he has met a fate far worse than death for an adherent of the Machine God—more wracking than the physical torture he has suffered, he has been forced to watch as the Orks desecrated far too many pieces of holy technology (including the Ordinatus) around him with their exuberant and heretical experimentation, flagrantly ignoring every ritual and protocol he exists to uphold. During his imprisonment, Ohara snapped, and revealed secrets about the workings of the most sacred device to the Greenskins.
+
+The Enginseer is in a sad state. His Mechanicus robes are in tatters, and many of his implants have been damaged or replaced with Ork technology. A crude Ork glyph depicting “teef ” has been painted over his respirator in his own machine fluid. The profile given below represents Ohara in this weakened state.
 
 _Source: OW Final Testament, p. 135_

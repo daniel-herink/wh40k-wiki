@@ -3,7 +3,7 @@ title: "Major Natalia Foudrang"
 slug: major-natalia-foudrang
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [npc, people-of-the-imperium, line-ow]
 sources:
@@ -52,6 +52,8 @@ _Source: OW Final Testament, p. 136_
 
 ## Description
 
-Major Natalia Foudrang knows first-hand the cost of treachery, for the guilty and innocent alike. A tall, imposing woman with a duelling scar across her left cheek, Foudrang’s apparent composure hides a deep-seated paranoia. Ever alert for sedition within the ranks of her forces, Foudrang’s attention is as focused inward as it is toward the enemy. As with all Luggnum Sewer Rats, the major carries an ancient clan sword, with which she is expertly proficient—a requirement for any Luggnum officer. The climate of paranoia which dominates amongst the Imperial leadership on Hervara has done nothing to ease Major Foudrang’s own concerns of treachery. Captain Fordham’s betrayal seems to confirm all of Foudrang’s worst fears, and it’s no surprise that she makes the situation at Hervara XIX her top priority as soon as she learns of what has transpired.
+Major Natalia Foudrang knows first-hand the cost of treachery, for the guilty and innocent alike. A tall, imposing woman with a duelling scar across her left cheek, Foudrang’s apparent composure hides a deep-seated paranoia. Ever alert for sedition within the ranks of her forces, Foudrang’s attention is as focused inward as it is toward the enemy. As with all Luggnum Sewer Rats, the major carries an ancient clan sword, with which she is expertly proficient—a requirement for any Luggnum officer.
+
+The climate of paranoia which dominates amongst the Imperial leadership on Hervara has done nothing to ease Major Foudrang’s own concerns of treachery. Captain Fordham’s betrayal seems to confirm all of Foudrang’s worst fears, and it’s no surprise that she makes the situation at Hervara XIX her top priority as soon as she learns of what has transpired.
 
 _Source: OW Final Testament, p. 136_

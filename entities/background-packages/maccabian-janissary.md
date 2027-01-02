@@ -3,7 +3,7 @@ title: "Maccabian Janissary"
 slug: maccabian-janissary
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, fan-made, line-dh1]
 sources:
@@ -38,7 +38,9 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 –Verse III of the Janissary’s Oath.
 
-A world of vast, dry, salt flats, dustladen winds, and harsh, chill sun; the fifth planet of the unforgiving Maccabeus system is nevertheless a blessed place. Blessed not because of the resources it is gifted with (which are few), or because of the climate (which is harsh), but because of the faith, for this is the place where a great man fell and was raised up as a saint by the glory of the Emperor. The chronicles of the Angevin Crusade tell that General Drusus, commanding the Trailward Salient of the Crusade, had pushed towards the Halo Stars, hoping to carve out a stable domain in what had been a fraught and bitter decade of war, when a sudden and vicious resurgence of hostilities in the region around Spectoris, at his rear, caused his advance to shudder to a halt. The order to mass and regroup was given. The planet chosen for this gathering was an uninhabited world in the obscure Maccabeus system, and as Drusus’ forces gathered, the General himself prayed for guidance, knowing that a wrong choice could jeopardise the fate of the whole crusade.
+A world of vast, dry, salt flats, dustladen winds, and harsh, chill sun; the fifth planet of the unforgiving Maccabeus system is nevertheless a blessed place. Blessed not because of the resources it is gifted with (which are few), or because of the climate (which is harsh), but because of the faith, for this is the place where a great man fell and was raised up as a saint by the glory of the Emperor.
+
+The chronicles of the Angevin Crusade tell that General Drusus, commanding the Trailward Salient of the Crusade, had pushed towards the Halo Stars, hoping to carve out a stable domain in what had been a fraught and bitter decade of war, when a sudden and vicious resurgence of hostilities in the region around Spectoris, at his rear, caused his advance to shudder to a halt. The order to mass and regroup was given. The planet chosen for this gathering was an uninhabited world in the obscure Maccabeus system, and as Drusus’ forces gathered, the General himself prayed for guidance, knowing that a wrong choice could jeopardise the fate of the whole crusade.
 
 Disaster struck, as, employing unholy methods, his enemies discovered Drusus’ location and unleashed a deadly assassin against him. Drusus fell, but even as the killing blow was struck did the power of the Emperor rend apart the assassin and spare the great man. After ten days and nights in shadow did Drusus return, and the light of the Emperor was within him. In the years that followed, Drusus knew not defeat; one by one his enemies fell, and from the ashes of his conquest, the Calixis Sector was born. In the centuries following the Crusade, Drusus was declared a Saint, for his miraculous return and subsequent triumph, and the site of his miracle was declared a Shrine World.
 

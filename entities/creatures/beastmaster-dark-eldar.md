@@ -3,7 +3,7 @@ title: "Beastmaster (Dark Eldar)"
 slug: beastmaster-dark-eldar
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -62,7 +62,9 @@ _Source: RT The Soul Reaver, p. 126_
 
 ### Description
 
-Though officially part of the Cult of the Withered Blade, the Beastmasters are a world apart from the Hekatarii. Almost universally male and isolated from the rest of the cult, the Beastmasters are regarded more as a necessity than valued members, for none but the Beastmasters can drive forth the beasts and slaves into the arena with such cruel efficiency. Each Beastmaster is blessed with a powerful and commanding presence, and even the mightiest and deadliest of beasts will hesitate at a Beastmaster’s scornful glare and the way his hand tightens around the handle of his lash. Weapons that inflict debilitating shocks to a target are favoured tools of Beastmasters, allowing them to cow their charges into submission and savour the pain and helplessness that such devices inflict.
+Though officially part of the Cult of the Withered Blade, the Beastmasters are a world apart from the Hekatarii. Almost universally male and isolated from the rest of the cult, the Beastmasters are regarded more as a necessity than valued members, for none but the Beastmasters can drive forth the beasts and slaves into the arena with such cruel efficiency.
+
+Each Beastmaster is blessed with a powerful and commanding presence, and even the mightiest and deadliest of beasts will hesitate at a Beastmaster’s scornful glare and the way his hand tightens around the handle of his lash. Weapons that inflict debilitating shocks to a target are favoured tools of Beastmasters, allowing them to cow their charges into submission and savour the pain and helplessness that such devices inflict.
 
 _Source: RT The Soul Reaver, p. 126_
 
@@ -107,6 +109,10 @@ _Source: OW Core Rulebook, p. 358_
 
 ### Description
 
-The Beastmasters of Commorragh are the undisputed champions of their craft. They adorn themselves in the trophies and fetishes of their charges—skulls, bones, skins, and talons—each a symbol of their supreme skill at hunting and capturing the most dangerous predators of the void. Using precision sonic emitters and pheromone replicators, in addition to their own natural talents, Beastmasters are able to subdue their charges or drive them into a killing frenzy with little more than a thought and a flick of their wrist. As they are technically members of the Wych cults, Beastmasters most often make use of their talents for the spectators of the Commorrite arenas. Wrangling great packs of bestial aliens and Warp-spawn, the Beastmasters compete against their Wych cult brethren in beast hunts, pitting the savagery of their charges against the grace and fighting skill of the Hekatarii. Given that the majority of Beastmasters are male, it is no coincidence that most Wyches remain remote from their Beastmaster comrades. This seems to make the beast hunts all the more savage, though when faced with a common foe or a raid victim, their animosity is set aside for a more pleasurable target. Beastmasters employ a number of devices for commanding and driving their creatures. Besides the sonic emitters and pheromone replicators built into their fetishes and artefacts, many Beastmasters use cruelly barbed whips and agonizers to both drive their charges and keep them at bay. Though they are inhumanly quick, the Dark Eldar are not as fast as many of the beasts they make use of. For this reason, Beastmasters make use of Hellion Skyboards, giving them the speed and agility to keep pace with their charges, to make no mention of the protection a position four metres in air affords.
+The Beastmasters of Commorragh are the undisputed champions of their craft. They adorn themselves in the trophies and fetishes of their charges—skulls, bones, skins, and talons—each a symbol of their supreme skill at hunting and capturing the most dangerous predators of the void. Using precision sonic emitters and pheromone replicators, in addition to their own natural talents, Beastmasters are able to subdue their charges or drive them into a killing frenzy with little more than a thought and a flick of their wrist.
+
+As they are technically members of the Wych cults, Beastmasters most often make use of their talents for the spectators of the Commorrite arenas. Wrangling great packs of bestial aliens and Warp-spawn, the Beastmasters compete against their Wych cult brethren in beast hunts, pitting the savagery of their charges against the grace and fighting skill of the Hekatarii. Given that the majority of Beastmasters are male, it is no coincidence that most Wyches remain remote from their Beastmaster comrades. This seems to make the beast hunts all the more savage, though when faced with a common foe or a raid victim, their animosity is set aside for a more pleasurable target.
+
+Beastmasters employ a number of devices for commanding and driving their creatures. Besides the sonic emitters and pheromone replicators built into their fetishes and artefacts, many Beastmasters use cruelly barbed whips and agonizers to both drive their charges and keep them at bay. Though they are inhumanly quick, the Dark Eldar are not as fast as many of the beasts they make use of. For this reason, Beastmasters make use of Hellion Skyboards, giving them the speed and agility to keep pace with their charges, to make no mention of the protection a position four metres in air affords.
 
 _Source: OW Core Rulebook, p. 358–359_

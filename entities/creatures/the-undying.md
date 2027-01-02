@@ -3,7 +3,7 @@ title: "The Undying"
 slug: the-undying
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, heretics-and-cultists, line-dw]
 sources:
@@ -46,7 +46,9 @@ _Source: DW The Achilus Assault, p. 74_
 
 ## Description
 
-Cult-General Sarda maintains a standing company of devoted personal guard. At all times, at least a squad of these special troopers accompany him. In several cases, these squads have also been observed operating independently from the heretical leader. The armoured chest plates and the fullyenclosed horned helms they wear make Sarda’s Undying easily identifiable on the field of battle. Many rumours circulate among the Imperial Guard troops concerning the Undying. These include tales that they are all mutants, that their tongues have been cut out to insure their silence, and that their dark oaths have granted them immortality. Deathwatch field reports indicate that at least the last of these rumours is inaccurate.
+Cult-General Sarda maintains a standing company of devoted personal guard. At all times, at least a squad of these special troopers accompany him. In several cases, these squads have also been observed operating independently from the heretical leader. The armoured chest plates and the fullyenclosed horned helms they wear make Sarda’s Undying easily identifiable on the field of battle.
+
+Many rumours circulate among the Imperial Guard troops concerning the Undying. These include tales that they are all mutants, that their tongues have been cut out to insure their silence, and that their dark oaths have granted them immortality. Deathwatch field reports indicate that at least the last of these rumours is inaccurate.
 
 ### Priority Aureolin
 

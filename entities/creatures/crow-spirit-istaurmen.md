@@ -3,7 +3,7 @@ title: "Crow Spirit Istaurmen"
 slug: crow-spirit-istaurmen
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -47,6 +47,10 @@ More information on the Istaurmen can be found on page 24.
 
 ### Istaurmen Garadhûn
 
-A Corsair of the Crow Spirits, Garadhûn serves as the Istaurmen—diplomatic liaison—for Fate’s End. Because of this, he is far more tolerant of humans and other non-Eldar races than most of his kind. Keep in mind, however, the Crow Spirits are renowned for their wanton slaughter of all non-Eldar they encounter. Garadhûn’s superior is already near the limit of his patience by the time Fate’s End encounters the Explorers. The Istaurmen has managed to persuade his commander not to begin a systematic destruction of all humans within the Furibundus system. He is actively trying to lead the Explorers to say the right things to calm his commander, allowing the Eldar to establish an alliance with the player characters. He is most concerned with recovering Anaris’s spirit stone. If the Explorers actually bring Anaris into the discussion with Garadhûn, he is tremendously surprised by the ancient Farseer’s presence. Otherwise, Garadhûn is driven to take whatever measures are necessary to recover the relic or to at least persuade the Explorers to accompany Fate’s End to the Serpent’s Cradle system. Garadhûn is not the commander of the Eldar cruiser, but he is the highest ranking member of its crew with whom the Explorers may interact. As far as they are concerned, his word is final. While he does not assume a submissive stance in his dealings with the player characters, he makes every effort to be as civilised as possible in those dealings.
+A Corsair of the Crow Spirits, Garadhûn serves as the Istaurmen—diplomatic liaison—for Fate’s End. Because of this, he is far more tolerant of humans and other non-Eldar races than most of his kind. Keep in mind, however, the Crow Spirits are renowned for their wanton slaughter of all non-Eldar they encounter. Garadhûn’s superior is already near the limit of his patience by the time Fate’s End encounters the Explorers. The Istaurmen has managed to persuade his commander not to begin a systematic destruction of all humans within the Furibundus system. He is actively trying to lead the Explorers to say the right things to calm his commander, allowing the Eldar to establish an alliance with the player characters.
+
+He is most concerned with recovering Anaris’s spirit stone. If the Explorers actually bring Anaris into the discussion with Garadhûn, he is tremendously surprised by the ancient Farseer’s presence. Otherwise, Garadhûn is driven to take whatever measures are necessary to recover the relic or to at least persuade the Explorers to accompany Fate’s End to the Serpent’s Cradle system.
+
+Garadhûn is not the commander of the Eldar cruiser, but he is the highest ranking member of its crew with whom the Explorers may interact. As far as they are concerned, his word is final. While he does not assume a submissive stance in his dealings with the player characters, he makes every effort to be as civilised as possible in those dealings.
 
 _Source: RT Warpstorm 3: Fallen Suns, p. 65, 25_

@@ -3,7 +3,7 @@ title: "Gloomhaunt"
 slug: gloomhaunt
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -48,7 +48,15 @@ _Source: DH1 Creatures Anathema, p. 59_
 
 ## Description
 
-The depths of the Imperium’s underhives have no end of ravenous predators, but there is one beast hive dwellers regard with particular dread. In the dreg villages and sump outposts, the underhivers only leave their homes in pairs, and keep a careful eye on the roofs of the domes they walk through. Even then, it is all too common to find a headless corpse in an abandoned hab–dome or junk cavern, victim of a gloomhaunt. Gloomhaunts are flying hunters, with a small body between two large, leathery wings. Their round maws are in the centre of their chests and filled with needle teeth. Gloomhaunts prefer to hang from the rafters of the largest underhive caverns, like a dangling scrap of cloth, until an unfortunate victim walks beneath. Then they spread their leathery wings, swooping down on their prey. Though gloomhaunts are not large creatures, they strike at their victim’s heads and wrap their wings around the prey’s skull with a vice–like grip. Once the prey is helpless, the gloomhaunt begins to feed. The victim’s companions are faced with a cruel choice. Though the victim’s companions wish to kill the beast, any shot or blade that pierces the gloomhaunt’s flesh is likely to harm the person underneath…
+The depths of the Imperium’s underhives have no end of ravenous predators, but there is one beast hive dwellers regard with particular dread.
+
+In the dreg villages and sump outposts, the underhivers only leave their homes in pairs, and keep a careful eye on the roofs of the domes they walk through. Even then, it is all too common to find a headless corpse in an abandoned hab–dome or junk cavern, victim of a gloomhaunt.
+
+Gloomhaunts are flying hunters, with a small body between two large, leathery wings. Their round maws are in the centre of their chests and filled with needle teeth. Gloomhaunts prefer to hang from the rafters of the largest underhive caverns, like a dangling scrap of cloth, until an unfortunate victim walks beneath. Then they spread their leathery wings, swooping down on their prey.
+
+Though gloomhaunts are not large creatures, they strike at their victim’s heads and wrap their wings around the prey’s skull with a vice–like grip. Once the prey is helpless, the gloomhaunt begins to feed.
+
+The victim’s companions are faced with a cruel choice. Though the victim’s companions wish to kill the beast, any shot or blade that pierces the gloomhaunt’s flesh is likely to harm the person underneath…
 
 Definition: Indigenous/Void Predator, Xenos Minima.
 

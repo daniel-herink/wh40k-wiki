@@ -3,7 +3,7 @@ title: "Explorator-Magos O\u2019nico Benezek"
 slug: explorator-magos-onico-benezek
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, tech-heresy-and-constructs, line-dw]
 sources:
@@ -47,7 +47,11 @@ _Source: DW The Achilus Assault, p. 94_
 
 ## Description
 
-Benezek has been in direct service to the Furnace Lord for nearly two decades now, and is one of the premier Explorators in the Salient. She is highly intelligent, smart enough to have survived three purges of furnace agents and still climb upwards in status. Heavily augmented when she was inducted, her xenos robes disguise her four insect-like brass legs and the series of Mechadendrites that can emerge from her dorsal vents. Her voice is a rich contralto unlike the harsh mechanical pattern normally found in her peers, perhaps a deliberate alteration to gain her advantage in negotiations. While not an exceptional fighter, she has held her own against numerous Imperial attacks. She views herself as a professional though and does not take these assaults personally, preferring to outwit than fight where possible. Sealed Inquisitorial records seem to indicate instances where she has even sided with Imperial forces against especially repellent enemies such as Tyranid infestations, both parties extending their truce until each had quit the battlefield. Benezek can make an interesting opponent for a Deathwatch team accustomed to undisguised enemies. She will often be a step ahead of them in a search, and might even tease them along should she think their firepower can be directed to her advantage at later time. While she would have no issue with seeing them dead, if it does not directly profit her own aims then she is content they live for another day. Personally she finds most Space Marines quite uninteresting in their steadfast loyalty, but there are several Inquisitors that she feels are but a small step away from joining her in a much more rewarding service to the Iron Pit.
+Benezek has been in direct service to the Furnace Lord for nearly two decades now, and is one of the premier Explorators in the Salient. She is highly intelligent, smart enough to have survived three purges of furnace agents and still climb upwards in status. Heavily augmented when she was inducted, her xenos robes disguise her four insect-like brass legs and the series of Mechadendrites that can emerge from her dorsal vents. Her voice is a rich contralto unlike the harsh mechanical pattern normally found in her peers, perhaps a deliberate alteration to gain her advantage in negotiations.
+
+While not an exceptional fighter, she has held her own against numerous Imperial attacks. She views herself as a professional though and does not take these assaults personally, preferring to outwit than fight where possible. Sealed Inquisitorial records seem to indicate instances where she has even sided with Imperial forces against especially repellent enemies such as Tyranid infestations, both parties extending their truce until each had quit the battlefield.
+
+Benezek can make an interesting opponent for a Deathwatch team accustomed to undisguised enemies. She will often be a step ahead of them in a search, and might even tease them along should she think their firepower can be directed to her advantage at later time. While she would have no issue with seeing them dead, if it does not directly profit her own aims then she is content they live for another day. Personally she finds most Space Marines quite uninteresting in their steadfast loyalty, but there are several Inquisitors that she feels are but a small step away from joining her in a much more rewarding service to the Iron Pit.
 
 GM’s Note: Benezek has travelled across Jericho, uncovering archeotech and dealing with xenos of a myriad species. Her personal armoury is greater than that of many Inquisitors, and as such the GM should feel free to grant her different items of a unique and exotic nature each time she makes an appearance. Her only constant weapon should be her signature armament, the Hydra’s Bite.
 

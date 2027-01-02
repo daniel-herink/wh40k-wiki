@@ -3,7 +3,7 @@ title: "Hand Flamer"
 slug: hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -22,7 +22,9 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 
 **Flame Weapons** (DH1 Core Rulebook, p. 135): Flame weapons all operate in much the same manner by firing gouts of flame at the target. They use a fuel generically referred to as promethium, though it can also consist of home-made concoctions or other chemical brews depending on the local technology level. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even on water. Once set ablaze, enemies are hard-pressed to put out the fire. To use the various classes of flame weapons you must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
 
-**Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space. Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
+**Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space.
+
+Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
 
 **Flame Weapons** (RT Faith and Coin, p. 85): Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.
 
@@ -91,6 +93,8 @@ _Source: RT Core Rulebook, p. 125_
 
 #### Rogue Trader
 
-Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard [Good Craftsmanship](../qualities/craftsmanship.md) Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their [Flame](../qualities/flame-quality.md) Quality.
+Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day.
+
+The versions that Marquette’s associates carried are identical to standard [Good Craftsmanship](../qualities/craftsmanship.md) Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their [Flame](../qualities/flame-quality.md) Quality.
 
 _Source: RT Faith and Coin, p. 85 (described under “Footfall “Repentance” Hand Flamer”)_

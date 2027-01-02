@@ -3,7 +3,7 @@ title: "Flaming Tomb Refugee"
 slug: flaming-tomb-refugee
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, heretics-and-cultists, line-bc]
 sources:
@@ -50,6 +50,8 @@ _Source: BC Tome of Fate, p. 102_
 
 ## Description
 
-Most of the inhabitants have no recollection of how they arrived on the Flaming Tomb, and very little memory of their lives before their current, benighted existence. Those few with even partial memories rant and rave to the heavens, claiming to be powerful men and women who cannot even remember their own names. Their clothing, hanging in ragged shreds from their starved bodies, hints at hundreds of cultures and occupations. Within the babble of any given tribe one can hear the accents of Mamon, Hindrance, Q’sal, the Hollows, Furia, and a hundred other worlds of the Screaming Vortex, and countless more besides. Given the pathetic reality of the inhabitants of the Flaming Tomb, it was perhaps inevitable that legends of godly punishment should come to be attached to the planet. Under the sharp interrogation of remorseless tech-auditors of Castir, the one common memory of all denizens of the Flaming Tomb seems to be one of betrayal. None can fully articulate their fears, and often archivists work for years to decipher the babbling of the worst subjects, but every one of them appears to believe that they are being punished for some lapse of faith, lack of vision, or journey down a false path to power. Just before breaking down into incoherent sobs, every subject seems to declare that they had been on the very edge of greatness previous to being cast into the terror of the Flaming Tomb. No subject brought to this level of recall has ever recovered even a modicum of sanity, however.
+Most of the inhabitants have no recollection of how they arrived on the Flaming Tomb, and very little memory of their lives before their current, benighted existence. Those few with even partial memories rant and rave to the heavens, claiming to be powerful men and women who cannot even remember their own names. Their clothing, hanging in ragged shreds from their starved bodies, hints at hundreds of cultures and occupations. Within the babble of any given tribe one can hear the accents of Mamon, Hindrance, Q’sal, the Hollows, Furia, and a hundred other worlds of the Screaming Vortex, and countless more besides. Given the pathetic reality of the inhabitants of the Flaming Tomb, it was perhaps inevitable that legends of godly punishment should come to be attached to the planet.
+
+Under the sharp interrogation of remorseless tech-auditors of Castir, the one common memory of all denizens of the Flaming Tomb seems to be one of betrayal. None can fully articulate their fears, and often archivists work for years to decipher the babbling of the worst subjects, but every one of them appears to believe that they are being punished for some lapse of faith, lack of vision, or journey down a false path to power. Just before breaking down into incoherent sobs, every subject seems to declare that they had been on the very edge of greatness previous to being cast into the terror of the Flaming Tomb. No subject brought to this level of recall has ever recovered even a modicum of sanity, however.
 
 _Source: BC Tome of Fate, p. 102_

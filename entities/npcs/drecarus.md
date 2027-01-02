@@ -3,7 +3,7 @@ title: "Drecarus"
 slug: drecarus
 type: npc
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [rt]
 tags: [npc, dark-eldar, line-rt]
 sources:
@@ -53,6 +53,8 @@ _Source: RT The Soul Reaver, p. 121_
 
 ## Description
 
-Drecarus is the master of the Sutured Helix Coven, the Arch-Agonist of T’saevoym, a title whose meaning is long-forgotten but instils dread in even the most jaded of Dark Eldar nobles of the Nexus of Shadows to this day nonetheless. What is known about Drecarus is that he is an incalculably ancient being, and that as long as anyone can remember he has been sole master of his coven, the Sutured Helix. Though his coven once held a position of some prominence in the twisted dens of Commorragh, Drecarus grew weary of the bickering of Archons and even fellow Haemonculi, and so he lead his coven into the webway that they might focus on their twisted work. During its aeons of sojourning, The Sutured Helix ran afoul of a group of Rak’Gol marauders while travelling the Koronus Expanse. Their damaged vessel was saved by the raiding fleet of Zaergarn Kul. Eager to have a Haemonculi Coven on the Nexus of Shadows, Zaergarn offered the crippled vessel an offer it could not refuse, and Drecarus grudgingly assented to become Zaergarn’s ally and advisor. Over time, Zaergarn trusted Drecarus with more and more of his rule, and the Haemonculus’ power over the Nexus of Shadows grew. Drecarus worked to accelerate the war between the two Archons, and it was he who provided Salaine Morn with the means to acquire the Mandrake who slew Zaergarn. When the dust settled, the Haemonculus was victorious. With Salaine banished and Zaergarn’s spirit trapped inside The Soul Reaver, Drecarus is now master of the Nexus of Shadows, and rules through subtle manipulation of Zaergarn’s Kabal of the Splintered Talon, which does not even yet suspect its true lord’s death.
+Drecarus is the master of the Sutured Helix Coven, the Arch-Agonist of T’saevoym, a title whose meaning is long-forgotten but instils dread in even the most jaded of Dark Eldar nobles of the Nexus of Shadows to this day nonetheless. What is known about Drecarus is that he is an incalculably ancient being, and that as long as anyone can remember he has been sole master of his coven, the Sutured Helix. Though his coven once held a position of some prominence in the twisted dens of Commorragh, Drecarus grew weary of the bickering of Archons and even fellow Haemonculi, and so he lead his coven into the webway that they might focus on their twisted work.
+
+During its aeons of sojourning, The Sutured Helix ran afoul of a group of Rak’Gol marauders while travelling the Koronus Expanse. Their damaged vessel was saved by the raiding fleet of Zaergarn Kul. Eager to have a Haemonculi Coven on the Nexus of Shadows, Zaergarn offered the crippled vessel an offer it could not refuse, and Drecarus grudgingly assented to become Zaergarn’s ally and advisor. Over time, Zaergarn trusted Drecarus with more and more of his rule, and the Haemonculus’ power over the Nexus of Shadows grew. Drecarus worked to accelerate the war between the two Archons, and it was he who provided Salaine Morn with the means to acquire the Mandrake who slew Zaergarn. When the dust settled, the Haemonculus was victorious. With Salaine banished and Zaergarn’s spirit trapped inside The Soul Reaver, Drecarus is now master of the Nexus of Shadows, and rules through subtle manipulation of Zaergarn’s Kabal of the Splintered Talon, which does not even yet suspect its true lord’s death.
 
 _Source: RT The Soul Reaver, p. 121_

@@ -2,8 +2,8 @@
 title: Using Traits
 slug: using-traits
 type: rules
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw, bc, ow, dh2]
 tags: [rules, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -49,7 +49,9 @@ _Source: OW Core Rulebook, p. 155_
 
 ### Traits (DH2)
 
-Life exists in many forms across the galaxy. The Imperium views all of these entities through the lens of the holy form of man; any outside this blessed norm are greeted with suspicion and hostility, especially if they dare claim sentience or superiority to Mankind. Many of these beings have integral abilities that are completely foreign to man, or even natural life as the Magi Biologis of the Adeptus Mechanicus classifies it. For the purposes of Dark Heresy, these abilities are quantified as traits. While a person can learn an additional skill or talent through training and experience, traits cannot be learned. They are instead a consequence of one’s existence. In some cases they might be an inherent feature of an improbable anatomy, the curse of foul mutation, a naturally occurring result of native evolution, or even the product of a Warp-tainted existence.
+Life exists in many forms across the galaxy. The Imperium views all of these entities through the lens of the holy form of man; any outside this blessed norm are greeted with suspicion and hostility, especially if they dare claim sentience or superiority to Mankind. Many of these beings have integral abilities that are completely foreign to man, or even natural life as the Magi Biologis of the Adeptus Mechanicus classifies it. For the purposes of Dark Heresy, these abilities are quantified as traits.
+
+While a person can learn an additional skill or talent through training and experience, traits cannot be learned. They are instead a consequence of one’s existence. In some cases they might be an inherent feature of an improbable anatomy, the curse of foul mutation, a naturally occurring result of native evolution, or even the product of a Warp-tainted existence.
 
 ### Acquiring Traits (DH2)
 

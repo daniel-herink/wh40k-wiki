@@ -3,7 +3,7 @@ title: "Promise of Sedition"
 slug: promise-of-sedition
 type: starship
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Dating back to the early 33rd Millennium, the Promise of Sedition was once a proud part of the Imperial Navy, bearing the name Cypra Vincere. After four centuries of exemplary service to the Imperium, it was lost in the Warp on a routine patrol towards the Cadian Gate, inexplicably given that its escorts survived the voyage intact and without incident. In the 36th Millennium, a vessel superficially matching the description and broadcast codes of Cypra Vincere was sighted following the unexpected rebellion of the Haves-15 Agri-worlds, aiding in the resistance against Navy forces. It was re-designated in Imperial Navy records as the traitor vessel Promise of Sedition, and several Battlefleets hunted the ship for many long centuries before it vanished again near the Gothic Sector, only to reappear in the Koronus Expanse many years later. Sebastian identified the ship in 211.M41, when it attacked colonist transports descending upon Lucin’s Breath; Winterscale’s fleet drove the tainted cruiser away, but not before the transports had been raided for prisoners. Since then, it has been sighted several times, sometimes raiding for slaves or resources, while at other times it has simply disengaged from the fighting, the warp-spawned storm clouds left in its wake making it difficult for any to pursue.
+Dating back to the early 33rd Millennium, the Promise of Sedition was once a proud part of the Imperial Navy, bearing the name Cypra Vincere. After four centuries of exemplary service to the Imperium, it was lost in the Warp on a routine patrol towards the Cadian Gate, inexplicably given that its escorts survived the voyage intact and without incident. In the 36th Millennium, a vessel superficially matching the description and broadcast codes of Cypra Vincere was sighted following the unexpected rebellion of the Haves-15 Agri-worlds, aiding in the resistance against Navy forces.
+
+It was re-designated in Imperial Navy records as the traitor vessel Promise of Sedition, and several Battlefleets hunted the ship for many long centuries before it vanished again near the Gothic Sector, only to reappear in the Koronus Expanse many years later. Sebastian identified the ship in 211.M41, when it attacked colonist transports descending upon Lucin’s Breath; Winterscale’s fleet drove the tainted cruiser away, but not before the transports had been raided for prisoners. Since then, it has been sighted several times, sometimes raiding for slaves or resources, while at other times it has simply disengaged from the fighting, the warp-spawned storm clouds left in its wake making it difficult for any to pursue.
 
 ## Essential Components
 

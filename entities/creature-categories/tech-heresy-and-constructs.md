@@ -3,7 +3,7 @@ title: "Tech-heresy and constructs"
 slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
@@ -101,11 +101,15 @@ Silent in the Calixian extent are worlds from which the Omnissiah has withdrawn 
 
 –Warrus the Secondmost, Indexus Astrae Calixis
 
-In the Imperium, technology is the province of the Techpriests of Mars, servants of the Omnissiah. Certain avenues of research, innovation, and development lie outside the strictures of the Omnissiah’s creed, and thus are labeled techheresy. Most Xenos tech and even some advancements from the Dark Age of Technology are considered forbidden by the Tech-priests, and any who dabble in such blasphemous experiments are hunted with righteous fury. Nevertheless, there exist some who continue these heretical practices and unleash terrors or mistakes to ravage the worlds of Man. In the Calixis Sector, the Tech-priests of Mars and the Inquisition often confront such renegades and their tools, many of which are described in this chapter.
+In the Imperium, technology is the province of the Techpriests of Mars, servants of the Omnissiah. Certain avenues of research, innovation, and development lie outside the strictures of the Omnissiah’s creed, and thus are labeled techheresy. Most Xenos tech and even some advancements from the Dark Age of Technology are considered forbidden by the Tech-priests, and any who dabble in such blasphemous experiments are hunted with righteous fury.
+
+Nevertheless, there exist some who continue these heretical practices and unleash terrors or mistakes to ravage the worlds of Man. In the Calixis Sector, the Tech-priests of Mars and the Inquisition often confront such renegades and their tools, many of which are described in this chapter.
 
 #### Using Forbidden Science in Your Game
 
-The fruits of forbidden science and tech-heresy make for interesting villains in a Dark Heresy campaign. Sometimes, a renegade Tech-adept makes for a flawed and tragic antagonist, seeking only to advance knowledge or even the quality of life for the average Imperial citizen. Others are little more than “mad scientists,” delving into proscribed analysis simply because they can. One of the true strengths of a story that involves the creatures and personalities of this chapter is their shared common origin with those of the player characters. Many Dark Heresy groups contain a loyal Tech-priest, after all, and the same basic technologies are shared between both the protagonists and their adversaries. A particularly effective trick is to make the adversary sympathetic in some way; perhaps he is only misguided or a brilliant yet flawed genius. Playing up these elements can build a stronger story and offer many opportunities for roleplaying.
+The fruits of forbidden science and tech-heresy make for interesting villains in a Dark Heresy campaign. Sometimes, a renegade Tech-adept makes for a flawed and tragic antagonist, seeking only to advance knowledge or even the quality of life for the average Imperial citizen. Others are little more than “mad scientists,” delving into proscribed analysis simply because they can.
+
+One of the true strengths of a story that involves the creatures and personalities of this chapter is their shared common origin with those of the player characters. Many Dark Heresy groups contain a loyal Tech-priest, after all, and the same basic technologies are shared between both the protagonists and their adversaries. A particularly effective trick is to make the adversary sympathetic in some way; perhaps he is only misguided or a brilliant yet flawed genius. Playing up these elements can build a stronger story and offer many opportunities for roleplaying.
 
 _Source: DH1 Creatures Anathema, p. 16_
 

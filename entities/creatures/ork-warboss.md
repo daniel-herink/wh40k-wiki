@@ -3,7 +3,7 @@ title: "Ork Warboss"
 slug: ork-warboss
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, dw, ow]
 tags: [creature, orks, line-rt, line-dw, line-ow]
 sources:
@@ -63,7 +63,9 @@ _Source: RT Hostile Acquisitions, p. 126_
 
 ### Description
 
-The Ork Warboss is a formidable villain using the column of the Nemesis Path that starts with Despot and ends with The Brute. His Despotic origins grant the Warboss skills such as Command and Intimidate as well as talents like Air of Authority. Motivated by Slaughter and threatening the Explorer’s Wellbeing, he has the Frenzy, Battle Rage, Crushing Blow, Furious Assault, and (several) Weapon Training talents. Many talents designed to make the Warboss seem indomitable and fearsome such as Hardy, True Grit, and Iron Jaw complete his status as a Warrior Without Peer. Though mainly developed for his superior combat skills, he has some social ability with regards to command and intimidation and fun roleplaying bits like his trophies and Ork Speak.
+The Ork Warboss is a formidable villain using the column of the Nemesis Path that starts with Despot and ends with The Brute. His Despotic origins grant the Warboss skills such as Command and Intimidate as well as talents like Air of Authority. Motivated by Slaughter and threatening the Explorer’s Wellbeing, he has the Frenzy, Battle Rage, Crushing Blow, Furious Assault, and (several) Weapon Training talents.
+
+Many talents designed to make the Warboss seem indomitable and fearsome such as Hardy, True Grit, and Iron Jaw complete his status as a Warrior Without Peer. Though mainly developed for his superior combat skills, he has some social ability with regards to command and intimidation and fun roleplaying bits like his trophies and Ork Speak.
 
 _Source: RT Hostile Acquisitions, p. 126_
 
@@ -100,7 +102,9 @@ _Source: DW Mark of the Xenos, p. 64_
 
 ### Description
 
-A large and aggressive Ork Chieftain, a Warboss has proven himself as a leader of a warband. As such, the Warboss gets the pick of any wargear and loot the warband accumulates, and gathers the best Ork fighters from the warband as his bodyguard. Warbosses often have their own entourage of Squigs, Gretchin, or other slave creatures. A Warboss is often decorated with huge horns on his helmet, a crude banner affixed to his back or carried by a Grot, or a massive iron jaw bolted onto his skull. He keeps the other Orks in line with the force of his domineering personality and a brutal beating from time to time. At times a Warboss’ authority may be challenged by his rivals. The outcome of such struggles for power can be resolved in a number of ways. Some Orks prefer low kunnin’ (such as assassination or ambush), whilst others will engage in some ritual duel. Among the Orks in the Jericho Reach, the second option is much preferred, and every Ork settlement in the reach possesses a fighting pit for such challenges to be fought. In fact, many of these pit fights are used as a crude form of judicial system, with the outcome of the fight resolving any kind of dispute over loot or position.
+A large and aggressive Ork Chieftain, a Warboss has proven himself as a leader of a warband. As such, the Warboss gets the pick of any wargear and loot the warband accumulates, and gathers the best Ork fighters from the warband as his bodyguard. Warbosses often have their own entourage of Squigs, Gretchin, or other slave creatures. A Warboss is often decorated with huge horns on his helmet, a crude banner affixed to his back or carried by a Grot, or a massive iron jaw bolted onto his skull. He keeps the other Orks in line with the force of his domineering personality and a brutal beating from time to time.
+
+At times a Warboss’ authority may be challenged by his rivals. The outcome of such struggles for power can be resolved in a number of ways. Some Orks prefer low kunnin’ (such as assassination or ambush), whilst others will engage in some ritual duel. Among the Orks in the Jericho Reach, the second option is much preferred, and every Ork settlement in the reach possesses a fighting pit for such challenges to be fought. In fact, many of these pit fights are used as a crude form of judicial system, with the outcome of the fight resolving any kind of dispute over loot or position.
 
 #### More Ork Information
 

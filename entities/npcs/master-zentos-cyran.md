@@ -3,7 +3,7 @@ title: "Master Zentos Cyran"
 slug: master-zentos-cyran
 type: npc
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -52,7 +52,9 @@ _Source: DH1 Disciples of the Dark Gods, p. 144_
 
 ### the Horned Darkness
 
-To all that know him, Zentos Cyran is a wealthy and successful guild advocate who operates on behalf of numerous independent commodity traders and gelt-speculators in the commercia markets of Scintilla. A lean and austere figure in his middle years with a shaven head and piercing grey eyes, he is well respected and considered to be highly connected and skilled at his trade. He makes his home in the most exclusive mercantile district of Ambulon, where he conducts most of his business. Unbeknownst to the wider world, however, Cyran is a Servant of the Horned Darkness, and part of a ruling cabal that seeks to rebuild the cult on Scintilla to its former glory. With a mind as cold and vicious as a steel-sprung trap, Cyran’s particular gift is for intelligence gathering, bribery, and blackmail. Additionally, he sidelines as both a connection with Ambulon’s criminal underworld and as a trouble shooter for the cult, although he rarely dirties his own hands with murder. He is ably assisted (and watched) by a daemonic familiar he knows as Malessence, granted to him by Balphomael when he sold his soul.
+To all that know him, Zentos Cyran is a wealthy and successful guild advocate who operates on behalf of numerous independent commodity traders and gelt-speculators in the commercia markets of Scintilla. A lean and austere figure in his middle years with a shaven head and piercing grey eyes, he is well respected and considered to be highly connected and skilled at his trade. He makes his home in the most exclusive mercantile district of Ambulon, where he conducts most of his business. Unbeknownst to the wider world, however, Cyran is a Servant of the Horned Darkness, and part of a ruling cabal that seeks to rebuild the cult on Scintilla to its former glory.
+
+With a mind as cold and vicious as a steel-sprung trap, Cyran’s particular gift is for intelligence gathering, bribery, and blackmail. Additionally, he sidelines as both a connection with Ambulon’s criminal underworld and as a trouble shooter for the cult, although he rarely dirties his own hands with murder. He is ably assisted (and watched) by a daemonic familiar he knows as Malessence, granted to him by Balphomael when he sold his soul.
 
 “In the shedding of blood do we find our salvation. The crimson river points the way. Savor each red ribbon, for it is that essence that sustains us.”
 

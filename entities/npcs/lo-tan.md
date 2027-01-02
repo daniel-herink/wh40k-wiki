@@ -3,7 +3,7 @@ title: "Lo-tan"
 slug: lo-tan
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, inquisition, line-dh1]
 sources:
@@ -52,7 +52,9 @@ Lo-tan is a product of the Templar Calix of the Scholastia Psykana and is a warr
 
 ### Force Weapons
 
-Made from the rarest materials and interlaced with psy-reactive and channelling circuitry, force weapons are capable of channelling the mental power and aggression of a psyker. Unless wielded by a psyker, force weapons simply count as a [Good Craftsmanship](../qualities/craftsmanship.md) Mono variant of their standard primitive weapon type. However, in the hands of a wielder with a Psy Rating, the weapons are much more. For every point of Psy Rating the wielder has, the force weapon’s Damage and Penetration increases by +1 (these bonuses are already added into Lo-tan’s stats). In addition to normal damage, whenver a psyker damages an opponent with a force weapon, he may, as a Free Action, channel psychic will into the blade. Treat this effect as a power with Threshold 6. On a success, the wielder and the victim make Opposed Willpower Tests; if the attacker wins, the victim suffers an additional 1d10 points of Energy Damage ignoring armour and Toughness Bonus, plus an additional 1d10 for each degree of success.
+Made from the rarest materials and interlaced with psy-reactive and channelling circuitry, force weapons are capable of channelling the mental power and aggression of a psyker. Unless wielded by a psyker, force weapons simply count as a [Good Craftsmanship](../qualities/craftsmanship.md) Mono variant of their standard primitive weapon type. However, in the hands of a wielder with a Psy Rating, the weapons are much more. For every point of Psy Rating the wielder has, the force weapon’s Damage and Penetration increases by +1 (these bonuses are already added into Lo-tan’s stats).
+
+In addition to normal damage, whenver a psyker damages an opponent with a force weapon, he may, as a Free Action, channel psychic will into the blade. Treat this effect as a power with Threshold 6. On a success, the wielder and the victim make Opposed Willpower Tests; if the attacker wins, the victim suffers an additional 1d10 points of Energy Damage ignoring armour and Toughness Bonus, plus an additional 1d10 for each degree of success.
 
 ### Labyrinth Conditioning
 

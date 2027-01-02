@@ -3,7 +3,7 @@ title: "Advancement (DH2)"
 slug: advancement-dh2
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [rules, character-creation, line-dh2]
 sources:
@@ -20,7 +20,11 @@ sources:
 
 ## Aptitudes
 
-Those who serve an Inquisitor in the defence of Mankind come from a wide range of planets, organisations, and mental outlooks. This means each Acolyte typically can pick up some areas of expertise more easily than others, or might struggle to achieve what another Acolyte seems to intuitively understand. Dark Heresy uses these various propensities as aptitudes during character creation. These represent tasks or abilities for which a character has a natural affinity, and can learn with greater ease than others. Characteristic, skill, and talent advances in the game have aptitudes linked to them, usually two (though especially rare abilities might have only one). Those advances sharing a character’s aptitudes are easier for that character to learn, and thus cost fewer experience points to purchase. If a character shares one aptitude with an advance, he gains a small discount to purchasing it, and if he shares two aptitudes with the advance he gains a large discount. Players can still purchase advances for which they have no shared aptitudes, but these are typically very expensive. Note that if during creation a character gains the same aptitude from different sources, he does not gain it twice. He instead chooses and gains a Characteristic-based aptitude that he does not already have.
+Those who serve an Inquisitor in the defence of Mankind come from a wide range of planets, organisations, and mental outlooks. This means each Acolyte typically can pick up some areas of expertise more easily than others, or might struggle to achieve what another Acolyte seems to intuitively understand.
+
+Dark Heresy uses these various propensities as aptitudes during character creation. These represent tasks or abilities for which a character has a natural affinity, and can learn with greater ease than others. Characteristic, skill, and talent advances in the game have aptitudes linked to them, usually two (though especially rare abilities might have only one). Those advances sharing a character’s aptitudes are easier for that character to learn, and thus cost fewer experience points to purchase. If a character shares one aptitude with an advance, he gains a small discount to purchasing it, and if he shares two aptitudes with the advance he gains a large discount. Players can still purchase advances for which they have no shared aptitudes, but these are typically very expensive.
+
+Note that if during creation a character gains the same aptitude from different sources, he does not gain it twice. He instead chooses and gains a Characteristic-based aptitude that he does not already have.
 
 **General:** Those skills and talents with the General aptitude represent advances that are simple to learn, regardless of the background or aptitude of the character gaining them. To represent this, all characters in Dark Heresy have the General aptitude.
 
@@ -70,7 +74,11 @@ A characteristic advance represents a natural improvement to a character’s bod
 - **Proficient:** Active, focused effort upon improving the character’s prowess.
 - **Expert:** The limit of a character’s natural abilities
 
-As players set about increasing their characters’ characteristics, they must progress through each of the progression levels in turn. This begins with Simple and ends at Expert, using the prices in Table 2–2: Characteristic Advances above. As shown in Table 2–2: Characteristic Advances, if the character has one matching aptitude, then the first +5 to his characteristic costs 250 xp; the next +5 advancement (the Intermediate progression level) costs 500 xp, and so on. Table 2–3: Characteristic Aptitudes lists the nine characteristics that players can actively seek to improve through spending experience, and the aptitudes associated with each. Advancing Agility, for example, has the Agility and Finesse aptitudes linked with it. The costs for characteristic advances are cumulative. For instance, a player could not simply pay 500 xp for a +10 increase for a characteristic he has one aptitude matched with. Instead, the player is required to buy the Simple advance for 250 xp first, and then pay the 500 xp for the Intermediate advance.
+As players set about increasing their characters’ characteristics, they must progress through each of the progression levels in turn. This begins with Simple and ends at Expert, using the prices in Table 2–2: Characteristic Advances above.
+
+As shown in Table 2–2: Characteristic Advances, if the character has one matching aptitude, then the first +5 to his characteristic costs 250 xp; the next +5 advancement (the Intermediate progression level) costs 500 xp, and so on. Table 2–3: Characteristic Aptitudes lists the nine characteristics that players can actively seek to improve through spending experience, and the aptitudes associated with each. Advancing Agility, for example, has the Agility and Finesse aptitudes linked with it.
+
+The costs for characteristic advances are cumulative. For instance, a player could not simply pay 500 xp for a +10 increase for a characteristic he has one aptitude matched with. Instead, the player is required to buy the Simple advance for 250 xp first, and then pay the 500 xp for the Intermediate advance.
 
 **Table 2–2: Characteristic Advances**
 
@@ -105,7 +113,9 @@ Player Characters learn new skills or improve existing skills by selecting skill
 - **Experienced (rank 3):** The character receives a +20 bonus on all skill tests when using this skill. This bonus replaces the bonus for being Trained.
 - **Veteran (rank 4):** The character receives a +30 bonus to all skill tests when using this skill. This bonus replaces the bonus for being Experienced in this skill.
 
-When improving a skill, a character must progress through each of the levels in turn, starting with Known and ending with Veteran. So, for example, players cannot choose to pay for the Trained skill advance for their character without first purchasing the Known skill advance. Note that characters might have received the Known or Trained skill advance already through character creation. Table 2–4: Skill Advances below indicates the price of skill advances, based on both the progression level and number of matching aptitudes. Table 2–5: Skill Aptitudes on page 81 lists the skills in Dark Heresy, along with the aptitudes linked to each. Refer to Chapter III: Skills for more information on selecting skills and skill descriptions.
+When improving a skill, a character must progress through each of the levels in turn, starting with Known and ending with Veteran. So, for example, players cannot choose to pay for the Trained skill advance for their character without first purchasing the Known skill advance. Note that characters might have received the Known or Trained skill advance already through character creation. Table 2–4: Skill Advances below indicates the price of skill advances, based on both the progression level and number of matching aptitudes.
+
+Table 2–5: Skill Aptitudes on page 81 lists the skills in Dark Heresy, along with the aptitudes linked to each. Refer to Chapter III: Skills for more information on selecting skills and skill descriptions.
 
 **Table 2–4: Skill Advances**
 
@@ -166,7 +176,9 @@ _Source: DH2 Errata and FAQ v1.2, p. 2_
 
 ## Talent Purchases
 
-Talents are enhancements that permit a character to use his natural abilities in new fashions. These can provide a situational bonus to the use of a skill or characteristic, or provide specific and unusual ways for a character to take advantage of his equipment. See Chapter IV: Talents and Traits for detailed descriptions of the many talents available in the Dark Heresy Core Rulebook. As with characteristics and skills, talents have aptitudes associated with them (usually two, but some might have only one), and are discounted based on how many a character shares. Talents are also divided into three tiers, representing their relative power levels and the amount of xp needed to purchase them.
+Talents are enhancements that permit a character to use his natural abilities in new fashions. These can provide a situational bonus to the use of a skill or characteristic, or provide specific and unusual ways for a character to take advantage of his equipment. See Chapter IV: Talents and Traits for detailed descriptions of the many talents available in the Dark Heresy Core Rulebook.
+
+As with characteristics and skills, talents have aptitudes associated with them (usually two, but some might have only one), and are discounted based on how many a character shares. Talents are also divided into three tiers, representing their relative power levels and the amount of xp needed to purchase them.
 
 Talents also often have prerequisites that must be met before they can be purchased, no matter what tier they belong to. For this reason, players in Dark Heresy can find themselves needing to purchase lower tier talents before they can purchase the talent that they want. See Table 2–6: Talent Advances for information on the experience cost of talents.
 
@@ -184,13 +196,17 @@ Some talents are designated Specialist talents. These talents can be selected mo
 
 ### Taking Talents Multiple Times
 
-Some talents can be taken multiple times, which is noted in the talent’s description. There are only a few of these talents; the most prominent is Sound Constitution, which increases a Player Character’s wounds each time it is taken. When taking these talents multiple times, the player simply pays the experience cost each time. It should be noted, however, that some talents that can be taken multiple times have a hard limit, indicating the maximum number of times they can be purchased.
+Some talents can be taken multiple times, which is noted in the talent’s description. There are only a few of these talents; the most prominent is Sound Constitution, which increases a Player Character’s wounds each time it is taken. When taking these talents multiple times, the player simply pays the experience cost each time.
+
+It should be noted, however, that some talents that can be taken multiple times have a hard limit, indicating the maximum number of times they can be purchased.
 
 _Source: DH2 Core Rulebook, p. 82_
 
 ## Elite Advances
 
-Elite advances are specialised advances that set a character apart significantly. Many elite advances can only be acquired under special circumstances, and those that can be obtained through play represent large, fundamental changes to a character. To obtain an elite advance, a character must have the permission of the GM, meet all of the prerequisites, and spend the specified amount of experience. For more information on this, see elite advances on page 86.
+Elite advances are specialised advances that set a character apart significantly. Many elite advances can only be acquired under special circumstances, and those that can be obtained through play represent large, fundamental changes to a character.
+
+To obtain an elite advance, a character must have the permission of the GM, meet all of the prerequisites, and spend the specified amount of experience. For more information on this, see elite advances on page 86.
 
 **Note:** The full rules are under [Elite Advances](../elite-advances/elite-advances.md).
 

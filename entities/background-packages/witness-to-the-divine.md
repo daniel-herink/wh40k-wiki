@@ -3,7 +3,7 @@ title: "Witness to the Divine"
 slug: witness-to-the-divine
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -35,6 +35,18 @@ There are countless professions of faith throughout the Imperium on a daily basi
 
 ## Background
 
-It is no secret that the Ecclesiarchy is a vast, bloated, worldly, and corrupt organisation. Uncounted billions are exploited every day in the name of the God-Emperor. Naïve pilgrims hand over their life savings on one way trips that are destined to end on the bone-deserts of Sentinel. Venal pardoners exploit the uneducated with honeyed promises of redemption for trivial sins through the payment of indulgences. Poor masons neglect their families to carve divine images to adorn the palaces of wealthy Cardinals. And yet, time and time again, rare individuals have arisen who somehow prove that there is something wondrous behind the Imperial faith. When the faithful feel at their lowest, persecuted by foul heretics or enslaved by malign xenos, saints inevitably manifest, speaking the words of the Emperor himself, performing miracles and shining with a profound inner faith and you have seen it first hand. There is often no logical explanation for the abilities and actions of these incredibly rare individuals. Proof can never be found of what gives them the grace to achieve such miracles, and so it should be, for proof denies faith. Their achievements are seized upon by true believers as evidence of the divine will and design of the Emperor, debated and pored over for centuries after their deaths. You have seen a miracle so awe inspiring that it has distilled your faith in the Imperial Creed to a singular powerful internal truth. No matter what you see the rest of your life you know that the God-Emperor’s power is without question or imperfection. Such sanctity often begins with a small kernel of true faith. In these last days, few indeed are those who retain this, though many pay lip service to it. There is something about you that is…different from the mass of humanity. In some way, you have truly connected with or witnessed the divine. Perhaps you were present during some great battle, and saw a true hero of the Imperium, shining with the Emperor’s light, smiting foes asunder in their dozens whilst braving withering fire. Perhaps you were present when an Imperial Saint led a rag tag army of scum and vermin to incredible victory against impossible odds. Or perhaps you witnessed some quieter miracle, the deathpyre conversion of a notorious heretic or the saving of an Imperial ship lost in the warp through the power of prayer. Whatever the source of your newfound faith, it is profound and deep, and reaches forever more to the very core of your being.
+It is no secret that the Ecclesiarchy is a vast, bloated, worldly, and corrupt organisation. Uncounted billions are exploited every day in the name of the God-Emperor. Naïve pilgrims hand over their life savings on one way trips that are destined to end on the bone-deserts of Sentinel. Venal pardoners exploit the uneducated with honeyed promises of redemption for trivial sins through the payment of indulgences. Poor masons neglect their families to carve divine images to adorn the palaces of wealthy Cardinals.
+
+And yet, time and time again, rare individuals have arisen who somehow prove that there is something wondrous behind the Imperial faith. When the faithful feel at their lowest, persecuted by foul heretics or enslaved by malign xenos, saints inevitably manifest, speaking the words of the Emperor himself, performing miracles and shining with a profound inner faith and you have seen it first hand.
+
+There is often no logical explanation for the abilities and actions of these incredibly rare individuals. Proof can never be found of what gives them the grace to achieve such miracles, and so it should be, for proof denies faith. Their achievements are seized upon by true believers as evidence of the divine will and design of the Emperor, debated and pored over for centuries after their deaths.
+
+You have seen a miracle so awe inspiring that it has distilled your faith in the Imperial Creed to a singular powerful internal truth. No matter what you see the rest of your life you know that the God-Emperor’s power is without question or imperfection.
+
+Such sanctity often begins with a small kernel of true faith. In these last days, few indeed are those who retain this, though many pay lip service to it. There is something about you that is…different from the mass of humanity. In some way, you have truly connected with or witnessed the divine.
+
+Perhaps you were present during some great battle, and saw a true hero of the Imperium, shining with the Emperor’s light, smiting foes asunder in their dozens whilst braving withering fire. Perhaps you were present when an Imperial Saint led a rag tag army of scum and vermin to incredible victory against impossible odds. Or perhaps you witnessed some quieter miracle, the deathpyre conversion of a notorious heretic or the saving of an Imperial ship lost in the warp through the power of prayer.
+
+Whatever the source of your newfound faith, it is profound and deep, and reaches forever more to the very core of your being.
 
 _Source: DH1 Blood of Martyrs, p. 59_

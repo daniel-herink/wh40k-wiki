@@ -3,7 +3,7 @@ title: "Athletics"
 slug: athletics-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -92,7 +92,9 @@ _Source: OW Core Rulebook, p. 117–118_
 
 ## Dark Heresy (2nd ed.)
 
-Acolytes are often dependent upon their physical abilities, particularly when situations become violent. Athletics measures a character’s ability to run long distances without tiring, climb sheer surfaces, and lift heavy loads. It also allows a character to push himself to greater levels of endurance and shrug off the effects of fatigue when running, swimming, or climbing. A character’s background might dispose him more towards certain types of athletics. A GM can keep this in mind when determining the difficulty of a test. For example, a character from a desert world or could be required to make more difficult Athletics tests to swim across a river than an Acolyte who grew up on an aquatic agri-world would.
+Acolytes are often dependent upon their physical abilities, particularly when situations become violent. Athletics measures a character’s ability to run long distances without tiring, climb sheer surfaces, and lift heavy loads. It also allows a character to push himself to greater levels of endurance and shrug off the effects of fatigue when running, swimming, or climbing.
+
+A character’s background might dispose him more towards certain types of athletics. A GM can keep this in mind when determining the difficulty of a test. For example, a character from a desert world or could be required to make more difficult Athletics tests to swim across a river than an Acolyte who grew up on an aquatic agri-world would.
 
 The GM can call on a player to use the Athletics skill when:
 

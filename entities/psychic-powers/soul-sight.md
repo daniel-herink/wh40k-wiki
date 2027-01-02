@@ -3,7 +3,7 @@ title: "Soul Sight"
 slug: soul-sight
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, divination, line-dh1, line-rt]
 sources:
@@ -48,7 +48,9 @@ _Source: DH1 Core Rulebook, p. 174_
 
 ### Rogue Trader
 
-As a Full Action, you may Test Psyniscience to read the aura of an individual within your line of sight. If your target is aware that you are using this power, he may attempt to resist by making this an Opposed Skill Test, pitting your [Psyniscience](../skills/psyniscience-skill.md) skill against his Willpower. You gain a bonus to this Test equal to +5 times the Technique’s Psy Rating. Targets with a Dark Pact are always aware of attempts to read their aura, and impose a -30 penalty to Psyniscience Tests to do so as per the Mask of Seeming. Each degree of success on the Psyniscience Test determines how much information you garner:
+As a Full Action, you may Test Psyniscience to read the aura of an individual within your line of sight. If your target is aware that you are using this power, he may attempt to resist by making this an Opposed Skill Test, pitting your [Psyniscience](../skills/psyniscience-skill.md) skill against his Willpower.
+
+You gain a bonus to this Test equal to +5 times the Technique’s Psy Rating. Targets with a Dark Pact are always aware of attempts to read their aura, and impose a -30 penalty to [Psyniscience](../skills/psyniscience-skill.md) Tests to do so as per the Mask of Seeming. Each degree of success on the Psyniscience Test determines how much information you garner:
 
 Basic Success, Hue: Detect the three strongest emotions the target is currently experiencing, race, and if they have any Psychic Discipline Powers. You also gain a general impression of the target’s mental and physical health (though not a precisely quantified value). You may also tell whether the target is an Untouchable or Null.
 

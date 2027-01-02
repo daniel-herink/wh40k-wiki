@@ -3,7 +3,7 @@ title: "Ulthyr Ellarion"
 slug: ulthyr-ellarion
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, eldar, line-dh1]
 sources:
@@ -49,7 +49,11 @@ _Source: DH1 Creatures Anathema, p. 83_
 
 ## Description
 
-The enigmatic Eldar are rarely seen in the Calixis Sector— these aliens seem to shun the region, though relics and ruins of their civilisation have been discovered on a handful of Calixian worlds. Among the few Eldar who traverse the sector, none are as infamous as the corsair lord Ulthyr Ellarion. Some say he remains in order to recover a special soulstone, precious to him for some personal reason. Others claim that he revels in the thrill of the hunt, and finds Mankind to be most excellent sport. Battlefleet Calixis has pursued Ellarion’s elusive ship throughout the Drusus Marches for over four centuries. Though he has been brought to battle more than once, the Eldar and his vessel have either triumphed or disengaged in every encounter. Merchant vessels, however, have had even worse luck—over a thousand shipments have been raided by Ellarion’s piratical crew. A figure of some myth and legend, Ulthyr Ellarion keeps no counsel but his own, striking when and where he wishes with seemingly no regard for the Imperial Navy’s orbital defences or patrols. More than a few Inquisitors of the Ordo Xenos have lost their lives or vanished into the depths of space attempting to confront this alien marauder and end his predations once and for all. A handful of dedicated Radicals, however, seek Ellarion more to learn from him than to slay him, for he has shown he can be bargained with on a number of previous occasions.
+The enigmatic Eldar are rarely seen in the Calixis Sector— these aliens seem to shun the region, though relics and ruins of their civilisation have been discovered on a handful of Calixian worlds. Among the few Eldar who traverse the sector, none are as infamous as the corsair lord Ulthyr Ellarion. Some say he remains in order to recover a special soulstone, precious to him for some personal reason. Others claim that he revels in the thrill of the hunt, and finds Mankind to be most excellent sport.
+
+Battlefleet Calixis has pursued Ellarion’s elusive ship throughout the Drusus Marches for over four centuries. Though he has been brought to battle more than once, the Eldar and his vessel have either triumphed or disengaged in every encounter. Merchant vessels, however, have had even worse luck—over a thousand shipments have been raided by Ellarion’s piratical crew. A figure of some myth and legend, Ulthyr Ellarion keeps no counsel but his own, striking when and where he wishes with seemingly no regard for the Imperial Navy’s orbital defences or patrols.
+
+More than a few Inquisitors of the Ordo Xenos have lost their lives or vanished into the depths of space attempting to confront this alien marauder and end his predations once and for all. A handful of dedicated Radicals, however, seek Ellarion more to learn from him than to slay him, for he has shown he can be bargained with on a number of previous occasions.
 
 ### Adventure Seed
 
@@ -59,7 +63,13 @@ The Acolytes are ordered to voyage on board a merchant ship serving as “bait.�
 
 I prevailed upon Captain Leomyr of the Battlefleet Calixis to assist me with the completion of this tome. Prior to his disappearance at Sheol VII, the Captain provided much assistance with my work throughout the sector. It pains me that there is no better memorial to the Captain’s gallantry than this, an acrimonious piece of our irregular correspondence. I pray that his soul walks in the Emperor’s light, but I suspect that Leomyr may yet play a role in the dark days ahead.
 
-[[The following is an extract from Legends of Iocanthos, translated by Lexographer Matrin.]] [[Some terms in the Ashleen language proved impossible to translate into Low Gothic.]] Six by six has the cor’narr passed in the sky, but the Ashleen remember. The Feast of All Battles had come its turn again, and the warriors celebrated our great victory over the outlanders. Our fires were built high to honour the sky–people, and the Death Singer stood ready to perform the irr’attar. Before the Feast could begin, strangers arrived from nowhere, carried by spirits past the sharp eyes of Ashleen warders at the gates. These strangers were fair of skin, with wicked eyes, pointed ears, and laughter like the tolling of bells. The strangers introduced their leader, the great Ulthyr, and named themselves the Eldar. We made them our guests and included them in our revels, and in return, the Ulthyr’s people performed great feats of witchery and skill. We shared our meat and drink, while the Death Singers told the tale of Ashleen courage. Many grox were butchered, and the revel went on well past the moon’s zenith. Our guests were truly tireless, dancing as lithe as serpents in the shadows of the great fire. Sleep claimed me, but in my dreams I saw the Ulthyr, madness in his visage, his blade weaving ribbons of red. When I awoke, all was silent. The revel done, there should have been sleeping warriors and Ashleen maidens greeting the new day. Only silence greeted my frantic calls for my clan–mates. The Death Singer’s hut was empty, her rune–staff vanished. The Ashleen of the rthandr were gone, erased as if they had never been. I mourned for my people, stolen away by the Ulthyr to a place where the revels need never end.
+[[The following is an extract from Legends of Iocanthos, translated by Lexographer Matrin.]] [[Some terms in the Ashleen language proved impossible to translate into Low Gothic.]] Six by six has the cor’narr passed in the sky, but the Ashleen remember. The Feast of All Battles had come its turn again, and the warriors celebrated our great victory over the outlanders. Our fires were built high to honour the sky–people, and the Death Singer stood ready to perform the irr’attar.
+
+Before the Feast could begin, strangers arrived from nowhere, carried by spirits past the sharp eyes of Ashleen warders at the gates. These strangers were fair of skin, with wicked eyes, pointed ears, and laughter like the tolling of bells. The strangers introduced their leader, the great Ulthyr, and named themselves the Eldar. We made them our guests and included them in our revels, and in return, the Ulthyr’s people performed great feats of witchery and skill.
+
+We shared our meat and drink, while the Death Singers told the tale of Ashleen courage. Many grox were butchered, and the revel went on well past the moon’s zenith. Our guests were truly tireless, dancing as lithe as serpents in the shadows of the great fire. Sleep claimed me, but in my dreams I saw the Ulthyr, madness in his visage, his blade weaving ribbons of red.
+
+When I awoke, all was silent. The revel done, there should have been sleeping warriors and Ashleen maidens greeting the new day. Only silence greeted my frantic calls for my clan–mates. The Death Singer’s hut was empty, her rune–staff vanished. The Ashleen of the rthandr were gone, erased as if they had never been. I mourned for my people, stolen away by the Ulthyr to a place where the revels need never end.
 
 ### Note printed on p. 84
 

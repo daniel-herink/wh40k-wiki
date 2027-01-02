@@ -3,7 +3,7 @@ title: "Building Encounters"
 slug: building-encounters
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2, dh2]
 tags: [rules, campaigns, gm, line-dh2, line-dh2]
 sources:
@@ -45,7 +45,9 @@ Each combat encounter should feel like a unique experience that challenges the P
 
 ### Encounter Levels
 
-Just as a Player Character’s spent experience reflects his growth and power, a combat encounter has a level that indicates its difficulty and danger to the players. When a GM starts building an encounter, he calculates the encounter level according to the strength of the Acolytes. He then uses that number to determine the threat threshold, which recommends the number and power of enemy NPCs to provide the optimal challenge to his players. To determine an encounter level, average the spent experience of all the PCs (adding together their aggregate spent xp and dividing by the total number of PCs in the warband). This usually offers the best balance between challenge and difficulty. However, it is recommended that the GM occasionally use encounters that are either one level above or below the PCs to add some variety to the game.
+Just as a Player Character’s spent experience reflects his growth and power, a combat encounter has a level that indicates its difficulty and danger to the players. When a GM starts building an encounter, he calculates the encounter level according to the strength of the Acolytes. He then uses that number to determine the threat threshold, which recommends the number and power of enemy NPCs to provide the optimal challenge to his players.
+
+To determine an encounter level, average the spent experience of all the PCs (adding together their aggregate spent xp and dividing by the total number of PCs in the warband). This usually offers the best balance between challenge and difficulty. However, it is recommended that the GM occasionally use encounters that are either one level above or below the PCs to add some variety to the game.
 
 ### Threat Threshold
 
@@ -99,11 +101,15 @@ Fighting in sterile, featureless environments can become boring, and should be a
 
 ### Group Variance
 
-Each player group is different. One warband may focus on making skilled investigators, negotiators, and thinkers, while another might be composed entirely of deadly fighters. Because of this great variance between parties, there is no sure way to tell what encounters will be a true challenge to what group. Because of this, the rules for creating encounters should act as guidelines to Game Masters, rather than hardand-fast rules. It is up the GM to observe his group and determine how strong he feels they are in combat encounters. He can then adjust the encounter rank or threat threshold based on his observations. This can change as characters grow in experience and acquire new abilities, so the GM must be constantly aware of how much he is challenging his players, and keep an entertaining balance.
+Each player group is different. One warband may focus on making skilled investigators, negotiators, and thinkers, while another might be composed entirely of deadly fighters. Because of this great variance between parties, there is no sure way to tell what encounters will be a true challenge to what group. Because of this, the rules for creating encounters should act as guidelines to Game Masters, rather than hardand-fast rules.
+
+It is up the GM to observe his group and determine how strong he feels they are in combat encounters. He can then adjust the encounter rank or threat threshold based on his observations. This can change as characters grow in experience and acquire new abilities, so the GM must be constantly aware of how much he is challenging his players, and keep an entertaining balance.
 
 ### Pacing
 
-Most characters can only take so much punishment before they are too injured or exhausted to keep fighting. The GM should carefully consider the number and difficulty of the combat encounters the PCs will face before they get a chance to rest and heal. Ideally, the PCs should feel pushed to the edge of their capabilities, challenged but not overwhelmed. Much like encounter building itself, pacing encounters throughout a session or adventure is more of an art than a science. Usually, a group of Acolytes can handle one of the following sets of encounters before needing to rest:
+Most characters can only take so much punishment before they are too injured or exhausted to keep fighting. The GM should carefully consider the number and difficulty of the combat encounters the PCs will face before they get a chance to rest and heal. Ideally, the PCs should feel pushed to the edge of their capabilities, challenged but not overwhelmed. Much like encounter building itself, pacing encounters throughout a session or adventure is more of an art than a science.
+
+Usually, a group of Acolytes can handle one of the following sets of encounters before needing to rest:
 
 - Three encounters 1 level below the warband’s average spent xp value.
 - Two encounters 1 level below the group’s average spent xp value and one encounter equal to the group’s value.

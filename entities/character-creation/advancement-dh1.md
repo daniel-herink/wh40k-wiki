@@ -3,7 +3,7 @@ title: "Advancement (DH1)"
 slug: advancement-dh1
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, character-creation, line-dh1]
 sources:

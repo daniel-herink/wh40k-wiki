@@ -3,7 +3,7 @@ title: "Psychic Phenomena and Perils of the Warp"
 slug: psychic-phenomena
 type: psychic-rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -113,7 +113,9 @@ _Source: DH1 Core Rulebook, p. 162–164_
 
 ### Psychic Phenomena (RT)
 
-When a psyker reaches deeper into the warp to power his abilities, there is always the chance of the empyrean bleeding in to our reality, a factor that is invariably destructive and damaging. Sometimes this expression of the warp is unique to the psyker, but in general, it is as unpredictable as the warp itself. Many possible effects have been noted including dramatic temperature drops, ghostly voices, feelings of unease, or the local vegetation dying all at once. In very rare instances, full scale warp breaches with the direst of consequences can occur. When a psyker uses his power at the Unfettered level or greater, he risks generating psychic phenomena. See Focus Power and Table 6–3: Psychic Strength for details.
+When a psyker reaches deeper into the warp to power his abilities, there is always the chance of the empyrean bleeding in to our reality, a factor that is invariably destructive and damaging. Sometimes this expression of the warp is unique to the psyker, but in general, it is as unpredictable as the warp itself. Many possible effects have been noted including dramatic temperature drops, ghostly voices, feelings of unease, or the local vegetation dying all at once. In very rare instances, full scale warp breaches with the direst of consequences can occur.
+
+When a psyker uses his power at the Unfettered level or greater, he risks generating psychic phenomena. See Focus Power and Table 6–3: Psychic Strength for details.
 
 ### Psychic Phenomena Table (RT)
 
@@ -179,7 +181,9 @@ _Source: RT Core Rulebook, p. 160–162_
 
 ### Perils of the Warp (DW)
 
-When a psyker reaches deeper into the Warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor that is invariably destructive and damaging. Sometimes this manifestation of the Warp is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In very rare instances, full-scale warp breaches with the direst of consequences can occur. When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the Warp. Any Unfettered Focus Power test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 6–1: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 6–2: Perils of the Warp.
+When a psyker reaches deeper into the Warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor that is invariably destructive and damaging. Sometimes this manifestation of the Warp is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In very rare instances, full-scale warp breaches with the direst of consequences can occur.
+
+When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the Warp. Any Unfettered Focus Power test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 6–1: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 6–2: Perils of the Warp.
 
 ### Psykers and the Hadex Anomaly (DW)
 
@@ -255,7 +259,9 @@ _Source: DW Core Rulebook, p. 187–189_
 
 ### Psychic Phenomena (BC)
 
-When a psyker reaches deeper into the warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor which is at the very least disturbing and disconcerting, and which may be destructive or disruptive to the very fabric of reality. Sometimes this manifestation of the warp is unique to the Psyker, but in general it is as unpredictable as the warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, full-scale warp breaches with the direst of consequences can occur. When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the warp. Any Unfettered Focus Power Test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 6–2: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 6–3: Perils of the Warp. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
+When a psyker reaches deeper into the warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor which is at the very least disturbing and disconcerting, and which may be destructive or disruptive to the very fabric of reality. Sometimes this manifestation of the warp is unique to the Psyker, but in general it is as unpredictable as the warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, full-scale warp breaches with the direst of consequences can occur.
+
+When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the warp. Any Unfettered Focus Power Test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 6–2: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 6–3: Perils of the Warp. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
 
 ### Psychic Phenomena Table (BC)
 
@@ -321,7 +327,9 @@ _Source: BC Core Rulebook, p. 211–212_
 
 ### Psychic Phenomena (OW)
 
-When a psyker reaches deeper into the Warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor which is at the very least disturbing and disconcerting, and which may be destructive or disruptive to the very fabric of reality. Sometimes this manifestation of the Warp is unique to the Psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, full-scale Warp breaches can occur with the direst of consequences. When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the Warp. Any Unfettered Focus Power Test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 7–2: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 7–3: Perils of the Warp. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
+When a psyker reaches deeper into the Warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor which is at the very least disturbing and disconcerting, and which may be destructive or disruptive to the very fabric of reality. Sometimes this manifestation of the Warp is unique to the Psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a dramatic drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, full-scale Warp breaches can occur with the direst of consequences.
+
+When a psyker uses his power at the Unfettered level or Push level, he risks generating such a disturbance in the Warp. Any Unfettered Focus Power Test that results in a double on the dice, or any power used at the Push level, means that the psyker must roll on Table 7–2: Psychic Phenomena. Particularly high rolls on this table can result in the psyker having to roll on Table 7–3: Perils of the Warp. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
 
 ### Psychic Phenomena Table (OW)
 
@@ -387,7 +395,11 @@ _Source: OW Core Rulebook, p. 227–229_
 
 ### Psychic Phenomena (DH2)
 
-When a psyker reaches into the Warp, there is always the chance of the Empyrean bleeding into reality. Sometimes this manifestation is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, even full-scale Warp breaches can occur. The precise effects a vary based on the nature of the psyker: the Sanctioned Psykers of the Imperium, the Librarians of the Adeptus Astartes, and the traitorous Sorcerers of the Chaos Space Marines draw on less power but can use it more safely,. Unsanctioned psykers and mortal wyrds are subject to harsher effects, but can draw more deeply in return. Those who are not mortal (that is, those with the Daemonic trait) remain largely unperturbed by such trivial fluctuations of the Warp, and suffer far less severe phenomena. These varying effects are described on Table 6–1: Psychic Strength. If the psyker rolled doubles (or if the power was pushed, any roll except doubles) during his Focus Power test, a phenomenon occurs and the psyker must roll on Table 6–2: Psychic Phenomena on page 196. Particularly high rolls on this table can result in the psyker having to also roll on Table 6–3: Perils of the Warp on page 197. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
+When a psyker reaches into the Warp, there is always the chance of the Empyrean bleeding into reality. Sometimes this manifestation is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, even full-scale Warp breaches can occur.
+
+The precise effects a vary based on the nature of the psyker: the Sanctioned Psykers of the Imperium, the Librarians of the Adeptus Astartes, and the traitorous Sorcerers of the Chaos Space Marines draw on less power but can use it more safely,. Unsanctioned psykers and mortal wyrds are subject to harsher effects, but can draw more deeply in return. Those who are not mortal (that is, those with the Daemonic trait) remain largely unperturbed by such trivial fluctuations of the Warp, and suffer far less severe phenomena. These varying effects are described on Table 6–1: Psychic Strength.
+
+If the psyker rolled doubles (or if the power was pushed, any roll except doubles) during his Focus Power test, a phenomenon occurs and the psyker must roll on Table 6–2: Psychic Phenomena on page 196. Particularly high rolls on this table can result in the psyker having to also roll on Table 6–3: Perils of the Warp on page 197. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
 
 ### Psychic Phenomena Table (DH2)
 

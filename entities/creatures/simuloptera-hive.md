@@ -3,7 +3,7 @@ title: "Simuloptera Hive"
 slug: simuloptera-hive
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -49,6 +49,8 @@ _Source: DW The Achilus Assault, p. 92_
 
 ## Description
 
-A colony of the of nanoscopic robots called simuloptera has remarkable adaptive and regenerative properties. Scholars theorize that simuloptera may have been an experiment in forbidden medical technology before Samech’s immersion in the Hadex Anomaly. Whatever their original purpose, these machines took on an enigmatic intelligence through prolonged immersion in the Warp. Simuloptera hives subsist on organic refuse, consuming the dead and the living without differentiation. A colony can produce a visually indistinguishable replica of anything A hive with a mass of 200 kg can mimic the appearance of a Leman Russ tank, but its mass and Wounds do not change. It may appear to be armed with a battle cannon, but the hive must fuse with a real battle cannon in order to fire the weapon.
+A colony of the of nanoscopic robots called simuloptera has remarkable adaptive and regenerative properties. Scholars theorize that simuloptera may have been an experiment in forbidden medical technology before Samech’s immersion in the Hadex Anomaly. Whatever their original purpose, these machines took on an enigmatic intelligence through prolonged immersion in the Warp.
+
+Simuloptera hives subsist on organic refuse, consuming the dead and the living without differentiation. A colony can produce a visually indistinguishable replica of anything A hive with a mass of 200 kg can mimic the appearance of a Leman Russ tank, but its mass and Wounds do not change. It may appear to be armed with a battle cannon, but the hive must fuse with a real battle cannon in order to fire the weapon.
 
 _Source: DW The Achilus Assault, p. 91–92_

@@ -3,7 +3,7 @@ title: "Dominate"
 slug: dominate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, ow, dh2]
 tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -74,7 +74,9 @@ _Source: DW Core Rulebook, p. 191_
 
 ### Only War
 
-The psyker extends his will into the mind of his enemies, twisting around their thoughts and beating down their mental defences. With their protection down, the psyker can plant ideas into their heads, making them perform his bidding as if it were their own idea. The psyker nominates a number targets in range and line of sight up to half his Psy Rating (rounded up) who opposes this power with a Willpower Test. Those targets that fail to resist the power must follow a simple command given by the psyker. Some example orders include “Flee,” “Fall,” or “Attack your friend.” If the command is a potentially suicidal act, the targets receive a +20 to their Willpower Tests. In all cases the command must be achievable in a single Round.
+The psyker extends his will into the mind of his enemies, twisting around their thoughts and beating down their mental defences. With their protection down, the psyker can plant ideas into their heads, making them perform his bidding as if it were their own idea.
+
+The psyker nominates a number targets in range and line of sight up to half his Psy Rating (rounded up) who opposes this power with a Willpower Test. Those targets that fail to resist the power must follow a simple command given by the psyker. Some example orders include “Flee,” “Fall,” or “Attack your friend.” If the command is a potentially suicidal act, the targets receive a +20 to their Willpower Tests. In all cases the command must be achievable in a single Round.
 
 _Source: OW Core Rulebook, p. 238_
 

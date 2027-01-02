@@ -2,8 +2,8 @@
 title: "8th Company Assault Training"
 slug: 8th-company-assault-training-deed
 type: deed
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, distinction, fan-made, line-dw]
 authority: fan

@@ -3,7 +3,7 @@ title: "Endurance"
 slug: endurance
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -34,7 +34,11 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-Extending his will over his allies, the psyker reaches into their bodies to mend their flesh and reinvigorate their will to fight by ridding their bodies of fatigue. Psykers trained in this power have been known to turn the tides of entire battles. A number of allies in range equal to the psyker’s Psy Rating, plus the psyker himself, recover Wounds equal to half the psyker’s Psy Rating, rounded up. They also may immediately overcome the effects of [Pinning](../rules/combat-circumstances.md). This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
+Extending his will over his allies, the psyker reaches into their bodies to mend their flesh and reinvigorate their will to fight by ridding their bodies of fatigue. Psykers trained in this power have been known to turn the tides of entire battles.
+
+A number of allies in range equal to the psyker’s Psy Rating, plus the psyker himself, recover Wounds equal to half the psyker’s Psy Rating, rounded up. They also may immediately overcome the effects of [Pinning](../rules/combat-circumstances.md).
+
+This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 _Source: OW Core Rulebook, p. 231_
 
@@ -42,7 +46,9 @@ _Source: OW Core Rulebook, p. 231_
 
 Focussing his mind on the injured bodies of his allies, the psyker energises their biology, initiating rapid cell growth. In moments, shattered bones re-knit, gaping wounds close and heal, and the effects of combat damage disappear.
 
-A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
+A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning.
+
+This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 _Source: DH2 Core Rulebook, p. 201_
 

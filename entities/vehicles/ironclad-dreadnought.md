@@ -3,7 +3,7 @@ title: "Ironclad Dreadnought"
 slug: ironclad-dreadnought
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -122,6 +122,8 @@ Dreadnought weapons must be reloaded by support teams, and reloading takes sever
 
 ### Description
 
-Ironclad Dreadnoughts are an uncommon variant of Dreadnought, designed for brutal, close-combat assaults on fortifications and emplacements. When faced with fortified positions, these units are brought in to clear the way. Ironclads forgo the options for long-ranged weaponry in exchange for extremely heavy armour plating and incredibly destructive close-combat weapons. Massive chainfists can cut through adamantium armour, while a seismic hammer can pulverize an entire rockcrete bunker with a single blow.
+Ironclad Dreadnoughts are an uncommon variant of Dreadnought, designed for brutal, close-combat assaults on fortifications and emplacements. When faced with fortified positions, these units are brought in to clear the way.
+
+Ironclads forgo the options for long-ranged weaponry in exchange for extremely heavy armour plating and incredibly destructive close-combat weapons. Massive chainfists can cut through adamantium armour, while a seismic hammer can pulverize an entire rockcrete bunker with a single blow.
 
 _Source: DW Rites of Battle, p. 183_

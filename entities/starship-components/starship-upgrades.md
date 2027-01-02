@@ -3,7 +3,7 @@ title: "Starship Upgrades"
 slug: starship-upgrades
 type: starship-components
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-component, line-rt]
 sources:
@@ -40,7 +40,13 @@ These starship Components complement the listings from Rogue Trader pages 199–
 
 _Source: RT Hostile Acquisitions, p. 70_
 
-One of the reasons few Imperial starships are alike, even when built from the same basic template, is that over the centuries a starship is in service it undergoes innumerable customisations and modifications. This holds doubly true for a Rogue Trader’s vessel. Not only has the ship likely been passed down through generations of captains, but it is also flown to the far reaches of the galaxy, where regular and reliable maintenance is impossible to come by. Repairs can be ‘unconventional’ at best. In addition, a wise Rogue Trader knows when and how to customise his vessel to suit his needs. Upgrades to ships, their supplies, and crews offer affluent Explorers additional means to improve their ship without acquiring or replacing Components or obtaining a new hull. Instead, upgrades augment a ship’s existing Components. They can be anything from longer range macrocannons to an extensive stock of starcharts. Upgrades are purchased in the same manner as any other Acquisition, and can be obtained for any ship. There are bonuses for Craftsmanship for upgrades. However, although a player may only purchase one starship upgrade per Acquisition Test, there is no bonus for doing so. Essentially, the only modifier to an Acquisition Test to purchase a ship upgrade is the rarity of said upgrade and the Craftsmanship of the upgrade. Unless specified otherwise, a ship upgrade may only be purchased once for a particular ship.
+One of the reasons few Imperial starships are alike, even when built from the same basic template, is that over the centuries a starship is in service it undergoes innumerable customisations and modifications. This holds doubly true for a Rogue Trader’s vessel. Not only has the ship likely been passed down through generations of captains, but it is also flown to the far reaches of the galaxy, where regular and reliable maintenance is impossible to come by. Repairs can be ‘unconventional’ at best. In addition, a wise Rogue Trader knows when and how to customise his vessel to suit his needs.
+
+Upgrades to ships, their supplies, and crews offer affluent Explorers additional means to improve their ship without acquiring or replacing Components or obtaining a new hull. Instead, upgrades augment a ship’s existing Components. They can be anything from longer range macrocannons to an extensive stock of starcharts.
+
+Upgrades are purchased in the same manner as any other Acquisition, and can be obtained for any ship. There are bonuses for Craftsmanship for upgrades. However, although a player may only purchase one starship upgrade per Acquisition Test, there is no bonus for doing so. Essentially, the only modifier to an Acquisition Test to purchase a ship upgrade is the rarity of said upgrade and the Craftsmanship of the upgrade.
+
+Unless specified otherwise, a ship upgrade may only be purchased once for a particular ship.
 
 _Source: RT Hostile Acquisitions, p. 77_
 
@@ -209,7 +215,9 @@ _Source: RT Into the Storm, p. 165_
 
 **Rarity:** Rare
 
-This ancient piece of engineering adds a series of baffles around the engines. These baffles may redirect the vessel’s forward thrust in a uniform fashion that effectively counteracts its forward momentum. Ships modified in this fashion may slow their speed much more abruptly than those without this modification. This upgrade comes into play when the vessel takes an Adjust Speed, Adjust Speed & Bearing, or an Evasive Manoeuvre action. Any time the vessel decelerates during one of these actions, the helmsman gains a +10 bonus to the [Pilot](../skills/pilot-skill.md) test. However, these manifolds require careful upkeep. If the Pilot test is failed by three or more degrees, the baffles have become damaged. The vessel loses 1 Speed until repairs are made. A [Poor Craftsmanship](../qualities/craftsmanship.md) Arrester Engine is more prone to failure. These versions are damaged on a test failed by two or more degrees. A Good Craftsmanship variant adds +15 to the Pilot test. Best Craftsmanship versions add +15 to the Pilot test and are only damaged on a test failed by four or more degrees.
+This ancient piece of engineering adds a series of baffles around the engines. These baffles may redirect the vessel’s forward thrust in a uniform fashion that effectively counteracts its forward momentum. Ships modified in this fashion may slow their speed much more abruptly than those without this modification.
+
+This upgrade comes into play when the vessel takes an Adjust Speed, Adjust Speed & Bearing, or an Evasive Manoeuvre action. Any time the vessel decelerates during one of these actions, the helmsman gains a +10 bonus to the [Pilot](../skills/pilot-skill.md) test. However, these manifolds require careful upkeep. If the Pilot test is failed by three or more degrees, the baffles have become damaged. The vessel loses 1 Speed until repairs are made. A [Poor Craftsmanship](../qualities/craftsmanship.md) Arrester Engine is more prone to failure. These versions are damaged on a test failed by two or more degrees. A Good Craftsmanship variant adds +15 to the Pilot test. Best Craftsmanship versions add +15 to the Pilot test and are only damaged on a test failed by four or more degrees.
 
 _Source: RT Hostile Acquisitions, p. 77_
 
@@ -217,7 +225,11 @@ _Source: RT Hostile Acquisitions, p. 77_
 
 **Rarity:** Rare
 
-The vessel’s cargo storage has been redesigned with smuggling as its highest priority. Installing this upgrade requires that the vessel already be equipped with a Component that offers cargo storage. The space for that component is then redistributed throughout other locations on the vessel, while other Components are expanded to accommodate the additional function of concealing contraband. The primary benefit of this upgrade is that it makes contraband harder to detect or to pirate. If the vessel is the subject of Focused Augury, the cargo is only identified with Four Degrees of Success. Further, even if it is identified, the Component may not be targeted by a Critical Hit. This offers an additional 50 Achievement points for any Criminal Endeavour. However, the ubiquitous hidden compartments create far more cramped living conditions for the crew. Further, these compartments often obstruct access to panels used for maintenance and repairs. As a consequence, the vessel reduces Morale by 2 and suffers a –10 penalty to any repair attempts. A [Poor Craftsmanship](../qualities/craftsmanship.md) Distributed Cargo Hold places the compartments in even more awkward places. This increases the repair penalty to –15. A Good Craftsmanship version reduces the repair penalty to –5. Best Craftsmanship versions also increase the Achievement bonus to 75.
+The vessel’s cargo storage has been redesigned with smuggling as its highest priority. Installing this upgrade requires that the vessel already be equipped with a Component that offers cargo storage. The space for that component is then redistributed throughout other locations on the vessel, while other Components are expanded to accommodate the additional function of concealing contraband.
+
+The primary benefit of this upgrade is that it makes contraband harder to detect or to pirate. If the vessel is the subject of Focused Augury, the cargo is only identified with Four Degrees of Success. Further, even if it is identified, the Component may not be targeted by a Critical Hit. This offers an additional 50 Achievement points for any Criminal Endeavour. However, the ubiquitous hidden compartments create far more cramped living conditions for the crew. Further, these compartments often obstruct access to panels used for maintenance and repairs. As a consequence, the vessel reduces Morale by 2 and suffers a –10 penalty to any repair attempts.
+
+A [Poor Craftsmanship](../qualities/craftsmanship.md) Distributed Cargo Hold places the compartments in even more awkward places. This increases the repair penalty to –15. A Good Craftsmanship version reduces the repair penalty to –5. Best Craftsmanship versions also increase the Achievement bonus to 75.
 
 _Source: RT Hostile Acquisitions, p. 77_
 
@@ -225,7 +237,11 @@ _Source: RT Hostile Acquisitions, p. 77_
 
 **Rarity:** Scarce
 
-This vessel’s captain believes that the living in the light of the God-Emperor demands order and vigilance above all else. The crew is expected to maintain the highest standards and the most conscientious of work-ethics at all times. For those instances where failure occurs, the iron fist of corporal punishment solves all problems. The disciplinarium upgrade exists to address these needs. Disciplinary chambers are distributed throughout the ship. While they may be held in reserve as a constant reminder, at times, they may see extensive use that could solve problems permanently. The disciplinarium allows a ship’s captain to sacrifice Crew Population to increase Morale. The ship may reduce Crew Population by 1 to increase Morale by 2. This action may be taken up to once per day. There are no [Poor Craftsmanship](../qualities/craftsmanship.md) Disciplinariums—rough workmanship tends to be even more intimidating. Good Craftsmanship variants add display units around the vessel to showcase examples of the tools in action. This adds +5 to all [Command](../skills/command-skill.md) tests performed on the vessel. Best Craftsmanship versions also raise the Morale by 3 for every 1 points of Crew Population reduction.
+This vessel’s captain believes that the living in the light of the God-Emperor demands order and vigilance above all else. The crew is expected to maintain the highest standards and the most conscientious of work-ethics at all times. For those instances where failure occurs, the iron fist of corporal punishment solves all problems. The disciplinarium upgrade exists to address these needs. Disciplinary chambers are distributed throughout the ship. While they may be held in reserve as a constant reminder, at times, they may see extensive use that could solve problems permanently.
+
+The disciplinarium allows a ship’s captain to sacrifice Crew Population to increase Morale. The ship may reduce Crew Population by 1 to increase Morale by 2. This action may be taken up to once per day.
+
+There are no [Poor Craftsmanship](../qualities/craftsmanship.md) Disciplinariums—rough workmanship tends to be even more intimidating. Good Craftsmanship variants add display units around the vessel to showcase examples of the tools in action. This adds +5 to all [Command](../skills/command-skill.md) tests performed on the vessel. Best Craftsmanship versions also raise the Morale by 3 for every 1 points of Crew Population reduction.
 
 _Source: RT Hostile Acquisitions, p. 77_
 
@@ -233,7 +249,11 @@ _Source: RT Hostile Acquisitions, p. 77_
 
 **Rarity:** Very Rare
 
-There are many times when a vessel might wish to cloak its appearance. This upgrade provides an opportunity to hide in plain sight. Rather than attempting to offer excessive concealment, the upgrade enhances the engine’s output so that it appears as a much larger vessel, typically either a cruiser or light cruiser when observed by detection systems. In the hands of an expert, this signal may actually be manipulated sufficiently to replicate the drive signature of a specific vessel. The mimic drive is only available to transports, raiders, and frigates. To activate the system, a member of the bridge crew must make an Opposed Routine (+20) [Tech-Use](../skills/tech-use-skill.md) Test versus any opponents’ Challenging (+0) Detection+[Scrutiny](../skills/scrutiny-skill.md) Test. Attempts to replicate the signature of a specific vehicle incur a –20 to the test. Of course, the deception is only effective at sensor range. Visual inspection will clearly identify the vessel. [Poor Craftsmanship](../qualities/craftsmanship.md) examples of this upgrade may not attempt to replicate the drive signature of a specific vessel. Good Craftsmanship versions provide +10 to the skill test. Best Craftsmanship examples provide the same bonus but also have the drive signatures of two specific vessels preprogrammed so that they may be replicated without penalty.
+There are many times when a vessel might wish to cloak its appearance. This upgrade provides an opportunity to hide in plain sight. Rather than attempting to offer excessive concealment, the upgrade enhances the engine’s output so that it appears as a much larger vessel, typically either a cruiser or light cruiser when observed by detection systems. In the hands of an expert, this signal may actually be manipulated sufficiently to replicate the drive signature of a specific vessel.
+
+The mimic drive is only available to transports, raiders, and frigates. To activate the system, a member of the bridge crew must make an Opposed Routine (+20) [Tech-Use](../skills/tech-use-skill.md) Test versus any opponents’ Challenging (+0) Detection+[Scrutiny](../skills/scrutiny-skill.md) Test. Attempts to replicate the signature of a specific vehicle incur a –20 to the test. Of course, the deception is only effective at sensor range. Visual inspection will clearly identify the vessel.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) examples of this upgrade may not attempt to replicate the drive signature of a specific vessel. Good Craftsmanship versions provide +10 to the skill test. Best Craftsmanship examples provide the same bonus but also have the drive signatures of two specific vessels preprogrammed so that they may be replicated without penalty.
 
 _Source: RT Hostile Acquisitions, p. 78_
 
@@ -241,7 +261,11 @@ _Source: RT Hostile Acquisitions, p. 78_
 
 **Rarity:** Extremely Rare
 
-The Void Shields on a vessel with this upgrade are equipped with an extensive network of rapidly charging capacitors and a redundant set of shield projectors. This combination enables the void shields to rapidly cycle, even after an overload. These ancient systems are generally reserved for the most vital of military vessels. Overload Shield Capacitors enable a vessel to reactivate its void shields at full strength immediately after they are overloaded by a salvo. This permits the shields to effectively overload more than one time within a single strategic turn. This reactivation occurs automatically; no actions are required. The upgrade does have a limited capacity. This reactivation may only be performed once per combat encounter (or once per 24 hours). If the Overload Shield Capacitors are of [Poor Craftsmanship](../qualities/craftsmanship.md), when reactivated, their Strength is reduced by 1. Good Craftsmanship examples provide additional reserve power for the void shields and may be reactivated three times per combat. Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the void shield’s Strength by 1.
+The Void Shields on a vessel with this upgrade are equipped with an extensive network of rapidly charging capacitors and a redundant set of shield projectors. This combination enables the void shields to rapidly cycle, even after an overload. These ancient systems are generally reserved for the most vital of military vessels.
+
+Overload Shield Capacitors enable a vessel to reactivate its void shields at full strength immediately after they are overloaded by a salvo. This permits the shields to effectively overload more than one time within a single strategic turn. This reactivation occurs automatically; no actions are required. The upgrade does have a limited capacity. This reactivation may only be performed once per combat encounter (or once per 24 hours).
+
+If the Overload Shield Capacitors are of [Poor Craftsmanship](../qualities/craftsmanship.md), when reactivated, their Strength is reduced by 1. Good Craftsmanship examples provide additional reserve power for the void shields and may be reactivated three times per combat. Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the void shield’s Strength by 1.
 
 _Source: RT Hostile Acquisitions, p. 78_
 
@@ -261,7 +285,11 @@ _Source: RT Living Errata v1.4, p. 11_
 
 **Rarity:** Scarce
 
-Some ships’ commanders prefer to allow the crew to settle their own disputes. Among these, some believe that those settlements can provide worthwhile entertainment and even a valuable lesson to other crew members. This upgrade provides a public venue to settle violent disagreements in front of their comrades in the crew. The public display can also provide a keen insight into the nature of those involved in the conflict. The steady public bloodsport, along with its tacit approval, leaves the crewmembers knowing that justice can be dispatched quickly. This assurance in concert with the entertainment provides a degree of loyalty to their officers. The direct benefit of this is to permanently increase Morale by 3. For those vessels equipped with a [Poor Craftsmanship](../qualities/craftsmanship.md) Resolution Arena, the crew senses that this is a lower priority aboard ship. These permanently increase Morale by 2 instead. Good Craftsmanship versions may also be useful to provide entertainment for clients during trading, providing a +10 bonus to all [Commerce](../skills/commerce-skill.md) tests made with trading partners aboard the vessel. Best Craftsmanship versions provide the same bonus, but also permanently increase Morale by 5.
+Some ships’ commanders prefer to allow the crew to settle their own disputes. Among these, some believe that those settlements can provide worthwhile entertainment and even a valuable lesson to other crew members. This upgrade provides a public venue to settle violent disagreements in front of their comrades in the crew. The public display can also provide a keen insight into the nature of those involved in the conflict.
+
+The steady public bloodsport, along with its tacit approval, leaves the crewmembers knowing that justice can be dispatched quickly. This assurance in concert with the entertainment provides a degree of loyalty to their officers. The direct benefit of this is to permanently increase Morale by 3.
+
+For those vessels equipped with a [Poor Craftsmanship](../qualities/craftsmanship.md) Resolution Arena, the crew senses that this is a lower priority aboard ship. These permanently increase Morale by 2 instead. Good Craftsmanship versions may also be useful to provide entertainment for clients during trading, providing a +10 bonus to all [Commerce](../skills/commerce-skill.md) tests made with trading partners aboard the vessel. Best Craftsmanship versions provide the same bonus, but also permanently increase Morale by 5.
 
 _Source: RT Hostile Acquisitions, p. 78_
 
@@ -269,7 +297,13 @@ _Source: RT Hostile Acquisitions, p. 78_
 
 **Rarity:** Rare
 
-A vessel equipped with Secondary Reactors uses the additional power from augmented plasma reactors to rapidly increase its speed for a limited amount of time. These modifications are most popular among those vessels that need to escape from them. Agents of the Mechanicum are always reluctant to make these modifications, as the machine spirits of the engines equipped with them are so often in pain. This upgrade invariably dictates a substantial increase in the amount of time that the vessel must spend at repair docks. When upgraded with Secondary Reactors, a vessel may activate the system to increase its Speed by 2 for a single turn. This activation requires a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. Even if the test is passed, the vessel’s Speed is reduced by 1 during the turn following the speed increase. If the Tech Use Test is failed, the ship does not gain the +2 Speed, but immediately suffers the –1 Speed penalty instead. If the test is failed by three or more degrees, the vessel’s Speed is reduced by half until the engines are repaired, requiring an [Emergency Repairs](../starship-rules/starship-combat.md#emergency-repairs) Extended Action. The Secondary Reactors may not be used again until these repairs have been made. Secondary Reactors reduces the ship’s space by 1 for raiders and frigates, 2 for transports, 3 for light cruisers and cruisers, and 4 for any larger vessels. Secondary Reactors of [Poor Craftsmanship](../qualities/craftsmanship.md) impose a –10 penalty to the Tech-Use test. Good Craftsmanship Secondary Reactors extend the Speed increase to 2 Strategic Turns. The rare examples of Best Craftsmanship versions gain the bonuses for Good Craftsmanship, and increase the Speed by 3 instead of 2.
+A vessel equipped with Secondary Reactors uses the additional power from augmented plasma reactors to rapidly increase its speed for a limited amount of time. These modifications are most popular among those vessels that need to escape from them. Agents of the Mechanicum are always reluctant to make these modifications, as the machine spirits of the engines equipped with them are so often in pain. This upgrade invariably dictates a substantial increase in the amount of time that the vessel must spend at repair docks.
+
+When upgraded with Secondary Reactors, a vessel may activate the system to increase its Speed by 2 for a single turn. This activation requires a Difficult (–10) [Tech-Use](../skills/tech-use-skill.md) Test. Even if the test is passed, the vessel’s Speed is reduced by 1 during the turn following the speed increase. If the Tech Use Test is failed, the ship does not gain the +2 Speed, but immediately suffers the –1 Speed penalty instead. If the test is failed by three or more degrees, the vessel’s Speed is reduced by half until the engines are repaired, requiring an [Emergency Repairs](../starship-rules/starship-combat.md#emergency-repairs) Extended Action. The Secondary Reactors may not be used again until these repairs have been made.
+
+Secondary Reactors reduces the ship’s space by 1 for raiders and frigates, 2 for transports, 3 for light cruisers and cruisers, and 4 for any larger vessels.
+
+Secondary Reactors of [Poor Craftsmanship](../qualities/craftsmanship.md) impose a –10 penalty to the [Tech-Use](../skills/tech-use-skill.md) test. Good Craftsmanship Secondary Reactors extend the Speed increase to 2 Strategic Turns. The rare examples of Best Craftsmanship versions gain the bonuses for Good Craftsmanship, and increase the Speed by 3 instead of 2.
 
 _Source: RT Hostile Acquisitions, p. 78–79_
 
@@ -277,7 +311,11 @@ _Source: RT Hostile Acquisitions, p. 78–79_
 
 **Rarity:** Very Rare
 
-This vessel has been redesigned to deal with the inherent dangers of void combat. The hull has coated with a sacred unguent that can seal gashes that might otherwise lead to depressurization. Whenever possible, the vessel’s interiors were constructed of flame retardant materials. The crew are equipped with a far more extensive supply of replacement parts and tools than the standard requirements for Imperial vessels. If a Component on this vessel is depressurized, the Crew Population suffers only 1d5 damage. Firefighting attempts on the vessel are a Challenging (+0) [Command](../skills/command-skill.md) Test. If performing isolated extended repairs, crew members receive +10 to their [Tech-Use](../skills/tech-use-skill.md) Tests. [Poor Craftsmanship](../qualities/craftsmanship.md) Superior Damage Control Systems do not exist; these are normal damage control systems. Good Craftsmanship examples of this upgrade also reduce the damage to Crew Population in the event of a fire to 1d5–1. Best Craftsmanship versions automatically seal and vent a burning Component to space when it is consumed by fire, so that the fire cannot spread to any additional Components.
+This vessel has been redesigned to deal with the inherent dangers of void combat. The hull has coated with a sacred unguent that can seal gashes that might otherwise lead to depressurization. Whenever possible, the vessel’s interiors were constructed of flame retardant materials. The crew are equipped with a far more extensive supply of replacement parts and tools than the standard requirements for Imperial vessels.
+
+If a Component on this vessel is depressurized, the Crew Population suffers only 1d5 damage. Firefighting attempts on the vessel are a Challenging (+0) [Command](../skills/command-skill.md) Test. If performing isolated extended repairs, crew members receive +10 to their [Tech-Use](../skills/tech-use-skill.md) Tests.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) Superior Damage Control Systems do not exist; these are normal damage control systems. Good Craftsmanship examples of this upgrade also reduce the damage to Crew Population in the event of a fire to 1d5–1. Best Craftsmanship versions automatically seal and vent a burning Component to space when it is consumed by fire, so that the fire cannot spread to any additional Components.
 
 _Source: RT Hostile Acquisitions, p. 79_
 
@@ -285,6 +323,10 @@ _Source: RT Hostile Acquisitions, p. 79_
 
 **Rarity:** Extremely Rare
 
-The Targeting Matrix adds an additional system of autocogitators and extended range augurs into the vessel’s weapon systems. These systems dynamically calculate targeting solutions that compensate for the relative speeds of both the target and the firing vessel. In addition, they may identify weak points in an enemy’s defences and identify decoys so that they are not targeted. This upgrade provides a +5 to Ballistic Skill Tests when firing all Macrocannons and Lances on the equipped vessel. These systems are not compatible with other types of weapons. [Poor Craftsmanship](../qualities/craftsmanship.md) examples of this upgrade are not capable of integrating with all of the ship’s weapons. Rather, they can only modify a single Macrocannon or Lance, chosen when the upgrade is installed. Good and Best Craftsmanship versions do not grant any additional bonuses.
+The Targeting Matrix adds an additional system of autocogitators and extended range augurs into the vessel’s weapon systems. These systems dynamically calculate targeting solutions that compensate for the relative speeds of both the target and the firing vessel. In addition, they may identify weak points in an enemy’s defences and identify decoys so that they are not targeted.
+
+This upgrade provides a +5 to Ballistic Skill Tests when firing all Macrocannons and Lances on the equipped vessel. These systems are not compatible with other types of weapons.
+
+[Poor Craftsmanship](../qualities/craftsmanship.md) examples of this upgrade are not capable of integrating with all of the ship’s weapons. Rather, they can only modify a single Macrocannon or Lance, chosen when the upgrade is installed. Good and Best Craftsmanship versions do not grant any additional bonuses.
 
 _Source: RT Hostile Acquisitions, p. 79_

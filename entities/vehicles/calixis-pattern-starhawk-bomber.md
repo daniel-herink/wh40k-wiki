@@ -3,7 +3,7 @@ title: "Calixis-Pattern Starhawk Bomber"
 slug: calixis-pattern-starhawk-bomber
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [vehicle, aircraft-and-attack-craft, line-rt]
 sources:
@@ -51,6 +51,8 @@ sources:
 
 ## Description
 
-Slightly smaller than an assault boat, Starhawk-class bombers are slower and less armoured. Instead of troops, they carry a payload of plasma bombs, armour-piercing missiles, and (in some cases) torpedoes. The Calixis-pattern has forward racks for up to 10 large anti-ship missiles with powerful krak warheads, and mid-bays containing multiple bomb-firing cylinders. Starhawks launch volleys of missiles at precise targets on an enemy ship, then close and make “bombing runs” on the hull, pumping out flurries of plasma warheads. Crews often to fifteen man these weapons as well as less-potent armaments designed for defence against starfighters and incoming missiles. Like the Fury interceptor that often accompanies it, the Starhawk has cramped living quarters that allow these spacecraft to be used for extended assignments. Starhawk bombers are typically organised into squadrons often craft.
+Slightly smaller than an assault boat, Starhawk-class bombers are slower and less armoured. Instead of troops, they carry a payload of plasma bombs, armour-piercing missiles, and (in some cases) torpedoes. The Calixis-pattern has forward racks for up to 10 large anti-ship missiles with powerful krak warheads, and mid-bays containing multiple bomb-firing cylinders. Starhawks launch volleys of missiles at precise targets on an enemy ship, then close and make “bombing runs” on the hull, pumping out flurries of plasma warheads.
+
+Crews often to fifteen man these weapons as well as less-potent armaments designed for defence against starfighters and incoming missiles. Like the Fury interceptor that often accompanies it, the Starhawk has cramped living quarters that allow these spacecraft to be used for extended assignments. Starhawk bombers are typically organised into squadrons often craft.
 
 _Source: RT Battlefleet Koronus, p. 141–142_

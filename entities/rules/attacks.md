@@ -3,7 +3,7 @@ title: "Attacks"
 slug: attacks
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -284,7 +284,11 @@ _Source: DH1 Core Rulebook, p. 195–198_
 
 ### The Attack (RT)
 
-The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack. Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information. Assuming the attack is possible, follow these steps:
+The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack.
+
+Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information.
+
+Assuming the attack is possible, follow these steps:
 
 - Step One: Apply Modifiers to Attacker’s Characteristic
 - Step Two: Attacker Makes a test
@@ -294,7 +298,13 @@ The most common Action in combat is the attack—the characters are fighting, af
 
 #### Step One: Apply Modifiers to Attacker’s Characteristic (RT)
 
-A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action grants a +20 bonus to the attacker’s Ballistic Skill Test. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic. The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60. When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible.
+A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action grants a +20 bonus to the attacker’s Ballistic Skill Test.
+
+If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic.
+
+The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60.
+
+When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible.
 
 **Table 9–6: Hit Locations**
 
@@ -333,11 +343,17 @@ One of the basic requirements for making an attack is that the attacker needs to
 
 #### Step Four: Attacker Determines Damage (RT)
 
-After the hit location has been determined, the attacker determines the damage dealt by his attack. Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the damage total. For all attack rolls, count the degrees of success. The attacker may choose to replace the result on a single damage dice with the number of degrees of success from his attack roll. If the attack inflicts more than one dice of damage, the attacker may replace the result on one dice of his choice with the degrees of success from the attack roll. If a natural 10 is rolled on any damage die, there is a chance of Righteous Fury.
+After the hit location has been determined, the attacker determines the damage dealt by his attack. Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the damage total.
+
+For all attack rolls, count the degrees of success. The attacker may choose to replace the result on a single damage dice with the number of degrees of success from his attack roll. If the attack inflicts more than one dice of damage, the attacker may replace the result on one dice of his choice with the degrees of success from the attack roll.
+
+If a natural 10 is rolled on any damage die, there is a chance of Righteous Fury.
 
 #### Righteous Fury (RT)
 
-When rolling damage after a successful attack, if any die rolled results in a natural 10, there is a chance the Emperor’s favour is with the attacker. (This also includes a result of 10 when rolling 1d5 for damage.) This calls for a second attack roll that is identical, all modifiers included, to the original attack. If that second attack hits, the attacker may make an additional damage roll and add it to the damage total. If the additional damage roll also results in a natural 10, the Emperor has indeed smiled upon the attacker and the attacker may make yet another damage roll and add it to the damage total. This process continues as long at least one damage die results in a natural 10.
+When rolling damage after a successful attack, if any die rolled results in a natural 10, there is a chance the Emperor’s favour is with the attacker. (This also includes a result of 10 when rolling 1d5 for damage.) This calls for a second attack roll that is identical, all modifiers included, to the original attack. If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.
+
+If the additional damage roll also results in a natural 10, the Emperor has indeed smiled upon the attacker and the attacker may make yet another damage roll and add it to the damage total. This process continues as long at least one damage die results in a natural 10.
 
 **Example:** Grak has hit the ferocious creature with his laspistol and proceeds to make his damage roll. A laspistol deals 1d10+2 points of damage. Grak rolls 1d10 and gets a 10, a possible Righteous Fury! Grak then makes a second attack roll identical to his first, which is a Ballistic Skill Test using Grak’s modified Ballistic Skill of 25. Grak makes a percentile roll and gets 22, which is a hit! Grak now makes a second damage roll of 1d10+2 and gets 4+2 for 6. Grak’s damage total for this attack is 18 (10 + 2 + 4 + 2 = 18). The Emperor has truly smiled upon Grak this day.
 
@@ -363,7 +379,15 @@ From the damage total, the target subtracts his Toughness Bonus and any Armour P
 
 ### Unarmed Combat (RT)
 
-Not every fight in Rogue TRadeR requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a dirty scummer, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test. If the unarmed attack hits, it deals 1d5–3 Impact Damage, plus the character’s Strength Bonus. Normal unarmed attacks are Primitive (see page 116). In addition, a successful hit that inflicts damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue. During unarmed combat, if a 10 is rolled on a die for damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of damage caused. As with most melee attacks, an Unarmed attack can be Parried.
+Not every fight in Rogue TRadeR requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a dirty scummer, teeth).
+
+To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test.
+
+If the unarmed attack hits, it deals 1d5–3 Impact Damage, plus the character’s Strength Bonus. Normal unarmed attacks are Primitive (see page 116). In addition, a successful hit that inflicts damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue.
+
+During unarmed combat, if a 10 is rolled on a die for damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of damage caused.
+
+As with most melee attacks, an Unarmed attack can be Parried.
 
 #### Grappling (RT)
 
@@ -377,7 +401,9 @@ Instead of inflicting damage with an unarmed attack, a character can attempt to 
 
 ### Two-Weapon Fighting (RT)
 
-Many warriors fight with a weapon in either hand. There are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks, it reduces the chances of successfully striking a target. Unless the a twoweapon fighter has the Ambidextrous talent, it important to consider which hand is his primary hand and which is his secondary hand; players should have these details noted on their Explorers’ character sheets. The following apply when a character is fighting with two weapons:
+Many warriors fight with a weapon in either hand. There are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks, it reduces the chances of successfully striking a target. Unless the a twoweapon fighter has the Ambidextrous talent, it important to consider which hand is his primary hand and which is his secondary hand; players should have these details noted on their Explorers’ character sheets.
+
+The following apply when a character is fighting with two weapons:
 
 - The character may use any melee weapons or ranged weapons that can be reasonably used in one hand.
 - The character may use either hand to make an attack. Attacks made using the character’s secondary hand suffer a –20 penalty to Weapon Skill or Ballistic Skill Tests.
@@ -393,7 +419,11 @@ _Source: RT Core Rulebook, p. 245–247_
 
 ### The Attack (DW)
 
-The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack. Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information. Assuming the attack is possible, follow these steps:
+The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack.
+
+Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information.
+
+Assuming the attack is possible, follow these steps:
 
 - Step One: Apply Modifiers to Attacker’s Characteristic
 - Step Two: Attacker Makes a test
@@ -403,7 +433,13 @@ The most common Action in combat is the attack—the characters are fighting, af
 
 #### Step One: Apply Modifiers to Attacker’s Characteristic (DW)
 
-A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action grants a +20 bonus to the attacker’s Ballistic Skill Test. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic. The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60. When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some Actions are simply impossible.
+A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action grants a +20 bonus to the attacker’s Ballistic Skill Test.
+
+If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic.
+
+The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60.
+
+When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some Actions are simply impossible.
 
 **Example:** Helgath wants to use a Standard Attack action to shoot his bolt pistol at a giant squig that is trying to eat his friend Myrdor. Helgath’s Ballistic Skill is 45 and he is at Short Range, which grants him a +10 bonus. Helgath spends a Half Action to Aim, granting him another +10 bonus. However, there is a lot of heavy mist in the area so Helgath will suffer a –20 penalty for that, and his target, the squig, is engaged in melee with Myrdor, so Helgath will also suffer –20 penalty for shooting into melee combat. After all bonuses and penalties have been combined, Helgath will need to roll 25 or less on his Ballistic Skill Test to hit the squig (45 + 10 + 10 - 20 - 20 = 25).
 
@@ -427,7 +463,11 @@ On a successful hit, the attacker needs to determine where the hit landed. Using
 
 #### Step Four: Attacker Determines Damage (DW)
 
-After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus **Table 8–3: Hit Locations** a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total. For all attack rolls, count the Degrees of Success. The number of Degrees of Success is the minimum amount of Damage that attack will inflict on a single dice. If the attack inflicts more than one dice of Damage, the player may apply the Degrees of Success from the attack roll as the minimum result to one dice of his choice. If a natural 10 is rolled on any Damage die, there is a chance of Righteous Fury.
+After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus **Table 8–3: Hit Locations** a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total.
+
+For all attack rolls, count the Degrees of Success. The number of Degrees of Success is the minimum amount of Damage that attack will inflict on a single dice. If the attack inflicts more than one dice of Damage, the player may apply the Degrees of Success from the attack roll as the minimum result to one dice of his choice.
+
+If a natural 10 is rolled on any Damage die, there is a chance of Righteous Fury.
 
 | Roll | Location |
 |---|---|
@@ -440,7 +480,9 @@ After the hit location has been determined, the attacker determines the Damage d
 
 #### Righteous Fury (DW)
 
-When rolling Damage after a successful attack, if any die rolled results in a natural 10, there is a chance the Emperor’s favour is with the attacker (This also includes a result of 10 when rolling 1d5 for Damage.) This calls for a second attack roll that is identical, all modifiers included, to the original attack. If that second attack hits, the attacker may make an additional Damage roll and add it to the Damage total. If the additional Damage roll also results in a natural 10, the Emperor has indeed smiled upon the attacker and he may make yet another Damage roll and add it to the Damage total. This process continues as long at least one Damage die results in a natural 10.
+When rolling Damage after a successful attack, if any die rolled results in a natural 10, there is a chance the Emperor’s favour is with the attacker (This also includes a result of 10 when rolling 1d5 for Damage.) This calls for a second attack roll that is identical, all modifiers included, to the original attack. If that second attack hits, the attacker may make an additional Damage roll and add it to the Damage total.
+
+If the additional Damage roll also results in a natural 10, the Emperor has indeed smiled upon the attacker and he may make yet another Damage roll and add it to the Damage total. This process continues as long at least one Damage die results in a natural 10.
 
 **Example:** Helgath has hit the giant squig with his bolt pistol and proceeds to make his Damage roll. A bolt pistol deals 2d10+5 points of Damage. Helgath rolls 2d10 and gets a 7 and a 10 and then adds 5 for a total of 23. In addition, as one of the dice results was a 10, his attack is also a possible Righteous Fury! Helgath then makes a second attack roll identical to his first, which is a Ballistic Skill Test using his modified Ballistic Skill of 25. Helgath makes a percentile roll and gets 22, which is a hit! He now makes a second Damage roll of 2d10+5 and gets 6 and a 4 and adds 5 for a total of 15. Helgath’s Damage total for this attack is 38 (23+15=38). The Emperor has truly smiled upon Helgath this day.
 
@@ -472,7 +514,13 @@ From the Damage total, the target subtracts his Toughness Bonus and any Armour P
 
 #### Unarmed Combat (DW)
 
-Not every fight in Deathwatch requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if the character is a dirty scummer, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test. If the unarmed attack hits, it deals 1d5–3 Impact Damage, plus the character’s Strength Bonus. Normal unarmed attacks are Primitive (see page 143). In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue. During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of damage caused. As with most melee attacks, an Unarmed attack can be Parried.
+Not every fight in Deathwatch requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if the character is a dirty scummer, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test.
+
+If the unarmed attack hits, it deals 1d5–3 Impact Damage, plus the character’s Strength Bonus. Normal unarmed attacks are Primitive (see page 143). In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue.
+
+During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of damage caused.
+
+As with most melee attacks, an Unarmed attack can be Parried.
 
 #### Grappling (DW)
 
@@ -502,7 +550,11 @@ _Source: DW Core Rulebook, p. 245–247_
 
 ### The Attack (BC)
 
-The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack. Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol-class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information. Assuming the attack is possible, follow these steps:
+The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack.
+
+Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee unless he is firing a pistol-class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information.
+
+Assuming the attack is possible, follow these steps:
 
 - Step One: Apply Modifiers to Attacker’s Characteristic
 - Step Two: Attacker Makes a test
@@ -516,7 +568,11 @@ When a target is hit by an attack, it may have a chance to negate the hit with a
 
 #### Step One: Apply Modifiers to Attacker’s Characteristic (BC)
 
-A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty to the attacker’s Ballistic Skill Test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic. The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60. When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible.
+A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty to the attacker’s Ballistic Skill Test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic.
+
+The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60.
+
+When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible.
 
 **Example:** Azar wants to use a Standard Attack action to shoot his laspistol at an Imperial Guardsman. Azar’s Ballistic Skill is 45 and he is at Short Range, which grants him a +10 bonus. Helgath spends a Half Action to Aim, granting him another +10 bonus. In addition, the Standard Attack confirs a +10 bonus to the attack roll as well. However, there is a lot of heavy mist in the area so Helgath will suffer a –20 penalty for that. After all bonuses and penalties have been combined, Helgath will need to roll 55 or less on his Ballistic Skill Test to hit the Guardsman (45 + 10 + 10 + 10 - 20 = 55).
 
@@ -551,7 +607,11 @@ On a successful hit, the attacker needs to determine where the hit landed. Using
 
 #### Step Four: Attacker Determines Damage (BC)
 
-After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total. For all attack rolls, count the Degrees of Success. The attacker may choose to replace the result on a single Damage die with the number of Degrees of Success from his attack roll. If the attack inflicts more than one die of Damage, the attacker may replace the result on one die of his choice with the Degrees of Success from the attack roll. If a natural 10 is rolled on any Damage die, there is a chance of Zealous Hatred.
+After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total.
+
+For all attack rolls, count the Degrees of Success. The attacker may choose to replace the result on a single Damage die with the number of Degrees of Success from his attack roll. If the attack inflicts more than one die of Damage, the attacker may replace the result on one die of his choice with the Degrees of Success from the attack roll.
+
+If a natural 10 is rolled on any Damage die, there is a chance of Zealous Hatred.
 
 #### Tactical Combat Maps (Optional) (BC)
 
@@ -559,11 +619,19 @@ During large combats, some players may want visual references to help keep track
 
 #### Zealous Hatred (BC)
 
-When rolling Damage after a successful attack, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit may be inflicted. (This also includes a result of 10 when rolling 1d5 for Damage.) After resolving the effects of the hit, one of two things may happen. If the attack dealt damage after being reduced by armour and Toughness Bonus, then the shot becomes more severe. The attacker then rolls 1d5 and consults the Critical Hit Table appropriate to the Damage type and location of the original attack. The target suffers all effects listed, even if the attack itself did not do Damage. However, the target does not count as having suffered a Critical Hit. In other words, if he takes Damage during later turns it will affect his Wounds, not directly stack onto worsening Critical effects. Talents that modify Critical Damage (such as Crack Shot and Crippling Strike) do not modify the critical effects generated by Zealous Hatred, and these critical effects do not stack if a target suffers Zealous Hatred multiple times. Each roll is applied as a separate effect. However, if the attack does not do any damage once reduced by armour and Toughness Bonus, then the attack deals 1 point of damage, not reduced by armour or Toughness. This is the extent of the Zealous Hatred effect for this attack, the victim does not suffer a roll on a Critical Hit Table. This represents some weapons simply not being potent enough to deal major damage, but still able to do harm through a “lucky hit.”
+When rolling Damage after a successful attack, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit may be inflicted. (This also includes a result of 10 when rolling 1d5 for Damage.) After resolving the effects of the hit, one of two things may happen.
+
+If the attack dealt damage after being reduced by armour and Toughness Bonus, then the shot becomes more severe. The attacker then rolls 1d5 and consults the Critical Hit Table appropriate to the Damage type and location of the original attack. The target suffers all effects listed, even if the attack itself did not do Damage. However, the target does not count as having suffered a Critical Hit. In other words, if he takes Damage during later turns it will affect his Wounds, not directly stack onto worsening Critical effects. Talents that modify Critical Damage (such as Crack Shot and Crippling Strike) do not modify the critical effects generated by Zealous Hatred, and these critical effects do not stack if a target suffers Zealous Hatred multiple times. Each roll is applied as a separate effect.
+
+However, if the attack does not do any damage once reduced by armour and Toughness Bonus, then the attack deals 1 point of damage, not reduced by armour or Toughness. This is the extent of the Zealous Hatred effect for this attack, the victim does not suffer a roll on a Critical Hit Table. This represents some weapons simply not being potent enough to deal major damage, but still able to do harm through a “lucky hit.”
 
 #### Zealous Hatred for Heretics and NPCs (BC)
 
-In BLACK CRUSADE, Zealous Hatred is something that both Heretics and NPCs can inflict and suffer from. This means if a Imperial Guardsman shoots a player character and rolls a 10 for Damage, then the player character suffers a 1d5 Critical result. This makes combat gritty, dangerous, and more dynamic, as Heretics can now suffer from flavourful (and often awful) Critical effects, and may leave combat with interesting new scars. However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Zealous Hatred, he is simply slain instead. This allows for faster paced combat, and also “lucky shots” on the part of the Heretics. Finally, if the GM desires, he can choose to reserve Zealous Hatred for Heretics and high level NPCs only (so only named, important NPCs can inflict it on the characters). This makes for a faster-paced, more “epic” game as the Heretics may easily shrug off most attacks. It also ensures that combat moves more quickly. However, the GM should probably refrain from doing this unless he finds his combat bogging down excessively. After all, it’s not Warhammer 40,000 Roleplay if the player characters don’t suffer a few scars along the way!
+In BLACK CRUSADE, Zealous Hatred is something that both Heretics and NPCs can inflict and suffer from. This means if a Imperial Guardsman shoots a player character and rolls a 10 for Damage, then the player character suffers a 1d5 Critical result. This makes combat gritty, dangerous, and more dynamic, as Heretics can now suffer from flavourful (and often awful) Critical effects, and may leave combat with interesting new scars.
+
+However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Zealous Hatred, he is simply slain instead. This allows for faster paced combat, and also “lucky shots” on the part of the Heretics.
+
+Finally, if the GM desires, he can choose to reserve Zealous Hatred for Heretics and high level NPCs only (so only named, important NPCs can inflict it on the characters). This makes for a faster-paced, more “epic” game as the Heretics may easily shrug off most attacks. It also ensures that combat moves more quickly. However, the GM should probably refrain from doing this unless he finds his combat bogging down excessively. After all, it’s not Warhammer 40,000 Roleplay if the player characters don’t suffer a few scars along the way!
 
 **Example:** Azar has hit the Guardsman with his laspistol and proceeds to make his Damage roll. A laspistol deals 21d10+2 points of Damage. Helgath rolls 1d10 and gets an 8, a good hit! He adds this to the 2 for a total of 10 damage dealt to the unlucky Guardsman. If Azar had been lucky enough to roll a 10 instead of the 8, he would have also been able to roll 1d5 on Table 7–8: Energy Effects: Body, and applied those effects to the poor Guardsman as well.
 
@@ -587,7 +655,15 @@ From the Damage total, the target subtracts his Toughness Bonus and any Armour P
 
 ### Unarmed Combat (BC)
 
-Not every fight in BLACK CRUSADE requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a dirty scummer, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test. If the unarmed attack hits, it deals 1d5 – 3 Impact Damage, plus the character’s Strength Bonus. In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue. During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Zealous Hatred apply with 10s counting as 5s in terms of Damage caused. As with most melee attacks, an Unarmed attack can be Parried.
+Not every fight in BLACK CRUSADE requires bolters and power swords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a dirty scummer, teeth).
+
+To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a weapon, a Hard (–20) Weapon Skill Test.
+
+If the unarmed attack hits, it deals 1d5 – 3 Impact Damage, plus the character’s Strength Bonus. In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue.
+
+During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Zealous Hatred apply with 10s counting as 5s in terms of Damage caused.
+
+As with most melee attacks, an Unarmed attack can be Parried.
 
 #### Grappling (BC)
 
@@ -657,7 +733,11 @@ _Source: BC Core Rulebook, p. 241–245_
 
 ### The Attack (OW)
 
-The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack. Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee, unless he is firing a pistol-class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information. Assuming the attack is possible, follow these steps:
+The most common Action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack.
+
+Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee, unless he is firing a pistol-class weapon. In either case, the attacker must be aware of his target. See the Spray and Pray sidebar for additional information.
+
+Assuming the attack is possible, follow these steps:
 
 - Step One: Apply Modifiers to Attacker’s Characteristic
 - Step Two: Attacker Makes a Test
@@ -667,7 +747,11 @@ The most common Action in combat is the attack—the characters are fighting, af
 
 #### Step One: Apply Modifiers to Attacker’s Characteristic (OW)
 
-A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty on the attacker’s Ballistic Skill Test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. The GM may also impose additional penalties or bonuses to the Test if the situation warrants it. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic. The maximum total bonus that can be applied to a Test is +60. Conversely, the maximum total penalty that can be applied to a Test is –60. When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on Test penalties, some actions are simply impossible.
+A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty on the attacker’s Ballistic Skill Test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. The GM may also impose additional penalties or bonuses to the Test if the situation warrants it. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate Characteristic.
+
+The maximum total bonus that can be applied to a Test is +60. Conversely, the maximum total penalty that can be applied to a Test is –60.
+
+When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on Test penalties, some actions are simply impossible.
 
 **Example:** Sergeant Johansson wants to use a Standard Attack action to shoot his lasgun at a vile Chaos Cultist. Johansson’s Ballistic Skill is 45 and he is at Short Range, which grants him a +10 bonus. Johansson spends a Half Action to Aim, granting him another +10 bonus. In addition, the Standard Attack confers a +10 bonus to the attack roll as well. However, there is a lot of heavy mist in the area so Johansson suffers a –20 penalty as he tries to spot his target through the fog. After all bonuses and penalties have been combined, Sergeant Johansson needs to roll 55 or less on his Ballistic Skill Test to hit the Cultist (45 + 10 + 10 + 10 – 20 = 55).
 
@@ -702,7 +786,11 @@ On a successful hit, the attacker needs to determine where the hit landed. Using
 
 #### Step Four: Attacker Determines Damage (OW)
 
-After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total. For all attack rolls, count the Degrees of Success. The attacker may choose to replace the result on a single Damage die with the number of Degrees of Success from his attack roll. If the attack inflicts more than one die of Damage, the attacker may replace the result on one die of his choice with the Degrees of Success from the attack roll. If a natural 10 is rolled on any Damage die, there is a chance of Righteous Fury.
+After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total.
+
+For all attack rolls, count the Degrees of Success. The attacker may choose to replace the result on a single Damage die with the number of Degrees of Success from his attack roll. If the attack inflicts more than one die of Damage, the attacker may replace the result on one die of his choice with the Degrees of Success from the attack roll.
+
+If a natural 10 is rolled on any Damage die, there is a chance of Righteous Fury.
 
 #### Spray and Pray (OW)
 
@@ -710,17 +798,27 @@ One of the basic requirements for making an attack is that the attacker needs to
 
 #### Righteous Fury (OW)
 
-When rolling Damage after a successful attack, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit may be inflicted (this also includes a result of 10 when rolling 1d5 for Damage). After resolving the effects of the hit, one of two things may happen. If the attack dealt Damage after being reduced by Armour and Toughness Bonus (see Step Five, below), then the shot becomes more severe. The attacker then rolls 1d5 and consults the Critical Hit Table appropriate to the Damage type and location of the original attack. The target suffers all effects listed. However, the target does not count as having suffered a Critical Hit. In other words, if he takes Damage during later Turns it will affect his Wounds, not directly stack onto worsening critical effects. Talents that modify Critical Damage (such as Crack Shot and True Grit) do not modify the critical effects generated by Righteous Fury, and these critical effects do not stack if a target suffers Righteous Fury multiple times. Each roll is applied as a separate effect. Alternatively, if the attack does not do any Damage once reduced by Armour and Toughness Bonus, then the attack Deals 1 point of Damage, not reduced by Armour or Toughness. This is the extent of the Righteous Fury effect for this attack; the victim does not suffer a roll on a Critical Hit Table. This represents some weapons simply not being potent enough to deal major Damage, but still able to do harm through a “lucky hit.”
+When rolling Damage after a successful attack, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit may be inflicted (this also includes a result of 10 when rolling 1d5 for Damage). After resolving the effects of the hit, one of two things may happen.
+
+If the attack dealt Damage after being reduced by Armour and Toughness Bonus (see Step Five, below), then the shot becomes more severe. The attacker then rolls 1d5 and consults the Critical Hit Table appropriate to the Damage type and location of the original attack. The target suffers all effects listed. However, the target does not count as having suffered a Critical Hit. In other words, if he takes Damage during later Turns it will affect his Wounds, not directly stack onto worsening critical effects. Talents that modify Critical Damage (such as Crack Shot and True Grit) do not modify the critical effects generated by Righteous Fury, and these critical effects do not stack if a target suffers Righteous Fury multiple times. Each roll is applied as a separate effect.
+
+Alternatively, if the attack does not do any Damage once reduced by Armour and Toughness Bonus, then the attack Deals 1 point of Damage, not reduced by Armour or Toughness. This is the extent of the Righteous Fury effect for this attack; the victim does not suffer a roll on a Critical Hit Table. This represents some weapons simply not being potent enough to deal major Damage, but still able to do harm through a “lucky hit.”
 
 #### Righteous Fury for Player Characters and NPCs (OW)
 
-In ONLY WAR, Righteous Fury is something that both Player Characters and NPCs can inflict and suffer from. This means if a Chaos Cultist shoots a Player Character and rolls a 10 for Damage, then the Player Character suffers a 1d5 Critical result. This makes combat gritty, dangerous, and more dynamic, as the characters can suffer from flavourful (and often awful) Critical effects, and may leave combat with interesting new scars. However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Righteous Fury, he is simply slain instead. This allows for faster paced combat, and also “lucky shots” on the part of the PCs. Finally, if the GM desires, he can choose to reserve Righteous Fury for Player Characters and high level NPCs only (so only named, important NPCs can inflict it on the characters). This makes for a faster-paced, more “epic” game as the PCs may easily shrug off most attacks. It also ensures that combat moves more quickly. However, the GM should probably refrain from doing this unless he finds his combat bogging down excessively. After all, it’s not Warhammer 40,000 Roleplay if the player characters don’t suffer a few scars along the way!
+In ONLY WAR, Righteous Fury is something that both Player Characters and NPCs can inflict and suffer from. This means if a Chaos Cultist shoots a Player Character and rolls a 10 for Damage, then the Player Character suffers a 1d5 Critical result. This makes combat gritty, dangerous, and more dynamic, as the characters can suffer from flavourful (and often awful) Critical effects, and may leave combat with interesting new scars.
+
+However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Righteous Fury, he is simply slain instead. This allows for faster paced combat, and also “lucky shots” on the part of the PCs.
+
+Finally, if the GM desires, he can choose to reserve Righteous Fury for Player Characters and high level NPCs only (so only named, important NPCs can inflict it on the characters). This makes for a faster-paced, more “epic” game as the PCs may easily shrug off most attacks. It also ensures that combat moves more quickly. However, the GM should probably refrain from doing this unless he finds his combat bogging down excessively. After all, it’s not Warhammer 40,000 Roleplay if the player characters don’t suffer a few scars along the way!
 
 **Example:** Sergeant Johansson has hit the Cultist with his lasgun and proceeds to make his Damage roll. A lasgun deals 1d10+3 points of Damage. Johansson rolls 1d10 and gets an 8, a good hit! He adds this to the 3 for a total of 11 Damage dealt to the unlucky Cultist. If Johansson had been lucky enough to roll a 10 instead of the 8, he would have also been able to roll 1d5 on Table 8–8: Energy Critical Effects: Body, and applied those effects to the hapless Cultist as well.
 
 #### Tactical Combat Maps (Optional) (OW)
 
-During large combats, some players may want visual references to help keep track of enemy positions, as well as their own. The GM can accomplish this by sketching out simple overhead maps on paper. Many game stores also sell large game mats that you can draw on with wet-erase markers. These mats are usually pre-printed with squares grids or hex patterns to make measuring distances quick and easy. Tactical combat maps can be drawn to any scale, and some role-players like to combine large-scale maps with miniatures where a oneinch square represents one square metre. While tactical combat maps can be very useful, they are not necessary to play Only War. Many role-players prefer to use rich narrative descriptions to allow fellow players to simply imagine all the action. This requires players to keep a snapshot of the relative positions of all combatants in their heads, but it also allows for greater freedom in detailing the events of a combat.
+During large combats, some players may want visual references to help keep track of enemy positions, as well as their own. The GM can accomplish this by sketching out simple overhead maps on paper. Many game stores also sell large game mats that you can draw on with wet-erase markers. These mats are usually pre-printed with squares grids or hex patterns to make measuring distances quick and easy. Tactical combat maps can be drawn to any scale, and some role-players like to combine large-scale maps with miniatures where a oneinch square represents one square metre.
+
+While tactical combat maps can be very useful, they are not necessary to play Only War. Many role-players prefer to use rich narrative descriptions to allow fellow players to simply imagine all the action. This requires players to keep a snapshot of the relative positions of all combatants in their heads, but it also allows for greater freedom in detailing the events of a combat.
 
 #### Step Five: Target Applies Damage (OW)
 
@@ -730,7 +828,13 @@ From the Damage total, the target subtracts his Toughness Bonus and any Armour P
 
 ### Unarmed Combat (OW)
 
-Not every fight in Only War requires lasguns and chainswords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a sneaky Ratling, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a melee or pistol weapon, a Hard (–20) Weapon Skill Test. If the unarmed attack hits, it deals 1d5-3 Impact Damage, plus the character’s Strength Bonus. In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue. During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of Damage caused. As with most melee attacks, an Unarmed attack can be Parried.
+Not every fight in Only War requires lasguns and chainswords. Some conflicts can be settled the old-fashioned way with fists (not to mention feet and, if you’re a sneaky Ratling, teeth). To make an unarmed attack, the attacker must be engaged in melee with his opponent. The attacker then makes a Challenging (+0) Weapon Skill Test, or if his opponent is armed with a melee or pistol weapon, a Hard (–20) Weapon Skill Test.
+
+If the unarmed attack hits, it deals 1d5-3 Impact Damage, plus the character’s Strength Bonus. In addition, a successful hit that inflicts Damage equal to or greater than the target’s Toughness Bonus also inflicts one level of Fatigue.
+
+During unarmed combat, if a 10 is rolled on a die for Damage, the rules for Righteous Fury apply with 10s counting as 5s in terms of Damage caused.
+
+As with most melee attacks, an Unarmed attack can be Parried.
 
 #### Grappling (OW)
 
@@ -764,13 +868,21 @@ _Source: OW Core Rulebook, p. 250–253_
 
 ### The Attack (DH2)
 
-The most common action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack. Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee, unless he is firing a Pistol-class weapon. In either case, the attacker must be aware of his target; see the Spray and Pray sidebar (page 224) for additional information. Assuming the attack is possible, follow these steps:
+The most common action in combat is the attack—the characters are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Before an attack is made, the GM should verify that the attack is even possible by checking the basic requirements for the attack.
+
+Melee attacks require the attacker to be engaged in melee combat with his target. Ranged attacks cannot be made if the attacker is engaged in melee, unless he is firing a Pistol-class weapon. In either case, the attacker must be aware of his target; see the Spray and Pray sidebar (page 224) for additional information.
+
+Assuming the attack is possible, follow these steps:
 
 - Step One: Apply Modifiers to Attacker’s Characteristic
 - Step Two: Attacker Makes a Test
 - Step Three: Attacker Determines Hit Location
 - Step Four: Attacker Determines Damage
-- Step Five: Target Applies Damage steP one: aPPly modifiers to attaCker’s CharaCteristiC A melee attack requires the attacker to make a Weapon Skill test. A ranged attack requires the attacker to make a Ballistic Skill test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty on the attacker’s Ballistic Skill test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. The GM can also impose additional penalties or bonuses to the test if the situation warrants it. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate characteristic. The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60. When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible, and no test is permissible.
+- Step Five: Target Applies Damage steP one: aPPly modifiers to attaCker’s CharaCteristiC A melee attack requires the attacker to make a Weapon Skill test. A ranged attack requires the attacker to make a Ballistic Skill test. There are many instances where one or more factors make performing an attack easier or more difficult than normal. For example, using the Full Auto Burst attack action imposes a –10 penalty on the attacker’s Ballistic Skill test, whereas a Standard Attack grants a +10 bonus whether the attack is melee or ranged. The GM can also impose additional penalties or bonuses to the test if the situation warrants it. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the appropriate characteristic.
+
+  The maximum total bonus that can be applied to a test is +60. Conversely, the maximum total penalty that can be applied to a test is –60.
+
+  When adjudicating difficulty, common sense should prevail. Regardless of the usual limits on test penalties, some actions are simply impossible, and no test is permissible.
 
 EXAMPLE Arbitrator Kol Merlow wants to use a Standard Attack action to shoot his autogun at a suspected cultist. Merlow’s Ballistic Skill is 45 and he is at Short range, which grants him a +10 bonus. Merlow spends a Half Action to Aim, granting him another +10 bonus. In addition, the Standard Attack confers a +10 bonus to the attack roll. However, there is a very heavy mist in the underhive area, so Merlow suffers a –20 penalty as he tries to spot his target through the fog. After all bonuses and penalties have been combined, Merlow needs to roll 55 or less on his Ballistic Skill test to hit the cultist (45 + 10 + 10 + 10 – 20 = 55).
 
@@ -805,11 +917,17 @@ EXAMPLE Merlow’s Ballistic Skill test to hit the Cultist resulted in a percent
 
 #### Step Four: Attacker Determines Damage (DH2)
 
-After the Hit Location has been determined, the attacker determines the damage dealt by each hit the attack inflicted. Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers for each hit. Finally, if the attack involved a melee weapon, add the attacker’s Strength bonus. The result is the damage total. For all attack rolls, count the degrees of success. The attacker can replace the result on a single damage die with the number of degrees of success from his attack roll. If the attack inflicts more than one hit or more than one die of damage, the attacker can replace the result on one die of his choice with the degrees of success from the attack roll. If a natural 10 is rolled any damage die for a given hit, the hit inflicts Righteous Fury.
+After the Hit Location has been determined, the attacker determines the damage dealt by each hit the attack inflicted. Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers for each hit. Finally, if the attack involved a melee weapon, add the attacker’s Strength bonus. The result is the damage total.
+
+For all attack rolls, count the degrees of success. The attacker can replace the result on a single damage die with the number of degrees of success from his attack roll. If the attack inflicts more than one hit or more than one die of damage, the attacker can replace the result on one die of his choice with the degrees of success from the attack roll. If a natural 10 is rolled any damage die for a given hit, the hit inflicts Righteous Fury.
 
 #### Righteous Fury (DH2)
 
-When rolling damage after a successful hit, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit might be inflicted. This also includes a result of 10 when rolling 1d5 for damage. After resolving the effects of the hit, one of two things can happen. If the hit dealt damage after being reduced by Armour and Toughness bonus (see Step Five: Target Applies Damage later on this page), then the hit becomes more severe. The attacker then rolls 1d5 and consults the Critical Effects table appropriate to the damage type and location of the original attack. The target suffers all effects listed. However, the target does not count as having suffered Critical damage. In other words, if he takes damage during later turns, it affects his wounds, not directly stacking onto worsening Critical Effects. Talents that modify Critical damage (such as Deathdealer and True Grit) do not modify the critical effects generated by Righteous Fury, and these effects do not stack if a target suffers Righteous Fury multiple times. Each roll is applied as a separate effect. Alternatively, if the hit does not deal any damage once reduced by Armour and Toughness bonus, then the hit deals 1 point of damage, not reduced by Armour or Toughness. This is the extent of the Righteous Fury effect for this hit; the victim does not suffer a roll on a Critical Effect table. This represents some weapons simply not being potent enough to deal major damage, but still able to do harm through a “lucky shot.”
+When rolling damage after a successful hit, if any die rolled results in a natural 10 (rolling the 10 result on a 10 sided die), a particularly bloody and spectacular hit might be inflicted. This also includes a result of 10 when rolling 1d5 for damage. After resolving the effects of the hit, one of two things can happen.
+
+If the hit dealt damage after being reduced by Armour and Toughness bonus (see Step Five: Target Applies Damage later on this page), then the hit becomes more severe. The attacker then rolls 1d5 and consults the Critical Effects table appropriate to the damage type and location of the original attack. The target suffers all effects listed. However, the target does not count as having suffered Critical damage. In other words, if he takes damage during later turns, it affects his wounds, not directly stacking onto worsening Critical Effects. Talents that modify Critical damage (such as Deathdealer and True Grit) do not modify the critical effects generated by Righteous Fury, and these effects do not stack if a target suffers Righteous Fury multiple times. Each roll is applied as a separate effect.
+
+Alternatively, if the hit does not deal any damage once reduced by Armour and Toughness bonus, then the hit deals 1 point of damage, not reduced by Armour or Toughness. This is the extent of the Righteous Fury effect for this hit; the victim does not suffer a roll on a Critical Effect table. This represents some weapons simply not being potent enough to deal major damage, but still able to do harm through a “lucky shot.”
 
 <!-- errata -->
 
@@ -827,7 +945,9 @@ _Source: DH2 Errata and FAQ v1.2, p. 13_
 
 #### Righteous Fury for Player Characters and NPCs (DH2)
 
-In DARK HERESY, Righteous Fury is something that both Player Characters and major NPCs can inflict and suffer. This means if a cult magos shoots a Player Character and rolls a 10 for damage, then the Player Character suffers a 1d5 Critical Effect result. This makes combat gritty, dangerous, and more dynamic, as the characters can suffer from flavourful (and often awful) Critical damage, and can leave combat with interesting new scars. However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Righteous Fury, he is simply slain instead. These Troop level NPCs also usually cannot benefit from this rule when inflicting damage on the Acolytes. See page 380 for more on NPC Types and their special rules.
+In DARK HERESY, Righteous Fury is something that both Player Characters and major NPCs can inflict and suffer. This means if a cult magos shoots a Player Character and rolls a 10 for damage, then the Player Character suffers a 1d5 Critical Effect result. This makes combat gritty, dangerous, and more dynamic, as the characters can suffer from flavourful (and often awful) Critical damage, and can leave combat with interesting new scars.
+
+However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Righteous Fury, he is simply slain instead. These Troop level NPCs also usually cannot benefit from this rule when inflicting damage on the Acolytes. See page 380 for more on NPC Types and their special rules.
 
 ### Stray Shots (DH2)
 

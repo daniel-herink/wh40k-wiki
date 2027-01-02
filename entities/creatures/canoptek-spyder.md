@@ -3,7 +3,7 @@ title: "Canoptek Spyder"
 slug: canoptek-spyder
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw, bc]
 tags: [creature, necrons, line-dw, line-bc]
 sources:
@@ -72,7 +72,9 @@ _Source: DW The Outer Reach, p. 133_
 
 ### Description
 
-It is possible, even likely, that there have been many more expeditions into the Necron tombs scattered across the Jericho Reach than even the Dead Cabal realises. Brash explorers, colonists, and even the Deathwatch might enter a Necron tomb, or merely stray too close, and be forced to fight for their lives without ever seeing an actual Necron. While the Necrons of the Suhbekhar dynasty have only recently begun to stir, their servants have been active down through the aeons, guarding their slumbering masters and maintaining the complex stasis machines that house them. After the tomb’s primary computer, Canoptek Spyders are the chief coordinators of the tomb’s guardians. Canoptek Spyders are designed for maintenance, but are more than capable of dealing with intruders, and coordinating the actions of their subservient robots in defence of the tomb. Canoptek Spyders are huge metal constructs, their immense weight effortlessly propelled by sophisticated grav engines. Their bodies are large and rounded in order to accommodate the internal systems that construct Canoptek Scarabs as needed. This, combined with their multiple limbs and compound visual sensors, give an arachnoid aspect that enhances the fearful appearance of these monstrous robots. The fabricator claws that allow Canoptek Spyders to effect repairs on nearly any of the tomb’s systems also make for frighteningly destructive weapons, and they sometimes sport additional weaponry. When the Necrons do rise from their crypts, Canoptek Spyders often accompany them in battle, both for their combat abilities and their capability for repairing damage that is beyond even the abilities of their Necron masters’ advanced systems.
+It is possible, even likely, that there have been many more expeditions into the Necron tombs scattered across the Jericho Reach than even the Dead Cabal realises. Brash explorers, colonists, and even the Deathwatch might enter a Necron tomb, or merely stray too close, and be forced to fight for their lives without ever seeing an actual Necron. While the Necrons of the Suhbekhar dynasty have only recently begun to stir, their servants have been active down through the aeons, guarding their slumbering masters and maintaining the complex stasis machines that house them. After the tomb’s primary computer, Canoptek Spyders are the chief coordinators of the tomb’s guardians. Canoptek Spyders are designed for maintenance, but are more than capable of dealing with intruders, and coordinating the actions of their subservient robots in defence of the tomb.
+
+Canoptek Spyders are huge metal constructs, their immense weight effortlessly propelled by sophisticated grav engines. Their bodies are large and rounded in order to accommodate the internal systems that construct Canoptek Scarabs as needed. This, combined with their multiple limbs and compound visual sensors, give an arachnoid aspect that enhances the fearful appearance of these monstrous robots. The fabricator claws that allow Canoptek Spyders to effect repairs on nearly any of the tomb’s systems also make for frighteningly destructive weapons, and they sometimes sport additional weaponry. When the Necrons do rise from their crypts, Canoptek Spyders often accompany them in battle, both for their combat abilities and their capability for repairing damage that is beyond even the abilities of their Necron masters’ advanced systems.
 
 _Source: DW The Outer Reach, p. 133–134_
 
@@ -123,6 +125,8 @@ _Source: BC Tome of Fate, p. 112_
 
 ### Description
 
-Canoptek Spyders are enormous devices, with rounded bodies and numerous claws giving a frightening arachnoid appearance. They are the guardians and custodians of the Necron tombs, hovering through the corridors and maintaining the ancient systems that sustain the Necrons in their deathless slumber. These constructs direct the efforts of subservient mechanisms, including Canoptek Wraiths and Canoptek Scarabs. When an intrusion into a dormant Necron tomb is detected, Canoptek Spyders both coordinate the defence and attack directly. The fabricator claws which allow the Spyders to make such efficient repairs are more than capable of ripping through armour, flesh, and bone, and they sometimes sport additional ranged weaponry. Once a Tomb World has awoken, Spyders may accompany their masters on raids and campaigns of conquest. Not only are they deadly combatants, but their Fabricator Arrays make the already resilient Necrons all but indestructible.
+Canoptek Spyders are enormous devices, with rounded bodies and numerous claws giving a frightening arachnoid appearance. They are the guardians and custodians of the Necron tombs, hovering through the corridors and maintaining the ancient systems that sustain the Necrons in their deathless slumber. These constructs direct the efforts of subservient mechanisms, including Canoptek Wraiths and Canoptek Scarabs.
+
+When an intrusion into a dormant Necron tomb is detected, Canoptek Spyders both coordinate the defence and attack directly. The fabricator claws which allow the Spyders to make such efficient repairs are more than capable of ripping through armour, flesh, and bone, and they sometimes sport additional ranged weaponry. Once a Tomb World has awoken, Spyders may accompany their masters on raids and campaigns of conquest. Not only are they deadly combatants, but their Fabricator Arrays make the already resilient Necrons all but indestructible.
 
 _Source: BC Tome of Fate, p. 112_

@@ -3,7 +3,7 @@ title: "Sentinel"
 slug: sentinel
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt, ow, dh2]
 tags: [vehicle, imperial-guard, line-rt, line-ow, line-dh2]
 sources:
@@ -106,7 +106,11 @@ Some Sentinels are used to clear out large areas of forest and jungle using a sp
 
 ### Description
 
-Small and lightly built, the Sentinel is mostly employed as a reconnaissance walker, ranging far ahead of the main advance in order to find areas where the enemy is concentrated the most or to launch ambushes upon the enemy’s own forward elements. They also make excellent close support weapon platforms, especially in tight quarters where their exceptional mobility and capacity to move and fire heavy weapons comes into its own. Sentinels have very little armour, and most variants leave their single pilot exposed to the elements. This makes them illsuited to drawn-out conflicts or front line action. Sentinel pilots often have to be very careful about the targets they choose, and learn to value their small walker’s quick ground speeds. Variants with enclosed cockpits and even heavy armour do exist, but these are rarely used for reconnaissance roles. Sentinels can be equipped with a wide variety of weapon systems that give Guard commanders a decent amount of options as to what types of targets they want their Sentinel squadrons to attack. The multi-laser is the most frequently used, but long-ranged autocannons and powerful lascannons are also quite common. There are even some specialist designs, such as the Elysian Drop Sentinel, that make use of very powerful weapons such as the multi-melta, a weapon not usually seen outside of the heaviest Imperial Guard Armoured Companies. This level of tactical ability, along with their capacity for traversing more terrain types than heavier vehicles, makes the Sentinel a valuable asset to the Imperial Guard and gives Guard commanders a higher level of strategic flexibility.
+Small and lightly built, the Sentinel is mostly employed as a reconnaissance walker, ranging far ahead of the main advance in order to find areas where the enemy is concentrated the most or to launch ambushes upon the enemy’s own forward elements. They also make excellent close support weapon platforms, especially in tight quarters where their exceptional mobility and capacity to move and fire heavy weapons comes into its own.
+
+Sentinels have very little armour, and most variants leave their single pilot exposed to the elements. This makes them illsuited to drawn-out conflicts or front line action. Sentinel pilots often have to be very careful about the targets they choose, and learn to value their small walker’s quick ground speeds. Variants with enclosed cockpits and even heavy armour do exist, but these are rarely used for reconnaissance roles.
+
+Sentinels can be equipped with a wide variety of weapon systems that give Guard commanders a decent amount of options as to what types of targets they want their Sentinel squadrons to attack. The multi-laser is the most frequently used, but long-ranged autocannons and powerful lascannons are also quite common. There are even some specialist designs, such as the Elysian Drop Sentinel, that make use of very powerful weapons such as the multi-melta, a weapon not usually seen outside of the heaviest Imperial Guard Armoured Companies. This level of tactical ability, along with their capacity for traversing more terrain types than heavier vehicles, makes the Sentinel a valuable asset to the Imperial Guard and gives Guard commanders a higher level of strategic flexibility.
 
 _Source: OW Core Rulebook, p. 220_
 

@@ -3,7 +3,7 @@ title: "Chainaxe (Legion)"
 slug: chainaxe-legion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -42,12 +42,16 @@ _Source: BC Core Rulebook, p. 163_
 
 ## Category notes
 
-**Chain Weapons** (BC Core Rulebook, p. 163): Chain weapons have been a popular choice for warriors from the days of the Great Betrayal. Brutal and merciless, they were the perfect assault weapon for the Crusades. All use rapidly whirling chains of serrated metallic teeth that run across the weapon’s striking edge, ensuring that even a glancing blow can rip apart armour and reduce flesh to gory ruin. Few users bother to disguise their loud engine noise, preferring the recognisable sound and sight of the weapon to instil greater terror in their foes. To use chain weapons the Heretic must have the Weapon Training (Chain) Talent.
+**Chain Weapons** (BC Core Rulebook, p. 163): Chain weapons have been a popular choice for warriors from the days of the Great Betrayal. Brutal and merciless, they were the perfect assault weapon for the Crusades. All use rapidly whirling chains of serrated metallic teeth that run across the weapon’s striking edge, ensuring that even a glancing blow can rip apart armour and reduce flesh to gory ruin. Few users bother to disguise their loud engine noise, preferring the recognisable sound and sight of the weapon to instil greater terror in their foes.
+
+To use chain weapons the Heretic must have the Weapon Training (Chain) Talent.
 
 ## Using Legion Weapons
 
 Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not a Chaos Space Marine.
 
-The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
+The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all.
+
+In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
 
 _Source: BC Core Rulebook, p. 167_

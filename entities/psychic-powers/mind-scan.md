@@ -3,7 +3,7 @@ title: "Mind Scan"
 slug: mind-scan
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw, dh2]
 tags: [psychic-power, telepathy, astropath-powers, line-dh1, line-rt, line-dw, line-dh2]
 sources:
@@ -70,7 +70,9 @@ _Source: RT Core Rulebook, p. 165_
 
 ### Deathwatch
 
-The psyker extends his mind to contact and identify other sentient minds within range, even if they are out of sight, enabling him to garner impressions and information about the consciousnesses. The level of information gathered depends on PR as detailed on Table 6–5: Mind Scan. Untouchables and other psychically inert creatures are invisible to Mind Scan. Individuals with psychic resistance or similar protections may also be hidden (the GM may make secret Opposed Willpower tests against the psyker to see if they remain hidden from him).
+The psyker extends his mind to contact and identify other sentient minds within range, even if they are out of sight, enabling him to garner impressions and information about the consciousnesses. The level of information gathered depends on PR as detailed on Table 6–5: Mind Scan.
+
+Untouchables and other psychically inert creatures are invisible to Mind Scan. Individuals with psychic resistance or similar protections may also be hidden (the GM may make secret Opposed Willpower tests against the psyker to see if they remain hidden from him).
 
 **Table 6–5: Mind Scan**
 

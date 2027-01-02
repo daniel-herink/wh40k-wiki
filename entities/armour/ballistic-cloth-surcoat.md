@@ -3,7 +3,7 @@ title: "Ballistic Cloth Surcoat"
 slug: ballistic-cloth-surcoat
 type: armour
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -22,6 +22,8 @@ sources:
 
 ### Dark Heresy (1st ed.)
 
-Many senior Arbitrators wear formal surcoats over their carapace armour in the discharge of their duties. The origin of this practice is unknown, but is apocryphally said to have begun on Terra, where the corrosive acid rain of that most holy of hive worlds tends to strip the paint off unprotected armour. The advanced weave of these garments adds somewhat to the protective quality of the carapace armour beneath. This article of clothing adds +1 AP to the arms and body of the wearer, and can be worn over other armour, provided it has been tailor-made for the wearer and their equipment.
+Many senior Arbitrators wear formal surcoats over their carapace armour in the discharge of their duties. The origin of this practice is unknown, but is apocryphally said to have begun on Terra, where the corrosive acid rain of that most holy of hive worlds tends to strip the paint off unprotected armour. The advanced weave of these garments adds somewhat to the protective quality of the carapace armour beneath.
+
+This article of clothing adds +1 AP to the arms and body of the wearer, and can be worn over other armour, provided it has been tailor-made for the wearer and their equipment.
 
 _Source: DH1 Book of Judgement, p. 66_

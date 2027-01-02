@@ -3,7 +3,7 @@ title: "Specialities (OW)"
 slug: specialities
 type: index
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, index, line-ow]
 sources:
@@ -90,7 +90,9 @@ Specialities are unique roles that each character fills within his or her Squad.
 
 –Captain Jorge Melial, 874th Horlus Grenadiers
 
-Guardsmen are the basic grunts of the Imperial Guard. From the stolid Cadians to the flashy Mordians to the masked ranks of the Deathkorps of Krieg, these men and women are what are typically thought of by the average Imperial citizen as “Imperial Guard”, when they are thought of at all. They form the bulk of the massive Imperial Guard. Guardsmen dig trenches, drive tanks, operate radios, handle ordnance, win battles, and die by the countless thousands for the glory of Him on Earth. In the eyes of the Departmento Munitorum, these Guardsmen are all simply Guardsmen, regardless of history, speciality, or personality. A Guardsman can be tough and strong, capable of wielding large, heavy weaponry, or have lightning reflexes and pilot a Sentinel like no other, or be a strong leader of men, unwavering in the face of the Emperor’s enemies, but still be nothing more than a statistic on the sheets of the Departmento Munitorum. Because of this, on the individual level, there are no official ranks or titles for the members of an Imperial Guard Squad. How a regiment breaks their Squad up, or titles their specialists—or decides if they even have specialists at all—is left entirely in the hands of the regiment, and can vary greatly across the Imperium.
+Guardsmen are the basic grunts of the Imperial Guard. From the stolid Cadians to the flashy Mordians to the masked ranks of the Deathkorps of Krieg, these men and women are what are typically thought of by the average Imperial citizen as “Imperial Guard”, when they are thought of at all. They form the bulk of the massive Imperial Guard. Guardsmen dig trenches, drive tanks, operate radios, handle ordnance, win battles, and die by the countless thousands for the glory of Him on Earth.
+
+In the eyes of the Departmento Munitorum, these Guardsmen are all simply Guardsmen, regardless of history, speciality, or personality. A Guardsman can be tough and strong, capable of wielding large, heavy weaponry, or have lightning reflexes and pilot a Sentinel like no other, or be a strong leader of men, unwavering in the face of the Emperor’s enemies, but still be nothing more than a statistic on the sheets of the Departmento Munitorum. Because of this, on the individual level, there are no official ranks or titles for the members of an Imperial Guard Squad. How a regiment breaks their Squad up, or titles their specialists—or decides if they even have specialists at all—is left entirely in the hands of the regiment, and can vary greatly across the Imperium.
 
 Despite the lack of hard and fast Departmento Munitorum definitions of the different roles a Guardsman can play within a Squad, there is still a great diversity. In ONLY WAR, Guardsmen Specialities are broken into five general archetypes, that cover the typical skill-sets a “grunt” Guardsman could have. Guardsmen who fill these Specialities may have completely different titles from regiment to regiment, but all still serve the same general purpose.
 
@@ -102,7 +104,9 @@ Despite the lack of hard and fast Departmento Munitorum definitions of the diffe
 
 #### Support Specialists
 
-Support Specialists are elite members of the Imperial Guard who possess advanced training or unique natural talents. Some, like the Commissar, hold positions of great respect among the Guard, while others, such as the Sanctioned Psyker, are feared or reviled. No matter their rank or position within the Imperial Guard, these Specialists’ first priority is the same as the rankand-file Guardsmen with whom they serve: to serve the God-Emperor, to bring his light to the dark corners of the galaxy, and to punish his foes without mercy. In ONLY WAR, there are seven different types of Support Specialists that can be part of an Imperial Guard Squad.
+Support Specialists are elite members of the Imperial Guard who possess advanced training or unique natural talents. Some, like the Commissar, hold positions of great respect among the Guard, while others, such as the Sanctioned Psyker, are feared or reviled. No matter their rank or position within the Imperial Guard, these Specialists’ first priority is the same as the rankand-file Guardsmen with whom they serve: to serve the God-Emperor, to bring his light to the dark corners of the galaxy, and to punish his foes without mercy.
+
+In ONLY WAR, there are seven different types of Support Specialists that can be part of an Imperial Guard Squad.
 
 - Commissar: Great leaders raised in the legendary Schola Progenium, these men and women enforce morale over the rank-and-file troops with an iron fist.
 - Ministorum Priest: Bringing the light of the God-Emperor to the battlefield, Ministorum Priests inspire the troops around them, not just with their preaching, but by fighting their foes with their massive Eviscerator chainswords.

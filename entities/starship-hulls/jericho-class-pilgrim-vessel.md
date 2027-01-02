@@ -3,7 +3,7 @@ title: "Jericho-class Pilgrim Vessel"
 slug: jericho-class-pilgrim-vessel
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, transport, line-rt]
 sources:
@@ -31,6 +31,8 @@ sources:
 
 ## Description
 
-The gigantic Jericho pilgrim ships are converted refinery vessels. Their huge fuel tanks are rebuilt into hundreds of passenger compartments, and a single ship can hold many thousands of the faithful. Accommodations vary; for those with the Thrones, the trip can be relatively pleasant, but most must make do with bilge-berths and corpse rations in the ship’s cavernous cargo bays. A Jericho can also be repurposed to carry cargo. The ships themselves are large, slow, and unwieldy. Most do sport some weapons to discourage pirates, though most buccaneers might look for richer targets.
+The gigantic Jericho pilgrim ships are converted refinery vessels. Their huge fuel tanks are rebuilt into hundreds of passenger compartments, and a single ship can hold many thousands of the faithful. Accommodations vary; for those with the Thrones, the trip can be relatively pleasant, but most must make do with bilge-berths and corpse rations in the ship’s cavernous cargo bays. A Jericho can also be repurposed to carry cargo.
+
+The ships themselves are large, slow, and unwieldy. Most do sport some weapons to discourage pirates, though most buccaneers might look for richer targets.
 
 _Source: RT Core Rulebook, p. 195_

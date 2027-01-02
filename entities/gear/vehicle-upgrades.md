@@ -3,7 +3,7 @@ title: "Vehicle Upgrades"
 slug: gear/vehicle-upgrades
 type: gear-category
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw, ow]
 tags: [gear, vehicle-upgrades] 
 sources:

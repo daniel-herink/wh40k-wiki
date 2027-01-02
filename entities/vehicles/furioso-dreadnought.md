@@ -3,7 +3,7 @@ title: "Furioso Dreadnought"
 slug: furioso-dreadnought
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, space-marines, line-dw]
 sources:
@@ -52,6 +52,8 @@ sources:
 
 ## Description
 
-Furioso Dreadnoughts are amongst the most ancient and venerable of all Dreadnoughts, many dating back to the Horus Heresy and bearing scars earned during the Siege of Terra, more than ten millennia before. Every Furioso is a living relic, a grand testament to the Blood Angels’ history and traditions. Each Furioso contains a mighty warrior, an experienced and renowned Battle-Brother, whose insights into the ways of war are greatly valued by even the wisest of commanders. A Furioso is typically armed with a pair of crushing clawed fists known as Bloodfists, but an assortment of other variants are known to exist, which are described on page 42.
+Furioso Dreadnoughts are amongst the most ancient and venerable of all Dreadnoughts, many dating back to the Horus Heresy and bearing scars earned during the Siege of Terra, more than ten millennia before. Every Furioso is a living relic, a grand testament to the Blood Angels’ history and traditions. Each Furioso contains a mighty warrior, an experienced and renowned Battle-Brother, whose insights into the ways of war are greatly valued by even the wisest of commanders.
+
+A Furioso is typically armed with a pair of crushing clawed fists known as Bloodfists, but an assortment of other variants are known to exist, which are described on page 42.
 
 _Source: DW First Founding, p. 42_

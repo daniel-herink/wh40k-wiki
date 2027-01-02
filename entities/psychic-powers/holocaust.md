@@ -3,7 +3,7 @@ title: "Holocaust"
 slug: holocaust
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dh2]
 tags: [psychic-power, pyromancy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -43,7 +43,11 @@ _Source: DH1 Core Rulebook, p. 176_
 
 ### Rogue Trader
 
-All creatures and objects except the user within Range suffers Xd10 E Damage, where X is equal to the user’s Psy Rating times 2. The user takes 1d10 E Damage plus his Psy Rating for each Round he sustains this Technique. All Damage dealt by Holocaust ignores Toughness, Armour, Fields and Immunities, and can otherwise not be prevented. Any who are slain by Holocaust (including Warp Entities) are killed forever, as its flames burn across all dimensions, and immolate the spirit. Wounds caused by Holocaust may not be healed by any Psychic Techniques. Overbleed 10: Increase this Technique’s effective Psy Rating by 1.
+All creatures and objects except the user within Range suffers Xd10 E Damage, where X is equal to the user’s Psy Rating times 2. The user takes 1d10 E Damage plus his Psy Rating for each Round he sustains this Technique. All Damage dealt by Holocaust ignores Toughness, Armour, Fields and Immunities, and can otherwise not be prevented.
+
+Any who are slain by Holocaust (including Warp Entities) are killed forever, as its flames burn across all dimensions, and immolate the spirit.
+
+Wounds caused by Holocaust may not be healed by any Psychic Techniques. Overbleed 10: Increase this Technique’s effective Psy Rating by 1.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 9_
 

@@ -3,7 +3,7 @@ title: "Ork Speed Freak"
 slug: ork-speed-freak
 type: creature
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [creature, orks, line-rt, line-ow]
 sources:
@@ -68,7 +68,11 @@ _Source: RT The Koronus Bestiary, p. 78_
 
 –Chor “Da Bluddrokk,” Speed Freak Pilot,
 
-If the life of an Ork is filled with fighting, noisy weapons and equipment, and headfirst charges regardless of circumstance, then the life of a Speed Freak is all that times one hundred. These xenos have dedicated their entire being to the extreme; whether that is barrelling into combat on the back of a warbike or piloting a voidship at full speed through an asteroid field. Speed Freaks are members of the Ork Kult of Speed, a collection of fanatical greenskins who value extreme velocities in all that they do. Everything in their life revolves around this principle. From this group the most skilled (and insane) voidship pilots are chosen, always eager and ready to perform even the most reckless and dangerous manoeuvres their Kaptin might command. Most Speed Freak pilots actually perform them when they are not asked, or even if specifically commanded not to. Throughout the Expanse, most consider Speed Freaks crazy even by Ork standards. They think nothing of sling-shotting a Kill Kroozer around a neutron star to give them an increase in speed for an attack run; never mind the lethal levels of radiation this exposes the crew to in this tactic. Voidship pilot Speed Freaks have also been known to begin slowly cackling as they approach a battle; this maniacal laugh grows in intensity as they get closer and closer to the combat. In the final stretch, all sanity is seemingly lost as the crazed laughter echoes throughout the ship’s bridge and the pilot increases speed beyond any safe levels to ram his ship directly into an enemy vessel. Even with these behaviours well known, Kaptins go out of their way to recruit Speed Freak pilots for their ships.
+If the life of an Ork is filled with fighting, noisy weapons and equipment, and headfirst charges regardless of circumstance, then the life of a Speed Freak is all that times one hundred. These xenos have dedicated their entire being to the extreme; whether that is barrelling into combat on the back of a warbike or piloting a voidship at full speed through an asteroid field.
+
+Speed Freaks are members of the Ork Kult of Speed, a collection of fanatical greenskins who value extreme velocities in all that they do. Everything in their life revolves around this principle. From this group the most skilled (and insane) voidship pilots are chosen, always eager and ready to perform even the most reckless and dangerous manoeuvres their Kaptin might command. Most Speed Freak pilots actually perform them when they are not asked, or even if specifically commanded not to.
+
+Throughout the Expanse, most consider Speed Freaks crazy even by Ork standards. They think nothing of sling-shotting a Kill Kroozer around a neutron star to give them an increase in speed for an attack run; never mind the lethal levels of radiation this exposes the crew to in this tactic. Voidship pilot Speed Freaks have also been known to begin slowly cackling as they approach a battle; this maniacal laugh grows in intensity as they get closer and closer to the combat. In the final stretch, all sanity is seemingly lost as the crazed laughter echoes throughout the ship’s bridge and the pilot increases speed beyond any safe levels to ram his ship directly into an enemy vessel. Even with these behaviours well known, Kaptins go out of their way to recruit Speed Freak pilots for their ships.
 
 #### The Shipbreaker Run
 

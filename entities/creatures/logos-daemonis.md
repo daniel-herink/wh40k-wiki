@@ -3,7 +3,7 @@ title: "Logos Daemonis"
 slug: logos-daemonis
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, tech-heresy-and-constructs, line-dh1]
 sources:
@@ -61,9 +61,17 @@ _Source: DH1 Creatures Anathema, p. 25_
 
 ## Description
 
-The Calixian warp is fickle and sometimes the very shape and movement of objects within the Materium can excite the tides of the Immaterium. Then the barrier between realities thins and daemons far beyond any human conception or emotion spill forth to wreck brief havoc. This type of event has happened often enough that the Inquisition in the Calixis Sector has become aware of it. Certain complex configurations of rods, spindles, and other structures can conjure forth daemons and the fury of the Empyrean when manipulated in a particular fashion. The Ordos know these configurations as Logi Daemonis—a term derived from the babblings of witches and careful notes of heretek tech-priests who sought revelation from Empyric engineering. Numerous suppressed references refer to “logi maleficium,” “perfect words,” “warp-questions,” and the like.
+The Calixian warp is fickle and sometimes the very shape and movement of objects within the Materium can excite the tides of the Immaterium. Then the barrier between realities thins and daemons far beyond any human conception or emotion spill forth to wreck brief havoc.
 
-To the Ordos, a Logos Daemonis construct is an instruction to foul beasts of the Empyrean and a danger to Mankind by its apparently innocent nature until moved into the final configuration. The attendance of any other form of warpcraft or psyker taint is not necessary for a Logos to activate and call down destruction upon all around it. The Inquisition has never obtained an intact Logos to examine, as the fury of a warp manifestation destroys that which created it. Known Logi have existed within manufactory equipment and moving scaffolds, or were crafted by the insane in the form of folding metal-wicker altars. All recorded daemonic manifestations created by Logi have occurred in crowded holy places: cathedrals, saint’s shrines, and Mechanicus manufactories. The Ordos considers this last fact as proof of malign intent, as it is the nature of the Archenemy to strike at the holiest places of the Imperial Creed. An active manifestation begins with the raw light of the warp pouring forth from the Logos, as the barrier of the Materium gives way. The warp-light will drive weak men mad, burn flesh, and set fire to flammable materials. Invisible warp-spirits pour from a Logos to possess terrified Imperial citizens, forcing them to stand and watch the warp-light until they combust—or walk into the warp to be destroyed. More powerful daemons emerge from the Logos as fires start to burn and Imperial citizens flee or die. They ripple forth as streaming ribbons of warp-matter, formed into shifting shapes and outlines that hurt the mind. The ribbons knot into central bodies and create limbs by enmeshing the dead and possessed with loops of warp-stuff. In the midst of fire, warp-light, and insanity, these strange daemons stride about the zone of manifestation until the Logos melts and the grasp of the Empyrean fades.
+This type of event has happened often enough that the Inquisition in the Calixis Sector has become aware of it. Certain complex configurations of rods, spindles, and other structures can conjure forth daemons and the fury of the Empyrean when manipulated in a particular fashion. The Ordos know these configurations as Logi Daemonis—a term derived from the babblings of witches and careful notes of heretek tech-priests who sought revelation from Empyric engineering. Numerous suppressed references refer to “logi maleficium,” “perfect words,” “warp-questions,” and the like.
+
+To the Ordos, a Logos Daemonis construct is an instruction to foul beasts of the Empyrean and a danger to Mankind by its apparently innocent nature until moved into the final configuration. The attendance of any other form of warpcraft or psyker taint is not necessary for a Logos to activate and call down destruction upon all around it.
+
+The Inquisition has never obtained an intact Logos to examine, as the fury of a warp manifestation destroys that which created it. Known Logi have existed within manufactory equipment and moving scaffolds, or were crafted by the insane in the form of folding metal-wicker altars. All recorded daemonic manifestations created by Logi have occurred in crowded holy places: cathedrals, saint’s shrines, and Mechanicus manufactories. The Ordos considers this last fact as proof of malign intent, as it is the nature of the Archenemy to strike at the holiest places of the Imperial Creed.
+
+An active manifestation begins with the raw light of the warp pouring forth from the Logos, as the barrier of the Materium gives way. The warp-light will drive weak men mad, burn flesh, and set fire to flammable materials. Invisible warp-spirits pour from a Logos to possess terrified Imperial citizens, forcing them to stand and watch the warp-light until they combust—or walk into the warp to be destroyed.
+
+More powerful daemons emerge from the Logos as fires start to burn and Imperial citizens flee or die. They ripple forth as streaming ribbons of warp-matter, formed into shifting shapes and outlines that hurt the mind. The ribbons knot into central bodies and create limbs by enmeshing the dead and possessed with loops of warp-stuff. In the midst of fire, warp-light, and insanity, these strange daemons stride about the zone of manifestation until the Logos melts and the grasp of the Empyrean fades.
 
 ### Adventure Seeds
 

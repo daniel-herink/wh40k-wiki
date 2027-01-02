@@ -3,7 +3,7 @@ title: "Fire Shield"
 slug: fire-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, pyromancy, line-ow, line-dh2]
 sources:
@@ -34,7 +34,9 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-With a sweep of his hand, the psyker surrounds himself with a wall of writhing flame. The living fire lashes out at his attackers, sending tendrils of flame lashing at any foolish enough to take him on. While this power is in effect, any creatures in range and line of sight that successfully hit the Psyker with an Attack immediately suffer Energy Damage equal to the psyker’s Psy Rating, this Damage is not reduced by Armour or Toughness.
+With a sweep of his hand, the psyker surrounds himself with a wall of writhing flame. The living fire lashes out at his attackers, sending tendrils of flame lashing at any foolish enough to take him on.
+
+While this power is in effect, any creatures in range and line of sight that successfully hit the Psyker with an Attack immediately suffer Energy Damage equal to the psyker’s Psy Rating, this Damage is not reduced by Armour or Toughness.
 
 _Source: OW Core Rulebook, p. 234_
 

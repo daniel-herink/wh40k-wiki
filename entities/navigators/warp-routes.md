@@ -3,7 +3,7 @@ title: "Warp Routes"
 slug: warp-routes
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2, rt]
 tags: [rules, navigators, line-rt, line-dh2]
 sources:
@@ -19,7 +19,9 @@ sources:
 
 ## Warp Routes Through the Koronus Expanse
 
-It is impossible to plot the many Warp routes that connect the planets of the Koronus Expanse, as these passages through the Immaterium do not exist in reality and the normal concepts of linearity, time, and location have no bearing on them. Only a Navigator could visualise these routes, and in terms that he could not describe to a human who does not share his unique and supernatural abilities. The approximate position of these routes has been rendered on the map on previous pages in a manner that the human mind can comprehend, though this crude two-dimensional attempt bears no true resemblance to how they exist in unreality. The information below details the known Warp routes that connect the major locations in the Koronus Expanse. There are dozens of other less well-known routes and even more to be discovered, so Explorers should not be limited to the ones described below. If they want to explore a Warp route not mentioned here, then the route’s stability, the presence of the Astronomican, the existence of charts, and the duration of the voyage are determined by the GM as described in the following section, unless noted otherwise in the table for each region.
+It is impossible to plot the many Warp routes that connect the planets of the Koronus Expanse, as these passages through the Immaterium do not exist in reality and the normal concepts of linearity, time, and location have no bearing on them. Only a Navigator could visualise these routes, and in terms that he could not describe to a human who does not share his unique and supernatural abilities. The approximate position of these routes has been rendered on the map on previous pages in a manner that the human mind can comprehend, though this crude two-dimensional attempt bears no true resemblance to how they exist in unreality.
+
+The information below details the known Warp routes that connect the major locations in the Koronus Expanse. There are dozens of other less well-known routes and even more to be discovered, so Explorers should not be limited to the ones described below. If they want to explore a Warp route not mentioned here, then the route’s stability, the presence of the Astronomican, the existence of charts, and the duration of the voyage are determined by the GM as described in the following section, unless noted otherwise in the table for each region.
 
 ## Navigating the Koronus Passage
 

@@ -3,7 +3,7 @@ title: "Bloodcaller"
 slug: bloodcaller
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -50,6 +50,8 @@ _Source: BC Tome of Blood, p. 47_
 
 ## Description
 
-Strength, fury, honour, martial prowess—Khorne demands these from those that would call upon his power—but above all of them is the demand for blood. The followers of Khorne do not dabble in the arts of Warp-magic and psychic trickery as the minions of the lesser Chaos Gods would. Even the most bloodthirsty champion knows though that the Warp is a psychic realm, and that his promises of skulls and endless war are not often enough to bring Khorne’s legions into the mortal plane. Sometimes blood is needed, and within the Screaming Vortex this need for blood has created a slave caste of pathetic, mewling psykers called Bloodcallers, all of whom have only one purpose in life—to give their lives to Khorne. A Heretic dedicated to Khorne with Lesser Minion of Chaos may take up to 2 Bloodcallers, or up to 4 if he has Minion of Chaos. The total amount of Bloodcallers cannot exceed the Heretic’s Fellowship Bonus.
+Strength, fury, honour, martial prowess—Khorne demands these from those that would call upon his power—but above all of them is the demand for blood. The followers of Khorne do not dabble in the arts of Warp-magic and psychic trickery as the minions of the lesser Chaos Gods would. Even the most bloodthirsty champion knows though that the Warp is a psychic realm, and that his promises of skulls and endless war are not often enough to bring Khorne’s legions into the mortal plane. Sometimes blood is needed, and within the Screaming Vortex this need for blood has created a slave caste of pathetic, mewling psykers called Bloodcallers, all of whom have only one purpose in life—to give their lives to Khorne.
+
+A Heretic dedicated to Khorne with Lesser Minion of Chaos may take up to 2 Bloodcallers, or up to 4 if he has Minion of Chaos. The total amount of Bloodcallers cannot exceed the Heretic’s Fellowship Bonus.
 
 _Source: BC Tome of Blood, p. 47_

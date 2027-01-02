@@ -3,7 +3,7 @@ title: "Krootor"
 slug: krootor
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, tau-empire, line-bc]
 sources:
@@ -52,6 +52,10 @@ _Source: BC Tome of Blood, p. 80_
 
 ## Description
 
-Gene-shaped from water dwelling, saurian predators, many consider this to be the apex predator of Asphodel. Strong, fast, and stealthy, each is deadly and greatly prized as a war beast. A Krootor is a large, quadrupedal creature, its short legs terminating in hooked claws used for scaling obstacles in the swamp. Its wide body is low to the ground, and Krootor spend much of their time swimming, using their thick tails to glide silently through the water. Although primarily aquatic creatures, they are capable of surprising speed on land. The most distinctive feature of the Krootor, however, is its mouth. Similar in appearance to the avian beak of all Kroot, the Krootor’s mouth is much larger. Long, wide, and filled with serrated teeth, its bite leaves terrible wounds that either kill outright, or cause terrible damage as the poisons within its maw take effect. The most common feeding tactic of a Krootor is to surprise its prey, bursting up from beneath the waters of the swamp and tearing bloody chunks of flesh away with savage, clenching bites. Many of the more vicious Septs of Asphodel utilise these beasts instead of Kroot Hounds, favouring their savagery and stealth over the hounds’ enhanced senses and greater intelligence.
+Gene-shaped from water dwelling, saurian predators, many consider this to be the apex predator of Asphodel. Strong, fast, and stealthy, each is deadly and greatly prized as a war beast.
+
+A Krootor is a large, quadrupedal creature, its short legs terminating in hooked claws used for scaling obstacles in the swamp. Its wide body is low to the ground, and Krootor spend much of their time swimming, using their thick tails to glide silently through the water. Although primarily aquatic creatures, they are capable of surprising speed on land.
+
+The most distinctive feature of the Krootor, however, is its mouth. Similar in appearance to the avian beak of all Kroot, the Krootor’s mouth is much larger. Long, wide, and filled with serrated teeth, its bite leaves terrible wounds that either kill outright, or cause terrible damage as the poisons within its maw take effect. The most common feeding tactic of a Krootor is to surprise its prey, bursting up from beneath the waters of the swamp and tearing bloody chunks of flesh away with savage, clenching bites. Many of the more vicious Septs of Asphodel utilise these beasts instead of Kroot Hounds, favouring their savagery and stealth over the hounds’ enhanced senses and greater intelligence.
 
 _Source: BC Tome of Blood, p. 80_

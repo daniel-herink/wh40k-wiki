@@ -3,7 +3,7 @@ title: "Driving and vehicle combat"
 slug: driving-and-vehicle-combat
 type: vehicle-rules
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt, dw, ow, dh2]
 tags: [vehicle-rules, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -175,7 +175,13 @@ If the driver fails the [Drive](../skills/drive-skill.md) Test by five or more d
 
 #### High-Speed Chases (RT)
 
-Although Combat rules could be used to represent high speed chases and pursuits, they don’t really do justice to the thrill of careening down a roadway and weaving through traffic, hot on someone’s tail. Instead, high speed chases can be represented by a series of opposed [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests. When the chase begins, the GM determines how many meters separate the pursuer and the pursued. Then the two players roll opposed Drive or Pilot Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 meters per his number of successes. If the pursued wins, he increases the distance by the same amount (10 meters for each success). This continues once per round until the distance between the vehicles drops to zero or increases to 300 meters. At this point, the two sides make another opposed Drive or Pilot Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above. Faster vehicles add a bonus to this test. Compare the maximum speeds of the vehicles – for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his Drive or Pilot Tests. Of course, high speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making Drive or Pilot Tests during high speed chases, any rolls of 99-100 mean the vehicle flips out of control or crashes into an obstacle – counting as destroyed (see Vehicle Critical Hit Chart, page 178). The ‘danger zone’ can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean crashes occur on a roll of 97-100, while chases proceeding against traffic may modify that to 92-100. As always, the GM should be the final arbitrator of this.
+Although Combat rules could be used to represent high speed chases and pursuits, they don’t really do justice to the thrill of careening down a roadway and weaving through traffic, hot on someone’s tail.
+
+Instead, high speed chases can be represented by a series of opposed [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests. When the chase begins, the GM determines how many meters separate the pursuer and the pursued. Then the two players roll opposed Drive or Pilot Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 meters per his number of successes. If the pursued wins, he increases the distance by the same amount (10 meters for each success). This continues once per round until the distance between the vehicles drops to zero or increases to 300 meters. At this point, the two sides make another opposed Drive or Pilot Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above.
+
+Faster vehicles add a bonus to this test. Compare the maximum speeds of the vehicles – for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests.
+
+Of course, high speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests during high speed chases, any rolls of 99-100 mean the vehicle flips out of control or crashes into an obstacle – counting as destroyed (see Vehicle Critical Hit Chart, page 178). The ‘danger zone’ can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean crashes occur on a roll of 97-100, while chases proceeding against traffic may modify that to 92-100. As always, the GM should be the final arbitrator of this.
 
 #### Tactical Manoeuvring (Half or Full Action) (RT)
 
@@ -282,7 +288,13 @@ Before or after a flyer has moved, it may fire any or all of its weapons. Shooti
 
 #### Space Combat (RT)
 
-Space combat for small craft, fighters, and shuttles can easily use the same ruleset as aerial combat. Although these rules do not create scenarios that adhere to the laws of physics, they do make for cinematic and exciting dogfights and duels in the void. There is one change, however, that represent the different environmental conditions of space. First, when turning, the 45 degree turn can be increased to a 90 degree turn by increasing the difficulty of the Piloting Test made that turn by one degree (or by making a Challenging (+0) Piloting Test if none would normally be required). The turn can be increased to 180 degrees by increasing the difficulty of the Piloting Test made that turn by two degrees (or by making a Hard (–20) Piloting Test if none would normally be required). Note that this makes the Immelmann Turn Manoeuvre superfluous, which it would be in space combat. If a pilot in space combat fails his piloting test by less than three degrees, he makes his basic move as normal. If he fails by more than three degrees, he drifts out of control in a random direction, and must make a Challenging (+0) Piloting Test to recover. If he does not, he continues drifting in that direction (moving half his speed), until he passes a Challenging (+0) Piloting Test—which he may attempt once a turn. Also, although space combat for fighters and shuttles uses AUs for weapon range and vehicle movement distances, this does not mean that an AU has to equal 200 metres in this situation. For those players and GMs who want their void dogfights to place at longer ranges, simply increase the range of a single AU to 1 kilometre, or 10 kilometres. This is one of the reasons for employing an abstract measurement system. (Of course, this may conflict with the ranges of some of the vehicle’s weapons, but remember that weapons are able to fire further in a vacuum.)
+Space combat for small craft, fighters, and shuttles can easily use the same ruleset as aerial combat. Although these rules do not create scenarios that adhere to the laws of physics, they do make for cinematic and exciting dogfights and duels in the void.
+
+There is one change, however, that represent the different environmental conditions of space. First, when turning, the 45 degree turn can be increased to a 90 degree turn by increasing the difficulty of the Piloting Test made that turn by one degree (or by making a Challenging (+0) Piloting Test if none would normally be required). The turn can be increased to 180 degrees by increasing the difficulty of the Piloting Test made that turn by two degrees (or by making a Hard (–20) Piloting Test if none would normally be required). Note that this makes the Immelmann Turn Manoeuvre superfluous, which it would be in space combat.
+
+If a pilot in space combat fails his piloting test by less than three degrees, he makes his basic move as normal. If he fails by more than three degrees, he drifts out of control in a random direction, and must make a Challenging (+0) Piloting Test to recover. If he does not, he continues drifting in that direction (moving half his speed), until he passes a Challenging (+0) Piloting Test—which he may attempt once a turn.
+
+Also, although space combat for fighters and shuttles uses AUs for weapon range and vehicle movement distances, this does not mean that an AU has to equal 200 metres in this situation. For those players and GMs who want their void dogfights to place at longer ranges, simply increase the range of a single AU to 1 kilometre, or 10 kilometres. This is one of the reasons for employing an abstract measurement system. (Of course, this may conflict with the ranges of some of the vehicle’s weapons, but remember that weapons are able to fire further in a vacuum.)
 
 ### Shooting Vehicle Weapons (RT)
 
@@ -314,7 +326,9 @@ Non-combat damage such as leaking fuel lines, cracked axles, or thrown treads ca
 
 #### Crashes (RT)
 
-Any pilot or driver knows too well the risks associated with pushing a vehicle to its limits, and one of the most spectacular (and deadly) risks is plowing into a nearby building, bystanders, or other vehicle. Crashes can range from minor accidents with shaken passengers and cosmetic damage, to a vehicle flipping end over end before exploding in a massive ball of burning promethium. When a vehicle—or skimmer travelling 10 metres or less above the ground—crashes, there are several potential results. These results primarily depend on how fast the vehicle was travelling and what it hit when it crashed.
+Any pilot or driver knows too well the risks associated with pushing a vehicle to its limits, and one of the most spectacular (and deadly) risks is plowing into a nearby building, bystanders, or other vehicle. Crashes can range from minor accidents with shaken passengers and cosmetic damage, to a vehicle flipping end over end before exploding in a massive ball of burning promethium.
+
+When a vehicle—or skimmer travelling 10 metres or less above the ground—crashes, there are several potential results. These results primarily depend on how fast the vehicle was travelling and what it hit when it crashed.
 
 - If the distance the vehicle moved (or was attempting to move) during the turn it crashed was equal to its Tactical Speed or less, the vehicle moves half the distance it was attempting to travel in the direction it is currently facing (the GM can chose a different direction if he chooses, based on the momentum or actions of the vehicle). The vehicle comes to a complete stop. Roll 1d5 on the Critical Hit table, and the vehicle suffers that Critical Result. If the vehicle hits an object with AP, such as a wall, tree, or other vehicle (or even someone wearing Power Armour) the vehicle behaves as having rammed them while moving at its Tactical Speed (this may cause an additional Critical Hit). At the GM’s discretion, the object may arrest the vehicle’s forward movement.
 - If the distance the vehicle moved (or was attempting to move) is more than its Tactical Speed, the GM determines the direction the vehicle is travelling, measures a distance in that direction equal to its Tactical Speed, then scatters 1d10 metres in a random direction (page 248 of ROGUE TRADER). This is the spot at which the vehicle ends up after it crashes. The vehicle comes to a complete stop. Roll 1d10 on the Critical Hit table, the vehicle suffers that Critical Hit. If the vehicle hits an object with AP, such as a wall, tree, or other vehicle (or even someone wearing Power Armour) the vehicle behaves as having rammed it while moving at twice its Tactical Speed (this may cause an additional Critical Hit). At the GM’s discretion, the object may arrest the vehicle’s forward movement.
@@ -361,21 +375,37 @@ There are a wide range of vehicles in the 41st millennium, from the average citi
 
 ### Vehicle Classifications (DW)
 
-There are five basic vehicle types: ground vehicles, walkers, skimmers/hover vehicles, flyers, and spacecraft. Ground vehicles commonly use treads or tyres as their means of locomotion. They’re as fast or manoeuvrable as skimmers, but can’t handle rough terrain like a walker. They’re usually reliable, easy to manufacture, and cheap. In the Imperium, where skimmer tech is a dying and arcane art rather than a science, ground vehicles are easily the most common form of transport. Walkers are subtypes of ground vehicle that rely on two or more mechanical legs to move. These range from the ubiquitous Imperial Guard Sentinel to the fearsome Dreadnoughts of the Adeptus Astartes. Though they are slower than most ground vehicles, walkers are able to move through terrain that would be impassable to anything with tyres or treads, as well as climb steep inclines, making them extremely useful on frontier worlds and in military situations. Skimmers or hover vehicles use vertical jet engines or anti-grav technology to “skim” above the ground. Skimmers are not high-altitude vehicles, and slower than true flyers.
+There are five basic vehicle types: ground vehicles, walkers, skimmers/hover vehicles, flyers, and spacecraft.
 
-However, since they do not rely on aerodynamics to keep them aloft, they are much more versatile, able to move as quickly or as slowly as needed, make sharp turns, and even hover in place. The Imperial Guard Valkyrie and Space Marine Land Speeder are both skimmers. Flyers are aircraft that use aerodynamic principles of lift and powerful engines to remain aloft. They must be moving at least half of their Cruising Speed at all times other than during takeoff or landing to remain airborne, otherwise they will crash into the ground. This means that flyers are not as versatile as skimmers. However, they can fly faster, higher, and further than any other vehicle besides spacecraft. Spacecraft come in many different shapes and sizes, but the ones dealt with here are on the small end of the spectrum: shuttles and fighter craft. These are used to transport goods and people from a planet into orbit to rendezvous with larger spaceships, or fight other fighter craft in the cold vacuum of the void. Spacecraft are the only vehicles able to leave the atmosphere of a planet.
+Ground vehicles commonly use treads or tyres as their means of locomotion. They’re as fast or manoeuvrable as skimmers, but can’t handle rough terrain like a walker. They’re usually reliable, easy to manufacture, and cheap. In the Imperium, where skimmer tech is a dying and arcane art rather than a science, ground vehicles are easily the most common form of transport.
+
+Walkers are subtypes of ground vehicle that rely on two or more mechanical legs to move. These range from the ubiquitous Imperial Guard Sentinel to the fearsome Dreadnoughts of the Adeptus Astartes. Though they are slower than most ground vehicles, walkers are able to move through terrain that would be impassable to anything with tyres or treads, as well as climb steep inclines, making them extremely useful on frontier worlds and in military situations.
+
+Skimmers or hover vehicles use vertical jet engines or anti-grav technology to “skim” above the ground. Skimmers are not high-altitude vehicles, and slower than true flyers.
+
+However, since they do not rely on aerodynamics to keep them aloft, they are much more versatile, able to move as quickly or as slowly as needed, make sharp turns, and even hover in place. The Imperial Guard Valkyrie and Space Marine Land Speeder are both skimmers.
+
+Flyers are aircraft that use aerodynamic principles of lift and powerful engines to remain aloft. They must be moving at least half of their Cruising Speed at all times other than during takeoff or landing to remain airborne, otherwise they will crash into the ground. This means that flyers are not as versatile as skimmers. However, they can fly faster, higher, and further than any other vehicle besides spacecraft.
+
+Spacecraft come in many different shapes and sizes, but the ones dealt with here are on the small end of the spectrum: shuttles and fighter craft. These are used to transport goods and people from a planet into orbit to rendezvous with larger spaceships, or fight other fighter craft in the cold vacuum of the void. Spacecraft are the only vehicles able to leave the atmosphere of a planet.
 
 #### Tactical Speed and Cruising Speed (DW)
 
-Tactical Speed represents how fast a vehicle moves in situations that require skilful handling, or when the vehicle is operating in a limited or specific area, such as a parking area, narrow canyon, or small field. This is not the vehicle’s full speed, but an abstraction of the distance it can move taking into account turns, acceleration, driver distractions, and terrain. Cruising Speed represents how fast a vehicle moves when it’s travelling long distances or involved in a high-speed situation such as a chase along a hive roadway or a mid-air dogfight.
+Tactical Speed represents how fast a vehicle moves in situations that require skilful handling, or when the vehicle is operating in a limited or specific area, such as a parking area, narrow canyon, or small field. This is not the vehicle’s full speed, but an abstraction of the distance it can move taking into account turns, acceleration, driver distractions, and terrain.
+
+Cruising Speed represents how fast a vehicle moves when it’s travelling long distances or involved in a high-speed situation such as a chase along a hive roadway or a mid-air dogfight.
 
 #### Armour (DW)
 
-A vehicle’s principle defence is Armour. Armour reduces damage from attacks in the same manner as an individual’s armour. Vehicles may also have different Armour Points depending on their facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear armour may have a devastating effect.
+A vehicle’s principle defence is Armour. Armour reduces damage from attacks in the same manner as an individual’s armour.
+
+Vehicles may also have different Armour Points depending on their facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear armour may have a devastating effect.
 
 #### Structural Integrity (DW)
 
-This is a representation of how much damage a vehicle can sustain before being destroyed. Like Wounds, Structural Integrity is a fixed number, and damage to Structural Integrity remains on a vehicle until it is repaired. A vehicle’s Structural Integrity can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of redundancy built into critical systems.
+This is a representation of how much damage a vehicle can sustain before being destroyed. Like Wounds, Structural Integrity is a fixed number, and damage to Structural Integrity remains on a vehicle until it is repaired.
+
+A vehicle’s Structural Integrity can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of redundancy built into critical systems.
 
 #### Weapons (DW)
 
@@ -393,15 +423,27 @@ A Land Speeder is extremely fast and agile, able to perform complex manoeuvres a
 
 ### Driving and Flying (DW)
 
-To drive or pilot a vehicle, a player must have the relevant [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a flyer would be beyond them. When piloting or driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving or flying. The player is assumed to know how to take off, land, and obey local traffic laws. Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate his vehicle during combat or another high stress situation. Ramming your vehicle into another vehicle during a high-speed chase would require a Skill Test, for example. High-speed evasive manoeuvring during an aerial dogfight may require several. These Skill Tests may be standard or opposed tests, depending on the situation. For example, both of the above situations would require an Opposed Test against the other drivers or pilots involved. Landing a shuttle during a thunderstorm or driving quickly on an icy road would require a standard Skill Test, modified due to circumstances. [Table 4–1](#difficult-terrain-and-other-hazards-table-4-1) sums up some of the different types of terrain a vehicle may travel through, and the penalties such terrain imposes on any Drive Tests. These penalties are cumulative with any other penalties the vehicle or driver may suffer.
+To drive or pilot a vehicle, a player must have the relevant [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a flyer would be beyond them.
+
+When piloting or driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving or flying. The player is assumed to know how to take off, land, and obey local traffic laws.
+
+Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate his vehicle during combat or another high stress situation. Ramming your vehicle into another vehicle during a high-speed chase would require a Skill Test, for example. High-speed evasive manoeuvring during an aerial dogfight may require several.
+
+These Skill Tests may be standard or opposed tests, depending on the situation. For example, both of the above situations would require an Opposed Test against the other drivers or pilots involved. Landing a shuttle during a thunderstorm or driving quickly on an icy road would require a standard Skill Test, modified due to circumstances.
+
+[Table 4–1](#difficult-terrain-and-other-hazards-table-4-1) sums up some of the different types of terrain a vehicle may travel through, and the penalties such terrain imposes on any [Drive](../skills/drive-skill.md) Tests. These penalties are cumulative with any other penalties the vehicle or driver may suffer.
 
 ### Vehicle Combat (DW)
 
-Players operating vehicles may take Actions during their Turns in a Combat Round. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions. Some vehicles have multiple crew members. In this case, the driver’s Initiative roll will determine the Initiative of the remaining crew. The order of Initiative should be rearranged so the crew member who rolled the highest Initiative takes his turn immediately after the driver, then the crew member with the next highest Initiative, and so forth. Each crew member may take a different Action. For example, a driver may move the vehicle, while the gunners spray their targets with shots. Each crew member may only take up to one full Action, however, and some Actions may be precluded by others. If two potential Actions conflict, the driver’s Action has priority.
+Players operating vehicles may take Actions during their Turns in a Combat Round. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions.
+
+Some vehicles have multiple crew members. In this case, the driver’s Initiative roll will determine the Initiative of the remaining crew. The order of Initiative should be rearranged so the crew member who rolled the highest Initiative takes his turn immediately after the driver, then the crew member with the next highest Initiative, and so forth. Each crew member may take a different Action. For example, a driver may move the vehicle, while the gunners spray their targets with shots. Each crew member may only take up to one full Action, however, and some Actions may be precluded by others. If two potential Actions conflict, the driver’s Action has priority.
 
 #### Vehicle Attacks (DW)
 
-Any Attack Actions a vehicle’s gunner or passenger may take are the same as those listed on Table 8–1: Combat Actions (see page 237 in the DEATHWATCH Rulebook), with the following restrictions. Any shooting from the vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed in its previous turn. If the vehicle moved twice its Tactical Speed in its previous turn, shooting suffers a –20 instead. Gunners or passengers may take Full Attack Actions even if the vehicle has moved. A driver may take an Attack Action only if he has not used his entire Action to move the vehicle. A character with the appropriate [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well.
+Any Attack Actions a vehicle’s gunner or passenger may take are the same as those listed on Table 8–1: Combat Actions (see page 237 in the DEATHWATCH Rulebook), with the following restrictions. Any shooting from the vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed in its previous turn. If the vehicle moved twice its Tactical Speed in its previous turn, shooting suffers a –20 instead. Gunners or passengers may take Full Attack Actions even if the vehicle has moved. A driver may take an Attack Action only if he has not used his entire Action to move the vehicle.
+
+A character with the appropriate [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well.
 
 #### Vehicle Movement (DW)
 
@@ -409,7 +451,9 @@ The following Combat Actions are available to vehicle operators. These Actions o
 
 #### Dodge (Reaction) (DW)
 
-The driver sees a threat and dodges, hopefully throwing his vehicle out of the line of fire. This action may only be taken if the vehicle has moved at least its Tactical Speed during its previous turn. The driver makes a [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Test, with a penalty equal to the vehicle’s size modifier (someone attempting to dodge with an Enormous truck, which grants opponents +20 to hit due to size, would suffer a –20 to his Drive Test). For every success, he avoids one shot from a single source, as with a Dodge Reaction. If the driver fails the Drive Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
+The driver sees a threat and dodges, hopefully throwing his vehicle out of the line of fire. This action may only be taken if the vehicle has moved at least its Tactical Speed during its previous turn. The driver makes a [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Test, with a penalty equal to the vehicle’s size modifier (someone attempting to dodge with an Enormous truck, which grants opponents +20 to hit due to size, would suffer a –20 to his Drive Test). For every success, he avoids one shot from a single source, as with a Dodge Reaction.
+
+If the driver fails the [Drive](../skills/drive-skill.md) Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
 
 #### Tactical Manoeuvring (Half or Full Action) (DW)
 
@@ -417,11 +461,15 @@ The vehicle moves its Tactical Speed (half ) or twice its Tactical Speed (full).
 
 #### Evasive Manoeuvring (Full Action) (DW)
 
-The vehicle weaves and dodges, presenting a hard target. The vehicle must move its Tactical Speed (following the limitations given for Tactical Manoeuvring above, however it is assumed the vehicle is moving more erratically to get to the same location). While doing so, the driver makes a Challenging (+0) [Drive](../skills/drive-skill.md) Test. On a success, and for every additional degree of success, the vehicle imposes a –10 penalty on all attacks against it until the beginning of its next turn. Any shooting the vehicle performs during the turn suffers the same penalty. If the driver fails the Drive Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
+The vehicle weaves and dodges, presenting a hard target. The vehicle must move its Tactical Speed (following the limitations given for Tactical Manoeuvring above, however it is assumed the vehicle is moving more erratically to get to the same location). While doing so, the driver makes a Challenging (+0) [Drive](../skills/drive-skill.md) Test. On a success, and for every additional degree of success, the vehicle imposes a –10 penalty on all attacks against it until the beginning of its next turn. Any shooting the vehicle performs during the turn suffers the same penalty.
+
+If the driver fails the [Drive](../skills/drive-skill.md) Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
 
 #### Floor It! (Full Action) (DW)
 
-The vehicle moves twice its Tactical Speed, and may only turn once. The driver makes a Difficult (–10) [Drive](../skills/drive-skill.md) Test. If he succeeds, at the end of his move he may move an additional five metres, plus five metres for every additional degree of success. If he fails, the vehicle does not gain any additional movement. In either case, all shooting at or from the vehicle suffers a –20 penalty. Walkers may not use this Combat Action. If the driver fails the Drive Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
+The vehicle moves twice its Tactical Speed, and may only turn once. The driver makes a Difficult (–10) [Drive](../skills/drive-skill.md) Test. If he succeeds, at the end of his move he may move an additional five metres, plus five metres for every additional degree of success. If he fails, the vehicle does not gain any additional movement. In either case, all shooting at or from the vehicle suffers a –20 penalty. Walkers may not use this Combat Action.
+
+If the driver fails the [Drive](../skills/drive-skill.md) Test by five or more degrees, he loses control of the vehicle and it crashes. See Crashing on page 121.
 
 #### Ram (Full Action) (DW)
 
@@ -429,17 +477,33 @@ The vehicle attempts to ram a person or another vehicle. The vehicle must move a
 
 ### Aerial Combat (DW)
 
-Aerial combat is unique in warfare. Swift flyers cross vast distances in minutes, lumbering bombers pummel targets on the ground from high above, and 2,000 metres in the air, sleek fighter craft duel at supersonic speeds. Aerial combat in DEATHWATCH is represented in a similar fashion to regular and space combat. When fighting in the air, position and manoeuvre is the key. An attacker tries to get and stay on the tail of his target, while the target desperately tries to break away and escape – or perhaps loop around and end up on his attacker’s tail in turn. Aerial combat is a true duel, decided less by the performance of the machines involved and more by the raw skill of the pilots. Though the rules refer to combat between two aircraft, they can easily be used to represent a dogfight between two small spacecraft, such as Thunderawks or Stormravens.
+Aerial combat is unique in warfare. Swift flyers cross vast distances in minutes, lumbering bombers pummel targets on the ground from high above, and 2,000 metres in the air, sleek fighter craft duel at supersonic speeds.
+
+Aerial combat in DEATHWATCH is represented in a similar fashion to regular and space combat. When fighting in the air, position and manoeuvre is the key. An attacker tries to get and stay on the tail of his target, while the target desperately tries to break away and escape – or perhaps loop around and end up on his attacker’s tail in turn. Aerial combat is a true duel, decided less by the performance of the machines involved and more by the raw skill of the pilots.
+
+Though the rules refer to combat between two aircraft, they can easily be used to represent a dogfight between two small spacecraft, such as Thunderawks or Stormravens.
 
 #### Combat Mechanics (DW)
 
-Aerial combat is handled in Structured Time, just as regular combat is, with one Round equalling approximately five seconds. The other rules for regular combat should be followed as well. Initiative for a flyer (even one with multiple crew members) is always rolled by the pilot, and everyone in a vehicle must take their turn at the same time (as stated in the vehicle rules). In a combat situation, the distance a flyer moves is represented by Air Units (AUs), which are equivalent to 100 metres. The reason for this is one of simplicity—vehicles move fast enough that if combat distances were measured in metres, the numbers would be very large, very quickly. Due to flight principles in atmosphere, flyers are somewhat limited in how they can manoeuvre. A flyer must always move its Tactical Speed every turn (unless performing a specific manoeuvre to adjust it). In addition, a flyer’s turning is limited by how far it moves. For every five AUs a flyer moves, it may turn up to 45 degrees. There are no other limits as to how many times a flyer can turn. This is a flyer’s basic move. A pilot with the Piloting Skill does not need to test to perform this move, unless there are extenuating circumstances such as a storm.
+Aerial combat is handled in Structured Time, just as regular combat is, with one Round equalling approximately five seconds. The other rules for regular combat should be followed as well. Initiative for a flyer (even one with multiple crew members) is always rolled by the pilot, and everyone in a vehicle must take their turn at the same time (as stated in the vehicle rules).
+
+In a combat situation, the distance a flyer moves is represented by Air Units (AUs), which are equivalent to 100 metres. The reason for this is one of simplicity—vehicles move fast enough that if combat distances were measured in metres, the numbers would be very large, very quickly.
+
+Due to flight principles in atmosphere, flyers are somewhat limited in how they can manoeuvre. A flyer must always move its Tactical Speed every turn (unless performing a specific manoeuvre to adjust it). In addition, a flyer’s turning is limited by how far it moves. For every five AUs a flyer moves, it may turn up to 45 degrees. There are no other limits as to how many times a flyer can turn.
+
+This is a flyer’s basic move. A pilot with the Piloting Skill does not need to test to perform this move, unless there are extenuating circumstances such as a storm.
 
 The basic move can be modified by various Manoeuvres available to the pilot. By adding difficulty to any Piloting Skill Tests, the pilot can perform more complicated Manoeuvres. Typically, only one Manoeuvre can be performed each turn. However, the pilot can choose to perform multiple Manoeuvres in a single Movement Action (unless the Manoeuvre specifically states otherwise). When a pilot combines Manoeuvres, he should determine the highest penalty to the required Piloting Test amongst all the Manoeuvres he wants to perform. Then, he should make that Piloting Test one degree more difficult for each additional Manoeuvre he adds. Then he makes the Piloting Test, and if the Test is successful, he gains the benefits of all the Manoeuvres he performed.
 
 #### High-Speed Chases (DW)
 
-Although Combat rules could be used to represent high speed chases and pursuits, they do not accurately portray the tension and excitement of driving through a treacherous mountain pass to cut off a retreating enemy patrol, or trying to shoot down an enemy drop pod before it disgorges virulent Nurgle plagues on a defenceless city below. Instead, high-speed chases can be represented by a series of opposed [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests. When the chase begins, the GM determines how many metres separate the pursuer and the pursued. Then the two players roll opposed Drive or Pilot Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 metres for each success. If the pursued wins, he increases the distance by the same amount (10 metres for each success). This continues once per round until the distance between the vehicles drops to zero or increases to 300 metres. At this point, the two sides make another opposed Drive or Pilot Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above. Faster vehicles add a bonus to this test. Compare the maximum speeds of the vehicles—for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his Drive or Pilot Tests. Of course, high-speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making Drive or Pilot Tests during a high-speed chase, any rolls of 99–100 mean that the vehicle flips out of control or crashes into an obstacle—counting as destroyed (see Vehicle Critical Hit Chart, page 170). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean that crashes occur on a roll of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM should be the final arbitrator.
+Although Combat rules could be used to represent high speed chases and pursuits, they do not accurately portray the tension and excitement of driving through a treacherous mountain pass to cut off a retreating enemy patrol, or trying to shoot down an enemy drop pod before it disgorges virulent Nurgle plagues on a defenceless city below.
+
+Instead, high-speed chases can be represented by a series of opposed [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests. When the chase begins, the GM determines how many metres separate the pursuer and the pursued. Then the two players roll opposed Drive or Pilot Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 metres for each success. If the pursued wins, he increases the distance by the same amount (10 metres for each success). This continues once per round until the distance between the vehicles drops to zero or increases to 300 metres. At this point, the two sides make another opposed Drive or Pilot Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above.
+
+Faster vehicles add a bonus to this test. Compare the maximum speeds of the vehicles—for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests.
+
+Of course, high-speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making [Drive](../skills/drive-skill.md) or [Pilot](../skills/pilot-skill.md) Tests during a high-speed chase, any rolls of 99–100 mean that the vehicle flips out of control or crashes into an obstacle—counting as destroyed (see Vehicle Critical Hit Chart, page 170). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean that crashes occur on a roll of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM should be the final arbitrator.
 
 #### Example (DW)
 
@@ -465,7 +529,11 @@ Most flyers are equipped with vectored thrust engines, and can make small “sid
 
 #### Jinx (DW)
 
-If the pilot wants to avoid incoming fire, he can jinx, making his movements erratic and unpredictable to avoid incoming fire. He makes a Challenging (+0) Piloting Test. On a success, and for every addition degree of success, he imposes a –10 penalty on all shooting at and from his flyer until the beginning of his next turn. If a pilot fails his Piloting Test by less than 2 degrees, he must make his basic Manoeuvre as normal. If he fails by 2 degrees or more, the flyer goes into a steep dive, and the pilot must make a Challenging (+0) Piloting Test to recover. Otherwise the flyer will move its Tactical Speed downwards until it hits the ground. In some cases, flyers may be operating in adverse circumstances, such as stormy weather. In this case, the GM should increase the difficulty of all Piloting Tests by one step (or force pilots to make a Challenging (+0) Piloting Test if they would not normally have to test), and impose a –10 to all shooting. These penalties should be increased if the conditions are especially bad.
+If the pilot wants to avoid incoming fire, he can jinx, making his movements erratic and unpredictable to avoid incoming fire. He makes a Challenging (+0) Piloting Test. On a success, and for every addition degree of success, he imposes a –10 penalty on all shooting at and from his flyer until the beginning of his next turn.
+
+If a pilot fails his Piloting Test by less than 2 degrees, he must make his basic Manoeuvre as normal. If he fails by 2 degrees or more, the flyer goes into a steep dive, and the pilot must make a Challenging (+0) Piloting Test to recover. Otherwise the flyer will move its Tactical Speed downwards until it hits the ground.
+
+In some cases, flyers may be operating in adverse circumstances, such as stormy weather. In this case, the GM should increase the difficulty of all Piloting Tests by one step (or force pilots to make a Challenging (+0) Piloting Test if they would not normally have to test), and impose a –10 to all shooting. These penalties should be increased if the conditions are especially bad.
 
 #### Six Position (DW)
 
@@ -481,19 +549,33 @@ Before or after a flyer has moved, it may fire any or all of its weapons. Shooti
 
 ### Shooting Vehicle Weapons (DW)
 
-When firing a weapon mounted on a vehicle, it is important to consider the weapon’s Facing. This determines the direction (relative to the vehicle) that the weapon may be aimed and fired. A pintle-mounted storm bolter on a Rhino APC, for example, has Facing All, since it can be spun in any direction. However, a Sentinel’s autocannon has Facing Front, so it can only be used to fire on targets in the front of the vehicle. Facing is usually divided into four quadrants: Front, Left, Right, and Back (or some combination of the four). As a general rule, each Facing extends in a 90 degree arc from the side of the vehicle in question. If the target is inside a weapon’s Facing arc, the weapon can shoot at it. The Facing arc is also used to determine what side of the vehicle a given individual can shoot at (see below).
+When firing a weapon mounted on a vehicle, it is important to consider the weapon’s Facing. This determines the direction (relative to the vehicle) that the weapon may be aimed and fired. A pintle-mounted storm bolter on a Rhino APC, for example, has Facing All, since it can be spun in any direction. However, a Sentinel’s autocannon has Facing Front, so it can only be used to fire on targets in the front of the vehicle. Facing is usually divided into four quadrants: Front, Left, Right, and Back (or some combination of the four). As a general rule, each Facing extends in a 90 degree arc from the side of the vehicle in question. If the target is inside a weapon’s Facing arc, the weapon can shoot at it.
+
+The Facing arc is also used to determine what side of the vehicle a given individual can shoot at (see below).
 
 #### Damaging Vehicles (DW)
 
-Attacking vehicles is very similar to attacking people or creatures. When firing at a vehicle, players should determine which side of the vehicle they can see, and which they can hit. The side facing the players directly is the one they can shoot at (subject to the GM’s judgement). Once they have determined the side they are attacking, players roll to hit, using Weapon Skill or Ballistic Skill as appropriate to their weapon. Remember, vehicles have size modifiers, which will most likely provide a bonus to hit. Vehicles have two primary defensive characteristics— Armour Points (also referred to as AP or Armour) and Structural Integrity (also referred to as SI or Integrity). Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The adamantium hull of a Fury, for example, has extremely good Armour, while the ramshackle hull of an Ork Trukk has extremely poor Armour. Armour works in the same manner as the armour of a person or creature. When shooting at a vehicle, roll damage then subtract the number of Armour Points (AP). Be sure to take the weapon’s Penetration value into account as well. The remaining damage is applied to the vehicle’s Integrity. Integrity represents how solidly a vehicle is constructed, the number of redundant and back-up systems built into it, and how many hits a vehicle can take before exploding in a ball of fire. In game terms, Structural Integrity functions in the same manner as Wounds do for a person or creature. When a vehicle has sustained an amount of damage equal to its Integrity, any additional damage is applied to the Vehicle Critical Chart ([Table 4–2](#vehicle-critical-hit-chart-table-4-2)). Like the Critical Hit Charts for individuals, any results on the Vehicle Critical Hit Chart are cumulative. For example, if a vehicle takes two damage after already sustaining damage equal to its Structural Integrity, it will suffer the “2” result on the Critical Hit Chart. If in a later turn, the vehicle takes four more damage, it will suffer a “6” result on the Critical Hit Chart. Attacks against vehicles also benefit from the Righteous Fury rules. Righteous Fury against vehicles is generated in the same manner as against individuals—if a character rolls a ten on a damage die against the vehicle, then confirms the attack by succeeding on a subsequent Ballistic Skill Test, he generates Righteous Fury (it is important to note that this attack must actually damage the vehicle). However, Righteous Fury affects vehicles differently than it does creatures or individuals. If a character generates Righteous Fury and confirms it against a vehicle, instead of rolling an additional die of damage, he rolls 1d5 on the Vehicle Critical Hit Chart, and applies the result to the vehicle. Note, that although the vehicle suffers the results of the roll, it does not count as having sustained a Critical Hit. Future damage is still applied to the vehicle’s remaining Structural Integrity, and rolls on the Vehicle Critical Hit Chart generated by Righteous Fury are not cumulative with actual Critical Hits.
+Attacking vehicles is very similar to attacking people or creatures. When firing at a vehicle, players should determine which side of the vehicle they can see, and which they can hit. The side facing the players directly is the one they can shoot at (subject to the GM’s judgement). Once they have determined the side they are attacking, players roll to hit, using Weapon Skill or Ballistic Skill as appropriate to their weapon. Remember, vehicles have size modifiers, which will most likely provide a bonus to hit.
+
+Vehicles have two primary defensive characteristics— Armour Points (also referred to as AP or Armour) and Structural Integrity (also referred to as SI or Integrity).
+
+Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The adamantium hull of a Fury, for example, has extremely good Armour, while the ramshackle hull of an Ork Trukk has extremely poor Armour. Armour works in the same manner as the armour of a person or creature. When shooting at a vehicle, roll damage then subtract the number of Armour Points (AP). Be sure to take the weapon’s Penetration value into account as well.
+
+The remaining damage is applied to the vehicle’s Integrity. Integrity represents how solidly a vehicle is constructed, the number of redundant and back-up systems built into it, and how many hits a vehicle can take before exploding in a ball of fire. In game terms, Structural Integrity functions in the same manner as Wounds do for a person or creature. When a vehicle has sustained an amount of damage equal to its Integrity, any additional damage is applied to the Vehicle Critical Chart ([Table 4–2](#vehicle-critical-hit-chart-table-4-2)). Like the Critical Hit Charts for individuals, any results on the Vehicle Critical Hit Chart are cumulative. For example, if a vehicle takes two damage after already sustaining damage equal to its Structural Integrity, it will suffer the “2” result on the Critical Hit Chart. If in a later turn, the vehicle takes four more damage, it will suffer a “6” result on the Critical Hit Chart.
+
+Attacks against vehicles also benefit from the Righteous Fury rules. Righteous Fury against vehicles is generated in the same manner as against individuals—if a character rolls a ten on a damage die against the vehicle, then confirms the attack by succeeding on a subsequent Ballistic Skill Test, he generates Righteous Fury (it is important to note that this attack must actually damage the vehicle). However, Righteous Fury affects vehicles differently than it does creatures or individuals. If a character generates Righteous Fury and confirms it against a vehicle, instead of rolling an additional die of damage, he rolls 1d5 on the Vehicle Critical Hit Chart, and applies the result to the vehicle. Note, that although the vehicle suffers the results of the roll, it does not count as having sustained a Critical Hit. Future damage is still applied to the vehicle’s remaining Structural Integrity, and rolls on the Vehicle Critical Hit Chart generated by Righteous Fury are not cumulative with actual Critical Hits.
 
 #### Repairing Vehicles (DW)
 
-Repairing damaged vehicles is usually accomplished using the [Tech-Use](../skills/tech-use-skill.md) Skill. If a vehicle has suffered an Immobilised or Penetrating Hit critical, a character can spend 1d5 hours and make a Challenging (+0) Tech-Use Test to restore it to operational status (as long as he has the proper tools and supplies). Each additional success will reduce the repair time by one hour, to a minimum of one. Damaged weapons are also sometimes repairable as well. Before attempting to repair a damaged weapon, roll 1d10. On a 5 or lower, the weapon is too badly damaged to be repaired, and must be replaced. Repairing vehicles also restores half of their Integrity if the individual or individuals are working in a decently equipped repair shop and devote an additional 1d5 days to repairs. All of the vehicle’s Integrity can be repaired if the individuals devote an additional 2d5 days to repairs. Non-combat damage such as leaking fuel lines, cracked axles, or thrown treads can be repaired using the same system. Depending on the type of damage, however, the GM can decrease or increase the difficulty and time involved in the repairs. Replacing a tire shouldn’t take as long as rebuilding a skimmer’s thrusters, after all.
+Repairing damaged vehicles is usually accomplished using the [Tech-Use](../skills/tech-use-skill.md) Skill. If a vehicle has suffered an Immobilised or Penetrating Hit critical, a character can spend 1d5 hours and make a Challenging (+0) Tech-Use Test to restore it to operational status (as long as he has the proper tools and supplies). Each additional success will reduce the repair time by one hour, to a minimum of one. Damaged weapons are also sometimes repairable as well. Before attempting to repair a damaged weapon, roll 1d10. On a 5 or lower, the weapon is too badly damaged to be repaired, and must be replaced.
+
+Repairing vehicles also restores half of their Integrity if the individual or individuals are working in a decently equipped repair shop and devote an additional 1d5 days to repairs. All of the vehicle’s Integrity can be repaired if the individuals devote an additional 2d5 days to repairs. Non-combat damage such as leaking fuel lines, cracked axles, or thrown treads can be repaired using the same system. Depending on the type of damage, however, the GM can decrease or increase the difficulty and time involved in the repairs. Replacing a tire shouldn’t take as long as rebuilding a skimmer’s thrusters, after all.
 
 #### Crashes (DW)
 
-Any pilot or driver knows too well the risks associated with pushing a vehicle to its limits, and one of the most spectacular (and deadly) risks is ploughing into a nearby building, bystanders, or other vehicles. Crashes can range from minor accidents with shaken passengers and cosmetic damage, to a vehicle flipping end-over-end before exploding in a massive ball of burning promethium. When a vehicle (or skimmer travelling 10 metres or less above the ground) crashes, there are several potential results. These results primarily depend on how fast the vehicle was travelling and what it hit when it crashed.
+Any pilot or driver knows too well the risks associated with pushing a vehicle to its limits, and one of the most spectacular (and deadly) risks is ploughing into a nearby building, bystanders, or other vehicles. Crashes can range from minor accidents with shaken passengers and cosmetic damage, to a vehicle flipping end-over-end before exploding in a massive ball of burning promethium.
+
+When a vehicle (or skimmer travelling 10 metres or less above the ground) crashes, there are several potential results. These results primarily depend on how fast the vehicle was travelling and what it hit when it crashed.
 
 - If the distance the vehicle moved (or was attempting to move) during the turn it crashed was equal to its Tactical Speed or less, the vehicle moves half the distance it was attempting to travel in the direction it is currently facing (the GM can chose a different direction if he chooses, based on the momentum or actions of the vehicle) The vehicle comes to a complete stop. Roll 1d5 on the Vehicle Critical Hit Chart—the vehicle suffers that Critical Hit. If the vehicle hits an object with AP, such as a wall, tree or other vehicle (or even someone wearing power armour), the vehicle behaves as though it has rammed them while moving at its Tactical Speed (this may cause an additional Critical Hit). At the GM’s discretion, the object may arrest the vehicle’s forward movement.
 - If the distance the vehicle moved (or was attempting to move) is more than its Tactical Speed, the GM determines the direction the vehicle is travelling, measures a distance in that direction equal to its Tactical Speed then scatters 1d10 metres in a random direction (page 248 of the DEATHWATCH Rulebook). This is the spot the vehicle ends up after it crashes. The vehicle comes to a complete stop. Roll 1d10 on the Vehicle Critical Hit Chart – the vehicle suffers that Critical Hit. If the vehicle hits an object with AP, such as a wall, tree, or other vehicle (or even someone wearing power armour), the vehicle behaves as having rammed them while moving at twice its Tactical Speed (this may cause an additional Critical Hit). At the GM’s discretion, the object may arrest the vehicle’s forward movement.
@@ -502,7 +584,11 @@ Any pilot or driver knows too well the risks associated with pushing a vehicle t
 
 #### Kill-Teams Acquiring Vehicles (DW)
 
-Many of the Space Marine vehicles listed in this Chapter may be assigned to a Kill-team if their mission requires it. Each vehicle has a Renown requirement; ancient Land Raiders are only assigned to Battle-Brothers who have proven themselves worthy of such an honour! During the Preperation step for any Mission (see page 227 in the DEATHWATCH Rulebook), the Killteam leader may request a vehicle for his Kill-team. If the leader’s Renown is high enough and the GM agrees that the vehicle is appropriate for the mission, the Kill-team may have access to the vehicle. Under normal circumstances, the Kill-team acts as the vehicle’s crew. However, at the GM’s discretion, the vehicle may include additional crew to operate it; a Thunderhawk Gunship would have its own crew if the Kill-team needs it for extraction, as an example.
+Many of the Space Marine vehicles listed in this Chapter may be assigned to a Kill-team if their mission requires it. Each vehicle has a Renown requirement; ancient Land Raiders are only assigned to Battle-Brothers who have proven themselves worthy of such an honour!
+
+During the Preperation step for any Mission (see page 227 in the DEATHWATCH Rulebook), the Killteam leader may request a vehicle for his Kill-team. If the leader’s Renown is high enough and the GM agrees that the vehicle is appropriate for the mission, the Kill-team may have access to the vehicle.
+
+Under normal circumstances, the Kill-team acts as the vehicle’s crew. However, at the GM’s discretion, the vehicle may include additional crew to operate it; a Thunderhawk Gunship would have its own crew if the Kill-team needs it for extraction, as an example.
 
 ### Tables (DW)
 
@@ -577,11 +663,15 @@ In ONLY WAR, vehicles have two different modes of movement:
 
 #### Manoeuvrability (OW)
 
-A Dark Eldar Raider is extremely fast and nimble, able to duck and weave between hab blocks as its crew search for victims, whereas a Leman Russ Demolisher is a ponderous leviathan of armour and guns, and is more likely to plough straight through a hab block rather than go around it. Much of a vehicle’s manoeuvring depends on the skill of the driver, but some vehicles are innately more manoeuvrable than others. A vehicle’s Manoeuvrability is a representation of how well a vehicle responds to the commands of its driver or crew. This is represented by the vehicle’s Manoeuvrability Value, which provides a modifier (either positive or negative) to the driver’s [Operate](../skills/operate-skill.md) Skill while operating said vehicle. The vehicle’s Type can also play a part in how manoeuvrable a vehicle is, as can some Vehicle Traits. These will be noted where applicable.
+A Dark Eldar Raider is extremely fast and nimble, able to duck and weave between hab blocks as its crew search for victims, whereas a Leman Russ Demolisher is a ponderous leviathan of armour and guns, and is more likely to plough straight through a hab block rather than go around it.
+
+Much of a vehicle’s manoeuvring depends on the skill of the driver, but some vehicles are innately more manoeuvrable than others. A vehicle’s Manoeuvrability is a representation of how well a vehicle responds to the commands of its driver or crew. This is represented by the vehicle’s Manoeuvrability Value, which provides a modifier (either positive or negative) to the driver’s [Operate](../skills/operate-skill.md) Skill while operating said vehicle. The vehicle’s Type can also play a part in how manoeuvrable a vehicle is, as can some Vehicle Traits. These will be noted where applicable.
 
 #### Crew and Carrying Capacity (OW)
 
-The Imperial Guard make extensive use of transport vehicles, and thus these types of vehicles usually dedicate most of their structure to open spaces for squads of Guardsmen (or sometimes whole platoons!). Even non-transport vehicles can have large crew compliments, such as the Leman Russ, a battle tank that can have up to six crew at any given time. Other vehicles, such as the nimble Sentinel scout walker, only have room for one. All vehicles have a crew rating that lists both how many crew a vehicle may have at its maximum, as well as what positions those crew must fill (e.g. driver, gunner, sponson gunner, etc.). Some vehicles also have a Carrying Capacity to represent their ability to transport additional personnel outside of their regular crew compliment. Carrying Capacity is always looked at in terms of standard sized humans, and the GM should be sure to keep the vehicle’s total Carrying Capacity in mind should larger beings (like Ogryn) or smaller constructs (like Servo-Skulls) find themselves needing transport. The Chimera armoured transport, for example, has a Carrying Capacity of 12, indicating that twelve standard human-sized people can be transported within the vehicle.
+The Imperial Guard make extensive use of transport vehicles, and thus these types of vehicles usually dedicate most of their structure to open spaces for squads of Guardsmen (or sometimes whole platoons!). Even non-transport vehicles can have large crew compliments, such as the Leman Russ, a battle tank that can have up to six crew at any given time. Other vehicles, such as the nimble Sentinel scout walker, only have room for one.
+
+All vehicles have a crew rating that lists both how many crew a vehicle may have at its maximum, as well as what positions those crew must fill (e.g. driver, gunner, sponson gunner, etc.). Some vehicles also have a Carrying Capacity to represent their ability to transport additional personnel outside of their regular crew compliment. Carrying Capacity is always looked at in terms of standard sized humans, and the GM should be sure to keep the vehicle’s total Carrying Capacity in mind should larger beings (like Ogryn) or smaller constructs (like Servo-Skulls) find themselves needing transport. The Chimera armoured transport, for example, has a Carrying Capacity of 12, indicating that twelve standard human-sized people can be transported within the vehicle.
 
 #### Facings (OW)
 
@@ -608,7 +698,15 @@ There are a wide range of vehicles in the 41st millennium, from the average citi
 
 ### Driving a Vehicle (OW)
 
-To drive a vehicle, a player must have the relevant [Operate](../skills/operate-skill.md) Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a skimmer would be beyond them. When driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving. The player is assumed to know how to start the vehicle, steer, and obey the rules of the road. Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high stress situation. Ramming your vehicle into another one during a high-speed chase would require a Skill Test, for example. Deftly weaving a captured Dark Eldar Venom between the falling spires of a crumbling Hive as it undergoes an orbital bombardment can require several. These Skill Tests can be standard or Opposed Tests, depending on the situation. For instance, the ramming example above would require an Opposed Test against the other drivers involved whereas the latter example would require standard Skill Tests. Just like other forms of Skill Test, Operate Tests can be modified due to circumstances. [Table 8–23](#difficult-terrain-and-other-hazards-table-8-23): Difficult Terrain & Other Hazards sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any Operate Tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the Vehicle Type or any applicable Vehicle Traits.
+To drive a vehicle, a player must have the relevant [Operate](../skills/operate-skill.md) Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a skimmer would be beyond them.
+
+When driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving. The player is assumed to know how to start the vehicle, steer, and obey the rules of the road.
+
+Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high stress situation. Ramming your vehicle into another one during a high-speed chase would require a Skill Test, for example. Deftly weaving a captured Dark Eldar Venom between the falling spires of a crumbling Hive as it undergoes an orbital bombardment can require several.
+
+These Skill Tests can be standard or Opposed Tests, depending on the situation. For instance, the ramming example above would require an Opposed Test against the other drivers involved whereas the latter example would require standard Skill Tests. Just like other forms of Skill Test, [Operate](../skills/operate-skill.md) Tests can be modified due to circumstances.
+
+[Table 8–23](#difficult-terrain-and-other-hazards-table-8-23): Difficult Terrain & Other Hazards sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any [Operate](../skills/operate-skill.md) Tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the Vehicle Type or any applicable Vehicle Traits.
 
 ### Vehicle Movement (OW)
 
@@ -636,7 +734,9 @@ The vehicle moves twice its Tactical Speed, and can only turn once. The driver m
 
 **Subtype:** Attack, Melee, Movement
 
-Some vehicles are small enough that they act more as personal transports than proper APCs or tanks—Ork Bikers and Dark Eldar Reavers are both good examples of this. The drivers of these specially adapted vehicles often coast past their enemies at high speed, slashing them with whatever weapons they happen to have as they move past. The attack is quick and brutal, with the driver often leaving his opponent in bloody ruin behind him. Characters operating Open-Topped vehicles that carry only themselves and up to 1 other passenger or crewmember can make a Hit & Run Action in the same way as someone on foot would make a Charge Action. The vehicle’s operator can move the vehicle up to its Tactical Speed and then make a Difficult (–10) Weapon Skill Test. If the Test is successful the driver scores a single hit with an appropriate melee weapon. Once the attack has been resolved, the vehicle’s operator can choose to stay in combat or can make a second move up to their Tactical Speed directly away from the target of their Hit & Run Action. If the Weapon Skill Test is failed by three or more Degrees the vehicle either goes out of control (Tracked and Wheeled Vehicles only) or crashes (Skimmers only). Walkers can not attempt Hit & Run Actions. No other combat actions (such as Lightning Attack) can be combined with this action, and the victims of this attack do not gain a free attack against the driver or vehicle as they leave melee combat—there simply isn’t time.
+Some vehicles are small enough that they act more as personal transports than proper APCs or tanks—Ork Bikers and Dark Eldar Reavers are both good examples of this. The drivers of these specially adapted vehicles often coast past their enemies at high speed, slashing them with whatever weapons they happen to have as they move past. The attack is quick and brutal, with the driver often leaving his opponent in bloody ruin behind him. Characters operating Open-Topped vehicles that carry only themselves and up to 1 other passenger or crewmember can make a Hit & Run Action in the same way as someone on foot would make a Charge Action.
+
+The vehicle’s operator can move the vehicle up to its Tactical Speed and then make a Difficult (–10) Weapon Skill Test. If the Test is successful the driver scores a single hit with an appropriate melee weapon. Once the attack has been resolved, the vehicle’s operator can choose to stay in combat or can make a second move up to their Tactical Speed directly away from the target of their Hit & Run Action. If the Weapon Skill Test is failed by three or more Degrees the vehicle either goes out of control (Tracked and Wheeled Vehicles only) or crashes (Skimmers only). Walkers can not attempt Hit & Run Actions. No other combat actions (such as Lightning Attack) can be combined with this action, and the victims of this attack do not gain a free attack against the driver or vehicle as they leave melee combat—there simply isn’t time.
 
 #### Jink (OW)
 
@@ -664,11 +764,19 @@ This is a Vehicle’s basic move action. The Vehicle moves either its Tactical S
 
 #### High Speed Chases (OW)
 
-Although Combat rules could be used to represent high speed chases and pursuits, they do not accurately portray the tension and excitement of driving through a treacherous mountain pass to cut off a retreating enemy patrol, or trying to shoot down an Ork Rok before it ploughs into a vital power complex below. Instead, high-speed chases can be represented by a series of opposed [Operate](../skills/operate-skill.md) Tests. When the chase begins, the GM determines how many metres separate the pursuer and the pursued. Then the two players roll opposed Operate Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 metres for each success. If the pursued wins, he increases the distance by the same amount (10 metres for each success). This continues once per Round until the distance between the vehicles drops to zero or increases to 300 metres. At this point, the two sides make another opposed Operate Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above. Faster vehicles add a bonus to this Test. Compare the Cruising Speeds of the vehicles and for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his Operate Tests. Of course, high-speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making Operate Tests during a high-speed chase, any rolls of 99–100 mean that the vehicle flips out of control or crashes into an obstacle and explodes (see the 10+ result on [Table 8–28](#hull-critical-hit-chart-table-8-28): Hull Critical Hit Chart, page 279). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean that crashes occur on a roll of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM should be the final arbitrator.
+Although Combat rules could be used to represent high speed chases and pursuits, they do not accurately portray the tension and excitement of driving through a treacherous mountain pass to cut off a retreating enemy patrol, or trying to shoot down an Ork Rok before it ploughs into a vital power complex below.
+
+Instead, high-speed chases can be represented by a series of opposed [Operate](../skills/operate-skill.md) Tests. When the chase begins, the GM determines how many metres separate the pursuer and the pursued. Then the two players roll opposed Operate Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 metres for each success. If the pursued wins, he increases the distance by the same amount (10 metres for each success). This continues once per Round until the distance between the vehicles drops to zero or increases to 300 metres. At this point, the two sides make another opposed Operate Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above.
+
+Faster vehicles add a bonus to this Test. Compare the Cruising Speeds of the vehicles and for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his [Operate](../skills/operate-skill.md) Tests.
+
+Of course, high-speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making [Operate](../skills/operate-skill.md) Tests during a high-speed chase, any rolls of 99–100 mean that the vehicle flips out of control or crashes into an obstacle and explodes (see the 10+ result on [Table 8–28](#hull-critical-hit-chart-table-8-28): Hull Critical Hit Chart, page 279). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean that crashes occur on a roll of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM should be the final arbitrator.
 
 ### Vehicle Combat (OW)
 
-Players operating vehicles can take Actions as normal during Structured Time. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions, and have the same action sub-types (Movement, Concentration, etc.). Some vehicles have multiple crewmembers. In this case, the vehicle’s commander’s Initiative roll will determine the Initiative of the remaining crew (if there is no commander, use the driver’s Initiative). The order of Initiative should be rearranged so the crewmember that rolled the highest Initiative takes his Turn immediately after the commander (or driver), then the crewmember with the next highest Initiative, and so forth. Each crewmember can take a different Action. For example, a driver can move the vehicle, while the gunners spray their targets with shots. Each crewmember can only take up to one full Action, however, and some Actions can be precluded by others. If two potential Actions conflict, the commander’s (or driver’s) Action has priority. Crew changing positions within a vehicle (eg. moving from the driver’s position to a sponson gunner’s position) is treated as a Half Action with the Movement subtype.
+Players operating vehicles can take Actions as normal during Structured Time. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions, and have the same action sub-types (Movement, Concentration, etc.).
+
+Some vehicles have multiple crewmembers. In this case, the vehicle’s commander’s Initiative roll will determine the Initiative of the remaining crew (if there is no commander, use the driver’s Initiative). The order of Initiative should be rearranged so the crewmember that rolled the highest Initiative takes his Turn immediately after the commander (or driver), then the crewmember with the next highest Initiative, and so forth. Each crewmember can take a different Action. For example, a driver can move the vehicle, while the gunners spray their targets with shots. Each crewmember can only take up to one full Action, however, and some Actions can be precluded by others. If two potential Actions conflict, the commander’s (or driver’s) Action has priority. Crew changing positions within a vehicle (eg. moving from the driver’s position to a sponson gunner’s position) is treated as a Half Action with the Movement subtype.
 
 ### Vehicle Attacks (OW)
 
@@ -677,7 +785,9 @@ Any Attack Actions a vehicle’s gunner or passenger can take are the same as th
 - Any shooting from the vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed in its previous Turn.
 - Any shooting from a vehicle suffers a –20 to hit if the vehicle moved twice its Tactical Speed in its previous Turn.
 - Gunners or passengers can take Full Actions even if the vehicle has moved.
-- Passengers can only fire from a vehicle if they are in a position to do so (eg. the vehicle is Open-Topped, or has hatches or vision slits that could be used as firing positions). The type of vehicle they are shooting from will determine what Facing passengers have when firing their own weapons.
+- Passengers can only fire from a vehicle if they are in a position to do so (eg. the vehicle is Open-Topped, or has hatches or vision slits that could be used as firing positions).
+
+  The type of vehicle they are shooting from will determine what Facing passengers have when firing their own weapons.
 - Critical effects that hamper the crew’s ability to make attacks hamper passengers in exactly the same manner.
 - A driver can take an Attack Action only if he has not used his entire Action to move the vehicle.
 - A character with the appropriate [Operate](../skills/operate-skill.md) Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well.
@@ -700,7 +810,11 @@ Melee and Ranged attacks made against vehicles follow the same methods for deter
 
 #### Step Two: Attacker Determines Facing (OW)
 
-Unlike most standard characters, creatures and NPCs, the direction a vehicle is attacked from matters quite a bit. Vehicles are protected by thick armour plating, but this plating tends to be thicker or thinner depending on where on the vehicle it is. Generally speaking thicker armour is placed upon a vehicle’s front and, if it has one, its turret. Weaker armour is often placed on a vehicle’s rear quarters. These different areas of a vehicle are referred to as Facings. When making any type of attack against a vehicle the attacker will need to know what Facing their attack will hit. A vehicle is divided roughly into four quarters, each of a 90 degree angle. The angle to the front of the vehicle is the Front Facing. The two angles to the left and right of the vehicle are the Left Side and Right Side Facings. The angle to the rear of the vehicle is the Rear Facing (see Diagram 8–1). The Facing the attack hits determines how much armour the attack has to defeat in order to cause Damage to the vehicle’s Structural Integrity, as well as what weapons and important systems can be damaged and can be destroyed through Critical Damage. Any attack that hits the top or the bottom of the vehicle counts as having hit the rear facing.
+Unlike most standard characters, creatures and NPCs, the direction a vehicle is attacked from matters quite a bit. Vehicles are protected by thick armour plating, but this plating tends to be thicker or thinner depending on where on the vehicle it is. Generally speaking thicker armour is placed upon a vehicle’s front and, if it has one, its turret. Weaker armour is often placed on a vehicle’s rear quarters. These different areas of a vehicle are referred to as Facings.
+
+When making any type of attack against a vehicle the attacker will need to know what Facing their attack will hit. A vehicle is divided roughly into four quarters, each of a 90 degree angle. The angle to the front of the vehicle is the Front Facing. The two angles to the left and right of the vehicle are the Left Side and Right Side Facings. The angle to the rear of the vehicle is the Rear Facing (see Diagram 8–1).
+
+The Facing the attack hits determines how much armour the attack has to defeat in order to cause Damage to the vehicle’s Structural Integrity, as well as what weapons and important systems can be damaged and can be destroyed through Critical Damage. Any attack that hits the top or the bottom of the vehicle counts as having hit the rear facing.
 
 #### Step Three: Attacker Makes a Test (OW)
 
@@ -728,7 +842,9 @@ The player then rolls 1d5 on the appropriate Vehicle Critical Hit Chart, dependi
 
 #### Step Six: Target Applies Damage (OW)
 
-Vehicles have two primary defensive characteristics: Armour (also referred to as AP or Armour Points) and Structural Integrity (also referred to as SI or Integrity). Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The thick ceramite hull of a Leman Russ Demolisher, for example, has extremely good Armour, while the ramshackle hull of an Ork Trukk has extremely poor Armour. Vehicles may also have different Armour Points depending on their Facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear armour may have a devastating effect. Armour works in the same manner as the armour of a person or creature. When shooting at a vehicle, roll Damage then subtract the number of Armour Points (AP). Be sure to take the weapon’s Penetration value into account as well. Structural Integrity is a representation of how much Damage a vehicle can sustain before exploding in a ball of fire. A vehicle’s Structural Integrity can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of redundancy built into critical systems. After Damage has been reduced via the Vehicle’s Armour, the remaining Damage is applied to the vehicle’s Structural Integrity. Structural Integrity functions in the same manner as Wounds do for a person or creature.
+Vehicles have two primary defensive characteristics: Armour (also referred to as AP or Armour Points) and Structural Integrity (also referred to as SI or Integrity).
+
+Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The thick ceramite hull of a Leman Russ Demolisher, for example, has extremely good Armour, while the ramshackle hull of an Ork Trukk has extremely poor Armour. Vehicles may also have different Armour Points depending on their Facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear armour may have a devastating effect. Armour works in the same manner as the armour of a person or creature. When shooting at a vehicle, roll Damage then subtract the number of Armour Points (AP). Be sure to take the weapon’s Penetration value into account as well. Structural Integrity is a representation of how much Damage a vehicle can sustain before exploding in a ball of fire. A vehicle’s Structural Integrity can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of redundancy built into critical systems. After Damage has been reduced via the Vehicle’s Armour, the remaining Damage is applied to the vehicle’s Structural Integrity. Structural Integrity functions in the same manner as Wounds do for a person or creature.
 
 #### Vehicle Critical Damage (OW)
 
@@ -766,11 +882,17 @@ Unlike living beings vehicles do not heal naturally over time and must be repair
 
 ### The Repair Test (OW)
 
-To repair any of the different damage types a vehicle can sustain (see Damage Conditions later in this section) the players must take a Repair Test. A Repair Test is a standard Skill Test (see Chapter I: Playing the Game page 30) with the exception that players attempting a Repair Test can use a number of different Skills for the Test rather than one specific Skill (such as Tech-Use). The Repair Test is conducted in this manner to give most players the chance to repair minor damage, yet at the same time more crippling damage requires significant technical skill (such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use). Any character attempting a Repair Tests must have at least one of the following Skills:
+To repair any of the different damage types a vehicle can sustain (see Damage Conditions later in this section) the players must take a Repair Test. A Repair Test is a standard Skill Test (see Chapter I: Playing the Game page 30) with the exception that players attempting a Repair Test can use a number of different Skills for the Test rather than one specific Skill (such as Tech-Use). The Repair Test is conducted in this manner to give most players the chance to repair minor damage, yet at the same time more crippling damage requires significant technical skill (such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use).
+
+Any character attempting a Repair Tests must have at least one of the following Skills:
 
 - Common Lore (Adeptus Mechanicus)
 - Common Lore (Tech)
-- Forbidden Lore (Adeptus Mechanicus) Collectively these three Skills are referred to as Essential Repair Skills, and they are the bare minimum required for even the most simple Repair Test. A character need not possess all three Skills in order to attempt a Repair Test, but they must have at least one. Due to their complexity a number of Repair Tests will require additional Skills before they can be attempted and any additional Skill prerequisites will be listed in each individual Damage Condition. A successful Repair Test reverses the Damage Condition or repairs the Structural Integrity or Critical Damage the character attempted to negate.
+- Forbidden Lore (Adeptus Mechanicus)
+
+  Collectively these three Skills are referred to as Essential Repair Skills, and they are the bare minimum required for even the most simple Repair Test. A character need not possess all three Skills in order to attempt a Repair Test, but they must have at least one. Due to their complexity a number of Repair Tests will require additional Skills before they can be attempted and any additional Skill prerequisites will be listed in each individual Damage Condition.
+
+  A successful Repair Test reverses the Damage Condition or repairs the Structural Integrity or Critical Damage the character attempted to negate.
 
 Some Repair Tests will have Skills prerequisites, but the character need not take the Repair Test using that particular Skill. For example, repairing a Critically Damaged vehicle requires the character to possess Tech-Use or Trade (Armourer) as a Trained Skill, but if the character had Forbidden Lore (Adeptus Mechanicus) +20 and that Skill would provide a better chance of succeeding the Repair Test, then the character can make the Repair Test using that Skill. This represents the character putting their best foot forward and using their accumulated knowledge in making the most efficient choices during the repairs.
 
@@ -780,7 +902,9 @@ The Difficulty of a Repair Test depends on the complexity of the repair and what
 
 ### Repair Time (OW)
 
-Another important element to a Repair Test is how long it takes for the players to repair the damage. Repairing a thrown track link, banging the dents out of armour plating or fixing a weapon that has been locked in position usually takes a lot less time than replacing a weapon’s targeting system or installing a new grav-engine. Each Damage Condition has an associated Repair Time rated in hours, days, weeks or even months, and players will need to determine whether they have enough time to make the required repairs before attempting the Repair Test. Gaining additional Degrees of Success on the Repair Test can reduces the Repair Time, but additional Degrees of Failure can add to the Repair Time. It is possible for multiple Degrees of Failure to result in failed Repair Test, which might mean that the Repair Test must be reattempted (and the time already used is wasted) or, in some cases, further damage can be caused to the component the character had attempted to repair. Each Damage Condition will list any specific additional rules, but [Table 8–31](#repair-success-and-failure-time-modifiers-table-8-31) lists the basic ways additional Degrees of Success and Degrees of Failure can decrease or extend the Repair Time for any Repair Test.
+Another important element to a Repair Test is how long it takes for the players to repair the damage. Repairing a thrown track link, banging the dents out of armour plating or fixing a weapon that has been locked in position usually takes a lot less time than replacing a weapon’s targeting system or installing a new grav-engine. Each Damage Condition has an associated Repair Time rated in hours, days, weeks or even months, and players will need to determine whether they have enough time to make the required repairs before attempting the Repair Test.
+
+Gaining additional Degrees of Success on the Repair Test can reduces the Repair Time, but additional Degrees of Failure can add to the Repair Time. It is possible for multiple Degrees of Failure to result in failed Repair Test, which might mean that the Repair Test must be reattempted (and the time already used is wasted) or, in some cases, further damage can be caused to the component the character had attempted to repair. Each Damage Condition will list any specific additional rules, but [Table 8–31](#repair-success-and-failure-time-modifiers-table-8-31) lists the basic ways additional Degrees of Success and Degrees of Failure can decrease or extend the Repair Time for any Repair Test.
 
 #### Rush Jobs (OW)
 
@@ -806,7 +930,11 @@ This section contains both the rules for what happens to a vehicle as it suffers
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has Tech-Use, Trade (Armourer) or Trade (Technomat).
 
-**Repair Time:** Varies/1 hour per point of Structural Integrity repaired. Lightly Damaged vehicles are easier to repair, and can generally be repaired by vehicle crews and operators with a basic working knowledge of technology. If a vehicle has suffered Damage up to half its total Structural Integrity (rounding up), it is said to be Lightly Damaged. A Lightly Damaged vehicle can fight without any penalties. Repairing all the Structural Integrity on a Lightly Damaged vehicle requires only a single Repair Test and not one Test per point of Structural Integrity.
+**Repair Time:** Varies/1 hour per point of Structural Integrity repaired.
+
+Lightly Damaged vehicles are easier to repair, and can generally be repaired by vehicle crews and operators with a basic working knowledge of technology. If a vehicle has suffered Damage up to half its total Structural Integrity (rounding up), it is said to be Lightly Damaged. A Lightly Damaged vehicle can fight without any penalties.
+
+Repairing all the Structural Integrity on a Lightly Damaged vehicle requires only a single Repair Test and not one Test per point of Structural Integrity.
 
 #### Heavily Damaged (OW)
 
@@ -814,7 +942,11 @@ This section contains both the rules for what happens to a vehicle as it suffers
 
 **Repair Difficulty:** Arduous (–40). Hard (–20) if the character has Trade (Technomat). Challenging (+0) if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** Varies/4 hour per point of Structural Integrity repaired. Heavily Damaged vehicles take a substantial amount of time and effort to repair, and only those who know the ways of the Adeptus Mechanicus are qualified to restore these vehicles to their former glory. Heavily Damaged vehicles become greater liabilities the longer they go without repairs. If a vehicle has suffered more Damage than half its total Structural Integrity (rounding up), but has not yet suffered any Critical Damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all [Operate](../skills/operate-skill.md) Tests in addition to any other penalties or bonuses it may already have. Repairing all the Structural Integrity on a Heavily Damaged vehicle requires one Repair Test for every 5 points of Structural Integrity Damage (or part thereof ). Once a Heavily Damaged vehicle’s Structural Integrity is repaired to half its starting value the vehicle is then considered Lightly Damaged.
+**Repair Time:** Varies/4 hour per point of Structural Integrity repaired.
+
+Heavily Damaged vehicles take a substantial amount of time and effort to repair, and only those who know the ways of the Adeptus Mechanicus are qualified to restore these vehicles to their former glory. Heavily Damaged vehicles become greater liabilities the longer they go without repairs. If a vehicle has suffered more Damage than half its total Structural Integrity (rounding up), but has not yet suffered any Critical Damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all [Operate](../skills/operate-skill.md) Tests in addition to any other penalties or bonuses it may already have.
+
+Repairing all the Structural Integrity on a Heavily Damaged vehicle requires one Repair Test for every 5 points of Structural Integrity Damage (or part thereof ). Once a Heavily Damaged vehicle’s Structural Integrity is repaired to half its starting value the vehicle is then considered Lightly Damaged.
 
 #### Critically Damaged (OW)
 
@@ -822,7 +954,13 @@ This section contains both the rules for what happens to a vehicle as it suffers
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has both Tech-Use and Trade (Armourer).
 
-**Repair Time:** Varies/1 day per point of Critical Damage repaired. Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical Damage (not including Critical Damage caused by Righteous Fury) it is said to be Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight it suffers a –20 penalty to all [Operate](../skills/operate-skill.md) Tests in addition to any other penalties or bonuses it may already have. Critical Damage must be repaired before any repairs can be made to Structural Integrity and each point of Critical Damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle’s has had every point of Critical Damage repaired the vehicle is then said to be Heavily Damaged. Repairing Critical Damage does not reverse any lingering Damage Conditions, such as destroyed weapons or vehicle immobilisation.
+**Repair Time:** Varies/1 day per point of Critical Damage repaired.
+
+Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical Damage (not including Critical Damage caused by Righteous Fury) it is said to be Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight it suffers a –20 penalty to all [Operate](../skills/operate-skill.md) Tests in addition to any other penalties or bonuses it may already have.
+
+Critical Damage must be repaired before any repairs can be made to Structural Integrity and each point of Critical Damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle’s has had every point of Critical Damage repaired the vehicle is then said to be Heavily Damaged.
+
+Repairing Critical Damage does not reverse any lingering Damage Conditions, such as destroyed weapons or vehicle immobilisation.
 
 #### On Fire! (OW)
 
@@ -836,7 +974,11 @@ The chance of exploding increases every Round. For every Round after the first t
 
 #### Crew Inside a Flaming Vehicle (OW)
 
-If being near a vehicle that is on fire is bad, then being inside a flaming vehicle is much worse. Vehicle crews and passengers have limited time to extinguish flames before vital (and explosive) equipment is destroyed. At the start of any crewmember or passenger’s Turn they can attempt to put out the fire by using internal fire suppressant systems, fire extinguishers or whatever they happen to have on hand. This is done as a Full Action via a Hard (–20) Agility Test. If the Test is successful the flames are put out and the crew can breathe a sigh of relief (although the vehicle can still be set on fire again). If the Test is failed the vehicle remains on fire, and will remain on fire until the fire is put out or the vehicle explodes. The GM can increase or decrease the Difficulty of this Test due to special conditions (putting a fire out in the pouring rain is easier than putting a fire out in the middle of the scorching desert). Crew inside a flaming vehicle suffer a –20 penalty to any and all Tests they have to make (the –20 is included in the Agility Test above, not in addition to it). If the fire is successfully put out the crew and the passengers may act normally from that point on without suffering the –20 penalty. The vehicle itself gains the Fire Damaged Damage Condition (see page 284).
+If being near a vehicle that is on fire is bad, then being inside a flaming vehicle is much worse. Vehicle crews and passengers have limited time to extinguish flames before vital (and explosive) equipment is destroyed. At the start of any crewmember or passenger’s Turn they can attempt to put out the fire by using internal fire suppressant systems, fire extinguishers or whatever they happen to have on hand. This is done as a Full Action via a Hard (–20) Agility Test. If the Test is successful the flames are put out and the crew can breathe a sigh of relief (although the vehicle can still be set on fire again). If the Test is failed the vehicle remains on fire, and will remain on fire until the fire is put out or the vehicle explodes.
+
+The GM can increase or decrease the Difficulty of this Test due to special conditions (putting a fire out in the pouring rain is easier than putting a fire out in the middle of the scorching desert). Crew inside a flaming vehicle suffer a –20 penalty to any and all Tests they have to make (the –20 is included in the Agility Test above, not in addition to it).
+
+If the fire is successfully put out the crew and the passengers may act normally from that point on without suffering the –20 penalty. The vehicle itself gains the Fire Damaged Damage Condition (see page 284).
 
 #### Flaming Crew Inside Vehicle (OW)
 
@@ -848,7 +990,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Routine (+20)
 
-**Repair Time:** Varies/1 hour for every 6 Rounds/30 seconds (or part thereof ) the vehicle spent alight or had a crewmember or passenger within it who was on fire. Fires are understandably just as dangerous for vehicles as they are people. Exposed wires and cabling can melt, fuel systems can explode, and even something simple like seat or a control panel can be destroyed by fire, making operating the vehicle difficult if not impossible. Vehicles that have spent any amount of time on fire due to Critical Damage or have contained crew or passengers that have been set on fire, are said to be Fire Damaged. All Tests taken to Operate a Fire Damaged vehicle suffer a –10 penalty. See the On Fire sidebar for details on what happens to a vehicle that has been set on fire.
+**Repair Time:** Varies/1 hour for every 6 Rounds/30 seconds (or part thereof ) the vehicle spent alight or had a crewmember or passenger within it who was on fire.
+
+Fires are understandably just as dangerous for vehicles as they are people. Exposed wires and cabling can melt, fuel systems can explode, and even something simple like seat or a control panel can be destroyed by fire, making operating the vehicle difficult if not impossible. Vehicles that have spent any amount of time on fire due to Critical Damage or have contained crew or passengers that have been set on fire, are said to be Fire Damaged. All Tests taken to Operate a Fire Damaged vehicle suffer a –10 penalty. See the On Fire sidebar for details on what happens to a vehicle that has been set on fire.
 
 #### Motive Systems Impaired (OW)
 
@@ -856,7 +1000,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has Tech-Use, Trade (Armourer) or Trade (Technomat).
 
-**Repair Time:** 4 hours (this time can be extended or decreased due to specific Vehicle Traits, see page 212) A vehicle that suffers a Motive Systems Impaired result on the Critical Hit Charts reduces its Tactical Speed by 1d10 and the driver must pass a Challenging (+0) [Operate](../skills/operate-skill.md) Test at the start of their Round if they want to take more than a single turn during when moving their vehicle. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and the vehicle is now treated as having suffered a Motive Systems Crippled Result.
+**Repair Time:** 4 hours (this time can be extended or decreased due to specific Vehicle Traits, see page 212)
+
+A vehicle that suffers a Motive Systems Impaired result on the Critical Hit Charts reduces its Tactical Speed by 1d10 and the driver must pass a Challenging (+0) [Operate](../skills/operate-skill.md) Test at the start of their Round if they want to take more than a single turn during when moving their vehicle. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and the vehicle is now treated as having suffered a Motive Systems Crippled Result.
 
 #### Motive Systems Crippled (OW)
 
@@ -864,7 +1010,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Very Hard (–30). Hard (–20) if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** 16 hours (this time can be extended or decreased due to specific Vehicle Traits, see page 212). A vehicle that suffers a Motive Systems Crippled result on the Critical Hit Charts reduces its Tactical Speed by 2d10 and its Cruising Speed by half. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and the vehicle is now treated as having suffered a Motive Systems Destroyed Result.
+**Repair Time:** 16 hours (this time can be extended or decreased due to specific Vehicle Traits, see page 212).
+
+A vehicle that suffers a Motive Systems Crippled result on the Critical Hit Charts reduces its Tactical Speed by 2d10 and its Cruising Speed by half. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and the vehicle is now treated as having suffered a Motive Systems Destroyed Result.
 
 #### Motive Systems Destroyed (OW)
 
@@ -872,7 +1020,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Arduous (–40). Hard (–20) if the character has both Tech-Use and Trade (Armourer).
 
-**Repair Time:** 2 days (this time can be extended or decreased due to specific Vehicle Traits, see page 212). A vehicle that suffers a Motive Systems Destroyed result on the Critical Hit Charts cannot move under its own power. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and they must be reattempted from scratch, and the time used to repair the vehicle’s motive systems, including any additional time due to the Degrees of Failure, is wasted.
+**Repair Time:** 2 days (this time can be extended or decreased due to specific Vehicle Traits, see page 212).
+
+A vehicle that suffers a Motive Systems Destroyed result on the Critical Hit Charts cannot move under its own power. If the Repair Test fails by three or more Degrees then something has gone wrong during the repairs and they must be reattempted from scratch, and the time used to repair the vehicle’s motive systems, including any additional time due to the Degrees of Failure, is wasted.
 
 #### Reduced Armour (OW)
 
@@ -880,7 +1030,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Hard (–20). Challenging (+0) if he character has Trade (Armourer).
 
-**Repair Time:** Varies/4 hours for every 5 points (or part thereof ) of AP repaired. Whenever a vehicle suffers a reduction in Armour due to Critical Damage this can be repaired by dividing the missing armour up into groups of 5 AP and taking a Repair Test for each individual grouping. If the Repair Test fails by three or more Degrees then the armour has been installed incorrectly and the Repair Test for that specific grouping of AP must be reattempted.
+**Repair Time:** Varies/4 hours for every 5 points (or part thereof ) of AP repaired.
+
+Whenever a vehicle suffers a reduction in Armour due to Critical Damage this can be repaired by dividing the missing armour up into groups of 5 AP and taking a Repair Test for each individual grouping. If the Repair Test fails by three or more Degrees then the armour has been installed incorrectly and the Repair Test for that specific grouping of AP must be reattempted.
 
 #### Targeting Systems Destroyed (OW)
 
@@ -888,7 +1040,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Very Hard (–30).
 
-**Repair Time:** 1 week (2 weeks if the vehicle has the Super Heavy Vehicle Trait). Whenever a weapon suffers a Targeting System Destroyed result on the Critical Hit Charts it suffers a –20 penalty to all shots taken with that weapon (or location, such as a turret, if it is the location’s targeting systems that are destroyed). Repairing a weapon’s targeting system is often a complex and time consuming process involving the installation of targeting cogitators and the appeasement of hallowed machine spirits, and thus only those well versed in the laws and rituals of the Machine God possess the required knowledge to undertake such a difficult task. Failing the Repair Test to restore a vehicle’s targeting system results in the machine spirit rejecting its new home and the Repair Test must be reattempted. Additionally, the character that attempted the repair must spend one day in silent meditation and reflection on the Great Works of the Omnissiah for every Degree of Failure on the Repair Test. They can reattempt the Repair Test once they have finished contemplating how they might have offended the machine spirit they were attempting to install.
+**Repair Time:** 1 week (2 weeks if the vehicle has the Super Heavy Vehicle Trait).
+
+Whenever a weapon suffers a Targeting System Destroyed result on the Critical Hit Charts it suffers a –20 penalty to all shots taken with that weapon (or location, such as a turret, if it is the location’s targeting systems that are destroyed). Repairing a weapon’s targeting system is often a complex and time consuming process involving the installation of targeting cogitators and the appeasement of hallowed machine spirits, and thus only those well versed in the laws and rituals of the Machine God possess the required knowledge to undertake such a difficult task. Failing the Repair Test to restore a vehicle’s targeting system results in the machine spirit rejecting its new home and the Repair Test must be reattempted. Additionally, the character that attempted the repair must spend one day in silent meditation and reflection on the Great Works of the Omnissiah for every Degree of Failure on the Repair Test. They can reattempt the Repair Test once they have finished contemplating how they might have offended the machine spirit they were attempting to install.
 
 #### Vehicle Destroyed (OW)
 
@@ -904,7 +1058,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Challenging (+0) for non-Turret-Mounted weapons. Hard (–20) for Turret-Mounted weapons. A +10 bonus if the character has Tech-Use or Trade (Armourer)
 
-**Repair Time:** 16 hours for non-Turret-Mounted weapons. 48 hours for Turret-Mounted weapons. Sometimes a weapon’s mounting can be damaged even if the weapon itself remains untouched. Weapons that suffer a Weapon/Turret Locked result can make Ranged Attacks, but lose their Fire Arcs and are treated as Fixed Weapons until the this Damage Condition has been repaired. If the Repair Test fails by three or more Degrees then the weapon’s mounting has been repaired incorrectly and the Repair Test must be reattempted.
+**Repair Time:** 16 hours for non-Turret-Mounted weapons. 48 hours for Turret-Mounted weapons.
+
+Sometimes a weapon’s mounting can be damaged even if the weapon itself remains untouched. Weapons that suffer a Weapon/Turret Locked result can make Ranged Attacks, but lose their Fire Arcs and are treated as Fixed Weapons until the this Damage Condition has been repaired. If the Repair Test fails by three or more Degrees then the weapon’s mounting has been repaired incorrectly and the Repair Test must be reattempted.
 
 #### Weapon Destroyed (OW)
 
@@ -912,7 +1068,9 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 
 **Repair Difficulty:** Challenging (+0) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. A +10 bonus if the character has Tech-Use or Trade (Armourer). The Repair Difficulty for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will be Hard (–20) to replace).
 
-**Repair Time:** 8 hours for Sponson/Pintle mounted weapons. 16 hours for Fixed/Hull/Turret mounted weapons. The Repair Time for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will take 16 hours to replace). Weapons that have suffered a Weapon Destroyed result cannot be repaired and must instead be replaced. The players must first obtain a new weapon to replace the destroyed one (see Logistics on page 161). Once a replacement weapon has been acquired the Repair Test is taken in order to install the new weapon. If the Repair Test is failed by two or more Degrees the weapon has been installed incorrectly and must be reattempted.
+**Repair Time:** 8 hours for Sponson/Pintle mounted weapons. 16 hours for Fixed/Hull/Turret mounted weapons. The Repair Time for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will take 16 hours to replace).
+
+Weapons that have suffered a Weapon Destroyed result cannot be repaired and must instead be replaced. The players must first obtain a new weapon to replace the destroyed one (see Logistics on page 161). Once a replacement weapon has been acquired the Repair Test is taken in order to install the new weapon. If the Repair Test is failed by two or more Degrees the weapon has been installed incorrectly and must be reattempted.
 
 #### Construction Techniques (OW)
 
@@ -924,7 +1082,9 @@ Each race builds their weapons of war from a different technology base, and ther
 
 **Repair Difficulty:** Ordinary (+10) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. A +10 bonus if the character has Tech-Use or Trade (Armourer). The Repair Difficulty for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will be Hard (–20) to repair).
 
-**Repair Time:** 4 hours for Sponson/Pintle mounted weapons. 8 hours for Fixed/Hull/Turret mounted weapons. The Repair Time for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will take 8 hours to repair). A weapon that suffers a Weapon Disabled result on the Critical Hit Charts cannot make Ranged Attacks (or in rare cases, Melee Attacks) until it has been repaired via a Repair Test. If the Repair Test is failed by two or more Degrees something has gone wrong and the weapon is now too badly damaged to repair and must be replaced (see Weapon Destroyed above).
+**Repair Time:** 4 hours for Sponson/Pintle mounted weapons. 8 hours for Fixed/Hull/Turret mounted weapons. The Repair Time for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will take 8 hours to repair).
+
+A weapon that suffers a Weapon Disabled result on the Critical Hit Charts cannot make Ranged Attacks (or in rare cases, Melee Attacks) until it has been repaired via a Repair Test. If the Repair Test is failed by two or more Degrees something has gone wrong and the weapon is now too badly damaged to repair and must be replaced (see Weapon Destroyed above).
 
 ### Tables (OW)
 
@@ -1079,7 +1239,9 @@ Much of a vehicle’s manoeuvring depends on the skill of the driver, but some v
 
 #### Crew and Carrying Capacity (DH2)
 
-Many vehicles are designed primarily to carry passengers, either as civilian worker transports or military armoured personnel carriers used to ferry soldiers into combat. Even non-transport vehicles can have large crew complements; the Leman Russ battle tank can have up to six crew at any given time. Other vehicles, such as the nimble Sentinel scout walker, only have room for one. All vehicles have a crew rating that lists both how many crew a vehicle may have at its maximum, as well as what positions those crew must fill (e.g. driver, gunner, sponson gunner, etc.). Some vehicles also have a Carrying Capacity to represent their ability to transport additional personnel outside of their regular crew complement. Carrying Capacity is always looked at in terms of standard-sized humans, and the GM should be sure to keep the vehicle’s total Carrying Capacity in mind should larger beings (like Ogryn) or smaller constructs (like servo-skulls) find themselves needing transport. The Chimera armoured transport, for example, has a Carrying Capacity of 12, indicating that twelve standardhuman-sized people can be transported within the vehicle along with the crew.
+Many vehicles are designed primarily to carry passengers, either as civilian worker transports or military armoured personnel carriers used to ferry soldiers into combat. Even non-transport vehicles can have large crew complements; the Leman Russ battle tank can have up to six crew at any given time. Other vehicles, such as the nimble Sentinel scout walker, only have room for one.
+
+All vehicles have a crew rating that lists both how many crew a vehicle may have at its maximum, as well as what positions those crew must fill (e.g. driver, gunner, sponson gunner, etc.). Some vehicles also have a Carrying Capacity to represent their ability to transport additional personnel outside of their regular crew complement. Carrying Capacity is always looked at in terms of standard-sized humans, and the GM should be sure to keep the vehicle’s total Carrying Capacity in mind should larger beings (like Ogryn) or smaller constructs (like servo-skulls) find themselves needing transport. The Chimera armoured transport, for example, has a Carrying Capacity of 12, indicating that twelve standardhuman-sized people can be transported within the vehicle along with the crew.
 
 #### Facings and Integrity (DH2)
 
@@ -1101,11 +1263,21 @@ Most vehicles in the Imperium are armed, ranging from the heavy stubbers on many
 
 ### Vehicle Combat (DH2)
 
-Combat is not limited to battles between personal opponents. On habways and battlefields alike across the galaxy, vehicles of all manner of sizes and power are part of Mankind’s struggle for survival. This section describes how players use vehicles in combat situations, including firing vehicle weapons, ramming, and resolving vehicle damage. Vehicles in DARK HERESY are designed to be integrated directly into structured time. Characters using vehicles in combat still occupy a normal slot in the Initiative order, still act during their turn, and still take actions via Half Actions, Full Actions, Reactions, and the like. A character embarked in a vehicle can perform many of his normal actions, and can also perform a number of actions exclusive to characters embarked in a vehicle as described on page 251. The actions that pertain to direct control over the vehicle usually require the character to be the vehicle’s operator (the main driver), while other actions such as firing a vehicle weapon can be performed by a passenger.
+Combat is not limited to battles between personal opponents. On habways and battlefields alike across the galaxy, vehicles of all manner of sizes and power are part of Mankind’s struggle for survival. This section describes how players use vehicles in combat situations, including firing vehicle weapons, ramming, and resolving vehicle damage.
+
+Vehicles in DARK HERESY are designed to be integrated directly into structured time. Characters using vehicles in combat still occupy a normal slot in the Initiative order, still act during their turn, and still take actions via Half Actions, Full Actions, Reactions, and the like. A character embarked in a vehicle can perform many of his normal actions, and can also perform a number of actions exclusive to characters embarked in a vehicle as described on page 251. The actions that pertain to direct control over the vehicle usually require the character to be the vehicle’s operator (the main driver), while other actions such as firing a vehicle weapon can be performed by a passenger.
 
 #### Driving a Vehicle (DH2)
 
-To drive a vehicle, a character must have the relevant [Operate](../skills/operate-skill.md) skill. PCs might be able to drive simple ground vehicles untrained at the Game Master’s discretion (with a suitable penalty to any required skill tests) but driving a walker or piloting a skimmer would be beyond their expertise. When driving a vehicle, a character with training in the correct skill does not have to make skill tests to perform routine driving. The character is assumed to know how to start the vehicle, steer, and obey any relevant local driving customs or regulations. Skill tests come in when the character is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high-stress situation. Running another person’s vehicle off of the road during a high-speed chase would require a skill test, for example. Deftly weaving a captured Eldar jetbike between the falling spires of a crumbling hive as it undergoes an orbital bombardment would require several. These skill tests can be standard or Opposed tests, depending on the situation. For instance, the aggressive driving example above would require an Opposed test against the other drivers involved, whereas the latter example would require several standard skill tests. Just like other forms of skill tests, Operate tests for vehicle use can be modified due to circumstances. [Table 7–27](#difficult-terrain-and-other-hazards-table-7-27): Difficult Terrain and Other Hazards on page 251 sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any Operate tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the vehicle type or any applicable vehicle traits.
+To drive a vehicle, a character must have the relevant [Operate](../skills/operate-skill.md) skill. PCs might be able to drive simple ground vehicles untrained at the Game Master’s discretion (with a suitable penalty to any required skill tests) but driving a walker or piloting a skimmer would be beyond their expertise.
+
+When driving a vehicle, a character with training in the correct skill does not have to make skill tests to perform routine driving. The character is assumed to know how to start the vehicle, steer, and obey any relevant local driving customs or regulations.
+
+Skill tests come in when the character is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high-stress situation. Running another person’s vehicle off of the road during a high-speed chase would require a skill test, for example. Deftly weaving a captured Eldar jetbike between the falling spires of a crumbling hive as it undergoes an orbital bombardment would require several.
+
+These skill tests can be standard or Opposed tests, depending on the situation. For instance, the aggressive driving example above would require an Opposed test against the other drivers involved, whereas the latter example would require several standard skill tests. Just like other forms of skill tests, [Operate](../skills/operate-skill.md) tests for vehicle use can be modified due to circumstances.
+
+[Table 7–27](#difficult-terrain-and-other-hazards-table-7-27): Difficult Terrain and Other Hazards on page 251 sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any [Operate](../skills/operate-skill.md) tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the vehicle type or any applicable vehicle traits.
 
 #### Vehicle Combat Actions (DH2)
 
@@ -1133,7 +1305,13 @@ The operator slams down the pedal (or equivalent), and the vehicle surges forwar
 
 **Subtype:** Attack, Melee, Movement
 
-Some vehicles are small enough that they act more as personal transports. These include ganger bikes and Eldar Jetbikes, but also living steeds ridden into combat. Their drivers can coast past enemies at high speed, slashing their foes with handheld weapons as they move past. The attack is quick and brutal, with the driver often leaving his opponent in bloody ruin behind him. The vehicle’s operator makes a Difficult (–10) Weapon Skill test and the vehicle moves a distance up to its Tactical Speed. If the operator succeeded on his test, he inflicts a single hit upon a target within range with an appropriate melee weapon. If he fails the Weapon Skill test by three or more degrees of failure, the vehicle goes Out of Control (see page 255). Once the attack has been resolved, the operator may move the vehicle up to its Tactical Speed directly away from the target as a part of this action. The attack’s target cannot make a Free Attack against the vehicle or its passengers because of this movement. A character can only use this action if he is operating a vehicle with the Open-Topped trait. It cannot be used with a Walker unless it has the Living trait.
+Some vehicles are small enough that they act more as personal transports. These include ganger bikes and Eldar Jetbikes, but also living steeds ridden into combat. Their drivers can coast past enemies at high speed, slashing their foes with handheld weapons as they move past. The attack is quick and brutal, with the driver often leaving his opponent in bloody ruin behind him.
+
+The vehicle’s operator makes a Difficult (–10) Weapon Skill test and the vehicle moves a distance up to its Tactical Speed. If the operator succeeded on his test, he inflicts a single hit upon a target within range with an appropriate melee weapon. If he fails the Weapon Skill test by three or more degrees of failure, the vehicle goes Out of Control (see page 255).
+
+Once the attack has been resolved, the operator may move the vehicle up to its Tactical Speed directly away from the target as a part of this action. The attack’s target cannot make a Free Attack against the vehicle or its passengers because of this movement.
+
+A character can only use this action if he is operating a vehicle with the Open-Topped trait. It cannot be used with a Walker unless it has the Living trait.
 
 #### Jink (DH2)
 
@@ -1149,7 +1327,11 @@ The driver sees a threat and twists the wheel or hits the thrusters suddenly, ho
 
 **Subtype:** Attack, Melee, Movement
 
-One of the deadliest ways to utilise a vehicle is as a blunt instrument. Many enemies of humanity have died beneath the grinding treads of the Imperium’s tanks. As part of this action, the operator makes a Challenging (+0) [Operate](../skills/operate-skill.md) test. The vehicle moves a number of metres up to twice its Tactical Speed. It must move at least a number of metres equal to its Tactical Speed in a straight line. If the operator succeeds, the vehicle collides with an object within 3 metres at the end of the move. It inflicts a single hit upon the target that causes 1d10 Impact damage, plus additional damage equal to the vehicle’s Armour points (AP) on the facing that struck the target. For every 10 metres the vehicle moved beyond its Tactical Speed as a part of this action, it inflicts an additional 1d10 damage. For every point of damage the ramming vehicle inflicts, it moves its target 1 metre. This attack cannot be Parried. If the target suffers the hit but prevents the damage (such as via a force field), it is still moved a number of metres equal to the damage it would have suffered. If the vehicle collides with another vehicle (or something else of suitable size and density), it also suffers damage equal to the AP of the facing of the vehicle or object it struck plus 1d5.
+One of the deadliest ways to utilise a vehicle is as a blunt instrument. Many enemies of humanity have died beneath the grinding treads of the Imperium’s tanks.
+
+As part of this action, the operator makes a Challenging (+0) [Operate](../skills/operate-skill.md) test. The vehicle moves a number of metres up to twice its Tactical Speed. It must move at least a number of metres equal to its Tactical Speed in a straight line. If the operator succeeds, the vehicle collides with an object within 3 metres at the end of the move. It inflicts a single hit upon the target that causes 1d10 Impact damage, plus additional damage equal to the vehicle’s Armour points (AP) on the facing that struck the target. For every 10 metres the vehicle moved beyond its Tactical Speed as a part of this action, it inflicts an additional 1d10 damage. For every point of damage the ramming vehicle inflicts, it moves its target 1 metre. This attack cannot be Parried. If the target suffers the hit but prevents the damage (such as via a force field), it is still moved a number of metres equal to the damage it would have suffered.
+
+If the vehicle collides with another vehicle (or something else of suitable size and density), it also suffers damage equal to the AP of the facing of the vehicle or object it struck plus 1d5.
 
 #### Movement and Living Steeds (DH2)
 
@@ -1173,7 +1355,9 @@ The operator drives the vehicle carefully to its destination using its standard 
 
 #### Vehicles in Combat (DH2)
 
-Characters operating vehicles can take actions as normal during structured time. Some of these actions vary from those available to characters not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended actions, and have the same action sub-types (Movement, Concentration, etc.). Some vehicles have multiple crewmembers. In such cases, the vehicle’s commander’s Initiative roll determines the Initiative of the remaining crew (if there is no one in charge of the crew, use the operator’s Initiative). The order of Initiative should be rearranged so the crewmember that rolled the highest Initiative takes his turn immediately after the commander (or driver), then the crewmember with the next highest Initiative, and so forth. Each crewmember can take a different action, but each still has only the normal number of actions during his turn (see page 215). For example, a driver can move the vehicle, while passengers can use mounted or personal firearms to spray their targets with shots or take other actions they could reasonably execute within a vehicle.
+Characters operating vehicles can take actions as normal during structured time. Some of these actions vary from those available to characters not operating vehicles, but still fall into the same basic categories: Half Actions, Full Actions, Reactions, Free Actions, and Extended actions, and have the same action sub-types (Movement, Concentration, etc.).
+
+Some vehicles have multiple crewmembers. In such cases, the vehicle’s commander’s Initiative roll determines the Initiative of the remaining crew (if there is no one in charge of the crew, use the operator’s Initiative). The order of Initiative should be rearranged so the crewmember that rolled the highest Initiative takes his turn immediately after the commander (or driver), then the crewmember with the next highest Initiative, and so forth. Each crewmember can take a different action, but each still has only the normal number of actions during his turn (see page 215). For example, a driver can move the vehicle, while passengers can use mounted or personal firearms to spray their targets with shots or take other actions they could reasonably execute within a vehicle.
 
 #### Vehicle Attacks (DH2)
 
@@ -1182,7 +1366,9 @@ Any attack actions a vehicle’s gunner or passenger can take are the same as th
 - Any shooting from a vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed during the previous round.
 - Any shooting from a vehicle suffers a –20 to hit if the vehicle moved twice its Tactical Speed in the previous round.
 - Gunners or passengers can take Full Actions even if the vehicle has moved.
-- Passengers can only fire from a vehicle if they are in a position to do so (such as if the vehicle is Open-Topped, or has hatches or vision slits that could be used as firing positions). The type of vehicle they are shooting from determines what facing passengers have when firing their own weapons.
+- Passengers can only fire from a vehicle if they are in a position to do so (such as if the vehicle is Open-Topped, or has hatches or vision slits that could be used as firing positions).
+
+  The type of vehicle they are shooting from determines what facing passengers have when firing their own weapons.
 - Critical effects that hamper the crew’s ability to make attacks hamper passengers in exactly the same manner.
 - A character with the appropriate [Operate](../skills/operate-skill.md) skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well.
 - All weapons mounted on a vehicle, including Pintle Mounted weapons, are automatically assumed to be braced. Personal weapons fired by passengers that require bracing must be braced normally before being used.
@@ -1204,7 +1390,11 @@ Melee and ranged attacks made against vehicles follow the same methods for deter
 
 #### Step Two: Attacker Determines Facing (DH2)
 
-Unlike most standard characters, creatures, and NPCs, the direction a vehicle is attacked from matters quite a bit. Vehicles are protected by heavy armour plating, but this plating tends to be thicker or thinner depending on where on the vehicle it is. Generally speaking, thicker armour is placed upon a vehicle’s front and, if it has one, its turret. Weaker armour is often placed on a vehicle’s rear quarters. These different areas of a vehicle are referred to as facings. When making any type of attack against a vehicle, the attacker needs to know what facing his attack hits. A vehicle is divided roughly into four quarters, each of a 90° angle. The angle to the front of the vehicle is the Front facing. The two angles to the left and right of the vehicle are the Left Side and Right Side facings. The angle to the rear of the vehicle is the Rear facing (see Diagram 7–1: Vehicle Arcs on page 254). The facing the attack hits determines how much armour the attack must overcome to cause damage to the vehicle’s integrity. If needed for attacks coming from above or below the vehicle, use the Rear facing to resolve armour and damage.
+Unlike most standard characters, creatures, and NPCs, the direction a vehicle is attacked from matters quite a bit. Vehicles are protected by heavy armour plating, but this plating tends to be thicker or thinner depending on where on the vehicle it is. Generally speaking, thicker armour is placed upon a vehicle’s front and, if it has one, its turret. Weaker armour is often placed on a vehicle’s rear quarters. These different areas of a vehicle are referred to as facings.
+
+When making any type of attack against a vehicle, the attacker needs to know what facing his attack hits. A vehicle is divided roughly into four quarters, each of a 90° angle. The angle to the front of the vehicle is the Front facing. The two angles to the left and right of the vehicle are the Left Side and Right Side facings. The angle to the rear of the vehicle is the Rear facing (see Diagram 7–1: Vehicle Arcs on page 254).
+
+The facing the attack hits determines how much armour the attack must overcome to cause damage to the vehicle’s integrity. If needed for attacks coming from above or below the vehicle, use the Rear facing to resolve armour and damage.
 
 #### Step Three: Attacker Makes a Test (DH2)
 
@@ -1216,7 +1406,9 @@ As noted in the previous section, vehicles have access to the Jink action that c
 
 #### Step Four: Attacker Determines Hit Location (DH2)
 
-The attacker already knows which facing his attack struck by determining where his attack came from in relation to the vehicle’s current orientation. In most cases, attacks come directly from the attacker, but explosives and weapons with indirect fire can strike other facings of a vehicle. On a successful hit, a character must also determine where exactly his hit struck. Using the percentile dice result from the attacker’s Weapon Skill or Ballistic Skill test, reverse the order of the digits (e.g., a result of 32 becomes 23, a result of 20 becomes 02, and so on) and compare this number to [Table 7–29](#vehicle-hit-locations-table-7-29). As mentioned previously, whenever the location hit is the Turret, the attack is treated as if it hit the vehicle’s Front facing, even if the shot originated in the Rear facing. When a character strikes a vehicle with an attack that inflicts multiple hits (such as a Swift Attack action or Full-Auto Attack action), he spreads each hit after the first much as he would against any other target. Extra hits beyond the first can either be allocated to the original target or any other targets within range, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, roll on [Table 7–29](#vehicle-hit-locations-table-7-29) to determine the locations these additional attacks strike.
+The attacker already knows which facing his attack struck by determining where his attack came from in relation to the vehicle’s current orientation. In most cases, attacks come directly from the attacker, but explosives and weapons with indirect fire can strike other facings of a vehicle. On a successful hit, a character must also determine where exactly his hit struck. Using the percentile dice result from the attacker’s Weapon Skill or Ballistic Skill test, reverse the order of the digits (e.g., a result of 32 becomes 23, a result of 20 becomes 02, and so on) and compare this number to [Table 7–29](#vehicle-hit-locations-table-7-29). As mentioned previously, whenever the location hit is the Turret, the attack is treated as if it hit the vehicle’s Front facing, even if the shot originated in the Rear facing.
+
+When a character strikes a vehicle with an attack that inflicts multiple hits (such as a Swift Attack action or Full-Auto Attack action), he spreads each hit after the first much as he would against any other target. Extra hits beyond the first can either be allocated to the original target or any other targets within range, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, roll on [Table 7–29](#vehicle-hit-locations-table-7-29) to determine the locations these additional attacks strike.
 
 #### Step Five: Attacker Determines Damage (DH2)
 
@@ -1228,7 +1420,13 @@ Attacks against vehicles also benefit from the Righteous Fury rules. Righteous F
 
 #### Step Six: Target Applies Damage (DH2)
 
-Vehicles have two primary defensive characteristics: Armour points (also referred to as Armour or AP) and integrity. Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The thick ceramite hull of a Leman Russ Demolisher, for example, has extremely good armour, while the ramshackle hull of an Ork Trukk has extremely poor armour. Vehicles often have different Armour points for each facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear facing may have a devastating effect. Armour points function in the same manner as Armour points for a person or creature (see page 227). When a hit causes damage to a vehicle, roll damage then subtract the vehicle’s AP from the damage (taking into account the weapon’s penetration value). Integrity is a representation of how much damage a vehicle can sustain before exploding into ruin. It can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of sub-system redundancy built into critical components. Integrity functions in the same way for vehicles as wounds do for characters. After a hit’s damage has been reduced by a vehicle’s AP, the remaining damage is applied to the vehicle’s integrity, reducing it by that amount.
+Vehicles have two primary defensive characteristics: Armour points (also referred to as Armour or AP) and integrity.
+
+Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The thick ceramite hull of a Leman Russ Demolisher, for example, has extremely good armour, while the ramshackle hull of an Ork Trukk has extremely poor armour. Vehicles often have different Armour points for each facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear facing may have a devastating effect. Armour points function in the same manner as Armour points for a person or creature (see page 227). When a hit causes damage to a vehicle, roll damage then subtract the vehicle’s AP from the damage (taking into account the weapon’s penetration value).
+
+Integrity is a representation of how much damage a vehicle can sustain before exploding into ruin. It can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of sub-system redundancy built into critical components.
+
+Integrity functions in the same way for vehicles as wounds do for characters. After a hit’s damage has been reduced by a vehicle’s AP, the remaining damage is applied to the vehicle’s integrity, reducing it by that amount.
 
 #### Vehicle Critical Damage (DH2)
 
@@ -1244,7 +1442,9 @@ Whenever a vehicle goes Out of Control, either due to circumstance or due to Cri
 
 #### Crashing (Skimmers) (DH2)
 
-One of the chief drawbacks to skimmers is how fragile their propulsion systems tend to be. An immobilised tank usually grinds to a halt, but a Skimmer can find itself crashing directly into the ground and exploding in a fireball that kills everyone on board. If an effect would ever cause a Skimmer to go Out of Control, it Crashes instead. A crashing Skimmer moving within 10 metres of the ground suffers the following effects:
+One of the chief drawbacks to skimmers is how fragile their propulsion systems tend to be. An immobilised tank usually grinds to a halt, but a Skimmer can find itself crashing directly into the ground and exploding in a fireball that kills everyone on board.
+
+If an effect would ever cause a Skimmer to go Out of Control, it Crashes instead. A crashing Skimmer moving within 10 metres of the ground suffers the following effects:
 
 - If the distance the Skimmer moved (or was attempting to move) during that turn was as equal to its Tactical Speed or less, it moves half the distance it was attempting to travel in its current direction. It then comes to a complete stop. Roll 1d5 on the [Table 7–34](#hull-critical-hit-effects-table-7-34): Hull Critical Effects above; the vehicle suffers that result. Anything it strikes suffers a single hit as if it had performed a Ram! action on it (see page 252), and the vehicle suffers the consequences of that action.
 - If the distance the Skimmer moved (or was attempting to move) is greater than its Tactical Speed, it travels a number of metres equal to its Tactical Speed in a direction determined by the GM, then swerves 1d10 metres in a random direction (see the Scatter Diagram on page 230) before crashing to a complete stop. Roll 1d10 on [Table 7–32](#motive-systems-critical-hit-effects-table-7-32) Hull Critical Hit Effects above—it suffers that result. Anything it strikes suffers a single hit as if it had performed a standard Ram! action on it (see page 252).
@@ -1264,13 +1464,19 @@ Unlike living beings, vehicles do not heal naturally over time and must be repai
 
 #### The Repair Test (DH2)
 
-Repairing any of the different vehicle damage types (see Damage Conditions on page 260) requires a Repair test. This is a standard skill test (see Chapter I: Playing the Game page 23) with the exception that players can use a number of different skills for the test rather than one specific skill (such as Tech-Use). This is conducted in this way to give Acolytes the chance to repair minor damage, yet at the same time requiring significant technical skill, such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use, for more crippling damage. A character must have training in at least one of the following skills to attempt a Repair test:
+Repairing any of the different vehicle damage types (see Damage Conditions on page 260) requires a Repair test. This is a standard skill test (see Chapter I: Playing the Game page 23) with the exception that players can use a number of different skills for the test rather than one specific skill (such as Tech-Use). This is conducted in this way to give Acolytes the chance to repair minor damage, yet at the same time requiring significant technical skill, such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use, for more crippling damage.
+
+A character must have training in at least one of the following skills to attempt a Repair test:
 
 - Common Lore (Adeptus Mechanicus)
 - Common Lore (Tech)
 - Forbidden Lore (Adeptus Mechanicus)
 
-Collectively these three skills are referred to as Essential Repair skills, and they are the bare minimum required for even the simplest Repair test. A character need not possess all three in order to attempt a Repair test, but he must have at least one at Known (rank 1). A number of Repair tests also require additional skills before they can be attempted; any additional skill prerequisites are listed in each individual damage condition. A successful result reverses the damage condition or repairs the integrity or Critical damage the character attempted to negate. Some Repair tests have skills as prerequisites, but the character need not make the Repair test using that particular skill. For example, repairing a Critically Damaged vehicle requires the character to possess Tech-Use or Trade (Armourer) as a Known (rank 1) or higher skill, but if the character had Forbidden Lore (Adeptus Mechanicus) +20 and it would provide a better chance of succeeding on the test, then he can make the test using that skill instead. This represents the Acolyte using his accumulated knowledge in making the most efficient choices during the repairs.
+Collectively these three skills are referred to as Essential Repair skills, and they are the bare minimum required for even the simplest Repair test. A character need not possess all three in order to attempt a Repair test, but he must have at least one at Known (rank 1). A number of Repair tests also require additional skills before they can be attempted; any additional skill prerequisites are listed in each individual damage condition.
+
+A successful result reverses the damage condition or repairs the integrity or Critical damage the character attempted to negate.
+
+Some Repair tests have skills as prerequisites, but the character need not make the Repair test using that particular skill. For example, repairing a Critically Damaged vehicle requires the character to possess Tech-Use or Trade (Armourer) as a Known (rank 1) or higher skill, but if the character had Forbidden Lore (Adeptus Mechanicus) +20 and it would provide a better chance of succeeding on the test, then he can make the test using that skill instead. This represents the Acolyte using his accumulated knowledge in making the most efficient choices during the repairs.
 
 #### Repair Difficulty (DH2)
 
@@ -1296,7 +1502,9 @@ Some extremely complex or time consuming repairs could have the Acolytes spendin
 
 #### Damage Conditions (DH2)
 
-Burnt panels and dents in the bodywork are relatively minor issues. More substantial damage can have some very specific effects upon a vehicle, and these are referred to as damage conditions. In all instances, the proper equipment and replacement parts are required for these types of repairs. The characters cannot fix missing armour or a destroyed weapon if they do not possess replacements. The GM has final say on who may attempt the repairs, whether the PCs are in a position to make the repair, and whether the repair is possible in the first place. This section contains both the rules for various lingering damage conditions and their repairs. Each section contains the skill requirements (i.e., over and above the Essential Repair skills) plus the difficulty of the Repair test and the repair time (both of which can vary depending on what skills the character attempting the Repair test possesses). If there are any additional bonuses or penalties for additional degrees of success or degrees of failure on the Repair test, they are included here as well.
+Burnt panels and dents in the bodywork are relatively minor issues. More substantial damage can have some very specific effects upon a vehicle, and these are referred to as damage conditions. In all instances, the proper equipment and replacement parts are required for these types of repairs. The characters cannot fix missing armour or a destroyed weapon if they do not possess replacements. The GM has final say on who may attempt the repairs, whether the PCs are in a position to make the repair, and whether the repair is possible in the first place.
+
+This section contains both the rules for various lingering damage conditions and their repairs. Each section contains the skill requirements (i.e., over and above the Essential Repair skills) plus the difficulty of the Repair test and the repair time (both of which can vary depending on what skills the character attempting the Repair test possesses). If there are any additional bonuses or penalties for additional degrees of success or degrees of failure on the Repair test, they are included here as well.
 
 #### Lightly Damaged (DH2)
 
@@ -1304,7 +1512,11 @@ Burnt panels and dents in the bodywork are relatively minor issues. More substan
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has Tech-Use, Trade (Armourer), or Trade (Technomat).
 
-**Repair Time:** Varies/1 hour per point of integrity repaired. Lightly Damaged vehicles are easier to repair, and can generally be repaired by vehicle crews and operators with a basic working knowledge of technology. If a vehicle has suffered damage up to half its total integrity (rounding up), it is Lightly Damaged. A Lightly Damaged vehicle can fight without any penalties. Repairing all the integrity on a Lightly Damaged vehicle requires a character to only make a single Repair test and not one test per point of integrity.
+**Repair Time:** Varies/1 hour per point of integrity repaired.
+
+Lightly Damaged vehicles are easier to repair, and can generally be repaired by vehicle crews and operators with a basic working knowledge of technology. If a vehicle has suffered damage up to half its total integrity (rounding up), it is Lightly Damaged. A Lightly Damaged vehicle can fight without any penalties.
+
+Repairing all the integrity on a Lightly Damaged vehicle requires a character to only make a single Repair test and not one test per point of integrity.
 
 #### Heavily Damaged (DH2)
 
@@ -1312,7 +1524,9 @@ Burnt panels and dents in the bodywork are relatively minor issues. More substan
 
 **Repair Difficulty:** Arduous (–40). Hard (–20) if the character has Trade (Technomat). Challenging (+0) if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** Varies/4 hour per point of integrity repaired. Heavily Damaged vehicles take a substantial amount of time and effort to repair, and become greater liabilities the longer they go without repairs. If a vehicle has suffered more damage than half its total integrity (rounding up), but has not yet suffered any Critical damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all [Operate](../skills/operate-skill.md) tests in addition to any other penalties or bonuses it may already have.
+**Repair Time:** Varies/4 hour per point of integrity repaired.
+
+Heavily Damaged vehicles take a substantial amount of time and effort to repair, and become greater liabilities the longer they go without repairs. If a vehicle has suffered more damage than half its total integrity (rounding up), but has not yet suffered any Critical damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all [Operate](../skills/operate-skill.md) tests in addition to any other penalties or bonuses it may already have.
 
 Repairing all the integrity on a Heavily Damaged vehicle requires one Repair test for every 5 points of integrity damage (or fraction thereof). Once a Heavily Damaged vehicle’s integrity is repaired to half its starting value, the vehicle is then considered Lightly Damaged.
 
@@ -1322,7 +1536,11 @@ Repairing all the integrity on a Heavily Damaged vehicle requires one Repair tes
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has both Tech-Use and Trade (Armourer).
 
-**Repair Time:** Varies/1 day per point of Critical Damage repaired. Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical damage (not including Critical damage caused by Righteous Fury), it is Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight, its operator suffers a –20 penalty to all [Operate](../skills/operate-skill.md) tests in addition to any other penalties or bonuses that might be present. Critical damage must be repaired before any repairs can be made to integrity, and each point of Critical damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle has had every point of Critical damage repaired, it is said to be Heavily Damaged. Repairing Critical damage does not reverse any lingering damage conditions, such as destroyed weapons or vehicle immobilisation.
+**Repair Time:** Varies/1 day per point of Critical Damage repaired.
+
+Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical damage (not including Critical damage caused by Righteous Fury), it is Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight, its operator suffers a –20 penalty to all [Operate](../skills/operate-skill.md) tests in addition to any other penalties or bonuses that might be present.
+
+Critical damage must be repaired before any repairs can be made to integrity, and each point of Critical damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle has had every point of Critical damage repaired, it is said to be Heavily Damaged. Repairing Critical damage does not reverse any lingering damage conditions, such as destroyed weapons or vehicle immobilisation.
 
 #### Vehicle Construction (DH2)
 
@@ -1334,7 +1552,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Routine (+20)
 
-**Repair Time:** Varies/1 hour for every 6 rounds/30 seconds (or part thereof) the vehicle spent alight or had a crewmember or passenger within it who was on fire. Fires are understandably just as dangerous for vehicles as they are people. Exposed wires and cabling can melt, fuel systems can explode, and even something simple like seat or a control panel can be destroyed by fire, making operating the vehicle difficult if not impossible. Vehicles that have spent any amount of time on fire due to Critical damage, or that have contained crew or passengers that have been set on fire, are said to be Fire Damaged. All tests taken to Operate a Fire Damaged vehicle suffer a –10 penalty. See the On Fire! sidebar on page 263 for details on what happens to a vehicle that has been set on fire.
+**Repair Time:** Varies/1 hour for every 6 rounds/30 seconds (or part thereof) the vehicle spent alight or had a crewmember or passenger within it who was on fire.
+
+Fires are understandably just as dangerous for vehicles as they are people. Exposed wires and cabling can melt, fuel systems can explode, and even something simple like seat or a control panel can be destroyed by fire, making operating the vehicle difficult if not impossible. Vehicles that have spent any amount of time on fire due to Critical damage, or that have contained crew or passengers that have been set on fire, are said to be Fire Damaged. All tests taken to Operate a Fire Damaged vehicle suffer a –10 penalty. See the On Fire! sidebar on page 263 for details on what happens to a vehicle that has been set on fire.
 
 #### Motive Systems Impaired (DH2)
 
@@ -1342,7 +1562,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Challenging (+0). Ordinary (+10) if the character has Tech-Use, Trade (Armourer) or Trade (Technomat).
 
-**Repair Time:** 4 hours (this time can be extended or decreased due to specific vehicle traits; see page 187). A vehicle that suffers a Motive Systems Impaired condition reduces its Tactical Speed by 1d10, and the driver must pass a Challenging (+0) [Operate](../skills/operate-skill.md) test at the start of his turn if he wants to rotate the vehicle more than once during that turn. If the operator fails the Repair test by three or more degrees, then something has gone wrong during the repairs. The vehicle is now treated as having suffered a Motive Systems Crippled Result.
+**Repair Time:** 4 hours (this time can be extended or decreased due to specific vehicle traits; see page 187).
+
+A vehicle that suffers a Motive Systems Impaired condition reduces its Tactical Speed by 1d10, and the driver must pass a Challenging (+0) [Operate](../skills/operate-skill.md) test at the start of his turn if he wants to rotate the vehicle more than once during that turn. If the operator fails the Repair test by three or more degrees, then something has gone wrong during the repairs. The vehicle is now treated as having suffered a Motive Systems Crippled Result.
 
 #### Motive Systems Crippled (DH2)
 
@@ -1350,7 +1572,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Very Hard (–30). Hard (–20) if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** 16 hours (this time can be extended or decreased due to specific vehicle traits, see page 187). A vehicle that suffers a Motive Systems Crippled result on the Vehicle Critical Effects tables reduces its Tactical Speed by 2d10 and its Cruising Speed by half. If the operator fails the test by three or more degrees, then something has gone wrong during the repairs. The vehicle is now treated as having suffered a Motive Systems Destroyed Result.
+**Repair Time:** 16 hours (this time can be extended or decreased due to specific vehicle traits, see page 187).
+
+A vehicle that suffers a Motive Systems Crippled result on the Vehicle Critical Effects tables reduces its Tactical Speed by 2d10 and its Cruising Speed by half. If the operator fails the test by three or more degrees, then something has gone wrong during the repairs. The vehicle is now treated as having suffered a Motive Systems Destroyed Result.
 
 #### Motive Systems Destroyed (DH2)
 
@@ -1358,7 +1582,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Arduous (–40). Hard (–20) if the character has both Tech-Use and Trade (Armourer).
 
-**Repair Time:** 2 days (this time can be extended or decreased due to specific Vehicle traits, see page 187). A vehicle that suffers a Motive Systems Destroyed condition cannot move under its own power. If the character fails the Repair test by three or more degrees of failure, then he has done something wrong and must reattempt the repairs from scratch. The time used to repair the vehicle’s motive systems, including any additional time due to the degrees of failure, is wasted.
+**Repair Time:** 2 days (this time can be extended or decreased due to specific Vehicle traits, see page 187).
+
+A vehicle that suffers a Motive Systems Destroyed condition cannot move under its own power. If the character fails the Repair test by three or more degrees of failure, then he has done something wrong and must reattempt the repairs from scratch. The time used to repair the vehicle’s motive systems, including any additional time due to the degrees of failure, is wasted.
 
 #### Reduced Armour (DH2)
 
@@ -1366,7 +1592,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Hard (–20). Challenging (+0) if the character has Trade (Armourer).
 
-**Repair Time:** Varies/4 hours for every 5 points (or fraction thereof) of AP repaired. Whenever a vehicle suffers a reduction in Armour due to Critical damage, this can be repaired by dividing the missing armour up into groups of 5 AP and taking a Repair test for each individual grouping. If the character fails a Repair test by three or more degrees of failure, then the armour has been installed incorrectly and the Repair test for that specific grouping of AP must be reattempted.
+**Repair Time:** Varies/4 hours for every 5 points (or fraction thereof) of AP repaired.
+
+Whenever a vehicle suffers a reduction in Armour due to Critical damage, this can be repaired by dividing the missing armour up into groups of 5 AP and taking a Repair test for each individual grouping. If the character fails a Repair test by three or more degrees of failure, then the armour has been installed incorrectly and the Repair test for that specific grouping of AP must be reattempted.
 
 #### Targeting Systems Destroyed (DH2)
 
@@ -1374,7 +1602,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Very Hard (–30).
 
-**Repair Time:** 1 week (2 weeks if the vehicle has the Super Heavy vehicle trait). Whenever a weapon suffers a Targeting System Destroyed result on the Critical Effects tables, it suffers a –20 penalty to all shots taken with that weapon (or location, such as a turret, if it is the location’s targeting systems that are destroyed). Repairing a weapon’s targeting system is often a complex and time-consuming process involving the installation of targeting cogitators and the appeasement of hallowed machine spirits, and thus only those well-versed in the laws and rituals of the Machine God possess the required knowledge to undertake such a difficult task. Failing the Repair test to restore a vehicle’s targeting system results in the machine spirit rejecting its new home; the Repair test must be reattempted. Additionally, the character that attempted the repair must spend one day in silent meditation and reflection on the Great Works of the Omnissiah for every degree of failure on the Repair test. He can reattempt the Repair test once he has finished contemplating how he might have offended the machine spirit he was attempting to install.
+**Repair Time:** 1 week (2 weeks if the vehicle has the Super Heavy vehicle trait).
+
+Whenever a weapon suffers a Targeting System Destroyed result on the Critical Effects tables, it suffers a –20 penalty to all shots taken with that weapon (or location, such as a turret, if it is the location’s targeting systems that are destroyed). Repairing a weapon’s targeting system is often a complex and time-consuming process involving the installation of targeting cogitators and the appeasement of hallowed machine spirits, and thus only those well-versed in the laws and rituals of the Machine God possess the required knowledge to undertake such a difficult task. Failing the Repair test to restore a vehicle’s targeting system results in the machine spirit rejecting its new home; the Repair test must be reattempted. Additionally, the character that attempted the repair must spend one day in silent meditation and reflection on the Great Works of the Omnissiah for every degree of failure on the Repair test. He can reattempt the Repair test once he has finished contemplating how he might have offended the machine spirit he was attempting to install.
 
 #### Vehicle Destroyed (DH2)
 
@@ -1390,7 +1620,9 @@ Each species builds their vehicles from a different technology base, and there a
 
 **Repair Difficulty:** Challenging (+0) for non-Turret-Mounted weapons. Hard (–20) for Turret-Mounted weapons. If the character has Tech-Use or Trade (Armourer) he gains a +10 bonus.
 
-**Repair Time:** 16 hours for non-Turret-Mounted weapons. 48 hours for Turret-Mounted weapons. Sometimes a weapon’s mounting can be damaged even if the weapon itself remains untouched. Weapons that suffer a Weapon/ Turret Locked result can make ranged attacks, but lose their fire arcs and are treated as Fixed Weapons until the this damage condition has been repaired. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong and he must reattempt the repair from the start.
+**Repair Time:** 16 hours for non-Turret-Mounted weapons. 48 hours for Turret-Mounted weapons.
+
+Sometimes a weapon’s mounting can be damaged even if the weapon itself remains untouched. Weapons that suffer a Weapon/ Turret Locked result can make ranged attacks, but lose their fire arcs and are treated as Fixed Weapons until the this damage condition has been repaired. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong and he must reattempt the repair from the start.
 
 #### On Fire! (DH2)
 
@@ -1404,7 +1636,11 @@ The chance of exploding increases every round. For every round after the first t
 
 #### Inside a Flaming Vehicle (DH2)
 
-If being near a vehicle that is on fire is bad, then being inside a flaming vehicle is much worse. Vehicle crews and passengers have limited time to extinguish flames before vital (and explosive) equipment is destroyed. At the start of any crewmember or passenger’s turn, he can attempt to put out the fire by using internal fire suppressant systems, fire extinguishers or whatever he happens to have on hand. This is done as a Full Action via a Hard (–20) Agility test. If the character succeeds, he puts the fires out, and the crew can breathe a sigh of relief (although the vehicle can still be set on fire again). If character fails the test, the vehicle remains aflame until the fire is put out or the vehicle explodes. The GM can increase or decrease the difficulty of this test due to special conditions (putting a fire out in the pouring rain is easier than putting a fire out in the middle of the scorching desert). Crew inside a flaming vehicle suffer a –20 penalty to all tests they have to make (the –20 is included in the Agility test above, not in addition to it). If the fire is successfully put out, the crew and the passengers can act normally from that point on without suffering the –20 penalty. The vehicle itself gains the Fire Damaged damage condition from page 261.
+If being near a vehicle that is on fire is bad, then being inside a flaming vehicle is much worse. Vehicle crews and passengers have limited time to extinguish flames before vital (and explosive) equipment is destroyed. At the start of any crewmember or passenger’s turn, he can attempt to put out the fire by using internal fire suppressant systems, fire extinguishers or whatever he happens to have on hand. This is done as a Full Action via a Hard (–20) Agility test. If the character succeeds, he puts the fires out, and the crew can breathe a sigh of relief (although the vehicle can still be set on fire again). If character fails the test, the vehicle remains aflame until the fire is put out or the vehicle explodes.
+
+The GM can increase or decrease the difficulty of this test due to special conditions (putting a fire out in the pouring rain is easier than putting a fire out in the middle of the scorching desert). Crew inside a flaming vehicle suffer a –20 penalty to all tests they have to make (the –20 is included in the Agility test above, not in addition to it).
+
+If the fire is successfully put out, the crew and the passengers can act normally from that point on without suffering the –20 penalty. The vehicle itself gains the Fire Damaged damage condition from page 261.
 
 #### Crew and Passengers on Fire! (DH2)
 
@@ -1416,7 +1652,9 @@ As noted in a number of results on the Vehicle Critical Effect tables, it is pos
 
 **Repair Difficulty:** Challenging (+0) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. +10 Bonus if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** 8 hours for Sponson/Pintle mounted weapons. 16 hours for Fixed/Hull/Turret mounted weapons. Weapons that have suffered a Weapon Destroyed result cannot be repaired and must instead be replaced. The Acolytes must first obtain a new weapon to replace the destroyed one (through a Requisition test as per page 142). Once a replacement weapon has been acquired, the Repair test is taken in order to install the new weapon. If the character fails the Repair test with two or more degrees of failure, the character has installed the weapon incorrectly and must start the repair over.
+**Repair Time:** 8 hours for Sponson/Pintle mounted weapons. 16 hours for Fixed/Hull/Turret mounted weapons.
+
+Weapons that have suffered a Weapon Destroyed result cannot be repaired and must instead be replaced. The Acolytes must first obtain a new weapon to replace the destroyed one (through a Requisition test as per page 142). Once a replacement weapon has been acquired, the Repair test is taken in order to install the new weapon. If the character fails the Repair test with two or more degrees of failure, the character has installed the weapon incorrectly and must start the repair over.
 
 #### Weapon Disabled (DH2)
 
@@ -1424,7 +1662,9 @@ As noted in a number of results on the Vehicle Critical Effect tables, it is pos
 
 **Repair Difficulty:** Ordinary (+10) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. +10 Bonus if the character has Tech-Use or Trade (Armourer).
 
-**Repair Time:** 4 hours for Sponson/Pintle mounted weapons. 8 hours for Fixed/Hull/Turret mounted weapons. A weapon that suffers a Weapon Disabled result on the Vehicle Critical Effects tables cannot make ranged attacks (or in rare cases, melee attacks for weapons designed for close combat) until it has been repaired via a Repair test. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong, and the weapon is now too badly damaged to repair and must be replaced (see Weapon Destroyed).
+**Repair Time:** 4 hours for Sponson/Pintle mounted weapons. 8 hours for Fixed/Hull/Turret mounted weapons.
+
+A weapon that suffers a Weapon Disabled result on the Vehicle Critical Effects tables cannot make ranged attacks (or in rare cases, melee attacks for weapons designed for close combat) until it has been repaired via a Repair test. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong, and the weapon is now too badly damaged to repair and must be replaced (see Weapon Destroyed).
 
 ### Tables (DH2)
 

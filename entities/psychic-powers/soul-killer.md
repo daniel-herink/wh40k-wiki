@@ -3,7 +3,7 @@ title: "Soul Killer"
 slug: soul-killer
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [psychic-power, telepathy, line-dh1, line-rt]
 sources:
@@ -31,7 +31,11 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Dark Heresy (1st ed.)
 
-This baleful power slays the psyker’s enemies with an invisible splinter of annihilating psychic force. The attack inflicts 1d10 X Damage plus double the psyker’s Willpower Bonus. This attack ignores armour unless the armor is warded (see page 120 in Chapter 4: Malleus). Any Critical Hits scored are applied simultaneously to the victim’s Body and Head Locations, though [Critical Damage](../rules/critical-damage.md) is not doubled. This power has no effect on inanimate matter but may be used against warp entities.
+This baleful power slays the psyker’s enemies with an invisible splinter of annihilating psychic force.
+
+The attack inflicts 1d10 X Damage plus double the psyker’s Willpower Bonus. This attack ignores armour unless the armor is warded (see page 120 in Chapter 4: Malleus). Any Critical Hits scored are applied simultaneously to the victim’s Body and Head Locations, though [Critical Damage](../rules/critical-damage.md) is not doubled.
+
+This power has no effect on inanimate matter but may be used against warp entities.
 
 Overbleed: For every 10 points by which the power’s Threshold is exceeded, another splinter of force is created which may be directed at the same or a different target.
 
@@ -39,6 +43,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 31_
 
 ### Rogue Trader
 
-Deals 1d10 E damage, plus four times the Technique’s Psy Rating to a target within Range. This attack ignores Armour unless the Armour is psychically warded. Instead of subtracting the target’s Toughness Bonus from the Damage, subtract his Willpower Bonus instead. Any Critical Hits scored are applied simultaneously to the Body and Head Locations (Critical Damage is not doubled). This power has no effect on inanimate matter, but may be used on Daemons and other Warp Entities. Any slain by Soul Killer are permanently and irrevocably destroyed, including Daemons and other Warp Entities. Overbleed 5: Increase this Technique’s effective Psy Rating by 1. Overbleed 10: Affect the same target or a different one with another instance of this power.
+Deals 1d10 E damage, plus four times the Technique’s Psy Rating to a target within Range. This attack ignores Armour unless the Armour is psychically warded. Instead of subtracting the target’s Toughness Bonus from the Damage, subtract his Willpower Bonus instead. Any Critical Hits scored are applied simultaneously to the Body and Head Locations (Critical Damage is not doubled).
+
+This power has no effect on inanimate matter, but may be used on Daemons and other Warp Entities. Any slain by Soul Killer are permanently and irrevocably destroyed, including Daemons and other Warp Entities. Overbleed 5: Increase this Technique’s effective Psy Rating by 1. Overbleed 10: Affect the same target or a different one with another instance of this power.
 
 _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 4_

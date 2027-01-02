@@ -3,7 +3,7 @@ title: "Brute Ram Ship"
 slug: brute-ram-ship
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, ork, line-rt]
 sources:
@@ -60,6 +60,8 @@ The following modifiers apply to Ork ram ships. These may be further altered by 
 
 ## Using Brute Ram Ships
 
-Brute Ram Ships are a completely different ship than the rest of the Freebooter armada. Unlike most other Ork ships, they can turn 90 degrees, rather than 45, and have a greater Manoeuvrability. However, their weaponry is fairly weak. This makes them almost the antithesis of other Ork vessels. GMs can use Brutes in two ways. The first is to challenge players with fast, light ships. In this case the GM should use a squadron of several Brutes combining their fire as per page 113. The second use, of course, is to plow straight at an enemy vessel and attempt to tear through them at maximum speed. This makes the Brute a surprisingly dangerous threat to large, slow vessels, and can prove a nasty surprise for overconfident Explorers.
+Brute Ram Ships are a completely different ship than the rest of the Freebooter armada. Unlike most other Ork ships, they can turn 90 degrees, rather than 45, and have a greater Manoeuvrability. However, their weaponry is fairly weak. This makes them almost the antithesis of other Ork vessels.
+
+GMs can use Brutes in two ways. The first is to challenge players with fast, light ships. In this case the GM should use a squadron of several Brutes combining their fire as per page 113. The second use, of course, is to plow straight at an enemy vessel and attempt to tear through them at maximum speed. This makes the Brute a surprisingly dangerous threat to large, slow vessels, and can prove a nasty surprise for overconfident Explorers.
 
 _Source: RT Battlefleet Koronus, p. 82_

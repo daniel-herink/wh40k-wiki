@@ -3,7 +3,7 @@ title: "Navigator Ballis Aleene"
 slug: navigator-ballis-aleene
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ### Special rules
 
-**The Final Gaze:** Having been ruthlessly tortured and experimented upon over the course of several years, the Navigator’s ability to see into the Warp and to draw out its power is severely curtailed. Though he does not admit it, Aleene knows that to open his bruised and scarred Warp Eye and gaze into the Warp would certainly kill him. Nonetheless, he is willing to do so, should it bring about revenge upon the Brotherhood of Steel. There are two instances when Aleene may use his power, though in both cases he perishes immediately after doing so. The first is in closing the portal (as detailed in the adventure, where he counts as a Sanctioned Psyker character), and the second is during the escape, when the group runs into the Arch Hereteks in the main hangar bay. In this latter case, he opens his Warp Eye one last time, deliberately drawing forth such power as to decimate the soul of any caught in his gaze. Every mortal being within Aleene’s line of sight and 30m when he opens his Warp Eye for the last time takes 2d10+5 Energy damage, ignoring armour and Toughness Bonuses, unless they are forewarned, in which case they may must pass a Hard (–20) Willpower Test in order to tear their eyes away in time and avoid the damage. Daemons and those with the Untouchable Trait are unaffected. Immediately after Aleene opens his Warp Eye, he collapses to the ground, and dies within d10 Rounds, during which he may do nothing more than soliloquise in a suitably dramatic fashion.
+**The Final Gaze:** Having been ruthlessly tortured and experimented upon over the course of several years, the Navigator’s ability to see into the Warp and to draw out its power is severely curtailed. Though he does not admit it, Aleene knows that to open his bruised and scarred Warp Eye and gaze into the Warp would certainly kill him. Nonetheless, he is willing to do so, should it bring about revenge upon the Brotherhood of Steel. There are two instances when Aleene may use his power, though in both cases he perishes immediately after doing so. The first is in closing the portal (as detailed in the adventure, where he counts as a Sanctioned Psyker character), and the second is during the escape, when the group runs into the Arch Hereteks in the main hangar bay. In this latter case, he opens his Warp Eye one last time, deliberately drawing forth such power as to decimate the soul of any caught in his gaze.
+
+Every mortal being within Aleene’s line of sight and 30m when he opens his Warp Eye for the last time takes 2d10+5 Energy damage, ignoring armour and Toughness Bonuses, unless they are forewarned, in which case they may must pass a Hard (–20) Willpower Test in order to tear their eyes away in time and avoid the damage. Daemons and those with the Untouchable Trait are unaffected. Immediately after Aleene opens his Warp Eye, he collapses to the ground, and dies within d10 Rounds, during which he may do nothing more than soliloquise in a suitably dramatic fashion.
 
 _Source: DH1 The Lathe Worlds, p. 144_
 

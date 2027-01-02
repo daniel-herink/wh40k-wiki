@@ -2,8 +2,8 @@
 title: Using Force Fields
 slug: using-force-fields
 type: rules
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw, bc, ow, dh2]
 tags: [rules, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -22,11 +22,15 @@ sources:
 
 ### Force Fields (DW)
 
-Astartes power armour comprises the highest quality ceramite and adamantite plating—the strongest protective materials the Imperium can produce. However, the armour-piercing claws of some xenos, and the assaults of their twisted weapons, call for better defences than any armour can provide. In these situations, the Adeptus Astartes utilise force fields, which provide protection of an altogether different level. Force fields are designed to deflect rather than merely absorb incoming attacks; this makes them capable of averting blows from even the most powerful weapons. Force field projectors are often small devices, easily fitted onto armour, shields, or weaponry. The technology to produce such powerful emanations from such tiny devices is also a highly guarded secret of the Adeptus Mechanicus, and virtually all force fields are centuries old, at least. The Adeptus Astartes and the Deathwatch are fortunate to have more than their fair share of these precious machines and carefully control their deployment.
+Astartes power armour comprises the highest quality ceramite and adamantite plating—the strongest protective materials the Imperium can produce. However, the armour-piercing claws of some xenos, and the assaults of their twisted weapons, call for better defences than any armour can provide. In these situations, the Adeptus Astartes utilise force fields, which provide protection of an altogether different level. Force fields are designed to deflect rather than merely absorb incoming attacks; this makes them capable of averting blows from even the most powerful weapons.
+
+Force field projectors are often small devices, easily fitted onto armour, shields, or weaponry. The technology to produce such powerful emanations from such tiny devices is also a highly guarded secret of the Adeptus Mechanicus, and virtually all force fields are centuries old, at least. The Adeptus Astartes and the Deathwatch are fortunate to have more than their fair share of these precious machines and carefully control their deployment.
 
 ### Field Rules (DW)
 
-A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is less than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack may have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality). Fields may also overload. Compare the result of the d100 roll to avoid damage to the field’s Overload Roll. If the result is less than or equal to the listed number, the field is overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test). Most Common Astartes force fields overload on a roll of 01–10. [Exceptional craftsmanship](../qualities/craftsmanship.md) reduces that threshold to rolls below 05, while a Master-Crafted force field only overloads on a roll of 01.
+A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is less than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack may have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality).
+
+Fields may also overload. Compare the result of the d100 roll to avoid damage to the field’s Overload Roll. If the result is less than or equal to the listed number, the field is overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test). Most Common Astartes force fields overload on a roll of 01–10. [Exceptional craftsmanship](../qualities/craftsmanship.md) reduces that threshold to rolls below 05, while a Master-Crafted force field only overloads on a roll of 01.
 
 _Source: DW Core Rulebook, p. 167_
 
@@ -34,7 +38,11 @@ _Source: DW Core Rulebook, p. 167_
 
 ### Force Fields (BC)
 
-There are many situations when wearing overt armour is either impractical or impossible, and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective though usually difficult to acquire and maintain. Each is often a rare antique that may date back to the Great Crusade, and are ideal for infiltrators or assassins. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack may have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality). Fields may also overload. Compare the d100 roll to avoid Damage to the chart below. If the result is lower than or equal to the listed number, the field is overloaded and ceases to function until it is recharged or repaired (requiring the Mechanism Replenishment upgrade or a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test).
+There are many situations when wearing overt armour is either impractical or impossible, and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective though usually difficult to acquire and maintain. Each is often a rare antique that may date back to the Great Crusade, and are ideal for infiltrators or assassins.
+
+A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack may have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality).
+
+Fields may also overload. Compare the d100 roll to avoid Damage to the chart below. If the result is lower than or equal to the listed number, the field is overloaded and ceases to function until it is recharged or repaired (requiring the Mechanism Replenishment upgrade or a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test).
 
 **Table 5–12: Field Craftsmanship and Overload**
 
@@ -51,7 +59,11 @@ _Source: BC Core Rulebook, p. 179_
 
 ### Force Fields (OW)
 
-There are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to Table 6–18: Field Overload Chance. If the result is lower than or equal to the listed number, the field overloads and ceases to function until it is recharged or repaired (requiring the Mechanism Replenishment upgrade or a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test).
+There are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns.
+
+A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the [Blast](../qualities/blast-quality.md) Quality).
+
+Fields can also overload. Compare the 1d100 roll to avoid Damage to Table 6–18: Field Overload Chance. If the result is lower than or equal to the listed number, the field overloads and ceases to function until it is recharged or repaired (requiring the Mechanism Replenishment upgrade or a successful Very Hard (–30) [Tech-Use](../skills/tech-use-skill.md) Test).
 
 **Table 6–18: Field Overload Chance**
 

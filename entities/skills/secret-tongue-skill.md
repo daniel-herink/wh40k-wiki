@@ -3,7 +3,7 @@ title: "Secret Tongue"
 slug: secret-tongue-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt]
 tags: [skill, line-dh1, line-rt]
 sources:
@@ -49,13 +49,17 @@ Just as with a cipher, many Acolytes use of Secret Tongues to quickly and discre
 
 #### Ciphers
 
-Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a [Cipher](../skills/ciphers-skill.md) Test. Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related Cipher Test, representing the multiple layers of meaning and code hidden within the message.
+Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a [Cipher](../skills/ciphers-skill.md) Test.
+
+Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related [Cipher](../skills/ciphers-skill.md) Test, representing the multiple layers of meaning and code hidden within the message.
 
 _Source: DH1 The Inquisitor's Handbook, p. 237_
 
 ### Secret Tongue (Throne Agent) (DH1)
 
-A pre-arranged series of code phrases and inflections intelligible only to a fellow Throne Agent. Note that each group of Throne Agents has a unique version of this language. Note: This Skill Group simply replaces and updates Secret Tongue (Acolyte).
+A pre-arranged series of code phrases and inflections intelligible only to a fellow Throne Agent. Note that each group of Throne Agents has a unique version of this language.
+
+Note: This Skill Group simply replaces and updates Secret Tongue (Acolyte).
 
 _Source: DH1 Ascension, p. 104_
 

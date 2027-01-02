@@ -3,7 +3,7 @@ title: "Retaliator Class Grand Cruiser"
 slug: retaliator-class-grand-cruiser
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, chaos, line-rt]
 sources:
@@ -30,7 +30,9 @@ sources:
 
 ## Description
 
-The Retaliator, like many Chaos vessels, was originally an Imperial ship, delegated to reserve and garrison fleets as newer designs took the fore. However, the Treachery of Galan in M35 saw the Retaliators in the Galan V garrison fleet mutiny in mass. After a two day pitched battle around Galan V’s moons, the remnants of the Retaliator squadron disengaged outsystem. In the millennia since, they have plagued Segmentums Obscuras, Solar, and Ultima, and served in the fleets of prominent renegade Warmasters and Traitor Legions. In response, the Navy has discontinued the use of most remaining Retaliators. The Retaliator is a dangerous ship, similar in purpose to the Imperial Exorcist. It combines lances, launch bays, and macrobatteries for an ‘all comers’ warship. Only one Retaliator is known to be operating in the Koronus Expanse, the infamous Monarch of Whispers. However, it is certainly possible other Retaliators operate amongst the distant stars.
+The Retaliator, like many Chaos vessels, was originally an Imperial ship, delegated to reserve and garrison fleets as newer designs took the fore. However, the Treachery of Galan in M35 saw the Retaliators in the Galan V garrison fleet mutiny in mass. After a two day pitched battle around Galan V’s moons, the remnants of the Retaliator squadron disengaged outsystem. In the millennia since, they have plagued Segmentums Obscuras, Solar, and Ultima, and served in the fleets of prominent renegade Warmasters and Traitor Legions. In response, the Navy has discontinued the use of most remaining Retaliators.
+
+The Retaliator is a dangerous ship, similar in purpose to the Imperial Exorcist. It combines lances, launch bays, and macrobatteries for an ‘all comers’ warship. Only one Retaliator is known to be operating in the Koronus Expanse, the infamous Monarch of Whispers. However, it is certainly possible other Retaliators operate amongst the distant stars.
 
 ## Essential Components
 

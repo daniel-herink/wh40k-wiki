@@ -3,7 +3,7 @@ title: "Acheros Salient: The Spectre of Vanity"
 slug: acheros-salient-the-spectre-of-vanity-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -38,7 +38,9 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 ## Background
 
-Despite the xenos activity in the auxiliary salients, the Acheros Salient has proven to be the backbreaker of the Crusade efforts. The forces of the Stigmartus and the ever-present threat of the Hadex Anomaly have halted the progress of Imperial troops and stymied the entire Crusade. Outside the Iron Collar, it is very clear that every planet in the Acheros Salient is going to be heavily contested. Caught between the forces of the Ruinous Powers and the impending Tyranid threat, many of the Imperial Navy and Imperial Guard feel that it is only a matter of time before they will all be extinguished. Such is not the way of the Space Marines, even on the most war-ravaged planet. On Vanity, the combined forces of the mutants and the heretical witch covens of the Stigmartus and the Traitor Space Marine Legions have proven to be a difficult combination to dislodge from the planet’s surface. With only the forces of the Space Marines mustering on the surface, the fighting has been extraordinarily demanding. When there have been quieter moments, there have been reports of hearing the voices of fallen Battle-Brothers whisper to the living and sightings of the former inhabitants of Corulseim wandering the battlefields trying to collect more souls. Though devotion to the Emperor has never wavered, the presence on Vanity has left those who have served there a bit more unsettled than when they first landed.
+Despite the xenos activity in the auxiliary salients, the Acheros Salient has proven to be the backbreaker of the Crusade efforts. The forces of the Stigmartus and the ever-present threat of the Hadex Anomaly have halted the progress of Imperial troops and stymied the entire Crusade. Outside the Iron Collar, it is very clear that every planet in the Acheros Salient is going to be heavily contested. Caught between the forces of the Ruinous Powers and the impending Tyranid threat, many of the Imperial Navy and Imperial Guard feel that it is only a matter of time before they will all be extinguished. Such is not the way of the Space Marines, even on the most war-ravaged planet.
+
+On Vanity, the combined forces of the mutants and the heretical witch covens of the Stigmartus and the Traitor Space Marine Legions have proven to be a difficult combination to dislodge from the planet’s surface. With only the forces of the Space Marines mustering on the surface, the fighting has been extraordinarily demanding. When there have been quieter moments, there have been reports of hearing the voices of fallen Battle-Brothers whisper to the living and sightings of the former inhabitants of Corulseim wandering the battlefields trying to collect more souls. Though devotion to the Emperor has never wavered, the presence on Vanity has left those who have served there a bit more unsettled than when they first landed.
 
 ## Whispers of Ruin to Come
 

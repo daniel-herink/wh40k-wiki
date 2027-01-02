@@ -3,7 +3,7 @@ title: "Hammer Battlekroozer"
 slug: hammer-battlekroozer
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, ork, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-The Hammer-class “battlekroozer” has a myriad of myths surrounding its origins. Some claim they were first built in the empire of the Great Despot of Dregruk, others claim they are scavenged Imperial cruisers formerly armed with Nova cannons, while a few credit the Mekaniak Garzog under the infamous Tyrant Uzog Armripper. Certainly, the unique weapon system on the Hammer’s prow was invented by Garzog, due to Uzog’s insane desire to have both torpedoes and big guns on his vessel. Garzog is said to have rigged the [Nova Cannon](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons)’s conduits to massive cylindrical launchas that could fire torpedoes or bombardment cannon shells, but not both at once. Since he got the design half right, Uzog is said to have only ripped one of his arms off. Whatever its origins, the Hammer is a feared and hated vessel in the Expanse. There is only one known Hammer, the Dethburna, and the Navy is known to rate only Da Wurldbreaka itself as more dangerous.
+The Hammer-class “battlekroozer” has a myriad of myths surrounding its origins. Some claim they were first built in the empire of the Great Despot of Dregruk, others claim they are scavenged Imperial cruisers formerly armed with Nova cannons, while a few credit the Mekaniak Garzog under the infamous Tyrant Uzog Armripper. Certainly, the unique weapon system on the Hammer’s prow was invented by Garzog, due to Uzog’s insane desire to have both torpedoes and big guns on his vessel. Garzog is said to have rigged the [Nova Cannon](../starship-rules/torpedoes-attack-craft-and-nova-cannons.md#nova-cannons)’s conduits to massive cylindrical launchas that could fire torpedoes or bombardment cannon shells, but not both at once. Since he got the design half right, Uzog is said to have only ripped one of his arms off.
+
+Whatever its origins, the Hammer is a feared and hated vessel in the Expanse. There is only one known Hammer, the Dethburna, and the Navy is known to rate only Da Wurldbreaka itself as more dangerous.
 
 ## Essential Components
 
@@ -57,7 +59,13 @@ All modifiers that apply to Ork Kroozers apply to the Hammer class Battlekroozer
 
 ## Dethburna
 
-An Ork kroozer known to have plagued shipping across Winterscale’s Realm for a little over a decade, the ship identified as Dethburna has resulted in the destruction of dozens of human and Eldar vessels. The vessel is now apparently embroiled in an escalating conflict with the Rak’gol as their invasion routes cross into territory that Dethburna’s unknown kaptin seems to have claimed as his own. The identity of the Dethburna’s kaptin is a persistent mystery to the Imperial Navy and the Inquisition. The Ork has, against the normal Ork inclination towards egotism and self-aggrandisement, refrained from announcing himself over vox channels or otherwise revealing any sign of his specific nature. Dethburna is seldom encountered without an escort of attack ships, normally five or six of them. Against the majority of transports and patrols, a half-dozen Ork raiders is a deadly threat. It takes a concerted effort to shift Dethburna and its “minions” after it has found a new hunting ground, normally involving the Imperial Navy either despatching a task force or hiring a Rogue Trader to drive away the Orks. Deathburna is a Hammer-class battlekroozer. To use the Deathburna use the above profile, but instead of rolling for Ork Upgrades, give it the Kustom Enjinz, Dakka Control, and Traktor Field upgrades. The Deathburna is run by the Blood Axe Klan and has a Blood Axe crew. In addition, the ship is usually accompanied by two Savage gunships for close support, and three to four Ravagers. A favoured tactic of Deathburna’s Kaptin is to have the Ravagers wildly shoot their torpedoes at a foe from the side, hopefully forcing them to turn towards the Deathburna.
+An Ork kroozer known to have plagued shipping across Winterscale’s Realm for a little over a decade, the ship identified as Dethburna has resulted in the destruction of dozens of human and Eldar vessels. The vessel is now apparently embroiled in an escalating conflict with the Rak’gol as their invasion routes cross into territory that Dethburna’s unknown kaptin seems to have claimed as his own.
+
+The identity of the Dethburna’s kaptin is a persistent mystery to the Imperial Navy and the Inquisition. The Ork has, against the normal Ork inclination towards egotism and self-aggrandisement, refrained from announcing himself over vox channels or otherwise revealing any sign of his specific nature.
+
+Dethburna is seldom encountered without an escort of attack ships, normally five or six of them. Against the majority of transports and patrols, a half-dozen Ork raiders is a deadly threat. It takes a concerted effort to shift Dethburna and its “minions” after it has found a new hunting ground, normally involving the Imperial Navy either despatching a task force or hiring a Rogue Trader to drive away the Orks.
+
+Deathburna is a Hammer-class battlekroozer. To use the Deathburna use the above profile, but instead of rolling for Ork Upgrades, give it the Kustom Enjinz, Dakka Control, and Traktor Field upgrades. The Deathburna is run by the Blood Axe Klan and has a Blood Axe crew. In addition, the ship is usually accompanied by two Savage gunships for close support, and three to four Ravagers. A favoured tactic of Deathburna’s Kaptin is to have the Ravagers wildly shoot their torpedoes at a foe from the side, hopefully forcing them to turn towards the Deathburna.
 
 ## Using the Hammer
 

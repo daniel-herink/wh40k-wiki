@@ -3,7 +3,7 @@ title: "Tiger Shark Fighter-Bomber"
 slug: tiger-shark-fighter-bomber
 type: vehicle
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [vehicle, aircraft-and-attack-craft, line-dw]
 sources:
@@ -54,6 +54,8 @@ sources:
 
 ## Description
 
-A larger cousin to the Barracuda, the Tiger Shark is a large aircraft deployed in the fighter-bomber role. Although it is faster and more manoeuvrable than its Imperial counterpart (the Marauder bomber), the Tiger Shark lacks a large bomb payload. There are numerous variants of the Tiger Shark amongst the various Septs of the Tau, but it has many systems and features in common with the Barracuda. The Tiger Shark’s main role seems to be the deployment of drones—it can shower squads of drones over a battlefield simply by flying overhead, whilst at the same time performing strafing runs with its ion cannon and missile pods. A flight of Tiger Sharks will often have several Barracudas as escorts to fight off any enemy fighters seeking to interfere.
+A larger cousin to the Barracuda, the Tiger Shark is a large aircraft deployed in the fighter-bomber role. Although it is faster and more manoeuvrable than its Imperial counterpart (the Marauder bomber), the Tiger Shark lacks a large bomb payload. There are numerous variants of the Tiger Shark amongst the various Septs of the Tau, but it has many systems and features in common with the Barracuda.
+
+The Tiger Shark’s main role seems to be the deployment of drones—it can shower squads of drones over a battlefield simply by flying overhead, whilst at the same time performing strafing runs with its ion cannon and missile pods. A flight of Tiger Sharks will often have several Barracudas as escorts to fight off any enemy fighters seeking to interfere.
 
 _Source: DW Rites of Battle, p. 198_

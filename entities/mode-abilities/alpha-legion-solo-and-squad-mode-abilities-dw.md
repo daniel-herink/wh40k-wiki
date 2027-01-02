@@ -2,8 +2,8 @@
 title: "Alpha Legion Solo and Squad Mode Abilities (DW)"
 slug: alpha-legion-solo-and-squad-mode-abilities-dw
 type: mode-abilities
-created: 2026-12-30
-updated: 2026-12-30
+created: 2027-01-01
+updated: 2027-01-01
 lines: [dw]
 tags: [solo-mode, squad-mode, traitor-legion, line-dw, fan-made]
 authority: fan

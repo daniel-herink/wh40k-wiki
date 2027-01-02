@@ -3,7 +3,7 @@ title: "Mental Fortitude"
 slug: mental-fortitude-power
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, telepathy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Only War
 
-The psyker uses his mastery of the human mind to bolster his allies in battle. He extends his power over them, projecting inspirational thoughts into their minds and banishing fear, moving even the greatest cowards to acts of heroism. For the duration of this power, a number of allies within range equal to the Psyker’s Psy Rating, plus the psyker himself, count as having the Fearless Talent. Allies affected by this power lose its benefits as soon as they move out of range.
+The psyker uses his mastery of the human mind to bolster his allies in battle. He extends his power over them, projecting inspirational thoughts into their minds and banishing fear, moving even the greatest cowards to acts of heroism.
+
+For the duration of this power, a number of allies within range equal to the Psyker’s Psy Rating, plus the psyker himself, count as having the Fearless Talent. Allies affected by this power lose its benefits as soon as they move out of range.
 
 _Source: OW Core Rulebook, p. 238_
 

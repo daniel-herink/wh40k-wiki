@@ -3,7 +3,7 @@ title: "Purgatus"
 slug: purgatus
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,7 +28,11 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The psyker’s sinister gaze pins a heretic in his sights, his potent will flaying the unfortunate’s mind until it is an empty husk. This is the fate of those who defy the God-Emperor— to be lost in mind as well as body. The psyker selects one target within the power’s range. The psyker and his target must immediately make an opposed Willpower Test. For every degree by which the psyker wins, the target must take 1d10 permanent Willpower damage. Should this reduce the target to 0 Willpower, the target is reduced to a drooling vegetable, his mind utterly destroyed. If the psyker loses, he takes one level of fatigue. This power does not work against targets with the Bestial or Machine Trait.
+The psyker’s sinister gaze pins a heretic in his sights, his potent will flaying the unfortunate’s mind until it is an empty husk. This is the fate of those who defy the God-Emperor— to be lost in mind as well as body.
+
+The psyker selects one target within the power’s range. The psyker and his target must immediately make an opposed Willpower Test. For every degree by which the psyker wins, the target must take 1d10 permanent Willpower damage. Should this reduce the target to 0 Willpower, the target is reduced to a drooling vegetable, his mind utterly destroyed. If the psyker loses, he takes one level of fatigue.
+
+This power does not work against targets with the Bestial or Machine Trait.
 
 Overbleed: For every 4 points by which the psyker exceeds the threshold, he may increase the difficulty of his opponent’s Willpower Test by one step.
 

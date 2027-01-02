@@ -3,7 +3,7 @@ title: "Tyranid Warrior"
 slug: tyranid-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw, bc, ow]
 tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
@@ -87,7 +87,9 @@ The Tyranid Warrior is death incarnate; a biological engine designed for murder,
 
 #### Tyranid Shrikes
 
-Shrikes are a common variation of the Tyranid Warrior genus—winged predators that often precede the main force of a Tyranid swarm scouting out points of resistance and concentrations of prey, often attacking the vulnerable and exposed, shredding and devouring, ever restless, ever hungry. Shrikes use the Tyranid Warrior profile as found on page 371, but in addition have the Flyer (10) trait. They are somewhat clumsy when forced onto the ground, and so halve their ground movement speeds.
+Shrikes are a common variation of the Tyranid Warrior genus—winged predators that often precede the main force of a Tyranid swarm scouting out points of resistance and concentrations of prey, often attacking the vulnerable and exposed, shredding and devouring, ever restless, ever hungry.
+
+Shrikes use the Tyranid Warrior profile as found on page 371, but in addition have the Flyer (10) trait. They are somewhat clumsy when forced onto the ground, and so halve their ground movement speeds.
 
 _Source: DW Core Rulebook, p. 371–372, 393_
 

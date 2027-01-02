@@ -3,7 +3,7 @@ title: "Neural Storm"
 slug: neural-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, biomancy, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Black Crusade
 
-Drawing on and enhancing the natural electrical currents of the psyker’s nervous system, he summons a bolt of power to shock his enemies. Unlike other psykers whose will and psychic potency determine the strength of their powers, the biomancer that channels the Neural Storm relies on his own fortitude. Neural Storm is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-bc) attack that deals 1d10 + Toughness Bonus Energy Damage with a Pen value equal to the psyker’s Psy Rating. Succeeding by three or more Degrees on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), the psyker may add either the Shocking or the [Haywire](../qualities/haywire-quality.md) (5) Quality to this attack. With five or more Degrees of Success, he may add both Qualities instead.
+Drawing on and enhancing the natural electrical currents of the psyker’s nervous system, he summons a bolt of power to shock his enemies. Unlike other psykers whose will and psychic potency determine the strength of their powers, the biomancer that channels the Neural Storm relies on his own fortitude.
+
+Neural Storm is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-bc) attack that deals 1d10 + Toughness Bonus Energy Damage with a Pen value equal to the psyker’s Psy Rating. Succeeding by three or more Degrees on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), the psyker may add either the Shocking or the [Haywire](../qualities/haywire-quality.md) (5) Quality to this attack. With five or more Degrees of Success, he may add both Qualities instead.
 
 Also known as: Bio-Lighting.
 

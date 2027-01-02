@@ -3,7 +3,7 @@ title: "Warscythe"
 slug: warscythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -27,7 +27,9 @@ class: ["Melee"]
 
 ### Rogue Trader – Necron Character Guide (6-22-17) (fan)
 
-An energy-bladed battle stave commonly found in the armouries of Necron royals. The Warscythe has served as a traditional weapon of the Necron nobility and their elite bodyguards for many thousands of Terran years. A Warscythe is made from the same living metal as that which makes up all Necron bodies and vehicles, Necrodermis, and is fitted with a Phase Blade, whose edge is out of phase with the normal space-time continuum and thus can slip effortlessly through even the heaviest forms of armour. The entropic power field that also flickers about a Warscythe blade can disrupt almost any material known to man, leaving the victim’s underlying structure -- be it organic or inorganic -- vulnerable to the weapon’s cleaving impact. However, a Warscythe is incredibly heavy and cumbersome. In the hands of a lesser creature, it would be of little threat; but when wielded by the tireless mechanical musculature of a Necron, it is a most formidable weapon that greatly augments the strength of the user. When combined with a Necron's prodigious strength, there is very little such a blade cannot penetrate. This section details assorted Necron Gear and Equipment that can be purchased as normal. Acquistion statistics are listed on page 38.
+An energy-bladed battle stave commonly found in the armouries of Necron royals. The Warscythe has served as a traditional weapon of the Necron nobility and their elite bodyguards for many thousands of Terran years. A Warscythe is made from the same living metal as that which makes up all Necron bodies and vehicles, Necrodermis, and is fitted with a Phase Blade, whose edge is out of phase with the normal space-time continuum and thus can slip effortlessly through even the heaviest forms of armour. The entropic power field that also flickers about a Warscythe blade can disrupt almost any material known to man, leaving the victim’s underlying structure -- be it organic or inorganic -- vulnerable to the weapon’s cleaving impact.
+
+However, a Warscythe is incredibly heavy and cumbersome. In the hands of a lesser creature, it would be of little threat; but when wielded by the tireless mechanical musculature of a Necron, it is a most formidable weapon that greatly augments the strength of the user. When combined with a Necron's prodigious strength, there is very little such a blade cannot penetrate. This section details assorted Necron Gear and Equipment that can be purchased as normal. Acquistion statistics are listed on page 38.
 
 _Source: RT Necron Character Guide (6-22-17), p. 36 (fan)_
 

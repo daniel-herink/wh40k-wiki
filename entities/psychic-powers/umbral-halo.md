@@ -3,7 +3,7 @@ title: "Umbral Halo"
 slug: umbral-halo
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-The psyker summons a black halo around his head, wrought from his own corrupt soul. All light flows towards this shadow-well in a ghostly processional, only to be consumed in the halo’s umbral wrath. As the light dies, it leaves behind the phantoms of its passing in the form of haunting whispers, faint apparitions, and an unnatural coldness that grips those within it in a pall of fear. Within the radius of this power’s effect, if the area is not already in Darkness, reduce the lighting by one step (from Bright to Shadow or from Shadow to Darkness). The user does not suffer from any ill effects due to the reduced lighting and the radius follows him everywhere he moves. Additionally, all creatures except the user must make a Test against Fear (2) when entering the radius while the power is active.
+The psyker summons a black halo around his head, wrought from his own corrupt soul. All light flows towards this shadow-well in a ghostly processional, only to be consumed in the halo’s umbral wrath. As the light dies, it leaves behind the phantoms of its passing in the form of haunting whispers, faint apparitions, and an unnatural coldness that grips those within it in a pall of fear.
+
+Within the radius of this power’s effect, if the area is not already in Darkness, reduce the lighting by one step (from Bright to Shadow or from Shadow to Darkness). The user does not suffer from any ill effects due to the reduced lighting and the radius follows him everywhere he moves. Additionally, all creatures except the user must make a Test against Fear (2) when entering the radius while the power is active.
 
 The book marks this power [Corruption].
 

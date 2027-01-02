@@ -3,7 +3,7 @@ title: "Cobras of Wrath of Saint Drusus Squadron"
 slug: cobras-of-wrath-of-saint-drusus-squadron
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -53,6 +53,8 @@ These modifiers apply to the Cobra Destroyers, taking Components into account:
 
 ## Using the Cobra
 
-The above profile can represent any Cobraclass destroyer found serving the Imperial Navy in the Calixis Sector or Koronus Expanse. The Cobra exemplifies the raider traits of hitting hard but being unable to take damage in return. The four torpedo tubes in its prow are its true offensive power—the macrocannons do very little on their own. Cobras from Battlefleet Koronus rarely operate alone, instead either escorting larger ships or operating in squadrons of other Cobras. They unleash massed salvoes of torpedoes, then dart away to reload their tubes before heading in again. If a Cobra runs out of torpedoes, it retires behind the main battle line, or disengages.
+The above profile can represent any Cobraclass destroyer found serving the Imperial Navy in the Calixis Sector or Koronus Expanse. The Cobra exemplifies the raider traits of hitting hard but being unable to take damage in return. The four torpedo tubes in its prow are its true offensive power—the macrocannons do very little on their own.
+
+Cobras from Battlefleet Koronus rarely operate alone, instead either escorting larger ships or operating in squadrons of other Cobras. They unleash massed salvoes of torpedoes, then dart away to reload their tubes before heading in again. If a Cobra runs out of torpedoes, it retires behind the main battle line, or disengages.
 
 _Source: RT Battlefleet Koronus, p. 66_

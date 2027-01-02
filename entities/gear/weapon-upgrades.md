@@ -188,7 +188,9 @@ An upgrade that is limited to a class stands under the class, also if only some 
 
 #### Rogue Trader
 
-More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
+More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself.
+
+Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
 _Source: RT Faith and Coin, p. 92_
 
@@ -418,7 +420,9 @@ _Source: DH1 Core Rulebook, p. 142_
 
 #### Rogue Trader
 
-Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Search). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
+Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Search).
+
+Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
 _Source: RT Core Rulebook, p. 134_
 
@@ -456,7 +460,9 @@ _Source: DH1 Errata v3.0, p. 8_
 
 #### Rogue Trader
 
-This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the [Cleansing Fire](../qualities/cleansing-fire-quality.md) and [Sanctified](../qualities/sanctified-quality.md) Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
+This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well.
+
+A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the [Cleansing Fire](../qualities/cleansing-fire-quality.md) and [Sanctified](../qualities/sanctified-quality.md) Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
 
 _Source: RT Faith and Coin, p. 92_
 
@@ -470,7 +476,15 @@ _Source: RT Faith and Coin, p. 92_
 
 #### Rogue Trader
 
-The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties, and Unique weapons suffer four penalties. The penalties may be chosen from the following list. No penalty may be taken if it would impose no actual drawback, subject to GM’s discretion, or if it confers a quality the weapon already possesses: Half the weapon’s Semi-auto or Full-auto rating, –2 damage, –4 Penetration, –50% range, the [Unreliable](../qualities/unreliable-quality.md) quality, the [Unstable](../qualities/unstable-quality.md) quality (if the weapon deals Explosive or Energy damage), the [Recharge](../qualities/recharge-quality.md) quality (if the weapon deals Energy damage), the [Overheats](../qualities/overheats-quality.md) quality (if the weapon deals Energy damage), or lose a single beneficial quality the weapon possesses. The Availability of the resultant counterfeit weapon is onestep easier than the weapon’s normal Availability—so a Very Rare weapon would become Rare with this modification. Counterfeit Xenos Weapons require the same Exotic Weapon Training as the original weapon. Upgrades: Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability.
+The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly.
+
+The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties, and Unique weapons suffer four penalties.
+
+The penalties may be chosen from the following list. No penalty may be taken if it would impose no actual drawback, subject to GM’s discretion, or if it confers a quality the weapon already possesses: Half the weapon’s Semi-auto or Full-auto rating, –2 damage, –4 Penetration, –50% range, the [Unreliable](../qualities/unreliable-quality.md) quality, the [Unstable](../qualities/unstable-quality.md) quality (if the weapon deals Explosive or Energy damage), the [Recharge](../qualities/recharge-quality.md) quality (if the weapon deals Energy damage), the [Overheats](../qualities/overheats-quality.md) quality (if the weapon deals Energy damage), or lose a single beneficial quality the weapon possesses.
+
+The Availability of the resultant counterfeit weapon is onestep easier than the weapon’s normal Availability—so a Very Rare weapon would become Rare with this modification. Counterfeit Xenos Weapons require the same Exotic Weapon Training as the original weapon.
+
+Upgrades: Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability.
 
 _Source: RT Hostile Acquisitions, p. 58_
 
@@ -583,7 +597,11 @@ _Source: RT Legends of the Expanse (2-9-18), p. 92 (fan)_
 
 #### Deathwatch
 
-For warriors in power armour, mag-locks are as common as holsters for securing weapons. The typical mag-lock consists of strong electromagnets near a suit of power armour’s surface, and mirrored magnets on the weapon to be attached. A dipole mag-lock can reverse its magnetic field to literally propel the weapon into the wielder’s hand. This is typically accomplished by embedding small proximity triggers in the glove of the weapon hand that cause the magnet to reverse polarity when brought near it. However, versions using verbal and more sophisticated somatic cues also exist. A dipole mag-lock grants the Quick Draw Talent for the upgraded weapon. If the character already has Quick Draw, he may draw his weapon as part of a Parry, allowing him to go from unarmed to deflecting an enemy blade with his own in the blink of an eye. Upgrades: Any Pistol or Basic ranged weapon, or any melee weapon that may be wielded in one hand
+For warriors in power armour, mag-locks are as common as holsters for securing weapons. The typical mag-lock consists of strong electromagnets near a suit of power armour’s surface, and mirrored magnets on the weapon to be attached. A dipole mag-lock can reverse its magnetic field to literally propel the weapon into the wielder’s hand. This is typically accomplished by embedding small proximity triggers in the glove of the weapon hand that cause the magnet to reverse polarity when brought near it. However, versions using verbal and more sophisticated somatic cues also exist.
+
+A dipole mag-lock grants the Quick Draw Talent for the upgraded weapon. If the character already has Quick Draw, he may draw his weapon as part of a Parry, allowing him to go from unarmed to deflecting an enemy blade with his own in the blink of an eye.
+
+Upgrades: Any Pistol or Basic ranged weapon, or any melee weapon that may be wielded in one hand
 
 _Source: DW Core Rulebook, p. 158_
 
@@ -599,7 +617,9 @@ Same text in: RT Legends of the Expanse (2-9-18) p. 92 (fan).
 
 #### Rogue Trader
 
-A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the [Shocking](../qualities/shocking-quality.md) Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
+A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity.
+
+A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the [Shocking](../qualities/shocking-quality.md) Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
 
 _Source: RT Faith and Coin, p. 93_
 
@@ -627,7 +647,9 @@ _Source: BC Core Rulebook, p. 170_
 
 #### Dark Heresy (1st ed.)
 
-Double-ended ammunition clips designed to shorten reloading time. Users simply flip the clip over when one side is exhausted. The clip is effectively two clips attached to each other and requires two clips worth of ammo to fill. A weapon with these special clips reduces their loading time by half (thus a weapon that takes two Full Actions to reload becomes a single Full Action). Normally only utilised by officers—troopers finding tape just as effective to holding to clips together, and a lot cheaper! Upgrades: Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip.
+Double-ended ammunition clips designed to shorten reloading time. Users simply flip the clip over when one side is exhausted. The clip is effectively two clips attached to each other and requires two clips worth of ammo to fill. A weapon with these special clips reduces their loading time by half (thus a weapon that takes two Full Actions to reload becomes a single Full Action). Normally only utilised by officers—troopers finding tape just as effective to holding to clips together, and a lot cheaper!
+
+Upgrades: Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip.
 
 _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo Clips”)_
 
@@ -834,7 +856,9 @@ _Source: BC Core Rulebook, p. 172_
 
 #### Dark Heresy (1st ed.), Rogue Trader
 
-For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from that round. Upgrades: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons.
+For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from that round.
+
+Upgrades: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons.
 
 _Source: DH1 Core Rulebook, p. 143_
 
@@ -842,7 +866,9 @@ Same text in: RT Core Rulebook p. 134.
 
 #### Deathwatch
 
-A staple tool of the Deathwatch, a shot selector allows for speed and ease of switching between magazines of different ammunition, maximising tactical flexibility when deployed under uncertain parameters. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from. Upgrades: Bolt or Solid Projectile Pistols, and Bolt or Solid Projectile Basic weapons
+A staple tool of the Deathwatch, a shot selector allows for speed and ease of switching between magazines of different ammunition, maximising tactical flexibility when deployed under uncertain parameters. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from.
+
+Upgrades: Bolt or Solid Projectile Pistols, and Bolt or Solid Projectile Basic weapons
 
 _Source: DW Core Rulebook, p. 158_
 
@@ -913,13 +939,17 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 #### Rogue Trader
 
-This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free, and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by 30%. Upgrades: Primitive, Las, Solid Projectile, Bolt, or Melta pistol.
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free, and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by 30%.
+
+Upgrades: Primitive, Las, Solid Projectile, Bolt, or Melta pistol.
 
 _Source: RT Core Rulebook, p. 134_
 
 #### Deathwatch
 
-This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements or MIU input triggering the weapon. This allows the user to keep both hands free, and can have a strong visual impression as the Battle-Brother brings forth a storm of destruction with the sweep of his hand. This upgrade reduces the weapon’s Range by 30%. It is also possible to mount a weapon at the shoulder instead of on the forearm, with the same effects. Upgrades: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements or MIU input triggering the weapon. This allows the user to keep both hands free, and can have a strong visual impression as the Battle-Brother brings forth a storm of destruction with the sweep of his hand. This upgrade reduces the weapon’s Range by 30%. It is also possible to mount a weapon at the shoulder instead of on the forearm, with the same effects.
+
+Upgrades: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher
 
 _Source: DW Core Rulebook, p. 157_
 
@@ -1121,7 +1151,13 @@ _Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
 
 #### Rogue Trader
 
-The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
+The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons.
+
+The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them.
+
+Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed.
+
+Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
 _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
@@ -1135,7 +1171,13 @@ _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 #### Rogue Trader
 
-The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
+The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons.
+
+The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them.
+
+Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed.
+
+Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
 _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
@@ -1149,7 +1191,13 @@ _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 #### Rogue Trader
 
-The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
+The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons.
+
+The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them.
+
+Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed.
+
+Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
 _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
@@ -1163,7 +1211,13 @@ _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 #### Rogue Trader
 
-The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
+The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons.
+
+The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them.
+
+Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) [Tech Use](../skills/tech-use-skill.md) Test or Hard (–20) [Security](../skills/security-skill.md) Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed.
+
+Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
 _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
@@ -1191,7 +1245,11 @@ _Source: BC Core Rulebook, p. 170_
 
 #### Rogue Trader
 
-Thanks to technologies no longer commonplace on such small devices, these projectile weapons are not reliant on the chemical reactions that normally propel bullets and shells, instead using powerful magnetic fields to hurl projectiles at great speed. The Adeptus Mechanicus Magos of the Lathes are scornful of those who attempt to create such weapons without the guidance of STC designs, condemning these artificers as hereteks and confiscating the devices they create. However, certain agents of the Disciples of Thule eagerly seek out these items, uncaring that their actions contradict their nominal superiors. This upgrade increases the range of the weapon by +10 metres, and adds +1 to the weapon’s damage. However, due to the weapon’s power consumption, it requires a charge pack that must be frequently replaced, adding an additional Full Action to the weapon’s reload time. Upgrades: Any Solid Projectile weapon.
+Thanks to technologies no longer commonplace on such small devices, these projectile weapons are not reliant on the chemical reactions that normally propel bullets and shells, instead using powerful magnetic fields to hurl projectiles at great speed. The Adeptus Mechanicus Magos of the Lathes are scornful of those who attempt to create such weapons without the guidance of STC designs, condemning these artificers as hereteks and confiscating the devices they create. However, certain agents of the Disciples of Thule eagerly seek out these items, uncaring that their actions contradict their nominal superiors.
+
+This upgrade increases the range of the weapon by +10 metres, and adds +1 to the weapon’s damage. However, due to the weapon’s power consumption, it requires a charge pack that must be frequently replaced, adding an additional Full Action to the weapon’s reload time.
+
+Upgrades: Any Solid Projectile weapon.
 
 _Source: RT Hostile Acquisitions, p. 58_
 
@@ -1225,7 +1283,9 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 #### Dark Heresy (1st ed.), Rogue Trader, Only War
 
-Bayonets and chain blades and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat. Upgrades: Any Basic ranged weapon can have melee attachments.
+Bayonets and chain blades and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat.
+
+Upgrades: Any Basic ranged weapon can have melee attachments.
 
 _Source: DH1 Core Rulebook, p. 143_
 
@@ -1253,7 +1313,11 @@ _Source: DH2 Core Rulebook, p. 164_
 
 #### Rogue Trader
 
-Extremely small examples of conventional weaponry, these devices are beyond the skills of all but the most talented artisan to create, be they sanctioned or heretical. Allowing a pistol-sized weapon to unleash firepower equivalent to a rifle, such technology is desired by warriors in either side of the law. This upgrade reduces the range and weight of the weapon to one-quarter its normal value, but also reduces the damage by 2. In addition, a Basic-class weapon with this upgrade becomes a Pistol-class weapon instead, and weapons with this upgrade instead impose a –30 penalty on all relevant tests to find them if concealed. However, the reduced size of the ammunition used makes it far more difficult to obtain, increasing the Rarity of the ammunition by two steps (Rare would become Extremely Rare, for example). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
+Extremely small examples of conventional weaponry, these devices are beyond the skills of all but the most talented artisan to create, be they sanctioned or heretical. Allowing a pistol-sized weapon to unleash firepower equivalent to a rifle, such technology is desired by warriors in either side of the law.
+
+This upgrade reduces the range and weight of the weapon to one-quarter its normal value, but also reduces the damage by 2. In addition, a Basic-class weapon with this upgrade becomes a Pistol-class weapon instead, and weapons with this upgrade instead impose a –30 penalty on all relevant tests to find them if concealed. However, the reduced size of the ammunition used makes it far more difficult to obtain, increasing the Rarity of the ammunition by two steps (Rare would become Extremely Rare, for example).
+
+Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
 _Source: RT Hostile Acquisitions, p. 59_
 
@@ -1298,19 +1362,27 @@ _Source: DH1 Core Rulebook, p. 143_
 
 #### Rogue Trader
 
-Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. Note: The Mono upgrade may be applied to any primitive melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any primitive close combat weapon.
+Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply.
+
+Note: The Mono upgrade may be applied to any primitive melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same.
+
+Upgrades: Any primitive close combat weapon.
 
 _Source: RT Core Rulebook, p. 135_
 
 #### Black Crusade
 
-Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the [Primitive](../qualities/primitive-quality.md) Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.
+Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the [Primitive](../qualities/primitive-quality.md) Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply.
+
+The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.
 
 _Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
-Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Note: The mono upgrade may be applied to any Low-Tech Melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the mono upgrade. For example, a hammer with the mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any Low-Tech Melee weapon.
+Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply.
+
+Note: The mono upgrade may be applied to any Low-Tech Melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the mono upgrade. For example, a hammer with the mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any Low-Tech Melee weapon.
 
 _Source: OW Core Rulebook, p. 189_
 
@@ -1348,7 +1420,9 @@ _Source: DH1 Errata v3.0, p. 8–9_
 
 #### Rogue Trader
 
-A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective. A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.
+A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective.
+
+A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.
 
 _Source: RT Hostile Acquisitions, p. 59_
 
@@ -1365,7 +1439,9 @@ _Source: RT Hostile Acquisitions, p. 59_
 
 #### Rogue Trader
 
-A complex target-tracking cogitator in this device is activated once the user has sighted the desired target. The Predictor then tracks the target, and when the trigger is pulled will chase the target with all the rounds in a clip in one long burst. A Motion Predictor adds a +10% bonus to Ballistic Skill Tests, but only functions when the weapon is fired on semi-automatic or fully automatic modes. Upgrades: Any non-primitive ranged weapon capable of Semi-Auto or Full Auto fire.
+A complex target-tracking cogitator in this device is activated once the user has sighted the desired target. The Predictor then tracks the target, and when the trigger is pulled will chase the target with all the rounds in a clip in one long burst. A Motion Predictor adds a +10% bonus to Ballistic Skill Tests, but only functions when the weapon is fired on semi-automatic or fully automatic modes.
+
+Upgrades: Any non-primitive ranged weapon capable of Semi-Auto or Full Auto fire.
 
 _Source: RT Core Rulebook, p. 135_
 
@@ -1413,7 +1489,11 @@ _Source: BC Core Rulebook, p. 172_
 
 #### Rogue Trader, Only War, Dark Heresy (2nd ed.)
 
-A vastly expensive and rare device normally found only in the hands of legendary assassins or bounty hunters, the Omni-scope is a cluster of finely-tuned sensor wands linked to a precision lens. Some of these scopes plug directly into a bionic cranial port, allowing the user to shoot around corners without exposing himself—the scope becomes a “third eye.” The Omni-scope combines the benefits of a Preysense Sight, Red-Dot-Laser Sight, and Telescopic Sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. An Omni-scope counts as a sight and a gun may only have one sight.
+A vastly expensive and rare device normally found only in the hands of legendary assassins or bounty hunters, the Omni-scope is a cluster of finely-tuned sensor wands linked to a precision lens. Some of these scopes plug directly into a bionic cranial port, allowing the user to shoot around corners without exposing himself—the scope becomes a “third eye.”
+
+The Omni-scope combines the benefits of a Preysense Sight, Red-Dot-Laser Sight, and Telescopic Sight.
+
+Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. An Omni-scope counts as a sight and a gun may only have one sight.
 
 _Source: RT Core Rulebook, p. 135_
 
@@ -1531,13 +1611,17 @@ _Source: RT Core Rulebook, p. 135 (described under “Photo Sight”)_
 
 #### Rogue Trader
 
-A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or ‘pistol’) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded two-handed without the penalty. The GM has final say as to what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) are not able to be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes.
+A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or ‘pistol’) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded two-handed without the penalty.
+
+The GM has final say as to what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) are not able to be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes.
 
 _Source: RT Hostile Acquisitions, p. 59_
 
 #### Black Crusade
 
-A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or “pistol”) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded twohanded without the penalty. Also, note that this does not turn Basic Weapons into Pistol weapons, meaning they cannot be used in conjunction with the Gunfighter Talent, for example. The GM has final say over what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) cannot be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes (many weapons do in fact possess “pistol” grips, but cannot be wielded one-handed).
+A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or “pistol”) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded twohanded without the penalty. Also, note that this does not turn Basic Weapons into Pistol weapons, meaning they cannot be used in conjunction with the Gunfighter Talent, for example.
+
+The GM has final say over what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) cannot be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes (many weapons do in fact possess “pistol” grips, but cannot be wielded one-handed).
 
 _Source: BC Core Rulebook, p. 171_
 
@@ -1591,7 +1675,9 @@ _Source: RT Legends of the Expanse (2-9-18), p. 93 (fan)_
 
 #### Deathwatch
 
-This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision based Perception Tests at night. Upgrades: Any Basic Las, Solid Projectile, Bolt, or Plasma weapon. A preysense sight counts as a sight, and a gun may only have one sight.
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision based Perception Tests at night.
+
+Upgrades: Any Basic Las, Solid Projectile, Bolt, or Plasma weapon. A preysense sight counts as a sight, and a gun may only have one sight.
 
 _Source: DW Core Rulebook, p. 158_
 
@@ -1617,7 +1703,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 #### Rogue Trader
 
-This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a Preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A preysense sight counts as a sight and a gun may only have one sight.
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a Preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+
+Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A preysense sight counts as a sight and a gun may only have one sight.
 
 _Source: RT Core Rulebook, p. 135 (described under “Preysense Sight”)_
 
@@ -1666,7 +1754,9 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 #### Rogue Trader
 
-The sophisticated targeting cogitator built into this advanced telescopic sight can swiftly determine the distance to a target and assist the wielder’s aim accordingly, allowing him to hit targets much farther away than would normally be possible. A weapon using a rangefinder ignores the normal penalties for long and extreme range, and may fire at targets up to five times the weapon’s listed range away, counting targets at such distances as being at Extreme Range. This requires that the shooter spends a Full Action to Aim. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A Rangefinder counts as a sight and a gun can only have one sight.
+The sophisticated targeting cogitator built into this advanced telescopic sight can swiftly determine the distance to a target and assist the wielder’s aim accordingly, allowing him to hit targets much farther away than would normally be possible. A weapon using a rangefinder ignores the normal penalties for long and extreme range, and may fire at targets up to five times the weapon’s listed range away, counting targets at such distances as being at Extreme Range. This requires that the shooter spends a Full Action to Aim.
+
+Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A Rangefinder counts as a sight and a gun can only have one sight.
 
 _Source: RT Hostile Acquisitions, p. 59_
 
@@ -1718,7 +1808,9 @@ _Source: BC Errata, p. 3_
 
 #### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
-This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. Upgrades: Any Pistol or Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A red-dot laser sight counts as a sight and a gun may only have one sight.
+This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot.
+
+Upgrades: Any Pistol or Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A red-dot laser sight counts as a sight and a gun may only have one sight.
 
 _Source: DH1 Core Rulebook, p. 143_
 
@@ -1732,7 +1824,9 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
-This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. Upgrades: Any Pistol or Basic class Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon. A gun may only have one sight.
+This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot.
+
+Upgrades: Any Pistol or Basic class Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon. A gun may only have one sight.
 
 _Source: OW Core Rulebook, p. 190_
 
@@ -1969,7 +2063,11 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Rogue Trader
 
-This powered, articulated metal arm extends from a bulky and awkward harness, supporting a weapon’s weight and spreading it across the wielder’s body. The harness is difficult to move around in, and difficult to remove. Often used as a cheap alternative to the extremely rare suspensors, they allow warriors to wield heavy weaponry with some degree of mobility, and prevent them from being easily disarmed. When using a weapon affixed to a stabiliser harness, the operator counts as having the Bulging Biceps talent, regardless of whether they meet the prerequisite, and cannot be disarmed. However, the operator also suffers a –10 penalty on all movement-related tests while the harness is worn. Upgrades: Any Heavy weapon.
+This powered, articulated metal arm extends from a bulky and awkward harness, supporting a weapon’s weight and spreading it across the wielder’s body. The harness is difficult to move around in, and difficult to remove. Often used as a cheap alternative to the extremely rare suspensors, they allow warriors to wield heavy weaponry with some degree of mobility, and prevent them from being easily disarmed.
+
+When using a weapon affixed to a stabiliser harness, the operator counts as having the Bulging Biceps talent, regardless of whether they meet the prerequisite, and cannot be disarmed. However, the operator also suffers a –10 penalty on all movement-related tests while the harness is worn.
+
+Upgrades: Any Heavy weapon.
 
 _Source: RT Hostile Acquisitions, p. 59_
 
@@ -2112,7 +2210,9 @@ _Source: OW Living Errata v1.0, p. 5_
 
 #### Dark Heresy (1st ed.), Rogue Trader, Deathwatch
 
-Telescopic sights magnify the target’s image, especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range as long as the shooter takes a Full Action to aim. Upgrades: Any Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A telescopic sight counts as a sight and a gun may only have one sight.
+Telescopic sights magnify the target’s image, especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range as long as the shooter takes a Full Action to aim.
+
+Upgrades: Any Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A telescopic sight counts as a sight and a gun may only have one sight.
 
 _Source: DH1 Core Rulebook, p. 143_
 
@@ -2126,7 +2226,9 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
-Telescopic sights magnify the target’s image, making it easy to see. This is especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range, as long as the shooter takes a Full Action to Aim. Upgrades: Any Basic Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon. A gun can only have one sight.
+Telescopic sights magnify the target’s image, making it easy to see. This is especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range, as long as the shooter takes a Full Action to Aim.
+
+Upgrades: Any Basic Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon. A gun can only have one sight.
 
 _Source: OW Core Rulebook, p. 190_
 
@@ -2278,7 +2380,9 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Rogue Trader, Only War
 
-Specially coded vox receivers are integrated into the weapon’s trigger mechanisms, so that they user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes where applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the operation of that upgrade may also be controlled simply by speaking aloud. Upgrade: Any non-primitive Pistol, Basic, Grenade, or Heavy weapon.
+Specially coded vox receivers are integrated into the weapon’s trigger mechanisms, so that they user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes where applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the operation of that upgrade may also be controlled simply by speaking aloud.
+
+Upgrade: Any non-primitive Pistol, Basic, Grenade, or Heavy weapon.
 
 _Source: RT Core Rulebook, p. 136_
 
@@ -2320,7 +2424,11 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 #### Rogue Trader
 
-As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound. Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1. Upgrades: Any Pistol- or Basic-class Las weapon.
+As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound.
+
+Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1.
+
+Upgrades: Any Pistol- or Basic-class Las weapon.
 
 _Source: RT Hostile Acquisitions, p. 61_
 

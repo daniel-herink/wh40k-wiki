@@ -3,7 +3,7 @@ title: "Uhlevorix"
 slug: uhlevorix
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, daemons-of-tzeentch, line-dw]
 sources:
@@ -58,6 +58,8 @@ _Source: DW Ark of Lost Souls, p. 135_
 
 ### The Eater of Dread, Daemon Prince of Slaanesh
 
-A melding of coalesced fear and a mortal soul as black as pure night, Uhlevorix is a nightmarish psychic predator, whose psychic power and cold intellect allows it to use the fear of its prey as a weapon. As a powerful Daemon Prince of Slaanesh, believed to once have been a sadistic mortal, this entity has only been encountered a handful of times in the history of the Jericho Reach. This is a mercy, for the grotesque monstrosity is known to have massacred whole armies and laid waste to entire settlements purely on the power of the fear it inspires. Intangible by nature, the Eater of Dread is difficult to harm, let alone slay, and it grows stronger with every moment of terror it inspires. Aboard a Space Hulk, this singular creature feeds off the terror and panic of the crews of starships lost in the Warp, and lingers within its psychic residue as the derelict vessel coasts through the Immaterium. Once manifested, if it encounters mortal prey, it haunts their steps attempting to discern their fears and wield them. Even the iron resolve of the Adeptus Astartes are not entirely immune to Uhlevorix’s influence, though they are more resilient than most.
+A melding of coalesced fear and a mortal soul as black as pure night, Uhlevorix is a nightmarish psychic predator, whose psychic power and cold intellect allows it to use the fear of its prey as a weapon. As a powerful Daemon Prince of Slaanesh, believed to once have been a sadistic mortal, this entity has only been encountered a handful of times in the history of the Jericho Reach. This is a mercy, for the grotesque monstrosity is known to have massacred whole armies and laid waste to entire settlements purely on the power of the fear it inspires. Intangible by nature, the Eater of Dread is difficult to harm, let alone slay, and it grows stronger with every moment of terror it inspires.
+
+Aboard a Space Hulk, this singular creature feeds off the terror and panic of the crews of starships lost in the Warp, and lingers within its psychic residue as the derelict vessel coasts through the Immaterium. Once manifested, if it encounters mortal prey, it haunts their steps attempting to discern their fears and wield them. Even the iron resolve of the Adeptus Astartes are not entirely immune to Uhlevorix’s influence, though they are more resilient than most.
 
 _Source: DW Ark of Lost Souls, p. 135_

@@ -3,7 +3,7 @@ title: "Lieutenant Piotr Zokolov"
 slug: lieutenant-piotr-zokolov
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
@@ -33,7 +33,13 @@ sources:
 
 **Armour:** [Best Craftsmanship](../qualities/craftsmanship.md) Guard [Flak Armour](../armour/flak-armour.md) (All 5)
 
-**Gear:** Backpack, entrenching tool, micro-bead, gas mask, one wellworn copy of The Imperial Infantryman’s Uplifting Primer. “What?” Lieutenant Zokolov shouts into the vox-mic. “Say again, command! No! By the Throne!” He listens for a moment more then slowly hangs the vox-mic back on its cradle. He turns to you, a mixed look of disbelief and grudging respect on his face, and shouts over the engine and the clatter of bolter fire: “Fenksworld 3rd Mechanized and Drusian Militia have taken the airfield, those Grox-loving dogs! We’ve got no air support. I suppose we’ll have to do it the old fashioned way!” The Salamander lurches to a halt and the other vehicles in the column move up to protect it. The the red-gold light of a Fenksworld sunrise burnishes the fortified bunker complex ahead of you. You prepare to move out and Lieutenant Zokolov turns his stern, grinning face towards you. Heavy bolter fire roars from the bunker, tearing up the ground surrounding the ramp. “End of the line, ladies and gentlemen. There are too many tank traps ahead and the road is impassable, except on foot.” He shoulders his hellgun and fastens his helmet. “Come on, it’s a hell of a morning for a walk!”
+**Gear:** Backpack, entrenching tool, micro-bead, gas mask, one wellworn copy of The Imperial Infantryman’s Uplifting Primer. “What?” Lieutenant Zokolov shouts into the vox-mic. “Say again, command! No! By the Throne!” He listens for a moment more then slowly hangs the vox-mic back on its cradle. He turns to you, a mixed look of disbelief and grudging respect on his face, and shouts over the engine and the clatter of bolter fire:
+
+“Fenksworld 3rd Mechanized and Drusian Militia have taken the airfield, those Grox-loving dogs! We’ve got no air support. I suppose we’ll have to do it the old fashioned way!”
+
+The Salamander lurches to a halt and the other vehicles in the column move up to protect it. The the red-gold light of a Fenksworld sunrise burnishes the fortified bunker complex ahead of you. You prepare to move out and Lieutenant Zokolov turns his stern, grinning face towards you. Heavy bolter fire roars from the bunker, tearing up the ground surrounding the ramp.
+
+“End of the line, ladies and gentlemen. There are too many tank traps ahead and the road is impassable, except on foot.” He shoulders his hellgun and fastens his helmet. “Come on, it’s a hell of a morning for a walk!”
 
 **Weapons:** [Common Craftsmanship](../qualities/craftsmanship.md) Bolt Pistol, Common Craftsmanship Hellgun w/Melee Attachment, Best Craftsmanship Chainsword, Common Craftsmanship Combat Knife/ Bayonet, 2 Krak Grenades, 2 Frag Grenades
 
@@ -52,6 +58,8 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 12_
 
 ## Description
 
-Born into a long line of military officers, Lieutenant Piotr Zokolov is the fiery, no-nonsense commanding officer of the 4th Platoon, 9th Company, of the Canopus Heavy Foot Regiment. Lieutenant Zokolov is young for a commanding officer and he knows it. He attempts to counter any doubt on the part of his superiors as to his command abilities with a combination of ferocity, fearlessness, and a well-honed sense of tactics and strategy. While not entirely pleased with having command of his unit placed in the hands of what he considers to be unsoldierly outsiders, he is a deeply devout and loyal follower of the God-Emperor and will assist the Acolytes placed in his charge to the best of his, and his men’s, abilities. Even though his devotion to the God-Emperor and His church is absolute, however, so too is his devotion and loyalty to the men he commands. The Lieutenant will not hesitate to disobey any orders given by the Acolytes that he feels endangers his troops needlessly or uses them in a foolish or futile way. He is clear about this from the beginning and will even go so far as to abandon the Acolytes to their own devices if they behave too rashly or foolishly.
+Born into a long line of military officers, Lieutenant Piotr Zokolov is the fiery, no-nonsense commanding officer of the 4th Platoon, 9th Company, of the Canopus Heavy Foot Regiment. Lieutenant Zokolov is young for a commanding officer and he knows it. He attempts to counter any doubt on the part of his superiors as to his command abilities with a combination of ferocity, fearlessness, and a well-honed sense of tactics and strategy. While not entirely pleased with having command of his unit placed in the hands of what he considers to be unsoldierly outsiders, he is a deeply devout and loyal follower of the God-Emperor and will assist the Acolytes placed in his charge to the best of his, and his men’s, abilities.
+
+Even though his devotion to the God-Emperor and His church is absolute, however, so too is his devotion and loyalty to the men he commands. The Lieutenant will not hesitate to disobey any orders given by the Acolytes that he feels endangers his troops needlessly or uses them in a foolish or futile way. He is clear about this from the beginning and will even go so far as to abandon the Acolytes to their own devices if they behave too rashly or foolishly.
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 12–13_

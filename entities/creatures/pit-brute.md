@@ -3,7 +3,7 @@ title: "Pit Brute"
 slug: pit-brute
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -57,6 +57,8 @@ _Source: BC Tome of Blood, p. 100_
 
 ## Description
 
-Rare among the denizens of Kurse are the hulking savages known simply as Brutes. These towering hulks of mutated flesh are often roughly the size of an Ogryn, but lack the refined tastes and developed intelligence of their more famous abhuman cousins. On the surface of Kurse, the Brutes are cast out of their home tribes at adolescence. These Brutes, once cast out, make their best way in a harsh world, wandering aimlessly, fighting whatever they encounter, eating whatever they find, and boiling with an unfocused, ravening anger. The masters of the Fighting Pits prize the Brutes as both pit fighters and body guards. These giant creatures are gifted warriors, fighting on the planet’s surface with improvised weapons such as clubs or spears. In the service of the Shattered Moons, they are often equipped with massive chain weapons and trained in lethal and showy combinations for the pleasure of the roaring crowds. The Pit Brutes particularly favour the brutal chain hammer, a massive warhammer with a broad head housing multiple rows of buzzing chain teeth. In the powerful hands of a Brute, the chain hammer conveys a thunderous impact upon the target, which the savagely spinning chain blades then chew to a bloody pulp.
+Rare among the denizens of Kurse are the hulking savages known simply as Brutes. These towering hulks of mutated flesh are often roughly the size of an Ogryn, but lack the refined tastes and developed intelligence of their more famous abhuman cousins. On the surface of Kurse, the Brutes are cast out of their home tribes at adolescence. These Brutes, once cast out, make their best way in a harsh world, wandering aimlessly, fighting whatever they encounter, eating whatever they find, and boiling with an unfocused, ravening anger.
+
+The masters of the Fighting Pits prize the Brutes as both pit fighters and body guards. These giant creatures are gifted warriors, fighting on the planet’s surface with improvised weapons such as clubs or spears. In the service of the Shattered Moons, they are often equipped with massive chain weapons and trained in lethal and showy combinations for the pleasure of the roaring crowds. The Pit Brutes particularly favour the brutal chain hammer, a massive warhammer with a broad head housing multiple rows of buzzing chain teeth. In the powerful hands of a Brute, the chain hammer conveys a thunderous impact upon the target, which the savagely spinning chain blades then chew to a bloody pulp.
 
 _Source: BC Tome of Blood, p. 99–100_

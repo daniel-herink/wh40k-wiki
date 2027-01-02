@@ -3,7 +3,7 @@ title: "Convert"
 slug: convert
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -30,6 +30,10 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-The Imperial Creed is a rabidly evangelical one, which loudly professes its divine mission to spread across the universe, annihilating all other faiths. Yet the Imperium, for all its might, does not dominate every corner of the Galaxy. There are many independent worlds and human-controlled empires where older faiths yet prevail. Some are relics of pre-Imperial religions, perhaps even from old Terra, while others are local inventions or the works of subtle and devious xenos who use humanity’s drive to spirituality against it. Such heathen worlds are targeted by the righteous missionaries of the Missionarus Galaxia, experienced Imperial servants who voyage alone to study the local heretical faiths in order to either implant coded long-term prophesies into the local myth cycle, or, where possible, to overthrow the preeminent religion through sermons or outright violence. Such is the faith, fervour and charisma of these men and women that they are often able to sway even the most dedicated followers of the rival religion to their cause. Many a dread Priest-King of a heathen world has been rudely awoken by the charge of a vast army of converts headed by a grizzled veteran of the Missionarus Galaxia. Those who join the Imperial fold (save those who have dabbled in the work of the Ruinous Powers) are embraced by the Ecclesiarchy, even though their religious instruction is often fragmentary and distorted. The Clerics ask why should the Ministorum reject the devotions, however misguided, of any convert willing to lay his life down for the Emperor?
+The Imperial Creed is a rabidly evangelical one, which loudly professes its divine mission to spread across the universe, annihilating all other faiths. Yet the Imperium, for all its might, does not dominate every corner of the Galaxy. There are many independent worlds and human-controlled empires where older faiths yet prevail. Some are relics of pre-Imperial religions, perhaps even from old Terra, while others are local inventions or the works of subtle and devious xenos who use humanity’s drive to spirituality against it.
+
+Such heathen worlds are targeted by the righteous missionaries of the Missionarus Galaxia, experienced Imperial servants who voyage alone to study the local heretical faiths in order to either implant coded long-term prophesies into the local myth cycle, or, where possible, to overthrow the preeminent religion through sermons or outright violence. Such is the faith, fervour and charisma of these men and women that they are often able to sway even the most dedicated followers of the rival religion to their cause. Many a dread Priest-King of a heathen world has been rudely awoken by the charge of a vast army of converts headed by a grizzled veteran of the Missionarus Galaxia.
+
+Those who join the Imperial fold (save those who have dabbled in the work of the Ruinous Powers) are embraced by the Ecclesiarchy, even though their religious instruction is often fragmentary and distorted. The Clerics ask why should the Ministorum reject the devotions, however misguided, of any convert willing to lay his life down for the Emperor?
 
 _Source: DH1 Blood of Martyrs, p. 57_

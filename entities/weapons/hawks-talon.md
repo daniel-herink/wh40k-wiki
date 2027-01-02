@@ -3,7 +3,7 @@ title: "Hawk's Talon"
 slug: hawks-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -30,7 +30,9 @@ class: ["Basic", "Melee"]
 
 ### Rogue Trader – Hostile Acquisitions
 
-Capable of unleashing a withering torrent of powerful lasblasts, Hawk’s Talons are ancient and powerful precursors to the lasblasters used by a variety of Eldar warriors. Reserved for the deadliest combatants, these weapons are incredibly rare, and the Eldar will show no mercy to those they find bearing the relics of their kind. Many Hawk’s Talons mount a small powered blade in the stock or beneath the barrels, allowing the wielder to strike down his foes as easily in melee as he can at range.
+Capable of unleashing a withering torrent of powerful lasblasts, Hawk’s Talons are ancient and powerful precursors to the lasblasters used by a variety of Eldar warriors. Reserved for the deadliest combatants, these weapons are incredibly rare, and the Eldar will show no mercy to those they find bearing the relics of their kind.
+
+Many Hawk’s Talons mount a small powered blade in the stock or beneath the barrels, allowing the wielder to strike down his foes as easily in melee as he can at range.
 
 _Source: RT Hostile Acquisitions, p. 54 (described under “Eldar Hawk’s Talon”)_
 

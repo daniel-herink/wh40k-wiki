@@ -3,7 +3,7 @@ title: "Mind Over Body"
 slug: mind-over-body
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [psychic-power, biomancy, line-rt, fan-made]
 sources:
@@ -35,7 +35,9 @@ The user can adjust and modify his body in a variety of ways, readjusting the fo
 Psy Rating 1+, 1+ Biomancy Techniques (including Mind Over Body):
 
 - Gain the Regeneration (1) Trait and immunity to [Blood Loss](../rules/injury-and-healing.md#blood-loss-rt). If you already have the Regeneration Trait, increase the amount of Wounds it restores by 1.
-  - -Gain the Resistance (Heat) and Resistance (Cold) Talents and ignore the effects of extreme environmental temperatures.
+  - -Gain the Resistance (Heat) and Resistance (Cold)
+
+    Talents and ignore the effects of extreme environmental temperatures.
 - Gain immunity to vacuums (you still need to breathe).
 - Increase any one Characteristic, except Willpower, Ballistic or Weapon Skill by +10. This effect can stack with itself.
 - Gain the Resistance (Poisons) and Resistance (Disease) Talents.

@@ -3,7 +3,7 @@ title: "Aurora"
 slug: aurora
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -58,6 +58,8 @@ The following modifiers apply to the Nightshade:
 
 ## Using the Aurora
 
-Auroras are light cruisers, and extremely dangerous opponents. Their armament of dual Pulsar Lances allows them to fire up to six times in a single turn. Even without macrobatteries to absorb shields, the pulsar lances can devastate a capital ship. In addition, the Aurora is manoeuvrable enough to outrun most raiders and frigates. GMs should not put their group against an Aurora unless they have a very powerful ship or need a taxing challenge. In combat, Auroras launch volleys of torpedoes to pick off smaller ships, then close with the larger targets, destroying them with brutal pulsar lance fire. They will generally retreat if reduced to 5 Hull Integrity or less.
+Auroras are light cruisers, and extremely dangerous opponents. Their armament of dual Pulsar Lances allows them to fire up to six times in a single turn. Even without macrobatteries to absorb shields, the pulsar lances can devastate a capital ship. In addition, the Aurora is manoeuvrable enough to outrun most raiders and frigates. GMs should not put their group against an Aurora unless they have a very powerful ship or need a taxing challenge.
+
+In combat, Auroras launch volleys of torpedoes to pick off smaller ships, then close with the larger targets, destroying them with brutal pulsar lance fire. They will generally retreat if reduced to 5 Hull Integrity or less.
 
 _Source: RT Battlefleet Koronus, p. 90_

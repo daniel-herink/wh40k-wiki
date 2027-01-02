@@ -3,7 +3,7 @@ title: "Clues by Ordo"
 slug: clues-by-ordo
 type: rules
 created: 2026-12-28
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [rules, inquisition, line-dh2]
 sources:
@@ -30,7 +30,9 @@ It is the Emperor-given duty of all Inquisitors and Acolytes to root out the ene
 
 #### Hereticus Clues and Leads (DH2, Enemies Within)
 
-As described on page 280 of the DARK HERESY Core Rulebook, clues encompass all of the evidence Acolytes amass during the course of an investigation. Of course, Inquisitors or their servants are not concerned with proving a heretic’s guilt in a court—their personal conviction is enough—but clues are necessary in order to locate the heretics, identify them, or discern the nature of their plan. Although clues can take nearly any form, virtually all can be ascribed one of the basic categories of physical, informational, or correlational, as well as the special category of unnatural (as described on page 140 of this book). The following section examines each type of clue as it pertains to the work of the Ordo Hereticus. In addition, several new subcategories of clues specific to the Ordo Hereticus are described. GMs can use these new sub-categories as inspiration and building blocks for designing their own distinctly Ordo Hereticus investigations.
+As described on page 280 of the DARK HERESY Core Rulebook, clues encompass all of the evidence Acolytes amass during the course of an investigation. Of course, Inquisitors or their servants are not concerned with proving a heretic’s guilt in a court—their personal conviction is enough—but clues are necessary in order to locate the heretics, identify them, or discern the nature of their plan. Although clues can take nearly any form, virtually all can be ascribed one of the basic categories of physical, informational, or correlational, as well as the special category of unnatural (as described on page 140 of this book).
+
+The following section examines each type of clue as it pertains to the work of the Ordo Hereticus. In addition, several new subcategories of clues specific to the Ordo Hereticus are described. GMs can use these new sub-categories as inspiration and building blocks for designing their own distinctly Ordo Hereticus investigations.
 
 #### Physical Clues (DH2, Enemies Within)
 

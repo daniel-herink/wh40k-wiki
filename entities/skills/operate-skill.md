@@ -3,7 +3,7 @@ title: "Operate"
 slug: operate-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc, ow, dh2]
 tags: [skill, line-bc, line-ow, line-dh2]
 sources:
@@ -33,7 +33,11 @@ sources:
 
 ### Surface (BC)
 
-Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving, or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances (i.e. extremely rough terrain, high speed, etc.). Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low the ground) can all be piloted using Operate (Surface). The GM may call players to use the Operate Skill when:
+Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving, or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances (i.e. extremely rough terrain, high speed, etc.).
+
+Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low the ground) can all be piloted using Operate (Surface).
+
+The GM may call players to use the Operate Skill when:
 
 - They are piloting or driving a vehicle in combat situation.
 - They wish to push their vehicle or machine beyond its normal limits.
@@ -51,7 +55,11 @@ Operate encompasses the ability to control and direct all manner of vehicles and
 
 ### Aeronautica (BC)
 
-Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances (i.e. extremely rough terrain, high speed, etc.). Operate (Aeronautica) covers the ability to pilot any vehicle that operates in three dimensions. This primarily covers atmospheric fliers such as the Imperial Navy Thunderbolt or Chaos Hell Blade and Hell Talon, but also includes small manoeuvrable voidcraft such as landers, shuttles, starfighters, and bombers. Piloting jump packs is also covered by this ability. The GM may call on players to use the Operate Skill when:
+Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances (i.e. extremely rough terrain, high speed, etc.).
+
+Operate (Aeronautica) covers the ability to pilot any vehicle that operates in three dimensions. This primarily covers atmospheric fliers such as the Imperial Navy Thunderbolt or Chaos Hell Blade and Hell Talon, but also includes small manoeuvrable voidcraft such as landers, shuttles, starfighters, and bombers. Piloting jump packs is also covered by this ability.
+
+The GM may call on players to use the Operate Skill when:
 
 - They are piloting a vehicle in combat situation.
 - They wish to push their vehicle or machine beyond its normal limits.
@@ -105,7 +113,9 @@ Operate encompasses the ability to control and direct all manner of vehicles and
 
 ### Surface (OW)
 
-Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low to the ground) can all be piloted using Operate (Surface). The GM can call a player to use the Operate (Surface) Skill when:
+Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low to the ground) can all be piloted using Operate (Surface).
+
+The GM can call a player to use the Operate (Surface) Skill when:
 
 - He is piloting or driving a vehicle in a combat situation.
 - He wishes to push his vehicle or machine beyond its normal limits.
@@ -141,7 +151,9 @@ Operate (Aeronautica) covers the ability to pilot any vehicle that operates in t
 
 ### Voidship (OW)
 
-Operate (Voidship) covers the ability to pilot large void-faring vessels often kilometres long. Any space-going vessel that requires a captain and large crew and cannot be conceivably piloted by a single individual is operated by Operate (Voidship). The GM can call a player to use the Operate (Voidship) Skill when:
+Operate (Voidship) covers the ability to pilot large void-faring vessels often kilometres long. Any space-going vessel that requires a captain and large crew and cannot be conceivably piloted by a single individual is operated by Operate (Voidship).
+
+The GM can call a player to use the Operate (Voidship) Skill when:
 
 - He is manoeuvring a voidship.
 - He is overseeing the use of a massive weapon such as a macrobattery or orbital laser.
@@ -174,11 +186,15 @@ _Source: OW Core Rulebook, p. 129–130_
 
 The Operate skill represents a character’s aptitude to control and direct all manner of vehicles and heavy equipment. Through the remarkable consistency of Standard Template Construction, the control systems used to operate dramatically different vehicles are extremely similar. In many instances, this may be due to an interaction between the vehicle’s machine spirit and the controlled systems used to direct the craft. In other cases, this is due to a simplification or approximation of controls, intended to reduce the effort required to learn to operate the vehicle.
 
-All characters who come from worlds with any degree of technology learn the basics of operation. Essentially, the need to control a craft of some sort is largely unavoidable. However, familiarity with a basic civilian autocarriage is scarcely adequate preparation for the nuanced art of flying an Imperial Valkyrie or firing a heavy macrobattery at an enemy voidship. A character with the Operate skill is adept at piloting, driving, or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances such as extremely rough terrain or high speeds.
+All characters who come from worlds with any degree of technology learn the basics of operation. Essentially, the need to control a craft of some sort is largely unavoidable. However, familiarity with a basic civilian autocarriage is scarcely adequate preparation for the nuanced art of flying an Imperial Valkyrie or firing a heavy macrobattery at an enemy voidship.
+
+A character with the Operate skill is adept at piloting, driving, or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat situation or other unusual circumstances such as extremely rough terrain or high speeds.
 
 ### Surface (DH2)
 
-Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low to the ground) can all be piloted using Operate (Surface). The Game Master can call on a player to use the Operate (Surface) skill when:
+Operate (Surface) covers the ability to pilot any vehicle that primarily operates on the surface of a planet. Groundcars, walkers, treaded vehicles, boats, and skimmers (hovering or flying vehicles that must remain very low to the ground) can all be piloted using Operate (Surface).
+
+The Game Master can call on a player to use the Operate (Surface) skill when:
 
 - He is driving a vehicle in a combat situation.
 - He wishes to push his vehicle beyond its normal limits.
@@ -196,7 +212,9 @@ Operate (Surface) covers the ability to pilot any vehicle that primarily operate
 
 ### Aeronautica (DH2)
 
-Operate (Aeronautica) covers the ability to pilot any vehicle that operates in three dimensions. This primarily covers atmospheric fliers such as the Imperial Navy Thunderbolt or Chaos Hellblade, but also includes small, manoeuvrable voidcraft such as landers, shuttles, starfighters, and bombers. Piloting jump packs that provide limited air mobility is also covered by this ability. The GM can call on a player to use the Operate (Aeronautica) skill when:
+Operate (Aeronautica) covers the ability to pilot any vehicle that operates in three dimensions. This primarily covers atmospheric fliers such as the Imperial Navy Thunderbolt or Chaos Hellblade, but also includes small, manoeuvrable voidcraft such as landers, shuttles, starfighters, and bombers. Piloting jump packs that provide limited air mobility is also covered by this ability.
+
+The GM can call on a player to use the Operate (Aeronautica) skill when:
 
 - He is piloting a vehicle in a combat situation.
 - He wishes to fly his vehicle beyond its normal safe altitude.
@@ -214,7 +232,9 @@ Operate (Aeronautica) covers the ability to pilot any vehicle that operates in t
 
 ### Voidship (DH2)
 
-Operate (Voidship) covers the ability to pilot large void-faring vessels that are often kilometres long and millennia old. Any spacegoing vessel that requires a captain and large crew, and cannot be conceivably piloted by a single individual, is operated with this skill. The Game Master can call on a player to use the Operate (Voidship) skill when:
+Operate (Voidship) covers the ability to pilot large void-faring vessels that are often kilometres long and millennia old. Any spacegoing vessel that requires a captain and large crew, and cannot be conceivably piloted by a single individual, is operated with this skill.
+
+The Game Master can call on a player to use the Operate (Voidship) skill when:
 
 - He is manoeuvring a voidship.
 - He is overseeing the use of a macrobattery, orbital laser, or some other massive ship’s weapon.

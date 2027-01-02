@@ -3,7 +3,7 @@ title: "Xenos Creature Generator"
 slug: xenos-creature-generator
 type: rules
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, generators, gm, line-dh1]
 sources:
@@ -21,7 +21,9 @@ sources:
 
 ## Creating Your Own Xenos Creatures
 
-Use the following guidelines to create aliens for use in games. Obviously, there is no limit in the variety or type of such creatures, and the options you can find on the following tables are by no means exhaustive. Instead, they are intended to provide you with a springboard for the creation of your own xenos creatures for use in your games, and both the universe of Dark Heresy and the wider world of fiction can offer you many examples and ideas. You will notice from even a casual inspection of this generator that what you are likely to come up with will be hostile, monstrous or just plain strange at best. This is quite intentional. In Dark Heresy, the universe does not love you, and alien creatures wish to kill, eat, lay their eggs in, subvert or enslave you—remember Acolytes: suffer not the alien to live!
+Use the following guidelines to create aliens for use in games. Obviously, there is no limit in the variety or type of such creatures, and the options you can find on the following tables are by no means exhaustive. Instead, they are intended to provide you with a springboard for the creation of your own xenos creatures for use in your games, and both the universe of Dark Heresy and the wider world of fiction can offer you many examples and ideas.
+
+You will notice from even a casual inspection of this generator that what you are likely to come up with will be hostile, monstrous or just plain strange at best. This is quite intentional. In Dark Heresy, the universe does not love you, and alien creatures wish to kill, eat, lay their eggs in, subvert or enslave you—remember Acolytes: suffer not the alien to live!
 
 ## Xenos Generator
 

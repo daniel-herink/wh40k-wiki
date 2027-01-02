@@ -3,7 +3,7 @@ title: "Demolition"
 slug: demolition-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -77,11 +77,17 @@ Much like the [Trade](../skills/trade-skill.md) Skills, the Demolition Skill all
 
 ### Place Explosives (RT)
 
-The effectiveness of explosive devices is greatly dependent upon the skill with which they are placed. Success on a Demolitions Test indicates the Explorer has successfully planted the explosive charge, set with his trigger of choice. Possible triggers are only limited by one’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives will fail to go off when triggered, though the character will not know this till the time of activation. Four or more Degrees of Failure indicates the Explorer has detonated the device on himself! Some tasks, such as rigging a building for demolition or setting a series of charges to scuttle a cargo bay, require an Extended Test. The GM will set difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total Degrees of Success Test result, as it may be used in an Opposed Test if someone attempts to defuse the explosive.
+The effectiveness of explosive devices is greatly dependent upon the skill with which they are placed. Success on a Demolitions Test indicates the Explorer has successfully planted the explosive charge, set with his trigger of choice. Possible triggers are only limited by one’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives will fail to go off when triggered, though the character will not know this till the time of activation. Four or more Degrees of Failure indicates the Explorer has detonated the device on himself!
+
+Some tasks, such as rigging a building for demolition or setting a series of charges to scuttle a cargo bay, require an Extended Test. The GM will set difficulty and duration depending on the extent of the undertaking.
+
+When placing explosives, make sure to note the total Degrees of Success Test result, as it may be used in an Opposed Test if someone attempts to defuse the explosive.
 
 ### Defuse Explosives (RT)
 
-Defusing charges also falls under the Demolition Skill. Make an Opposed Test against the Demolition Skill Test of the individual who set the explosives. Winning the Test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicates the Explorer has set off the device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms may require an Extended Test as determined by the GM.
+Defusing charges also falls under the Demolition Skill. Make an Opposed Test against the Demolition Skill Test of the individual who set the explosives. Winning the Test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicates the Explorer has set off the device, suffering the consequences of the explosion.
+
+Defusing multiple charges or complex trigger mechanisms may require an Extended Test as determined by the GM.
 
 _Source: RT Core Rulebook, p. 81–82_
 
@@ -95,10 +101,14 @@ Much like the [Trade](../skills/trade-skill.md) Skills, Demolition Skill allows 
 
 ### Place Explosives (DW)
 
-The effectiveness of explosive devices is greatly dependent upon the skill with which they are placed. Success on a Demolitions Test indicates the character has successfully planted the explosive charge, set with his trigger of choice. Possible triggers are only limited by the imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives fail to go off when triggered, though the character will not know this until the time of activation. Four or more Degrees of Failure indicate the device explodes as the character is manipulating it, with suitably lethal results. Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended Test. The GM sets difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total Degrees of Success and the die roll, as it may be used in an Opposed Test if someone attempts to defuse the character’s hard work.
+The effectiveness of explosive devices is greatly dependent upon the skill with which they are placed. Success on a Demolitions Test indicates the character has successfully planted the explosive charge, set with his trigger of choice. Possible triggers are only limited by the imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives fail to go off when triggered, though the character will not know this until the time of activation. Four or more Degrees of Failure indicate the device explodes as the character is manipulating it, with suitably lethal results. Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended Test. The GM sets difficulty and duration depending on the extent of the undertaking.
+
+When placing explosives, make sure to note the total Degrees of Success and the die roll, as it may be used in an Opposed Test if someone attempts to defuse the character’s hard work.
 
 ### Defuse Explosives (DW)
 
-Defusing charges also falls under the Demolition Skill. Make an Opposed Test against the Demolition Skill of the individual who sets the explosives. Winning the test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicate the character has set off the device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms may require an Extended Test as determined by the GM.
+Defusing charges also falls under the Demolition Skill. Make an Opposed Test against the Demolition Skill of the individual who sets the explosives. Winning the test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicate the character has set off the device, suffering the consequences of the explosion.
+
+Defusing multiple charges or complex trigger mechanisms may require an Extended Test as determined by the GM.
 
 _Source: DW Core Rulebook, p. 98–99_

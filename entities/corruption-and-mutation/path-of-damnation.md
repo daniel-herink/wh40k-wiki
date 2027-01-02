@@ -3,7 +3,7 @@ title: "Path of Damnation"
 slug: path-of-damnation
 type: rules
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, corruption, line-dh1]
 sources:
@@ -17,7 +17,9 @@ Optional rules that replace the mutations of the Corruption Track in Dark Heresy
 
 ## DH1
 
-The rules for corruption in Dark Heresy (see pages 238 and 239 in the Game Master chapter of the Dark Heresy Rulebook) allow characters to be slowly corrupted by contact with the dark truths that lurk behind the reality of the 41st Millennium. This optional set of rules offers Game Masters an alternative to the mutating effects of corruption. In this alternative scheme the points at which a character would potentially gain a mutation instead allow him to advance a step along the path of damnation, which has different but equally toxic effects on a character. Instead of using the Corruption Track (Table 8-7: The Corruption Track on page 238 of the Dark Heresy rulebook) use the Alternative Corruption Track presented here and apply the following rules:
+The rules for corruption in Dark Heresy (see pages 238 and 239 in the Game Master chapter of the Dark Heresy Rulebook) allow characters to be slowly corrupted by contact with the dark truths that lurk behind the reality of the 41st Millennium. This optional set of rules offers Game Masters an alternative to the mutating effects of corruption. In this alternative scheme the points at which a character would potentially gain a mutation instead allow him to advance a step along the path of damnation, which has different but equally toxic effects on a character.
+
+Instead of using the Corruption Track (Table 8-7: The Corruption Track on page 238 of the Dark Heresy rulebook) use the Alternative Corruption Track presented here and apply the following rules:
 
 - A character Tests to resist gaining Malignancies as normal.
 - Every time a threshold is crossed from one step on the path of damnation to another, apply the results that given in the following section.

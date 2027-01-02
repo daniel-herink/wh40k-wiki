@@ -3,7 +3,7 @@ title: "Guided"
 slug: guided-quality
 type: quality
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [ow]
 tags: [quality, weapon-quality, line-ow, fan-made]
 authority: fan

@@ -3,7 +3,7 @@ title: "Kinslayer"
 slug: kinslayer
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -53,6 +53,12 @@ _Source: BC Tome of Blood, p. 88_
 
 ## Description
 
-Bloodletters are the most common Daemons specifically devoted to the service of Khorne. This frequency should not be taken as a sign that their abilities are somehow lessened, as these creatures are pure manifestations of the Lord of Rage and are amongst the most brutal and devastating warriors in the galaxy. With every swing of their Hellblades, they spread bloodshed and devastation in the name of their dark master. Even among Bloodletters, some Daemons demonstrate an exceptionally profound talent for destruction, earning the recognition of the Lord of Blood and becoming Heralds of Khorne. These Daemons assume a leadership role among their kind. While usually less powerful than a Greater Daemon, they are justifiably regarded as a significant force to be reckoned with, even among their own kind. Kinslayer has become one of the most powerful Heralds active on Crucible. When not engaged in a major conflict, Bloodletters typically release their rage upon any opponents available, regardless of their prey’s devotion. Ostensibly, this might serve as a portion of their endless preparation for war as well as a way to cull the weakest of their forces. Kinslayer disdains this practice, keeping his followers carefully disciplined. He engages in a never-ending quest to find opponents who have pledged to the other Ruinous Powers. This offers his followers an endless opportunity to utilise their rage to actively weaken the other forces on Crucible. He deliberately herds vast numbers of mortal souls into the incipient battlefields as well, where they can share in the joy of combat through their agonising wounds. Some believe that Kinslayer receives additional blessings from the Lord of Rage for each Daemon skull he presents to his master. Others watch his ascendency with baleful senses, trusting that those who have embraced one of the other Dark Gods have surely made Kinslayer a target for destruction.
+Bloodletters are the most common Daemons specifically devoted to the service of Khorne. This frequency should not be taken as a sign that their abilities are somehow lessened, as these creatures are pure manifestations of the Lord of Rage and are amongst the most brutal and devastating warriors in the galaxy. With every swing of their Hellblades, they spread bloodshed and devastation in the name of their dark master.
+
+Even among Bloodletters, some Daemons demonstrate an exceptionally profound talent for destruction, earning the recognition of the Lord of Blood and becoming Heralds of Khorne. These Daemons assume a leadership role among their kind. While usually less powerful than a Greater Daemon, they are justifiably regarded as a significant force to be reckoned with, even among their own kind.
+
+Kinslayer has become one of the most powerful Heralds active on Crucible. When not engaged in a major conflict, Bloodletters typically release their rage upon any opponents available, regardless of their prey’s devotion. Ostensibly, this might serve as a portion of their endless preparation for war as well as a way to cull the weakest of their forces. Kinslayer disdains this practice, keeping his followers carefully disciplined. He engages in a never-ending quest to find opponents who have pledged to the other Ruinous Powers. This offers his followers an endless opportunity to utilise their rage to actively weaken the other forces on Crucible. He deliberately herds vast numbers of mortal souls into the incipient battlefields as well, where they can share in the joy of combat through their agonising wounds.
+
+Some believe that Kinslayer receives additional blessings from the Lord of Rage for each Daemon skull he presents to his master. Others watch his ascendency with baleful senses, trusting that those who have embraced one of the other Dark Gods have surely made Kinslayer a target for destruction.
 
 _Source: BC Tome of Blood, p. 88–89_

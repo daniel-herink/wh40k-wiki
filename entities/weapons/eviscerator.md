@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -34,7 +34,9 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.) – Blood of Martyrs
 
-Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke.
+
+Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
 
 _Source: DH1 Blood of Martyrs, p. 117_
 
@@ -42,25 +44,33 @@ _Source: DH1 Blood of Martyrs, p. 117_
 
 **Class:** Melee (Chain)
 
-Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Outside of the agents of the Holy Ordos, the Redemptionist sects that plague the lower levels of Hive Tarsus on Scintilla employ the eviscerator as a weapon of terror and corporal mortification. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Outside of the agents of the Holy Ordos, the Redemptionist sects that plague the lower levels of Hive Tarsus on Scintilla employ the eviscerator as a weapon of terror and corporal mortification.
+
+Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
 
 _Source: DH1 The Inquisitor's Handbook, p. 188_
 
 ### Rogue Trader
 
-Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts [Righteous Fury](../rules/attacks.md), it inflicts an additional +3 Damage.
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon.
+
+When an attack with an eviscerator inflicts [Righteous Fury](../rules/attacks.md), it inflicts an additional +3 Damage.
 
 _Source: RT Faith and Coin, p. 89_
 
 ### Only War
 
-Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon. If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table. † Power Fists add the user’s SB×2 to the Damage. †† Provides Armour 2 to the Body and Arm wielding the Shield.
+Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon.
+
+If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table. † Power Fists add the user’s SB×2 to the Damage. †† Provides Armour 2 to the Body and Arm wielding the Shield.
 
 _Source: OW Core Rulebook, p. 186_
 
 ### Dark Heresy (2nd ed.)
 
-One of the largest chain weapons, the eviscerator is a huge chainsword, often double-edged, that requires both hands to use. The priests of the Adeptus Ministorum often wield them with unrestrained fury against heretics, caring little if they themselves are injured in each wild swing. If an attack made with an eviscerator triggers Righteous Fury (see page 227), the wielder adds +1 to the resulting roll on the appropriate Rending Critical Effects Table. This is a two-handed melee weapon.
+One of the largest chain weapons, the eviscerator is a huge chainsword, often double-edged, that requires both hands to use. The priests of the Adeptus Ministorum often wield them with unrestrained fury against heretics, caring little if they themselves are injured in each wild swing.
+
+If an attack made with an eviscerator triggers Righteous Fury (see page 227), the wielder adds +1 to the resulting roll on the appropriate Rending Critical Effects Table. This is a two-handed melee weapon.
 
 _Source: DH2 Core Rulebook, p. 160_
 

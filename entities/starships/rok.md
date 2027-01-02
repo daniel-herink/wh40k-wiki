@@ -3,7 +3,7 @@ title: "Rok"
 slug: rok
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, ork, line-rt]
 sources:
@@ -29,7 +29,9 @@ sources:
 
 ## Description
 
-Roks are little more than large asteroids hollowed out and fitted with drives, guns and crew quarters. Typically incapable of warp travel, the number of asteroids in most star systems is such that mekboyz can construct Roks upon arrival in a system. Any system inhabited by Orks for any length of time will be home to an increasing number of Roks for this reason. Within the Koronus Expanse, however, some enterprising meks have experimented with adding warp drives to Roks, allowing them to accompany Ork fleets in raids across the region. Roks are tough, as only a repurposed asteroid can be, but almost completely lacking in manoeuvrability and incredibly slow. However, they are extremely heavily armed, as befits an Ork spacecraft, and the speed with which they can be manufactured makes them a particularly serious threat to Imperial shipping.
+Roks are little more than large asteroids hollowed out and fitted with drives, guns and crew quarters. Typically incapable of warp travel, the number of asteroids in most star systems is such that mekboyz can construct Roks upon arrival in a system. Any system inhabited by Orks for any length of time will be home to an increasing number of Roks for this reason. Within the Koronus Expanse, however, some enterprising meks have experimented with adding warp drives to Roks, allowing them to accompany Ork fleets in raids across the region.
+
+Roks are tough, as only a repurposed asteroid can be, but almost completely lacking in manoeuvrability and incredibly slow. However, they are extremely heavily armed, as befits an Ork spacecraft, and the speed with which they can be manufactured makes them a particularly serious threat to Imperial shipping.
 
 ## Essential Components
 
@@ -64,6 +66,8 @@ The following modifiers apply to Ork Roks. These may be further altered by the s
 
 ## Using Roks
 
-Like Ork capital ships and attack ships, Roks are tough and well armed, at the expense of Manoeuvrability and void shields. Keel weapons means a Rok can fire in all directions, essential due to its extremely awkward turning. Roks are less likely to be found amongst Freebooter fleets, but are common in Ork infested systems, where they serve as fortresses, space installations, and crude transports all in one. GMs can use them as obstacles to be avoided or dealt with if the Explorers are delving into an Ork system, defences around an Ork planet, or even an ambush in an uncharted asteroid field.
+Like Ork capital ships and attack ships, Roks are tough and well armed, at the expense of Manoeuvrability and void shields. Keel weapons means a Rok can fire in all directions, essential due to its extremely awkward turning.
+
+Roks are less likely to be found amongst Freebooter fleets, but are common in Ork infested systems, where they serve as fortresses, space installations, and crude transports all in one. GMs can use them as obstacles to be avoided or dealt with if the Explorers are delving into an Ork system, defences around an Ork planet, or even an ambush in an uncharted asteroid field.
 
 _Source: RT Battlefleet Koronus, p. 83_

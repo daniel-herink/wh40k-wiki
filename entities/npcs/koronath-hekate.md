@@ -3,7 +3,7 @@ title: "Koronath Hekate"
 slug: koronath-hekate
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -40,6 +40,8 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 44_
 
 ## Description
 
-Koronath was perhaps born with a fractured, vulnerable mind. Certainly it took little effort for the Dei-Phage to turn his natural intelligence and curiosity into a destructive, unquenchable thirst for profane knowledge. Pale, slender and unassuming, Koronath responded to the madness caused by the Dei-Phage by imprisoning and experimenting on his relatives and, after his attempts to find a cure failed, to shut himself in his Planetarium and seek answers among the stars. Koronath is eager to debate high-minded matters such as astrology and philosophy, and sees no conflict between the tragic fates of his dynasty and the lofty aims of discovering the secrets of the universe. Koronath does not appear dangerous at first, looking very much like the bespectacled intellectual he is. When forced into combat, he is infused with an ecstatic passion as the sum total of his vast, obscene knowledge flows through him. He keeps moving, hurling bolts of baleful psy gaze and never staying in one place or focusing on one enemy for too long. To fight Koronath is to fight a madman who does not obey the rules of tactics or common sense, gripped as he is in the equivalent of a religious ecstasy.
+Koronath was perhaps born with a fractured, vulnerable mind. Certainly it took little effort for the Dei-Phage to turn his natural intelligence and curiosity into a destructive, unquenchable thirst for profane knowledge. Pale, slender and unassuming, Koronath responded to the madness caused by the Dei-Phage by imprisoning and experimenting on his relatives and, after his attempts to find a cure failed, to shut himself in his Planetarium and seek answers among the stars. Koronath is eager to debate high-minded matters such as astrology and philosophy, and sees no conflict between the tragic fates of his dynasty and the lofty aims of discovering the secrets of the universe. Koronath does not appear dangerous at first, looking very much like the bespectacled intellectual he is.
+
+When forced into combat, he is infused with an ecstatic passion as the sum total of his vast, obscene knowledge flows through him. He keeps moving, hurling bolts of baleful psy gaze and never staying in one place or focusing on one enemy for too long. To fight Koronath is to fight a madman who does not obey the rules of tactics or common sense, gripped as he is in the equivalent of a religious ecstasy.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 44_

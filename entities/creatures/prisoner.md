@@ -3,7 +3,7 @@ title: "Prisoner"
 slug: prisoner
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, outlaws-and-renegades, line-bc]
 sources:
@@ -53,6 +53,10 @@ The dregs of Imperial society, these prisoners pay off their debt to the Imperiu
 
 ### Mutations among the Prisoners
 
-Thanks to the enormous amount of pollution, ambient radiation, and the lack of protective equipment, many of the prisoners on Saint Annard’s Penance have some amount of mutation. These mutations can vary wildly depending on where the prisoner works and what their job entails. Game Masters should pick 1d5 of the following mutations for any mutated prisoners with which the prisoners come in contact: Addiction, Blood Substitution (Slaanesh), Blasted Senses, Boneless, Cyclops, Emaciated, Featureless Face, Grossly Fat, Limb Loss, Pervasive Miasma, Projectile Attack (Nurgle), Strange Voice, Strange Walk, Tail (Tzeentch), or Tentacle. It is important to note that these are mutations brought on by constant exposure to industrial toxins and not caused by Corruption or exposure to the Warp. Information on these mutations can be found on pages 288–303 of the Black Crusade Core Rulebook.
+Thanks to the enormous amount of pollution, ambient radiation, and the lack of protective equipment, many of the prisoners on Saint Annard’s Penance have some amount of mutation. These mutations can vary wildly depending on where the prisoner works and what their job entails.
+
+Game Masters should pick 1d5 of the following mutations for any mutated prisoners with which the prisoners come in contact: Addiction, Blood Substitution (Slaanesh), Blasted Senses, Boneless, Cyclops, Emaciated, Featureless Face, Grossly Fat, Limb Loss, Pervasive Miasma, Projectile Attack (Nurgle), Strange Voice, Strange Walk, Tail (Tzeentch), or Tentacle.
+
+It is important to note that these are mutations brought on by constant exposure to industrial toxins and not caused by Corruption or exposure to the Warp. Information on these mutations can be found on pages 288–303 of the Black Crusade Core Rulebook.
 
 _Source: BC Hand of Corruption, p. 132_

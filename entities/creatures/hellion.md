@@ -3,7 +3,7 @@ title: "Hellion"
 slug: hellion
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, ow]
 tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
@@ -63,7 +63,9 @@ Two dozen or so major Hellion gangs haunt the territories of the Splintered Talo
 
 #### Skyboard
 
-These single-pilot anti-gravity craft are prized by Hellions as symbols of independence. Each one is heavily personalised, and many have been won in fights or claimed as the spoils of war. Skyboards are sensitive to the slightest pressure, and react to the tiniest of movements on the part of the rider, requiring exceptional skill and reflexes to control effectively. A character riding a skyboard counts as having the Flyer (15) Trait, and gains +2 AP to all locations from the board’s armoured surfaces and its unpredictable movements. Due to the necessity of absolute control over the board, a character riding a skyboard must make [Pilot](../skills/pilot-skill.md) (Personal) Tests in place of [Acrobatics](../skills/acrobatics-skill.md) or [Dodge](../skills/dodge-skill.md) Tests whenever he would make one of these. Finally, each skyboard is fitted with underslung splinter pods, with the following profile: Skyboard-mounted splinter pods (Heavy; 50m; S/3/–; 1d10+2 R; Pen 3; Clip 500; Rld –; Storm, Toxic). Skyboards are of Scarce Availability.
+These single-pilot anti-gravity craft are prized by Hellions as symbols of independence. Each one is heavily personalised, and many have been won in fights or claimed as the spoils of war. Skyboards are sensitive to the slightest pressure, and react to the tiniest of movements on the part of the rider, requiring exceptional skill and reflexes to control effectively.
+
+A character riding a skyboard counts as having the Flyer (15) Trait, and gains +2 AP to all locations from the board’s armoured surfaces and its unpredictable movements. Due to the necessity of absolute control over the board, a character riding a skyboard must make [Pilot](../skills/pilot-skill.md) (Personal) Tests in place of [Acrobatics](../skills/acrobatics-skill.md) or [Dodge](../skills/dodge-skill.md) Tests whenever he would make one of these. Finally, each skyboard is fitted with underslung splinter pods, with the following profile: Skyboard-mounted splinter pods (Heavy; 50m; S/3/–; 1d10+2 R; Pen 3; Clip 500; Rld –; Storm, Toxic). Skyboards are of Scarce Availability.
 
 _Source: RT The Soul Reaver, p. 126_
 

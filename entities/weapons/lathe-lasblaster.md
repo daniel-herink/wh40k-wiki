@@ -3,7 +3,7 @@ title: "Lathe-Lasblaster"
 slug: lathe-lasblaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -25,7 +25,9 @@ class: ["Basic"]
 
 ### Dark Heresy (1st ed.)
 
-The Lathe-Lasblaster sits at the pinnacle of Lathe-based las technology. Issued only to Triarii Crimson Guard and higher, the Lathe-Lasblaster differs from the Lathe-Lasrifle in that the entire forearm is removed and replaced, making it almost a form of cybernetic weapon. With a targeting system linked to a user’s bionic retinal implants, the Lathe-Lasblaster can cut down countless foes in a matter of seconds. The Integrated Lathe-Lasblaster must replace either the user’s left or right arm. The gun itself replaces the hand and forearm, joining at the elbow. The arm cannot be used for anything else once the Lathe-Lasblaster has been installed. Installing an Integrated Lathe-Lasblaster is a time-consuming and delicate procedure that requires trained professionals, and therefore follows the rules for attaching bionics and implants (see page 153 in the DARK HERESY Core Rulebook). An Integrated Lathe-Lasblaster is not a normal cybernetic, however, and thus does not add to the user’s Toughness Bonus. Jury-rigging an Integrated Lathe-Lasblaster is an exceptionally difficult task; all Tests for adapting external power supplies, as well as recharging depleted Lathe-Lasblasters, suffer an additional –20 Penalty.
+The Lathe-Lasblaster sits at the pinnacle of Lathe-based las technology. Issued only to Triarii Crimson Guard and higher, the Lathe-Lasblaster differs from the Lathe-Lasrifle in that the entire forearm is removed and replaced, making it almost a form of cybernetic weapon. With a targeting system linked to a user’s bionic retinal implants, the Lathe-Lasblaster can cut down countless foes in a matter of seconds.
+
+The Integrated Lathe-Lasblaster must replace either the user’s left or right arm. The gun itself replaces the hand and forearm, joining at the elbow. The arm cannot be used for anything else once the Lathe-Lasblaster has been installed. Installing an Integrated Lathe-Lasblaster is a time-consuming and delicate procedure that requires trained professionals, and therefore follows the rules for attaching bionics and implants (see page 153 in the DARK HERESY Core Rulebook). An Integrated Lathe-Lasblaster is not a normal cybernetic, however, and thus does not add to the user’s Toughness Bonus. Jury-rigging an Integrated Lathe-Lasblaster is an exceptionally difficult task; all Tests for adapting external power supplies, as well as recharging depleted Lathe-Lasblasters, suffer an additional –20 Penalty.
 
 _Source: DH1 The Lathe Worlds, p. 61 (described under “Integrated Lathe-Lasblaster”)_
 

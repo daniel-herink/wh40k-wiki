@@ -3,7 +3,7 @@ title: "Howling Griffons Solo and Squad Mode Abilities (DW)"
 slug: howling-griffons-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -27,7 +27,9 @@ See also: [Howling Griffons Chapter Advances](../alternate-ranks/howling-griffon
 
 ### Tactical Assessment
 
-Keen of mind and shrewd tacticians all, the Howling Griffons are able to make the best of a poor tactical situation and take advantage of resources and positions few would recognise as beneficial. This ability can be activated at the end of the Battle-Brother’s Turn in the Initiative Order during combat. When this ability is activated, the Battle-Brother immediately swaps positions in the Initiative Order with an enemy who has already acted during the current Combat Round. The Battles-Brother’s Turn is then over and the Initiative Order proceeds onward from the end of his original position. At Rank 5 when the Howling Griffons Battle-Brother uses this ability, in addition to all other effects, for the full following Combat Round, he gains a +10 bonus to all Tests against the opponent with which he traded places in the Initiative Order. At Rank 7, the target opponent takes a –10 penalty to all Tests for the full following Combat Round in addition to all other effects.
+Keen of mind and shrewd tacticians all, the Howling Griffons are able to make the best of a poor tactical situation and take advantage of resources and positions few would recognise as beneficial. This ability can be activated at the end of the Battle-Brother’s Turn in the Initiative Order during combat. When this ability is activated, the Battle-Brother immediately swaps positions in the Initiative Order with an enemy who has already acted during the current Combat Round. The Battles-Brother’s Turn is then over and the Initiative Order proceeds onward from the end of his original position.
+
+At Rank 5 when the Howling Griffons Battle-Brother uses this ability, in addition to all other effects, for the full following Combat Round, he gains a +10 bonus to all Tests against the opponent with which he traded places in the Initiative Order. At Rank 7, the target opponent takes a –10 penalty to all Tests for the full following Combat Round in addition to all other effects.
 
 **Example:** Tibero and Armanos are engaged in combat with a Tyranid Lictor. They all roll Initiative with the Lictor getting a 16, Tibero a 10, and Armanos a 5. After the Lictor takes its turn, Tibero takes his and uses Tactical Assessment to swap positions in the Initiative Order with the Lictor. Tibero now has an Initiative of 16, while the Lictor has a 10. Now that Tibero’s last action is completed, his Turn is over and the Initiative Order proceeds to Armanos at Initiative 5. After Armanos’ Turn, the Initiative Order will continue from the top with Tibero, followed by the Lictor and so on.
 

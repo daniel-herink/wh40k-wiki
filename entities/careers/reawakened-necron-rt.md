@@ -3,7 +3,7 @@ title: "Reawakened Necron (RT)"
 slug: reawakened-necron-rt
 type: career
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [rt]
 tags: [career, career-path, line-rt, fan-made]
 authority: fan
@@ -27,7 +27,11 @@ sources:
 
 Source Disclaimer: This section has references to official and fan made lore. Remember to talk with your GM about the particulars of Necrons in your game. They may use things from this guide or a completely different source entire.
 
-Reawakened Necron Explorers can be incredibly difficult characters to roleplay, and as such are recommended for only advanced players. Due to the fact that the coding that once limited the lower echelons of Necrons has fallen away for some reason, the reason why a Necron Explorer has gained sentience is an intriguing mystery with many possible explanations. As mentioned above, it could be that it was due to simple logic processors in the Tomb World thought that they were the best qualified to be released, and needed their full faculties. It could be an erosion of the command protocols over time. It could be that the Phaeron's command protocols were transmitted in a fragmented way upon their death, and this is the result. It could be that the close proximity of the Expanse to warp storms led to this development somehow. It could be something else entirely not discussed in this guide! Finding a reason why may be incredibly important for your character or not at all, but it does help with the next section. The motivations and justifications behind why the Necron Explorer has decided to embark upon the stars is an important consideration. Are they just going to explore the galaxy with their new found sentience? Are they attempting to rebuild the Lost Dynasty, viewing themselves as the replacement Phaeron? Are they simply following one last command as best they are able? Are they following some other drive entirely? These are important concerns, and discussing this motivation with your GM can help both of you flesh out the role the Lost Dynasty will play in your campaign.
+Reawakened Necron Explorers can be incredibly difficult characters to roleplay, and as such are recommended for only advanced players.
+
+Due to the fact that the coding that once limited the lower echelons of Necrons has fallen away for some reason, the reason why a Necron Explorer has gained sentience is an intriguing mystery with many possible explanations. As mentioned above, it could be that it was due to simple logic processors in the Tomb World thought that they were the best qualified to be released, and needed their full faculties. It could be an erosion of the command protocols over time. It could be that the Phaeron's command protocols were transmitted in a fragmented way upon their death, and this is the result. It could be that the close proximity of the Expanse to warp storms led to this development somehow. It could be something else entirely not discussed in this guide! Finding a reason why may be incredibly important for your character or not at all, but it does help with the next section.
+
+The motivations and justifications behind why the Necron Explorer has decided to embark upon the stars is an important consideration. Are they just going to explore the galaxy with their new found sentience? Are they attempting to rebuild the Lost Dynasty, viewing themselves as the replacement Phaeron? Are they simply following one last command as best they are able? Are they following some other drive entirely? These are important concerns, and discussing this motivation with your GM can help both of you flesh out the role the Lost Dynasty will play in your campaign.
 
 _Source: RT Necron Character Guide (6-22-17), p. 23_
 
@@ -125,7 +129,9 @@ Largely unfamiliar with their restored minds, Reawakened Necrons are still incre
 
 **Corruption Points:** Being made entirely of living metal, Reawakened Necrons do not gain corruption points.
 
-**Ambulatory Metal:** Necrons are healed not with the [Medicae](../skills/medicae-skill.md) skill, but with the [Tech-Use](../skills/tech-use-skill.md) skill. This otherwise functions as normal, but those not familiar with Necron systems suffer a -20 penalty on the roll due to their strange nature. On death, Necrons phase out to locations unknown. Normally they would reconvene at a preset point, but there no longer exists any force regulating it as such. This functionally means permanent death as the default phase-out location is the nearest sun, causing the Necron to be atomized. (Fate may be burned as normal to prevent this and survive per normal parameters, and at the GM's discretion may allow the Explorer to be returned to their ship if it has a Dolmen Gate Generator or equivalent.
+**Ambulatory Metal:**
+
+Necrons are healed not with the [Medicae](../skills/medicae-skill.md) skill, but with the [Tech-Use](../skills/tech-use-skill.md) skill. This otherwise functions as normal, but those not familiar with Necron systems suffer a -20 penalty on the roll due to their strange nature. On death, Necrons phase out to locations unknown. Normally they would reconvene at a preset point, but there no longer exists any force regulating it as such. This functionally means permanent death as the default phase-out location is the nearest sun, causing the Necron to be atomized. (Fate may be burned as normal to prevent this and survive per normal parameters, and at the GM's discretion may allow the Explorer to be returned to their ship if it has a Dolmen Gate Generator or equivalent.
 
 _Source: RT Necron Character Guide (6-22-17), p. 25_
 

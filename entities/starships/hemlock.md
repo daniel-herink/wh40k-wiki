@@ -3,7 +3,7 @@ title: "Hemlock"
 slug: hemlock
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -58,6 +58,8 @@ The following modifiers apply to the Hemlock:
 
 ## Using the Hemlock
 
-The Hemlock is basically a flying weapon. With weak armour and low Hull Integrity, a Hemlock cannot survive more than one or two hits. However, its pulsar lance is incredibly dangerous—if it can hit more than once. For this reason, the GM should field Hemlocks in squadrons of two or three for a real challenge. Hemlocks dart in, showering their opponents in lance fire, and then break away, trying to manoeuvre to make it very difficult to be caught in return fire. Since the Eldar are exceptionally cautious combatants, this ship is very likely to flee if it becomes crippled.
+The Hemlock is basically a flying weapon. With weak armour and low Hull Integrity, a Hemlock cannot survive more than one or two hits. However, its pulsar lance is incredibly dangerous—if it can hit more than once. For this reason, the GM should field Hemlocks in squadrons of two or three for a real challenge.
+
+Hemlocks dart in, showering their opponents in lance fire, and then break away, trying to manoeuvre to make it very difficult to be caught in return fire. Since the Eldar are exceptionally cautious combatants, this ship is very likely to flee if it becomes crippled.
 
 _Source: RT Battlefleet Koronus, p. 88–89_

@@ -3,7 +3,7 @@ title: "Juggernaut of Khorne"
 slug: juggernaut-of-khorne
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, bc, dh2]
 tags: [creature, daemons-of-khorne, line-dh1, line-bc, line-dh2]
 sources:
@@ -66,7 +66,9 @@ _Source: DH1 Creatures Anathema, p. 121_
 
 ### Description
 
-Massive daemonic beasts of brass and iron, Juggernauts are nigh-unstoppable brutes covered in metal plates. They crush foes beneath their brazen hooves and can shrug off direct blows from all but the strongest of blows. In combat, the Juggernaut charges headlong into the fray, lashing out with its iron horns. Bulky and slow, Juggernauts use their size and strength to smash into enemy formations, send foes flying with a toss of their huge horns, and flatten entire ranks of mortal soldiers with ease. Stinging return fire bounces without effect from the armoured flanks of a Juggernaut, such pinpricks serving only to antagonize the already-belligerent nature of these rampaging beasts. Far more massive than any normal steed, Juggernauts resemble a rhinoceros, their hides plated in thick riveted sheets of brass. Its armour is bedecked with spikes and the eye-wrenching symbols of Khorne. The most lethal of all the Blood God’s war-mounts, Juggernaughts sometimes serve as steeds for powerful mortals favoured by Khorne or particularly bold or battle-hungry Bloodletter daemons.
+Massive daemonic beasts of brass and iron, Juggernauts are nigh-unstoppable brutes covered in metal plates. They crush foes beneath their brazen hooves and can shrug off direct blows from all but the strongest of blows. In combat, the Juggernaut charges headlong into the fray, lashing out with its iron horns. Bulky and slow, Juggernauts use their size and strength to smash into enemy formations, send foes flying with a toss of their huge horns, and flatten entire ranks of mortal soldiers with ease. Stinging return fire bounces without effect from the armoured flanks of a Juggernaut, such pinpricks serving only to antagonize the already-belligerent nature of these rampaging beasts.
+
+Far more massive than any normal steed, Juggernauts resemble a rhinoceros, their hides plated in thick riveted sheets of brass. Its armour is bedecked with spikes and the eye-wrenching symbols of Khorne. The most lethal of all the Blood God’s war-mounts, Juggernaughts sometimes serve as steeds for powerful mortals favoured by Khorne or particularly bold or battle-hungry Bloodletter daemons.
 
 #### Adventure Seeds
 
@@ -156,7 +158,11 @@ _Source: BC Core Rulebook, p. 356_
 
 ### Description
 
-The warforges of Khorne are hellish places of toil and flame, blood and death. These dread foundries have produced many of the vilest artefacts in the galaxy. The warp-gifted artisans who lay hammer to anvil and pump the brass bellows forge twisted mechanical augmentations and heavy armoured plates for the servants of Khorne’s realm. These wicked artificers long ago mastered the binding of daemons to their creations, shackling warp-spawned beasts to new forms, creating powerful steeds and living engines of Khorne’s fury. The Juggernaut of Khorne is one such artefact. These brass behemoths pump burning blood and breathe ash and flame. Shaped in the vague form of a rhinoceros and a bull, these beasts stand over two metres tall at the shoulder and their daemonfused brass bodies are so heavy that they are capable of smashing through buildings in unstoppable charges. Thickly armoured, Juggernauts can withstand even the most concentrated small-arms fire and are all but invulnerable to mundane melee weaponry. Their bulk is useful for more than just protection, as a charge from a Juggernaut has been known to topple tanks and decimate lines of infantry. Juggernauts are fierce melee combatants, goring with their horns, throwing their massive bodies violently to pulverise those around them, and devouring the enemy with their wickedly toothy maw. As constructs of Khorne, these beasts of the Blood God have been inscribed with runes to nullify magic and, as such, are even more resilient to the attacks of psykers and xenos witches. Many a devotee of the Lord of the Skull Throne has sought to master a Juggernaut and to make it their daemonic steed.
+The warforges of Khorne are hellish places of toil and flame, blood and death. These dread foundries have produced many of the vilest artefacts in the galaxy. The warp-gifted artisans who lay hammer to anvil and pump the brass bellows forge twisted mechanical augmentations and heavy armoured plates for the servants of Khorne’s realm. These wicked artificers long ago mastered the binding of daemons to their creations, shackling warp-spawned beasts to new forms, creating powerful steeds and living engines of Khorne’s fury.
+
+The Juggernaut of Khorne is one such artefact. These brass behemoths pump burning blood and breathe ash and flame. Shaped in the vague form of a rhinoceros and a bull, these beasts stand over two metres tall at the shoulder and their daemonfused brass bodies are so heavy that they are capable of smashing through buildings in unstoppable charges. Thickly armoured, Juggernauts can withstand even the most concentrated small-arms fire and are all but invulnerable to mundane melee weaponry. Their bulk is useful for more than just protection, as a charge from a Juggernaut has been known to topple tanks and decimate lines of infantry. Juggernauts are fierce melee combatants, goring with their horns, throwing their massive bodies violently to pulverise those around them, and devouring the enemy with their wickedly toothy maw. As constructs of Khorne, these beasts of the Blood God have been inscribed with runes to nullify magic and, as such, are even more resilient to the attacks of psykers and xenos witches.
+
+Many a devotee of the Lord of the Skull Throne has sought to master a Juggernaut and to make it their daemonic steed.
 
 To master a Juggernaut is no small task, as the rider must possess undeniable martial prowess. Some have chosen to subdue the beast in single combat so that they might reforge the armoured backs of the Juggernaut to form the saddle. The devotee of the Blood God must constantly overcome the insatiable lust for violence possessed by the behemoth. It is the greatest of Khorne’s soldiers who know when and where to unleash this beast’s violent hate. Matched together, rider and steed, their capacity for destruction is staggering.
 

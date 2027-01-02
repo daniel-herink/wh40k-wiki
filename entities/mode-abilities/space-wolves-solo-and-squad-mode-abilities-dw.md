@@ -3,7 +3,7 @@ title: "Space Wolves Solo and Squad Mode Abilities (DW)"
 slug: space-wolves-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-28
+updated: 2027-01-01
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -39,21 +39,29 @@ _Source: DW Core Rulebook, p. 218_
 
 ### Hero's Saga
 
-The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives. When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his [Renown](../rules/requisition.md#renown-dw) by 1d5 at the end of the mission.
+The people of Fenris have a long and proud tradition of storytelling, recounting their history in the tales of their heroes, and the Space Wolves are no different, with every Battle-Brother seeking to forge a great saga of triumph, honour, and heroism over the course of their long lives.
+
+When taking an Oath with his Kill-Team, the Battle-Brother may swear his own oath, a promise of his future accomplishments and the saga that comes from them. While under this oath, the Battle-Brother will strive all the harder to achieve his personal goal. The sagas that the Battle-Brother could aspire towards are listed below—one, and only one, should be chosen before each mission. Each oath grants a benefit, but also comes with a requirement, and if this is not fulfilled, the Battle-Brother’s honour and skill will be in question, tarring his reputation and reducing his [Renown](../rules/requisition.md#renown-dw) by 1d5 at the end of the mission.
 
 **Improvements:** This ability does not improve with rank.
 
 **Saga of the Bear**
 
-The Battle-Brother has the determination and endurance of the great Ice Bears of Fenris; even the mightiest of blows cannot lay him low. A number of times during the mission equal to half the Battle-Brother’s rank (rounding up), he may reduce the amount of damage suffered from a single hit, after deductions from Toughness Bonus and Armour, by half, rounding up. Visit Fury Upon The Evil Ones: The might of the Sons of Russ must be demonstrated for all to see; during the mission, the Battle-Brother must deal the killing blow to a single Master creature, or slay single-handed three Elite creatures.
+The Battle-Brother has the determination and endurance of the great Ice Bears of Fenris; even the mightiest of blows cannot lay him low. A number of times during the mission equal to half the Battle-Brother’s rank (rounding up), he may reduce the amount of damage suffered from a single hit, after deductions from Toughness Bonus and Armour, by half, rounding up.
+
+Visit Fury Upon The Evil Ones: The might of the Sons of Russ must be demonstrated for all to see; during the mission, the Battle-Brother must deal the killing blow to a single Master creature, or slay single-handed three Elite creatures.
 
 **Saga of the Warrior Born**
 
-The Battle-Brother slays with unrelenting fury, the blood coating his blade only inspiring greater ferocity. A number of times equal to the Battle-Brother’s rank, he may gain a +10 bonus to hit in Melee for every enemy he slew in the previous turn, and/or a +1 bonus to hit for every point of Magnitude he removed from an enemy [Horde](../rules/hordes.md#hordes-dw). Reap a Great Tally: Many foes must fall to the Battle-Brother’s blade. The Battle-Brother must slay at least 10 individual enemies, or inflict at least 30 points of Magnitude damage (or some combination of the two: 3 magnitude is, in this case, counted as equal to a single enemy slain), and these kills must occur in melee.
+The Battle-Brother slays with unrelenting fury, the blood coating his blade only inspiring greater ferocity. A number of times equal to the Battle-Brother’s rank, he may gain a +10 bonus to hit in Melee for every enemy he slew in the previous turn, and/or a +1 bonus to hit for every point of Magnitude he removed from an enemy [Horde](../rules/hordes.md#hordes-dw).
+
+Reap a Great Tally: Many foes must fall to the Battle-Brother’s blade. The Battle-Brother must slay at least 10 individual enemies, or inflict at least 30 points of Magnitude damage (or some combination of the two: 3 magnitude is, in this case, counted as equal to a single enemy slain), and these kills must occur in melee.
 
 **Saga of the Beastslayer**
 
-Many tales have been told of heroes triumphing against monstrous foes, and many Space Wolves seek out such prey to prove their might. A number of times equal to the Battle-Brother’s rank, he may re-roll an attack roll made against a target (creature or vehicle) that is Enormous or larger or which has a Toughness Bonus of 10 or higher. This does not have to be a failed attack roll—the Battle-Brother could re-roll a successful roll in the hopes of scoring more Degrees of Success. Fear Not the Beast: To demonstrate that he does not fear such mighty foes, the Battle-Brother must deal the killing blow to at least one enemy that is Enormous or larger or which has a Toughness Bonus of 10 or higher.
+Many tales have been told of heroes triumphing against monstrous foes, and many Space Wolves seek out such prey to prove their might. A number of times equal to the Battle-Brother’s rank, he may re-roll an attack roll made against a target (creature or vehicle) that is Enormous or larger or which has a Toughness Bonus of 10 or higher. This does not have to be a failed attack roll—the Battle-Brother could re-roll a successful roll in the hopes of scoring more Degrees of Success.
+
+Fear Not the Beast: To demonstrate that he does not fear such mighty foes, the Battle-Brother must deal the killing blow to at least one enemy that is Enormous or larger or which has a Toughness Bonus of 10 or higher.
 
 _Source: DW First Founding, p. 65_
 

@@ -3,7 +3,7 @@ title: "Maw-fluke"
 slug: maw-fluke
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -51,7 +51,11 @@ _Source: DH1 Creatures Anathema, p. 61_
 
 ## Description
 
-Maw–flukes are a nasty species of hive vermin whose evolution is likely due to the extremely toxic conditions found in the lowest reaches of any major Imperial hive. Vicious pack hunters, they’ll eat anything they can chew through. Maw–flukes prefer dark, damp, and enclosed environments, making the lowest reaches of hive cities perfect for them. They have often been found swimming in the toxic channels and waterways of hive cities across the Calixis Sector. They frequently hunt in small groups, but their burrows have been known to house upwards of a dozen or more. The Maw–fluke’s body (up to one and a half metres in length) is segmented and has multiple small, articulated legs, allowing it to scale most sloping surfaces and worm its way through tight spaces. If they cannot find a way around an obstruction, they are quite capable of burrowing through rock and even some metal alloys with their shovel–like mandibles and maw full of sharp, grinding teeth. Maw–flukes prefer to hunt through ambush. Packs of the creatures will locate a suitable hiding place (or burrow to create their own) and then wait until prey comes within reach. They prefer to attack their targets with mandibles located on either side of their mouths. Besides the crushing damage, these mandibles are also capable of injecting a powerful paralytic poison. The Maw–flukes then drag their helpless prey back to their burrows to feast undisturbed.
+Maw–flukes are a nasty species of hive vermin whose evolution is likely due to the extremely toxic conditions found in the lowest reaches of any major Imperial hive. Vicious pack hunters, they’ll eat anything they can chew through.
+
+Maw–flukes prefer dark, damp, and enclosed environments, making the lowest reaches of hive cities perfect for them. They have often been found swimming in the toxic channels and waterways of hive cities across the Calixis Sector. They frequently hunt in small groups, but their burrows have been known to house upwards of a dozen or more. The Maw–fluke’s body (up to one and a half metres in length) is segmented and has multiple small, articulated legs, allowing it to scale most sloping surfaces and worm its way through tight spaces. If they cannot find a way around an obstruction, they are quite capable of burrowing through rock and even some metal alloys with their shovel–like mandibles and maw full of sharp, grinding teeth.
+
+Maw–flukes prefer to hunt through ambush. Packs of the creatures will locate a suitable hiding place (or burrow to create their own) and then wait until prey comes within reach. They prefer to attack their targets with mandibles located on either side of their mouths. Besides the crushing damage, these mandibles are also capable of injecting a powerful paralytic poison. The Maw–flukes then drag their helpless prey back to their burrows to feast undisturbed.
 
 ### From the journals of Inquisitor Felroth Gelt: 718.M41
 

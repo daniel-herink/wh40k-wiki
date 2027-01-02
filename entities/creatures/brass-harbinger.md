@@ -3,7 +3,7 @@ title: "Brass Harbinger"
 slug: brass-harbinger
 type: creature
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, daemons-of-khorne, line-bc]
 sources:
@@ -53,6 +53,8 @@ _Source: BC Tome of Blood, p. 47_
 
 ## Description
 
-These unnatural creatures have lived in myth across the Vortex for ages unknown. They seem to be neither man nor Daemon and exist somewhere in between, displaying powers only the Warp could spawn, yet claiming to have lived long lives amongst men, fighting and slaying in the name of Khorne. Known throughout the region under many names—Brazen Heralds, Steel Oracles— Brass Harbingers attach themselves to Khornate champions who are fated to gather many skulls in the Blood God’s name. They move ahead of their masters calling out challenges, listing the great victories the champion has gained, and slaying any who would doubt their master’s authority. A Heretic dedicated to Khorne with an [Infamy](../rules/infamy.md#infamy-bc) of at least 50 may take a Brass Harbinger as a Minion of Chaos.
+These unnatural creatures have lived in myth across the Vortex for ages unknown. They seem to be neither man nor Daemon and exist somewhere in between, displaying powers only the Warp could spawn, yet claiming to have lived long lives amongst men, fighting and slaying in the name of Khorne. Known throughout the region under many names—Brazen Heralds, Steel Oracles— Brass Harbingers attach themselves to Khornate champions who are fated to gather many skulls in the Blood God’s name. They move ahead of their masters calling out challenges, listing the great victories the champion has gained, and slaying any who would doubt their master’s authority.
+
+A Heretic dedicated to Khorne with an [Infamy](../rules/infamy.md#infamy-bc) of at least 50 may take a Brass Harbinger as a Minion of Chaos.
 
 _Source: BC Tome of Blood, p. 47_

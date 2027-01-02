@@ -3,7 +3,7 @@ title: "Standard Regimental Kit (OW)"
 slug: standard-kit
 type: ow-regiment-creation
 created: 2026-12-24
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [ow]
 tags: [regiment-creation, line-ow]
 sources:
@@ -24,11 +24,15 @@ Part of [regiment creation](regiment-creation.md).
 
 –Extract from the Tactica Imperialis
 
-The last major part of creating a regiment is determining its equipment. An Imperial Guard regiment is nothing without the weapons and wargear it wields. A significant portion of a regiment’s standard kit will have already been determined when its regiment type was selected, and this may have been further influenced by other doctrines. It should thus be fairly clear what the bulk of a unit’s equipment will be before reaching this point. All that remains, then, is to add those specific items to a handful of universal items that all Guardsmen are issued, and then choosing a few additional items to further customise them.
+The last major part of creating a regiment is determining its equipment. An Imperial Guard regiment is nothing without the weapons and wargear it wields. A significant portion of a regiment’s standard kit will have already been determined when its regiment type was selected, and this may have been further influenced by other doctrines.
+
+It should thus be fairly clear what the bulk of a unit’s equipment will be before reaching this point. All that remains, then, is to add those specific items to a handful of universal items that all Guardsmen are issued, and then choosing a few additional items to further customise them.
 
 ## Universal Standard Kit
 
-There is a selection of common pieces of equipment that all characters are equipped with in some form or another. While the specific details of such items may vary from world to world, and sometimes even character to character (the rations of an Ogryn are far different in mass to those issued to a normal, human Guardsman, and officers of noble birth may expect fare different from the artificial nutrition blocks fed to the underhive scum they command), their existence is seldom, if ever, in doubt. These items form the core of a character’s initial equipment list, are easy to replace, repair, or otherwise replenish, and are universally essential to possess. The universal standard kit items are as follows:
+There is a selection of common pieces of equipment that all characters are equipped with in some form or another. While the specific details of such items may vary from world to world, and sometimes even character to character (the rations of an Ogryn are far different in mass to those issued to a normal, human Guardsman, and officers of noble birth may expect fare different from the artificial nutrition blocks fed to the underhive scum they command), their existence is seldom, if ever, in doubt. These items form the core of a character’s initial equipment list, are easy to replace, repair, or otherwise replenish, and are universally essential to possess.
+
+The universal standard kit items are as follows:
 
 - One uniform
 - One set of poor weather gear
@@ -47,7 +51,13 @@ There is a selection of common pieces of equipment that all characters are equip
 
 ## Equipment from Doctrines
 
-Every Regiment Type Doctrine, and several other Doctrines, provides additional equipment to a regiment, items which are essential to the function of that regiment in its role. These items are typically listed in a fairly broad and generic way, without regard for the specific variations or patterns that may exist. Numerous Regiment Type Doctrines—primarily those for infantry regiments—provide an item listed as a Main Weapon. This replaces any other Main Weapon they may be issued (commonly the standard-issue laspistol listed above), and is intended to be the primary method by which Guardsmen from that regiment deal death to the Emperor’s foes. Similarly, numerous doctrines provide a regiment with armour. In all cases, this replaces the standard flak vest that all Guardsmen are issued with—front-line combat units are invariably issued heavier armour than vehicle crews (who should be protected by their vehicles). Finally, some items are issued on a squad-by-squad basis rather than an individual basis. This is primarily the case for large vehicles, for which multiple Guardsmen are required to operate the vehicle effectively, or when the vehicle is used as transportation for the entire squad. In such cases, a single such item is issued to the squad as a whole.
+Every Regiment Type Doctrine, and several other Doctrines, provides additional equipment to a regiment, items which are essential to the function of that regiment in its role. These items are typically listed in a fairly broad and generic way, without regard for the specific variations or patterns that may exist.
+
+Numerous Regiment Type Doctrines—primarily those for infantry regiments—provide an item listed as a Main Weapon. This replaces any other Main Weapon they may be issued (commonly the standard-issue laspistol listed above), and is intended to be the primary method by which Guardsmen from that regiment deal death to the Emperor’s foes.
+
+Similarly, numerous doctrines provide a regiment with armour. In all cases, this replaces the standard flak vest that all Guardsmen are issued with—front-line combat units are invariably issued heavier armour than vehicle crews (who should be protected by their vehicles).
+
+Finally, some items are issued on a squad-by-squad basis rather than an individual basis. This is primarily the case for large vehicles, for which multiple Guardsmen are required to operate the vehicle effectively, or when the vehicle is used as transportation for the entire squad. In such cases, a single such item is issued to the squad as a whole.
 
 ## Favoured Weapons
 

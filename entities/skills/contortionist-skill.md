@@ -3,7 +3,7 @@ title: "Contortionist"
 slug: contortionist-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -61,7 +61,11 @@ Explorers with the Contortionist Skill can make use of their innate flexibility 
 
 ### Escape Bonds (RT)
 
-The Explorer can make a Contortionist Test to slip free of bonds. This is an Opposed Test, using the character’s Contortionist Skill against his opponent’s Characteristic Test using Intelligence. The quality of the bonds and the time used to employ them will affect the difficulty of the Test. It may be impossible to escape adamantine manacles properly employed by a bounty hunter, but it is far easier to slip out of the crude ropes hastily applied by a feral tribesman—especially after applying grox fat to one’s wrists. Escaping bonds requires one minute, with each Degree of Success reducing this time by 10 seconds.
+The Explorer can make a Contortionist Test to slip free of bonds. This is an Opposed Test, using the character’s Contortionist Skill against his opponent’s Characteristic Test using Intelligence.
+
+The quality of the bonds and the time used to employ them will affect the difficulty of the Test. It may be impossible to escape adamantine manacles properly employed by a bounty hunter, but it is far easier to slip out of the crude ropes hastily applied by a feral tribesman—especially after applying grox fat to one’s wrists.
+
+Escaping bonds requires one minute, with each Degree of Success reducing this time by 10 seconds.
 
 ### Escape Grapple (RT)
 
@@ -81,7 +85,9 @@ Characters with the Contortionist Skill can make use of their innate flexibility
 
 ### Escape Bonds (DW)
 
-The character can make a Contortionist Test to slip free of bonds. This is an Opposed Test, using the character’s Contortionist Skill against his opponent’s Characteristic Test using Intelligence. The quality of the bonds and the time used to employ them affects the difficulty of the test. It may be impossible to escape adamantine manacles properly employed by a bounty hunter, but far easier to slip out of the crude ropes hastily applied by a feral tribesman—especially after applying grox fat to one’s wrists. Escaping bonds requires 1 minute, with each Degree of Success reducing this time by 10 seconds.
+The character can make a Contortionist Test to slip free of bonds. This is an Opposed Test, using the character’s Contortionist Skill against his opponent’s Characteristic Test using Intelligence.
+
+The quality of the bonds and the time used to employ them affects the difficulty of the test. It may be impossible to escape adamantine manacles properly employed by a bounty hunter, but far easier to slip out of the crude ropes hastily applied by a feral tribesman—especially after applying grox fat to one’s wrists. Escaping bonds requires 1 minute, with each Degree of Success reducing this time by 10 seconds.
 
 ### Escape Grapple (DW)
 

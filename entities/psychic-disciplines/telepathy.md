@@ -3,7 +3,7 @@ title: "Telepathy"
 slug: telepathy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -135,7 +135,13 @@ _Source: DH1 Core Rulebook, p. 180_
 
 #### Astropathic Relays
 
-Astropathic relays are techno-arcane installations found both aboard major star vessels and in spires and facilities on important worlds designed to boost an astropath’s gifts. Sending and receiving from a relay provides an astropath with the following benefits. Astropathic Choir: For each astropath in the choir assisting the sending astropath, the sending astropath’s Psy Rating for transmission is boosted by +1 to a maximum of +5. However, weaker astropaths are at risk of burn out. If a signal is sent at the Push Psychic Strength, the astropath suffers a +20 on any rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md) charts. Dispersal Scoop: +10 to [Psyniscience](../skills/psyniscience-skill.md) tests to detect astral signals. Hexagrammatic Warding: All rolls on the Psychic Phenomena and Perils of the Warp Charts are at –10. The following table displays the base time for an astrotelepathic message to reach its destination, the distance that such a message travels, the required Psy Rating one needs to send it, and the [Focus Power Test](../psychic-rules/using-psychic-powers.md) difficulty for doing so.
+Astropathic relays are techno-arcane installations found both aboard major star vessels and in spires and facilities on important worlds designed to boost an astropath’s gifts. Sending and receiving from a relay provides an astropath with the following benefits.
+
+Astropathic Choir: For each astropath in the choir assisting the sending astropath, the sending astropath’s Psy Rating for transmission is boosted by +1 to a maximum of +5. However, weaker astropaths are at risk of burn out. If a signal is sent at the Push Psychic Strength, the astropath suffers a +20 on any rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md) charts.
+
+Dispersal Scoop: +10 to [Psyniscience](../skills/psyniscience-skill.md) tests to detect astral signals.
+
+Hexagrammatic Warding: All rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md) Charts are at –10. The following table displays the base time for an astrotelepathic message to reach its destination, the distance that such a message travels, the required Psy Rating one needs to send it, and the [Focus Power Test](../psychic-rules/using-psychic-powers.md) difficulty for doing so.
 
 **Table 6–5: Astrotelepathic Signals**
 
@@ -205,13 +211,17 @@ For a psyker, the mind is a powerful tool, a device to be feared and respected. 
 
 _Source: BC Core Rulebook, p. 213_
 
-Telepaths are able to contact and control the minds of others. From outright mental domination to subtle tricks of perception, telepaths can mould and shape thoughts with little more than a whim. However, to be able to hear the minds of all those around them, to feel the overflowing emotions of mortal creatures and remain sane requires great discipline, and many telepaths are incapable of completely blocking out the perpetual chatter of other minds. Many telepaths develop a loathing for others as a result, while others lose sight of their own self, overwhelmed by quirks of personality and beliefs that lodge in their minds over many years of telepathic contact. Only a few have the strength of will and certainty of belief to resist such fates. The depth and potency of a telepath’s powers are determined by his Psy Rating. At Psy Rating 1-2, the psyker can only send and receive messages equivalent to verbal communication. At Psy Rating 3-4, the psyker can send and receive visual communications as well, though these are only in black and white, and will often have a dreamlike quality or otherwise be somewhat indistinct. At Psy Rating 5-6, any images will be crisp, clear, in colour and accompanied by other sensory input—sound, taste, etc.—as appropriate. At Psy Rating 7 or higher, the psyker sends so powerfully that any communication at higher than the Fettered power level comes across as “shouting” unless used carefully.
+Telepaths are able to contact and control the minds of others. From outright mental domination to subtle tricks of perception, telepaths can mould and shape thoughts with little more than a whim. However, to be able to hear the minds of all those around them, to feel the overflowing emotions of mortal creatures and remain sane requires great discipline, and many telepaths are incapable of completely blocking out the perpetual chatter of other minds. Many telepaths develop a loathing for others as a result, while others lose sight of their own self, overwhelmed by quirks of personality and beliefs that lodge in their minds over many years of telepathic contact. Only a few have the strength of will and certainty of belief to resist such fates.
+
+The depth and potency of a telepath’s powers are determined by his Psy Rating. At Psy Rating 1-2, the psyker can only send and receive messages equivalent to verbal communication. At Psy Rating 3-4, the psyker can send and receive visual communications as well, though these are only in black and white, and will often have a dreamlike quality or otherwise be somewhat indistinct. At Psy Rating 5-6, any images will be crisp, clear, in colour and accompanied by other sensory input—sound, taste, etc.—as appropriate. At Psy Rating 7 or higher, the psyker sends so powerfully that any communication at higher than the Fettered power level comes across as “shouting” unless used carefully.
 
 _Source: BC Core Rulebook, p. 224_
 
 ### OW Core Rulebook
 
-Telepathy is one of the most important psychic disciplines in the Imperium. It allows millions upon millions of worlds to stay connected. In addition to their unparalleled powers of communication, telepaths posses the capability to manipulate the minds of others. They can tear away the sanity of their target, mould their thoughts like clay and bend their will. Example Minor Manifestations: Gain fleeting glimpses into a nearby character’s thoughts. Cause a nearby character to hear whispering voices.
+Telepathy is one of the most important psychic disciplines in the Imperium. It allows millions upon millions of worlds to stay connected. In addition to their unparalleled powers of communication, telepaths posses the capability to manipulate the minds of others. They can tear away the sanity of their target, mould their thoughts like clay and bend their will.
+
+Example Minor Manifestations: Gain fleeting glimpses into a nearby character’s thoughts. Cause a nearby character to hear whispering voices.
 
 _Source: OW Core Rulebook, p. 238_
 

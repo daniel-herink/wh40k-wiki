@@ -3,7 +3,7 @@ title: "Urvogel"
 slug: urvogel
 type: creature
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [creature, beasts-and-monsters, line-dh1]
 sources:
@@ -47,6 +47,8 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19_
 
 ## Description
 
-If the Game Master feels that the simple act of clambering along the underside of the dispensorway over a thousand metre abyss isn’t challenging enough for his players, he can increase the difficulty by having a flock of these aggressive flying predators attack the Acolytes. Urvogel are long, lithesome creatures about the size of a man, covered in iridescent scales, with tufts of primitive, quill-like feathers sprouting from their heads and the trailing edges of their wings. Reptilian in nature, their broad, leathery wings are tipped with razor sharp claws and their wide poisonous maw is full of jagged teeth. Aggressively territorial, Urvogel will attack anything that they believe is a threat or that enters their domain; this includes any hapless Acolytes that happen to be climbing through their aerie. When attacking, an Urvogel dives at the nearest target and attempts to envelop the victim in its wings. Once the target is entangled, the creature will bite its victim, causing a gaping, gruesome wound that allows the Urvogel’s poisonous saliva to enter the victim’s bloodstream. There should be two Urvogel for each Acolyte, plus one for each NPC the Acolyte’s bring with them. These beasts can also be used should the ground battle move too slowly, diving in to feast on the bodies littering the area and harassing those still alive.
+If the Game Master feels that the simple act of clambering along the underside of the dispensorway over a thousand metre abyss isn’t challenging enough for his players, he can increase the difficulty by having a flock of these aggressive flying predators attack the Acolytes. Urvogel are long, lithesome creatures about the size of a man, covered in iridescent scales, with tufts of primitive, quill-like feathers sprouting from their heads and the trailing edges of their wings. Reptilian in nature, their broad, leathery wings are tipped with razor sharp claws and their wide poisonous maw is full of jagged teeth.
+
+Aggressively territorial, Urvogel will attack anything that they believe is a threat or that enters their domain; this includes any hapless Acolytes that happen to be climbing through their aerie. When attacking, an Urvogel dives at the nearest target and attempts to envelop the victim in its wings. Once the target is entangled, the creature will bite its victim, causing a gaping, gruesome wound that allows the Urvogel’s poisonous saliva to enter the victim’s bloodstream. There should be two Urvogel for each Acolyte, plus one for each NPC the Acolyte’s bring with them. These beasts can also be used should the ground battle move too slowly, diving in to feast on the bodies littering the area and harassing those still alive.
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19_

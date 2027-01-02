@@ -3,7 +3,7 @@ title: "Hullghast"
 slug: hullghast
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, dw]
 tags: [creature, mutants, line-dh1, line-dw]
 sources:
@@ -64,7 +64,13 @@ _Source: DH1 Creatures Anathema, p. 10_
 
 ### Description
 
-Deep in the forgotten reaches of voidship holds, scattered in countless Space Hulks drifting through space, and hidden away even in such innocuous vessels as bulk refinery and pilgrim ships lurk two breeds of highly dangerous mutants— the Ghilliam and, their more dangerous brethren, the Hullghasts. These mutants have become inured to the worst of the polluted and irradiated voidship decks and are able to thrive there, albeit with a loss of any remaining humanity. Some Hullghast corpses have been recovered (usually from lifeless derelict vessels), and there is a clear indication that Hullghasts share an origin with the far more common Ghilliam and are a more mutated version of that wretched creature. Hullghast bodies are twisted in the extreme, with hairless leathery skin and vicious talon-like claws. Their oversized mouths are filled with layers of huge teeth, ready to rend flesh from bone. Pustules of flesh erupt in tusks and horns, covering their bodies with natural weaponry. While the more humanoid Ghilliam look like sickly and crazed men, Hullghasts appear more akin to daemons or the stuff of nightmares. Also, unlike the wretched Ghilliam who exist primarily as furtive scavengers, Hullghasts are more aggressive and dangerous. Where the Ghilliam generally form groups to overwhelm their prey, lone Hullghasts openly attack any crewmen who dare venture too deep below decks. Often times, they also prey on Ghilliam who drift too far from their squalid hovels, though the cleaner meat of unmutated humans seems preferred. For those travelling through the void, these horrific mutants present a danger within that matches the dangers without, as terrifying as the warp entities held back only by the ship’s Gellar Field. Just as travellers’ souls would be devoured should the field collapse and fail, so their bodies would be ripped apart as food if these terrors of the Black Holds are unleashed.
+Deep in the forgotten reaches of voidship holds, scattered in countless Space Hulks drifting through space, and hidden away even in such innocuous vessels as bulk refinery and pilgrim ships lurk two breeds of highly dangerous mutants— the Ghilliam and, their more dangerous brethren, the Hullghasts. These mutants have become inured to the worst of the polluted and irradiated voidship decks and are able to thrive there, albeit with a loss of any remaining humanity.
+
+Some Hullghast corpses have been recovered (usually from lifeless derelict vessels), and there is a clear indication that Hullghasts share an origin with the far more common Ghilliam and are a more mutated version of that wretched creature. Hullghast bodies are twisted in the extreme, with hairless leathery skin and vicious talon-like claws. Their oversized mouths are filled with layers of huge teeth, ready to rend flesh from bone. Pustules of flesh erupt in tusks and horns, covering their bodies with natural weaponry. While the more humanoid Ghilliam look like sickly and crazed men, Hullghasts appear more akin to daemons or the stuff of nightmares.
+
+Also, unlike the wretched Ghilliam who exist primarily as furtive scavengers, Hullghasts are more aggressive and dangerous. Where the Ghilliam generally form groups to overwhelm their prey, lone Hullghasts openly attack any crewmen who dare venture too deep below decks. Often times, they also prey on Ghilliam who drift too far from their squalid hovels, though the cleaner meat of unmutated humans seems preferred.
+
+For those travelling through the void, these horrific mutants present a danger within that matches the dangers without, as terrifying as the warp entities held back only by the ship’s Gellar Field. Just as travellers’ souls would be devoured should the field collapse and fail, so their bodies would be ripped apart as food if these terrors of the Black Holds are unleashed.
 
 Definition: Humanoid Mutant Extremis, Carnivore/Necrovore, Hereticus Minoris. Explication: A stable mutation allowing the already wretched Ghilliam and other bilge scum to flourish in their diseased and foul pits. Ferocious and aggressive, they are to be destroyed wherever possible.
 

@@ -3,7 +3,7 @@ title: "Anguish"
 slug: anguish
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -29,7 +29,9 @@ _Source: DH1 The Radical's Handbook, p. 181_
 
 ## Special rules
 
-Anguish contains a Greater Daemonic Entity (WP 71) with the Sharp As Sin, Void Chill, and Rend Reality (see below) attributes. Rend Reality: The wielder of Anguish may be used by its wielder to cut a portal in reality. Attempting this is a Full Action and reproduces the effects of the Sorcery Power Create Door (see page 170) except that it requires no Focus Power roll and uses the Greater Daemonic Entity’s Willpower rather than the caster’s Intelligence to successfully open the door to the correct location.
+Anguish contains a Greater Daemonic Entity (WP 71) with the Sharp As Sin, Void Chill, and Rend Reality (see below) attributes.
+
+Rend Reality: The wielder of Anguish may be used by its wielder to cut a portal in reality. Attempting this is a Full Action and reproduces the effects of the Sorcery Power Create Door (see page 170) except that it requires no Focus Power roll and uses the Greater Daemonic Entity’s Willpower rather than the caster’s Intelligence to successfully open the door to the correct location.
 
 _Source: DH1 The Radical's Handbook, p. 181_
 

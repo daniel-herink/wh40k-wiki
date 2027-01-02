@@ -3,7 +3,7 @@ title: "Repulsive-class Grand Cruiser"
 slug: repulsive-class-grand-cruiser
 type: starship-hull
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship-hull, grand-cruiser, line-rt]
 sources:
@@ -36,6 +36,10 @@ sources:
 
 ## Description
 
-In the superstitious and hidebound realm of Imperial starship construction, entire classes of vessel can come to be regarded as cursed since the design stage. Spacefarers mutter that these ships are star-crossed, prone to dragging entire crews with them into the warp at a moment’s notice, there to leave them starving or bedevilled, until the ship re-emerges in the eye of terror, ready to serve the twisted lords of Chaos. This dark reputation has followed the grand cruisers of the Repulsive-class since their inception in the Imperium’s early days. A disturbingly large number of the Repulsives (their original names long-lost to antiquity) have turned traitor or been captured into the arch-enemy’s service since the class became operational—so many that some have forgotten the ships were originally constructed in the Emperor’s service. This is a tragedy indeed for the Imperium, for these are graceful and powerful spacecraft, with a radically different weapons fit from all other grand cruisers, fully realising the ancient doctrine of a fast and manoeuvrable heavy warship. Their design cannot be duplicated, as the secrets of constructing powerful enough plasma drives has since been lost. Only a handful of these ship hulls remain uncorrupted, and these are either mothballed, sealed, and guarded in the Reserve Fleets of the various Segmentum Fortresses, or under the command of certain Rogue Traders.
+In the superstitious and hidebound realm of Imperial starship construction, entire classes of vessel can come to be regarded as cursed since the design stage. Spacefarers mutter that these ships are star-crossed, prone to dragging entire crews with them into the warp at a moment’s notice, there to leave them starving or bedevilled, until the ship re-emerges in the eye of terror, ready to serve the twisted lords of Chaos.
+
+This dark reputation has followed the grand cruisers of the Repulsive-class since their inception in the Imperium’s early days. A disturbingly large number of the Repulsives (their original names long-lost to antiquity) have turned traitor or been captured into the arch-enemy’s service since the class became operational—so many that some have forgotten the ships were originally constructed in the Emperor’s service.
+
+This is a tragedy indeed for the Imperium, for these are graceful and powerful spacecraft, with a radically different weapons fit from all other grand cruisers, fully realising the ancient doctrine of a fast and manoeuvrable heavy warship. Their design cannot be duplicated, as the secrets of constructing powerful enough plasma drives has since been lost. Only a handful of these ship hulls remain uncorrupted, and these are either mothballed, sealed, and guarded in the Reserve Fleets of the various Segmentum Fortresses, or under the command of certain Rogue Traders.
 
 _Source: RT Battlefleet Koronus, p. 21–22_

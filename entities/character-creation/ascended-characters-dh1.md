@@ -3,7 +3,7 @@ title: "Ascended Characters (DH1)"
 slug: ascended-characters-dh1
 type: rules
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dh1]
 tags: [rules, line-dh1]
 sources:
@@ -40,7 +40,11 @@ Also known as a Trusted Acolyte, the term “Throne Agent” is used throughout 
 
 A Characteristic Advance is an increase to a character’s raw abilities. When a character gains a Characteristic Advance, he adds +5 to the Characteristic on the character sheet. In Dark Heresy, Characteristic Advancements are divided into four progression levels: Simple, Intermediate, Trained, and Expert.
 
-**Ascension introduces two additional levels:** Heroic and Master. As a character improves his characteristics, he must advance through each of the progression levels in turn, starting at Simple. Once the character has attained the Expert level, he may then increase his characteristic to the Heroic level, and once there, he can further improve to the Master level. In order to take the Heroic and Master level Characteristic Advances, a character must have already moved into one of the Ascended Careers in this book. The cost for these increases for each Ascended Career is listed in the relevant Ascended Career section in a table that looks like this:
+**Ascension introduces two additional levels:** Heroic and Master.
+
+As a character improves his characteristics, he must advance through each of the progression levels in turn, starting at Simple. Once the character has attained the Expert level, he may then increase his characteristic to the Heroic level, and once there, he can further improve to the Master level. In order to take the Heroic and Master level Characteristic Advances, a character must have already moved into one of the Ascended Careers in this book.
+
+The cost for these increases for each Ascended Career is listed in the relevant Ascended Career section in a table that looks like this:
 
 **Vindicare Assassin Characteristic Advance Scheme**
 
@@ -48,7 +52,9 @@ A Characteristic Advance is an increase to a character’s raw abilities. When a
 |---|---|---|
 | Weapon Skill | 1,500 | 2,000 |
 
-As you can see, the Heroic level +5 increase to a Vindicare Assassin’s Weapon Skill costs 1,500 xp. The next +5 (at the Master level) costs 2,000 xp. The costs for Characteristic Advances are cumulative. Therefore, you could not simply pay 2,000 xp for a +10 increase. Rather, you would pay 1,500 xp for the Heroic Advance and then pay 2,000 xp for the Master Advance.
+As you can see, the Heroic level +5 increase to a Vindicare Assassin’s Weapon Skill costs 1,500 xp. The next +5 (at the Master level) costs 2,000 xp.
+
+The costs for Characteristic Advances are cumulative. Therefore, you could not simply pay 2,000 xp for a +10 increase. Rather, you would pay 1,500 xp for the Heroic Advance and then pay 2,000 xp for the Master Advance.
 
 **Example:** Ross wants to increase the Weapon Skill of his character, who has the Vindicare Assassin Ascended Career. The character’s current Weapon Skill is 45, and it costs 1,500 xp to buy the Heroic Weapon Skill Advance. Ross spends 1,500 xp and increases the character’s Weapon Skill to 50. Ross wants to raise his character’s Weapon Skill even higher. Therefore, he spends another 2,000 xp (the cost of the Master Advance) to increase the Vindicare Assassin’s Weapon Skill by another +5. In the end, Ross’s Vindicare Assassin has increased his Weapon Skill to 55 (45 + 5 + 5=55) and has spent 3,500 xp to do so (1,500 + 2,000 = 3,500).
 
@@ -60,11 +66,19 @@ A negative value advance is an advance that imposes a negative or inhibiting eff
 
 ### Expanded Ranks and Experience Scale (DH1)
 
-A character’s Rank is a general measure of his experience and capabilities. It represents the progression of a character’s abilities as he grows in power and status. Rank is determined by the total amount of Experience Points that the character has spent. Each Rank has a corresponding Advancement Scheme that contains a combination of Skills, Talents, and other bonuses that the character may purchase with xp. A character may buy Advances from any Rank Advancement Scheme he currently holds or has previously earned. As the character climbs in Rank, he gains access to more and more Advancement Schemes, and therefore gains more options for the player to customise. Ranks are initially easy. However, gaining new Ranks becomes progressively harder throughout the life of a character. Reaching the rarefied heights of power in the Imperium is a long and difficult climb, but the rewards are well worth the effort!
+A character’s Rank is a general measure of his experience and capabilities. It represents the progression of a character’s abilities as he grows in power and status. Rank is determined by the total amount of Experience Points that the character has spent. Each Rank has a corresponding Advancement Scheme that contains a combination of Skills, Talents, and other bonuses that the character may purchase with xp.
+
+A character may buy Advances from any Rank Advancement Scheme he currently holds or has previously earned. As the character climbs in Rank, he gains access to more and more Advancement Schemes, and therefore gains more options for the player to customise.
+
+Ranks are initially easy. However, gaining new Ranks becomes progressively harder throughout the life of a character. Reaching the rarefied heights of power in the Imperium is a long and difficult climb, but the rewards are well worth the effort!
 
 #### Adjusting the Ranks for Dark Heresy Campaigns (DH1)
 
-The Expanded Rank Table in this Chapter presents a slightly altered rank structure from the one presented in the Dark Heresy Rulebook. This is an intentional change in order to make a character’s Rank progression more balanced and smooth. If you want to use this Rank structure with an existing Dark Heresy character (or adopt it for your campaign), note that the largest change occurs at Rank 6 and continues with some smaller adjustments thereafter. Most Dark Heresy characters do not experience any changes, and at worst, some characters gain some of the higher Ranks earlier than they did before. The Expanded Rank Table presented here also brings the Rank structures in Dark Heresy and Rogue Trader closer together and integrates the Ranks for future books in the Warhammer 40,000 Roleplay line.
+The Expanded Rank Table in this Chapter presents a slightly altered rank structure from the one presented in the Dark Heresy Rulebook. This is an intentional change in order to make a character’s Rank progression more balanced and smooth.
+
+If you want to use this Rank structure with an existing Dark Heresy character (or adopt it for your campaign), note that the largest change occurs at Rank 6 and continues with some smaller adjustments thereafter. Most Dark Heresy characters do not experience any changes, and at worst, some characters gain some of the higher Ranks earlier than they did before.
+
+The Expanded Rank Table presented here also brings the Rank structures in Dark Heresy and Rogue Trader closer together and integrates the Ranks for future books in the Warhammer 40,000 Roleplay line.
 
 **Table 1–1: Expanded Rank Advance Table**
 
@@ -89,17 +103,25 @@ The Expanded Rank Table in this Chapter presents a slightly altered rank structu
 
 #### Gaining Ranks (DH1)
 
-Characters automatically gain Ranks by spending xp. Once a character’s total amount of spent xp reaches the necessary number, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken. All of the Careers in Ascension require the same amount of spent xp in order to increase in Rank. The spent xp needed to advance in Rank is listed on the table above. Most characters in Ascension begin at Rank 9, having spent 13,000 Experience Points. Existing Dark Heresy characters who are moving into an Ascended Career may begin with a higher amount (however, most existing Dark Heresy characters entering an Ascended Career begin at Rank 9).
+Characters automatically gain Ranks by spending xp. Once a character’s total amount of spent xp reaches the necessary number, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken.
+
+All of the Careers in Ascension require the same amount of spent xp in order to increase in Rank. The spent xp needed to advance in Rank is listed on the table above.
+
+Most characters in Ascension begin at Rank 9, having spent 13,000 Experience Points. Existing Dark Heresy characters who are moving into an Ascended Career may begin with a higher amount (however, most existing Dark Heresy characters entering an Ascended Career begin at Rank 9).
 
 **Example:** Ross’s Vindicare Assassin has spent a total of 38,000 xp on various Advances. In the course of the game, Ross earns an additional 2,000 xp, which he decides to spend upon a Characteristic Advance. He receives permission from the GM to take the Advance, then adjusts his unspent xp total by 2,000 to reflect the change. He notes down the Advance on his character sheet and alters his Characteristic Profile to account for the Advance he took. Finally, he adds the 2,000 xp to his current total of spent xp. Ross’s character has now spent 40,000 xp (38,000 + 2,000=40,000). When he consults the Rank table on this page, he sees he has enough spent xp to earn Rank 15. He removes his old Rank (14) and notes that his Vindicare Assassin is now Rank 15 upon his character sheet.
 
 ### Destiny Awaits: Fate Points for Ascended Characters (DH1)
 
-Since the first day he realised he was entering the God-Emperor’s service, the Throne Agent knew he was bound for a greater destiny. Fate had elevated him above the huddled trillions, the terrified masses that inhabit the Imperium. He had been given a purpose, and as his fellow Acolytes bled, died, or were found wanting in their duties, the Throne Agent stayed true to that belief. Now, he has taken a great step in the service of the Inquisition. No longer a single, faceless Acolyte amongst an Inquisitor’s web of servants and contacts, he is now an Agent of the Throne. Surely, the destiny that awaits him is close at hand.
+Since the first day he realised he was entering the God-Emperor’s service, the Throne Agent knew he was bound for a greater destiny. Fate had elevated him above the huddled trillions, the terrified masses that inhabit the Imperium. He had been given a purpose, and as his fellow Acolytes bled, died, or were found wanting in their duties, the Throne Agent stayed true to that belief.
+
+Now, he has taken a great step in the service of the Inquisition. No longer a single, faceless Acolyte amongst an Inquisitor’s web of servants and contacts, he is now an Agent of the Throne. Surely, the destiny that awaits him is close at hand.
 
 ### The Gift of Fate (DH1)
 
-A Throne Agent has survived and perhaps even prospered throughout a long and dangerous career as an Acolyte. This is at least in part due to the power of Fate he is able to manipulate to his own ends. Now that he is either a trusted agent of the Inquisition—or even a full-blown Inquisitor— Fate continues to play an ever-more active role in his life and career. After all, why would he have survived this long, if not for some purpose? Upon entering his Rank 9 Career, each Throne Agent receives a number of additional, permanent [Fate Points](../rules/fate-points.md#using-fate-points-dh1). The number of Fate Points each Throne Agent gains is linked to how many Fate Points he has remaining after a dangerous life hunting down heretics, daemons, and aliens. Each Throne Agent should consult Table 1–2: Additional Fate Points to see how many Fate Points he receives. Remember, however, that more than anything else, Fate is fickle. Those who have taken more risks and nearly suffered death more often may find Fate favours them more than those who have played it safe during their lives.
+A Throne Agent has survived and perhaps even prospered throughout a long and dangerous career as an Acolyte. This is at least in part due to the power of Fate he is able to manipulate to his own ends. Now that he is either a trusted agent of the Inquisition—or even a full-blown Inquisitor— Fate continues to play an ever-more active role in his life and career. After all, why would he have survived this long, if not for some purpose?
+
+Upon entering his Rank 9 Career, each Throne Agent receives a number of additional, permanent [Fate Points](../rules/fate-points.md#using-fate-points-dh1). The number of Fate Points each Throne Agent gains is linked to how many Fate Points he has remaining after a dangerous life hunting down heretics, daemons, and aliens. Each Throne Agent should consult Table 1–2: Additional Fate Points to see how many Fate Points he receives. Remember, however, that more than anything else, Fate is fickle. Those who have taken more risks and nearly suffered death more often may find Fate favours them more than those who have played it safe during their lives.
 
 **Table 1–2: Additional Fate Points**
 
@@ -112,11 +134,17 @@ A Throne Agent has survived and perhaps even prospered throughout a long and dan
 
 #### Controlling Your Destiny: Maximum Fate (Optional Rule) (DH1)
 
-Fate is a vital characteristic for both Acolytes and Agents and greatly increases their chances for survival in a deadly and uncaring universe where a stray bolt shell or vengeful chain blade can swiftly end their existence in a shower of blood and gore. For this reason, having at least a few Fate Points is important—however, the GM should be careful not to allow PCs to amass too many; five or more Fate Points can lead to situations where PCs become blasé about situations in which their character might be killed, knowing that they have numerous ‘lives’ up their sleeve. The GM should also be aware of the increased combat potency which a large store of Fate Points grants a character, providing them bonuses to tests, re-rolls, and instant healing. Finally, Fate Points are special and should feel that way. If a character only has 1 or 2 Fate Points remaining, the player is going to carefully consider how and when he spends them. For these reasons, it is recommended that GMs limit a character’s Fate Points to a maximum of five. This is, however, only a guideline, and the GM can allow his players greater Fate Point totals if he feels it suits the style of his campaign. The GM should also take note of the Favoured by Fate Talent on page 121.
+Fate is a vital characteristic for both Acolytes and Agents and greatly increases their chances for survival in a deadly and uncaring universe where a stray bolt shell or vengeful chain blade can swiftly end their existence in a shower of blood and gore. For this reason, having at least a few Fate Points is important—however, the GM should be careful not to allow PCs to amass too many; five or more Fate Points can lead to situations where PCs become blasé about situations in which their character might be killed, knowing that they have numerous ‘lives’ up their sleeve. The GM should also be aware of the increased combat potency which a large store of Fate Points grants a character, providing them bonuses to tests, re-rolls, and instant healing. Finally, Fate Points are special and should feel that way. If a character only has 1 or 2 Fate Points remaining, the player is going to carefully consider how and when he spends them.
+
+For these reasons, it is recommended that GMs limit a character’s Fate Points to a maximum of five. This is, however, only a guideline, and the GM can allow his players greater Fate Point totals if he feels it suits the style of his campaign. The GM should also take note of the Favoured by Fate Talent on page 121.
 
 ### Spending Fate Points (DH1)
 
-Over his career, a Throne Agent has learned what risks he can take and just how far he can push his luck. As he enters the next phase of service to the Inquisition, he finds that his luck stretches further and fortune smiles on him more frequently. Or perhaps, it only seems that way. After all, a Throne Agent has survived where so many of his fellows have died. Fate Points are still used following the same mechanics laid out in the Dark Heresy Rulebook, and all the options presented there are still valid. Each player has a pool of Fate Points equal to their number of Fate Points that they may spend each session. Once spent, a Fate Point may not be spent again until it is ‘restored’ at the beginning of the next gaming session, but spending a Fate Point does not remove it permanently. However, instead of spending Fate Points to perform the actions listed in Dark Heresy, a Throne Agent may now also spend one Fate Point to do one of the following:
+Over his career, a Throne Agent has learned what risks he can take and just how far he can push his luck. As he enters the next phase of service to the Inquisition, he finds that his luck stretches further and fortune smiles on him more frequently. Or perhaps, it only seems that way. After all, a Throne Agent has survived where so many of his fellows have died.
+
+Fate Points are still used following the same mechanics laid out in the Dark Heresy Rulebook, and all the options presented there are still valid. Each player has a pool of Fate Points equal to their number of Fate Points that they may spend each session. Once spent, a Fate Point may not be spent again until it is ‘restored’ at the beginning of the next gaming session, but spending a Fate Point does not remove it permanently.
+
+However, instead of spending Fate Points to perform the actions listed in Dark Heresy, a Throne Agent may now also spend one Fate Point to do one of the following:
 
 - Re-roll any test, whether or not the test failed or succeeded. This is done after dice are rolled. The results of the second roll are final—an additional Fate Point cannot be spent to re-roll again.
 - After inflicting Damage on a target, re-roll all dice used to determine that amount of damage. The results of the second roll are final—an additional Fate Point cannot be spent to re-roll again.
@@ -139,7 +167,9 @@ When a Throne Agent burns a Fate Point to avoid death, he has two options he may
 
 #### Only Human: Maximum Wounds (Optional Rule) (DH1)
 
-By the time an Acolyte reaches the point where he is ready to ascend, he has probably accrued a significant number of additional wounds purchased through advancements from his existing career path. For most of the career paths, this total is probably going to be less than 25, though some (such as Guardsmen) could have more. While there is no absolute limit on the number of wounds a character may have, it is recommended that the GM not let characters have more than 25 wounds. After all, as powerful as Acolytes become, they are still (for the most part) human and limited to the frailties of their bodies. If the GM does wish to allow a character to exceed 25 wounds, he should, with the player, consider the reasons behind his level of extreme robustness. Excessive wounds should always come with a price, however, be it the inhuman mechanical monster a Tech-Priest might become or the augmented mountain of meat a gene-engineered Guardsman might evolve into.
+By the time an Acolyte reaches the point where he is ready to ascend, he has probably accrued a significant number of additional wounds purchased through advancements from his existing career path. For most of the career paths, this total is probably going to be less than 25, though some (such as Guardsmen) could have more.
+
+While there is no absolute limit on the number of wounds a character may have, it is recommended that the GM not let characters have more than 25 wounds. After all, as powerful as Acolytes become, they are still (for the most part) human and limited to the frailties of their bodies. If the GM does wish to allow a character to exceed 25 wounds, he should, with the player, consider the reasons behind his level of extreme robustness. Excessive wounds should always come with a price, however, be it the inhuman mechanical monster a Tech-Priest might become or the augmented mountain of meat a gene-engineered Guardsman might evolve into.
 
 #### Mind and Soul: Dealing with Insanity and Corruption (DH1)
 
@@ -175,7 +205,9 @@ In Ascension, characters face greater challenges and possess greater resources t
 
 ### Pocket Money and Monthly Incomes (DH1)
 
-If a group does not want to use the Influence Rules presented here to obtain items, and prefers to determine their purchasing ability based on the Dark Heresy income system, each Throne Agent should receive a monthly income of 1,000 Thrones multiplied by their character rank. This means a rank nine character (the starting rank in Ascension) receives 9,000 Thrones every month. Alternatively, a Throne Agent may need to obtain spending money in the course of an undercover investigation to facilitate expenses or maintain a fictional cover. The Calixian Conclave does provide its members with certain blind accounts from which they may withdraw funds to facilitate their operations. Accessing an account requires a Routine (+20) Influence Test with no other modifiers, and provides the Throne Agent with 500 Thrones. For every additional 500 desired, the Test becomes one degree more difficult. Unless the GM rules otherwise, accessing these accounts should only take place at the beginning of the mission.
+If a group does not want to use the Influence Rules presented here to obtain items, and prefers to determine their purchasing ability based on the Dark Heresy income system, each Throne Agent should receive a monthly income of 1,000 Thrones multiplied by their character rank. This means a rank nine character (the starting rank in Ascension) receives 9,000 Thrones every month.
+
+Alternatively, a Throne Agent may need to obtain spending money in the course of an undercover investigation to facilitate expenses or maintain a fictional cover. The Calixian Conclave does provide its members with certain blind accounts from which they may withdraw funds to facilitate their operations. Accessing an account requires a Routine (+20) Influence Test with no other modifiers, and provides the Throne Agent with 500 Thrones. For every additional 500 desired, the Test becomes one degree more difficult. Unless the GM rules otherwise, accessing these accounts should only take place at the beginning of the mission.
 
 ### Forming a Team of Agents (DH1)
 
@@ -183,43 +215,85 @@ The nature of a Throne Agent is complex, but at its core, it revolves around the
 
 #### Strength in Diversity (DH1)
 
-Ascension opens many new doors for Dark Heresy characters, and offers a multitude of ways to take characters in new directions. In some ways, taking a group of Acolytes and ascending them to Throne Agents is like starting anew with a shared purpose. This is a great opportunity for the GM and the players to take a fresh look at their characters and talk things over collectively to round out the group’s strengths and weaknesses. For example, this would be a good time to note that Fellowship may become much more important to many groups! At this stage, many groups benefit from asking and answering the question, “What kind of Dark Heresy game are we most interested in playing?” Groups that value investigation, for example, could take this chance to bulk out some investigation-oriented Skills and Characteristics, whilst another group that has had difficulty in combat might instead seek more militant Talents to become more effective when fighting the Imperium’s many foes. Just as each Acolyte in Dark Heresy has his niche, so do the Ascended Careers. Each have their own speciality and expertise. This Chapter presents a number of options for a group of Dark Heresy characters to realise their full potential and undergo ascension.
+Ascension opens many new doors for Dark Heresy characters, and offers a multitude of ways to take characters in new directions. In some ways, taking a group of Acolytes and ascending them to Throne Agents is like starting anew with a shared purpose. This is a great opportunity for the GM and the players to take a fresh look at their characters and talk things over collectively to round out the group’s strengths and weaknesses. For example, this would be a good time to note that Fellowship may become much more important to many groups!
+
+At this stage, many groups benefit from asking and answering the question, “What kind of Dark Heresy game are we most interested in playing?” Groups that value investigation, for example, could take this chance to bulk out some investigation-oriented Skills and Characteristics, whilst another group that has had difficulty in combat might instead seek more militant Talents to become more effective when fighting the Imperium’s many foes.
+
+Just as each Acolyte in Dark Heresy has his niche, so do the Ascended Careers. Each have their own speciality and expertise. This Chapter presents a number of options for a group of Dark Heresy characters to realise their full potential and undergo ascension.
 
 #### Options for Adepts (DH1)
 
-Adepts are uniquely suited to the acquisition and organisation of knowledge. Service to the Inquisition often involves the manipulation of knowledge, from the presentation of pertinent facts to the (often brutal) suppression of forbidden lore. Many say that “knowledge is power,” and in the Inquisition, that claim is often proven true. For those Adepts who have a great dedication to solving ancient puzzles and accumulating secrets, the Sage Ascended Career is a natural fit. Adepts may also become Inquisitors and Interrogators, turning proclivities for ferreting out facts towards the persecution of the Imperium’s many foes. The learned Ordo Xenos Inquisitor Van Vuygens began in this way, and is still considered a prominent scholar in his field.
+Adepts are uniquely suited to the acquisition and organisation of knowledge. Service to the Inquisition often involves the manipulation of knowledge, from the presentation of pertinent facts to the (often brutal) suppression of forbidden lore. Many say that “knowledge is power,” and in the Inquisition, that claim is often proven true.
+
+For those Adepts who have a great dedication to solving ancient puzzles and accumulating secrets, the Sage Ascended Career is a natural fit.
+
+Adepts may also become Inquisitors and Interrogators, turning proclivities for ferreting out facts towards the persecution of the Imperium’s many foes. The learned Ordo Xenos Inquisitor Van Vuygens began in this way, and is still considered a prominent scholar in his field.
 
 #### Options for Arbitrators (DH1)
 
-Arbitrators often have a focus and a drive that many other Acolytes lack, and more than a few Inquisitors prefer to rely upon an Arbitrator’s sense of justice and determination when the stakes are high. Often, Arbitrators continue to perform their duty even under the most onerous of circumstances. Reliable and determined Acolytes are often rewarded by Puritan-minded Inquisitors, and the knowledge and skills of a street-wise Arbitrator are never to be discounted lightly. Arbitrators who have given years of diligent service to the Adeptus Arbites are often promoted to the rank of Judge. Many Inquisitors consider the counsel of a learned Judge to be priceless, especially when dealing with the other Adeptus Terra of the Imperium or the lawless depths of an underhive.
+Arbitrators often have a focus and a drive that many other Acolytes lack, and more than a few Inquisitors prefer to rely upon an Arbitrator’s sense of justice and determination when the stakes are high. Often, Arbitrators continue to perform their duty even under the most onerous of circumstances. Reliable and determined Acolytes are often rewarded by Puritan-minded Inquisitors, and the knowledge and skills of a street-wise Arbitrator are never to be discounted lightly.
 
-The discipline of an Arbitrator also suits them well for transitioning into other Ascended Careers focused on combat and protection, such as the Crusader. In addition, some Arbitrators find that their normal duties pale in comparison to hunting down heretics and cleansing a world from a cult’s pernicious influence. Such Arbitrators often leave the Arbites behind to become an Interrogator or even a full Inquisitor—Inquisitor Astrid Skane is a good example of just such a path.
+Arbitrators who have given years of diligent service to the Adeptus Arbites are often promoted to the rank of Judge. Many Inquisitors consider the counsel of a learned Judge to be priceless, especially when dealing with the other Adeptus Terra of the Imperium or the lawless depths of an underhive.
+
+The discipline of an Arbitrator also suits them well for transitioning into other Ascended Careers focused on combat and protection, such as the Crusader.
+
+In addition, some Arbitrators find that their normal duties pale in comparison to hunting down heretics and cleansing a world from a cult’s pernicious influence. Such Arbitrators often leave the Arbites behind to become an Interrogator or even a full Inquisitor—Inquisitor Astrid Skane is a good example of just such a path.
 
 #### Options for Assassins (DH1)
 
-The Inquisition has many places for those who make the dealing of death their vocation. A loyal and faithful Assassin is of great interest to an Inquisitor, for in the byzantine operations of the Holy Ordos, there is always a need for a troublesome obstacle to be removed in a most final fashion. Assassins that focus on delivering death face-to-face in the wild melee of blades and blood often enter the Death Cult Assassin Ascended Career. Others with a talent for slaying a target at range are sometimes given a rare opportunity to be reborn as a Vindicare Assassin. Other Assassins find that their talents lead them in other directions, and a sponsoring Inquisitor can arrange for them to be trained as a Storm Trooper or a Crusader. In some rare cases, an Assassin may ascend to become more than he was, and grow beyond the simple role of a death-dealer into an Interrogator, or even more rarely, an Inquisitor.
+The Inquisition has many places for those who make the dealing of death their vocation. A loyal and faithful Assassin is of great interest to an Inquisitor, for in the byzantine operations of the Holy Ordos, there is always a need for a troublesome obstacle to be removed in a most final fashion.
+
+Assassins that focus on delivering death face-to-face in the wild melee of blades and blood often enter the Death Cult Assassin Ascended Career. Others with a talent for slaying a target at range are sometimes given a rare opportunity to be reborn as a Vindicare Assassin.
+
+Other Assassins find that their talents lead them in other directions, and a sponsoring Inquisitor can arrange for them to be trained as a Storm Trooper or a Crusader.
+
+In some rare cases, an Assassin may ascend to become more than he was, and grow beyond the simple role of a death-dealer into an Interrogator, or even more rarely, an Inquisitor.
 
 #### Options for Clerics (DH1)
 
-Many Inquisitors consider the services of a Cleric to be critical when facing heresy and the daemons of the warp. Proper application of fiery faith can turn the tide of recidivism and make even hardened traitors think twice. Some Inquisitors seek to maintain good ties with the Ecclesiarchy for the purpose of ensuring that the zeal of the Imperial Creed remains a useful tool in their investigations. For those Clerics who serve such an Inquisitor, they find many opportunities for advancement— and not only amongst the ranks of the faithful. Clerics that excel in the service of the Imperial Creed and the Holy Ordos are often raised up to become Hierophants, living examples of the power of faith. Particularly militant-minded Clerics are also often selected for the Crusader Ascended Career. Some Clerics that have a special talent for seeking out and persecuting heretics and unbelievers occasionally join the Holy Ordos themselves as Interrogators, and eventually, Inquisitors. Witch Finder Rykehuss and Inquisitor Al-Subaai are two examples of where the Cleric career may lead whilst in service to the Inquisition.
+Many Inquisitors consider the services of a Cleric to be critical when facing heresy and the daemons of the warp. Proper application of fiery faith can turn the tide of recidivism and make even hardened traitors think twice. Some Inquisitors seek to maintain good ties with the Ecclesiarchy for the purpose of ensuring that the zeal of the Imperial Creed remains a useful tool in their investigations. For those Clerics who serve such an Inquisitor, they find many opportunities for advancement— and not only amongst the ranks of the faithful.
+
+Clerics that excel in the service of the Imperial Creed and the Holy Ordos are often raised up to become Hierophants, living examples of the power of faith.
+
+Particularly militant-minded Clerics are also often selected for the Crusader Ascended Career.
+
+Some Clerics that have a special talent for seeking out and persecuting heretics and unbelievers occasionally join the Holy Ordos themselves as Interrogators, and eventually, Inquisitors. Witch Finder Rykehuss and Inquisitor Al-Subaai are two examples of where the Cleric career may lead whilst in service to the Inquisition.
 
 #### Options for Guardsmen (DH1)
 
-The Imperial Guard encompasses professional soldiers from a numberless amount of cultures, backgrounds, and specialities, containing experts in a bewildering variety of fields. The Inquisition is no stranger to taking advantage of the Imperial Guard’s impressive manpower and versatility, and several Inquisitors regularly place skilled Guardsmen at the core of their retinues. Guardsmen that excel on the field of battle are sometimes hand-picked to join the ranks of the elite Storm Troopers. Other Guardsmen who are no strangers to close-quarters battle may be chosen to achieve the Ascended Career of a Crusader. In some rare cases, the Imperial Guard produces an individual with peerless skills at striking from the shadows as a sniper. The most skilled from amongst these are occasionally taken into the service of the Officio Assassinorum and become Vindicare Assassins. Some Guardsmen show an aptitude for leadership above and beyond taking command of a platoon on the bloody field of battle. The Holy Ordos sometimes finds a special use for such rare men, and it is not unknown for an Inquisitor to take such a Guardsmen into his retinue as an Interrogator, perhaps eventually to earn his own rosette as a full Inquisitor.
+The Imperial Guard encompasses professional soldiers from a numberless amount of cultures, backgrounds, and specialities, containing experts in a bewildering variety of fields. The Inquisition is no stranger to taking advantage of the Imperial Guard’s impressive manpower and versatility, and several Inquisitors regularly place skilled Guardsmen at the core of their retinues.
+
+Guardsmen that excel on the field of battle are sometimes hand-picked to join the ranks of the elite Storm Troopers.
+
+Other Guardsmen who are no strangers to close-quarters battle may be chosen to achieve the Ascended Career of a Crusader.
+
+In some rare cases, the Imperial Guard produces an individual with peerless skills at striking from the shadows as a sniper. The most skilled from amongst these are occasionally taken into the service of the Officio Assassinorum and become Vindicare Assassins.
+
+Some Guardsmen show an aptitude for leadership above and beyond taking command of a platoon on the bloody field of battle. The Holy Ordos sometimes finds a special use for such rare men, and it is not unknown for an Inquisitor to take such a Guardsmen into his retinue as an Interrogator, perhaps eventually to earn his own rosette as a full Inquisitor.
 
 #### Options for Imperial Psykers (DH1)
 
-The use of Sanctioned Psykers in the Imperium is a necessity to keep the far-flung borders of the Emperor’s realm united and strong. Although many Puritan Inquisitors frown on the use of psykers, many more amongst the Holy Ordos recognise the inherent benefits of their skills. Psykers are found amongst many an Inquisitor’s retinue, often serving as either the first line of defence against the horrors of the alien and the daemon, or as a lightning rod to draw such foes out into the open where they may be crushed. Particularly powerful and reliable psykers are sometimes chosen to be trained by the elite of the Scholastica Psykana to reach their full potential as Primaris Psykers. Other psykers hone their gifts towards methods more divinatory than destructive. These valued psykers are sometimes embraced by a particular Inquisitor and elevated to the rank of Interrogator. Some Inquisitors are themselves psykers, such as the mysterious Inquisitor Vownus Kaede.
+The use of Sanctioned Psykers in the Imperium is a necessity to keep the far-flung borders of the Emperor’s realm united and strong. Although many Puritan Inquisitors frown on the use of psykers, many more amongst the Holy Ordos recognise the inherent benefits of their skills. Psykers are found amongst many an Inquisitor’s retinue, often serving as either the first line of defence against the horrors of the alien and the daemon, or as a lightning rod to draw such foes out into the open where they may be crushed.
+
+Particularly powerful and reliable psykers are sometimes chosen to be trained by the elite of the Scholastica Psykana to reach their full potential as Primaris Psykers.
+
+Other psykers hone their gifts towards methods more divinatory than destructive. These valued psykers are sometimes embraced by a particular Inquisitor and elevated to the rank of Interrogator. Some Inquisitors are themselves psykers, such as the mysterious Inquisitor Vownus Kaede.
 
 #### Options for Scum (DH1)
 
 The Inquisition cannot always operate openly—many cults and conspiracies are too canny to remain when rumours of less-than-subtle Inquisition involvement fly fast and heavy. Therefore, many Inquisitors rely upon their own unsavoury resources in the form of Acolytes who are linked into the ebb and flow of the underworld—in short, Scum. Armed with such an Acolyte, Inquisitors are much more able to operate without attracting undue attention and can often catch their prey unawares.
 
-Scum are supremely suited to the fringes of Imperial society, and the most able amongst their number often survive to gain the Desperado Ascended Career. A handful of Acolytes can survive long enough in the service of the Inquisition to attract the attention of their superiors. In this manner, Scum are sometimes singled out to become an Interrogator. If a good service record is maintained, they may even be able to overcome the challenges of their past and gain the rosette of an Inquisitor.
+Scum are supremely suited to the fringes of Imperial society, and the most able amongst their number often survive to gain the Desperado Ascended Career.
+
+A handful of Acolytes can survive long enough in the service of the Inquisition to attract the attention of their superiors. In this manner, Scum are sometimes singled out to become an Interrogator. If a good service record is maintained, they may even be able to overcome the challenges of their past and gain the rosette of an Inquisitor.
 
 #### Options for Tech-Priests (DH1)
 
-For the Adeptus Mechanicus, knowledge and dedication to the Machine Cult are among the most important measures by which a Tech-Priest grows in power and influence. Service to the Holy Ordos of the Inquisition is often another path to greater responsibility and the discovery of secrets brings one closer to the Omnissiah’s will. Tech-Priests who achieve great works in the Omnissiah’s name and build a comprehensive knowledge in one or more areas of science and technology may be granted the title of Magos. The Adeptus Mechanicus values the accumulation of knowledge, and some Tech-Priests quest endlessly for more and more data. Such Tech-Priests are drawn to the Sage Ascended Career.
+For the Adeptus Mechanicus, knowledge and dedication to the Machine Cult are among the most important measures by which a Tech-Priest grows in power and influence. Service to the Holy Ordos of the Inquisition is often another path to greater responsibility and the discovery of secrets brings one closer to the Omnissiah’s will.
+
+Tech-Priests who achieve great works in the Omnissiah’s name and build a comprehensive knowledge in one or more areas of science and technology may be granted the title of Magos.
+
+The Adeptus Mechanicus values the accumulation of knowledge, and some Tech-Priests quest endlessly for more and more data. Such Tech-Priests are drawn to the Sage Ascended Career.
 
 #### Options for Adepta Sororitas (DH1)
 
@@ -227,11 +301,17 @@ The ranks of the Adepta Sororitas—also known as the Sisters of Battle—are id
 
 ### Creating New Ascended Characters (DH1)
 
-The acolytes of the Holy Inquisition are commissioned with a grim and often thankless lot. They are tasked with descending into the dark and filthy depths of mankind’s civilisation to fight humanity’s vilest foes. They scrabble desperately for information they pass on to their superiors without understanding, and are sometimes even sacrificed without knowing why. Only the most dutiful Acolyte could refrain from desiring the power and privilege of his superiors, even occasionally envying them in their lofty status amongst the Imperium’s elite. What they may never know is that their envy and desire is sorely misplaced. Power, their superiors do possess, but hand in hand with that power is the direst duties. Throne Agents are fated to know the true secrets of the Imperium.
+The acolytes of the Holy Inquisition are commissioned with a grim and often thankless lot. They are tasked with descending into the dark and filthy depths of mankind’s civilisation to fight humanity’s vilest foes. They scrabble desperately for information they pass on to their superiors without understanding, and are sometimes even sacrificed without knowing why. Only the most dutiful Acolyte could refrain from desiring the power and privilege of his superiors, even occasionally envying them in their lofty status amongst the Imperium’s elite.
+
+What they may never know is that their envy and desire is sorely misplaced. Power, their superiors do possess, but hand in hand with that power is the direst duties. Throne Agents are fated to know the true secrets of the Imperium.
 
 ### Acolytes to Agents (DH1)
 
-Players make Throne Agents in two different ways. The first is by levelling up an existing Rank 8 character from Dark Heresy. In this situation, the player should follow the steps found on page 28, taking their character through the Transition Package Process, choosing an Ascended Career, and spending the 500 experience automatically awarded once a character reaches Rank 9. The second way is to build a Throne Agent from scratch. There could be several reasons for a player to do this. Perhaps he has newly joined a group whose characters have already levelled up to Throne Agents, or possibly he is a veteran player whose previous character was killed or otherwise lost during or just before an Ascended Campaign. Or perhaps a group of players simply want to start out a campaign at a higher level, and begin playing with their characters already at Rank 9. In any case, players have to make their characters using both this book and Dark Heresy. After all, Throne Agents are not green recruits in the Inquisition, or lowly citizens of the Imperium only recently offered a chance at something greater. Throne Agents are often seasoned veterans who have served the Inquisition for years, if not decades, and survived to tell of it. Even if they are newly joined in the ranks of the Holy Ordos, one does not become a Throne Agent unless that person can demonstrate exceptional talent and aptitude in an area the Inquisition finds useful (which covers a wider range of categories than one might think). Either way, a Throne Agent—even one newly minted—possesses a wealth of skills and talents far beyond the average Imperial Citizen.
+Players make Throne Agents in two different ways. The first is by levelling up an existing Rank 8 character from Dark Heresy. In this situation, the player should follow the steps found on page 28, taking their character through the Transition Package Process, choosing an Ascended Career, and spending the 500 experience automatically awarded once a character reaches Rank 9.
+
+The second way is to build a Throne Agent from scratch. There could be several reasons for a player to do this. Perhaps he has newly joined a group whose characters have already levelled up to Throne Agents, or possibly he is a veteran player whose previous character was killed or otherwise lost during or just before an Ascended Campaign. Or perhaps a group of players simply want to start out a campaign at a higher level, and begin playing with their characters already at Rank 9.
+
+In any case, players have to make their characters using both this book and Dark Heresy. After all, Throne Agents are not green recruits in the Inquisition, or lowly citizens of the Imperium only recently offered a chance at something greater. Throne Agents are often seasoned veterans who have served the Inquisition for years, if not decades, and survived to tell of it. Even if they are newly joined in the ranks of the Holy Ordos, one does not become a Throne Agent unless that person can demonstrate exceptional talent and aptitude in an area the Inquisition finds useful (which covers a wider range of categories than one might think). Either way, a Throne Agent—even one newly minted—possesses a wealth of skills and talents far beyond the average Imperial Citizen.
 
 What this means, in game terms, is that when making a new Throne Agent from scratch, a player is going to have a great deal of experience to spend before his character is finished. First, however, there are several steps the player must take. These steps are very similar to the ones taken when creating a Dark Heresy character, but in a different order. The player should obtain an unused Dark Heresy character sheet (like the one presented on page 253 of this book), then proceed with the following steps.
 
@@ -254,7 +334,11 @@ This approach has the advantage of being straightforward and uncomplicated. It f
 
 #### Top-Down Approach (DH1)
 
-The top-down approach allows players to build their character in a quicker and more free-form manner. To do so, the player begins by selecting a background package for his character, if desired. He also notes if he is going to want to take any Alternate Ranks, and what those Careers are. The next step is to spend experience on Characteristic Advances. All the rules for purchasing Characteristic Advances apply, and the player must purchase Advances from his character’s Career. He may purchase up to the Expert level in any of his Characteristics provided he has the experience to do so. After this, the player should decide how many Sound Constitution Advances he wishes to purchase. For this, the player should consult the following chart, rather than using his character’s Career advances.
+The top-down approach allows players to build their character in a quicker and more free-form manner. To do so, the player begins by selecting a background package for his character, if desired. He also notes if he is going to want to take any Alternate Ranks, and what those Careers are.
+
+The next step is to spend experience on Characteristic Advances. All the rules for purchasing Characteristic Advances apply, and the player must purchase Advances from his character’s Career. He may purchase up to the Expert level in any of his Characteristics provided he has the experience to do so.
+
+After this, the player should decide how many Sound Constitution Advances he wishes to purchase. For this, the player should consult the following chart, rather than using his character’s Career advances.
 
 **Table 2–1: Sound Constitution Advances**
 
@@ -270,7 +354,9 @@ The top-down approach allows players to build their character in a quicker and m
 | Tech Priest | 8 |
 | Adepta Sororitas | 9 |
 
-Each Sound Constitution Advance costs 100 experience. Note, this amount of Sound Constitution Advances may be less than would normally be available to a Career, and likely costs less Experience. Both of these factors have been taken into account. Once the player has purchased as many Sound Constitution Advances as he wishes, he should tally his remaining experience. Then—ideally starting with the Rank 8 advances in his Career and working backwards—he simply selects any advancements he likes from any branches of any rank in his Career or any Alternate Ranks he may have chosen beforehand. When doing this, several rules apply:
+Each Sound Constitution Advance costs 100 experience. Note, this amount of Sound Constitution Advances may be less than would normally be available to a Career, and likely costs less Experience. Both of these factors have been taken into account.
+
+Once the player has purchased as many Sound Constitution Advances as he wishes, he should tally his remaining experience. Then—ideally starting with the Rank 8 advances in his Career and working backwards—he simply selects any advancements he likes from any branches of any rank in his Career or any Alternate Ranks he may have chosen beforehand. When doing this, several rules apply:
 
 - The player is not required to spend any amount of experience at any particular rank. He may spend any amount of available experience at any rank he chooses.
 - The player is not required to select a particular branch in his career. All branches are open for him to select advancements from.
@@ -302,7 +388,11 @@ The first step in ascending your character is to select an ascended career path.
 
 #### Step Two: Making the Transition (DH1)
 
-Once you have chosen your intended ascended career path, the next step is to choose a Transition Package. Note that you only have to select a Transition package once, and this is done upon moving from Rank 8 to Rank 9 or for creating a new Ascended character. You do not have to select a Transition Package if your character changes from one Ascended Career to another (most often, this would only occur when moving from Interrogator to Inquisitor— see page 49). Transitioning from an Acolyte to a Throne Agent typically does not happen overnight! The Transition Package is a way of explaining what happened to the character between the end of Rank 8 and the beginning of Rank 9 when he ascends to a Throne Agent. These packages represent the event, special training, or circumstances that have led to your character’s ascension. Each Transition Package contains a set of changes—usually to Characteristics, Talents, or Insanity and Corruption—which you must apply to your character to represent the particular trials and training he has had to endure to enter his ascended career path. Should your GM agree, you can even create your own Transition Packages to reflect the unique nature of your own characters and campaigns. All the details for using Transition Packages, as well as a collection of packages, can be found below.
+Once you have chosen your intended ascended career path, the next step is to choose a Transition Package. Note that you only have to select a Transition package once, and this is done upon moving from Rank 8 to Rank 9 or for creating a new Ascended character. You do not have to select a Transition Package if your character changes from one Ascended Career to another (most often, this would only occur when moving from Interrogator to Inquisitor— see page 49). Transitioning from an Acolyte to a Throne Agent typically does not happen overnight! The Transition Package is a way of explaining what happened to the character between the end of Rank 8 and the beginning of Rank 9 when he ascends to a Throne Agent.
+
+These packages represent the event, special training, or circumstances that have led to your character’s ascension. Each Transition Package contains a set of changes—usually to Characteristics, Talents, or Insanity and Corruption—which you must apply to your character to represent the particular trials and training he has had to endure to enter his ascended career path.
+
+Should your GM agree, you can even create your own Transition Packages to reflect the unique nature of your own characters and campaigns. All the details for using Transition Packages, as well as a collection of packages, can be found below.
 
 #### Transition Packages and Time (DH1)
 
@@ -310,7 +400,9 @@ The Transition Packages in this section provide a representation of the time bet
 
 #### Step Three: Choose Your Ascended Traits (DH1)
 
-After applying the effects of your Transition Package, the next step is to choose an ascended trait from your new career path. Every career path has powerful traits associated with it, reflecting the potent nature of those that walk the path of an ascended career. All characters that enter the career automatically receive the first (the Interrogator receives both the first and second) of these traits and they should be added to your character immediately. Of the others, however, you may only select one. Each of these additional traits represents a different aspect of your chosen career and provides a way of personalizing your character. Choose carefully, however, as you do not get a chance to choose from these traits again, and once your choice is made it shapes the kind of ascended character you eventually become. A list of your possible ascended traits can be found in this Chapter at the start of your chosen career path’s advancement tables.
+After applying the effects of your Transition Package, the next step is to choose an ascended trait from your new career path. Every career path has powerful traits associated with it, reflecting the potent nature of those that walk the path of an ascended career. All characters that enter the career automatically receive the first (the Interrogator receives both the first and second) of these traits and they should be added to your character immediately. Of the others, however, you may only select one. Each of these additional traits represents a different aspect of your chosen career and provides a way of personalizing your character. Choose carefully, however, as you do not get a chance to choose from these traits again, and once your choice is made it shapes the kind of ascended character you eventually become.
+
+A list of your possible ascended traits can be found in this Chapter at the start of your chosen career path’s advancement tables.
 
 #### Step Four: Adjust to Ascension (DH1)
 
@@ -318,11 +410,15 @@ When your character ascends, he passes a significant milestone in his existence 
 
 #### Step Five: Spending Xp (DH1)
 
-Finally, your newly ascended character receives a bonus 500 experience points to immediately spend on Rank 9 advances for his new career. These bonus experience points must be spent on advances available to your new career and not on advances from your previous career path. At your GM’s discretion, he may also allow you to immediately spend any stored experience points from your previous career on advances from your ascended career. Your character is now ascended and ready to do the will of the Emperor!
+Finally, your newly ascended character receives a bonus 500 experience points to immediately spend on Rank 9 advances for his new career. These bonus experience points must be spent on advances available to your new career and not on advances from your previous career path. At your GM’s discretion, he may also allow you to immediately spend any stored experience points from your previous career on advances from your ascended career.
+
+Your character is now ascended and ready to do the will of the Emperor!
 
 #### The Adeptus Mechanicus and the Inquisition (DH1)
 
-The doctrines and dogmas of the Cult Mechanicus demand that the servant of the Omnissiah surrender not just everything he owns, but everything he is and everything he could otherwise have been. The rites of the machine change not only the initiate’s body, but also his mind and very soul. It is a route from which there is no return, for once the glory of the Omnissiah is revealed to a Tech-Priest, every other strand of faith and every other calling seems frail and hollow. As the Tech-Priest’s limbs are augmented with prosthetics of iron, so is his brain matter is replaced with silicon. However, despite these physical changes, it is the soul of the Tech-Priest that is altered the most. The truths of the universe revealed unto him are so terrible that without the protective Rites of the Omnissiah, his soul would be shattered. Although the Quest for Knowledge might take him into regions of thought and deed many would proclaim as heretical, it is to the Omnissiah, in all its forms, that the Tech-Priest owes his deepest allegiance. So all-encompassing is the Quest for Knowledge, so total a Tech-Priest’s surrender of mind, body, and spirit to the Omnissiah, that he may never espouse any other calling or creed. He may not therefore become an Inquisitor, an Interrogator, or a devout member of the Ministorum, for each of these makes equally stringent and mutually exclusive demands on his being.
+The doctrines and dogmas of the Cult Mechanicus demand that the servant of the Omnissiah surrender not just everything he owns, but everything he is and everything he could otherwise have been. The rites of the machine change not only the initiate’s body, but also his mind and very soul. It is a route from which there is no return, for once the glory of the Omnissiah is revealed to a Tech-Priest, every other strand of faith and every other calling seems frail and hollow. As the Tech-Priest’s limbs are augmented with prosthetics of iron, so is his brain matter is replaced with silicon. However, despite these physical changes, it is the soul of the Tech-Priest that is altered the most. The truths of the universe revealed unto him are so terrible that without the protective Rites of the Omnissiah, his soul would be shattered. Although the Quest for Knowledge might take him into regions of thought and deed many would proclaim as heretical, it is to the Omnissiah, in all its forms, that the Tech-Priest owes his deepest allegiance.
+
+So all-encompassing is the Quest for Knowledge, so total a Tech-Priest’s surrender of mind, body, and spirit to the Omnissiah, that he may never espouse any other calling or creed. He may not therefore become an Inquisitor, an Interrogator, or a devout member of the Ministorum, for each of these makes equally stringent and mutually exclusive demands on his being.
 
 ### Paragon Talents (DH1)
 

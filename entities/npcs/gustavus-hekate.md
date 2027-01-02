@@ -3,7 +3,7 @@ title: "Gustavus Hekate"
 slug: gustavus-hekate
 type: npc
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
@@ -44,6 +44,8 @@ _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32_
 
 ## Description
 
-Gustavus Hekate is a monster, a supremely arrogant, cruel, and brutal man with no sense of empathy for anyone else and concern only for his own needs. Gustavus was easy prey for the influence of the Dei-Phage, which only had to whisper suggestions that he might find power and eternal life by sacrificing victims. Gustavus killed his victims to offer them to the powers of the warp, use them in various rituals, and prove his superiority over his fellow human beings. Gustavus is a bulky, bull-headed man who wears severe formal dress and his expression ranges from glowering to raging. Gustavus Hekate is a psychopath and killer and is eager to mix it up with his foes in hand-to-hand combat. He uses the reanimated corpses of his victims to isolate one foe and kill that enemy up close, before moving on to whoever remains.
+Gustavus Hekate is a monster, a supremely arrogant, cruel, and brutal man with no sense of empathy for anyone else and concern only for his own needs. Gustavus was easy prey for the influence of the Dei-Phage, which only had to whisper suggestions that he might find power and eternal life by sacrificing victims. Gustavus killed his victims to offer them to the powers of the warp, use them in various rituals, and prove his superiority over his fellow human beings. Gustavus is a bulky, bull-headed man who wears severe formal dress and his expression ranges from glowering to raging.
+
+Gustavus Hekate is a psychopath and killer and is eager to mix it up with his foes in hand-to-hand combat. He uses the reanimated corpses of his victims to isolate one foe and kill that enemy up close, before moving on to whoever remains.
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32_

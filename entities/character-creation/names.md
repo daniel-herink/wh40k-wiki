@@ -3,7 +3,7 @@ title: "Character Names"
 slug: names
 type: rules
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [rules, character-creation, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -126,7 +126,19 @@ Names within the 41st Millennium are as varied as the many thousands of worlds t
 
 ### Types of Names (RT)
 
-There are five types of name presented here: Primitive names are short and brutal—often like the lives of their owners. Low Gothic names trace their lineage to a High Gothic past, but have become much debased with centuries of use. High Gothic names are drawn from the ancient High Gothic tongue. They have an air of authority and seriousness. Archaic names herald from the distant past. They might be the names of mighty saints or heroes from Ministorum legends. Others are so ancient they have lost all trace of their origins. Informal names are just that—nicknames, terms and slang names that a person might earn through deeds (or misdeeds). You may decide that a particular type of name is especially appropriate for your character. If this is the case, you could simply choose it from the appropriate lists below. Otherwise roll randomly.
+There are five types of name presented here:
+
+Primitive names are short and brutal—often like the lives of their owners.
+
+Low Gothic names trace their lineage to a High Gothic past, but have become much debased with centuries of use.
+
+High Gothic names are drawn from the ancient High Gothic tongue. They have an air of authority and seriousness.
+
+Archaic names herald from the distant past. They might be the names of mighty saints or heroes from Ministorum legends. Others are so ancient they have lost all trace of their origins.
+
+Informal names are just that—nicknames, terms and slang names that a person might earn through deeds (or misdeeds).
+
+You may decide that a particular type of name is especially appropriate for your character. If this is the case, you could simply choose it from the appropriate lists below. Otherwise roll randomly.
 
 **Table 1–3: Example Male Names**
 
@@ -209,9 +221,13 @@ _Source: DW Core Rulebook, p. 35_
 
 ## Black Crusade
 
-The name the Heretic uses is likely one that he chose when he embraced the Dark Gods. His life prior to that rebirth is of no meaning to him. All that matters now are his passions and his dedication to forwarding the influence of the Ruinous Powers. As such, his name should strike fear into his victims and serve to spread his own infamy. For many characters, their name is taken from that of a famous traitor. Countless devotees of Chaos have the hubris to take the name Horus when they entreat their new masters. Others delve further into the legends of the distant past to choose names such as Fawkes, Alcibiades, Brutus, or Iscariot.
+The name the Heretic uses is likely one that he chose when he embraced the Dark Gods. His life prior to that rebirth is of no meaning to him. All that matters now are his passions and his dedication to forwarding the influence of the Ruinous Powers. As such, his name should strike fear into his victims and serve to spread his own infamy.
 
-Other Heretics show their devotion to the Ruinous Powers by assuming a name intended solely to strike fear into the hearts of their enemies. Some such names are little more than adjectives or common words in a foreign tongue or High Gothic words mashed together. These names may reveal the character’s methodology and their loyalty. Names such as Pox Mortis, Schwarzteufel, or Warpcaster might be appropriate for a character who wishes to spread their infamy in this manner. The choice of a name should reflect the character’s personality. It may also change as a character develops through play. He may earn additional titles through his accomplishments or through a change in his ambitions. The Dark Gods are a fickle lot; their followers may be as well.
+For many characters, their name is taken from that of a famous traitor. Countless devotees of Chaos have the hubris to take the name Horus when they entreat their new masters. Others delve further into the legends of the distant past to choose names such as Fawkes, Alcibiades, Brutus, or Iscariot.
+
+Other Heretics show their devotion to the Ruinous Powers by assuming a name intended solely to strike fear into the hearts of their enemies. Some such names are little more than adjectives or common words in a foreign tongue or High Gothic words mashed together. These names may reveal the character’s methodology and their loyalty. Names such as Pox Mortis, Schwarzteufel, or Warpcaster might be appropriate for a character who wishes to spread their infamy in this manner.
+
+The choice of a name should reflect the character’s personality. It may also change as a character develops through play. He may earn additional titles through his accomplishments or through a change in his ambitions. The Dark Gods are a fickle lot; their followers may be as well.
 
 _Source: BC Core Rulebook, p. 73–74_
 

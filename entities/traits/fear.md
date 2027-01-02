@@ -3,7 +3,7 @@ title: "Fear"
 slug: fear
 type: trait
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [trait, creature-trait, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -55,7 +55,9 @@ _Source: DW Core Rulebook, p. 132_
 
 ### Black Crusade, Only War
 
-A creature with this trait has an unnerving appearance. The fear of it always has an associated rating (1–4) to reflect just how awful the creature is to behold and is indicated by the number in parenthesis (X). The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on Table 4-7: Fear Ratings. When a character encounters a creature with this Trait, they must make a Willpower Test, modified by the severity of the creature’s trait. On a success, the character may act as normal. On a failure, the character must roll on [Table 8-4: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-bc) (see page 277), adding +10 to the roll for every Degree of Failure by which the Willpower Test was failed.
+A creature with this trait has an unnerving appearance. The fear of it always has an associated rating (1–4) to reflect just how awful the creature is to behold and is indicated by the number in parenthesis (X). The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on Table 4-7: Fear Ratings.
+
+When a character encounters a creature with this Trait, they must make a Willpower Test, modified by the severity of the creature’s trait. On a success, the character may act as normal. On a failure, the character must roll on [Table 8-4: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-bc) (see page 277), adding +10 to the roll for every Degree of Failure by which the Willpower Test was failed.
 
 | Fear Rating | Penalty |
 |---|---|

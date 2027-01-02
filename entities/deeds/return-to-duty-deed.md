@@ -3,7 +3,7 @@ title: "Return to Duty"
 slug: return-to-duty-deed
 type: deed
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dw]
 tags: [deed, line-dw]
 sources:
@@ -34,7 +34,11 @@ Deathwatch [Deed](deeds.md), bought with starting experience at character creati
 
 ## Background
 
-Being called into the ranks of the Deathwatch is a rare occurrence in any Space Marine’s life; being asked to stay longer than the initial assignment is rarer still. It goes without saying, though, that some Battle-Brothers find their “calling” in the Deathwatch, able to respond to multiple alien threats exceptionally well and bring their chapter’s talents to the fore when needed. Such veterans garner respect wherever they go and are extremely knowledgeable about the threat of the alien. Some Space Marines, like Brother-Sergeant Agamorr of the Hammers of Retribution, are asked to return following a time back with their Chapter. These veterans come back to the Deathwatch with a practical knowledge of the current threats elsewhere in the sector and have shared certain aspects of their previous training with their battle-brothers. They are the best linkage between the main Chapters and the Deathwatch and represent the pinnacle of the Imperium’s ability to fight against the xenos threat. Given the current threat posed by Hive Fleet Dagon, especially in light of the discovery of a Warp Gate into the Calixis Sector, Watch Commander Mordigael has more frequently requested those who have served before to return to the Long Vigil at Watch Fortress Erioch.
+Being called into the ranks of the Deathwatch is a rare occurrence in any Space Marine’s life; being asked to stay longer than the initial assignment is rarer still. It goes without saying, though, that some Battle-Brothers find their “calling” in the Deathwatch, able to respond to multiple alien threats exceptionally well and bring their chapter’s talents to the fore when needed. Such veterans garner respect wherever they go and are extremely knowledgeable about the threat of the alien.
+
+Some Space Marines, like Brother-Sergeant Agamorr of the Hammers of Retribution, are asked to return following a time back with their Chapter. These veterans come back to the Deathwatch with a practical knowledge of the current threats elsewhere in the sector and have shared certain aspects of their previous training with their battle-brothers. They are the best linkage between the main Chapters and the Deathwatch and represent the pinnacle of the Imperium’s ability to fight against the xenos threat.
+
+Given the current threat posed by Hive Fleet Dagon, especially in light of the discovery of a Warp Gate into the Calixis Sector, Watch Commander Mordigael has more frequently requested those who have served before to return to the Long Vigil at Watch Fortress Erioch.
 
 _Source: DW Rites of Battle, p. 82_
 

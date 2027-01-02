@@ -3,7 +3,7 @@ title: "Life Leech"
 slug: life-leech
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [ow, dh2]
 tags: [psychic-power, biomancy, line-ow, line-dh2]
 sources:
@@ -31,7 +31,9 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 ### Only War
 
-The psyker latches on to his target’s life force and tears it from the hapless victim’s body. The psyker absorbs this stolen essence, using it to reinvigorate and bolster his own flesh. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, he suffers 1d10 + Psy Rating Toughness Damage, and the psyker gains Unnatural Toughness (1), +1 for every full 5 points of Toughness damage the power inflicts. This Unnatural Toughness remains for as long as the power’s effect persists.
+The psyker latches on to his target’s life force and tears it from the hapless victim’s body. The psyker absorbs this stolen essence, using it to reinvigorate and bolster his own flesh.
+
+The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the power, he suffers 1d10 + Psy Rating Toughness Damage, and the psyker gains Unnatural Toughness (1), +1 for every full 5 points of Toughness damage the power inflicts. This Unnatural Toughness remains for as long as the power’s effect persists.
 
 _Source: OW Core Rulebook, p. 231_
 

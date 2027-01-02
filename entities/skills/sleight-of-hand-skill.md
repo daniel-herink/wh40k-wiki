@@ -3,7 +3,7 @@ title: "Sleight of Hand"
 slug: sleight-of-hand-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [skill, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -54,19 +54,29 @@ _Source: DH1 The Inquisitor's Handbook, p. 238_
 
 ## Rogue Trader
 
-Explorers use Sleight of Hand for any task requiring a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the Difficulty for the Test according to the size of the object and the intensity of observation. Sleight of Hand is always an Opposed Test against the opponent’s Awareness or Scrutiny. The Explorer can use Sleight of Hand instead of Gamble to employ deception and alter the odds in games of chance. See the [Gamble](../skills/gamble-skill.md) skill for more information. Though Sleight of Hand usually requires a Half Action, the Explorer may make a Test as a Free Action with a –10 penalty.
+Explorers use Sleight of Hand for any task requiring a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the Difficulty for the Test according to the size of the object and the intensity of observation. Sleight of Hand is always an Opposed Test against the opponent’s Awareness or Scrutiny.
+
+The Explorer can use Sleight of Hand instead of Gamble to employ deception and alter the odds in games of chance. See the [Gamble](../skills/gamble-skill.md) skill for more information.
+
+Though Sleight of Hand usually requires a Half Action, the Explorer may make a Test as a Free Action with a –10 penalty.
 
 _Source: RT Core Rulebook, p. 88_
 
 ## Deathwatch
 
-Characters use Sleight of Hand for any task requiring a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the difficulty for the test according to the size of the object and the intensity of observation. Sleight of Hand is always an Opposed Test against the opponent’s Awareness or Scrutiny. The character can use Sleight of Hand instead of Gamble to employ deception and alter the odds in games of chance. See the [Gamble](../skills/gamble-skill.md) Skill for more information. Though Sleight of Hand usually requires a Half Action, the character may make a test as a Free Action with a –10 penalty.
+Characters use Sleight of Hand for any task requiring a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the difficulty for the test according to the size of the object and the intensity of observation. Sleight of Hand is always an Opposed Test against the opponent’s Awareness or Scrutiny.
+
+The character can use Sleight of Hand instead of Gamble to employ deception and alter the odds in games of chance. See the [Gamble](../skills/gamble-skill.md) Skill for more information.
+
+Though Sleight of Hand usually requires a Half Action, the character may make a test as a Free Action with a –10 penalty.
 
 _Source: DW Core Rulebook, p. 105_
 
 ## Black Crusade
 
-Heretics use Sleight of Hand for any task that requires a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the Difficulty of the Test based on the size of the object and the intensity of observation. This is always an Opposed Test against the opponent’s Awareness or Scrutiny. The GM may call on a player to use the Sleight of Hand Skill when:
+Heretics use Sleight of Hand for any task that requires a combination of deception and dexterity. Examples include palming small objects, picking pockets, or performing tricks. The GM sets the Difficulty of the Test based on the size of the object and the intensity of observation. This is always an Opposed Test against the opponent’s Awareness or Scrutiny.
+
+The GM may call on a player to use the Sleight of Hand Skill when:
 
 - He attempts to steal something from the target’s pocket.
 - He must palm something so nobody notices.

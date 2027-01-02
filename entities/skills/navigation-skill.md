@@ -3,7 +3,7 @@ title: "Navigation"
 slug: navigation-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -59,7 +59,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 236_
 
 **Skill groups:** Surface, Stellar, Warp
 
-The Explorer uses the Navigation Skill to plot a course between two points. The course might be across a continent or through the tides of the empyrean. A successful Navigation Test also provides an estimated travel time based on geography, cosmography, prevailing conditions, weather, warp tides and the like. Surface Navigation is used to navigate across a planet’s surface, using logi-compasses, map readouts, and geographical knowledge. Stellar Navigation is used to navigate in space between planets, using star-charts, and carto-mantic rituals. Warp Navigation reflects the Navigator’s ability to steer a starship through the tides of the empyrean, using the beacon of the Astronomicon as a reference. It determines how quickly a ship reaches its destination. When conditions are particularly challenging, the Skill also determines if the ship reaches its destination at all. For further information, see Warp Travel on page 183. A Navigation Test represents several hours of charting courses, consulting maps, and making necessary trajectory corrections. However, one minute is adequate for the purpose of finding one’s current location so long as the ship is not in the warp.
+The Explorer uses the Navigation Skill to plot a course between two points. The course might be across a continent or through the tides of the empyrean. A successful Navigation Test also provides an estimated travel time based on geography, cosmography, prevailing conditions, weather, warp tides and the like.
+
+Surface Navigation is used to navigate across a planet’s surface, using logi-compasses, map readouts, and geographical knowledge.
+
+Stellar Navigation is used to navigate in space between planets, using star-charts, and carto-mantic rituals.
+
+Warp Navigation reflects the Navigator’s ability to steer a starship through the tides of the empyrean, using the beacon of the Astronomicon as a reference. It determines how quickly a ship reaches its destination. When conditions are particularly challenging, the Skill also determines if the ship reaches its destination at all. For further information, see Warp Travel on page 183.
+
+A Navigation Test represents several hours of charting courses, consulting maps, and making necessary trajectory corrections. However, one minute is adequate for the purpose of finding one’s current location so long as the ship is not in the warp.
 
 _Source: RT Core Rulebook, p. 84–85_
 
@@ -75,6 +83,8 @@ Same text in: RT Necron Character Guide (6-22-17), p. 30 (fan).
 
 **Skill groups:** Surface, Stellar
 
-The character uses the Navigation Skill to plot a course between two points. The course might be across a continent or across a star system. A successful Navigation Test also provides an estimated travel time based on geography, cosmography, prevailing conditions, weather, and solar winds. Surface navigation is used to navigate across a planet’s surface, using logi-compasses, map readouts, and geographical knowledge. Stellar navigation is used to navigate in space between planets, using star-charts, and carto-mantic rituals. A Navigation Test represents several hours of charting courses, consulting maps, and making necessary trajectory corrections. However, 1 minute is adequate for the purpose of finding the character’s current location.
+The character uses the Navigation Skill to plot a course between two points. The course might be across a continent or across a star system. A successful Navigation Test also provides an estimated travel time based on geography, cosmography, prevailing conditions, weather, and solar winds. Surface navigation is used to navigate across a planet’s surface, using logi-compasses, map readouts, and geographical knowledge.
+
+Stellar navigation is used to navigate in space between planets, using star-charts, and carto-mantic rituals. A Navigation Test represents several hours of charting courses, consulting maps, and making necessary trajectory corrections. However, 1 minute is adequate for the purpose of finding the character’s current location.
 
 _Source: DW Core Rulebook, p. 104_

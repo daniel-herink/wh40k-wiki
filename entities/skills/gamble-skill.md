@@ -3,7 +3,7 @@ title: "Gamble"
 slug: gamble-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -55,12 +55,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 232_
 
 ## Rogue Trader
 
-The Explorer uses Gamble when participating in games of chance popular amongst both officers and crew of trader fleets. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Gamble Skill. The player with the most Degrees of Success or fewest Degrees of Failure wins the pot. The Explorer may choose to lose against any player with a worse result as part of a Deceive attempt. Those with both Skills may use Sleight of Hand instead of Gamble to hide cards or alter dice rolls. Success gives the character a +20 bonus to his tests, but four or more Degrees of Failure indicates he has been caught in the act.
+The Explorer uses Gamble when participating in games of chance popular amongst both officers and crew of trader fleets. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Gamble Skill. The player with the most Degrees of Success or fewest Degrees of Failure wins the pot. The Explorer may choose to lose against any player with a worse result as part of a Deceive attempt.
+
+Those with both Skills may use Sleight of Hand instead of Gamble to hide cards or alter dice rolls. Success gives the character a +20 bonus to his tests, but four or more Degrees of Failure indicates he has been caught in the act.
 
 _Source: RT Core Rulebook, p. 83_
 
 ## Deathwatch
 
-The character uses the Gamble Skill when participating in games of chance and the countless other games popular amongst soldiers across the Imperium. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Gamble Skill. The player with the most Degrees of Success or fewest Degrees of Failure wins the pot. The character may choose to lose against any player with a worse result as part of a Deceive attempt. Those with both Skills may use Sleight of Hand instead of Gamble to hide cards or alter dice rolls. Success gives this character a +20 bonus to his tests, but four or more Degrees of Failure indicates he has been caught in the act.
+The character uses the Gamble Skill when participating in games of chance and the countless other games popular amongst soldiers across the Imperium. Each participant wagers an amount, though these are typically the same, and makes an Opposed Test with the Gamble Skill. The player with the most Degrees of Success or fewest Degrees of Failure wins the pot. The character may choose to lose against any player with a worse result as part of a Deceive attempt.
+
+Those with both Skills may use Sleight of Hand instead of Gamble to hide cards or alter dice rolls. Success gives this character a +20 bonus to his tests, but four or more Degrees of Failure indicates he has been caught in the act.
 
 _Source: DW Core Rulebook, p. 100_

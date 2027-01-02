@@ -3,7 +3,7 @@ title: "Anguished Eldar"
 slug: anguished-eldar
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -48,6 +48,8 @@ _Source: RT The Soul Reaver, p. 129_
 
 ## Description
 
-Rare enough commodities within most Dark Eldar settlements, few Craftworlders or Exodites ever reach the gladiatorial arenas of the Nexus of Shadows. Most are claimed by powerful Dark Eldar as prizes or tributes, their potent souls and intense emotions savoured amidst the petty agony of lesser beings, while others are given to the Haemonculi, who employ their flesh as raw materials while distilling their spirits are into potent elixirs. Only those few Eldar captured by the Cult of the Withered Blade, and those few given to the Cult’s Succubi, ever find their way to the Shadowspine Pits. The mightiest of them have endured countless battles and have lost themselves in the hate and fury of the arena, and have little care for their own lives. Each is permitted to keep his spirit stone, to be defiled, rent open, devoured by his killer, a sensation unlike any other and a reward worthy of the finest performance.
+Rare enough commodities within most Dark Eldar settlements, few Craftworlders or Exodites ever reach the gladiatorial arenas of the Nexus of Shadows. Most are claimed by powerful Dark Eldar as prizes or tributes, their potent souls and intense emotions savoured amidst the petty agony of lesser beings, while others are given to the Haemonculi, who employ their flesh as raw materials while distilling their spirits are into potent elixirs.
+
+Only those few Eldar captured by the Cult of the Withered Blade, and those few given to the Cult’s Succubi, ever find their way to the Shadowspine Pits. The mightiest of them have endured countless battles and have lost themselves in the hate and fury of the arena, and have little care for their own lives. Each is permitted to keep his spirit stone, to be defiled, rent open, devoured by his killer, a sensation unlike any other and a reward worthy of the finest performance.
 
 _Source: RT The Soul Reaver, p. 129_

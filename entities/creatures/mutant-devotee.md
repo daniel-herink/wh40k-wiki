@@ -3,7 +3,7 @@ title: "Mutant Devotee"
 slug: mutant-devotee
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -52,6 +52,8 @@ _Source: BC Core Rulebook, p. 361_
 
 ## Description
 
-Despite their best efforts, the powers of the Imperium are unable to curb the forces of Chaos from acting on the masses of humanity. Throughout the whole of humankind, twisted creatures exist, the result of Chaos’ manipulations. Primarily found in the lower levels of Imperial society, these mutants scrape by in an existence both reviled and tenuous. Many such “twists,” as they are often called by their betters, embrace their warped form, believing themselves true children of Chaos and devoting themselves to the will of the dark gods out of desperation and despair. Many cults and traitor militia include mutants such as these, filling out the rank and file, as well as being utilised as shock troopers thanks to their hearty and resilient forms. The majority of these mutants are little more than men with twisted and malformed limbs and visages, though some are truly horrific beings, blessed with the worst mutations the nightmare intelligence of the warp can offer. These creatures might possess snapping claws, thickened, chitinous hides, vestigial limbs and eyes, lashing, venomous tails and tongues, or worse. Rhyme and reason play no part in the shaping of these wretched creatures and the possible forms are limitless. Many bear arms in the service of their masters, though without exception these are makeshift and shoddy.
+Despite their best efforts, the powers of the Imperium are unable to curb the forces of Chaos from acting on the masses of humanity. Throughout the whole of humankind, twisted creatures exist, the result of Chaos’ manipulations. Primarily found in the lower levels of Imperial society, these mutants scrape by in an existence both reviled and tenuous. Many such “twists,” as they are often called by their betters, embrace their warped form, believing themselves true children of Chaos and devoting themselves to the will of the dark gods out of desperation and despair. Many cults and traitor militia include mutants such as these, filling out the rank and file, as well as being utilised as shock troopers thanks to their hearty and resilient forms.
+
+The majority of these mutants are little more than men with twisted and malformed limbs and visages, though some are truly horrific beings, blessed with the worst mutations the nightmare intelligence of the warp can offer. These creatures might possess snapping claws, thickened, chitinous hides, vestigial limbs and eyes, lashing, venomous tails and tongues, or worse. Rhyme and reason play no part in the shaping of these wretched creatures and the possible forms are limitless. Many bear arms in the service of their masters, though without exception these are makeshift and shoddy.
 
 _Source: BC Core Rulebook, p. 361_

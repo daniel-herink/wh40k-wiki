@@ -3,7 +3,7 @@ title: "Emperor’s Vow"
 slug: emperors-vow
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, line-rt]
 sources:
@@ -29,7 +29,15 @@ sources:
 
 ## Description
 
-The Emperor’s Vow comes from an earlier era of Imperial fleets. The grand cruisers straddled the line between cruisers and battleships, heavier and slower than a cruiser but less armed than a true battleship. In the last few millennia the Imperial Navy has moved away from grand cruisers, preferring the more agile and versatile battlecruisers. However, grand cruisers can still be found in reserve fleets across the Imperium. Likewise, the Avenger-class is a holdover from earlier fleet tactics. Avengers were intended to be gun-boats and line-breakers, designed to race into the midst of an enemy fleet and sit, blazing away on either side with their massive broadside batteries. This tactic was often effective, but the rate of attrition amongst Avenger squadrons was equally brutal, and the ship fell out of favour. No one knows for certain where the Emperor’s Vow first originated, although the reserve fleets of Battlefleet Gothic are a likely possibility. Sebastian Winterscale journeyed through the Maw on its bridge, and it has called the Expanse its home ever since. Each Winterscale has ruled his interests from aboard it, to the point where Calligos does not bother to maintain a stronghold of operations on a planet or space station. In many millenia of service, the Emperor’s Vow has undergone a great deal of modifications. The original macro-weapons have been replaced with either longer-range laser batteries or extremely powerful short-ranged macrobatteries, guaranteeing the Emperor’s Vow can crush its foes at any range. In addition, the aft gundecks have been removed and replaced with Titanforge lance turrets. Those foes foolish enough to fight the Emperor’s Vow find a ship able to wreck havoc at long range, but as they close its fire only intensifies, until they flee or break up under the punishment. The ship is utterly unsubtle, which seems to fit Winterscale’s desires perfectly. Its martial pride and legacy of Imperial service are immediately obvious by the unmasked ranks of gun batteries and baroque ornamentation portraying it as an Imperial vessel. Those who serve aboard her report the vessel seems to contain an aura of complete confidence and utter pride, as if the vessel itself could not conceive of a challenge it could not overcome. This hubris may not be misplaced—in its centuries of service as the Winterscale’s fleet, the times the Emperor’s Vow has been forced to retreat from battle are few and far between.
+The Emperor’s Vow comes from an earlier era of Imperial fleets. The grand cruisers straddled the line between cruisers and battleships, heavier and slower than a cruiser but less armed than a true battleship. In the last few millennia the Imperial Navy has moved away from grand cruisers, preferring the more agile and versatile battlecruisers. However, grand cruisers can still be found in reserve fleets across the Imperium.
+
+Likewise, the Avenger-class is a holdover from earlier fleet tactics. Avengers were intended to be gun-boats and line-breakers, designed to race into the midst of an enemy fleet and sit, blazing away on either side with their massive broadside batteries. This tactic was often effective, but the rate of attrition amongst Avenger squadrons was equally brutal, and the ship fell out of favour.
+
+No one knows for certain where the Emperor’s Vow first originated, although the reserve fleets of Battlefleet Gothic are a likely possibility. Sebastian Winterscale journeyed through the Maw on its bridge, and it has called the Expanse its home ever since. Each Winterscale has ruled his interests from aboard it, to the point where Calligos does not bother to maintain a stronghold of operations on a planet or space station.
+
+In many millenia of service, the Emperor’s Vow has undergone a great deal of modifications. The original macro-weapons have been replaced with either longer-range laser batteries or extremely powerful short-ranged macrobatteries, guaranteeing the Emperor’s Vow can crush its foes at any range. In addition, the aft gundecks have been removed and replaced with Titanforge lance turrets. Those foes foolish enough to fight the Emperor’s Vow find a ship able to wreck havoc at long range, but as they close its fire only intensifies, until they flee or break up under the punishment.
+
+The ship is utterly unsubtle, which seems to fit Winterscale’s desires perfectly. Its martial pride and legacy of Imperial service are immediately obvious by the unmasked ranks of gun batteries and baroque ornamentation portraying it as an Imperial vessel. Those who serve aboard her report the vessel seems to contain an aura of complete confidence and utter pride, as if the vessel itself could not conceive of a challenge it could not overcome. This hubris may not be misplaced—in its centuries of service as the Winterscale’s fleet, the times the Emperor’s Vow has been forced to retreat from battle are few and far between.
 
 ## Essential Components
 

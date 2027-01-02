@@ -3,7 +3,7 @@ title: "Shadow Cruiser"
 slug: shadow-cruiser
 type: starship
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [starship, eldar, line-rt]
 sources:
@@ -59,6 +59,8 @@ The following modifiers apply to the Shadow:
 
 ## Using Eldar Cruisers
 
-Eldar escorts are a significant but not insurmountable challenge— their powerful weaponry and ability to avoid hits balanced by their lack of Armour and Hull Integrity. If one can land a hit, it is likely to do serious damage. Eldar cruisers are another matter. Their additional Hull Integrity gives them durability and while their manoeuvrability and speed are lower, they still rival the best Imperial escorts. Both cruisers are some of the most dangerous Eldar ships, a difficult match for anything less than a full cruiser one on one. Eclipses dance around the edges of a conflict, barraging their opposition with fighters and bombers. If a damaged target presents itself, they dart in and destroy it with Pulsar Lance fire before falling back. Shadows can be slightly more aggressive, shaking targets with torpedoes before closing to deliver punishing volleys of starcannon fire. Both generally retreat if reduced to 5 Hull Integrity or less.
+Eldar escorts are a significant but not insurmountable challenge— their powerful weaponry and ability to avoid hits balanced by their lack of Armour and Hull Integrity. If one can land a hit, it is likely to do serious damage. Eldar cruisers are another matter. Their additional Hull Integrity gives them durability and while their manoeuvrability and speed are lower, they still rival the best Imperial escorts. Both cruisers are some of the most dangerous Eldar ships, a difficult match for anything less than a full cruiser one on one.
+
+Eclipses dance around the edges of a conflict, barraging their opposition with fighters and bombers. If a damaged target presents itself, they dart in and destroy it with Pulsar Lance fire before falling back. Shadows can be slightly more aggressive, shaking targets with torpedoes before closing to deliver punishing volleys of starcannon fire. Both generally retreat if reduced to 5 Hull Integrity or less.
 
 _Source: RT Battlefleet Koronus, p. 91_

@@ -3,7 +3,7 @@ title: "Untouchable (RT)"
 slug: untouchable-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -19,7 +19,9 @@ sources:
 
 –Helmsman Cathur of the Triumph of St. Drusus
 
-A handful of extremely rare individuals in the 41st Millennium cast no shadow in the Warp—by some trick of fate or genetic fluke, these people have no Warp presence and can inhibit and disrupt psychic energy simply by existing. Other humans, even those with no psychic ability whatsoever, are extremely uncomfortable and fractious when an Untouchable is nearby. Despite the best efforts of some of the brightest minds in the Imperium, the manner in which these “Blanks” and “Untouchables” operate is barely understood. Those who do have some knowledge of the matter consider them to be extremely valuable resources, and they often attract the attention of senior Inquisitors, powerful Rogue Traders, the Officio Assassinorum, and other such august agencies. An Untouchable’s singular gift makes him an invaluable tool in the God-Emperor’s service. However, many Untouchables themselves consider their ability a curse, for it forever separates them from the rest of humanity. Socially, Untouchables are often ostracized, shunned, and even attacked by those who were once friends and neighbours. Unable to understand the effects of their unique nature, some Untouchables take their own lives rather than face existence alone. There are some Rogue Trader dynasties in the Koronus Expanse who have spent fortunes seeking out and acquiring Untouchables to further their own endeavours. To have and maintain an Untouchable can be a powerful bargaining chip and advantage when dealing with psychic agents, such as officials of the Adeptus Astra Telepathica, the Inquisition, and even some alien races like the Eldar. The calculating Rogue Trader Jonquin Saul is particularly interested in such people, and he has paid agents across the Expanse to keep him informed of the arrival or discovery of any
+A handful of extremely rare individuals in the 41st Millennium cast no shadow in the Warp—by some trick of fate or genetic fluke, these people have no Warp presence and can inhibit and disrupt psychic energy simply by existing. Other humans, even those with no psychic ability whatsoever, are extremely uncomfortable and fractious when an Untouchable is nearby. Despite the best efforts of some of the brightest minds in the Imperium, the manner in which these “Blanks” and “Untouchables” operate is barely understood. Those who do have some knowledge of the matter consider them to be extremely valuable resources, and they often attract the attention of senior Inquisitors, powerful Rogue Traders, the Officio Assassinorum, and other such august agencies. An Untouchable’s singular gift makes him an invaluable tool in the God-Emperor’s service. However, many Untouchables themselves consider their ability a curse, for it forever separates them from the rest of humanity. Socially, Untouchables are often ostracized, shunned, and even attacked by those who were once friends and neighbours. Unable to understand the effects of their unique nature, some Untouchables take their own lives rather than face existence alone.
+
+There are some Rogue Trader dynasties in the Koronus Expanse who have spent fortunes seeking out and acquiring Untouchables to further their own endeavours. To have and maintain an Untouchable can be a powerful bargaining chip and advantage when dealing with psychic agents, such as officials of the Adeptus Astra Telepathica, the Inquisition, and even some alien races like the Eldar. The calculating Rogue Trader Jonquin Saul is particularly interested in such people, and he has paid agents across the Expanse to keep him informed of the arrival or discovery of any
 
 ## Requirements
 

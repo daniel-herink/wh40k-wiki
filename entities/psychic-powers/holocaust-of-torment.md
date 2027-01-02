@@ -3,7 +3,7 @@ title: "Holocaust of Torment"
 slug: holocaust-of-torment
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2027-01-01
 lines: [dh1]
 tags: [psychic-power, unique-powers, line-dh1]
 sources:
@@ -28,7 +28,9 @@ Discipline: [Unique Powers](../psychic-disciplines/unique-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The agony and despair felt moment-by-moment by the victim of a Maiden of Pain (see page 131) is unimaginable—held in undying torment between life and death, between the gnawing of daemons at his soul and the ravages of a bodily extinction that does not end. Echoed and amplified by the warp, he can inflict this unbearable torture on others with shattering effect, rupturing reality around them and smashing aside solid matter, flesh, and mind alike. Anything caught in the blast suffers 2d10 R Damage that will bypass any armour other than Field effects or wards and is hurled backwards with great force (treat as the Fling Psychic Power). Anything that survives this attack must pass a Hard (–20) Fear Test or also suffer Warp Shock.
+The agony and despair felt moment-by-moment by the victim of a Maiden of Pain (see page 131) is unimaginable—held in undying torment between life and death, between the gnawing of daemons at his soul and the ravages of a bodily extinction that does not end. Echoed and amplified by the warp, he can inflict this unbearable torture on others with shattering effect, rupturing reality around them and smashing aside solid matter, flesh, and mind alike.
+
+Anything caught in the blast suffers 2d10 R Damage that will bypass any armour other than Field effects or wards and is hurled backwards with great force (treat as the Fling Psychic Power). Anything that survives this attack must pass a Hard (–20) Fear Test or also suffer Warp Shock.
 
 Overbleed: For every 10 points that the power’s Threshold is exceeded, increase the effect radius by 10 metres.
 

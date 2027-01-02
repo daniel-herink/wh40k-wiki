@@ -3,7 +3,7 @@ title: "Xenarch Death-Arc"
 slug: xenarch-death-arc
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -25,7 +25,9 @@ class: ["Basic"]
 
 ### Dark Heresy (1st ed.)
 
-Of the Xenarch of the Northern Rim, little is known, the Imperium having made little attempt to contact them. What technology of theirs has been examined by the Imperium centres around electrical weaponry that utilises capacitors and cells far beyond the technology of the Adeptus Mechanicus. The Xenarch death-arc is a potent, rifle-sized weapon that unleashes a series of arcing bolts of lightning towards its victim. If any of these bolts—deadly in their own right—strike their target, the death-arc channels a far-more powerful arc of electricity along their path, blasting the target into pieces. Any additional shots that strike the same target are combined into a single damage roll, therefore only taking into consideration the effects of Toughness and armour once, rather than once per shot.
+Of the Xenarch of the Northern Rim, little is known, the Imperium having made little attempt to contact them. What technology of theirs has been examined by the Imperium centres around electrical weaponry that utilises capacitors and cells far beyond the technology of the Adeptus Mechanicus. The Xenarch death-arc is a potent, rifle-sized weapon that unleashes a series of arcing bolts of lightning towards its victim. If any of these bolts—deadly in their own right—strike their target, the death-arc channels a far-more powerful arc of electricity along their path, blasting the target into pieces.
+
+Any additional shots that strike the same target are combined into a single damage roll, therefore only taking into consideration the effects of Toughness and armour once, rather than once per shot.
 
 _Source: DH1 The Radical's Handbook, p. 201_
 

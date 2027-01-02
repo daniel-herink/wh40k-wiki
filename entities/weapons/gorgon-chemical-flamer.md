@@ -3,7 +3,7 @@ title: "Gorgon Chemical Flamer"
 slug: gorgon-chemical-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -23,6 +23,8 @@ class: ["Basic"]
 
 ### Dark Heresy (2nd ed.)
 
-Favoured by the followers of more fanatical Ordo Hereticus Inquisitors, the Gorgon utilises corrosive chemicals that leave any survivors with debilitating injuries and lingering sickness. Its specialised design prevents the use of other types of Flame weapon ammunition.
+Favoured by the followers of more fanatical Ordo Hereticus Inquisitors, the Gorgon utilises corrosive chemicals that leave any survivors with debilitating injuries and lingering sickness.
+
+Its specialised design prevents the use of other types of Flame weapon ammunition.
 
 _Source: DH2 Enemies Within, p. 43 (described under “Magnus-pattern “Gorgon” Chemical Flamer”)_

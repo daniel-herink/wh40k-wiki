@@ -3,7 +3,7 @@ title: "Lord Commander Ebongrave"
 slug: lord-commander-ebongrave
 type: npc
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -49,6 +49,10 @@ Lord Commander Ebongrave is a masterful tactician and military leader, though re
 
 ### Lord Commander Ebongrave
 
-Lord Commander Sebiascor Ebongrave leads the Imperium’s forces in the Canis Salient. His paranoia and militant searches for traitors in his own ranks are legendary. The players will quickly have an opportunity to witness this reputation firsthand, but it is appropriate for Battle-Brothers with any knowledge of the Jericho Reach to be aware of his reputation at the beginning of the mission. Ebongrave sees the Tau as a subtle, insidious enemy, their unifying ideology standing in stark contrast to the Imperial Creed, which shields mankind from the corrupting forces of the unknown. He believes the Tau “Greater Good” appeals to men of lax convictions and tempts them away from the righteous path. These men become traitors to their own race, and further the infection of xenos ideas. Ebongrave sees Tau Sympathisers lurking in every social strata and every rank of the Imperium. Because of this natural camouflage, and because tolerance is the way of the enemy, most among the Achilus Crusade agree that an iron hand is the only way to deal with Tau sympathy. As a result, Ebongrave firmly believes that he is exactly the man the Canis Salient needs. However, Ebongrave’s detractors within the Canis Salient claim that his hostility towards his own people only drives them to embrace the ways of the Tau, that his paranoia has turned to delusion, and that he now cares more for his own safety than for the future of the Achilus Crusade. The present situation on Spite embodies this faction’s objections. Spite is the primary Fortress world in the Canis Salient. From a bunker here, deep within his secured Black Zone, Ebongrave issues the orders that press his line forward on the war front and organise the Ebon Cosh patrolling Spite’s city-states for xenos Sympathisers.
+Lord Commander Sebiascor Ebongrave leads the Imperium’s forces in the Canis Salient. His paranoia and militant searches for traitors in his own ranks are legendary. The players will quickly have an opportunity to witness this reputation firsthand, but it is appropriate for Battle-Brothers with any knowledge of the Jericho Reach to be aware of his reputation at the beginning of the mission.
+
+Ebongrave sees the Tau as a subtle, insidious enemy, their unifying ideology standing in stark contrast to the Imperial Creed, which shields mankind from the corrupting forces of the unknown. He believes the Tau “Greater Good” appeals to men of lax convictions and tempts them away from the righteous path. These men become traitors to their own race, and further the infection of xenos ideas. Ebongrave sees Tau Sympathisers lurking in every social strata and every rank of the Imperium. Because of this natural camouflage, and because tolerance is the way of the enemy, most among the Achilus Crusade agree that an iron hand is the only way to deal with Tau sympathy. As a result, Ebongrave firmly believes that he is exactly the man the Canis Salient needs.
+
+However, Ebongrave’s detractors within the Canis Salient claim that his hostility towards his own people only drives them to embrace the ways of the Tau, that his paranoia has turned to delusion, and that he now cares more for his own safety than for the future of the Achilus Crusade. The present situation on Spite embodies this faction’s objections. Spite is the primary Fortress world in the Canis Salient. From a bunker here, deep within his secured Black Zone, Ebongrave issues the orders that press his line forward on the war front and organise the Ebon Cosh patrolling Spite’s city-states for xenos Sympathisers.
 
 _Source: DW Rising Tempest, p. 118, 11_

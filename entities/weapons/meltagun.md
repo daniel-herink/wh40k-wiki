@@ -3,7 +3,7 @@ title: "Meltagun"
 slug: meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,9 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 
 **Melta Weapons** (DH1 Core Rulebook, p. 135): Melta weapons (also known as cookers or melters) are a specialist type of weapon that have short ranges but are devastatingly powerful. Most work by combining highly pressurised gases into an unstable sub-molecular thermal state, which is fired out in an intense blast of heat that can turn even tank armour into molten slag. Targets are vaporised within seconds, usually accompanied by a distinctive hissing sound as the beam boils away the water vapour in the air. To use the various classes of melta weapons you must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents.
 
-**Melta Weapons** (RT Core Rulebook, p. 123): Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents. _Same text in: OW Core Rulebook, p. 180._
+**Melta Weapons** (RT Core Rulebook, p. 123): Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag.
+
+Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents. _Same text in: OW Core Rulebook, p. 180._
 
 **Melta Weapons** (BC Core Rulebook, p. 158): Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly-pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag, hardly recognisable as remains.
 

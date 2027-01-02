@@ -3,7 +3,7 @@ title: "Commerce"
 slug: commerce-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [rt, bc, ow, dh2]
 tags: [skill, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -37,7 +37,11 @@ _Source: RT Core Rulebook, p. 80_
 
 ## Black Crusade
 
-Commerce is an understanding of wealth, value, and exchange and how to use it to either make coin or procure goods and services for the best price possible. This Skill covers everything to do with deal making and business from bartering over chickens in a Feral world market to engineering interstellar trade agreements and ensuring a healthy profit. Commerce also includes an understanding of the value of things and can be used to appraise items or evaluate something potential worth. When Commerce is used against an opponent (such as to broker a trade deal or haggle over a piece of gear) it is always an Opposed Test (see page 91). Commerce opposes and is opposed by either Commerce or Willpower. The GM may call a player to use the Commerce Skill when:
+Commerce is an understanding of wealth, value, and exchange and how to use it to either make coin or procure goods and services for the best price possible. This Skill covers everything to do with deal making and business from bartering over chickens in a Feral world market to engineering interstellar trade agreements and ensuring a healthy profit. Commerce also includes an understanding of the value of things and can be used to appraise items or evaluate something potential worth.
+
+When Commerce is used against an opponent (such as to broker a trade deal or haggle over a piece of gear) it is always an Opposed Test (see page 91). Commerce opposes and is opposed by either Commerce or Willpower.
+
+The GM may call a player to use the Commerce Skill when:
 
 - They want to get a good price for something.
 - They wish to start a lucrative business venture.
@@ -71,7 +75,11 @@ _Source: BC Core Rulebook, p. 98–99_
 
 ## Only War
 
-Commerce is an understanding of trade, value, and exchange amongst the varying ranks of the Imperial Guard, how to barter for the best deal possible, and even acquire contraband gear. This Skill covers everything to do with deal making and exchange from swapping extra rations for a pack of lho-sticks to acquiring xenos tech while keeping out from under the watchful eyes of the Commisariat. Commerce also includes an understanding of the value of things and can be used to appraise items or evaluate something’s potential worth. When Commerce is used against an opponent (such as to gain a bonus on a Logistics Test) it is always an Opposed Test (see page 31). Commerce opposes, and is opposed by, either Commerce or Willpower. The GM can call a player to use the Commerce Skill when:
+Commerce is an understanding of trade, value, and exchange amongst the varying ranks of the Imperial Guard, how to barter for the best deal possible, and even acquire contraband gear. This Skill covers everything to do with deal making and exchange from swapping extra rations for a pack of lho-sticks to acquiring xenos tech while keeping out from under the watchful eyes of the Commisariat. Commerce also includes an understanding of the value of things and can be used to appraise items or evaluate something’s potential worth.
+
+When Commerce is used against an opponent (such as to gain a bonus on a Logistics Test) it is always an Opposed Test (see page 31). Commerce opposes, and is opposed by, either Commerce or Willpower.
+
+The GM can call a player to use the Commerce Skill when:
 
 - He wants to gain a bonus to a Logistics Test (see page 161)
 - He wishes to track down a rare item in camp.
@@ -97,7 +105,13 @@ _Source: OW Core Rulebook, p. 120_
 
 ## Dark Heresy (2nd ed.)
 
-The worlds of the Imperium are highly specialised and woven together in a huge, interconnected web to transport goods and services to ensure mutual survival. Few, if any, planets could hope to survive on their own for more than a few months without external support. Forge worlds need food and raw materials from other systems, agri-worlds can seldom produce the machinery required for their harvests, and hive worlds are often so densely occupied that their only local product is the world’s population. The Commerce skill represents the understanding of trade, value, and exchange, which allows these worlds to continue to exist at a planetary level, and also more locally at a habway marketplace. Many within the Imperium’s vast bureaucracy, and even its military, learn this skill. All humans must practise it to a certain degree, as they acquire the basic necessities for life. Ultimately, thieves and merchants are the most adept, as they must know the value of any goods they plan to steal or sell. When Commerce is used against an opponent (such as to gain a bonus on a Requisition test) it is always an Opposed test (see page 24). Commerce opposes, and is opposed by, either Commerce or Willpower. The GM can call on a player to use the Commerce skill when:
+The worlds of the Imperium are highly specialised and woven together in a huge, interconnected web to transport goods and services to ensure mutual survival. Few, if any, planets could hope to survive on their own for more than a few months without external support. Forge worlds need food and raw materials from other systems, agri-worlds can seldom produce the machinery required for their harvests, and hive worlds are often so densely occupied that their only local product is the world’s population. The Commerce skill represents the understanding of trade, value, and exchange, which allows these worlds to continue to exist at a planetary level, and also more locally at a habway marketplace.
+
+Many within the Imperium’s vast bureaucracy, and even its military, learn this skill. All humans must practise it to a certain degree, as they acquire the basic necessities for life. Ultimately, thieves and merchants are the most adept, as they must know the value of any goods they plan to steal or sell.
+
+When Commerce is used against an opponent (such as to gain a bonus on a Requisition test) it is always an Opposed test (see page 24). Commerce opposes, and is opposed by, either Commerce or Willpower.
+
+The GM can call on a player to use the Commerce skill when:
 
 - He wants to gain a bonus when attempting a Requisition test (see “The Emperor Provides...” on page 143).
 - He wishes to track down a rare item in a hive market.

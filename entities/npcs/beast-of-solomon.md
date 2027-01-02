@@ -3,7 +3,7 @@ title: "Beast of Solomon"
 slug: beast-of-solomon
 type: npc
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1]
 tags: [npc, beasts-and-monsters, line-dh1]
 sources:
@@ -54,6 +54,8 @@ _Source: DH1 Disciples of the Dark Gods, p. 108_
 
 ## Description
 
-The following represents one possible example of what the Beast might be—a hideous xenos predator stalking Solomon’s industrial wastes. A huge creature, part serpentine and part insectile in outline and wholly, utterly alien, this nightmare made flesh can wait with inhuman patience amongst the bleeding fumes of the still-stacks and chem-refineries for its prey. Blind, it is able to sense the slightest vibration in the air and track the smallest trace of scent. It can stalk its prey for hours before striking, its mottled carapace shifting colour to match its environment. Targeting lone victims or small isolated groups, it kills as if its deep-bred instincts know that it must remain hidden. Once ready it uncoils, its taloned limbs propelling it swiftly forward with no more sound than the wind. Victims may catch a glimpse of its many rows of needle sharp teeth and may even manage to let out a short cry before they are cruelly silenced, to be remembered only as part of another whispered tale.
+The following represents one possible example of what the Beast might be—a hideous xenos predator stalking Solomon’s industrial wastes.
+
+A huge creature, part serpentine and part insectile in outline and wholly, utterly alien, this nightmare made flesh can wait with inhuman patience amongst the bleeding fumes of the still-stacks and chem-refineries for its prey. Blind, it is able to sense the slightest vibration in the air and track the smallest trace of scent. It can stalk its prey for hours before striking, its mottled carapace shifting colour to match its environment. Targeting lone victims or small isolated groups, it kills as if its deep-bred instincts know that it must remain hidden. Once ready it uncoils, its taloned limbs propelling it swiftly forward with no more sound than the wind. Victims may catch a glimpse of its many rows of needle sharp teeth and may even manage to let out a short cry before they are cruelly silenced, to be remembered only as part of another whispered tale.
 
 _Source: DH1 Disciples of the Dark Gods, p. 108_

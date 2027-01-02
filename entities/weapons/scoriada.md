@@ -3,7 +3,7 @@ title: "Scoriada"
 slug: scoriada
 type: weapon
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -23,6 +23,8 @@ class: ["Melee"]
 
 ### Dark Heresy (1st ed.)
 
-Scoriada are whips made from strips of knotted cloth or soft leather. They are used to inflict corporal mortification, either on one’s self or on another. While the Scoriada does little to no damage by itself, extended use can cause severe bruising and raise welts. A Scoriada only does damage equal to the character’s Strength Bonus when used as a weapon. When used by a character with the Flagellant talent to perform daily mortification, the character may make a Hard (-10) Toughness Test, and if successful they do not suffer a wound as a result of using the Flagellant talent.
+Scoriada are whips made from strips of knotted cloth or soft leather. They are used to inflict corporal mortification, either on one’s self or on another. While the Scoriada does little to no damage by itself, extended use can cause severe bruising and raise welts.
+
+A Scoriada only does damage equal to the character’s Strength Bonus when used as a weapon. When used by a character with the Flagellant talent to perform daily mortification, the character may make a Hard (-10) Toughness Test, and if successful they do not suffer a wound as a result of using the Flagellant talent.
 
 _Source: DH1 Blood of Martyrs, p. 117_

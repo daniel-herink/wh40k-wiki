@@ -3,7 +3,7 @@ title: "Carouse"
 slug: carouse-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -50,7 +50,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 226–227_
 
 ## Rogue Trader
 
-The Carouse Skill is used to resist the effects of alcohol and narcotics. Frequent imbibers can build up quite a tolerance to inebriants, remaining clear-headed and lucid while those across the table find their judgement or capabilities diminished. The Explorer makes a Skill Test whenever he suffers the effects of alcohol or similar intoxicants. Each time he would otherwise suffer from the effects of an intoxicant, make a Carouse Test. Failure indicates he has gained a level of Fatigue or suffers the side effects of the substance. Should he lose conscious, the Explorer will remain passed out for a number of hours equal to 1d10 minus his Toughness Bonus (minimum 1 hour).
+The Carouse Skill is used to resist the effects of alcohol and narcotics. Frequent imbibers can build up quite a tolerance to inebriants, remaining clear-headed and lucid while those across the table find their judgement or capabilities diminished. The Explorer makes a Skill Test whenever he suffers the effects of alcohol or similar intoxicants.
+
+Each time he would otherwise suffer from the effects of an intoxicant, make a Carouse Test. Failure indicates he has gained a level of Fatigue or suffers the side effects of the substance. Should he lose conscious, the Explorer will remain passed out for a number of hours equal to 1d10 minus his Toughness Bonus (minimum 1 hour).
 
 _Source: RT Core Rulebook, p. 78_
 

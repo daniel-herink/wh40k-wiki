@@ -3,7 +3,7 @@ title: "Precognition"
 slug: precognition
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1, bc, ow, dh2]
 tags: [psychic-power, minor-psychic-powers, ascended-powers, divination, line-dh1, line-bc, line-ow, line-dh2]
 sources:
@@ -47,7 +47,11 @@ _Source: DH1 Core Rulebook, p. 168_
 
 ### Dark Heresy (1st ed.): Ascension
 
-One aspect of temporal manipulation that most often manifests in psykers is the ability of precognition—an ability to see the myriad possibilities of the future. Even the strongest psykers can only see the possibilities of the next few moments of their life, and even then, only for a brief instant. However, that can often be enough. While in combat, precognition can be used at any time during the psyker’s turn, and its effects last until the beginning of the psyker’s next turn. After the power is manifested, the psyker can re-roll any failed Ballistic Skill, Weapon Skill, [Dodge](../skills/dodge-skill.md), and [Parry](../skills/parry-skill.md) Tests (his glimpse of the future showing him which of his actions will be successful and which will fail). Out of combat, this power can be used in a similar way, allowing the psyker to determine whether actions will be successful or not before undertaking them. However, as this power only allows the psyker to see a few moments into the future, each manifestation only allows him to determine the success of an action that would take roughly six seconds. As an example, the psyker could tell if entering a passcode into a secured door would set off an alarm or not, but could not predict how a suspect would react over the course of an interrogation.
+One aspect of temporal manipulation that most often manifests in psykers is the ability of precognition—an ability to see the myriad possibilities of the future. Even the strongest psykers can only see the possibilities of the next few moments of their life, and even then, only for a brief instant. However, that can often be enough.
+
+While in combat, precognition can be used at any time during the psyker’s turn, and its effects last until the beginning of the psyker’s next turn. After the power is manifested, the psyker can re-roll any failed Ballistic Skill, Weapon Skill, [Dodge](../skills/dodge-skill.md), and [Parry](../skills/parry-skill.md) Tests (his glimpse of the future showing him which of his actions will be successful and which will fail).
+
+Out of combat, this power can be used in a similar way, allowing the psyker to determine whether actions will be successful or not before undertaking them. However, as this power only allows the psyker to see a few moments into the future, each manifestation only allows him to determine the success of an action that would take roughly six seconds. As an example, the psyker could tell if entering a passcode into a secured door would set off an alarm or not, but could not predict how a suspect would react over the course of an interrogation.
 
 Overbleed: For every 8 points by which the psyker exceeds the threshold, he may extend the effects of precognition for one additional round while in Combat, or for an additional six seconds outside of combat.
 
@@ -55,7 +59,9 @@ _Source: DH1 Ascension, p. 135_
 
 ### Black Crusade
 
-The psyker’s mind skims the warp for glimpses of the immediate future, seeking to discern threats to himself so that he may avoid them. Many latent psykers are unknowing of the gift they possess, considering their survival to be a matter of luck, while Eldar seers describe it as an act of defiance against the fate-weaving Crone Goddess, Morai-Heg. While this power remains in effect, the psyker gains a bonus to all Evasion Tests equal to twice his Psy Rating.
+The psyker’s mind skims the warp for glimpses of the immediate future, seeking to discern threats to himself so that he may avoid them. Many latent psykers are unknowing of the gift they possess, considering their survival to be a matter of luck, while Eldar seers describe it as an act of defiance against the fate-weaving Crone Goddess, Morai-Heg.
+
+While this power remains in effect, the psyker gains a bonus to all Evasion Tests equal to twice his Psy Rating.
 
 Also known as: Momentary Foresight, Defy the Crone, Fortune’s Favour.
 
@@ -63,7 +69,9 @@ _Source: BC Core Rulebook, p. 227_
 
 ### Only War
 
-Such is the psyker’s power that he has witnessed every action, every decision, that will bring his Squad to victory. With tremendous focus he uses his power to impart this incredible knowledge to his allies, guiding them along the true path to victory. The psyker gains a number of re-rolls equal to his Psy Rating that last until the beginning of the his next Turn. For the duration of that Round, whenever an ally in range, or the psyker himself, rolls a Test or Damage Roll, the psyker may spend one of these re-rolls to allow that ally to re-roll all dice involved in that Test or Damage Roll. If the psyker is killed or rendered unconscious before the beginning of his next Turn, all remaining re-rolls are lost.
+Such is the psyker’s power that he has witnessed every action, every decision, that will bring his Squad to victory. With tremendous focus he uses his power to impart this incredible knowledge to his allies, guiding them along the true path to victory.
+
+The psyker gains a number of re-rolls equal to his Psy Rating that last until the beginning of the his next Turn. For the duration of that Round, whenever an ally in range, or the psyker himself, rolls a Test or Damage Roll, the psyker may spend one of these re-rolls to allow that ally to re-roll all dice involved in that Test or Damage Roll. If the psyker is killed or rendered unconscious before the beginning of his next Turn, all remaining re-rolls are lost.
 
 _Source: OW Core Rulebook, p. 233_
 

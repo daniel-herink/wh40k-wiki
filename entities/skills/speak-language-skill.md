@@ -3,7 +3,7 @@ title: "Speak Language"
 slug: speak-language-skill
 type: skill
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw]
 tags: [skill, line-dh1, line-rt, line-dw]
 sources:
@@ -52,7 +52,9 @@ _Source: DH1 Core Rulebook, p. 108_
 
 ### More uses from The Inquisitor's Handbook
 
-Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect and Tribal Dialect. Other languages may be available at the GMs discretion. Knowledge of a variety of languages can broaden your ability to deal with the indigenous peoples of the worlds you explore, allowing you to communicate easily without having to resort to pantomime.
+Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect and Tribal Dialect. Other languages may be available at the GMs discretion.
+
+Knowledge of a variety of languages can broaden your ability to deal with the indigenous peoples of the worlds you explore, allowing you to communicate easily without having to resort to pantomime.
 
 #### Understanding Similar Languages
 

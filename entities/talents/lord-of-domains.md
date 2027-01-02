@@ -3,7 +3,7 @@ title: "Lord of Domains"
 slug: lord-of-domains
 type: talent
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2027-01-01
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -37,6 +37,8 @@ _Source: DH1 Ascension, p. 117_
 | Fortified Manse | 10 | A large building with several wings, extensive security, guards, library, dungeon, and other facilities |
 | Grand Estate | 15 | A vast area of land, or volume of hive, enclosed and guarded; several separate buildings exist within it, the primary manse is vast and houses luxurious living quarters |
 
-The table above presents only broad guidelines of the cost and nature of domains and Game Masters should feel free to modify them as they see fit for the needs of their campaign. The players and GM may mutually agree on any details they please about the holdings (such as names, layout, etc.), but can also keep such details vague. It is also recommended that the player selecting this Talent talk over this selection with the rest of the group. If a player wishes to use a resource that is linked to one of their domains, such as guards, then the Game Master may either make a judgement about what is available from a domain or may opt to decide randomly if a domain has such a resource available for use by its masters. To decide if a domain has a particular item, the character makes a resource test using the domain’s Influence. For example, if a character thought that he might have a particular book about archaic history in the Library of his Grand Estate, he would make a resource test using the estate’s Influence of 15. If the test is passed, the book is found to be in the library. If the test is failed, then the book is not in the estate’s library or perhaps simply cannot be found.
+The table above presents only broad guidelines of the cost and nature of domains and Game Masters should feel free to modify them as they see fit for the needs of their campaign. The players and GM may mutually agree on any details they please about the holdings (such as names, layout, etc.), but can also keep such details vague. It is also recommended that the player selecting this Talent talk over this selection with the rest of the group.
+
+If a player wishes to use a resource that is linked to one of their domains, such as guards, then the Game Master may either make a judgement about what is available from a domain or may opt to decide randomly if a domain has such a resource available for use by its masters. To decide if a domain has a particular item, the character makes a resource test using the domain’s Influence. For example, if a character thought that he might have a particular book about archaic history in the Library of his Grand Estate, he would make a resource test using the estate’s Influence of 15. If the test is passed, the book is found to be in the library. If the test is failed, then the book is not in the estate’s library or perhaps simply cannot be found.
 
 _Source: DH1 Ascension, p. 117–118_

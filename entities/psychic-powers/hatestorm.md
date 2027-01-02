@@ -3,7 +3,7 @@ title: "Hatestorm"
 slug: hatestorm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-01
 lines: [bc]
 tags: [psychic-power, unaligned-powers, line-bc]
 sources:
@@ -29,7 +29,9 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-The Sorcerer calls upon the dark gods to gift him with a portion of their own hatred, and becomes the crackling focus of an aura of dark energy. Anyone caught within this explosion of unholy power finds himself with a psychotic hatred of all living things, hurling themselves at their foes at the first opportunity. The hellish psychic echoes of the warp are easy for a Sorcerer to find, though a challenge to control, often proving overwhelming for the unsuspecting. While this power remains in effect, the Sorcerer, and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. They will remain in this state for as long as they remain within the power’s radius. The Sorcerer may continue to manifest psychic powers even while Frenzied.
+The Sorcerer calls upon the dark gods to gift him with a portion of their own hatred, and becomes the crackling focus of an aura of dark energy. Anyone caught within this explosion of unholy power finds himself with a psychotic hatred of all living things, hurling themselves at their foes at the first opportunity. The hellish psychic echoes of the warp are easy for a Sorcerer to find, though a challenge to control, often proving overwhelming for the unsuspecting.
+
+While this power remains in effect, the Sorcerer, and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. They will remain in this state for as long as they remain within the power’s radius. The Sorcerer may continue to manifest psychic powers even while Frenzied.
 
 Also known as: Dream of Rage, Deluge of Fury.
 

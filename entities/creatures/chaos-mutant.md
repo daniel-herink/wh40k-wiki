@@ -3,7 +3,7 @@ title: "Chaos Mutant"
 slug: chaos-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [ow]
 tags: [creature, mutants, line-ow]
 sources:
@@ -50,6 +50,8 @@ _Source: OW Core Rulebook, p. 354_
 
 ## Description
 
-The winds of the Warp blow through the galaxy, carrying mutation and corruption as surely on their blustering gales as their faint breezes. Though the Inquisition is ever vigilant for signs of mutation and taint among the teeming populations of the Imperium, there are always those who slip by undetected. Given the sheer magnitude of Imperial populations, if even a minuscule fraction of those born with Warp-taint were to escape their notice and band together across an entire sector, they would be a force to be reckoned with. Dispossessed, despised, and reviled, mutants harbour no love for the men and women who would kill them out of fear and loathing. It is for that reason, that those who would wage war against the servants of the God-Emperor have found the mutant outcasts of mankind to be a formidable weapon. Gathered into great hordes, mutants swarm the battlefield; a ruinous mass of twisted flesh, writhing tentacles, and gnashing mouths; teeming hosts, disorderly and undisciplined, yet dangerous in the extreme. Often seen as cannon-fodder by their superiors, mutants are just as abused and manipulated as they would have been had they stayed in the shadows of the Imperium, yet their loyalty to those dark forces that would make use of them is nearly limitless, unshaken by horrific losses or personal injuries. Given shabby, if any, armour and unreliable weapons, hordes of mutants are often commanded to lope, limp, and bound directly into the waiting guns of enemy forces; their commanders using them as little more than a screen of living flesh behind which they can advance their more valuable troops.
+The winds of the Warp blow through the galaxy, carrying mutation and corruption as surely on their blustering gales as their faint breezes. Though the Inquisition is ever vigilant for signs of mutation and taint among the teeming populations of the Imperium, there are always those who slip by undetected. Given the sheer magnitude of Imperial populations, if even a minuscule fraction of those born with Warp-taint were to escape their notice and band together across an entire sector, they would be a force to be reckoned with. Dispossessed, despised, and reviled, mutants harbour no love for the men and women who would kill them out of fear and loathing. It is for that reason, that those who would wage war against the servants of the God-Emperor have found the mutant outcasts of mankind to be a formidable weapon.
+
+Gathered into great hordes, mutants swarm the battlefield; a ruinous mass of twisted flesh, writhing tentacles, and gnashing mouths; teeming hosts, disorderly and undisciplined, yet dangerous in the extreme. Often seen as cannon-fodder by their superiors, mutants are just as abused and manipulated as they would have been had they stayed in the shadows of the Imperium, yet their loyalty to those dark forces that would make use of them is nearly limitless, unshaken by horrific losses or personal injuries. Given shabby, if any, armour and unreliable weapons, hordes of mutants are often commanded to lope, limp, and bound directly into the waiting guns of enemy forces; their commanders using them as little more than a screen of living flesh behind which they can advance their more valuable troops.
 
 _Source: OW Core Rulebook, p. 354_

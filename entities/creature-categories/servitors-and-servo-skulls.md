@@ -3,7 +3,7 @@ title: "Servitors and servo-skulls"
 slug: servitors-and-servo-skulls
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -102,7 +102,11 @@ _Source: DH1 Blood of Martyrs, p. 123_
 
 Ancient pacts agreed in ages past with the Adeptus Mechanicus generally forbid most Imperial agencies from utilising machine-spirits beyond a certain level of sophistication, and in any event most humans typically regard such devices as inherently blasphemous. Culturally, the Imperium is far more acclimatised to the idea of heavily cyberised systems that incorporate organic parts, with the trepanned crania of criminals and animals emptied for use as the control systems of heavy machinery, weapons, and vessels.
 
-Servitors—lobotomised, cyberised, and repurposed criminals or cultured organic organisms are ubiquitous across the entirety of human space, and most citizens of the Imperium hardly spare them a second glance. Much of the Imperium’s heavy industry is dependent to a degree upon these sad, brain-dead creatures, who shuffle mindlessly from task to task, lifting, cleaning, or carrying out other tedious or hazardous duties by means of equipment attached to their bodies or welded to their surgically modified limbs. The Arbites will, on occasion, make use of servitors, but generally not to the same extent as other branches of the Adeptus Terra. The Arbites pride themselves on being a disciplined and self-reliant force, and there is an unspoken belief in many Precinct Fortresses that excessive reliance upon servitors fosters a spirit of dependence far removed from the proper, spartan ethic of the organisation. Despite this, some servitors do serve to the best of their limited abilities within the Arbites, typically performing duties which can free Arbitrators to carry out their law enforcement roles. For example, emplaced gun servitors are used extensively within Precincts for sentry duty, and a handful of other heavily modified designs are used for other more specialist roles. The Arbites have in their service cyber-constructs, devices that incorporate the instincts of animals. Canids and avians are all employed for this purpose. Such animals are usually crafted in special Adeptus Mechanicus facilities, such as Hive Subrique, which provides the vast majority of such constructs for the Calixian Arbites.
+Servitors—lobotomised, cyberised, and repurposed criminals or cultured organic organisms are ubiquitous across the entirety of human space, and most citizens of the Imperium hardly spare them a second glance. Much of the Imperium’s heavy industry is dependent to a degree upon these sad, brain-dead creatures, who shuffle mindlessly from task to task, lifting, cleaning, or carrying out other tedious or hazardous duties by means of equipment attached to their bodies or welded to their surgically modified limbs.
+
+The Arbites will, on occasion, make use of servitors, but generally not to the same extent as other branches of the Adeptus Terra. The Arbites pride themselves on being a disciplined and self-reliant force, and there is an unspoken belief in many Precinct Fortresses that excessive reliance upon servitors fosters a spirit of dependence far removed from the proper, spartan ethic of the organisation. Despite this, some servitors do serve to the best of their limited abilities within the Arbites, typically performing duties which can free Arbitrators to carry out their law enforcement roles. For example, emplaced gun servitors are used extensively within Precincts for sentry duty, and a handful of other heavily modified designs are used for other more specialist roles.
+
+The Arbites have in their service cyber-constructs, devices that incorporate the instincts of animals. Canids and avians are all employed for this purpose. Such animals are usually crafted in special Adeptus Mechanicus facilities, such as Hive Subrique, which provides the vast majority of such constructs for the Calixian Arbites.
 
 _Source: DH1 Book of Judgement, p. 72–73_
 

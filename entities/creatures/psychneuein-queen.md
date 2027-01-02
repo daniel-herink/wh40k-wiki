@@ -3,7 +3,7 @@ title: "Psychneuein Queen"
 slug: psychneuein-queen
 type: creature
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dw]
 tags: [creature, beasts-and-monsters, line-dw]
 sources:
@@ -50,6 +50,8 @@ _Source: DW Ark of Lost Souls, p. 137_
 
 ## Description
 
-Thankfully rare, it is posited by the Magos Biologis scholars of the Deathwatch that the Psychneuein breeds that they have titled “queens” require special conditions to create. The special circumstances that are necessary for a grub to become a queen instead of a drone have never been replicated. However, those rare few that have been encountered were sighted aboard the Space Hulk Mortis Thule. These beasts are extremely dangerous, not only for their enormous size and ferocious manner, but also for their ability to spread their vile brood across the stars. Large, bloated, potently psychic, and extremely strong and resilient, a Psychneuein queen is a deadly foe, the kind of creature that only the mightiest and most resolute warriors can hope to combat.
+Thankfully rare, it is posited by the Magos Biologis scholars of the Deathwatch that the Psychneuein breeds that they have titled “queens” require special conditions to create. The special circumstances that are necessary for a grub to become a queen instead of a drone have never been replicated. However, those rare few that have been encountered were sighted aboard the Space Hulk Mortis Thule. These beasts are extremely dangerous, not only for their enormous size and ferocious manner, but also for their ability to spread their vile brood across the stars.
+
+Large, bloated, potently psychic, and extremely strong and resilient, a Psychneuein queen is a deadly foe, the kind of creature that only the mightiest and most resolute warriors can hope to combat.
 
 _Source: DW Ark of Lost Souls, p. 137_

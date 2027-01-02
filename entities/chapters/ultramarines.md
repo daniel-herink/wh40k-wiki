@@ -3,7 +3,7 @@ title: "Ultramarines"
 slug: ultramarines
 type: chapter
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 lines: [dw]
 tags: [chapter, line-dw]
 sources:
@@ -19,15 +19,27 @@ sources:
 
 ## Characters of the Chapter
 
-The Ultramarines often serve as the standard against which all Space Marines are measured, and these qualities encompass a variety of strengths, from tactical skill to strategic genius. Ultramarines Space Marines gain the following benefits: +5 to two Characteristics of the player’s choice, and the Favoured Son Solo Mode ability (see page 218).
+The Ultramarines often serve as the standard against which all Space Marines are measured, and these qualities encompass a variety of strengths, from tactical skill to strategic genius.
+
+Ultramarines Space Marines gain the following benefits: +5 to two Characteristics of the player’s choice, and the Favoured Son Solo Mode ability (see page 218).
 
 ## Demeanour: Honour the Codex
 
-Honour the Codex is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Ultramarines Chapter. In all of their duties, from battle to study, the Ultramarines are thorough, analytical, and attentive to every detail. They are slow to anger and rarely make a rash decision. By constant recourse to the articles of faith enshrined within the Codex Astartes, the Ultramarines are able to face any eventuality with wellpractised battle drills and established doctrine. In their dealings with Battle-Brothers from other Chapters, Ultramarines often fulfil the role of facilitator and peacemaker. While the Battle-Brothers of some Chapters display extremes of character, from hotheaded to taciturn, the Ultramarines are balanced in their approach, and often able to broker agreements between wildly differing points of view. This is evidenced in the fact that a high proportion of Deathwatch leaders are drawn from the Ultramarines and their successors, a fact that has more to do with their outlook and character than it does with their numerical superiority. An Ultramarine is likely to turn to the vast tracts of the Codex Astartes that he has memorised for the solution to a problem.
+Honour the Codex is a [Demeanour](../character-creation/demeanours-dw.md) (see page 32) unique to Space Marines from the Ultramarines Chapter.
+
+In all of their duties, from battle to study, the Ultramarines are thorough, analytical, and attentive to every detail. They are slow to anger and rarely make a rash decision. By constant recourse to the articles of faith enshrined within the Codex Astartes, the Ultramarines are able to face any eventuality with wellpractised battle drills and established doctrine.
+
+In their dealings with Battle-Brothers from other Chapters, Ultramarines often fulfil the role of facilitator and peacemaker. While the Battle-Brothers of some Chapters display extremes of character, from hotheaded to taciturn, the Ultramarines are balanced in their approach, and often able to broker agreements between wildly differing points of view. This is evidenced in the fact that a high proportion of Deathwatch leaders are drawn from the Ultramarines and their successors, a fact that has more to do with their outlook and character than it does with their numerical superiority.
+
+An Ultramarine is likely to turn to the vast tracts of the Codex Astartes that he has memorised for the solution to a problem.
 
 ## Combat Doctrine
 
-As befits the Chapter of Roboute Guilliman, the Ultramarines adhere rigidly to the tenets laid down in the Codex Astartes. For ten thousand years they have fought in the manner described in its holy pages. Other Chapters may freely interpret the words of Guilliman, but to the Ultramarines such deviation is unthinkable. The Codex Astartes is a work of divine wisdom, sanctified by the Emperor himself, and the Ultramarines see no reason to deviate from it. The lifelong lessons of discipline and self-reliance that are instilled in the people of Ultramar from birth give them the strength of character to hold true to teachings over ten thousand years old. For any given tactical situation, the Codex offers hundreds of pages devoted to how it may be met and overcome. Each warrior of the Chapter is required to memorise whole sections of the Codex so that within a company there exists an entire record of the Codex’s tenets. The wisdom of thousands of the Imperium’s warriors has contributed to the Codex, and details on everything from unit markings to launching a fullscale planetary assault are contained within its pages. This is not to say that the Ultramarines are hidebound or unimaginative in their thinking, for it must not be forgotten that Primarch Roboute Guilliman is regarded as one of the most imaginative and innovative military thinkers of all time. It is rather a deep-seated belief that every problem can be solved with recourse to the Codex Astartes, that there is no need to reinvent solutions to dilemmas solved long ago. By their strict adherence to the Codex, the Ultramarines are in fact freed by it. The success of this doctrine is self-evident in the countless thousands of battle honours the Chapter has earned over ten millennia of loyal service to the Imperium.
+As befits the Chapter of Roboute Guilliman, the Ultramarines adhere rigidly to the tenets laid down in the Codex Astartes. For ten thousand years they have fought in the manner described in its holy pages. Other Chapters may freely interpret the words of Guilliman, but to the Ultramarines such deviation is unthinkable. The Codex Astartes is a work of divine wisdom, sanctified by the Emperor himself, and the Ultramarines see no reason to deviate from it. The lifelong lessons of discipline and self-reliance that are instilled in the people of Ultramar from birth give them the strength of character to hold true to teachings over ten thousand years old.
+
+For any given tactical situation, the Codex offers hundreds of pages devoted to how it may be met and overcome. Each warrior of the Chapter is required to memorise whole sections of the Codex so that within a company there exists an entire record of the Codex’s tenets. The wisdom of thousands of the Imperium’s warriors has contributed to the Codex, and details on everything from unit markings to launching a fullscale planetary assault are contained within its pages.
+
+This is not to say that the Ultramarines are hidebound or unimaginative in their thinking, for it must not be forgotten that Primarch Roboute Guilliman is regarded as one of the most imaginative and innovative military thinkers of all time. It is rather a deep-seated belief that every problem can be solved with recourse to the Codex Astartes, that there is no need to reinvent solutions to dilemmas solved long ago. By their strict adherence to the Codex, the Ultramarines are in fact freed by it. The success of this doctrine is self-evident in the countless thousands of battle honours the Chapter has earned over ten millennia of loyal service to the Imperium.
 
 ## Pasts
 
@@ -71,7 +83,9 @@ _Source: DW First Founding, p. 75_
 
 How Oaths work is described under [Oath-Taking](../rules/missions.md#oath-taking-dw).
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Ultramarines Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch Rulebook. Taken upon a volume of the Codex Astartes, the Oath of Duty is an avowal of one’s duty, stated for all to hear and its fulfilment is promised upon a sacred tome. The Ultramarines hold that an oath sworn upon something sacred is unbreakable, for to break such a vow would not only be disgraceful, but blasphemous, and few can refute such reasoning.
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Ultramarines Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch Rulebook.
+
+Taken upon a volume of the Codex Astartes, the Oath of Duty is an avowal of one’s duty, stated for all to hear and its fulfilment is promised upon a sacred tome. The Ultramarines hold that an oath sworn upon something sacred is unbreakable, for to break such a vow would not only be disgraceful, but blasphemous, and few can refute such reasoning.
 
 **Prerequisite:** Any Battle-Brother of the Ultramarines Chapter.
 

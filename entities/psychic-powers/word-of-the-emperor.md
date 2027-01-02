@@ -3,7 +3,7 @@ title: "Word of the Emperor"
 slug: word-of-the-emperor
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [dh1, dw, dh2]
 tags: [psychic-power, ascended-powers, ultramarines-powers, sanctic-daemonology, line-dh1, line-dw, line-dh2]
 sources:
@@ -34,7 +34,9 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Ultra
 
 ### Dark Heresy (1st ed.)
 
-The psyker’s belief in the power of the Emperor is so strong, it overpowers the minds and wills of the Daemon and unbeliever. His holy liturgies and chants crush their puny psyches. The psyker may select a number of targets equal to his Willpower Bonus. Each must make a Hard (–20) Willpower Test. If they fail the test, they must forego their next turn. If they fail the test by 4 degrees or more, they take 2d10 damage ignoring armour and toughness as the holy words of the Imperial Creed sear their minds and cause their ears to bleed. If a target fails the first test, he must make a Challenging (+0) Willpower Test on the next turn they can act or forego that turn as well. This continues until he makes a Willpower Test or Combat ends. This power has no effect against a staunch and true believer of the Imperial Creed (the GM should determine who qualifies as this).
+The psyker’s belief in the power of the Emperor is so strong, it overpowers the minds and wills of the Daemon and unbeliever. His holy liturgies and chants crush their puny psyches. The psyker may select a number of targets equal to his Willpower Bonus. Each must make a Hard (–20) Willpower Test. If they fail the test, they must forego their next turn. If they fail the test by 4 degrees or more, they take 2d10 damage ignoring armour and toughness as the holy words of the Imperial Creed sear their minds and cause their ears to bleed. If a target fails the first test, he must make a Challenging (+0) Willpower Test on the next turn they can act or forego that turn as well. This continues until he makes a Willpower Test or Combat ends.
+
+This power has no effect against a staunch and true believer of the Imperial Creed (the GM should determine who qualifies as this).
 
 Overbleed: For every 10 points by which the psyker exceeds the threshold, he can increase the difficulty of the initial and subsequent Willpower Tests by one step.
 

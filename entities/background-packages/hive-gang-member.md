@@ -3,7 +3,7 @@ title: "Hive Gang Member"
 slug: hive-gang-member
 type: background-package
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2027-01-01
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -30,6 +30,10 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 ## Background
 
-The dark, claustrophobic, underhives of places like Gunmetal City and Hive Subrique are dangerous, and near lawless, places. Where the Enforcers or Arbitrators rarely venture, the Gangs are the only law. Operating in loose groups, these gang members protect their territory and collect their own taxes from the local population. Sometimes they are respected protectors, other times they are tiny tyrants, lording over their fellow underhive citizens. Agents of the Inqusition will often conscript local gang members to aid in their investigation, and if the scum proves useful, an Inquisitor may make this appointment permenant. A more common route into Inquisitorial service is for gang members to be drafted into any number of Imperial organisations, as they are Imperial Citizens, after all. Sent with a tithe of recruits to the Imperial Guard, or even placed on one of the fabled Black Ships, the ganger must survive in extreme circumstances. This flexibility makes him a perfect recruit for the Inquisition, and some undoubtedly find their destiny in service to the Holy Ordos.
+The dark, claustrophobic, underhives of places like Gunmetal City and Hive Subrique are dangerous, and near lawless, places. Where the Enforcers or Arbitrators rarely venture, the Gangs are the only law. Operating in loose groups, these gang members protect their territory and collect their own taxes from the local population. Sometimes they are respected protectors, other times they are tiny tyrants, lording over their fellow underhive citizens.
+
+Agents of the Inqusition will often conscript local gang members to aid in their investigation, and if the scum proves useful, an Inquisitor may make this appointment permenant.
+
+A more common route into Inquisitorial service is for gang members to be drafted into any number of Imperial organisations, as they are Imperial Citizens, after all. Sent with a tithe of recruits to the Imperial Guard, or even placed on one of the fabled Black Ships, the ganger must survive in extreme circumstances. This flexibility makes him a perfect recruit for the Inquisition, and some undoubtedly find their destiny in service to the Holy Ordos.
 
 _Source: DH1 Book of Judgement, p. 39_

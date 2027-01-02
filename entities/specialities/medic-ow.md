@@ -3,7 +3,7 @@ title: "Medic (OW)"
 slug: medic-ow
 type: ow-speciality
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [ow]
 tags: [speciality, guardsman, line-ow]
 sources:
@@ -91,6 +91,12 @@ _Source: OW Core Rulebook, p. 79–80_
 
 –Part of the Imperial Catechism of Healing.
 
-When a regiment of Guardsmen is first tithed from a world, they have no idea of what to expect. They could travel to any of millions of planets, or face any of millions of enemies, but the one thing that they can all be sure of is that they will see combat, and that many, if not all, of them will die to ensure that the Imperium endures. It is for that reason that many Guardsmen are trained in field medicine, not simply just to treat injuries and save wounded members of the Squad, but to help alleviate the worries of many new recruits; with a Guardsman trained in medicine at their back, they feel safer from the inevitable death that awaits them on the battlefield. Going by many different names across the varying regiments, Medics are put in charge of all medical gear and supplies sent to the Squad by the Departmento Munitorum. Whether they receive simple bandages to wrap around las-wounds, or sophisticated combatdrugs and surgery kits, Medics are the ones who are entrusted with using this equipment to keep their Squad healthy and prepared for combat. Many combat patrols, operating behind enemy lines for months, have stayed alive only due to the medical expertise of one of their squad-mates. Medics are specially trained Guardsmen, responsible for providing first response and front line medical care to fellow Guardsmen on the battlefield. They are trained as combat medics, fighting chirugeons equally at home with a medi-kit as they are with a lasgun. In battle, they stand shoulder to shoulder with their squad-mates, fighting with equal skill and fervour, and all the while patching, dosing, or administering the God-Emperor’s Mercy to their brothers in arms. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–2: Medic Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
+When a regiment of Guardsmen is first tithed from a world, they have no idea of what to expect. They could travel to any of millions of planets, or face any of millions of enemies, but the one thing that they can all be sure of is that they will see combat, and that many, if not all, of them will die to ensure that the Imperium endures. It is for that reason that many Guardsmen are trained in field medicine, not simply just to treat injuries and save wounded members of the Squad, but to help alleviate the worries of many new recruits; with a Guardsman trained in medicine at their back, they feel safer from the inevitable death that awaits them on the battlefield.
+
+Going by many different names across the varying regiments, Medics are put in charge of all medical gear and supplies sent to the Squad by the Departmento Munitorum. Whether they receive simple bandages to wrap around las-wounds, or sophisticated combatdrugs and surgery kits, Medics are the ones who are entrusted with using this equipment to keep their Squad healthy and prepared for combat. Many combat patrols, operating behind enemy lines for months, have stayed alive only due to the medical expertise of one of their squad-mates.
+
+Medics are specially trained Guardsmen, responsible for providing first response and front line medical care to fellow Guardsmen on the battlefield. They are trained as combat medics, fighting chirugeons equally at home with a medi-kit as they are with a lasgun. In battle, they stand shoulder to shoulder with their squad-mates, fighting with equal skill and fervour, and all the while patching, dosing, or administering the God-Emperor’s Mercy to their brothers in arms.
+
+New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–2: Medic Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
 _Source: OW Core Rulebook, p. 79–80_

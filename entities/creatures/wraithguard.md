@@ -3,7 +3,7 @@ title: "Wraithguard"
 slug: wraithguard
 type: creature
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-01
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -53,13 +53,23 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**†Wraithcannon:** When a target is hit by a Wraithcannon, roll 2d10. This is the amount of Damage the Wraithcannon inflicts, ignoring Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses ([Fate Points](../rules/fate-points.md#using-fate-points-rt) may be burned as normal). If the Damage result is 2-10, the target takes Damage and is teleported a number of metres equal to the result in a random direction (see page 248 of the ROGUE TRADER Core Rulebook). If the target is teleported into the same space as another object, move the target into the closest available space; the target then takes 1d5 additional Damage, ignoring Armour or Toughness. As long as the Wraithguard is active, the weapon never runs out of power. If removed from the user, it falls silent forever.
+**†Wraithcannon:** When a target is hit by a Wraithcannon, roll 2d10. This is the amount of Damage the Wraithcannon inflicts, ignoring Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses ([Fate Points](../rules/fate-points.md#using-fate-points-rt) may be burned as normal). If the Damage result is 2-10, the target takes Damage and is teleported a number of metres equal to the result in a random direction (see page 248 of the ROGUE TRADER Core Rulebook).
+
+If the target is teleported into the same space as another object, move the target into the closest available space; the target then takes 1d5 additional Damage, ignoring Armour or Toughness. As long as the Wraithguard is active, the weapon never runs out of power. If removed from the user, it falls silent forever.
 
 _Source: RT The Koronus Bestiary, p. 57_
 
 ### Description
 
-Rarely seen by humans, the Wraithguard are thought to be very uncommon to the Expanse. Tales from distant battlefields, though, talk of these animated hulking constructs forming implacable waves, moving inexorably across blasted landscapes, ignoring all but the most potent attacks and bearing terrifying weapons capable of obliterating any man-made substance. Xenographers believe the Wraithguard are almost never utilised except in times of desperate war. It is known that the Eldar look upon their deployment with sadness and regret. However, the most rapacious Rogue Trader would have to think twice about crossing any Eldar who is guarded by these tireless sentinels and their gruesome weapons. Constructed from the same psychoplastic, bone-like material as the larger Wraithlords, Wraithguard share the same basic design, down to the beautiful gems scattered across the armour. Although not as powerful or implacable as a Wraithlord, the fear inspired by these lesser cousins is no less severe due to their unique weapon, the Wraithcannon. The Wraithcannon uses unknown xenos technology to fire unstable matter, opening a small warp rift at the target in a wide variety of effects. These can range from messy implosions to a sudden and complete disappearance as the foe is dragged into the warp forever. No armour has ever been found to be effective against this weapon, and only its relatively short range and long recycle time offer any hope at all to forces arrayed against the Wraithguard. Its power source is unknown; all that can be determined is that once removed from its bearer, the weapon becomes nothing more than interesting but useless xenos sculpture. In the Koronus Expanse, Wraithguard have been sighted acting as silent bodyguards for the most important Eldar psykers. When these dignitaries deign to meet with humans, they are often flanked by two Wraithguard standing eerily in the background. Few confirmed records exist of Wraithguard being used in actual combat, though this could be due to a lack of survivors in the case of such encounters. Despite this, enough rumours abound of the efficacy of their weaponry and their fearsome abilities to firmly establish their reputation.
+Rarely seen by humans, the Wraithguard are thought to be very uncommon to the Expanse. Tales from distant battlefields, though, talk of these animated hulking constructs forming implacable waves, moving inexorably across blasted landscapes, ignoring all but the most potent attacks and bearing terrifying weapons capable of obliterating any man-made substance.
+
+Xenographers believe the Wraithguard are almost never utilised except in times of desperate war. It is known that the Eldar look upon their deployment with sadness and regret. However, the most rapacious Rogue Trader would have to think twice about crossing any Eldar who is guarded by these tireless sentinels and their gruesome weapons.
+
+Constructed from the same psychoplastic, bone-like material as the larger Wraithlords, Wraithguard share the same basic design, down to the beautiful gems scattered across the armour. Although not as powerful or implacable as a Wraithlord, the fear inspired by these lesser cousins is no less severe due to their unique weapon, the Wraithcannon.
+
+The Wraithcannon uses unknown xenos technology to fire unstable matter, opening a small warp rift at the target in a wide variety of effects. These can range from messy implosions to a sudden and complete disappearance as the foe is dragged into the warp forever. No armour has ever been found to be effective against this weapon, and only its relatively short range and long recycle time offer any hope at all to forces arrayed against the Wraithguard. Its power source is unknown; all that can be determined is that once removed from its bearer, the weapon becomes nothing more than interesting but useless xenos sculpture.
+
+In the Koronus Expanse, Wraithguard have been sighted acting as silent bodyguards for the most important Eldar psykers. When these dignitaries deign to meet with humans, they are often flanked by two Wraithguard standing eerily in the background. Few confirmed records exist of Wraithguard being used in actual combat, though this could be due to a lack of survivors in the case of such encounters. Despite this, enough rumours abound of the efficacy of their weaponry and their fearsome abilities to firmly establish their reputation.
 
 #### New Trait: Wraithsight
 
